@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 # Mission: Transform This Repository into a World-Class Mathematical Publishing System
@@ -736,3 +737,10 @@ Build an enduring system, not a one-off document converter.
 The final result must combine the engineering reliability of a first-class software project with the intellectual integrity of a serious mathematical publication and the aesthetic craftsmanship of a beautiful book.
 
 Begin by inspecting the repository in full. Then create the audit and architecture documentation, and proceed with the implementation.
+=======
+# Mathematical-Wonders by [Eric Mourant +AI](https://plus-artifical-intelligence.org)
+
+I want a book that someone like Eric Mourant would love.
+
+I want this to be astounding.
+>>>>>>> 8f23289da0685de523812d02a4fae3dc3d336e62
