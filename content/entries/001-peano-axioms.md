@@ -41,6 +41,7 @@ symbols:
   - symbol: ∧
     meaning: and
     status: verified
+connection: "ordinary counting ↔ formal logic"
 connections:
   - '002'
   - '173'

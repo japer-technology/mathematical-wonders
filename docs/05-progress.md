@@ -48,7 +48,7 @@ what is not. This is the engineering log; the writing backlog lives in
 - Cover system: ebook artwork and a print wrap whose spine is computed from the
   actual page count.
 - Defects found and fixed by looking at rendered pages: a `100%`-height rule that
-  inflated every page containing a proposition (270 → 111 pages), typst
+  inflated every page containing a proposition (270 pages, then 111), typst
   smart quotes disappearing from heading text, table figures that could not
   break across pages, and a heading layout where number and title collided on one
   line.
@@ -86,12 +86,14 @@ what is not. This is the engineering log; the writing backlog lives in
 | Words | 15,499 |
 | Formats built | 8 |
 | Automated checks | 1,543 (0 errors) |
-| Print PDF | 111 pages, 1.19 MB, 156 × 234 mm |
+| Print PDF | 107 pages, 1.21 MB, 156 × 234 mm |
 | Digital PDF | hyperlinked, bookmarked, searchable |
 | Archival PDF | PDF/A-2b, XMP `pdfaid:part = 2` |
-| Word equation objects | 573 |
-| MathML expressions | 191 (HTML), 191 (EPUB) |
-| Build time | 24 s warm, about a minute from a cold cache on the author's machine |
+| Word equation objects | 667 |
+| MathML expressions | 295 (HTML), 295 (EPUB) |
+| Build time | 5.9 s for every format; 1.5 s for a single-wonder proof |
+
+These figures are a snapshot of the build at the time of writing. `make status` prints the current sizes, and `build/reports/validation.md` reports the current artefact counts.
 
 ## What is deliberately unfinished
 

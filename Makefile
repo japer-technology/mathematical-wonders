@@ -4,6 +4,8 @@
 # from git-bash, where GNU make behaves as it does on Linux.
 #
 #   make setup      install the toolchain's Python side (once)
+#   make proof      render one wonder only (ID=001) in seconds
+#   make watch      rebuild that wonder whenever you save it
 #   make validate   run every automated check
 #   make book       print-ready PDF + digital PDF + print cover
 #   make all        every format
@@ -19,7 +21,7 @@ SIZES ?= A4,A3,A2,square
 FORMATS ?= pdf,svg,png
 
 .PHONY: help setup reference status validate catalogue migrate build \
-        book preview epub word web text pdf posters posters-all clean all
+        book preview epub word web text pdf proof watch posters posters-all clean all
 
 help:
 	@sed -n 's/^#   //p' Makefile | head -20
@@ -53,6 +55,12 @@ book: pdf
 
 pdf:
 	@$(WONDERS) build pdf
+
+proof:
+	@$(WONDERS) proof $(ID) --formats pdf,html
+
+watch:
+	@$(WONDERS) proof $(ID) --formats pdf,html --watch
 
 preview:
 	@$(WONDERS) build book epub web

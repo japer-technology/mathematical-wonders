@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from .paths import BOOK_CONFIG, CATALOGUE, ENTRIES, EXPORT, PARTS_FILE
+from .paths import BOOK_CONFIG, ENTRIES, EXPORT, PARTS_FILE
 
 STATUS_LADDER = [
     "draft", "math-review", "history-review", "editorial-review",
@@ -124,7 +124,13 @@ class Entry:
 
     @property
     def connection(self) -> str | None:
-        return self.section("The hidden connection", "Hidden connection")
+        """The author's 'hidden connection' pairing.
+
+        Hand-authored entries state it as structured front matter; imported ones
+        still carry it as a labelled paragraph in the body.
+        """
+        return self.meta.get("connection") or self.section(
+            "The hidden connection", "Hidden connection")
 
     @property
     def summary(self) -> str:

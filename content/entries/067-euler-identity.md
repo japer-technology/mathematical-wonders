@@ -34,6 +34,7 @@ symbols:
   - symbol: '0'
     meaning: the additive identity
     status: verified
+connection: "e, i, π, 1 and 0 ↔ one relation"
 connections:
   - '066'
   - '068'

@@ -92,7 +92,7 @@ have duplicated text and risked overwriting the author's later phrasing.
   *every planar map is 4-colourable*. Manufacturing LaTeX for them would
   misrepresent the author, so they are typeset as propositions from their
   original text.
-- **The 1,536 recorded gaps are the real backlog.** They are enumerated in
+- **The 1,529 recorded gaps are the real backlog.** They are enumerated in
   `04-editorial-status.md`, not hidden.
 
 ## 6. Where the project stands after this work

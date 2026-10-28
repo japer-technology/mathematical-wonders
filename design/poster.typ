@@ -110,13 +110,13 @@
 
     #display-block(data, t, k)
 
-    #v(1fr)
+    #v(9mm * k)
 
     #block(width: 88%)[
       #text(size: 11pt * k, fill: t.ink)[#data.summary]
     ]
 
-    #v(8mm * k)
+    #v(1fr)
 
     #if data.connection != "" [
       #block(

@@ -14,6 +14,7 @@ is `README.md`; this page is the map.
 | [`04-editorial-status.md`](04-editorial-status.md) | The 1,529 recorded gaps, priorities, and what needs the author |
 | [`05-progress.md`](05-progress.md) | What was built, phase by phase, and what is deliberately unfinished |
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
+| [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |
 | [`../design/DESIGN.md`](../design/DESIGN.md) | Typography, colour, grid, poster and cover specifications |
 | [`../AGENTS.md`](../AGENTS.md) | Operating instructions for AI assistants |
 
@@ -21,6 +22,7 @@ is `README.md`; this page is the map.
 
 ```bash
 make setup      # once: Python environment, pinned dependencies, Word styles
+make proof ID=067   # one wonder, real page design, ~1.5 s
 make status     # what exists, and how big it is
 make validate   # 1,543 checks: structure, notation, references, artefacts
 make all        # every publication format
@@ -32,6 +34,7 @@ an exact equivalent if you would rather not install it:
 | Target | Equivalent |
 |:--|:--|
 | `make setup` | `uv venv .venv --python python` then `.venv/Scripts/python -m pip install -e ".[qa]"` and `.venv/Scripts/python tools/make_reference_docx.py --force` |
+| `make proof ID=067` | `python wonders.py proof 067` |
 | `make validate` | `python wonders.py validate` |
 | `make all` | `python wonders.py build all` |
 | `make book` | `python wonders.py build pdf` |

@@ -18,8 +18,8 @@ from pathlib import Path
 import yaml
 
 from . import notation
-from .paths import (ARCHIVE, BACK_MATTER, BUILD, CATALOGUE, ENTRIES, EXPORT,
-                    FRONT_MATTER, MANUSCRIPT_SOURCE, PARTS_FILE, ROOT)
+from .paths import (BACK_MATTER, ENTRIES, EXPORT, FRONT_MATTER,
+                    MANUSCRIPT_SOURCE, PARTS_FILE, ROOT)
 
 CONTENT_PARTS_DIR = ROOT / "content"
 

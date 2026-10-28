@@ -57,6 +57,33 @@ class TestAssembly(unittest.TestCase):
             self.assertFalse(stray, f"stray characters {stray} in {block[:40]}")
 
 
+class TestProof(unittest.TestCase):
+    """The single-wonder proof must contain that wonder and nothing else."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.book = load_book()
+        cls.entry = cls.book.by_id["067"]
+        cls.source = build.proof_source(cls.book, cls.entry)
+
+    def test_only_one_wonder(self):
+        headings = re.findall(r"(?m)^## \d{3}\. ", self.source)
+        self.assertEqual(len(headings), 1)
+
+    def test_target_anchor_present(self):
+        self.assertIn("{#w067}", self.source)
+
+    def test_equation_present(self):
+        self.assertIn("e^{i\\pi}+1=0", self.source)
+
+    def test_part_front_matter_present(self):
+        self.assertIn("# V. Complex Numbers", self.source)
+
+    def test_internal_links_flatten(self):
+        source = "#link(<w068>)[068]"
+        self.assertEqual(build.flatten_internal_links(source), "068")
+
+
 class TestValidation(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

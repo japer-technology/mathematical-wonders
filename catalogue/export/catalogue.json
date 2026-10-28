@@ -304,7 +304,7 @@
         "review_confirmed": []
       },
       "summary": "Arithmetic feels like the ground floor of mathematics, the one thing that does not have to be justified.",
-      "connection": null,
+      "connection": "ordinary counting ↔ formal logic",
       "path": "content/entries/001-peano-axioms.md"
     },
     {
@@ -3763,7 +3763,7 @@
         "review_confirmed": []
       },
       "summary": "Five symbols that were discovered separately, centuries apart, in different branches of inquiry, meet in one line and cancel each other out. The number $e$ grew out of compound interest and the calculus of growth.",
-      "connection": null,
+      "connection": "e, i, π, 1 and 0 ↔ one relation",
       "path": "content/entries/067-euler-identity.md"
     },
     {
@@ -13618,7 +13618,7 @@
         "review_confirmed": []
       },
       "summary": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — turn out to be two descriptions of the same thing.",
-      "connection": null,
+      "connection": "gravity ↔ quantum field theory",
       "path": "content/entries/256-ads-cft-correspondence.md"
     }
   ],

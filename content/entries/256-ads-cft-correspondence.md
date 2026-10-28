@@ -38,6 +38,7 @@ symbols:
   - symbol: Z_AdS
     meaning: the gravitational partition function with prescribed boundary data
     status: unverified
+connection: "gravity ↔ quantum field theory"
 connections:
   - '223'
   - '236'

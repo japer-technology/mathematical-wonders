@@ -199,7 +199,9 @@ def check_manuscript_hygiene(book: Book, report: Report) -> None:
         for phrase, reason in BANNED.items():
             if phrase in lowered:
                 report.warn("style.banned", f"'{phrase}' ({reason})", entry.id)
-        if "  " in body:
+        # Only a double space *inside* a line is a typographic fault; leading
+        # indentation is Markdown structure (list continuations, code).
+        if any(re.search(r"\S {2,}\S", line.strip()) for line in body.splitlines()):
             report.warn("style.spacing", "double space in body text", entry.id)
         if re.search(r"\b\w+'\w+", body) and "'" in body:
             report.warn("style.apostrophe",

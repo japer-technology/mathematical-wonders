@@ -11,7 +11,7 @@ something has checked it.**
 | Print PDF (156 × 234 mm) | `build/pdf/256-mathematical-wonders-print.pdf` | Built and inspected page by page. Not PDF/X. |
 | Digital PDF (A5) | `build/pdf/256-mathematical-wonders-digital.pdf` | Built; hyperlinked, bookmarked, searchable text. |
 | Archival PDF | `build/pdf/256-mathematical-wonders-digital-a-2b.pdf` | **PDF/A-2b, enforced by the typesetter at write time**; XMP declares `pdfaid:part = 2`. Not independently verified with veraPDF. |
-| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (573 of them). |
+| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (667 of them). |
 | EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. Not run through epubcheck (no Java on the author's machine). |
 | HTML site | `build/html/index.html` + `catalogue.html` | Script-free mathematics, 256 stable anchors, client-side search. |
 | Plain text | `build/text/256-mathematical-wonders.txt` | Portable notation, no engine needed. |
@@ -46,7 +46,7 @@ conversion, or ink-limit compliance.
 - Headings, quotes, body text and tables are drawn from `templates/reference.docx`,
   so an editor can restyle the entire book from the Word style pane.
 - Mathematics is converted by Pandoc into native Word equations (OMML), which are
-  editable and reflow correctly. 573 equation objects are present in the built
+  editable and reflow correctly. 667 equation objects are present in the built
   file, verified by the validator reading `word/document.xml`.
 - **What does not round-trip faithfully:** equation *spacing* (Word's layout
   engine differs from Typst's), display-equation centring inside narrow columns,
@@ -126,7 +126,7 @@ spine width computed as
 spine_mm ≈ pages × 0.0572    (60# white offset stock)
 ```
 
-For the current 111-page interior that gives 6.35 mm. Cream stock is thicker
+For the current 107-page interior that gives 6.12 mm. Cream stock is thicker
 (≈ 0.0635 mm/page); if the book prints on cream, change the constant. The
 calculation is written to `build/pdf/cover-print.txt` beside the file, and the
 barcode area is left clear as printers require. **Not validated against any

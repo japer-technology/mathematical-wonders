@@ -16,16 +16,15 @@ import os
 import re
 import shutil
 import subprocess
-import sys
 import textwrap
+import unicodedata
 import time
 from pathlib import Path
 
 from . import notation
 from .loader import (Book, EPILOGUE, HOW_TO_READ, PREFACE, catalogue,
                      load_book, load_fragment, write_catalogue)
-from .paths import (ARCHIVE, BUILD, CATALOGUE, DESIGN, OUT, RESEARCH, ROOT,
-                    TEMPLATES)
+from .paths import DESIGN, OUT, RESEARCH, ROOT, TEMPLATES
 
 
 class BuildError(RuntimeError):
@@ -158,30 +157,63 @@ def glossary_table(book: Book) -> str:
     return head + "\n".join(rows) + "\n"
 
 
+# TeX accent and symbol escapes that appear in BibTeX fields. Without this the
+# bibliography prints G{\"o}del instead of Gödel.
+_TEX_ACCENTS = {
+    '"': "\u0308", "'": "\u0301", "`": "\u0300", "^": "\u0302", "~": "\u0303",
+    "=": "\u0304", ".": "\u0307", "v": "\u030c", "u": "\u0306", "H": "\u030b",
+    "c": "\u0327",
+}
+_TEX_SYMBOLS = {
+    r"\ss": "ß", r"\aa": "å", r"\AA": "Å", r"\o": "ø", r"\O": "Ø",
+    r"\l": "ł", r"\L": "Ł", r"\ae": "æ", r"\AE": "Æ", r"\oe": "œ",
+    r"\i": "ı", r"\j": "ȷ",
+}
+
+
+def tex_to_unicode(text: str) -> str:
+    """Turn BibTeX escapes into printable Unicode: {\"o} -> ö, {\ss} -> ß."""
+    text = re.sub(r"\{\\([\"'`^~=.vucH])([A-Za-z])\}",
+                  lambda m: m.group(2) + _TEX_ACCENTS[m.group(1)], text)
+    text = re.sub(r"\{\\c\{([A-Za-z])\}\}", lambda m: m.group(1) + "\u0327", text)
+    text = re.sub(r"\{\\([A-Za-z]+)\}",
+                  lambda m: _TEX_SYMBOLS.get(m.group(0)[1:-1], m.group(0)[1:-1]),
+                  text)
+    text = text.replace("{", "").replace("}", "").replace("\\", "")
+    return unicodedata.normalize("NFC", text)
+
+
 def bibliography(book: Book) -> str:
+    """Render research/references.bib as a Markdown list, one source per line."""
     path = RESEARCH / "references.bib"
     if not path.exists() or not path.read_text(encoding="utf-8").strip():
         return ("No sources are recorded yet. Every entry carries a research gap "
                 "note until its history and citations are verified.\n")
-    entries: list[str] = []
-    text = path.read_text(encoding="utf-8")
-    for block in re.split(r"\n@", "\n" + text):
+
+    entries: list[tuple[str, str]] = []
+    for block in re.split(r"\n@", "\n" + path.read_text(encoding="utf-8")):
         chunk = block.strip()
         if not chunk:
             continue
         key = re.search(r"\{\s*([^,]+),", chunk)
-        title = re.search(r"title\s*=\s*[{\"](.+?)[}\"],?\s*\n", chunk, re.S)
-        author = re.search(r"author\s*=\s*\{(.+?)\},?\s*\n", chunk)
-        year = re.search(r"year\s*=\s*[{]?(\d{4})", chunk)
         if not key:
             continue
-        parts = [f"{author.group(1).replace(' and ', '; ')}" if author else key.group(1)]
+        title = re.search(r"title\s*=\s*[{\"](.+?)[}\"],?\s*\n", chunk, re.S)
+        author = re.search(r"author\s*=\s*\{(.+?)\},?\s*\n", chunk)
+        year = re.search(r"year\s*=\s*[{\"]?(\d{4})", chunk)
+        parts: list[str] = []
+        if author:
+            parts.append(tex_to_unicode(author.group(1)).replace(" and ", "; "))
+        else:
+            parts.append(key.group(1).strip())
         if title:
-            parts.append(f"*{re.sub(r'[{}]', '', title.group(1)).strip()}*")
+            parts.append("*" + tex_to_unicode(title.group(1)).strip() + "*")
         if year:
             parts.append(year.group(1))
-        entries.append("- " + ", ".join(parts) + ".")
-    return "\n".join(sorted(entries)) + "\n"
+        line = "- " + ", ".join(parts) + "."
+        sort_key = (author.group(1) if author else key.group(1)).lower()
+        entries.append((tex_to_unicode(sort_key), line))
+    return "\n".join(line for _, line in sorted(entries)) + "\n"
 
 
 def assemble(book: Book, include_glossary: bool = True) -> Path:
@@ -313,7 +345,12 @@ def build_text(book: Book) -> Path:
             out.append(f"  {cells[1]:42s} {cells[0]:>6s}  ×{cells[2]}")
 
     heading("Sources")
-    out.append(textwrap.fill(_plain(bibliography(book)), width))
+    for line in bibliography(book).splitlines():
+        entry = _plain(line).strip()
+        if not entry:
+            continue
+        out.append(textwrap.fill(entry, width, subsequent_indent="    "))
+        out.append("")
 
     target = OUT["text"] / "256-mathematical-wonders.txt"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -488,6 +525,111 @@ def add_equation_alt(typst_source: str, book: Book) -> tuple[str, list[str]]:
     return "\n".join(out), sorted(set(missing))
 
 
+def flatten_internal_links(typst_source: str) -> str:
+    """Replace ``#link(<w067>)[067]`` with ``067``.
+
+    A proof contains one wonder, so references to other wonders have no label to
+    point at; Typst refuses to compile a dangling label. The proof is for reading
+    the page design, so the link becomes plain text.
+    """
+    return re.sub(r"#link\(<[^>]+>\)\[([^\]]*)\]", r"\1", typst_source)
+
+
+def proof_source(book: Book, entry) -> str:
+    """One wonder, set exactly as it appears in the book, for fast proofing.
+
+    This is the editing loop's core: change an entry, run `make proof ID=067`,
+    and see that wonder alone in the real page design in a couple of seconds
+    instead of rebuilding 256 entries.
+    """
+    lines: list[str] = ["---"]
+    for key, value in _front_matter(book).items():
+        if isinstance(value, list):
+            lines.append(f"{key}:")
+            lines += [f"  - {item}" for item in value]
+        else:
+            lines.append(f'{key}: "{str(value).replace(chr(34), chr(92) + chr(34))}"')
+    lines += ["---", ""]
+
+    part = book.part_of(entry)
+    lines += [f"# {part['numeral']}. {part['title']} {{#part-{part['numeral'].lower()}}}", ""]
+    if part.get("intro"):
+        lines += [part["intro"], ""]
+    lines += [f"## {entry.id}. {entry.title} {{#w{entry.id}}}", ""]
+    block = display_block(entry)
+    if block:
+        lines += [block, ""]
+    lines += [entry.body.strip(), ""]
+    return "\n".join(lines)
+
+
+def build_proof(book: Book, entry_id: str,
+                formats: tuple[str, ...] = ("pdf", "html")) -> dict[str, Path]:
+    """Render one wonder to the given formats under build/proof/."""
+    if entry_id not in book.by_id:
+        raise BuildError(f"no wonder with id {entry_id}")
+    entry = book.by_id[entry_id]
+    folder = OUT["proof"]
+    folder.mkdir(parents=True, exist_ok=True)
+
+    stem = f"{entry.id}-{entry.slug}"
+    source = folder / f"{stem}.md"
+    source.write_text(proof_source(book, entry), encoding="utf-8", newline="\n")
+
+    pandoc = find_tool("pandoc")
+    typst = find_tool("typst")
+    profile = book.config["profiles"]["print"]
+    produced: dict[str, Path] = {"markdown": source}
+
+    if "pdf" in formats:
+        typ_file = folder / f"{stem}.typ"
+        cmd = [pandoc, str(source), "-o", str(typ_file), "-t", "typst",
+               "--template", str(DESIGN / "book.typ.tpl"),
+               "--from", "markdown+tex_math_dollars+smart", "--wrap=none"]
+        for var in (f"page_width={profile['page_width']}",
+                    f"page_height={profile['page_height']}",
+                    f"margin_inside={profile['margin_inside']}",
+                    f"margin_outside={profile['margin_outside']}",
+                    f"margin_top={profile['margin_top']}",
+                    f"margin_bottom={profile['margin_bottom']}",
+                    f"font_size={profile['base_font_size']}",
+                    f"leading={profile['leading']}"):
+            cmd += ["-V", var]
+        run(cmd)
+        cleaned = unwrap_table_figures(typ_file.read_text(encoding="utf-8"))
+        cleaned = flatten_internal_links(cleaned)
+        cleaned, _ = add_equation_alt(cleaned, book)
+        typ_file.write_text(cleaned, encoding="utf-8", newline="\n")
+        target = folder / f"{stem}.pdf"
+        run([typst, "compile", str(typ_file), str(target), "--root", str(ROOT)])
+        produced["pdf"] = target
+
+    if "html" in formats:
+        target = folder / f"{stem}.html"
+        (folder / "assets").mkdir(exist_ok=True)
+        for asset in (TEMPLATES / "book.css",):
+            if asset.exists():
+                shutil.copy2(asset, folder / "assets" / asset.name)
+        run([pandoc, str(source), "-o", str(target), "--standalone",
+             "--from", "markdown+tex_math_dollars+smart",
+             "--math-method=mathml",
+             "--template", str(TEMPLATES / "html.html"),
+             "--css", "assets/book.css"])
+        produced["html"] = target
+
+    if "docx" in formats:
+        target = folder / f"{stem}.docx"
+        reference = TEMPLATES / "reference.docx"
+        cmd = [pandoc, str(source), "-o", str(target),
+               "--from", "markdown+tex_math_dollars+smart"]
+        if reference.exists():
+            cmd += ["--reference-doc", str(reference)]
+        run(cmd)
+        produced["docx"] = target
+
+    return produced
+
+
 def build_pdf(book: Book, source: Path, profile: str = "print",
               pdf_standard: str | None = None) -> Path:
     pandoc = find_tool("pandoc")
@@ -546,8 +688,35 @@ def build_pdf(book: Book, source: Path, profile: str = "print",
 # Posters
 # ---------------------------------------------------------------------------
 
+# Sizing commands make Pandoc wrap the result in a #scale(...) construct, whose
+# own $ delimiters break naive extraction. Posters scale type by page size, so the
+# commands carry no information and are removed before conversion.
+_SIZING = re.compile(
+    r"\\(?:left|right|bigl|bigr|Bigl|Bigr|biggl|biggr|Biggl|Biggr|big|Big)\b")
+
+
+def latex_for_typst(latex: str) -> str:
+    """Strip sizing and spacing commands that only complicate the conversion."""
+    text = _SIZING.sub("", latex)
+    for thin in ("\\,", "\\;", "\\:", "\\!"):
+        text = text.replace(thin, " ")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _balanced(text: str) -> bool:
+    for opener, closer in (("(", ")"), ("{", "}"), ("[", "]")):
+        if text.count(opener) != text.count(closer):
+            return False
+    return True
+
+
 def typst_math_map(book: Book) -> dict[str, str]:
-    """Convert every LaTeX formula to Typst math, cached on disk."""
+    """Convert every LaTeX formula to Typst math, cached on disk.
+
+    An entry that cannot be converted is stored as an empty string; the poster
+    then falls back to the author's verbatim notation, so no poster can fail to
+    build because of a conversion problem.
+    """
     cache_path = OUT["machine"] / "typst-math.json"
     cache: dict[str, str] = {}
     if cache_path.exists():
@@ -557,24 +726,38 @@ def typst_math_map(book: Book) -> dict[str, str]:
             cache = {}
     pandoc = find_tool("pandoc")
     dirty = False
+    failed: list[str] = []
     for entry in book.entries:
         if entry.kind not in ("math", "mixed") or not entry.latex:
             continue
-        key = f"{entry.id}:{entry.latex}"
+        latex = latex_for_typst(entry.latex)
+        key = f"{entry.id}:{latex}"
         if key in cache:
             continue
         probe = OUT["machine"] / "_probe.md"
-        probe.write_text(f"$$\n{entry.latex}\n$$\n", encoding="utf-8")
+        probe.write_text(f"$$\n{latex}\n$$\n", encoding="utf-8")
         rendered = run([pandoc, str(probe), "-t", "typst"])
-        match = re.search(r"\$(.+?)\$", rendered.replace("\n", " "))
-        if match:
-            cache[key] = match.group(1).strip()
-            dirty = True
+        flat = re.sub(r"\s+", " ", rendered).strip()
+        parts = flat.split("$")
+        math = "$".join(parts[1:-1]).strip() if len(parts) >= 3 else ""
+        if not math or not _balanced(math):
+            failed.append(entry.id)
+            math = ""
+        cache[key] = math
+        dirty = True
     if dirty:
         cache_path.write_text(json.dumps(cache, indent=1, ensure_ascii=False),
                               encoding="utf-8", newline="\n")
-    return {entry.id: cache.get(f"{entry.id}:{entry.latex}", "")
-            for entry in book.entries if entry.latex}
+    if failed:
+        print(f"    formula conversion failed for {len(failed)} entry(s): "
+              f"{', '.join(failed[:8])}{'…' if len(failed) > 8 else ''} "
+              f"(posters fall back to the verbatim notation)")
+    result: dict[str, str] = {}
+    for entry in book.entries:
+        if not entry.latex:
+            continue
+        result[entry.id] = cache.get(f"{entry.id}:{latex_for_typst(entry.latex)}", "")
+    return result
 
 
 def poster_data(entry, math: str) -> dict:
@@ -703,10 +886,6 @@ def build_cover_print(book: Book, pages: int) -> Path:
         "Not validated against any printer's template. Check before submission.\n",
         encoding="utf-8", newline="\n")
     return target
-
-
-def build_markdown(book: Book) -> Path:
-    return assemble(book)
 
 
 def build_all() -> dict[str, Path]:

@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 from . import build, loader, migrate, notation, validate
-from .paths import BUILD, OUT, ROOT
+from .paths import OUT, ROOT
 
 
 def _book():
@@ -126,6 +126,48 @@ def cmd_posters(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_proof(args: argparse.Namespace) -> int:
+    formats = tuple(f.strip() for f in args.formats.split(",") if f.strip())
+
+    if not args.watch:
+        book = _book()
+        produced = build.build_proof(book, args.id, formats)
+        for name, path in produced.items():
+            print(f"{name:9s} {path.relative_to(ROOT).as_posix():48s} "
+                  f"{path.stat().st_size:>8,}")
+        return 0
+
+    # Watch mode exists so the loop can close without leaving the editor: save a
+    # file, and the proof of that wonder is rebuilt a second later. The catalogue
+    # is reloaded every time, so front matter edits take effect too.
+    import time
+
+    book = _book()
+    if args.id not in book.by_id:
+        print(f"no wonder with id {args.id}", file=sys.stderr)
+        return 1
+    entry_path = book.by_id[args.id].path
+    print(f"watching {entry_path.relative_to(ROOT).as_posix()} "
+          f"({','.join(formats)}); Ctrl+C to stop")
+    last = -1.0
+    try:
+        while True:
+            stamp = entry_path.stat().st_mtime
+            if stamp != last:
+                last = stamp
+                when = time.strftime("%H:%M:%S")
+                try:
+                    produced = build.build_proof(loader.load_book(), args.id, formats)
+                    shown = produced.get("pdf") or produced.get("html") or produced["markdown"]
+                    print(f"[{when}] rebuilt -> {shown.relative_to(ROOT).as_posix()}")
+                except build.BuildError as exc:
+                    print(f"[{when}] BUILD FAILED\n{exc}")
+            time.sleep(0.7)
+    except KeyboardInterrupt:
+        print("\nstopped")
+    return 0
+
+
 def cmd_notation(args: argparse.Namespace) -> int:
     """Inspect what the notation converter makes of a string."""
     result = notation.convert(args.text)
@@ -169,6 +211,14 @@ def main(argv: list[str] | None = None) -> int:
     p_posters.add_argument("--sizes", default="A4,A3,A2,square")
     p_posters.add_argument("--formats", default="pdf,svg,png")
     p_posters.set_defaults(func=cmd_posters)
+
+    p_proof = sub.add_parser("proof", help="render one wonder for quick review")
+    p_proof.add_argument("id", help="wonder id, e.g. 067")
+    p_proof.add_argument("--formats", default="pdf,html",
+                         help="comma-separated: pdf,html,docx")
+    p_proof.add_argument("--watch", action="store_true",
+                         help="rebuild whenever the entry file changes")
+    p_proof.set_defaults(func=cmd_proof)
 
     p_notation = sub.add_parser("notation", help="show the conversion of one expression")
     p_notation.add_argument("text")

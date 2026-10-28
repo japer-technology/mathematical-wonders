@@ -72,6 +72,10 @@
         }
       }
     },
+    "connection": {
+      "type": "string",
+      "description": "The single sentence naming what this wonder connects, used by posters and the catalogue."
+    },
     "connections": {
       "type": "array",
       "items": { "type": "string", "pattern": "^[0-9]{3}$" },

@@ -27,6 +27,7 @@ OUT = {
     "posters": BUILD / "posters",
     "machine": BUILD / "machine",
     "typst": BUILD / "typst",
+    "proof": BUILD / "proof",
 }
 
 ARCHIVE = ROOT / "archive" / "original-import"

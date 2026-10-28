@@ -20,7 +20,7 @@ exemplars account for 3,280 of those words; the other 253 average 48 words each.
 
 ## 2. The gap register
 
-1,529 gaps are recorded across the catalogue. They fall into six kinds:
+1,529 gaps are recorded across the catalogue. They fall into six classes, plus seven notes specific to the three exemplars:
 
 | Gap | Entries | What closing it requires |
 |:--|--:|:--|
@@ -31,11 +31,12 @@ exemplars account for 3,280 of those words; the other 253 average 48 words each.
 | Connections to other entries not specified | 253 | Choose real connections; state them in `connections` |
 | Derivation or proof not authored | 181 | Add a proof or a proof sketch, labelled as such |
 | Verbal statement; confirm whether a canonical formula exists | 72 | Decide: proposition, or formula? |
-| Review by the author not yet recorded | 3 | The author reads the exemplars |
+| Review by the author not yet recorded | 4 | Three mathematical, one historical; the author reads the exemplars |
+| Entry-specific review notes in the exemplars | 7 | Peirce attribution, Peano's axiom numbering, parameter conventions, a missing figure |
 
 The first five are the same deficiency seen five ways: **the entries are
 summaries, not chapters.** Closing them is a writing programme of roughly
-180,000 words at the exemplar's length (1,100 words × 253), not an engineering
+280,000 words at the exemplar's length (about 1,100 words × 253), not an engineering
 task.
 
 ## 3. Per-part state
@@ -59,7 +60,7 @@ task.
 | XV | Quantum Mechanics & Particle Physics | 16 | 772 | |
 | XVI | Entropy, Emergence, Life & Frontiers | 16 | 1,867 | contains exemplar 256 |
 
-Nine parts average under 50 words per wonder. Part XIV is the thinnest at 44
+Eleven parts average under 50 words per wonder. Part XIV is the thinnest at 44
 words per entry; the two exemplar parts show what the target looks like.
 
 ## 4. Notation reviews outstanding
@@ -96,7 +97,7 @@ induction schema in `expression.latex` and keeps the author's words in
    than fame. That establishes whether the ten-part structure survives contact
    with a crystallography entry as well as it does with Euler.
 4. Then batches of eight, reviewed in the loop described in `AGENTS.md` §8. At
-   the exemplar's length the whole book is about 180,000 words.
+   the exemplar's length the whole book is about 280,000 words.
 
 **P2 — notation and history hygiene**
 
