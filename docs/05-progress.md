@@ -91,7 +91,7 @@ what is not. This is the engineering log; the writing backlog lives in
 | Archival PDF | PDF/A-2b, XMP `pdfaid:part = 2` |
 | Word equation objects | 573 |
 | MathML expressions | 191 (HTML), 191 (EPUB) |
-| Build time, cold | ≈ 2 minutes on the author's machine |
+| Build time | 24 s warm, about a minute from a cold cache on the author's machine |
 
 ## What is deliberately unfinished
 
@@ -116,3 +116,16 @@ make status    # what exists, and its size
 ```
 
 A clean checkout plus those three commands reproduces every file in `build/`.
+
+## Toolchain installed for this work
+
+| Tool | Version | Source |
+|:--|:--|:--|
+| Typst | 0.15.1 | `winget install Typst.Typst` (user scope) |
+| Pandoc | 3.13 | `winget install JohnMacFarlane.Pandoc` (user scope) |
+| GNU Make | 4.4.1 | `winget install ezwinports.make` (user scope) |
+| Python | 3.11.16 | existing, pinned in `.venv` by `uv` |
+| Python packages | PyYAML 6.0.3, jsonschema 4.26.0, pypdf 6.21.4, pillow 13.0.0, python-docx 1.2.0, pypdfium2 5.14.0 (QA only) | `pyproject.toml`, exact pins |
+
+No TeX distribution was installed. Everything that would have needed one is
+produced by Typst or Pandoc.

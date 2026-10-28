@@ -26,6 +26,22 @@ make validate   # 1,543 checks: structure, notation, references, artefacts
 make all        # every publication format
 ```
 
+On Windows, `make` comes from `winget install ezwinports.make`; every target has
+an exact equivalent if you would rather not install it:
+
+| Target | Equivalent |
+|:--|:--|
+| `make setup` | `uv venv .venv --python python` then `.venv/Scripts/python -m pip install -e ".[qa]"` and `.venv/Scripts/python tools/make_reference_docx.py --force` |
+| `make validate` | `python wonders.py validate` |
+| `make all` | `python wonders.py build all` |
+| `make book` | `python wonders.py build pdf` |
+| `make web` | `python wonders.py build web` |
+| `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,square --formats pdf,svg,png` |
+| `make status` | `python wonders.py status` |
+
+Typst and Pandoc must be on `PATH` (both install with `winget`: `Typst.Typst`,
+`JohnMacFarlane.Pandoc`).
+
 Outputs land in `build/`, organised by format, never mixed in with the sources:
 
 ```

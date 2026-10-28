@@ -26,7 +26,7 @@ help:
 
 setup:
 	@echo "python: $(PY)"
-	@uv venv .venv --python "$(PY)" 2>/dev/null || $(PY) -m venv .venv
+	@if [ ! -x "$(VENV_PY)" ]; then uv venv .venv --python "$(PY)" 2>/dev/null || $(PY) -m venv .venv; fi
 	@$(VENV_PY) -m pip install --quiet --upgrade pip
 	@$(VENV_PY) -m pip install --quiet -e ".[qa]"
 	@$(VENV_PY) tools/make_reference_docx.py --force
