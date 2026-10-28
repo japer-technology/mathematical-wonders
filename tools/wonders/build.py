@@ -532,10 +532,13 @@ def build_pdf(book: Book, source: Path, profile: str = "print",
         run(compile_cmd)
     except BuildError as exc:
         if pdf_standard:
-            print(f"    PDF standard {pdf_standard} rejected; building untagged PDF")
-            run([typst, "compile", str(typ_file), str(target), "--root", str(ROOT)])
-        else:
-            raise exc
+            # Never leave a file whose name claims a standard it does not meet.
+            target.unlink(missing_ok=True)
+            reason = str(exc).splitlines()[1] if len(str(exc).splitlines()) > 1 else str(exc)
+            raise BuildError(
+                f"the {pdf_standard} profile could not be produced, so no file was "
+                f"written for it: {reason.strip()}") from exc
+        raise
     return target
 
 
