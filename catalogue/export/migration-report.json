@@ -1,0 +1,2586 @@
+{
+  "source": "256_Mathematical_Wonders.md",
+  "sha256": "93aa07456f1010df1fe403c29ba09aa6e7cf6526071dc8a4bc217d12b8eb7af6",
+  "imported": "2026-10-29",
+  "entries": [
+    {
+      "id": "001",
+      "title": "Peano axioms",
+      "kind": "absent",
+      "confidence": "none",
+      "source": null,
+      "latex": null,
+      "reasons": [
+        "no form in source"
+      ]
+    },
+    {
+      "id": "002",
+      "title": "Mathematical induction",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "P(0), P(n) ⇒ P(n+1) ⟹ P(n) for all n",
+      "latex": "P(0), P(n) \\Rightarrow P(n+1) \\Longrightarrow P(n) \\text{for all} n",
+      "reasons": []
+    },
+    {
+      "id": "003",
+      "title": "Positional number systems",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "... d₂d₁d₀ = Σ dₖ bᵏ",
+      "latex": "... d_{2}d_{1}d_{0} = \\sum d_{k} b^{k}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "004",
+      "title": "Euclidean algorithm",
+      "kind": "math",
+      "confidence": "high",
+      "source": "gcd(a,b) = gcd(b, a mod b)",
+      "latex": "\\gcd (a,b) = \\gcd (b, a \\bmod b)",
+      "reasons": []
+    },
+    {
+      "id": "005",
+      "title": "Fundamental theorem of arithmetic",
+      "kind": "math",
+      "confidence": "high",
+      "source": "n = p₁^{a₁} p₂^{a₂} ··· pₖ^{aₖ}",
+      "latex": "n = p_{1}^{a_{1}} p_{2}^{a_{2}} \\cdot \\cdot \\cdot p_{k}^{a_{k}}",
+      "reasons": []
+    },
+    {
+      "id": "006",
+      "title": "Euclid’s proof of infinitely many primes",
+      "kind": "math",
+      "confidence": "high",
+      "source": "N = p₁p₂···pₙ + 1",
+      "latex": "N = p_{1}p_{2}\\cdot \\cdot \\cdot p_{n} + 1",
+      "reasons": []
+    },
+    {
+      "id": "007",
+      "title": "Irrationality of √2",
+      "kind": "math",
+      "confidence": "high",
+      "source": "√2 ∉ ℚ",
+      "latex": "\\sqrt{2} \\notin \\mathbb{Q}",
+      "reasons": []
+    },
+    {
+      "id": "008",
+      "title": "Arithmetic progressions",
+      "kind": "math",
+      "confidence": "high",
+      "source": "aₙ = a₁ + (n-1)d",
+      "latex": "a_{n} = a_{1} + (n-1)d",
+      "reasons": []
+    },
+    {
+      "id": "009",
+      "title": "Geometric progressions",
+      "kind": "math",
+      "confidence": "high",
+      "source": "aₙ = a₁r^{n-1}",
+      "latex": "a_{n} = a_{1}r^{n-1}",
+      "reasons": []
+    },
+    {
+      "id": "010",
+      "title": "Infinite geometric series",
+      "kind": "math",
+      "confidence": "high",
+      "source": "1 + r + r² + ··· = 1/(1-r), |r|<1",
+      "latex": "1 + r + r^{2} + \\cdot \\cdot \\cdot = 1/(1-r), |r|<1",
+      "reasons": []
+    },
+    {
+      "id": "011",
+      "title": "Divergence of the harmonic series",
+      "kind": "math",
+      "confidence": "high",
+      "source": "1 + 1/2 + 1/3 + ··· = ∞",
+      "latex": "1 + 1/2 + 1/3 + \\cdot \\cdot \\cdot = \\infty",
+      "reasons": []
+    },
+    {
+      "id": "012",
+      "title": "Binomial theorem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "(x+y)ⁿ = Σ C(n,k)x^{n-k}yᵏ",
+      "latex": "(x+y)^{n} = \\sum C(n,k)x^{n-k}y^{k}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "013",
+      "title": "Pascal’s triangle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
+      "latex": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
+      "reasons": []
+    },
+    {
+      "id": "014",
+      "title": "Fibonacci recurrence",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Fₙ = Fₙ₋₁ + Fₙ₋₂",
+      "latex": "F_{n} = F_{n-1} + F_{n-2}",
+      "reasons": []
+    },
+    {
+      "id": "015",
+      "title": "Golden ratio",
+      "kind": "math",
+      "confidence": "high",
+      "source": "φ = (1+√5)/2, φ²=φ+1",
+      "latex": "\\varphi = (1+\\sqrt{5})/2, \\varphi ^{2}=\\varphi +1",
+      "reasons": []
+    },
+    {
+      "id": "016",
+      "title": "Pigeonhole principle",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "n+1 objects in n boxes ⇒ some box contains at least 2",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "017",
+      "title": "Quadratic formula",
+      "kind": "math",
+      "confidence": "high",
+      "source": "x = (-b ± √(b²-4ac))/(2a)",
+      "latex": "x = (-b \\pm \\sqrt{b^{2}-4ac})/(2a)",
+      "reasons": []
+    },
+    {
+      "id": "018",
+      "title": "Viète’s formulas",
+      "kind": "math",
+      "confidence": "high",
+      "source": "r₁+r₂ = -b/a, r₁r₂ = c/a",
+      "latex": "r_{1}+r_{2} = -b/a, r_{1}r_{2} = c/a",
+      "reasons": []
+    },
+    {
+      "id": "019",
+      "title": "Fundamental theorem of algebra",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Every nonconstant complex polynomial has a complex root",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "020",
+      "title": "Lagrange interpolation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "P(x)=Σ yᵢ Lᵢ(x)",
+      "latex": "P(x)=\\sum y_{i} L_{i}(x)",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "021",
+      "title": "Recurrence relations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "aₙ = F(aₙ₋₁,aₙ₋₂,…)",
+      "latex": "a_{n} = F(a_{n-1},a_{n-2},\\dots)",
+      "reasons": []
+    },
+    {
+      "id": "022",
+      "title": "Generating functions",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "A(x)=Σ aₙxⁿ",
+      "latex": "A(x)=\\sum a_{n}x^{n}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "023",
+      "title": "Inclusion–exclusion principle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "|A∪B|=|A|+|B|-|A∩B|",
+      "latex": "|A\\cup B|=|A|+|B|-|A\\cap B|",
+      "reasons": []
+    },
+    {
+      "id": "024",
+      "title": "Catalan numbers",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Cₙ = (1/(n+1)) C(2n,n)",
+      "latex": "C_{n} = (1/(n+1)) C(2n,n)",
+      "reasons": []
+    },
+    {
+      "id": "025",
+      "title": "Vandermonde’s identity",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
+      "latex": "C(m+n,r)=\\sum C(m,k)C(n,r-k)",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "026",
+      "title": "Möbius inversion",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "g(n)=Σ_{d|n} f(d) ⇔ f(n)=Σ_{d|n} μ(d)g(n/d)",
+      "latex": "g(n)=\\sum _{d|n} f(d) \\iff f(n)=\\sum _{d|n} \\mu (d)g(n/d)",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "027",
+      "title": "Burnside’s lemma",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "#orbits = (1/|G|) Σ_g |Fix(g)|",
+      "latex": "\\#\\text{orbits} = (1/|G|) \\sum _{g} |\\operatorname{Fix} (g)|",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "028",
+      "title": "Pólya enumeration theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "cycle structure + generating functions ⇒ pattern counts",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "029",
+      "title": "Hall’s marriage theorem",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "|N(S)| ≥ |S| for every S",
+      "latex": "|N(S)| \\ge |S| \\text{for every} S",
+      "reasons": []
+    },
+    {
+      "id": "030",
+      "title": "Ramsey’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Large enough structure ⇒ unavoidable ordered substructure",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "031",
+      "title": "Probabilistic method",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "P(random object has desired property) > 0 ⇒ such an object exists",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "032",
+      "title": "Four-colour theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Every planar map is 4-colourable",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "033",
+      "title": "Pythagorean theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "a²+b²=c²",
+      "latex": "a^{2}+b^{2}=c^{2}",
+      "reasons": []
+    },
+    {
+      "id": "034",
+      "title": "Euclid’s parallel postulate",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Through a point off a line, exactly one parallel line passes",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "035",
+      "title": "Law of sines",
+      "kind": "math",
+      "confidence": "high",
+      "source": "a/sin A = b/sin B = c/sin C = 2R",
+      "latex": "a/\\sin A = b/\\sin B = c/\\sin C = 2R",
+      "reasons": []
+    },
+    {
+      "id": "036",
+      "title": "Law of cosines",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "c²=a²+b²-2ab cos C",
+      "latex": "c^{2}=a^{2}+b^{2}-2ab \\cos C",
+      "reasons": [
+        "left in math mode as variables: ab"
+      ]
+    },
+    {
+      "id": "037",
+      "title": "Heron’s formula",
+      "kind": "math",
+      "confidence": "high",
+      "source": "A=√[s(s-a)(s-b)(s-c)]",
+      "latex": "A=\\sqrt{s(s-a)(s-b)(s-c)}",
+      "reasons": []
+    },
+    {
+      "id": "038",
+      "title": "Area of a circle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "A=πr²",
+      "latex": "A=\\pi r^{2}",
+      "reasons": []
+    },
+    {
+      "id": "039",
+      "title": "Circumference of a circle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "C=2πr",
+      "latex": "C=2\\pi r",
+      "reasons": []
+    },
+    {
+      "id": "040",
+      "title": "Pythagorean trigonometric identity",
+      "kind": "math",
+      "confidence": "high",
+      "source": "sin²x+cos²x=1",
+      "latex": "\\sin ^{2}x+\\cos ^{2}x=1",
+      "reasons": []
+    },
+    {
+      "id": "041",
+      "title": "Angle-addition formulas",
+      "kind": "math",
+      "confidence": "high",
+      "source": "cos(a+b)=cos a cos b-sin a sin b",
+      "latex": "\\cos (a+b)=\\cos a \\cos b-\\sin a \\sin b",
+      "reasons": []
+    },
+    {
+      "id": "042",
+      "title": "Spherical law of cosines",
+      "kind": "math",
+      "confidence": "high",
+      "source": "cos c = cos a cos b + sin a sin b cos C",
+      "latex": "\\cos c = \\cos a \\cos b + \\sin a \\sin b \\cos C",
+      "reasons": []
+    },
+    {
+      "id": "043",
+      "title": "Ceva’s theorem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "(AF/FB)(BD/DC)(CE/EA)=1",
+      "latex": "(AF/FB)(BD/DC)(CE/EA)=1",
+      "reasons": [
+        "left in math mode as variables: AF, BD, CE, DC, EA, FB"
+      ]
+    },
+    {
+      "id": "044",
+      "title": "Menelaus’ theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "product of directed side ratios = -1",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "045",
+      "title": "Pick’s theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "A = I + B/2 - 1",
+      "latex": "A = I + B/2 - 1",
+      "reasons": []
+    },
+    {
+      "id": "046",
+      "title": "Descartes’ circle theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "(k₁+k₂+k₃+k₄)² = 2(k₁²+k₂²+k₃²+k₄²)",
+      "latex": "(k_{1}+k_{2}+k_{3}+k_{4})^{2} = 2(k_{1}^{2}+k_{2}^{2}+k_{3}^{2}+k_{4}^{2})",
+      "reasons": []
+    },
+    {
+      "id": "047",
+      "title": "Euler line",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "O, G, N, H are collinear",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "048",
+      "title": "Constructible numbers",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "straightedge-and-compass ⇔ field operations + square roots",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "049",
+      "title": "The limit",
+      "kind": "math",
+      "confidence": "high",
+      "source": "lim_{x→a} f(x)=L",
+      "latex": "\\lim _{x\\to a} f(x)=L",
+      "reasons": []
+    },
+    {
+      "id": "050",
+      "title": "The derivative",
+      "kind": "math",
+      "confidence": "high",
+      "source": "f′(x)=lim_{h→0}[f(x+h)-f(x)]/h",
+      "latex": "f' (x)=\\lim _{h\\to 0}[f(x+h)-f(x)]/h",
+      "reasons": []
+    },
+    {
+      "id": "051",
+      "title": "Chain rule",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "d/dx f(g(x)) = f′(g(x))g′(x)",
+      "latex": "d/dx f(g(x)) = f' (g(x))g' (x)",
+      "reasons": [
+        "left in math mode as variables: dx"
+      ]
+    },
+    {
+      "id": "052",
+      "title": "Fundamental theorem of calculus",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∫ₐᵇ f′(x)dx = f(b)-f(a)",
+      "latex": "\\int _{a}^{b} f' (x)dx = f(b)-f(a)",
+      "reasons": [
+        "left in math mode as variables: dx"
+      ]
+    },
+    {
+      "id": "053",
+      "title": "Mean value theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "f′(c)=[f(b)-f(a)]/(b-a)",
+      "latex": "f' (c)=[f(b)-f(a)]/(b-a)",
+      "reasons": []
+    },
+    {
+      "id": "054",
+      "title": "Taylor’s theorem",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "f(x)=Σ f⁽ⁿ⁾(a)(x-a)ⁿ/n! + remainder",
+      "latex": "f(x)=\\sum f^{(n)}(a)(x-a)^{n}/n! + \\text{remainder}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "055",
+      "title": "Newton’s method",
+      "kind": "math",
+      "confidence": "high",
+      "source": "xₙ₊₁=xₙ-f(xₙ)/f′(xₙ)",
+      "latex": "x_{n+1}=x_{n}-f(x_{n})/f' (x_{n})",
+      "reasons": []
+    },
+    {
+      "id": "056",
+      "title": "Integration by parts",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∫u dv = uv - ∫v du",
+      "latex": "\\int u dv = uv - \\int v du",
+      "reasons": [
+        "left in math mode as variables: du, dv, uv"
+      ]
+    },
+    {
+      "id": "057",
+      "title": "Change of variables and Jacobians",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "dV = |det J| du",
+      "latex": "dV = |\\det J| du",
+      "reasons": [
+        "left in math mode as variables: dV, du"
+      ]
+    },
+    {
+      "id": "058",
+      "title": "L’Hôpital’s rule",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "lim f/g = lim f′/g′ under suitable conditions",
+      "latex": "\\lim f/g = \\lim f' /g' \\text{under suitable conditions}",
+      "reasons": []
+    },
+    {
+      "id": "059",
+      "title": "Riemann integral",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∫ₐᵇ f(x)dx = lim Σ f(xᵢ*)Δxᵢ",
+      "latex": "\\int _{a}^{b} f(x)dx = \\lim \\sum f(x_{i}*)\\Delta x_{i}",
+      "reasons": [
+        "left in math mode as variables: dx",
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "060",
+      "title": "Lebesgue integral",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "integrate by values and measurable sets",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "061",
+      "title": "Dominated convergence theorem",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "fₙ→f and |fₙ|≤g integrable ⇒ ∫fₙ→∫f",
+      "latex": "f_{n}\\to f \\text{and} |f_{n}|\\le g \\text{integrable} \\Rightarrow \\int f_{n}\\to \\int f",
+      "reasons": []
+    },
+    {
+      "id": "062",
+      "title": "Gamma function",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "Γ(z)=∫₀∞ t^{z-1}e^{-t}dt",
+      "latex": "\\Gamma (z)=\\int _{0}\\infty t^{z-1}e^{-t}dt",
+      "reasons": [
+        "left in math mode as variables: dt"
+      ]
+    },
+    {
+      "id": "063",
+      "title": "Stirling’s approximation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "n! ~ √(2πn)(n/e)ⁿ",
+      "latex": "n! \\sim \\sqrt{2\\pi n}(n/e)^{n}",
+      "reasons": []
+    },
+    {
+      "id": "064",
+      "title": "Basel problem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "Σ_{n≥1} 1/n² = π²/6",
+      "latex": "\\sum _{n\\ge 1} 1/n^{2} = \\pi ^{2}/6",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "065",
+      "title": "The imaginary unit",
+      "kind": "math",
+      "confidence": "high",
+      "source": "i² = -1",
+      "latex": "i^{2} = -1",
+      "reasons": []
+    },
+    {
+      "id": "066",
+      "title": "Euler’s formula",
+      "kind": "math",
+      "confidence": "high",
+      "source": "e^{ix}=cos x+i sin x",
+      "latex": "e^{ix}=\\cos x+i \\sin x",
+      "reasons": []
+    },
+    {
+      "id": "067",
+      "title": "Euler’s identity",
+      "kind": "math",
+      "confidence": "high",
+      "source": "e^{iπ}+1=0",
+      "latex": "e^{i\\pi}+1=0",
+      "reasons": []
+    },
+    {
+      "id": "068",
+      "title": "Polar representation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "z = re^{iθ}",
+      "latex": "z = re^{i\\theta}",
+      "reasons": [
+        "left in math mode as variables: re"
+      ]
+    },
+    {
+      "id": "069",
+      "title": "De Moivre’s theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "(cos θ+i sin θ)ⁿ = cos nθ+i sin nθ",
+      "latex": "(\\cos \\theta +i \\sin \\theta)^{n} = \\cos n\\theta +i \\sin n\\theta",
+      "reasons": []
+    },
+    {
+      "id": "070",
+      "title": "Roots of unity",
+      "kind": "math",
+      "confidence": "high",
+      "source": "zⁿ=1",
+      "latex": "z^{n}=1",
+      "reasons": []
+    },
+    {
+      "id": "071",
+      "title": "Complex logarithm",
+      "kind": "math",
+      "confidence": "high",
+      "source": "log z = ln|z| + i(arg z + 2πk)",
+      "latex": "\\log z = \\ln |z| + i(\\arg z + 2\\pi k)",
+      "reasons": []
+    },
+    {
+      "id": "072",
+      "title": "Cauchy–Riemann equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "uₓ=vᵧ, uᵧ=-vₓ",
+      "latex": "u_{x}=v_{y}, u_{y}=-v_{x}",
+      "reasons": []
+    },
+    {
+      "id": "073",
+      "title": "Cauchy integral theorem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∮ f(z)dz = 0",
+      "latex": "\\oint f(z)dz = 0",
+      "reasons": [
+        "left in math mode as variables: dz"
+      ]
+    },
+    {
+      "id": "074",
+      "title": "Cauchy integral formula",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "f(a)=1/(2πi) ∮ f(z)/(z-a) dz",
+      "latex": "f(a)=1/(2\\pi i) \\oint f(z)/(z-a) dz",
+      "reasons": [
+        "left in math mode as variables: dz"
+      ]
+    },
+    {
+      "id": "075",
+      "title": "Liouville’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "bounded entire ⇒ constant",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "076",
+      "title": "Residue theorem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∮ f(z)dz = 2πi Σ Res(f)",
+      "latex": "\\oint f(z)dz = 2\\pi i \\sum \\operatorname{Res} (f)",
+      "reasons": [
+        "left in math mode as variables: dz",
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "077",
+      "title": "Argument principle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Δarg f = 2π(Z-P)",
+      "latex": "\\Delta \\arg f = 2\\pi (Z-P)",
+      "reasons": []
+    },
+    {
+      "id": "078",
+      "title": "Riemann mapping theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "simply connected proper planar domains ≅ unit disk conformally",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "079",
+      "title": "Analytic continuation",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "local analytic definition ⇒ potentially larger unique function",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "080",
+      "title": "Picard’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "near an essential singularity, almost every complex value occurs infinitely often",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "081",
+      "title": "Modular arithmetic",
+      "kind": "math",
+      "confidence": "high",
+      "source": "a ≡ b (mod n)",
+      "latex": "a \\equiv b (\\bmod n)",
+      "reasons": []
+    },
+    {
+      "id": "082",
+      "title": "Fermat’s little theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "a^{p-1} ≡ 1 (mod p)",
+      "latex": "a^{p-1} \\equiv 1 (\\bmod p)",
+      "reasons": []
+    },
+    {
+      "id": "083",
+      "title": "Euler’s theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "a^{φ(n)} ≡ 1 (mod n)",
+      "latex": "a^{\\varphi (n)} \\equiv 1 (\\bmod n)",
+      "reasons": []
+    },
+    {
+      "id": "084",
+      "title": "Chinese remainder theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "x mod coprime moduli ↔ unique x mod their product",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "085",
+      "title": "Wilson’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "(p-1)! ≡ -1 (mod p) iff p is prime",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "086",
+      "title": "Quadratic reciprocity",
+      "kind": "math",
+      "confidence": "high",
+      "source": "(p/q)(q/p)= (-1)^{((p-1)(q-1))/4}",
+      "latex": "(p/q)(q/p)= (-1)^{((p-1)(q-1))/4}",
+      "reasons": []
+    },
+    {
+      "id": "087",
+      "title": "Pell’s equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "x²-Dy²=1",
+      "latex": "x^{2}-Dy^{2}=1",
+      "reasons": [
+        "left in math mode as variables: Dy"
+      ]
+    },
+    {
+      "id": "088",
+      "title": "Continued fractions",
+      "kind": "math",
+      "confidence": "high",
+      "source": "x=a₀+1/(a₁+1/(a₂+…))",
+      "latex": "x=a_{0}+1/(a_{1}+1/(a_{2}+\\dots))",
+      "reasons": []
+    },
+    {
+      "id": "089",
+      "title": "Dirichlet’s theorem",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "gcd(a,d)=1 ⇒ infinitely many primes a+nd",
+      "latex": "\\gcd (a,d)=1 \\Rightarrow \\text{infinitely many primes} a+nd",
+      "reasons": [
+        "left in math mode as variables: nd"
+      ]
+    },
+    {
+      "id": "090",
+      "title": "Euler product for the zeta function",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "ζ(s)=∏ₚ(1-p^{-s})^{-1}",
+      "latex": "\\zeta (s)=\\prod _{p}(1-p^{-s})^{-1}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "091",
+      "title": "Riemann zeta functional equation",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "ζ(s) relates symmetrically to ζ(1-s)",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "092",
+      "title": "Prime number theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "π(x) ~ x/ln x",
+      "latex": "\\pi (x) \\sim x/\\ln x",
+      "reasons": []
+    },
+    {
+      "id": "093",
+      "title": "Riemann hypothesis",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "nontrivial zeros of ζ(s) have Re(s)=1/2",
+      "latex": "\\text{nontrivial zeros of} \\zeta (s) \\text{have} \\operatorname{Re} (s)=1/2",
+      "reasons": []
+    },
+    {
+      "id": "094",
+      "title": "Fermat’s Last Theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "095",
+      "title": "Modularity theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "elliptic curves over ℚ ↔ modular forms",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "096",
+      "title": "Ramanujan partition congruences",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "p(5n+4) ≡ 0 (mod 5), etc.",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "097",
+      "title": "Gaussian elimination",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "row operations ⇒ echelon form",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "098",
+      "title": "Vector spaces and bases",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "v = Σ cᵢeᵢ",
+      "latex": "v = \\sum c_{i}e_{i}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "099",
+      "title": "Rank–nullity theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "dim V = rank T + nullity T",
+      "latex": "\\dim V = \\operatorname{rank} T + \\operatorname{nullity} T",
+      "reasons": []
+    },
+    {
+      "id": "100",
+      "title": "Determinant",
+      "kind": "math",
+      "confidence": "high",
+      "source": "det A",
+      "latex": "\\det A",
+      "reasons": []
+    },
+    {
+      "id": "101",
+      "title": "Cramer’s rule",
+      "kind": "math",
+      "confidence": "high",
+      "source": "xᵢ = det Aᵢ / det A",
+      "latex": "x_{i} = \\det A_{i} / \\det A",
+      "reasons": []
+    },
+    {
+      "id": "102",
+      "title": "Eigenvalue equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "Av=λv",
+      "latex": "Av=\\lambda v",
+      "reasons": [
+        "left in math mode as variables: Av"
+      ]
+    },
+    {
+      "id": "103",
+      "title": "Spectral theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "self-adjoint operator ⇒ orthogonal eigenbasis",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "104",
+      "title": "Gram–Schmidt process",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "independent vectors ⇒ orthonormal basis",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "105",
+      "title": "LU decomposition",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "A=LU",
+      "latex": "A=LU",
+      "reasons": [
+        "left in math mode as variables: LU"
+      ]
+    },
+    {
+      "id": "106",
+      "title": "QR decomposition",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "A=QR",
+      "latex": "A=QR",
+      "reasons": [
+        "left in math mode as variables: QR"
+      ]
+    },
+    {
+      "id": "107",
+      "title": "Cholesky decomposition",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "A=LLᵀ",
+      "latex": "A=LL^{\\top}",
+      "reasons": [
+        "left in math mode as variables: LL"
+      ]
+    },
+    {
+      "id": "108",
+      "title": "Singular value decomposition",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "A=UΣV*",
+      "latex": "A=U\\sum V*",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "109",
+      "title": "Principal component analysis",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "principal directions = eigenvectors of covariance",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "110",
+      "title": "Matrix exponential",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "e^{At}=Σ (At)ⁿ/n!",
+      "latex": "e^{At}=\\sum (At)^{n}/n!",
+      "reasons": [
+        "left in math mode as variables: At",
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "111",
+      "title": "Cayley–Hamilton theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "p_A(A)=0",
+      "latex": "p_{A}(A)=0",
+      "reasons": []
+    },
+    {
+      "id": "112",
+      "title": "Perron–Frobenius theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "113",
+      "title": "Group axioms",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "closure, associativity, identity, inverses",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "114",
+      "title": "Lagrange’s theorem",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "|H| divides |G|",
+      "latex": "|H| \\text{divides} |G|",
+      "reasons": []
+    },
+    {
+      "id": "115",
+      "title": "Cayley’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "every group ≅ a permutation group",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "116",
+      "title": "Orbit–stabiliser theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "|G|=|Orb(x)|·|Stab(x)|",
+      "latex": "|G|=|\\operatorname{Orb} (x)|\\cdot |\\operatorname{Stab} (x)|",
+      "reasons": []
+    },
+    {
+      "id": "117",
+      "title": "Class equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "|G|=|Z(G)|+Σ [G:C_G(xᵢ)]",
+      "latex": "|G|=|Z(G)|+\\sum [G:C_{G}(x_{i})]",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "118",
+      "title": "Sylow theorems",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "prime-power divisors ⇒ constrained subgroups",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "119",
+      "title": "First isomorphism theorem",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "G/ker φ ≅ im φ",
+      "latex": "G/\\ker \\varphi \\cong im \\varphi",
+      "reasons": [
+        "left in math mode as variables: im"
+      ]
+    },
+    {
+      "id": "120",
+      "title": "Quotient groups",
+      "kind": "math",
+      "confidence": "high",
+      "source": "G/N",
+      "latex": "G/N",
+      "reasons": []
+    },
+    {
+      "id": "121",
+      "title": "Rings and ideals",
+      "kind": "math",
+      "confidence": "high",
+      "source": "(R,+,×)",
+      "latex": "(R,+,\\times)",
+      "reasons": []
+    },
+    {
+      "id": "122",
+      "title": "Finite fields",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "GF(pⁿ)",
+      "latex": "GF(p^{n})",
+      "reasons": [
+        "left in math mode as variables: GF"
+      ]
+    },
+    {
+      "id": "123",
+      "title": "Fundamental theorem of finite abelian groups",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "finite abelian groups decompose into cyclic prime-power pieces",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "124",
+      "title": "Galois theory",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "polynomial roots ↔ symmetry group",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "125",
+      "title": "Abel–Ruffini theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "no general radicals formula for degree ≥5",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "126",
+      "title": "Representation theory",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "group elements ↦ matrices",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "127",
+      "title": "Lie groups and Lie algebras",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "continuous symmetries ↔ infinitesimal generators",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "128",
+      "title": "Yoneda lemma",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "an object is determined by its maps to or from all other objects",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "129",
+      "title": "Euler characteristic",
+      "kind": "math",
+      "confidence": "high",
+      "source": "χ = V-E+F",
+      "latex": "\\chi = V-E+F",
+      "reasons": []
+    },
+    {
+      "id": "130",
+      "title": "Gauss’s Theorema Egregium",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Gaussian curvature is intrinsic",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "131",
+      "title": "Gauss–Bonnet theorem",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "∫ K dA + boundary terms = 2πχ",
+      "latex": "\\int K dA + \\text{boundary terms} = 2\\pi \\chi",
+      "reasons": [
+        "left in math mode as variables: dA"
+      ]
+    },
+    {
+      "id": "132",
+      "title": "Jordan curve theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "simple closed curve ⇒ inside + outside",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "133",
+      "title": "Brouwer fixed-point theorem",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "continuous f:Bⁿ→Bⁿ ⇒ ∃x, f(x)=x",
+      "latex": "\\text{continuous} f:B^{n}\\to B^{n} \\Rightarrow \\exists x, f(x)=x",
+      "reasons": []
+    },
+    {
+      "id": "134",
+      "title": "Borsuk–Ulam theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "135",
+      "title": "Hairy-ball theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "136",
+      "title": "Invariance of domain",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "137",
+      "title": "Fundamental group",
+      "kind": "math",
+      "confidence": "high",
+      "source": "π₁(X)",
+      "latex": "\\pi _{1}(X)",
+      "reasons": []
+    },
+    {
+      "id": "138",
+      "title": "Homology",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Hₙ(X)",
+      "latex": "H_{n}(X)",
+      "reasons": []
+    },
+    {
+      "id": "139",
+      "title": "Cohomology",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Hⁿ(X)",
+      "latex": "H^{n}(X)",
+      "reasons": []
+    },
+    {
+      "id": "140",
+      "title": "Poincaré duality",
+      "kind": "math",
+      "confidence": "high",
+      "source": "H_k(M) ↔ H^{n-k}(M)",
+      "latex": "H_{k}(M) \\leftrightarrow H^{n-k}(M)",
+      "reasons": []
+    },
+    {
+      "id": "141",
+      "title": "Generalised Stokes theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∫_{∂M} ω = ∫_M dω",
+      "latex": "\\int _{\\partial M} \\omega = \\int _{M} d\\omega",
+      "reasons": []
+    },
+    {
+      "id": "142",
+      "title": "Knot invariants",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "knot → algebraic or polynomial data",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "143",
+      "title": "Classification of surfaces",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "closed surfaces = sphere with handles or nonorientable analogues",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "144",
+      "title": "Poincaré conjecture and Ricci flow",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "simply connected closed 3-manifold ⇒ 3-sphere",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "145",
+      "title": "Kolmogorov probability axioms",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "P(Ω)=1, P(A)≥0, countable additivity",
+      "latex": "P(\\Omega)=1, P(A)\\ge 0, \\text{countable additivity}",
+      "reasons": []
+    },
+    {
+      "id": "146",
+      "title": "Bayes’ theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P(A|B)=P(B|A)P(A)/P(B)",
+      "latex": "P(A|B)=P(B|A)P(A)/P(B)",
+      "reasons": []
+    },
+    {
+      "id": "147",
+      "title": "Law of total probability",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "P(B)=Σ P(B|Aᵢ)P(Aᵢ)",
+      "latex": "P(B)=\\sum P(B|A_{i})P(A_{i})",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "148",
+      "title": "Tower property of expectation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "E[E[X|Y]]=E[X]",
+      "latex": "E[E[X|Y]]=E[X]",
+      "reasons": []
+    },
+    {
+      "id": "149",
+      "title": "Binomial distribution",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P(X=k)=C(n,k)p^k(1-p)^{n-k}",
+      "latex": "P(X=k)=C(n,k)p^{k}(1-p)^{n-k}",
+      "reasons": []
+    },
+    {
+      "id": "150",
+      "title": "Poisson distribution",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P(X=k)=e^{-λ}λ^k/k!",
+      "latex": "P(X=k)=e^{-\\lambda}\\lambda ^{k}/k!",
+      "reasons": []
+    },
+    {
+      "id": "151",
+      "title": "Normal distribution",
+      "kind": "math",
+      "confidence": "high",
+      "source": "f(x)=1/(σ√(2π)) e^{-(x-μ)²/(2σ²)}",
+      "latex": "f(x)=1/(\\sigma \\sqrt{2\\pi}) e^{-(x-\\mu)^{2}/(2\\sigma ^{2})}",
+      "reasons": []
+    },
+    {
+      "id": "152",
+      "title": "Law of large numbers",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "sample mean → expected value",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "153",
+      "title": "Central limit theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "normalised sums ⇒ Gaussian distribution",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "154",
+      "title": "Markov chains",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "P(X_{n+1}|past)=P(X_{n+1}|X_n)",
+      "latex": "P(X_{n+1}|\\text{past})=P(X_{n+1}|X_{n})",
+      "reasons": []
+    },
+    {
+      "id": "155",
+      "title": "Brownian motion",
+      "kind": "math",
+      "confidence": "high",
+      "source": "W_t",
+      "latex": "W_{t}",
+      "reasons": []
+    },
+    {
+      "id": "156",
+      "title": "Jensen’s inequality",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "φ(E[X]) ≤ E[φ(X)] for convex φ",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "157",
+      "title": "Markov’s inequality",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P(X≥a) ≤ E[X]/a",
+      "latex": "P(X\\ge a) \\le E[X]/a",
+      "reasons": []
+    },
+    {
+      "id": "158",
+      "title": "Chebyshev’s inequality",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P(|X-μ|≥kσ) ≤ 1/k²",
+      "latex": "P(|X-\\mu |\\ge k\\sigma) \\le 1/k^{2}",
+      "reasons": []
+    },
+    {
+      "id": "159",
+      "title": "Chernoff bounds",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "tail probabilities ≤ exponentially small bounds",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "160",
+      "title": "Fisher information and Cramér–Rao bound",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Var(θ̂) ≥ 1/I(θ)",
+      "latex": "\\operatorname{Var} (\\hat{\\theta}) \\ge 1/I(\\theta)",
+      "reasons": []
+    },
+    {
+      "id": "161",
+      "title": "Shannon entropy",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "H(X)=-Σ p(x)log₂p(x)",
+      "latex": "H(X)=-\\sum p(x)\\log _{2}p(x)",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "162",
+      "title": "Mutual information",
+      "kind": "math",
+      "confidence": "high",
+      "source": "I(X;Y)=H(X)+H(Y)-H(X,Y)",
+      "latex": "I(X;Y)=H(X)+H(Y)-H(X,Y)",
+      "reasons": []
+    },
+    {
+      "id": "163",
+      "title": "Kullback–Leibler divergence",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "D_KL(P||Q)=Σ P log(P/Q)",
+      "latex": "D_{KL}(P||Q)=\\sum P \\log (P/Q)",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "164",
+      "title": "Shannon source-coding theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "best average code length ≈ entropy",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "165",
+      "title": "Shannon channel-capacity theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "C=B log₂(1+S/N)",
+      "latex": "C=B \\log _{2}(1+S/N)",
+      "reasons": []
+    },
+    {
+      "id": "166",
+      "title": "Nyquist–Shannon sampling theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "f_s > 2f_max",
+      "latex": "f_{s} > 2f_{max}",
+      "reasons": []
+    },
+    {
+      "id": "167",
+      "title": "Fourier transform",
+      "kind": "math",
+      "confidence": "high",
+      "source": "f(t) ↔ F(ω)",
+      "latex": "f(t) \\leftrightarrow F(\\omega)",
+      "reasons": []
+    },
+    {
+      "id": "168",
+      "title": "Convolution theorem",
+      "kind": "math",
+      "confidence": "high",
+      "source": "F{f*g}=F{f}F{g}",
+      "latex": "F{f*g}=F{f}F{g}",
+      "reasons": []
+    },
+    {
+      "id": "169",
+      "title": "Fast Fourier transform",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "DFT in O(n log n) rather than O(n²)",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "170",
+      "title": "Turing machine",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "finite control + tape + read/write head",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "171",
+      "title": "Church–Turing thesis",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "effectively calculable ≈ Turing-computable",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "172",
+      "title": "Halting problem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "No algorithm decides for every program whether it halts",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "173",
+      "title": "Gödel’s first incompleteness theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "174",
+      "title": "Gödel’s second incompleteness theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "such a system cannot generally prove its own consistency",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "175",
+      "title": "Kolmogorov complexity",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "K(x)=length of shortest program producing x",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "176",
+      "title": "P versus NP",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "P ?= NP",
+      "latex": "P ?= NP",
+      "reasons": [
+        "left in math mode as variables: NP"
+      ]
+    },
+    {
+      "id": "177",
+      "title": "Picard–Lindelöf theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "Lipschitz conditions ⇒ local existence and uniqueness",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "178",
+      "title": "Laplace transform",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "F(s)=∫₀∞ e^{-st}f(t)dt",
+      "latex": "F(s)=\\int _{0}\\infty e^{-st}f(t)dt",
+      "reasons": [
+        "left in math mode as variables: dt"
+      ]
+    },
+    {
+      "id": "179",
+      "title": "Sturm–Liouville theory",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "-(py′)′+qy=λwy",
+      "latex": "-(py')' +qy=\\lambda wy",
+      "reasons": [
+        "left in math mode as variables: py, qy, wy"
+      ]
+    },
+    {
+      "id": "180",
+      "title": "Green’s functions",
+      "kind": "math",
+      "confidence": "high",
+      "source": "L G(x,x′)=δ(x-x′)",
+      "latex": "L G(x,x')=\\delta (x-x')",
+      "reasons": []
+    },
+    {
+      "id": "181",
+      "title": "Laplace equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∇²u=0",
+      "latex": "\\nabla ^{2}u=0",
+      "reasons": []
+    },
+    {
+      "id": "182",
+      "title": "Poisson equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∇²φ=f",
+      "latex": "\\nabla ^{2}\\varphi =f",
+      "reasons": []
+    },
+    {
+      "id": "183",
+      "title": "Heat equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∂u/∂t=α∇²u",
+      "latex": "\\partial u/\\partial t=\\alpha \\nabla ^{2}u",
+      "reasons": []
+    },
+    {
+      "id": "184",
+      "title": "Wave equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∂²u/∂t²=c²∇²u",
+      "latex": "\\partial ^{2}u/\\partial t^{2}=c^{2}\\nabla ^{2}u",
+      "reasons": []
+    },
+    {
+      "id": "185",
+      "title": "Navier–Stokes equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "ρ(∂v/∂t+v·∇v)=-∇p+μ∇²v+f",
+      "latex": "\\rho (\\partial v/\\partial t+v\\cdot \\nabla v)=-\\nabla p+\\mu \\nabla ^{2}v+f",
+      "reasons": []
+    },
+    {
+      "id": "186",
+      "title": "Reaction–diffusion equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∂u/∂t = D∇²u + R(u)",
+      "latex": "\\partial u/\\partial t = D\\nabla ^{2}u + R(u)",
+      "reasons": []
+    },
+    {
+      "id": "187",
+      "title": "Logistic map",
+      "kind": "math",
+      "confidence": "high",
+      "source": "xₙ₊₁ = r xₙ(1-xₙ)",
+      "latex": "x_{n+1} = r x_{n}(1-x_{n})",
+      "reasons": []
+    },
+    {
+      "id": "188",
+      "title": "Lorenz equations",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "ẋ=σ(y-x), ẏ=x(ρ-z)-y, ż=xy-βz",
+      "latex": "\\dot{x}=\\sigma (y-x), \\dot{y}=x(\\rho -z)-y, \\dot{z}=xy-\\beta z",
+      "reasons": [
+        "left in math mode as variables: xy"
+      ]
+    },
+    {
+      "id": "189",
+      "title": "Lyapunov exponent",
+      "kind": "math",
+      "confidence": "high",
+      "source": "|δx(t)|≈e^{λt}|δx(0)|",
+      "latex": "|\\delta x(t)|\\approx e^{\\lambda t}|\\delta x(0)|",
+      "reasons": []
+    },
+    {
+      "id": "190",
+      "title": "Feigenbaum universality",
+      "kind": "math",
+      "confidence": "high",
+      "source": "δ≈4.6692016…",
+      "latex": "\\delta \\approx 4.6692016\\dots",
+      "reasons": []
+    },
+    {
+      "id": "191",
+      "title": "Mandelbrot set",
+      "kind": "math",
+      "confidence": "high",
+      "source": "zₙ₊₁=zₙ²+c",
+      "latex": "z_{n+1}=z_{n}^{2}+c",
+      "reasons": []
+    },
+    {
+      "id": "192",
+      "title": "KAM theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "many invariant tori survive small perturbations",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "193",
+      "title": "Newton’s second law",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "F=ma",
+      "latex": "F=ma",
+      "reasons": [
+        "left in math mode as variables: ma"
+      ]
+    },
+    {
+      "id": "194",
+      "title": "Newton’s universal gravitation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "F=Gm₁m₂/r²",
+      "latex": "F=Gm_{1}m_{2}/r^{2}",
+      "reasons": [
+        "left in math mode as variables: Gm"
+      ]
+    },
+    {
+      "id": "195",
+      "title": "Kepler’s third law",
+      "kind": "math",
+      "confidence": "high",
+      "source": "T²∝a³",
+      "latex": "T^{2}\\propto a^{3}",
+      "reasons": []
+    },
+    {
+      "id": "196",
+      "title": "Conservation of energy",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "total energy = constant in an isolated system",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "197",
+      "title": "Conservation of momentum",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "Σp = constant",
+      "latex": "\\sum p = \\text{constant}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "198",
+      "title": "Conservation of angular momentum",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "L = constant",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "199",
+      "title": "Principle of least action",
+      "kind": "math",
+      "confidence": "high",
+      "source": "δS=0",
+      "latex": "\\delta S=0",
+      "reasons": []
+    },
+    {
+      "id": "200",
+      "title": "Euler–Lagrange equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "d/dt(∂L/∂q̇)-∂L/∂q=0",
+      "latex": "d/dt(\\partial L/\\partial \\dot{q})-\\partial L/\\partial q=0",
+      "reasons": [
+        "left in math mode as variables: dt"
+      ]
+    },
+    {
+      "id": "201",
+      "title": "Hamilton’s equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "q̇=∂H/∂p, ṗ=-∂H/∂q",
+      "latex": "\\dot{q}=\\partial H/\\partial p, \\dot{p}=-\\partial H/\\partial q",
+      "reasons": []
+    },
+    {
+      "id": "202",
+      "title": "Noether’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "continuous symmetry ⇒ conserved quantity",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "203",
+      "title": "Maxwell’s equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "∇·E=ρ/ε₀, ∇·B=0, ∇×E=-∂B/∂t, ∇×B=μ₀J+μ₀ε₀∂E/∂t",
+      "latex": "\\nabla \\cdot E=\\rho /\\varepsilon _{0}, \\nabla \\cdot B=0, \\nabla \\times E=-\\partial B/\\partial t, \\nabla \\times B=\\mu _{0}J+\\mu _{0}\\varepsilon _{0}\\partial E/\\partial t",
+      "reasons": []
+    },
+    {
+      "id": "204",
+      "title": "Gauss’s law",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∮ E·dA = Q_enc/ε₀",
+      "latex": "\\oint E\\cdot dA = Q_{enc}/\\varepsilon _{0}",
+      "reasons": [
+        "left in math mode as variables: dA"
+      ]
+    },
+    {
+      "id": "205",
+      "title": "Faraday’s law",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∮ E·dl = -dΦ_B/dt",
+      "latex": "\\oint E\\cdot dl = -d\\Phi _{B}/dt",
+      "reasons": [
+        "left in math mode as variables: dl, dt"
+      ]
+    },
+    {
+      "id": "206",
+      "title": "Lorentz force",
+      "kind": "math",
+      "confidence": "high",
+      "source": "F=q(E+v×B)",
+      "latex": "F=q(E+v\\times B)",
+      "reasons": []
+    },
+    {
+      "id": "207",
+      "title": "Bernoulli equation",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "p + ½ρv² + ρgh = constant",
+      "latex": "p + \\tfrac{1}{2} \\rho v^{2} + \\rho gh = \\text{constant}",
+      "reasons": [
+        "left in math mode as variables: gh"
+      ]
+    },
+    {
+      "id": "208",
+      "title": "Reynolds number",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "Re=ρvL/μ",
+      "latex": "\\operatorname{Re} =\\rho vL/\\mu",
+      "reasons": [
+        "left in math mode as variables: vL"
+      ]
+    },
+    {
+      "id": "209",
+      "title": "Lorentz transformation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "x′=γ(x-vt), t′=γ(t-vx/c²)",
+      "latex": "x'=\\gamma (x-vt), t'=\\gamma (t-vx/c^{2})",
+      "reasons": [
+        "left in math mode as variables: vt, vx"
+      ]
+    },
+    {
+      "id": "210",
+      "title": "Spacetime interval",
+      "kind": "math",
+      "confidence": "high",
+      "source": "s²=c²t²-x²-y²-z²",
+      "latex": "s^{2}=c^{2}t^{2}-x^{2}-y^{2}-z^{2}",
+      "reasons": []
+    },
+    {
+      "id": "211",
+      "title": "Time dilation and length contraction",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Δt=γΔτ, L=L₀/γ",
+      "latex": "\\Delta t=\\gamma \\Delta \\tau, L=L_{0}/\\gamma",
+      "reasons": []
+    },
+    {
+      "id": "212",
+      "title": "Mass–energy equivalence",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "E=mc²",
+      "latex": "E=mc^{2}",
+      "reasons": [
+        "left in math mode as variables: mc"
+      ]
+    },
+    {
+      "id": "213",
+      "title": "Relativistic energy–momentum relation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "E²=p²c²+m²c⁴",
+      "latex": "E^{2}=p^{2}c^{2}+m^{2}c^{4}",
+      "reasons": []
+    },
+    {
+      "id": "214",
+      "title": "Equivalence principle",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "locally, uniform acceleration ≈ uniform gravity",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "215",
+      "title": "Geodesic equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "d²x^μ/dτ² + Γ^μ_{αβ}(dx^α/dτ)(dx^β/dτ)=0",
+      "latex": "d^{2}x^\\mu /d\\tau ^{2} + \\Gamma ^\\mu _{\\alpha \\beta}(dx^\\alpha /d\\tau)(dx^\\beta /d\\tau)=0",
+      "reasons": [
+        "left in math mode as variables: dx"
+      ]
+    },
+    {
+      "id": "216",
+      "title": "Einstein field equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "G_{μν}+Λg_{μν}=(8πG/c⁴)T_{μν}",
+      "latex": "G_{\\mu \\nu}+\\Lambda g_{\\mu \\nu}=(8\\pi G/c^{4})T_{\\mu \\nu}",
+      "reasons": []
+    },
+    {
+      "id": "217",
+      "title": "Schwarzschild solution",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "r_s=2GM/c²",
+      "latex": "r_{s}=2GM/c^{2}",
+      "reasons": [
+        "left in math mode as variables: GM"
+      ]
+    },
+    {
+      "id": "218",
+      "title": "Gravitational time dilation",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "clocks deeper in gravity run slower relative to distant clocks",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "219",
+      "title": "Gravitational waves",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "ripples in spacetime curvature propagate at c",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "220",
+      "title": "Friedmann equations",
+      "kind": "math",
+      "confidence": "high",
+      "source": "H²=(8πG/3)ρ - k/a² + Λ/3",
+      "latex": "H^{2}=(8\\pi G/3)\\rho - k/a^{2} + \\Lambda /3",
+      "reasons": []
+    },
+    {
+      "id": "221",
+      "title": "Hubble–Lemaître law",
+      "kind": "math",
+      "confidence": "high",
+      "source": "v=H₀d",
+      "latex": "v=H_{0}d",
+      "reasons": []
+    },
+    {
+      "id": "222",
+      "title": "Cosmological constant",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Λ",
+      "latex": "\\Lambda",
+      "reasons": []
+    },
+    {
+      "id": "223",
+      "title": "Bekenstein–Hawking entropy",
+      "kind": "math",
+      "confidence": "high",
+      "source": "S = k_B A/(4ℓ_P²)",
+      "latex": "S = k_{B} A/(4\\ell _{P}^{2})",
+      "reasons": []
+    },
+    {
+      "id": "224",
+      "title": "Hawking temperature",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "T_H = ħc³/(8πGMk_B)",
+      "latex": "T_{H} = \\hbar c^{3}/(8\\pi GMk_{B})",
+      "reasons": [
+        "left in math mode as variables: GMk"
+      ]
+    },
+    {
+      "id": "225",
+      "title": "Planck relation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "E=hν",
+      "latex": "E=h\\nu",
+      "reasons": []
+    },
+    {
+      "id": "226",
+      "title": "de Broglie wavelength",
+      "kind": "math",
+      "confidence": "high",
+      "source": "λ=h/p",
+      "latex": "\\lambda =h/p",
+      "reasons": []
+    },
+    {
+      "id": "227",
+      "title": "Schrödinger equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "iħ ∂ψ/∂t = Ĥψ",
+      "latex": "i\\hbar \\partial \\psi /\\partial t = \\hat{H}\\psi",
+      "reasons": []
+    },
+    {
+      "id": "228",
+      "title": "Born rule",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P = |ψ|²",
+      "latex": "P = |\\psi |^{2}",
+      "reasons": []
+    },
+    {
+      "id": "229",
+      "title": "Superposition principle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "ψ = aψ₁+bψ₂",
+      "latex": "\\psi = a\\psi _{1}+b\\psi _{2}",
+      "reasons": []
+    },
+    {
+      "id": "230",
+      "title": "Heisenberg uncertainty principle",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Δx Δp ≥ ħ/2",
+      "latex": "\\Delta x \\Delta p \\ge \\hbar /2",
+      "reasons": []
+    },
+    {
+      "id": "231",
+      "title": "Canonical commutation relation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "[x,p]=iħ",
+      "latex": "[x,p]=i\\hbar",
+      "reasons": []
+    },
+    {
+      "id": "232",
+      "title": "Pauli exclusion principle",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "no two identical fermions share the same complete quantum state",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "233",
+      "title": "Spin–statistics theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "234",
+      "title": "Dirac equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "(iγ^μ∂_μ-m)ψ=0",
+      "latex": "(i\\gamma ^\\mu \\partial _\\mu -m)\\psi =0",
+      "reasons": []
+    },
+    {
+      "id": "235",
+      "title": "Antimatter prediction",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "negative-energy solutions ⇒ antiparticles",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "236",
+      "title": "Feynman path integral",
+      "kind": "mixed",
+      "confidence": "medium",
+      "source": "amplitude = Σ_paths e^{iS[path]/ħ}",
+      "latex": "\\text{amplitude} = \\sum _{paths} e^{iS[path]/\\hbar}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "237",
+      "title": "Bell’s theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "quantum correlations can violate Bell inequalities",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "238",
+      "title": "Yang–Mills theory",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "F=dA+A∧A",
+      "latex": "F=dA+A\\wedge A",
+      "reasons": [
+        "left in math mode as variables: dA"
+      ]
+    },
+    {
+      "id": "239",
+      "title": "Higgs mechanism",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "spontaneous symmetry breaking + Higgs field ⇒ masses",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "240",
+      "title": "Standard Model Lagrangian",
+      "kind": "math",
+      "confidence": "high",
+      "source": "ℒ_SM",
+      "latex": "\\mathcal{L} _{SM}",
+      "reasons": []
+    },
+    {
+      "id": "241",
+      "title": "Ideal gas law",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "PV=nRT",
+      "latex": "PV=nRT",
+      "reasons": [
+        "left in math mode as variables: PV, nRT"
+      ]
+    },
+    {
+      "id": "242",
+      "title": "First law of thermodynamics",
+      "kind": "math",
+      "confidence": "high",
+      "source": "ΔU=Q-W",
+      "latex": "\\Delta U=Q-W",
+      "reasons": []
+    },
+    {
+      "id": "243",
+      "title": "Second law of thermodynamics",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "ΔS ≥ 0 for an isolated system",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "244",
+      "title": "Boltzmann entropy",
+      "kind": "math",
+      "confidence": "high",
+      "source": "S=k_B ln Ω",
+      "latex": "S=k_{B} \\ln \\Omega",
+      "reasons": []
+    },
+    {
+      "id": "245",
+      "title": "Partition function",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "Z=Σ_i e^{-βE_i}",
+      "latex": "Z=\\sum _{i} e^{-\\beta E_{i}}",
+      "reasons": [
+        "capital sigma/pi read as an operator; confirm it is not a named matrix"
+      ]
+    },
+    {
+      "id": "246",
+      "title": "Gibbs free energy",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "G=H-TS",
+      "latex": "G=H-TS",
+      "reasons": [
+        "left in math mode as variables: TS"
+      ]
+    },
+    {
+      "id": "247",
+      "title": "Stefan–Boltzmann law",
+      "kind": "math",
+      "confidence": "high",
+      "source": "P/A=σT⁴",
+      "latex": "P/A=\\sigma T^{4}",
+      "reasons": []
+    },
+    {
+      "id": "248",
+      "title": "Fluctuation–dissipation theorem",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "equilibrium fluctuations ↔ linear response",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "249",
+      "title": "Jarzynski equality",
+      "kind": "math",
+      "confidence": "high",
+      "source": "⟨e^{-βW}⟩ = e^{-βΔF}",
+      "latex": "\\langle e^{-\\beta W}\\rangle = e^{-\\beta \\Delta F}",
+      "reasons": []
+    },
+    {
+      "id": "250",
+      "title": "Landauer’s principle",
+      "kind": "mixed",
+      "confidence": "high",
+      "source": "E ≥ k_BT ln 2 per erased bit",
+      "latex": "E \\ge k_{BT} \\ln 2 \\text{per erased bit}",
+      "reasons": []
+    },
+    {
+      "id": "251",
+      "title": "Lotka–Volterra equations",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "ẋ=αx-βxy, ẏ=δxy-γy",
+      "latex": "\\dot{x}=\\alpha x-\\beta xy, \\dot{y}=\\delta xy-\\gamma y",
+      "reasons": [
+        "left in math mode as variables: xy"
+      ]
+    },
+    {
+      "id": "252",
+      "title": "Price equation",
+      "kind": "math",
+      "confidence": "high",
+      "source": "Δz̄ = Cov(w,z)/w̄ + E[wΔz]/w̄",
+      "latex": "\\Delta \\bar{z} = \\operatorname{Cov} (w,z)/\\bar{w} + E[w\\Delta z]/\\bar{w}",
+      "reasons": []
+    },
+    {
+      "id": "253",
+      "title": "Nash equilibrium",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "no player can improve by unilateral deviation",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "254",
+      "title": "Black–Scholes equation",
+      "kind": "math",
+      "confidence": "medium",
+      "source": "∂V/∂t + ½σ²S²V_{SS}+rSV_S-rV=0",
+      "latex": "\\partial V/\\partial t + \\tfrac{1}{2} \\sigma ^{2}S^{2}V_{SS}+rSV_{S}-rV=0",
+      "reasons": [
+        "left in math mode as variables: rSV, rV"
+      ]
+    },
+    {
+      "id": "255",
+      "title": "Holographic principle",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "information in a volume may scale with boundary area",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    },
+    {
+      "id": "256",
+      "title": "AdS/CFT correspondence",
+      "kind": "statement",
+      "confidence": "high",
+      "source": "gravity in AdS ↔ conformal quantum field theory on its boundary",
+      "latex": null,
+      "reasons": [
+        "verbal proposition: typeset as a proposition, not an equation"
+      ]
+    }
+  ]
+}

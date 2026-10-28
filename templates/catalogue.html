@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue · 256 Mathematical Wonders</title>
+<meta name="description" content="All 256 mathematical wonders, searchable: title, discipline, part, and the hidden connection each one reveals.">
+<link rel="stylesheet" href="assets/book.css">
+<style>
+  .catalogue { max-width: 62rem; margin: 0 auto; padding: 2.4rem 1.25rem 6rem; }
+  .controls { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin: 1.6rem 0 1.2rem; }
+  .controls input[type="search"] {
+    flex: 1 1 18rem; font: inherit; font-size: .95rem; padding: .55rem .8rem;
+    background: var(--panel); color: var(--ink);
+    border: 1px solid var(--hairline); border-radius: 2px;
+  }
+  .controls input[type="search"]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .count { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { border-bottom: 1px solid var(--hairline); padding: .8rem 0; }
+  .rows a { text-decoration: none; color: var(--ink); }
+  .rows a:hover .title { color: var(--accent); }
+  .row-head { display: flex; gap: .8rem; align-items: baseline; }
+  .num { font-size: .72rem; letter-spacing: .16em; color: var(--accent); min-width: 2.6rem; }
+  .title { font-size: 1.05rem; }
+  .meta { font-size: .78rem; color: var(--muted); margin: .25rem 0 0 3.4rem; }
+  .conn { font-style: italic; }
+  .empty { color: var(--muted); padding: 2rem 0; display: none; }
+</style>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Read</a>
+      <a href="catalogue.html" aria-current="page">Catalogue</a>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
+    </nav>
+  </div>
+</header>
+
+<main class="catalogue">
+  <h1 style="margin-top:1rem;border:0;font-size:2rem;">Catalogue of wonders</h1>
+  <p style="color:var(--muted);max-width:38rem;">
+    Every expression in the collection, searchable by title, discipline, part or
+    connection. __COUNT__ entries; each one is an independent object in the
+    machine-readable catalogue.
+  </p>
+
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search titles, disciplines, connections…" aria-label="Search the catalogue" autocomplete="off">
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+
+  <p class="empty" id="empty">No wonder matches that search.</p>
+  <ul class="rows" id="results"></ul>
+</main>
+
+<script id="catalogue-data" type="application/json">__CATALOGUE_JSON__</script>
+<script>
+(function () {
+  var entries = JSON.parse(document.getElementById("catalogue-data").textContent);
+  var list = document.getElementById("results");
+  var input = document.getElementById("q");
+  var countLabel = document.getElementById("count");
+  var empty = document.getElementById("empty");
+
+  function render(items) {
+    var html = "";
+    for (var i = 0; i < items.length; i++) {
+      var e = items[i];
+      html += '<li><a href="' + e.url + '">' +
+        '<span class="row-head"><span class="num">' + e.id + '</span>' +
+        '<span class="title">' + escapeHtml(e.title) + '</span></span>' +
+        '<span class="meta">' + escapeHtml(e.partTitle) +
+        (e.connection ? ' · <span class="conn">' + escapeHtml(e.connection) + '</span>' : '') +
+        '</span></a></li>';
+    }
+    list.innerHTML = html;
+    empty.style.display = items.length ? "none" : "block";
+    countLabel.textContent = items.length + " of " + entries.length;
+  }
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+
+  function search(term) {
+    var q = term.trim().toLowerCase();
+    if (!q) { render(entries); return; }
+    render(entries.filter(function (e) {
+      return (e.id + " " + e.title + " " + e.discipline + " " + e.partTitle +
+              " " + e.summary + " " + e.connection).toLowerCase().indexOf(q) !== -1;
+    }));
+  }
+
+  input.addEventListener("input", function () { search(input.value); });
+  search(new URLSearchParams(location.search).get("q") || "");
+  input.value = new URLSearchParams(location.search).get("q") || "";
+
+  var root = document.documentElement;
+  var saved = localStorage.getItem("mw-theme");
+  if (saved) root.dataset.theme = saved;
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var current = root.dataset.theme ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    localStorage.setItem("mw-theme", next);
+  });
+})();
+</script>
+</body>
+</html>

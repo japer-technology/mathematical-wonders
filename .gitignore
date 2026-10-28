@@ -1,0 +1,21 @@
+# Generated artefacts: rebuild with `make all`, never commit.
+build/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local overrides
+*.local.yaml
+.env

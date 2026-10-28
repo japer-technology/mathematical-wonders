@@ -1,0 +1,52 @@
+---
+id: '102'
+slug: eigenvalue-equation
+title: Eigenvalue equation
+part:
+  numeral: VII
+  slug: linear-algebra
+  title: Linear Algebra
+discipline: linear algebra
+themes:
+- linear-algebra
+- matrices
+- eigenvalues
+expression:
+  kind: math
+  latex: Av=\lambda v
+  source: Av=λv
+  confidence: medium
+  notes:
+  - 'left in math mode as variables: Av'
+symbols: []
+connections: []
+sources: []
+status: draft
+accessibility:
+  spoken: Av equals lambda v
+  status: auto
+editorial:
+  imported: true
+  word_count: 45
+  sections:
+  - what-it-says
+  - the-hidden-connection
+  - why-it-matters
+  gaps:
+  - historical origin and attribution not researched
+  - derivation or proof not authored
+  - no citations or sources recorded
+  - symbol table not authored
+  - worked example or demonstration not authored
+  - connections to other entries not specified
+provenance:
+  source_file: archive/original-import/256_Mathematical_Wonders.md
+  source_sha256: 93aa07456f1010df1fe403c29ba09aa6e7cf6526071dc8a4bc217d12b8eb7af6
+  imported: '2026-10-29'
+---
+
+**What it says.** Some directions are special under a transformation: they are merely stretched or reversed rather than rotated into new directions.
+
+**The hidden connection.** complicated transformation ↔ simple scaling directions.
+
+**Why it matters.** Eigenvalues drive stability analysis, quantum mechanics, vibrations, data science and countless algorithms.

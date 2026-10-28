@@ -1,0 +1,14 @@
+{
+  "entries": 256,
+  "written": 253,
+  "skipped": 3,
+  "by_kind_confidence": {
+    "absent/none": 1,
+    "math/high": 110,
+    "math/medium": 54,
+    "mixed/high": 10,
+    "mixed/medium": 8,
+    "statement/high": 73
+  },
+  "needs_review": 62
+}

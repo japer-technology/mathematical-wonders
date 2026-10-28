@@ -1,0 +1,63 @@
+# A single workflow: build every format, validate, and keep the artefacts.
+# Works on any Git forge that runs GitHub Actions; nothing here depends on
+# GitHub-specific behaviour beyond the workflow syntax itself.
+
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.15.1"
+
+      - name: Install Pandoc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc
+          pandoc --version | head -1
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[qa]"
+          python tools/make_reference_docx.py --force
+
+      - name: Build every format
+        run: python wonders.py build all
+
+      - name: Validate
+        run: python wonders.py validate
+
+      - name: Upload publications
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publications
+          path: |
+            build/pdf/*.pdf
+            build/docx/*.docx
+            build/epub/*.epub
+            build/html/**
+            build/text/*.txt
+            build/reports/**
+          retention-days: 30
+
+      - name: Show catalogue statistics
+        if: always()
+        run: python wonders.py status

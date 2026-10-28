@@ -1,0 +1,95 @@
+"""Tests for assembly and validation.
+
+The assembly test is the contract between the catalogue and every writer: if it
+passes, all 256 wonders reached the manuscript in order, with their headings,
+anchors, formulae and glossary.
+
+Run with:  python -m unittest discover -s tests
+"""
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+from wonders import build, validate  # noqa: E402
+from wonders.loader import load_book  # noqa: E402
+
+
+class TestAssembly(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.book = load_book()
+        cls.source = build.assemble(cls.book)
+        cls.text = cls.source.read_text(encoding="utf-8")
+
+    def test_all_entries_reach_the_manuscript(self):
+        headings = re.findall(r"(?m)^## (\d{3})\. ", self.text)
+        self.assertEqual(headings, [f"{n:03d}" for n in range(1, 257)])
+
+    def test_every_entry_has_a_stable_anchor(self):
+        for n in range(1, 257):
+            self.assertIn(f"{{#w{n:03d}}}", self.text)
+
+    def test_sixteen_parts_exposed(self):
+        parts = re.findall(r"(?m)^# ([IVX]+)\. ", self.text)
+        self.assertEqual(len(parts), 16)
+
+    def test_formulae_are_typesettable_latex(self):
+        self.assertGreaterEqual(self.text.count("$$"), 300)
+
+    def test_statements_are_quoted_propositions(self):
+        self.assertGreater(self.text.count("> *"), 60)
+
+    def test_glossary_and_sources_present(self):
+        self.assertIn("# Glossary of mathematical symbols", self.text)
+        self.assertIn("| Symbol | Read as | Uses |", self.text)
+        self.assertIn("# Sources", self.text)
+
+    def test_no_unconverted_unicode_in_maths(self):
+        blocks = re.findall(r"\$\$\n(.*?)\n\$\$", self.text, re.S)
+        self.assertGreater(len(blocks), 100)
+        for block in blocks:
+            stray = [c for c in block if ord(c) > 127]
+            self.assertFalse(stray, f"stray characters {stray} in {block[:40]}")
+
+
+class TestValidation(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.book = load_book()
+        cls.report = validate.run_validation()
+
+    def test_no_errors(self):
+        errors = [f for f in self.report.findings if f.level == "error"]
+        self.assertEqual(errors, [], "\n".join(f"{f.rule}: {f.message} ({f.where})"
+                                               for f in errors))
+
+    def test_checks_actually_ran(self):
+        self.assertGreater(self.report.checks, 1000)
+
+    def test_catalogue_export_is_complete(self):
+        from wonders.loader import catalogue
+        payload = catalogue(self.book)
+        self.assertEqual(len(payload["entries"]), 256)
+        first = payload["entries"][0]
+        for key in ("id", "title", "part", "expression", "status", "summary"):
+            self.assertIn(key, first)
+        json.dumps(payload)  # serialisable without a custom encoder
+
+    def test_schema_rejects_a_broken_entry(self):
+        import jsonschema
+        schema = json.loads((ROOT / "catalogue" / "schema" / "entry.schema.json")
+                            .read_text(encoding="utf-8"))
+        broken = {"id": "9", "slug": "Bad Slug", "title": "x", "part": {},
+                  "expression": {"kind": "formula"}, "status": "finished",
+                  "editorial": {}}
+        with self.assertRaises(jsonschema.ValidationError):
+            jsonschema.validate(broken, schema)
+
+
+if __name__ == "__main__":
+    unittest.main()

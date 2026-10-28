@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mathematical Wonders catalogue entry",
+  "description": "Front matter contract for one wonder. The body holds narrative; every structured fact lives here.",
+  "type": "object",
+  "required": ["id", "slug", "title", "part", "expression", "status", "editorial"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[0-9]{3}$",
+      "description": "Permanent identifier, 001 to 256. Never reused, never renumbered."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "title": { "type": "string", "minLength": 2 },
+    "part": {
+      "type": "object",
+      "required": ["numeral", "slug", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "numeral": { "type": "string", "pattern": "^[IVX]+$" },
+        "slug": { "type": "string" },
+        "title": { "type": "string" }
+      }
+    },
+    "discipline": { "type": "string" },
+    "themes": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+    },
+    "expression": {
+      "type": "object",
+      "required": ["kind", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": ["math", "mixed", "statement", "absent"],
+          "description": "How the expression is typeset: an equation, an equation with words, a verbal proposition, or nothing yet."
+        },
+        "latex": {
+          "type": ["string", "null"],
+          "description": "Canonical LaTeX body, without delimiters."
+        },
+        "source": {
+          "type": ["string", "null"],
+          "description": "Verbatim string from the imported manuscript. Never edited."
+        },
+        "confidence": {
+          "enum": ["high", "medium", "low", "none"],
+          "description": "Confidence that the LaTeX conversion preserves the author's meaning."
+        },
+        "notes": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Reasons for the confidence grade; review tasks."
+        }
+      }
+    },
+    "symbols": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["symbol", "meaning"],
+        "additionalProperties": false,
+        "properties": {
+          "symbol": { "type": "string" },
+          "meaning": { "type": "string" },
+          "status": { "enum": ["verified", "unverified", "auto"] }
+        }
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[0-9]{3}$" },
+      "description": "Ids of related wonders. Referential integrity is enforced."
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "BibTeX keys in research/references.bib."
+    },
+    "status": {
+      "enum": ["draft", "math-review", "history-review", "editorial-review",
+               "design-review", "author-approved", "publication-ready"]
+    },
+    "accessibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "spoken": { "type": ["string", "null"] },
+        "equations": {
+          "type": "array",
+          "description": "Alternative text for displays inside the body, in document order after the canonical expression.",
+          "items": {
+            "type": "object",
+            "required": ["alt"],
+            "additionalProperties": false,
+            "properties": {
+              "alt": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "status": { "enum": ["auto", "reviewed", "missing"] }
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "imported": { "type": "boolean" },
+        "word_count": { "type": "integer", "minimum": 0 },
+        "sections": { "type": "array", "items": { "type": "string" } },
+        "gaps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "source_file": { "type": "string" },
+        "source_sha256": { "type": "string" },
+        "imported": { "type": "string" }
+      }
+    }
+  }
+}

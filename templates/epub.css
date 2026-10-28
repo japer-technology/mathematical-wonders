@@ -1,0 +1,75 @@
+/* EPUB 3 stylesheet. Kept deliberately plain: e-readers vary widely, so this
+   uses relative units, no colour dependence, and no scripts. */
+
+body {
+  font-family: serif;
+  line-height: 1.55;
+  margin: 0 4%;
+  text-align: justify;
+  hyphens: auto;
+}
+
+h1 {
+  font-size: 1.7em;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 3em 0 1em;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid currentColor;
+  page-break-before: always;
+  text-align: left;
+}
+
+h2 {
+  font-size: 1.2em;
+  font-weight: normal;
+  margin: 2em 0 0.4em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #999;
+  page-break-after: avoid;
+  text-align: left;
+}
+
+h3 {
+  font-size: 0.85em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 1.6em;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 0.9em;
+  orphans: 3;
+  widows: 3;
+}
+
+blockquote {
+  margin: 1.2em 0 1.2em 1em;
+  padding-left: 0.8em;
+  border-left: 2px solid #666;
+  font-style: italic;
+}
+
+strong { font-weight: bold; }
+
+math { font-size: 1em; }
+math[display="block"] {
+  display: block;
+  margin: 1.2em 0;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 1.2em 0;
+  font-size: 0.9em;
+  width: 100%;
+}
+th, td {
+  text-align: left;
+  padding: 0.3em 0.5em;
+  border-bottom: 1px solid #999;
+}
+
+img { max-width: 100%; height: auto; }

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Binary publications and artwork must never be normalised.
+*.pdf binary
+*.png binary
+*.svg text
+*.docx binary
+*.epub binary
+*.jpg binary

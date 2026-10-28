@@ -1,0 +1,67 @@
+# Single source of metadata for every published format.
+# Editing this file changes the title page, PDF metadata, DOCX properties,
+# EPUB package document and HTML <head> at once.
+
+title: "256 Mathematical Wonders"
+subtitle: "Beautiful connections that reveal how mathematics, information and reality fit together"
+short_title: "256 Mathematical Wonders"
+edition: "First edition"
+edition_number: 1
+author: "Eric Mourant"
+language: "en-AU"
+year: 2026
+publisher: ""          # intentionally empty until a publisher is chosen
+rights: "All rights reserved."
+isbn: ""               # never invented: fill only with a real assigned ISBN
+keywords:
+  - mathematics
+  - history of mathematics
+  - popular science
+  - equations
+  - philosophy of mathematics
+subject: "Mathematics / History & Philosophy"
+description: >-
+  A curated journey through 256 mathematical expressions, principles and
+  constructions, tracing what they say, why they were discovered, and how they
+  connect to one another.
+
+# Output profiles. Each profile is a set of parameters for one published form.
+profiles:
+  print:
+    page_width: "156mm"     # 6.14 x 9.21 in: KDP and IngramSpark compatible
+    page_height: "234mm"
+    margin_inside: "22mm"
+    margin_outside: "18mm"
+    margin_top: "20mm"
+    margin_bottom: "22mm"
+    base_font_size: "10pt"
+    leading: "0.62em"
+    bleed: false            # no bleed: interior pages carry no edge-to-edge art
+  digital:
+    page_width: "148mm"     # A5
+    page_height: "210mm"
+    margin_inside: "18mm"
+    margin_outside: "18mm"
+    margin_top: "18mm"
+    margin_bottom: "20mm"
+    base_font_size: "10pt"
+    leading: "0.62em"
+    bleed: false
+
+posters:
+  sizes:
+    A4: {page: "a4", orientation: "portrait"}
+    A3: {page: "a3", orientation: "portrait"}
+    A2: {page: "a2", orientation: "portrait"}
+    square: {page: "1080pt x 1080pt", orientation: "portrait"}
+  raster_dpi: 300
+
+# The status ladder an entry climbs before it is considered publishable.
+status_ladder:
+  - draft
+  - math-review
+  - history-review
+  - editorial-review
+  - design-review
+  - author-approved
+  - publication-ready

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$</title>
+<meta name="author" content="$author$">
+<meta name="description" content="$description$">
+<meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$">
+<meta name="generator" content="pandoc">
+$for(css)$<link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">$short_title$</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Read</a>
+      <a href="catalogue.html">Catalogue</a>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Table of contents">
+    <p class="sidebar-label">Contents</p>
+    $toc$
+  </aside>
+
+  <main id="main" class="book">
+$body$
+  </main>
+</div>
+
+<footer class="colophon">
+  <p>$title$ · $edition$, $year$ · © $year$ $author$</p>
+  <p>Set in Libertinus Serif. Mathematics rendered as MathML: no scripts required to read it.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var saved = localStorage.getItem("mw-theme");
+  if (saved) root.dataset.theme = saved;
+  var button = document.getElementById("theme-toggle");
+  if (!button) return;
+  button.addEventListener("click", function () {
+    var current = root.dataset.theme ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    localStorage.setItem("mw-theme", next);
+  });
+})();
+</script>
+</body>
+</html>

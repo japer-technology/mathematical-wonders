@@ -1,0 +1,51 @@
+# Start here
+
+This repository is the book and the workshop that produces it. The mission brief
+is `README.md`; this page is the map.
+
+## Read in this order
+
+| Document | What it answers |
+|:--|:--|
+| [`00-audit.md`](00-audit.md) | What was delivered, what it contained, what is missing, what was preserved |
+| [`01-architecture.md`](01-architecture.md) | How the system works and why these tools were chosen |
+| [`02-style-guide.md`](02-style-guide.md) | The editorial standard: voice, structure, accuracy, citation |
+| [`03-publishing.md`](03-publishing.md) | What each output is, which standards are actually met, printer profiles |
+| [`04-editorial-status.md`](04-editorial-status.md) | The 1,529 recorded gaps, priorities, and what needs the author |
+| [`05-progress.md`](05-progress.md) | What was built, phase by phase, and what is deliberately unfinished |
+| [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
+| [`../design/DESIGN.md`](../design/DESIGN.md) | Typography, colour, grid, poster and cover specifications |
+| [`../AGENTS.md`](../AGENTS.md) | Operating instructions for AI assistants |
+
+## Do this
+
+```bash
+make setup      # once: Python environment, pinned dependencies, Word styles
+make status     # what exists, and how big it is
+make validate   # 1,543 checks: structure, notation, references, artefacts
+make all        # every publication format
+```
+
+Outputs land in `build/`, organised by format, never mixed in with the sources:
+
+```
+build/pdf/       print, digital and PDF/A-2b interiors, print cover
+build/docx/      Word edition with native equations
+build/epub/      EPUB 3 and its cover artwork
+build/html/      the site and its searchable catalogue
+build/text/      portable plain-text edition
+build/posters/   per-wonder posters and their data
+build/machine/   the assembled manuscript and catalogue exports
+build/reports/   validation report
+```
+
+## The three things worth knowing first
+
+1. **`content/entries/` is the book.** One file per wonder; YAML facts, Markdown
+   prose. Everything else in the repository is either a tool or an artefact.
+2. **`archive/original-import/` is the author's manuscripts, byte-identical.**
+   A validator check proves the migrated text still matches it paragraph by
+   paragraph, and fails the build if it stops.
+3. **Three wonders are finished to the intended standard** — 001 Peano axioms,
+   067 Euler's identity, 256 AdS/CFT correspondence. The other 253 are preserved
+   summaries awaiting the writing programme described in `04-editorial-status.md`.

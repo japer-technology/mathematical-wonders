@@ -1,0 +1,170 @@
+- numeral: I
+  slug: numbers-foundations
+  title: Numbers & Foundations
+  discipline: foundations of mathematics
+  themes:
+  - numbers
+  - proof
+  - infinity
+  intro: Mathematics begins with counting, but very quickly it asks questions that counting
+    alone cannot answer. These first sixteen wonders show how arithmetic grows into proof,
+    infinity, recursion and inevitability.
+- numeral: II
+  slug: algebra-combinatorics
+  title: Algebra, Combinatorics & Discrete Structure
+  discipline: algebra and combinatorics
+  themes:
+  - algebra
+  - combinatorics
+  - discrete-mathematics
+  intro: Algebra turns patterns into symbols; combinatorics asks how many possibilities exist;
+    discrete mathematics studies structures built from distinct pieces. Together they reveal
+    how astonishing order can emerge from simple rules.
+- numeral: III
+  slug: geometry-trigonometry
+  title: Geometry & Trigonometry
+  discipline: geometry
+  themes:
+  - geometry
+  - trigonometry
+  intro: Geometry begins with shape and distance, yet its deepest results translate pictures
+    into algebra and back again. These wonders show how space can be measured, transformed
+    and understood through surprisingly compact relationships.
+- numeral: IV
+  slug: calculus-analysis
+  title: Calculus & Real Analysis
+  discipline: analysis
+  themes:
+  - calculus
+  - analysis
+  - limits
+  intro: 'Calculus made change itself calculable. Analysis then supplied the rigorous foundations:
+    limits, convergence, approximation and integration. This section is about the mathematics
+    of motion, accumulation and the infinite.'
+- numeral: V
+  slug: complex-numbers
+  title: Complex Numbers & Complex Analysis
+  discipline: complex analysis
+  themes:
+  - complex-numbers
+  - analysis
+  intro: The invention of the imaginary unit enlarged the number system and unexpectedly unified
+    rotation, oscillation, exponentials and geometry. Complex analysis then revealed a world
+    far more rigid and elegant than real-variable calculus.
+- numeral: VI
+  slug: number-theory
+  title: Number Theory
+  discipline: number theory
+  themes:
+  - number-theory
+  - primes
+  intro: Number theory studies the integers, the simplest mathematical objects and some of
+    the most mysterious. Prime numbers, congruences and zeta functions expose patterns whose
+    depth is still not fully understood.
+- numeral: VII
+  slug: linear-algebra
+  title: Linear Algebra
+  discipline: linear algebra
+  themes:
+  - linear-algebra
+  - matrices
+  - eigenvalues
+  intro: Linear algebra is the mathematics of vectors, transformations and dimensions. It
+    is also the hidden machinery of modern science, engineering, statistics, graphics and
+    machine learning.
+- numeral: VIII
+  slug: algebra-symmetry
+  title: Algebra, Symmetry & Structure
+  discipline: abstract algebra
+  themes:
+  - groups
+  - symmetry
+  - abstract-algebra
+  intro: Abstract algebra asks what remains when we forget the particular objects and keep
+    only the rules connecting them. Its answer is symmetry, structure and a remarkable ability
+    to unify apparently unrelated problems.
+- numeral: IX
+  slug: topology
+  title: Topology & Deep Geometry
+  discipline: topology
+  themes:
+  - topology
+  - geometry
+  - invariants
+  intro: Topology studies the properties of spaces that survive bending and stretching. It
+    turns holes, boundaries and curvature into algebraic information, revealing that geometry
+    has a structure deeper than measurement alone.
+- numeral: X
+  slug: probability-statistics
+  title: Probability & Statistics
+  discipline: probability and statistics
+  themes:
+  - probability
+  - statistics
+  intro: Probability converts uncertainty into mathematics. Statistics then uses that mathematics
+    to reason from imperfect data. The surprise is that randomness, when viewed at scale,
+    often produces extremely precise laws.
+- numeral: XI
+  slug: information-computation
+  title: Information & Computation
+  discipline: information and computation
+  themes:
+  - information
+  - computation
+  - complexity
+  intro: The twentieth century discovered that information and computation are mathematical
+    objects with their own laws and limits. These ideas now sit underneath communication,
+    software, artificial intelligence and much of modern science.
+- numeral: XII
+  slug: differential-equations
+  title: Differential Equations, Nonlinearity & Chaos
+  discipline: differential equations
+  themes:
+  - differential-equations
+  - dynamics
+  - chaos
+  intro: 'Differential equations describe how systems change. Their nonlinear forms reveal
+    a startling fact: deterministic rules can generate turbulence, fractals and behaviour
+    that is effectively unpredictable.'
+- numeral: XIII
+  slug: mechanics-fields
+  title: Mechanics, Fields & Classical Physics
+  discipline: classical physics
+  themes:
+  - physics
+  - mechanics
+  - fields
+  intro: Classical physics showed that the same mathematics could describe falling stones,
+    orbiting planets, electric fields and fluid flow. Its great equations transformed nature
+    from a collection of phenomena into a connected mathematical system.
+- numeral: XIV
+  slug: relativity-gravity
+  title: Relativity, Gravity & Cosmology
+  discipline: relativity and gravitation
+  themes:
+  - relativity
+  - gravity
+  - cosmology
+  intro: Relativity replaced absolute space and time with spacetime geometry. The same mathematics
+    that explains clocks and gravity also describes black holes and the expansion of the universe.
+- numeral: XV
+  slug: quantum-mechanics
+  title: Quantum Mechanics & Particle Physics
+  discipline: quantum theory
+  themes:
+  - quantum-mechanics
+  - particle-physics
+  intro: Quantum theory forced physics to accept probability, superposition and noncommuting
+    quantities as fundamental. Its mathematics predicts nature with extraordinary precision
+    while challenging ordinary intuition at nearly every step.
+- numeral: XVI
+  slug: entropy-emergence
+  title: Entropy, Emergence, Life & Frontiers
+  discipline: statistical mechanics and complexity
+  themes:
+  - entropy
+  - emergence
+  - information
+  intro: 'The final section follows mathematics into systems made of many interacting parts:
+    heat, life, evolution, markets and quantum gravity. Here information, probability and
+    emergence begin to look like common threads connecting very different levels of reality.'

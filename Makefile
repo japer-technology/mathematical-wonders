@@ -1,0 +1,85 @@
+# 256 Mathematical Wonders — publishing workbench.
+#
+# One authoritative manuscript in, every publication out. On Windows run these
+# from git-bash, where GNU make behaves as it does on Linux.
+#
+#   make setup      install the toolchain's Python side (once)
+#   make validate   run every automated check
+#   make book       print-ready PDF + digital PDF + print cover
+#   make all        every format
+#   make posters    posters for one wonder (ID=067)
+#   make posters-all  posters for all 256 wonders (slow)
+
+PY := $(shell command -v python3 2>/dev/null || command -v python)
+VENV_PY := $(shell if [ -x .venv/Scripts/python.exe ]; then echo .venv/Scripts/python.exe; else echo .venv/bin/python; fi)
+WONDERS := $(VENV_PY) wonders.py
+
+ID ?= 067
+SIZES ?= A4,A3,A2,square
+FORMATS ?= pdf,svg,png
+
+.PHONY: help setup reference status validate catalogue migrate build \
+        book preview epub word web text pdf posters posters-all clean all
+
+help:
+	@sed -n 's/^#   //p' Makefile | head -20
+
+setup:
+	@echo "python: $(PY)"
+	@uv venv .venv --python "$(PY)" 2>/dev/null || $(PY) -m venv .venv
+	@$(VENV_PY) -m pip install --quiet --upgrade pip
+	@$(VENV_PY) -m pip install --quiet -e ".[qa]"
+	@$(VENV_PY) tools/make_reference_docx.py --force
+	@echo "ready. try: make status"
+
+reference:
+	@$(VENV_PY) tools/make_reference_docx.py --force
+
+status:
+	@$(WONDERS) status
+
+validate:
+	@$(WONDERS) validate
+
+catalogue:
+	@$(WONDERS) catalogue
+
+migrate:
+	@$(WONDERS) migrate --force
+
+build: all
+
+book: pdf
+
+pdf:
+	@$(WONDERS) build pdf
+
+preview:
+	@$(WONDERS) build book epub web
+	@echo "open build/pdf/256-mathematical-wonders-digital.pdf or build/html/index.html"
+
+epub:
+	@$(WONDERS) build epub
+
+word:
+	@$(WONDERS) build word
+
+text:
+	@$(WONDERS) build text
+
+web:
+	@$(WONDERS) build web
+
+posters:
+	@$(WONDERS) posters --ids $(ID) --sizes $(SIZES) --formats $(FORMATS)
+
+posters-all:
+	@$(WONDERS) posters --all --sizes A4,square --formats pdf,svg
+
+all:
+	@$(WONDERS) build all
+
+clean:
+	@rm -rf build/pdf build/docx build/epub build/html build/text build/posters \
+	        build/typst build/reports build/probe
+	@echo "removed generated artefacts (content and catalogue untouched)"

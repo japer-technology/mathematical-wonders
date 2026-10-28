@@ -1,0 +1,198 @@
+# 03 · Publishing readiness
+
+What each output is, what has actually been verified, and what has not. The rule
+governing this document: **no file is described as meeting a standard unless
+something has checked it.**
+
+## 1. Outputs and their real status
+
+| Output | Path | Status |
+|:--|:--|:--|
+| Print PDF (156 × 234 mm) | `build/pdf/256-mathematical-wonders-print.pdf` | Built and inspected page by page. Not PDF/X. |
+| Digital PDF (A5) | `build/pdf/256-mathematical-wonders-digital.pdf` | Built; hyperlinked, bookmarked, searchable text. |
+| Archival PDF | `build/pdf/256-mathematical-wonders-digital-a-2b.pdf` | **PDF/A-2b, enforced by the typesetter at write time**; XMP declares `pdfaid:part = 2`. Not independently verified with veraPDF. |
+| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (573 of them). |
+| EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. Not run through epubcheck (no Java on the author's machine). |
+| HTML site | `build/html/index.html` + `catalogue.html` | Script-free mathematics, 256 stable anchors, client-side search. |
+| Plain text | `build/text/256-mathematical-wonders.txt` | Portable notation, no engine needed. |
+| Posters | `build/posters/NNN-size.{pdf,svg,png}` | A4/A3/A2 PDF + SVG, square PDF/SVG, 300 ppi PNG. |
+| Covers | `build/epub/cover.png`, `build/pdf/cover-print.pdf` | Ebook artwork 1600 × 2560; print wrap computed from the real page count. |
+
+## 2. PDF
+
+**Produced:** PDF 1.7 for the working files; PDF/A-2b when `--pdf-standard a-2b`
+is passed (the default for the archival copy). Typst validates conformance as it
+writes, so a successful build *is* the check; the XMP metadata is also asserted by
+the validator.
+
+**Not produced: PDF/X-1a or PDF/X-4.** Typst has no PDF/X mode, and no crop-mark
+or CMYK-output-intent workflow. If a printer requires PDF/X, the options in order
+of preference are:
+
+1. Ask whether PDF/A-2b with an embedded ICC output intent is acceptable. Many
+   short-run printers accept a high-resolution RGB PDF and convert themselves.
+2. Convert once with Ghostscript using the printer's ICC profile and their
+   specified PDF/X preset, then validate with their preflight tool.
+3. Add a LaTeX backend beside the Typst one (`pandoc --pdf-engine=lualatex` with
+   a `pdfx`-aware template). The content does not change; only `design/` gains a
+   second implementation.
+
+**Never claimed:** bleed correctness for the interior (the interior has no
+bleed — it is text on paper, and the margins are set for that), colour
+conversion, or ink-limit compliance.
+
+## 3. Word (DOCX)
+
+- Headings, quotes, body text and tables are drawn from `templates/reference.docx`,
+  so an editor can restyle the entire book from the Word style pane.
+- Mathematics is converted by Pandoc into native Word equations (OMML), which are
+  editable and reflow correctly. 573 equation objects are present in the built
+  file, verified by the validator reading `word/document.xml`.
+- **What does not round-trip faithfully:** equation *spacing* (Word's layout
+  engine differs from Typst's), display-equation centring inside narrow columns,
+  and the accent-ruled proposition block, which becomes an indented italic quote.
+  Typography is approximate; text and mathematics are exact.
+- Page size and margins in the reference document match the print profile, so
+  Word page breaks are close to, but not identical with, the PDF.
+
+## 4. EPUB 3
+
+- One XHTML document per part (`--split-level=1`), navigation document, cover
+  image, `templates/epub.css`.
+- Mathematics is MathML, with the LaTeX source preserved in
+  `<annotation encoding="application/x-tex">`. This is what makes the ebook
+  accessible to a screen reader whose math support is MathML-based, and it keeps
+  the mathematics machine-readable for later conversion.
+- Structural checks in `make validate`: mimetype is the first entry and stored
+  uncompressed with the correct value; an OPF package document exists; a NAV
+  document exists; more than 100 MathML expressions survive.
+- **Not run:** `epubcheck`. It needs a JVM, which this machine does not have. To
+  close that gap:
+
+  ```bash
+  # any machine with Java
+  java -jar epubcheck-5.x/epubcheck.jar build/epub/256-mathematical-wonders.epub
+  ```
+
+  Until that command has been run, this repository does not claim EPUBCheck
+  conformance — only that the structure is complete.
+
+## 5. Accessibility
+
+**What is in place**
+
+- Every equation has a spoken description in `accessibility.spoken`, drafted
+  mechanically at import and hand-written for the exemplars.
+- HTML and EPUB carry real MathML with TeX annotations and semantic headings;
+  the web edition has a theme toggle, a skip link and 44 px focus targets.
+- Tables have header cells; links say where they go.
+- The digital PDF has bookmarks, a linked table of contents and selectable,
+  searchable text.
+
+**What is not in place, and why**
+
+- **PDF/UA-1 is not achieved.** Typst refuses to tag the document until *every*
+  equation — including inline $x$ and $n$ — has alternative text. Generating
+  alt text for single symbols would produce noise, not accessibility, so the
+  attempt is documented rather than faked. The command that demonstrates this:
+
+  ```bash
+  typst compile --root . --pdf-standard ua-1 build/typst/*-digital.typ /tmp/ua.pdf
+  # error: PDF/UA-1 error: missing alt text at + $0$ is a natural number.
+  ```
+
+- **No screen-reader testing has been done.** `accessibility.status: auto` means
+  a machine wrote the description; nobody has listened to it yet.
+- The plain-text edition is the fallback that is unambiguously accessible.
+
+## 6. Print-on-demand profiles
+
+Two profiles in `book.yaml`:
+
+| Profile | Trim | Margins (in/out/top/bottom) |
+|:--|:--|:--|
+| `print` | 156 × 234 mm (6.14" × 9.21") | 22 / 18 / 20 / 22 mm |
+| `digital` | A5 (148 × 210 mm) | 18 / 18 / 18 / 20 mm |
+
+156 × 234 mm is a standard trade size accepted by both Amazon KDP and
+IngramSpark, and the inside margin exceeds the minimum those services publish for
+books of this length. Verify against the current templates before uploading; the
+numbers move.
+
+**Cover wrap** (`build/pdf/cover-print.pdf`): back + spine + front, 3 mm bleed,
+spine width computed as
+
+```
+spine_mm ≈ pages × 0.0572    (60# white offset stock)
+```
+
+For the current 111-page interior that gives 6.35 mm. Cream stock is thicker
+(≈ 0.0635 mm/page); if the book prints on cream, change the constant. The
+calculation is written to `build/pdf/cover-print.txt` beside the file, and the
+barcode area is left clear as printers require. **Not validated against any
+printer's template.**
+
+## 7. ISBN, copyright, licensing
+
+- **No ISBN is assigned or invented.** `book.yaml` has `isbn: ""`; the colophon
+  omits the line entirely when it is empty. When an ISBN exists, put it there and
+  it will appear in the colophon, the EPUB package and the print cover.
+- **Copyright line** reads "© 2026 Eric Mourant. All rights reserved." — an
+  assertion of authorship, not a registration. Change it in `book.yaml` if a
+  publisher or a licence takes precedence.
+- **Text licence is undecided.** Nothing in this repository grants rights to the
+  prose. If an open licence is chosen, it belongs in `book.yaml` and on the
+  colophon.
+- **Fonts**: Libertinus Serif (SIL Open Font License 1.1), New Computer Modern
+  Math (OFL), DejaVu Sans Mono (Bitstream Vera derivative, permissive). All
+  permit embedding; the PDFs subset and embed them. Any replacement font must
+  carry a licence that permits embedding.
+- **Images**: none yet. Any future figure must record its licence beside it.
+
+## 8. Metadata
+
+`book.yaml` is the single source for title, subtitle, short title, author,
+edition, year, language (`en-AU`), publisher (deliberately empty), rights,
+keywords, subject and description. It feeds:
+
+- the PDF document title/author/lang (via `set document`),
+- DOCX core properties (via Pandoc),
+- the EPUB package document,
+- HTML `<title>`, `<meta name="description">` and `<meta name="keywords">`,
+- both covers.
+
+## 9. Translation readiness
+
+The content model supports translation; the tooling does not translate.
+
+- Entries are UTF-8 Markdown with structured front matter, so a translated body
+  can sit beside the original without touching metadata.
+- `language` in `book.yaml` drives hyphenation and the PDF language tag.
+- Interface strings in `templates/html.html` and `templates/catalogue.html` are
+  English literals and would need extracting into a locale file before a
+  translated *site* is published. The book itself has no such strings.
+
+## 10. Preservation
+
+- Original files: `archive/original-import/`, byte-identical, with SHA-256 in
+  `catalogue/export/migration-report.json`.
+- Source of record: `content/entries/*.md`, plain text, in Git.
+- Machine-readable: `catalogue/export/catalogue.json` (metadata) and
+  `build/machine/catalogue-full.json` (with bodies).
+- Human-readable fallback: the plain-text edition, which needs no software to
+  read and no engine to produce.
+
+## 11. Distribution checklist
+
+Before submitting anywhere:
+
+1. `make all` — rebuild everything from source.
+2. `make validate` — zero errors.
+3. Run `epubcheck` on a machine with Java.
+4. Run veraPDF on the PDF/A file if archival deposit matters.
+5. Open the DOCX in Word and confirm the equations are editable and the headings
+   appear in the navigation pane.
+6. Proof the print PDF at 100% on paper, checking running heads, folios and
+   equation spacing.
+7. Fill in ISBN, publisher and licence in `book.yaml`; rebuild.
+8. Recompute the cover against the printer's current template.

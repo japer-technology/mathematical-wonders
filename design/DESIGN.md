@@ -1,0 +1,162 @@
+# Design specification · version 1.2.0
+
+The visual system for every publication. Content never depends on it: changing
+this document's implementation restyles the book, the site, the posters and the
+covers without touching a sentence of mathematics.
+
+**Version history**
+
+| Version | Change |
+|:--|:--|
+| 1.0.0 | Initial book theme: Libertinus Serif, oxblood accent, part openers, wonder headings |
+| 1.1.0 | Poster system: paper and nocturne registers, four sizes, equation scale by formula length |
+| 1.2.0 | Cover system; figure-wrapped equations with alt text; smarter heading text extraction |
+
+## 1. Type
+
+| Role | Family | Licence |
+|:--|:--|:--|
+| Book body, headings, display type | **Libertinus Serif** | SIL Open Font License 1.1 |
+| Mathematics | **New Computer Modern Math** | SIL Open Font License 1.1 |
+| Code, notation in the plain-text-adjacent contexts, web fallback | **DejaVu Sans Mono** | Bitstream Vera derivative, permissive |
+
+Both serif faces are bundled with the typesetter, so a clean checkout builds
+identically on any machine and in CI. No font is downloaded at build time.
+
+**Sizes (print profile, 156 × 234 mm)**
+
+| Element | Size | Setting |
+|:--|--:|:--|
+| Body | 10 pt | justified, leading 0.62 em, first-line indent 1.1 em |
+| Wonder number (eyebrow) | 8 pt | small caps equivalent, 0.14 em tracking, oxblood |
+| Wonder title | 15.5 pt | regular, −0.005 em tracking |
+| Part label | 7.5 pt | 0.22 em tracking, oxblood |
+| Part title | 26 pt | regular, −0.012 em tracking |
+| Authored section label | 8 pt | caps, 0.2 em tracking, oxblood |
+| Display equation | 1.06 em | centred, 1.15 em space above and below |
+| Running head | 7.2 pt | 0.16 em tracking, muted |
+| Folio | 8.2 pt | muted, outer edge |
+
+Only one weight of serif is used. Hierarchy comes from size, spacing and one
+accent colour, never from bold display type. Body bold (600) is used only for the
+author's run-in labels — *What it says.* — and for emphasis he wrote himself.
+
+**Measure**: 34 rem on the web (~68 characters); in print the text block follows
+from the margins, giving 62–68 characters at 10 pt.
+
+## 2. Colour
+
+| Token | Print / web light | Web dark | Use |
+|:--|:--|:--|:--|
+| ink | `#171512` | `#eae6dc` | body text |
+| paper | `#ffffff` (print), `#fbf8f2` (screen) | `#14161a` | ground |
+| accent | `#7c1f24` oxblood | `#d4a24c` brass | rules, numerals, labels, links |
+| muted | `#6d665d` | `#98a0a8` | running heads, folios, colophon |
+| hairline | `#cfc8bd` | `#2c333a` | rules, table borders |
+
+Posters use a separate pair of registers: **paper** (`#f7f3ea` ground, `#171512`
+ink, `#7c1f24` accent) for printing, and **nocturne** (`#101317` ground,
+`#f0ece2` ink, `#d8ab57` accent) for screen artwork.
+
+**Measured contrast** (WCAG 2.1, normal text needs 4.5:1; large text 3:1):
+
+| Pair | Ratio |
+|:--|--:|
+| ink on paper | 18.22:1 |
+| accent on paper | 10.10:1 |
+| muted on paper | 5.66:1 |
+| ink on cream | 16.45:1 |
+| accent on cream | 9.12:1 |
+| dark-theme ink on ground | 14.53:1 |
+| dark-theme accent on ground | 7.82:1 |
+| nocturne ink on ground | 15.79:1 |
+| nocturne accent on ground | 8.76:1 |
+
+Every pair clears AA, and all but muted clear AAA. Colour is never the sole
+carrier of meaning: a link is also underlined on hover and focus, and a
+proposition is marked by a rule as well as by colour.
+
+## 3. Page and grid
+
+| Profile | Trim | Margins (inside / outside / top / bottom) |
+|:--|:--|:--|
+| print | 156 × 234 mm | 22 / 18 / 20 / 22 mm |
+| digital | A5, 148 × 210 mm | 18 / 18 / 18 / 20 mm |
+
+Two-sided printing: margins alternate automatically, folios sit on the outer
+edge, and running heads alternate — book title on verso, part title on recto.
+Neither appears on the title page, colophon or contents.
+
+**Spacing scale** — 0.22 / 0.45 / 0.7 / 1.1 / 1.4 / 1.9 em. Nothing in the system
+uses a spacing value outside this scale.
+
+## 4. Page furniture
+
+- **Part opener**: 30 mm of air, `PART V` in tracked small caps, the part title at
+  26 pt, a 26 mm oxblood rule, then the part's introductory paragraph. The first
+  wonder follows on the same page — the book has 256 of them, and 16 near-empty
+  pages would be a waste of paper.
+- **Wonder heading**: the id in tracked oxblood small caps, the title at 15.5 pt,
+  a full-measure hairline beneath. The heading is kept with the equation that
+  follows it and is never split across pages.
+- **Equation**: centred, one-sixth larger than body type, with generous space
+  above and below, kept with the paragraph that follows.
+- **Proposition** (verbal statements): italic, indented, marked with a 1.4 pt
+  oxblood rule on the left. Statements are not dressed as equations.
+- **Running heads and folios**: suppressed on the first three pages, then
+  alternating as above.
+
+## 5. Mathematics
+
+- Display equations are centred and set in New Computer Modern Math at 1.06 em.
+- Inline mathematics inherits the body size; no inline equation is enlarged.
+- Fractions set inline stay slashed; display fractions use `\tfrac` only where
+  the author's text used a vulgar fraction (½, ⅓).
+- Every display carries alternative text in the catalogue; the tagged-PDF build
+  wraps each display in a figure with `alt:` (see `03-publishing.md` §5).
+- Notation is not restyled per entry. The canonical form lives in
+  `expression.latex`, and the display is generated from it.
+
+## 6. Web
+
+- One column of 34 rem, sidebar contents on screens wider than 62 rem, collapsing
+  to the text alone below that.
+- Sticky masthead with three items: read, catalogue, theme.
+- Theme follows the operating system until the reader chooses otherwise; the
+  choice persists in `localStorage`.
+- Mathematics is MathML. No JavaScript is required to read the book; the only
+  script is the theme toggle and the catalogue's search filter.
+- Anchor convention: every wonder is `#wNNN` in every format.
+
+## 7. Posters
+
+One layout, four sizes (A4, A3, A2, 1080 pt square), two registers (paper,
+nocturne). Composition, top to bottom: book title and part; a ghost numeral at
+58 mm; the wonder title at 26 pt with an oxblood rule; the expression at 46 pt
+scaled down for long formulae (×0.78 above 26 characters, ×0.6 above 44); the
+summary; the hidden connection in an accent-ruled block; a footer of discipline,
+part and id.
+
+Everything scales from a single factor `k = page width / 210 mm`, so an A2 poster
+is not a stretched A4 — it is the same design at twice the size.
+
+## 8. Covers
+
+- **Ebook**: 1600 × 2560 px, nocturne ground, title at 112 pt, brass rule,
+  italic subtitle, author and edition at the foot.
+- **Print wrap**: back + spine + front at trim size + 3 mm bleed. The spine is
+  computed from the real page count, not guessed. The barcode area is left clear.
+
+## 9. Changing the design
+
+| To change | Edit | Rebuild |
+|:--|:--|:--|
+| Book typography, spacing, page furniture | `design/theme.typ` | `make book` |
+| Poster look | `design/poster.typ` | `make posters` |
+| Covers | `design/cover.typ` | `make all` |
+| Word styles | `templates/reference.docx` (via `tools/make_reference_docx.py`) | `make word` |
+| Website look | `templates/book.css`, `templates/html.html` | `make web` |
+| Ebook look | `templates/epub.css` | `make epub` |
+
+No design change requires editing a file under `content/`. That is the invariant
+this specification exists to protect.
