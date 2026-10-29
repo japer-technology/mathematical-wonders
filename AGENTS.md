@@ -70,7 +70,9 @@ looking at, then earn the definition.
 5. Add or update `symbols` for any new symbol, with `status: unverified` unless
    you have checked it.
 6. Record what is still missing in `editorial.gaps`.
-7. Run `make validate` and fix every error before you finish.
+7. Run `make proof ID=NNN` while you write — and `make watch ID=NNN` to have it
+   rebuild on every save — then `make validate` and fix every error before you
+   finish.
 
 ## 6. Status transitions
 
@@ -110,6 +112,7 @@ Work through this list and record the outcome in the front matter:
 
 ```bash
 make validate      # structural and artefact checks
+make proof ID=067  # one wonder, in the real page design (seconds)
 make all           # every format
 make book          # PDFs and cover
 make web           # site + catalogue page
