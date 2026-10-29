@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-
-
 # Mission: Transform This Repository into a World-Class Mathematical Publishing System
 
 ## Your Role
@@ -743,4 +740,3 @@ Begin by inspecting the repository in full. Then create the audit and architectu
 I want a book that someone like Eric Mourant would love.
 
 I want this to be astounding.
->>>>>>> 8f23289da0685de523812d02a4fae3dc3d336e62
