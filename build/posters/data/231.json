@@ -1,0 +1,14 @@
+{
+ "id": "231",
+ "title": "Canonical commutation relation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "[x,p]=iħ",
+ "math": "\\[x\\,p\\]= i ℏ",
+ "eq_scale": 1.0,
+ "summary": "Position and momentum operators do not commute: measuring or applying them in different orders is mathematically different.",
+ "connection": "noncommutativity ↔ quantum uncertainty.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

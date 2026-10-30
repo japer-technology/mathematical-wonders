@@ -1,0 +1,14 @@
+{
+ "id": "109",
+ "title": "Principal component analysis",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "statement",
+ "display": "principal directions = eigenvectors of covariance",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Data spread across many dimensions can often be re-expressed using a small number of directions that capture most of its variation.",
+ "connection": "high-dimensional data ↔ dominant geometric axes.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

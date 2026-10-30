@@ -1,0 +1,14 @@
+{
+ "id": "064",
+ "title": "Basel problem",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "Σ_{n≥1} 1/n² = π²/6",
+ "math": "sum_(n gt.eq 1) 1\\/n^2 = pi^2\\/6",
+ "eq_scale": 1.0,
+ "summary": "A sum formed entirely from reciprocals of integer squares produces π, a constant born from circles. Euler’s solution was an early demonstration of astonishing connections across mathematics.",
+ "connection": "integer series ↔ circle constant.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "228",
+ "title": "Born rule",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "P = |ψ|²",
+ "math": "P =\\|psi\\|^2",
+ "eq_scale": 1.0,
+ "summary": "The wavefunction does not directly give an observed outcome; its squared magnitude gives the probability density for possible outcomes.",
+ "connection": "complex amplitude ↔ probability.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

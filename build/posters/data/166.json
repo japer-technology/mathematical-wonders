@@ -1,0 +1,14 @@
+{
+ "id": "166",
+ "title": "Nyquist–Shannon sampling theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "f_s > 2f_max",
+ "math": "f_s > 2 f_(m a x)",
+ "eq_scale": 1.0,
+ "summary": "A band-limited continuous signal can be reconstructed exactly from discrete samples taken faster than twice its highest frequency.",
+ "connection": "continuous waveform ↔ discrete data.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

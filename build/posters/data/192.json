@@ -1,0 +1,14 @@
+{
+ "id": "192",
+ "title": "KAM theorem",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "statement",
+ "display": "many invariant tori survive small perturbations",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Adding weak nonlinear perturbations to an integrable Hamiltonian system does not destroy all regular motion. Under suitable conditions, many quasiperiodic trajectories survive.",
+ "connection": "chaos ↔ persistent order.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

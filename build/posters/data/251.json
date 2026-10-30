@@ -1,0 +1,14 @@
+{
+ "id": "251",
+ "title": "Lotka–Volterra equations",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "ẋ=αx-βxy, ẏ=δxy-γy",
+ "math": "dot(x) = alpha x - beta x y\\,dot(y) = delta x y - gamma y",
+ "eq_scale": 1.0,
+ "summary": "Two simple coupled equations describe idealised predator and prey populations whose interactions can produce cycles.",
+ "connection": "ecological interaction ↔ nonlinear dynamics.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

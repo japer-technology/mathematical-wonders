@@ -1,0 +1,14 @@
+{
+ "id": "212",
+ "title": "Mass–energy equivalence",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "E=mc²",
+ "math": "E = m c^2",
+ "eq_scale": 1.0,
+ "summary": "Mass is a concentrated form of energy. Even an object at rest possesses rest energy proportional to its mass.",
+ "connection": "mass ↔ energy.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

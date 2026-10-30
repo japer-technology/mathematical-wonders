@@ -1,0 +1,14 @@
+{
+ "id": "005",
+ "title": "Fundamental theorem of arithmetic",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "n = p₁^{a₁} p₂^{a₂} ··· pₖ^{aₖ}",
+ "math": "n = p_1^(a_1) p_2^(a_2) dot.op dot.op dot.op p_k^(a_k)",
+ "eq_scale": 0.78,
+ "summary": "Every positive integer greater than one factors into primes, and apart from order that factorisation is unique. Prime numbers therefore act as the irreducible atoms of ordinary arithmetic.",
+ "connection": "whole numbers ↔ prime building blocks.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

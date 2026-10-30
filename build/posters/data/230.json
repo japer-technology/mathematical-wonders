@@ -1,0 +1,14 @@
+{
+ "id": "230",
+ "title": "Heisenberg uncertainty principle",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "Δx Δp ≥ ħ/2",
+ "math": "Delta x Delta p gt.eq ℏ\\/2",
+ "eq_scale": 1.0,
+ "summary": "Position and momentum cannot simultaneously possess arbitrarily sharp distributions in a quantum state.",
+ "connection": "precision in one observable ↔ uncertainty in another.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

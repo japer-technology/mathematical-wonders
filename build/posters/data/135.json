@@ -1,0 +1,14 @@
+{
+ "id": "135",
+ "title": "Hairy-ball theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A sphere cannot be combed flat without creating at least one cowlick. Every continuous tangent vector field must vanish somewhere.",
+ "connection": "topology ↔ unavoidable singularity.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

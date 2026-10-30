@@ -1,0 +1,14 @@
+{
+ "id": "246",
+ "title": "Gibbs free energy",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "G=H-TS",
+ "math": "G = H - T S",
+ "eq_scale": 1.0,
+ "summary": "At constant temperature and pressure, spontaneous change is governed by a competition between energetic advantage and entropy.",
+ "connection": "energy ↔ entropy ↔ chemical direction.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

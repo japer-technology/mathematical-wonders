@@ -1,0 +1,14 @@
+{
+ "id": "255",
+ "title": "Holographic principle",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "statement",
+ "display": "information in a volume may scale with boundary area",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Black-hole entropy suggests that the fundamental information content of a region may be encoded on a lower-dimensional boundary rather than throughout its volume.",
+ "connection": "volume physics ↔ boundary information.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

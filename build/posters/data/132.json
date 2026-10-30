@@ -1,0 +1,14 @@
+{
+ "id": "132",
+ "title": "Jordan curve theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "simple closed curve ⇒ inside + outside",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Any non-self-intersecting closed loop in the plane divides the plane into an interior and an exterior, with the loop as their common boundary.",
+ "connection": "simple loop ↔ global separation.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

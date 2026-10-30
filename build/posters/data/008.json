@@ -1,0 +1,14 @@
+{
+ "id": "008",
+ "title": "Arithmetic progressions",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "aₙ = a₁ + (n-1)d",
+ "math": "a_n = a_1 +\\(n - 1\\)d",
+ "eq_scale": 1.0,
+ "summary": "Repeated addition produces sequences with constant differences. Their simplicity makes them a first example of how a local rule can determine an entire infinite pattern.",
+ "connection": "constant change ↔ linear structure.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

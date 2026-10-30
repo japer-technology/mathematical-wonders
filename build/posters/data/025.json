@@ -1,0 +1,14 @@
+{
+ "id": "025",
+ "title": "Vandermonde’s identity",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
+ "math": "C\\(m + n\\,r\\)= sum C\\(m\\,k\\)C\\(n\\,r - k\\)",
+ "eq_scale": 1.0,
+ "summary": "Choosing r objects from two groups can be counted directly or by conditioning on how many came from the first group. The two methods must give the same answer.",
+ "connection": "algebraic identity ↔ double counting.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

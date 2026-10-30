@@ -1,0 +1,14 @@
+{
+ "id": "150",
+ "title": "Poisson distribution",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(X=k)=e^{-λ}λ^k/k!",
+ "math": "P\\(X = k\\)= e^(- lambda) lambda^k\\/k !",
+ "eq_scale": 1.0,
+ "summary": "When many opportunities for rare independent events occur, the count often approaches a Poisson distribution.",
+ "connection": "rare events ↔ universal count law.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

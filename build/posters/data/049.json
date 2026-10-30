@@ -1,0 +1,14 @@
+{
+ "id": "049",
+ "title": "The limit",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "lim_{x→a} f(x)=L",
+ "math": "lim_(x arrow.r a) f\\(x\\)= L",
+ "eq_scale": 1.0,
+ "summary": "A limit captures what a quantity approaches even when the target point is never reached. It gives rigorous meaning to infinitesimal reasoning without requiring actual infinitesimals in the elementary theory.",
+ "connection": "approach ↔ exact value.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

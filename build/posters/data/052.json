@@ -1,0 +1,14 @@
+{
+ "id": "052",
+ "title": "Fundamental theorem of calculus",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "∫ₐᵇ f′(x)dx = f(b)-f(a)",
+ "math": "integral_a^b f'\\(x\\)d x = f\\(b\\)- f\\(a\\)",
+ "eq_scale": 1.0,
+ "summary": "Differentiation measures local change while integration accumulates it. The fundamental theorem proves that these apparently opposite operations are inverse aspects of one idea.",
+ "connection": "instantaneous change ↔ accumulated change.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

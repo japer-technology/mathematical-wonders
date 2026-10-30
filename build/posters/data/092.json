@@ -1,0 +1,14 @@
+{
+ "id": "092",
+ "title": "Prime number theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "π(x) ~ x/ln x",
+ "math": "pi\\(x\\)tilde.op x\\/ln x",
+ "eq_scale": 1.0,
+ "summary": "The primes become rarer, but their average density follows a precise logarithmic law.",
+ "connection": "apparently irregular primes ↔ smooth asymptotic law.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

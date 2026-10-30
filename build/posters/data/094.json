@@ -1,0 +1,14 @@
+{
+ "id": "094",
+ "title": "Fermat’s Last Theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "statement",
+ "display": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A statement understandable to a school student resisted proof for more than three centuries. Its eventual solution required elliptic curves, modular forms and modern algebraic geometry.",
+ "connection": "elementary equation ↔ deep modern structures.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

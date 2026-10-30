@@ -1,0 +1,14 @@
+{
+ "id": "143",
+ "title": "Classification of surfaces",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "closed surfaces = sphere with handles or nonorientable analogues",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Every compact connected surface can be reduced to a remarkably short list determined by orientability and a number of handles or cross-caps.",
+ "connection": "all possible surfaces ↔ simple classification.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

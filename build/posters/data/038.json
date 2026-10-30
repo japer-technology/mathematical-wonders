@@ -1,0 +1,14 @@
+{
+ "id": "038",
+ "title": "Area of a circle",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "A=πr²",
+ "math": "A = pi r^2",
+ "eq_scale": 1.0,
+ "summary": "Doubling a circle’s radius quadruples its area. The constant π, first encountered in circumference, unexpectedly governs area as well.",
+ "connection": "linear scale ↔ quadratic measure.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

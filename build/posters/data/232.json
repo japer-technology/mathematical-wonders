@@ -1,0 +1,14 @@
+{
+ "id": "232",
+ "title": "Pauli exclusion principle",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "statement",
+ "display": "no two identical fermions share the same complete quantum state",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Identical fermions cannot pile into one state. This forces electrons into shells and gives ordinary matter much of its structure and stability.",
+ "connection": "particle identity ↔ structure of matter.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

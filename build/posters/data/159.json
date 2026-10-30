@@ -1,0 +1,14 @@
+{
+ "id": "159",
+ "title": "Chernoff bounds",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "statement",
+ "display": "tail probabilities ≤ exponentially small bounds",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "By applying exponential moments, one can prove that large deviations of sums of independent variables are often exponentially unlikely.",
+ "connection": "moment generating functions ↔ concentration.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

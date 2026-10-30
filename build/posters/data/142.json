@@ -1,0 +1,14 @@
+{
+ "id": "142",
+ "title": "Knot invariants",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "knot → algebraic or polynomial data",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A loop knotted in three-dimensional space can be assigned quantities that remain unchanged under continuous deformation.",
+ "connection": "tangled geometry ↔ algebraic fingerprints.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

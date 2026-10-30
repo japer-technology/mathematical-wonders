@@ -1,0 +1,14 @@
+{
+ "id": "247",
+ "title": "Stefan–Boltzmann law",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "P/A=σT⁴",
+ "math": "P\\/A = sigma T^4",
+ "eq_scale": 1.0,
+ "summary": "The total thermal radiation emitted by an ideal black body rises as the fourth power of absolute temperature.",
+ "connection": "temperature ↔ radiated power.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

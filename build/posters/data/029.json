@@ -1,0 +1,14 @@
+{
+ "id": "029",
+ "title": "Hall’s marriage theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "mixed",
+ "display": "|N(S)| ≥ |S| for every S",
+ "math": "\\|N\\(S\\)\\|gt.eq\\|S\\|upright(\"for every\") S",
+ "eq_scale": 1.0,
+ "summary": "A perfect matching exists precisely when every collection on one side has access to at least as many possible partners on the other. Many local feasibility checks guarantee one global assignment.",
+ "connection": "local availability ↔ global matching.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

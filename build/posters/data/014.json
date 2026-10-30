@@ -1,0 +1,14 @@
+{
+ "id": "014",
+ "title": "Fibonacci recurrence",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "Fₙ = Fₙ₋₁ + Fₙ₋₂",
+ "math": "F_n = F_(n - 1) + F_(n - 2)",
+ "eq_scale": 1.0,
+ "summary": "Each Fibonacci number is the sum of the previous two. From that tiny recursive instruction emerge identities, growth rates and unexpected connections to matrices and the golden ratio.",
+ "connection": "recursion ↔ exponential structure.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

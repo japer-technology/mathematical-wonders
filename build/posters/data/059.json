@@ -1,0 +1,14 @@
+{
+ "id": "059",
+ "title": "Riemann integral",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "∫ₐᵇ f(x)dx = lim Σ f(xᵢ*)Δxᵢ",
+ "math": "integral_a^b f\\(x\\)d x = lim sum f\\(x_i *\\)Delta x_i",
+ "eq_scale": 0.78,
+ "summary": "Area and accumulation are defined as limits of increasingly fine sums. A continuous quantity emerges from a sequence of finite arithmetic approximations.",
+ "connection": "finite sums ↔ continuous accumulation.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "048",
+ "title": "Constructible numbers",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "statement",
+ "display": "straightedge-and-compass ⇔ field operations + square roots",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Classical geometric constructions correspond exactly to numbers obtainable by repeated arithmetic operations and square roots. Geometry therefore has an algebraic boundary.",
+ "connection": "physical construction ↔ field theory.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

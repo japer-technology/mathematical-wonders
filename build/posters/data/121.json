@@ -1,0 +1,14 @@
+{
+ "id": "121",
+ "title": "Rings and ideals",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "(R,+,×)",
+ "math": "\\(R\\,+\\,times\\)",
+ "eq_scale": 1.0,
+ "summary": "Rings abstract the arithmetic of addition and multiplication, while ideals identify the subsets compatible with quotienting.",
+ "connection": "integer arithmetic ↔ general algebraic systems.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

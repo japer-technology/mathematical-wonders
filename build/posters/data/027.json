@@ -1,0 +1,14 @@
+{
+ "id": "027",
+ "title": "Burnside’s lemma",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "mixed",
+ "display": "#orbits = (1/|G|) Σ_g |Fix(g)|",
+ "math": "\\#upright(\"orbits\") =\\(1\\/\\|G\\|\\)sum_g\\|\"Fix\"\\(g\\)\\|",
+ "eq_scale": 0.78,
+ "summary": "To count objects up to symmetry, average the number left unchanged by each symmetry operation. A difficult classification problem becomes a fixed-point count.",
+ "connection": "symmetry ↔ counting distinct objects.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

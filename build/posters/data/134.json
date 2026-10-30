@@ -1,0 +1,14 @@
+{
+ "id": "134",
+ "title": "Borsuk–Ulam theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "On a sphere, every continuous assignment of n measurements to points in n-dimensional space gives identical measurements at some pair of opposite points.",
+ "connection": "global symmetry ↔ matching antipodes.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "219",
+ "title": "Gravitational waves",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "statement",
+ "display": "ripples in spacetime curvature propagate at c",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Accelerating asymmetric masses can send disturbances through spacetime itself.",
+ "connection": "moving mass ↔ propagating geometry.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "164",
+ "title": "Shannon source-coding theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "best average code length ≈ entropy",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "No lossless compressor can systematically beat the entropy of a source, while suitable codes can approach that limit.",
+ "connection": "uncertainty ↔ compression limit.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

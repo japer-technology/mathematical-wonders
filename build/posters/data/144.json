@@ -1,0 +1,14 @@
+{
+ "id": "144",
+ "title": "Poincaré conjecture and Ricci flow",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "simply connected closed 3-manifold ⇒ 3-sphere",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Perelman proved that a three-dimensional space with the topology expected of a sphere really is a 3-sphere, using a geometric evolution equation called Ricci flow.",
+ "connection": "topology ↔ evolving curvature.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

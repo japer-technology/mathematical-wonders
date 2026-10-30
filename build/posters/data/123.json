@@ -1,0 +1,14 @@
+{
+ "id": "123",
+ "title": "Fundamental theorem of finite abelian groups",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "finite abelian groups decompose into cyclic prime-power pieces",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Every finite commutative group can be built in an essentially unique way from simple cyclic components.",
+ "connection": "complicated finite symmetry ↔ canonical building blocks.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

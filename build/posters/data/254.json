@@ -1,0 +1,14 @@
+{
+ "id": "254",
+ "title": "Black–Scholes equation",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "∂V/∂t + ½σ²S²V_{SS}+rSV_S-rV=0",
+ "math": "partial V\\/partial t + 1 / 2 sigma^2 S^2 V_(S S) + r S V_S - r V = 0",
+ "eq_scale": 0.78,
+ "summary": "Under idealised assumptions, a derivative’s price can be determined by constructing a continuously rebalanced portfolio that removes local risk.",
+ "connection": "random price motion ↔ deterministic PDE.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

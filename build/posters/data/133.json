@@ -1,0 +1,14 @@
+{
+ "id": "133",
+ "title": "Brouwer fixed-point theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "mixed",
+ "display": "continuous f:Bⁿ→Bⁿ ⇒ ∃x, f(x)=x",
+ "math": "upright(\"continuous\") f : B^n arrow.r B^n arrow.r.double exists x\\,f\\(x\\)= x",
+ "eq_scale": 0.78,
+ "summary": "Any continuous transformation of a solid ball into itself must leave at least one point fixed.",
+ "connection": "continuity ↔ unavoidable fixed point.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

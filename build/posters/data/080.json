@@ -1,0 +1,14 @@
+{
+ "id": "080",
+ "title": "Picard’s theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "statement",
+ "display": "near an essential singularity, almost every complex value occurs infinitely often",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Essential singularities are not merely badly behaved: arbitrarily close to one, an analytic function takes nearly every possible complex value again and again.",
+ "connection": "tiny neighbourhood ↔ near-total value range.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

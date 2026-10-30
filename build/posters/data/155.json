@@ -1,0 +1,14 @@
+{
+ "id": "155",
+ "title": "Brownian motion",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "W_t",
+ "math": "W_t",
+ "eq_scale": 1.0,
+ "summary": "Brownian motion is a continuous random path with independent Gaussian increments. It is mathematically nowhere smooth despite being continuous everywhere.",
+ "connection": "continuous motion ↔ pure randomness.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

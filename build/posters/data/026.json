@@ -1,0 +1,14 @@
+{
+ "id": "026",
+ "title": "Möbius inversion",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "g(n)=Σ_{d|n} f(d) ⇔ f(n)=Σ_{d|n} μ(d)g(n/d)",
+ "math": "g\\(n\\)= sum_(d\\|n) f\\(d\\)arrow.l.r.double f\\(n\\)= sum_(d\\|n) mu\\(d\\)g\\(n\\/d\\)",
+ "eq_scale": 0.78,
+ "summary": "A sum taken over all divisors of an integer can be inverted using the Möbius function. Information blurred across divisibility relations can therefore be recovered exactly.",
+ "connection": "divisor sums ↔ inversion.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

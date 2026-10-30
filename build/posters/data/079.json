@@ -1,0 +1,14 @@
+{
+ "id": "079",
+ "title": "Analytic continuation",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "statement",
+ "display": "local analytic definition ⇒ potentially larger unique function",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A function known only in one region can sometimes be extended uniquely far beyond its original formula’s range.",
+ "connection": "local series ↔ global analytic object.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

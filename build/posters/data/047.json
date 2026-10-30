@@ -1,0 +1,14 @@
+{
+ "id": "047",
+ "title": "Euler line",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "statement",
+ "display": "O, G, N, H are collinear",
+ "math": "",
+ "eq_scale": 1.0,
+ "summary": "In a non-equilateral triangle, the circumcentre, centroid, nine-point centre and orthocentre lie on a single line in a fixed relationship.",
+ "connection": "different geometric centres ↔ one hidden alignment.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

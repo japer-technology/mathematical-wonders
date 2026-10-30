@@ -1,0 +1,14 @@
+{
+ "id": "033",
+ "title": "Pythagorean theorem",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "a²+b²=c²",
+ "math": "a^2 + b^2 = c^2",
+ "eq_scale": 1.0,
+ "summary": "For a right triangle, the square on the hypotenuse equals the sum of the squares on the other two sides. Distance in flat Euclidean space is therefore encoded algebraically.",
+ "connection": "geometry ↔ algebra.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

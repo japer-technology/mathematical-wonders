@@ -1,0 +1,14 @@
+{
+ "id": "205",
+ "title": "Faraday’s law",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "∮ E·dl = -dΦ_B/dt",
+ "math": "integral.cont E dot.op d l = - d Phi_B\\/d t",
+ "eq_scale": 1.0,
+ "summary": "A changing magnetic flux creates a circulating electric field. Magnetism in motion becomes electricity.",
+ "connection": "changing magnetism ↔ induced electric field.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

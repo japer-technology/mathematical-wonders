@@ -1,0 +1,14 @@
+{
+ "id": "112",
+ "title": "Perron–Frobenius theorem",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "statement",
+ "display": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Matrices with positive entries possess a distinguished largest eigenvalue and a corresponding positive direction.",
+ "connection": "positivity ↔ dominant long-term behaviour.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

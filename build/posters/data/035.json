@@ -1,0 +1,14 @@
+{
+ "id": "035",
+ "title": "Law of sines",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "a/sin A = b/sin B = c/sin C = 2R",
+ "math": "a\\/sin A = b\\/sin B = c\\/sin C = 2 R",
+ "eq_scale": 0.78,
+ "summary": "Every side of a triangle is proportional to the sine of its opposite angle. A triangle’s linear dimensions and angular structure are therefore locked together.",
+ "connection": "length ↔ angle.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

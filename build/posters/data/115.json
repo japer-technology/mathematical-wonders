@@ -1,0 +1,14 @@
+{
+ "id": "115",
+ "title": "Cayley’s theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "every group ≅ a permutation group",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Every abstract group can be represented concretely as permutations of some set. Abstract symmetry is therefore always expressible as rearrangement.",
+ "connection": "abstract algebra ↔ permutations.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

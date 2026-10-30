@@ -1,0 +1,14 @@
+{
+ "id": "241",
+ "title": "Ideal gas law",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "PV=nRT",
+ "math": "P V = n R T",
+ "eq_scale": 1.0,
+ "summary": "Pressure, volume, temperature and amount of gas are linked by a simple equation. Statistical mechanics later explained these macroscopic variables in terms of enormous numbers of moving molecules.",
+ "connection": "molecular motion ↔ bulk thermodynamics.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

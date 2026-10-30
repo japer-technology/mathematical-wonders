@@ -1,0 +1,14 @@
+{
+ "id": "244",
+ "title": "Boltzmann entropy",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "S=k_B ln Ω",
+ "math": "S = k_B ln Omega",
+ "eq_scale": 1.0,
+ "summary": "Entropy is the logarithm of the number of microscopic arrangements compatible with a macroscopic state.",
+ "connection": "microscopic multiplicity ↔ macroscopic entropy.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

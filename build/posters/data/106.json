@@ -1,0 +1,14 @@
+{
+ "id": "106",
+ "title": "QR decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=QR",
+ "math": "A = Q R",
+ "eq_scale": 1.0,
+ "summary": "A matrix can be separated into an orthogonal part and a triangular part, cleanly distinguishing rotation-like behaviour from coordinate scaling.",
+ "connection": "matrix ↔ orthogonal structure + triangular structure.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

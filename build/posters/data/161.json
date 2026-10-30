@@ -1,0 +1,14 @@
+{
+ "id": "161",
+ "title": "Shannon entropy",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "H(X)=-Σ p(x)log₂p(x)",
+ "math": "H\\(X\\)= - sum p\\(x\\)log_2 p\\(x\\)",
+ "eq_scale": 1.0,
+ "summary": "Entropy measures the average uncertainty in a random variable. More possible surprises mean more information is required to specify the outcome.",
+ "connection": "uncertainty ↔ information.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "179",
+ "title": "Sturm–Liouville theory",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "-(py′)′+qy=λwy",
+ "math": "-\\(p y'\\)' + q y = lambda w y",
+ "eq_scale": 1.0,
+ "summary": "Boundary-value differential equations generate orthogonal families of eigenfunctions, much as symmetric matrices generate orthogonal eigenvectors.",
+ "connection": "differential operators ↔ linear-algebra spectra.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

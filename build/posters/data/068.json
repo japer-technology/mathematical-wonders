@@ -1,0 +1,14 @@
+{
+ "id": "068",
+ "title": "Polar representation",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "z = re^{iθ}",
+ "math": "z = r e^(i theta)",
+ "eq_scale": 1.0,
+ "summary": "Every nonzero complex number can be described by a magnitude and an angle. Multiplication then multiplies magnitudes and adds angles.",
+ "connection": "complex multiplication ↔ scaling and rotation.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

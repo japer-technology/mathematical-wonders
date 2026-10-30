@@ -1,0 +1,14 @@
+{
+ "id": "041",
+ "title": "Angle-addition formulas",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "cos(a+b)=cos a cos b-sin a sin b",
+ "math": "cos\\(a + b\\)= cos a cos b - sin a sin b",
+ "eq_scale": 0.78,
+ "summary": "The trigonometric functions of a combined rotation can be expressed using the functions of the original rotations. Rotation therefore possesses a compositional algebra.",
+ "connection": "rotation composition ↔ algebraic identities.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

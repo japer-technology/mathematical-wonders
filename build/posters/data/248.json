@@ -1,0 +1,14 @@
+{
+ "id": "248",
+ "title": "Fluctuation–dissipation theorem",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "statement",
+ "display": "equilibrium fluctuations ↔ linear response",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The spontaneous microscopic fluctuations of a system at equilibrium contain the information needed to predict how it will respond to small external disturbances.",
+ "connection": "noise ↔ response.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

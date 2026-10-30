@@ -1,0 +1,14 @@
+{
+ "id": "157",
+ "title": "Markov’s inequality",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(X≥a) ≤ E[X]/a",
+ "math": "P\\(X gt.eq a\\)lt.eq E\\[X\\]\\/a",
+ "eq_scale": 1.0,
+ "summary": "Knowing only the mean of a nonnegative random variable already limits how often it can take very large values.",
+ "connection": "average size ↔ tail probability.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "129",
+ "title": "Euler characteristic",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "χ = V-E+F",
+ "math": "chi = V - E + F",
+ "eq_scale": 1.0,
+ "summary": "For a convex polyhedron, vertices minus edges plus faces always equals two. The same idea extends far beyond polyhedra as a topological invariant.",
+ "connection": "combinatorial counts ↔ shape.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

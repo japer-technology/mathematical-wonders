@@ -1,0 +1,14 @@
+{
+ "id": "158",
+ "title": "Chebyshev’s inequality",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(|X-μ|≥kσ) ≤ 1/k²",
+ "math": "P\\(\\|X - mu\\|gt.eq k sigma\\)lt.eq 1\\/k^2",
+ "eq_scale": 1.0,
+ "summary": "Variance alone bounds the probability of being far from the mean, regardless of the detailed distribution.",
+ "connection": "spread ↔ guaranteed concentration.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

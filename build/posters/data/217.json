@@ -1,0 +1,14 @@
+{
+ "id": "217",
+ "title": "Schwarzschild solution",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "r_s=2GM/c²",
+ "math": "r_s = 2 G M\\/c^2",
+ "eq_scale": 1.0,
+ "summary": "The simplest exact vacuum solution around a spherical mass contains an event horizon when the object is sufficiently compact.",
+ "connection": "ordinary gravity equations ↔ black holes.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

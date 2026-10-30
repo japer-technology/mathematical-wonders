@@ -1,0 +1,14 @@
+{
+ "id": "018",
+ "title": "Viète’s formulas",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "r₁+r₂ = -b/a, r₁r₂ = c/a",
+ "math": "r_1 + r_2 = - b\\/a\\,r_1 r_2 = c\\/a",
+ "eq_scale": 1.0,
+ "summary": "A polynomial’s coefficients contain symmetric information about its roots. One need not solve the equation to know sums and products of those solutions.",
+ "connection": "visible coefficients ↔ hidden roots.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

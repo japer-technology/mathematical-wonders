@@ -1,0 +1,14 @@
+{
+ "id": "071",
+ "title": "Complex logarithm",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "log z = ln|z| + i(arg z + 2πk)",
+ "math": "log z = ln\\|z\\|+ i\\(arg z + 2 pi k\\)",
+ "eq_scale": 0.78,
+ "summary": "Because an angle can wrap around a circle any number of times, the complex logarithm is naturally multivalued.",
+ "connection": "periodic geometry ↔ multivalued analysis.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

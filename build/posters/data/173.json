@@ -1,0 +1,14 @@
+{
+ "id": "173",
+ "title": "Gödel’s first incompleteness theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Any consistent formal system capable of expressing basic arithmetic contains statements that are true but cannot be proved using the system’s own rules.",
+ "connection": "formal proof ↔ unavoidable incompleteness.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

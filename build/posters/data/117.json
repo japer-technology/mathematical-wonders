@@ -1,0 +1,14 @@
+{
+ "id": "117",
+ "title": "Class equation",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "|G|=|Z(G)|+Σ [G:C_G(xᵢ)]",
+ "math": "\\|G\\|=\\|Z\\(G\\)\\|+ sum\\[G : C_G\\(x_i\\)\\]",
+ "eq_scale": 1.0,
+ "summary": "A finite group can be decomposed according to conjugacy classes, separating central elements from noncentral symmetry types.",
+ "connection": "internal symmetry ↔ arithmetic decomposition.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

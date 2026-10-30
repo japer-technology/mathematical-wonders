@@ -1,0 +1,14 @@
+{
+ "id": "131",
+ "title": "Gauss–Bonnet theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "mixed",
+ "display": "∫ K dA + boundary terms = 2πχ",
+ "math": "integral K d A + upright(\"boundary terms\") = 2 pi chi",
+ "eq_scale": 0.78,
+ "summary": "Total curvature over a surface is tied to its topology through the Euler characteristic.",
+ "connection": "local curvature ↔ global topology.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

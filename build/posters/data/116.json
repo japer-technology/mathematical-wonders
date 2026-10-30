@@ -1,0 +1,14 @@
+{
+ "id": "116",
+ "title": "Orbit–stabiliser theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "|G|=|Orb(x)|·|Stab(x)|",
+ "math": "\\|G\\|=\\|\"Orb\"\\(x\\)\\|dot.op\\|\"Stab\"\\(x\\)\\|",
+ "eq_scale": 1.0,
+ "summary": "When a group acts on an object, the number of places the object can move and the number of symmetries that leave it fixed multiply to the group size.",
+ "connection": "motion ↔ remaining symmetry.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

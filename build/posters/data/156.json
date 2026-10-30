@@ -1,0 +1,14 @@
+{
+ "id": "156",
+ "title": "Jensen’s inequality",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "statement",
+ "display": "φ(E[X]) ≤ E[φ(X)] for convex φ",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "For a convex function, applying the function after averaging gives no more than averaging after applying the function.",
+ "connection": "convex geometry ↔ expectations.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

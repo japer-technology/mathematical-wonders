@@ -1,0 +1,14 @@
+{
+ "id": "012",
+ "title": "Binomial theorem",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "(x+y)ⁿ = Σ C(n,k)x^{n-k}yᵏ",
+ "math": "\\(x + y\\)^n = sum C\\(n\\,k\\)x^(n - k) y^k",
+ "eq_scale": 1.0,
+ "summary": "The coefficients in an algebraic expansion are exactly the numbers that count ways of choosing objects. Algebra and combinatorics therefore meet inside a familiar power.",
+ "connection": "polynomial expansion ↔ counting.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

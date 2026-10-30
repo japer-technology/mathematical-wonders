@@ -1,0 +1,14 @@
+{
+ "id": "218",
+ "title": "Gravitational time dilation",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "statement",
+ "display": "clocks deeper in gravity run slower relative to distant clocks",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "The rate at which time passes depends on gravitational potential. Time is therefore part of the gravitational phenomenon.",
+ "connection": "gravity ↔ clock rate.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

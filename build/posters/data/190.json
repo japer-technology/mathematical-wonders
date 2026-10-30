@@ -1,0 +1,14 @@
+{
+ "id": "190",
+ "title": "Feigenbaum universality",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "δ≈4.6692016…",
+ "math": "delta approx 4.6692016 dots.h",
+ "eq_scale": 1.0,
+ "summary": "Many unrelated nonlinear systems approach chaos through period doubling at ratios governed by the same universal constant.",
+ "connection": "different nonlinear systems ↔ identical scaling law.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

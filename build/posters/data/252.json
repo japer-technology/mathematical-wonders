@@ -1,0 +1,14 @@
+{
+ "id": "252",
+ "title": "Price equation",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "Δz̄ = Cov(w,z)/w̄ + E[wΔz]/w̄",
+ "math": "Delta macron(z) = \"Cov\"\\(w\\,z\\)\\/macron(w) + E\\[w Delta z\\]\\/macron(w)",
+ "eq_scale": 0.78,
+ "summary": "Evolutionary change can be decomposed into a selection term and a transmission term. The equation is an accounting identity rather than a specific biological mechanism.",
+ "connection": "selection ↔ statistical covariance.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

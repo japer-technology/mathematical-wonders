@@ -1,0 +1,14 @@
+{
+ "id": "139",
+ "title": "Cohomology",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "Hⁿ(X)",
+ "math": "H^n\\(X\\)",
+ "eq_scale": 1.0,
+ "summary": "Cohomology is dual to homology but carries additional algebraic structure, including products that reveal how topological features interact.",
+ "connection": "topology ↔ algebraic multiplication.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

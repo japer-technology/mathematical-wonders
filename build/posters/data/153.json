@@ -1,0 +1,14 @@
+{
+ "id": "153",
+ "title": "Central limit theorem",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "statement",
+ "display": "normalised sums ⇒ Gaussian distribution",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Under broad conditions, sums of many independent random contributions become approximately normal regardless of the detailed distribution of each contribution.",
+ "connection": "diverse randomness ↔ one universal form.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

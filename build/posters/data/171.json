@@ -1,0 +1,14 @@
+{
+ "id": "171",
+ "title": "Church–Turing thesis",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "effectively calculable ≈ Turing-computable",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Many independently invented models of computation turned out to have the same power, suggesting that they capture a natural boundary of algorithmic calculation.",
+ "connection": "different computational formalisms ↔ one notion of computability.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

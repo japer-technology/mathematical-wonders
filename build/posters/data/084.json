@@ -1,0 +1,14 @@
+{
+ "id": "084",
+ "title": "Chinese remainder theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "statement",
+ "display": "x mod coprime moduli ↔ unique x mod their product",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A collection of compatible remainder conditions can be assembled into a single solution modulo the product of the moduli.",
+ "connection": "local modular data ↔ one global integer.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

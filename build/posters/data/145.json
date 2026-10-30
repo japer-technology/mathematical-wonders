@@ -1,0 +1,14 @@
+{
+ "id": "145",
+ "title": "Kolmogorov probability axioms",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "mixed",
+ "display": "P(Ω)=1, P(A)≥0, countable additivity",
+ "math": "P\\(Omega\\)= 1\\,P\\(A\\)gt.eq 0\\,upright(\"countable additivity\")",
+ "eq_scale": 0.78,
+ "summary": "Probability can be built rigorously as a measure on events rather than as vague intuition about chance.",
+ "connection": "uncertainty ↔ measure theory.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

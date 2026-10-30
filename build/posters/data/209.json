@@ -1,0 +1,14 @@
+{
+ "id": "209",
+ "title": "Lorentz transformation",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "x′=γ(x-vt), t′=γ(t-vx/c²)",
+ "math": "x' = gamma\\(x - v t\\)\\,t' = gamma\\(t - v x\\/c^2\\)",
+ "eq_scale": 1.0,
+ "summary": "Space and time coordinates mix when observers move relative to one another. The transformation preserves the speed of light rather than ordinary notions of absolute time.",
+ "connection": "space ↔ time.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

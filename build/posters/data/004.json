@@ -1,0 +1,14 @@
+{
+ "id": "004",
+ "title": "Euclidean algorithm",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "gcd(a,b) = gcd(b, a mod b)",
+ "math": "gcd\\(a\\,b\\)= gcd\\(b\\,a med mod med b\\)",
+ "eq_scale": 1.0,
+ "summary": "The greatest common divisor of two integers can be found by repeatedly replacing the larger problem with a smaller remainder problem. The method is more than two millennia old and remains extremely efficient.",
+ "connection": "division remainders ↔ common structure.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

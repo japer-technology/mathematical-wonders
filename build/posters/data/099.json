@@ -1,0 +1,14 @@
+{
+ "id": "099",
+ "title": "Rank–nullity theorem",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "dim V = rank T + nullity T",
+ "math": "dim V = \"rank\" T + \"nullity\" T",
+ "eq_scale": 1.0,
+ "summary": "For a linear map, the dimensions of what survives and what collapses add to the dimension of the original space.",
+ "connection": "constraints ↔ degrees of freedom.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

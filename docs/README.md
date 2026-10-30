@@ -15,6 +15,7 @@ is `README.md`; this page is the map.
 | [`05-progress.md`](05-progress.md) | What was built, phase by phase, and what is deliberately unfinished |
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
 | [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |
+| [`08-corpus-enhancement-plan.md`](08-corpus-enhancement-plan.md) | Proposed research, writing and review programme for bringing every entry to exemplar depth |
 | [`../design/DESIGN.md`](../design/DESIGN.md) | Typography, colour, grid, poster and cover specifications |
 | [`../AGENTS.md`](../AGENTS.md) | Operating instructions for AI assistants |
 

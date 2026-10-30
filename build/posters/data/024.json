@@ -1,0 +1,14 @@
+{
+ "id": "024",
+ "title": "Catalan numbers",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "Cₙ = (1/(n+1)) C(2n,n)",
+ "math": "C_n =\\(1\\/\\(n + 1\\)\\)C\\(2 n\\,n\\)",
+ "eq_scale": 1.0,
+ "summary": "The same sequence counts triangulations, balanced parentheses, binary trees, lattice paths and many other structures that look unrelated.",
+ "connection": "one integer sequence ↔ many combinatorial shapes.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

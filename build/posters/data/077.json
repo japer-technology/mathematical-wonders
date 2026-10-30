@@ -1,0 +1,14 @@
+{
+ "id": "077",
+ "title": "Argument principle",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "Δarg f = 2π(Z-P)",
+ "math": "Delta arg f = 2 pi\\(Z - P\\)",
+ "eq_scale": 1.0,
+ "summary": "As a complex function winds around zero, the change in its argument counts zeros minus poles inside a contour.",
+ "connection": "geometric winding ↔ algebraic root counting.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

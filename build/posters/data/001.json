@@ -1,0 +1,14 @@
+{
+ "id": "001",
+ "title": "Peano axioms",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "0 ∈ ℕ, S(n) ≠ 0, S(m)=S(n) ⇒ m=n, and induction",
+ "math": "\\(P\\(0\\)and forall n\\(P\\(n\\)arrow.r.double P\\(n + 1\\)\\)\\)arrow.r.double forall n P\\(n\\)",
+ "eq_scale": 0.6,
+ "summary": "Arithmetic feels like the ground floor of mathematics, the one thing that does not have to be justified.",
+ "connection": "ordinary counting ↔ formal logic",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

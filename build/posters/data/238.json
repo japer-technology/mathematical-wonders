@@ -1,0 +1,14 @@
+{
+ "id": "238",
+ "title": "Yang–Mills theory",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "F=dA+A∧A",
+ "math": "F = d A + A and A",
+ "eq_scale": 1.0,
+ "summary": "Gauge fields associated with noncommuting symmetry groups provide the mathematical structure for the strong and weak nuclear interactions.",
+ "connection": "local symmetry ↔ force fields.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

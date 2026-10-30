@@ -1,0 +1,14 @@
+{
+ "id": "078",
+ "title": "Riemann mapping theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "statement",
+ "display": "simply connected proper planar domains ≅ unit disk conformally",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Every simply connected open region of the complex plane, apart from the whole plane, can be conformally reshaped into the unit disk.",
+ "connection": "wildly different shapes ↔ one canonical geometry.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

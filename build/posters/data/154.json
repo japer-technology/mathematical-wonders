@@ -1,0 +1,14 @@
+{
+ "id": "154",
+ "title": "Markov chains",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "mixed",
+ "display": "P(X_{n+1}|past)=P(X_{n+1}|X_n)",
+ "math": "P\\(X_(n + 1)\\|upright(\"past\")\\)= P\\(X_(n + 1)\\|X_n\\)",
+ "eq_scale": 0.78,
+ "summary": "In a Markov chain, the next state depends on the present state but not on the full history. Simple local transition probabilities can generate rich long-term behaviour.",
+ "connection": "memoryless local rules ↔ global dynamics.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

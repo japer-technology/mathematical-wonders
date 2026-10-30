@@ -1,0 +1,14 @@
+{
+ "id": "206",
+ "title": "Lorentz force",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "F=q(E+v×B)",
+ "math": "F = q\\(E + v times B\\)",
+ "eq_scale": 1.0,
+ "summary": "Electric and magnetic fields combine to determine the force on a moving charge. The magnetic part acts perpendicular to motion.",
+ "connection": "fields ↔ charged-particle trajectories.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

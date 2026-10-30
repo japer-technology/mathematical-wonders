@@ -1,0 +1,14 @@
+{
+ "id": "196",
+ "title": "Conservation of energy",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "statement",
+ "display": "total energy = constant in an isolated system",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Energy changes form—motion, heat, chemical, field energy—but the total remains constant in an isolated system.",
+ "connection": "many physical forms ↔ one conserved quantity.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

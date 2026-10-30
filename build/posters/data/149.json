@@ -1,0 +1,14 @@
+{
+ "id": "149",
+ "title": "Binomial distribution",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(X=k)=C(n,k)p^k(1-p)^{n-k}",
+ "math": "P\\(X = k\\)= C\\(n\\,k\\)p^k\\(1 - p\\)^(n - k)",
+ "eq_scale": 0.78,
+ "summary": "Repeated independent yes/no trials produce a universal probability law determined only by the number of trials and the success probability.",
+ "connection": "simple repeated events ↔ predictable distribution.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

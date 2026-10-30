@@ -1,0 +1,14 @@
+{
+ "id": "177",
+ "title": "Picard–Lindelöf theorem",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "statement",
+ "display": "Lipschitz conditions ⇒ local existence and uniqueness",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A differential equation does not automatically define one predictable future. Under suitable smoothness conditions, however, an initial state determines a unique local solution.",
+ "connection": "local rule + initial state ↔ unique evolution.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

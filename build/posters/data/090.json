@@ -1,0 +1,14 @@
+{
+ "id": "090",
+ "title": "Euler product for the zeta function",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "ζ(s)=∏ₚ(1-p^{-s})^{-1}",
+ "math": "zeta\\(s\\)= product_p\\(1 - p^(- s)\\)^(- 1)",
+ "eq_scale": 1.0,
+ "summary": "An infinite sum over all positive integers factors into a product over primes. Unique factorisation becomes an analytic identity.",
+ "connection": "all integers ↔ prime numbers.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "057",
+ "title": "Change of variables and Jacobians",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "dV = |det J| du",
+ "math": "d V =\\|det J\\|d u",
+ "eq_scale": 1.0,
+ "summary": "When coordinates are changed, volumes stretch by the determinant of the derivative matrix. Local linear algebra determines how integration must be corrected.",
+ "connection": "coordinate transformation ↔ volume scaling.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

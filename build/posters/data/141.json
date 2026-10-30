@@ -1,0 +1,14 @@
+{
+ "id": "141",
+ "title": "Generalised Stokes theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "∫_{∂M} ω = ∫_M dω",
+ "math": "integral_(partial M) omega = integral_M d omega",
+ "eq_scale": 1.0,
+ "summary": "Many famous theorems—fundamental theorem of calculus, Green, Gauss and classical Stokes—are manifestations of one statement relating a region to its boundary.",
+ "connection": "interior derivative ↔ boundary integral.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "210",
+ "title": "Spacetime interval",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "s²=c²t²-x²-y²-z²",
+ "math": "s^2 = c^2 t^2 - x^2 - y^2 - z^2",
+ "eq_scale": 1.0,
+ "summary": "Observers can disagree about distances and elapsed times yet agree on a combined spacetime interval.",
+ "connection": "relative space/time measurements ↔ invariant geometry.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

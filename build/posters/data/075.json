@@ -1,0 +1,14 @@
+{
+ "id": "075",
+ "title": "Liouville’s theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "statement",
+ "display": "bounded entire ⇒ constant",
+ "math": "",
+ "eq_scale": 1.0,
+ "summary": "A complex function that is analytic everywhere and bounded cannot vary at all. Global boundedness plus analyticity forces total rigidity.",
+ "connection": "boundedness ↔ constancy.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

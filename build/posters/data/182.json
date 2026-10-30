@@ -1,0 +1,14 @@
+{
+ "id": "182",
+ "title": "Poisson equation",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∇²φ=f",
+ "math": "nabla^2 phi = f",
+ "eq_scale": 1.0,
+ "summary": "When sources are present, they appear as the Laplacian of a potential. The geometry of a field is therefore tied directly to the distribution creating it.",
+ "connection": "sources ↔ fields.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

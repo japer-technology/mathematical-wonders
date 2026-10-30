@@ -1,0 +1,14 @@
+{
+ "id": "028",
+ "title": "Pólya enumeration theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "statement",
+ "display": "cycle structure + generating functions ⇒ pattern counts",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Pólya extended Burnside’s idea to count colourings and configurations systematically by their symmetry types. It combines group actions with generating functions.",
+ "connection": "group symmetry ↔ combinatorial enumeration.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

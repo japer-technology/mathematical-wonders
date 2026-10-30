@@ -1,0 +1,14 @@
+{
+ "id": "175",
+ "title": "Kolmogorov complexity",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "K(x)=length of shortest program producing x",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The complexity of an object can be defined as the size of its shortest effective description. A string is algorithmically random if it cannot be substantially compressed.",
+ "connection": "description length ↔ complexity.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

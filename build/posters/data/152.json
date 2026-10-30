@@ -1,0 +1,14 @@
+{
+ "id": "152",
+ "title": "Law of large numbers",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "statement",
+ "display": "sample mean → expected value",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Individual outcomes remain random, yet the average of many independent observations stabilises near the true expectation.",
+ "connection": "random events ↔ predictable averages.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

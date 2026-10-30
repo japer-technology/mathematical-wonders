@@ -1,0 +1,14 @@
+{
+ "id": "195",
+ "title": "Kepler’s third law",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "T²∝a³",
+ "math": "T^2 prop a^3",
+ "eq_scale": 1.0,
+ "summary": "The square of an orbital period is proportional to the cube of the orbit’s characteristic size.",
+ "connection": "orbital time ↔ orbital scale.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

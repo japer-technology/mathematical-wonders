@@ -1,0 +1,14 @@
+{
+ "id": "039",
+ "title": "Circumference of a circle",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "C=2πr",
+ "math": "C = 2 pi r",
+ "eq_scale": 1.0,
+ "summary": "All circles, regardless of size, share the same ratio between circumference and diameter. That invariant ratio is π.",
+ "connection": "all circles ↔ one universal constant.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

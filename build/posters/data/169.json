@@ -1,0 +1,14 @@
+{
+ "id": "169",
+ "title": "Fast Fourier transform",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "DFT in O(n log n) rather than O(n²)",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The discrete Fourier transform can be reorganised to exploit symmetry and repeated subproblems, reducing computation dramatically.",
+ "connection": "mathematical symmetry ↔ computational speed.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

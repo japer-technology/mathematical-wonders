@@ -1,0 +1,14 @@
+{
+ "id": "184",
+ "title": "Wave equation",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∂²u/∂t²=c²∇²u",
+ "math": "partial^2 u\\/partial t^2 = c^2 nabla^2 u",
+ "eq_scale": 1.0,
+ "summary": "Strings, sound, electromagnetic waves and many other disturbances obey the same second-order relationship between time and space.",
+ "connection": "different physical waves ↔ one equation.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

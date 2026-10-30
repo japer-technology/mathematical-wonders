@@ -1,0 +1,14 @@
+{
+ "id": "124",
+ "title": "Galois theory",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "polynomial roots ↔ symmetry group",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A polynomial’s solvability by radicals is governed not by clever manipulation of coefficients but by the symmetry group of its roots.",
+ "connection": "equations ↔ symmetry.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

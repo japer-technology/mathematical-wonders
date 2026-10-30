@@ -1,0 +1,14 @@
+{
+ "id": "234",
+ "title": "Dirac equation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "(iγ^μ∂_μ-m)ψ=0",
+ "math": "\\(i gamma^mu partial_mu - m\\)psi = 0",
+ "eq_scale": 1.0,
+ "summary": "Dirac found a relativistic wave equation for electrons that naturally incorporated spin.",
+ "connection": "quantum mechanics ↔ special relativity.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

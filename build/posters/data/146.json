@@ -1,0 +1,14 @@
+{
+ "id": "146",
+ "title": "Bayes’ theorem",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(A|B)=P(B|A)P(A)/P(B)",
+ "math": "P\\(A\\|B\\)= P\\(B\\|A\\)P\\(A\\)\\/P\\(B\\)",
+ "eq_scale": 1.0,
+ "summary": "Bayes’ theorem reverses conditioning: evidence B changes the probability assigned to hypothesis A.",
+ "connection": "evidence ↔ updated belief.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

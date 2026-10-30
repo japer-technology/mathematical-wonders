@@ -1,0 +1,14 @@
+{
+ "id": "147",
+ "title": "Law of total probability",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(B)=Σ P(B|Aᵢ)P(Aᵢ)",
+ "math": "P\\(B\\)= sum P\\(B\\|A_i\\)P\\(A_i\\)",
+ "eq_scale": 1.0,
+ "summary": "An uncertain outcome can be analysed by dividing the world into mutually exclusive cases and averaging the conditional probabilities.",
+ "connection": "complex uncertainty ↔ simpler conditional pieces.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

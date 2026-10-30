@@ -1,0 +1,14 @@
+{
+ "id": "069",
+ "title": "De Moivre’s theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "(cos θ+i sin θ)ⁿ = cos nθ+i sin nθ",
+ "math": "\\(cos theta + i sin theta\\)^n = cos n theta + i sin n theta",
+ "eq_scale": 0.78,
+ "summary": "Raising a unit complex number to a power multiplies its angle. Repeated multiplication becomes repeated rotation.",
+ "connection": "powers ↔ angular multiplication.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

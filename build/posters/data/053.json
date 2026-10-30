@@ -1,0 +1,14 @@
+{
+ "id": "053",
+ "title": "Mean value theorem",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "f′(c)=[f(b)-f(a)]/(b-a)",
+ "math": "f'\\(c\\)=\\[f\\(b\\)- f\\(a\\)\\]\\/\\(b - a\\)",
+ "eq_scale": 1.0,
+ "summary": "For a smooth function, some instantaneous slope must equal the average slope over an interval. A global change therefore guarantees a matching local behaviour somewhere inside.",
+ "connection": "global average ↔ local derivative.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

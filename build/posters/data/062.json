@@ -1,0 +1,14 @@
+{
+ "id": "062",
+ "title": "Gamma function",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "Γ(z)=∫₀∞ t^{z-1}e^{-t}dt",
+ "math": "Gamma\\(z\\)= integral_0 oo t^(z - 1) e^(- t) d t",
+ "eq_scale": 1.0,
+ "summary": "The factorial, apparently defined only for whole numbers, extends naturally to a smooth function on much of the complex plane with Γ(n)=(n−1)!.",
+ "connection": "discrete factorial ↔ continuous function.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "122",
+ "title": "Finite fields",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "GF(pⁿ)",
+ "math": "G F\\(p^n\\)",
+ "eq_scale": 1.0,
+ "summary": "There exist perfectly consistent number systems with finitely many elements in which addition, subtraction, multiplication and division by nonzero elements all work.",
+ "connection": "finite sets ↔ full field arithmetic.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

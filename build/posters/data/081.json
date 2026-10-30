@@ -1,0 +1,14 @@
+{
+ "id": "081",
+ "title": "Modular arithmetic",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "a ≡ b (mod n)",
+ "math": "a equiv b\\(med mod med n\\)",
+ "eq_scale": 1.0,
+ "summary": "Numbers can be treated as equivalent when they leave the same remainder after division by n. Arithmetic then takes place on a finite cycle.",
+ "connection": "ordinary integers ↔ cyclic structure.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

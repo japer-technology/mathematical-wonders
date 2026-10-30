@@ -1,0 +1,14 @@
+{
+ "id": "249",
+ "title": "Jarzynski equality",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "⟨e^{-βW}⟩ = e^{-βΔF}",
+ "math": "chevron.l e^(- beta W) chevron.r = e^(- beta Delta F)",
+ "eq_scale": 1.0,
+ "summary": "Even for processes driven far from equilibrium, an exponential average of work exactly recovers an equilibrium free-energy difference.",
+ "connection": "nonequilibrium trajectories ↔ equilibrium thermodynamics.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

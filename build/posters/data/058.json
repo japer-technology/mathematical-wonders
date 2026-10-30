@@ -1,0 +1,14 @@
+{
+ "id": "058",
+ "title": "L’Hôpital’s rule",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "mixed",
+ "display": "lim f/g = lim f′/g′ under suitable conditions",
+ "math": "lim f\\/g = lim f'\\/g' upright(\"under suitable conditions\")",
+ "eq_scale": 0.6,
+ "summary": "Certain indeterminate ratios can be resolved by comparing the rates at which numerator and denominator approach zero or infinity.",
+ "connection": "ratio uncertainty ↔ derivative comparison.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

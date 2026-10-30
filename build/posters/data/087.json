@@ -1,0 +1,14 @@
+{
+ "id": "087",
+ "title": "Pell’s equation",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "x²-Dy²=1",
+ "math": "x^2 - D y^2 = 1",
+ "eq_scale": 1.0,
+ "summary": "A simple-looking quadratic Diophantine equation can have infinitely many integer solutions growing at astonishing rates.",
+ "connection": "integer geometry ↔ units in number fields.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

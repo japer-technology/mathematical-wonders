@@ -1,0 +1,14 @@
+{
+ "id": "204",
+ "title": "Gauss’s law",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "∮ E·dA = Q_enc/ε₀",
+ "math": "integral.cont E dot.op d A = Q_(e n c)\\/epsilon_0",
+ "eq_scale": 1.0,
+ "summary": "The total electric flux through a closed surface depends only on the charge enclosed, not on the detailed surface shape.",
+ "connection": "interior charge ↔ boundary field.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

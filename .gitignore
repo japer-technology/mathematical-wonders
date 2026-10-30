@@ -1,5 +1,4 @@
 # Generated artefacts: rebuild with `make all`, never commit.
-build/
 dist/
 
 # Python

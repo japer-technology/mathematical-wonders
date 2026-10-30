@@ -1,0 +1,14 @@
+{
+ "id": "239",
+ "title": "Higgs mechanism",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "statement",
+ "display": "spontaneous symmetry breaking + Higgs field ⇒ masses",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A symmetric field theory can have a ground state that does not display the full symmetry. Interactions with that field then make gauge bosons behave as massive particles.",
+ "connection": "symmetry breaking ↔ particle mass.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

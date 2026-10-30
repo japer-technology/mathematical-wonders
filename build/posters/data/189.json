@@ -1,0 +1,14 @@
+{
+ "id": "189",
+ "title": "Lyapunov exponent",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "|δx(t)|≈e^{λt}|δx(0)|",
+ "math": "\\|delta x\\(t\\)\\|approx e^(lambda t)\\|delta x\\(0\\)\\|",
+ "eq_scale": 1.0,
+ "summary": "A positive Lyapunov exponent means nearby trajectories separate exponentially fast. Tiny initial uncertainty therefore becomes macroscopic uncertainty.",
+ "connection": "small error ↔ exponential loss of predictability.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

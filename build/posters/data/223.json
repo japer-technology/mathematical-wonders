@@ -1,0 +1,14 @@
+{
+ "id": "223",
+ "title": "Bekenstein–Hawking entropy",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "S = k_B A/(4ℓ_P²)",
+ "math": "S = k_B A\\/\\(4 ell_P^2\\)",
+ "eq_scale": 1.0,
+ "summary": "A black hole’s entropy is proportional to the area of its horizon rather than the volume inside.",
+ "connection": "information ↔ surface area.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

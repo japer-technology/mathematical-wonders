@@ -1,0 +1,14 @@
+{
+ "id": "061",
+ "title": "Dominated convergence theorem",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "mixed",
+ "display": "fₙ→f and |fₙ|≤g integrable ⇒ ∫fₙ→∫f",
+ "math": "f_n arrow.r f upright(\"and\")\\|f_n\\|lt.eq g upright(\"integrable\") arrow.r.double integral f_n arrow.r integral f",
+ "eq_scale": 0.78,
+ "summary": "Under a powerful but checkable bound, taking a limit and taking an integral can be interchanged. This controls one of analysis’s most dangerous operations.",
+ "connection": "pointwise limits ↔ global integrals.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

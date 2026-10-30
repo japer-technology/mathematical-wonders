@@ -1,0 +1,14 @@
+{
+ "id": "095",
+ "title": "Modularity theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "statement",
+ "display": "elliptic curves over ℚ ↔ modular forms",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Elliptic curves defined over the rationals correspond to modular forms, objects arising from complex analysis and symmetry.",
+ "connection": "algebraic curves ↔ analytic functions.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

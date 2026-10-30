@@ -1,0 +1,14 @@
+{
+ "id": "243",
+ "title": "Second law of thermodynamics",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "statement",
+ "display": "ΔS ≥ 0 for an isolated system",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Macroscopic processes possess a preferred direction: isolated systems overwhelmingly evolve toward states with greater entropy.",
+ "connection": "microscopic reversibility ↔ macroscopic arrow of time.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "213",
+ "title": "Relativistic energy–momentum relation",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "E²=p²c²+m²c⁴",
+ "math": "E^2 = p^2 c^2 + m^2 c^4",
+ "eq_scale": 1.0,
+ "summary": "Energy, momentum and mass fit into one invariant equation. For massless particles it becomes E=pc; at rest it becomes E=mc².",
+ "connection": "mass, motion and energy ↔ one spacetime relation.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

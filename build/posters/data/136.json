@@ -1,0 +1,14 @@
+{
+ "id": "136",
+ "title": "Invariance of domain",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A region of n-dimensional space cannot be continuously and injectively squeezed into the same-dimensional space in a way that secretly changes its local dimension.",
+ "connection": "continuity ↔ preservation of dimension.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

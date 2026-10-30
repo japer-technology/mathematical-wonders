@@ -1,0 +1,14 @@
+{
+ "id": "127",
+ "title": "Lie groups and Lie algebras",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "continuous symmetries ↔ infinitesimal generators",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Smooth families of symmetries can be studied through their tiny motions near the identity, encoded by a Lie algebra.",
+ "connection": "global continuous symmetry ↔ local linear algebra.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

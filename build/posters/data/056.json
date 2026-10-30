@@ -1,0 +1,14 @@
+{
+ "id": "056",
+ "title": "Integration by parts",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "∫u dv = uv - ∫v du",
+ "math": "integral u d v = u v - integral v d u",
+ "eq_scale": 1.0,
+ "summary": "The product rule for derivatives can be rearranged into a method for integration. A law about differentiation becomes a tool for accumulation.",
+ "connection": "product differentiation ↔ integral transformation.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

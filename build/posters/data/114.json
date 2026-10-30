@@ -1,0 +1,14 @@
+{
+ "id": "114",
+ "title": "Lagrange’s theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "mixed",
+ "display": "|H| divides |G|",
+ "math": "\\|H\\|upright(\"divides\")\\|G\\|",
+ "eq_scale": 1.0,
+ "summary": "The size of a finite subgroup must divide the size of the whole group. Internal symmetry can exist only in arithmetically compatible sizes.",
+ "connection": "substructure ↔ divisibility.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

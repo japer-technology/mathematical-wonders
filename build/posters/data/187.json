@@ -1,0 +1,14 @@
+{
+ "id": "187",
+ "title": "Logistic map",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "xₙ₊₁ = r xₙ(1-xₙ)",
+ "math": "x_(n + 1) = r x_n\\(1 - x_n\\)",
+ "eq_scale": 1.0,
+ "summary": "A one-line population model moves from stability to oscillation and then chaos as a single parameter changes.",
+ "connection": "simple deterministic rule ↔ chaotic behaviour.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

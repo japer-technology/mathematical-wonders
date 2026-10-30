@@ -1,0 +1,14 @@
+{
+ "id": "073",
+ "title": "Cauchy integral theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "∮ f(z)dz = 0",
+ "math": "integral.cont f\\(z\\)d z = 0",
+ "eq_scale": 1.0,
+ "summary": "For an analytic function on a suitable region, every closed contour integral vanishes. Local differentiability controls global circulation.",
+ "connection": "local analyticity ↔ global integral law.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

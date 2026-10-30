@@ -1,0 +1,14 @@
+{
+ "id": "181",
+ "title": "Laplace equation",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∇²u=0",
+ "math": "nabla^2 u = 0",
+ "eq_scale": 1.0,
+ "summary": "A function with zero Laplacian represents a state of local balance: its value at a point equals an average of nearby values.",
+ "connection": "local averaging ↔ equilibrium.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

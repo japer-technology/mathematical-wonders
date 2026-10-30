@@ -1,0 +1,14 @@
+{
+ "id": "163",
+ "title": "Kullback–Leibler divergence",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "D_KL(P||Q)=Σ P log(P/Q)",
+ "math": "D_(K L)\\(P\\|\\|Q\\)= sum P log\\(P\\/Q\\)",
+ "eq_scale": 1.0,
+ "summary": "KL divergence measures the informational penalty for using distribution Q when the true distribution is P.",
+ "connection": "probability mismatch ↔ excess information.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

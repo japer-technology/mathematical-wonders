@@ -1,0 +1,14 @@
+{
+ "id": "007",
+ "title": "Irrationality of √2",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "√2 ∉ ℚ",
+ "math": "sqrt(2) in.not bb(Q)",
+ "eq_scale": 1.0,
+ "summary": "The diagonal of a unit square cannot be expressed as a ratio of whole numbers. This discovery shattered the ancient expectation that every magnitude could be represented by a fraction.",
+ "connection": "geometry ↔ limits of rational arithmetic.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

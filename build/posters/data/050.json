@@ -1,0 +1,14 @@
+{
+ "id": "050",
+ "title": "The derivative",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "f′(x)=lim_{h→0}[f(x+h)-f(x)]/h",
+ "math": "f'\\(x\\)= lim_(h arrow.r 0)\\[f\\(x + h\\)- f\\(x\\)\\]\\/h",
+ "eq_scale": 0.78,
+ "summary": "The derivative extracts an instantaneous rate of change from ratios measured over shrinking intervals. It turns motion and variation into a number at a point.",
+ "connection": "local change ↔ slope.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "203",
+ "title": "Maxwell’s equations",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "∇·E=ρ/ε₀, ∇·B=0, ∇×E=-∂B/∂t, ∇×B=μ₀J+μ₀ε₀∂E/∂t",
+ "math": "nabla dot.op E = rho\\/epsilon_0\\,nabla dot.op B = 0\\,nabla times E = - partial B\\/partial t\\,nabla times B = mu_0 J + mu_0 epsilon_0 partial E\\/partial t",
+ "eq_scale": 0.6,
+ "summary": "Four equations unify electricity and magnetism and predict self-propagating electromagnetic waves.",
+ "connection": "electricity ↔ magnetism ↔ light.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

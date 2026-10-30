@@ -1,0 +1,14 @@
+{
+ "id": "170",
+ "title": "Turing machine",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "finite control + tape + read/write head",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A remarkably simple abstract machine can model any ordinary algorithmic computation. Complexity arises not from elaborate machinery but from symbolic rules and memory.",
+ "connection": "mechanical procedure ↔ universal computation.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "013",
+ "title": "Pascal’s triangle",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
+ "math": "C\\(n\\,k\\)= C\\(n - 1\\,k - 1\\)+ C\\(n - 1\\,k\\)",
+ "eq_scale": 1.0,
+ "summary": "Each entry is formed by adding the two above it, yet the resulting triangle simultaneously contains binomial coefficients, counting identities, probability patterns and number-theoretic structure.",
+ "connection": "simple recursion ↔ many mathematical worlds.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

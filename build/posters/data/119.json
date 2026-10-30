@@ -1,0 +1,14 @@
+{
+ "id": "119",
+ "title": "First isomorphism theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "G/ker φ ≅ im φ",
+ "math": "G\\/ker phi tilde.equiv i m phi",
+ "eq_scale": 1.0,
+ "summary": "A homomorphism destroys exactly the information in its kernel; after quotienting that away, what remains is precisely the image.",
+ "connection": "mapping ↔ quotient structure.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "118",
+ "title": "Sylow theorems",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "prime-power divisors ⇒ constrained subgroups",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The prime factorisation of a finite group’s size forces the existence and number of certain prime-power subgroups.",
+ "connection": "arithmetic of |G| ↔ group structure.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

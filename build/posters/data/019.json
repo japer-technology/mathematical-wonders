@@ -1,0 +1,14 @@
+{
+ "id": "019",
+ "title": "Fundamental theorem of algebra",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "statement",
+ "display": "Every nonconstant complex polynomial has a complex root",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Once the complex numbers are admitted, polynomial equations become algebraically complete: a degree-n polynomial has exactly n roots when multiplicity is counted.",
+ "connection": "complex numbers ↔ polynomial completeness.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

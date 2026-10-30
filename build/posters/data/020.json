@@ -1,0 +1,14 @@
+{
+ "id": "020",
+ "title": "Lagrange interpolation",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "P(x)=Σ yᵢ Lᵢ(x)",
+ "math": "P\\(x\\)= sum y_i L_i\\(x\\)",
+ "eq_scale": 1.0,
+ "summary": "Given finitely many points with distinct x-coordinates, there is a unique polynomial of sufficiently low degree passing through all of them. Discrete data can therefore determine a continuous algebraic curve.",
+ "connection": "samples ↔ polynomial reconstruction.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

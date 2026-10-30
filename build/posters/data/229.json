@@ -1,0 +1,14 @@
+{
+ "id": "229",
+ "title": "Superposition principle",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "ψ = aψ₁+bψ₂",
+ "math": "psi = a psi_1 + b psi_2",
+ "eq_scale": 1.0,
+ "summary": "If two quantum states are possible, linear combinations of them are also valid states. Alternatives combine at the amplitude level before probabilities are calculated.",
+ "connection": "multiple possibilities ↔ one state.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "011",
+ "title": "Divergence of the harmonic series",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "1 + 1/2 + 1/3 + ··· = ∞",
+ "math": "1 + 1\\/2 + 1\\/3 + dot.op dot.op dot.op = oo",
+ "eq_scale": 1.0,
+ "summary": "The terms of the harmonic series approach zero, but the sum still grows without bound. Merely having smaller and smaller terms is not enough to guarantee convergence.",
+ "connection": "vanishing terms ↔ unbounded accumulation.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

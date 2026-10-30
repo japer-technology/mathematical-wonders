@@ -1,0 +1,14 @@
+{
+ "id": "003",
+ "title": "Positional number systems",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "... d₂d₁d₀ = Σ dₖ bᵏ",
+ "math": ". . . d_2 d_1 d_0 = sum d_k b^k",
+ "eq_scale": 1.0,
+ "summary": "Place value lets a finite alphabet of digits represent numbers of arbitrary size. The same written digit means different amounts depending on its position and the chosen base.",
+ "connection": "symbol position ↔ numerical magnitude.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

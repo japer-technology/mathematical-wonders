@@ -1,0 +1,14 @@
+{
+ "id": "130",
+ "title": "Gauss’s Theorema Egregium",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "statement",
+ "display": "Gaussian curvature is intrinsic",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The curvature of a surface can be determined entirely from measurements made within the surface, without referring to the surrounding space.",
+ "connection": "local distances ↔ intrinsic curvature.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

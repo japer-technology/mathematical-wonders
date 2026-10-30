@@ -1,0 +1,14 @@
+{
+ "id": "032",
+ "title": "Four-colour theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "statement",
+ "display": "Every planar map is 4-colourable",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "No matter how tangled a flat map is, four colours suffice to colour its regions so that neighbours differ. The statement is elementary; its proof became famously difficult and computer-assisted.",
+ "connection": "local adjacency ↔ global colouring bound.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

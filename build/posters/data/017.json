@@ -1,0 +1,14 @@
+{
+ "id": "017",
+ "title": "Quadratic formula",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "x = (-b ± √(b²-4ac))/(2a)",
+ "math": "x =\\(- b plus.minus sqrt(b^2 - 4 a c)\\)\\/\\(2 a\\)",
+ "eq_scale": 1.0,
+ "summary": "Every quadratic equation can be solved by one universal expression. The discriminant not only produces the roots but also tells whether they are real, repeated or complex.",
+ "connection": "equation coefficients ↔ geometry of solutions.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

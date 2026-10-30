@@ -1,0 +1,1990 @@
+{
+  "checks": 1543,
+  "counts": {
+    "error": 0,
+    "warning": 1,
+    "note": 329
+  },
+  "findings": [
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "003"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "012"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "020"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "022"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "025"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "026"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "027"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: ab",
+      "where": "036"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: AF, BD, CE, DC, EA, FB",
+      "where": "043"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dx",
+      "where": "051"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dx",
+      "where": "052"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "054"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: du, dv, uv",
+      "where": "056"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dV, du",
+      "where": "057"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dx; capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "059"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dt",
+      "where": "062"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "064"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: re",
+      "where": "068"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dz",
+      "where": "073"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dz",
+      "where": "074"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dz; capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "076"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: Dy",
+      "where": "087"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: nd",
+      "where": "089"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "090"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "098"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: Av",
+      "where": "102"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: LU",
+      "where": "105"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: QR",
+      "where": "106"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: LL",
+      "where": "107"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "108"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: At; capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "110"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "117"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: im",
+      "where": "119"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: GF",
+      "where": "122"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dA",
+      "where": "131"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "147"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "161"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "163"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: NP",
+      "where": "176"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dt",
+      "where": "178"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: py, qy, wy",
+      "where": "179"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: xy",
+      "where": "188"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: ma",
+      "where": "193"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: Gm",
+      "where": "194"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "197"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dt",
+      "where": "200"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dA",
+      "where": "204"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dl, dt",
+      "where": "205"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: gh",
+      "where": "207"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: vL",
+      "where": "208"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: vt, vx",
+      "where": "209"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: mc",
+      "where": "212"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dx",
+      "where": "215"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: GM",
+      "where": "217"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: GMk",
+      "where": "224"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "236"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: dA",
+      "where": "238"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: PV, nRT",
+      "where": "241"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
+      "where": "245"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: TS",
+      "where": "246"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: xy",
+      "where": "251"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: left in math mode as variables: rSV, rV",
+      "where": "254"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "001"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "002"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "003"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "004"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "005"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "006"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "007"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "008"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "009"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "010"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "011"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "012"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "013"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "014"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "015"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "016"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "017"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "018"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "019"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "020"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "021"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "022"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "023"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "024"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "025"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "026"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "027"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "028"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "029"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "030"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "031"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "032"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "033"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "034"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "035"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "036"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "037"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "038"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "039"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "040"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "041"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "042"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "043"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "044"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "045"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "046"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "047"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "048"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "049"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "050"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "051"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "052"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "053"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "054"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "055"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "056"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "057"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "058"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "059"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "060"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "061"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "062"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "063"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "064"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "065"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "066"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "067"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "068"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "069"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "070"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "071"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "072"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "073"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "074"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "075"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "076"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "077"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "078"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "079"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "080"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "081"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "082"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "083"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "084"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "085"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "086"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "087"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "088"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "089"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "090"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "091"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "092"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "093"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "094"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "095"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "096"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "097"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "098"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "099"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "100"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "101"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "102"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "103"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "104"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "105"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "106"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "107"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "108"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "109"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "110"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "111"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "112"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "113"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "114"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "115"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "116"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "117"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "118"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "119"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "120"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "121"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "122"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "123"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "124"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "125"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "126"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "127"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "128"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "129"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "130"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "131"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "132"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "133"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "134"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "135"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "136"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "137"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "138"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "139"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "140"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "141"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "142"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "143"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "144"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "145"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "146"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "147"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "148"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "149"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "150"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "151"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "152"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "153"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "154"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "155"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "156"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "157"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "158"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "159"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "160"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "161"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "162"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "163"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "164"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "165"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "166"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "167"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "168"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "169"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "170"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "171"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "172"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "173"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "174"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "175"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "176"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "177"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "178"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "179"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "180"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "181"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "182"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "183"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "184"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "185"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "186"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "187"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "188"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "189"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "190"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "191"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "192"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "193"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "194"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "195"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "196"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "197"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "198"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "199"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "200"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "201"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "202"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "203"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "204"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "205"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "206"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "207"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "208"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "209"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "210"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "211"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "212"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "213"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "214"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "215"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "216"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "217"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "218"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "219"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "220"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "221"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "222"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "223"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "224"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "225"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "226"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "227"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "228"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "229"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "230"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "231"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "232"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "233"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "234"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "235"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "236"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "237"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "238"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "239"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "240"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "241"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "242"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "243"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "244"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "245"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "246"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "247"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "248"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "249"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "250"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "251"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "252"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "253"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "254"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "255"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "256"
+    },
+    {
+      "level": "note",
+      "rule": "editorial.thin",
+      "message": "only 39 words",
+      "where": "203"
+    },
+    {
+      "level": "note",
+      "rule": "editorial.thin",
+      "message": "only 37 words",
+      "where": "215"
+    },
+    {
+      "level": "note",
+      "rule": "editorial.thin",
+      "message": "only 39 words",
+      "where": "250"
+    },
+    {
+      "level": "note",
+      "rule": "editorial.thin",
+      "message": "only 39 words",
+      "where": "251"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "001"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "067"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "256"
+    },
+    {
+      "level": "note",
+      "rule": "artefact.pdf",
+      "message": "107 pages, title '256 Mathematical Wonders'",
+      "where": ""
+    },
+    {
+      "level": "note",
+      "rule": "artefact.docx",
+      "message": "667 native equations, 256 level-2 headings",
+      "where": ""
+    },
+    {
+      "level": "note",
+      "rule": "artefact.epub",
+      "message": "31 files, 295 MathML expressions",
+      "where": ""
+    },
+    {
+      "level": "note",
+      "rule": "artefact.html",
+      "message": "256 anchors, 295 MathML expressions",
+      "where": ""
+    },
+    {
+      "level": "warning",
+      "rule": "fonts",
+      "message": "cannot list typst fonts: typst is not installed or not on PATH. Run: winget install Typst.Typst",
+      "where": ""
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "105",
+ "title": "LU decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=LU",
+ "math": "A = L U",
+ "eq_scale": 1.0,
+ "summary": "A matrix can often be factored into lower- and upper-triangular pieces, separating elimination into reusable stages.",
+ "connection": "general linear system ↔ triangular systems.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

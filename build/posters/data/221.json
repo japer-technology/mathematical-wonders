@@ -1,0 +1,14 @@
+{
+ "id": "221",
+ "title": "Hubble–Lemaître law",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "v=H₀d",
+ "math": "v = H_0 d",
+ "eq_scale": 1.0,
+ "summary": "On large scales, more distant galaxies recede faster, indicating that cosmic distances themselves are expanding.",
+ "connection": "distance ↔ recession.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

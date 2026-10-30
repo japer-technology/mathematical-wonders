@@ -1,0 +1,14 @@
+{
+ "id": "242",
+ "title": "First law of thermodynamics",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "ΔU=Q-W",
+ "math": "Delta U = Q - W",
+ "eq_scale": 1.0,
+ "summary": "The change in a system’s internal energy equals heat supplied minus work done by the system. Heat and work are different transfer mechanisms for the same conserved energy.",
+ "connection": "heat ↔ work ↔ energy conservation.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

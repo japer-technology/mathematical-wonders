@@ -1,0 +1,14 @@
+{
+ "id": "216",
+ "title": "Einstein field equations",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "G_{μν}+Λg_{μν}=(8πG/c⁴)T_{μν}",
+ "math": "G_(mu nu) + Lambda g_(mu nu) =\\(8 pi G\\/c^4\\)T_(mu nu)",
+ "eq_scale": 0.78,
+ "summary": "The curvature of spacetime is related to the distribution of matter and energy.",
+ "connection": "matter-energy ↔ spacetime curvature.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

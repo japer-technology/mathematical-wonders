@@ -1,0 +1,14 @@
+{
+ "id": "207",
+ "title": "Bernoulli equation",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "mixed",
+ "display": "p + ½ρv² + ρgh = constant",
+ "math": "p + 1 / 2 rho v^2 + rho g h = upright(\"constant\")",
+ "eq_scale": 1.0,
+ "summary": "Along an ideal fluid streamline, pressure energy, kinetic energy and gravitational potential exchange while their sum stays fixed.",
+ "connection": "pressure ↔ speed ↔ height.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

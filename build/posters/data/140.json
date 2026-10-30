@@ -1,0 +1,14 @@
+{
+ "id": "140",
+ "title": "Poincaré duality",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "H_k(M) ↔ H^{n-k}(M)",
+ "math": "H_k\\(M\\)arrow.l.r H^(n - k)\\(M\\)",
+ "eq_scale": 1.0,
+ "summary": "On an oriented closed n-dimensional manifold, holes of complementary dimensions are paired in a deep algebraic symmetry.",
+ "connection": "different-dimensional topology ↔ duality.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

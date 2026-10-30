@@ -1,0 +1,14 @@
+{
+ "id": "120",
+ "title": "Quotient groups",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "G/N",
+ "math": "G\\/N",
+ "eq_scale": 1.0,
+ "summary": "By treating elements that differ by a normal subgroup as equivalent, one can collapse a group into a simpler new group.",
+ "connection": "symmetry identification ↔ new algebra.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "197",
+ "title": "Conservation of momentum",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "mixed",
+ "display": "Σp = constant",
+ "math": "sum p = upright(\"constant\")",
+ "eq_scale": 1.0,
+ "summary": "In an isolated system, the vector sum of momentum does not change even while objects collide and exchange motion.",
+ "connection": "interaction ↔ invariant total motion.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

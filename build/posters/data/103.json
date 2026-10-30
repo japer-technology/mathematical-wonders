@@ -1,0 +1,14 @@
+{
+ "id": "103",
+ "title": "Spectral theorem",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "statement",
+ "display": "self-adjoint operator ⇒ orthogonal eigenbasis",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A symmetric or self-adjoint linear operator can be decomposed into mutually perpendicular eigen-directions.",
+ "connection": "operator ↔ independent modes.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

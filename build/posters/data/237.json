@@ -1,0 +1,14 @@
+{
+ "id": "237",
+ "title": "Bell’s theorem",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "statement",
+ "display": "quantum correlations can violate Bell inequalities",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "No theory based on local hidden variables can reproduce all quantum predictions. Experiments confirm correlations that exceed the classical Bell bounds.",
+ "connection": "quantum entanglement ↔ limits of local classical explanations.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

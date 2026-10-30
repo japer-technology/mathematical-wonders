@@ -1,0 +1,14 @@
+{
+ "id": "201",
+ "title": "Hamilton’s equations",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "q̇=∂H/∂p, ṗ=-∂H/∂q",
+ "math": "dot(q) = partial H\\/partial p\\,dot(p) = - partial H\\/partial q",
+ "eq_scale": 1.0,
+ "summary": "Classical mechanics can be rewritten as paired first-order equations on a geometric phase space of positions and momenta.",
+ "connection": "mechanics ↔ symplectic geometry.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

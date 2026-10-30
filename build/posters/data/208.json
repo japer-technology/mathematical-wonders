@@ -1,0 +1,14 @@
+{
+ "id": "208",
+ "title": "Reynolds number",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "Re=ρvL/μ",
+ "math": "\"Re\" = rho v L\\/mu",
+ "eq_scale": 1.0,
+ "summary": "A dimensionless ratio compares inertial effects with viscosity. Systems of very different size can behave similarly when their Reynolds numbers match.",
+ "connection": "scale and speed ↔ flow regime.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

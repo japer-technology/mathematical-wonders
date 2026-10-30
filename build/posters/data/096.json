@@ -1,0 +1,14 @@
+{
+ "id": "096",
+ "title": "Ramanujan partition congruences",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "statement",
+ "display": "p(5n+4) ≡ 0 (mod 5), etc.",
+ "math": "",
+ "eq_scale": 1.0,
+ "summary": "The number of ways to partition integers obeys striking modular patterns that are far from obvious from the definition of a partition.",
+ "connection": "combinatorial counting ↔ modular arithmetic.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

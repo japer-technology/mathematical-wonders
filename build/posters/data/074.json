@@ -1,0 +1,14 @@
+{
+ "id": "074",
+ "title": "Cauchy integral formula",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "f(a)=1/(2πi) ∮ f(z)/(z-a) dz",
+ "math": "f\\(a\\)= 1\\/\\(2 pi i\\)integral.cont f\\(z\\)\\/\\(z - a\\)d z",
+ "eq_scale": 0.78,
+ "summary": "The value of an analytic function at an interior point is completely determined by values around a surrounding boundary.",
+ "connection": "boundary data ↔ interior values.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

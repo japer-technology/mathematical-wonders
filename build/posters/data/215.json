@@ -1,0 +1,14 @@
+{
+ "id": "215",
+ "title": "Geodesic equation",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "d²x^μ/dτ² + Γ^μ_{αβ}(dx^α/dτ)(dx^β/dτ)=0",
+ "math": "d^2 x^mu\\/d tau^2 + Gamma_(alpha beta)^mu\\(d x^alpha\\/d tau\\)\\(d x^beta\\/d tau\\)= 0",
+ "eq_scale": 0.78,
+ "summary": "A freely moving object follows the straightest possible path through curved spacetime.",
+ "connection": "free fall ↔ geometry.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

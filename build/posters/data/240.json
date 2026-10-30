@@ -1,0 +1,14 @@
+{
+ "id": "240",
+ "title": "Standard Model Lagrangian",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "ℒ_SM",
+ "math": "cal(L)_(S M)",
+ "eq_scale": 1.0,
+ "summary": "A compact Lagrangian encodes quantum fields, gauge symmetries, matter particles and their known nongravitational interactions.",
+ "connection": "symmetry principles ↔ particle phenomena.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

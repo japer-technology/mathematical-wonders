@@ -1,0 +1,14 @@
+{
+ "id": "055",
+ "title": "Newton’s method",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "xₙ₊₁=xₙ-f(xₙ)/f′(xₙ)",
+ "math": "x_(n + 1) = x_n - f\\(x_n\\)\\/f'\\(x_n\\)",
+ "eq_scale": 1.0,
+ "summary": "A tangent line is used to guess where a curve crosses zero; repeating the procedure often converges rapidly to a root.",
+ "connection": "local linear approximation ↔ nonlinear solution.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

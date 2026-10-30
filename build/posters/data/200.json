@@ -1,0 +1,14 @@
+{
+ "id": "200",
+ "title": "Euler–Lagrange equation",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "d/dt(∂L/∂q̇)-∂L/∂q=0",
+ "math": "d\\/d t\\(partial L\\/partial dot(q)\\)- partial L\\/partial q = 0",
+ "eq_scale": 1.0,
+ "summary": "Extremising an integral leads to a differential equation. A problem about the best whole path becomes a local law of motion.",
+ "connection": "global extremum ↔ local dynamics.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

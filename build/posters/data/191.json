@@ -1,0 +1,14 @@
+{
+ "id": "191",
+ "title": "Mandelbrot set",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "zₙ₊₁=zₙ²+c",
+ "math": "z_(n + 1) = z_n^2 + c",
+ "eq_scale": 1.0,
+ "summary": "Iterating one quadratic rule and asking whether the orbit remains bounded produces a boundary of unlimited fractal complexity.",
+ "connection": "tiny formula ↔ infinite geometric detail.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

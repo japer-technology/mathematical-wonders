@@ -1,0 +1,14 @@
+{
+ "id": "137",
+ "title": "Fundamental group",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "π₁(X)",
+ "math": "pi_1\\(X\\)",
+ "eq_scale": 1.0,
+ "summary": "Loops in a space can be grouped according to whether one can be continuously deformed into another. The resulting algebra detects holes.",
+ "connection": "loops ↔ algebraic signature of holes.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

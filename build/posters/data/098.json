@@ -1,0 +1,14 @@
+{
+ "id": "098",
+ "title": "Vector spaces and bases",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "v = Σ cᵢeᵢ",
+ "math": "v = sum c_i e_i",
+ "eq_scale": 1.0,
+ "summary": "Objects as different as arrows, polynomials, signals and matrices can all obey the same linear rules. A basis provides coordinates for any such object.",
+ "connection": "different mathematical objects ↔ common linear structure.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

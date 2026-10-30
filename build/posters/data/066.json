@@ -1,0 +1,14 @@
+{
+ "id": "066",
+ "title": "Euler’s formula",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "e^{ix}=cos x+i sin x",
+ "math": "e^(i x) = cos x + i sin x",
+ "eq_scale": 1.0,
+ "summary": "An exponential with an imaginary exponent traces the unit circle. Exponential behaviour, trigonometric oscillation and geometric rotation are therefore different descriptions of the same structure.",
+ "connection": "exponentials ↔ rotation ↔ trigonometry.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "183",
+ "title": "Heat equation",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∂u/∂t=α∇²u",
+ "math": "partial u\\/partial t = alpha nabla^2 u",
+ "eq_scale": 1.0,
+ "summary": "Temperature changes according to how much a point differs from its surroundings. Local imbalance is smoothed away over time.",
+ "connection": "local diffusion ↔ global smoothing.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

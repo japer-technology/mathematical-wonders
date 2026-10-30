@@ -1,0 +1,14 @@
+{
+ "id": "227",
+ "title": "Schrödinger equation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "iħ ∂ψ/∂t = Ĥψ",
+ "math": "i ℏ partial psi\\/partial t = hat(H) psi",
+ "eq_scale": 1.0,
+ "summary": "A quantum state evolves according to a linear wave equation whose complex phase is essential to interference.",
+ "connection": "complex amplitudes ↔ physical evolution.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

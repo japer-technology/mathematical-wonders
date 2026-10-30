@@ -1,0 +1,14 @@
+{
+ "id": "138",
+ "title": "Homology",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "Hₙ(X)",
+ "math": "H_n\\(X\\)",
+ "eq_scale": 1.0,
+ "summary": "Homology assigns algebraic groups to a space that count and classify holes in different dimensions.",
+ "connection": "geometric holes ↔ algebra.",
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

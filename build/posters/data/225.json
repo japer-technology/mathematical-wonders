@@ -1,0 +1,14 @@
+{
+ "id": "225",
+ "title": "Planck relation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "E=hν",
+ "math": "E = h nu",
+ "eq_scale": 1.0,
+ "summary": "The energy carried by a quantum of radiation is proportional to its frequency. Energy exchange is therefore quantised rather than arbitrarily divisible in this context.",
+ "connection": "frequency ↔ energy.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

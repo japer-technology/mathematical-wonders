@@ -1,0 +1,14 @@
+{
+ "id": "009",
+ "title": "Geometric progressions",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "aₙ = a₁r^{n-1}",
+ "math": "a_n = a_1 r^(n - 1)",
+ "eq_scale": 1.0,
+ "summary": "Repeated multiplication creates exponential behaviour. A fixed percentage increase is fundamentally different from a fixed absolute increase because growth compounds on itself.",
+ "connection": "multiplication ↔ exponential growth.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "086",
+ "title": "Quadratic reciprocity",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "(p/q)(q/p)= (-1)^{((p-1)(q-1))/4}",
+ "math": "\\(p\\/q\\)\\(q\\/p\\)=\\(- 1\\)^(\\(\\(p - 1\\)\\(q - 1\\)\\)\\/4)",
+ "eq_scale": 0.78,
+ "summary": "Whether one prime is a quadratic residue modulo another is governed by a symmetric law relating the two primes.",
+ "connection": "one prime’s squares ↔ another prime’s squares.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

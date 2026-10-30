@@ -1,0 +1,14 @@
+{
+ "id": "060",
+ "title": "Lebesgue integral",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "statement",
+ "display": "integrate by values and measurable sets",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Instead of partitioning the x-axis, Lebesgue integration groups points according to function values. This allows far more complicated limiting processes to be handled cleanly.",
+ "connection": "measure of sets ↔ integration.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

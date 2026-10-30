@@ -1,0 +1,14 @@
+{
+ "id": "016",
+ "title": "Pigeonhole principle",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "statement",
+ "display": "n+1 objects in n boxes ⇒ some box contains at least 2",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "If there are more objects than available categories, repetition is unavoidable. The statement sounds trivial, yet it can force surprisingly strong conclusions in number theory and combinatorics.",
+ "connection": "counting ↔ inevitability.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

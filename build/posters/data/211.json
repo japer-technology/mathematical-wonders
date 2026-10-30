@@ -1,0 +1,14 @@
+{
+ "id": "211",
+ "title": "Time dilation and length contraction",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "Δt=γΔτ, L=L₀/γ",
+ "math": "Delta t = gamma Delta tau\\,L = L_0\\/gamma",
+ "eq_scale": 1.0,
+ "summary": "Moving clocks and lengths are measured differently by different inertial observers. These are not mechanical distortions but consequences of spacetime geometry.",
+ "connection": "relative motion ↔ measured time and length.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

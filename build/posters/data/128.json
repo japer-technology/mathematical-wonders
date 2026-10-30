@@ -1,0 +1,14 @@
+{
+ "id": "128",
+ "title": "Yoneda lemma",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "an object is determined by its maps to or from all other objects",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Category theory’s Yoneda lemma says, roughly, that an object can be understood completely through the pattern of relationships it has with every other object.",
+ "connection": "identity ↔ relationships.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

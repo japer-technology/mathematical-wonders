@@ -1,0 +1,14 @@
+{
+ "id": "172",
+ "title": "Halting problem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "No algorithm decides for every program whether it halts",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Turing proved that there can be no universal procedure that examines arbitrary programs and always determines whether they eventually stop.",
+ "connection": "computation ↔ inherent undecidability.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "176",
+ "title": "P versus NP",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "P ?= NP",
+ "math": "P ? = N P",
+ "eq_scale": 1.0,
+ "summary": "Some problems have proposed solutions that are easy to verify but appear extremely difficult to discover. P versus NP asks whether that apparent gap is fundamental.",
+ "connection": "verification ↔ discovery.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

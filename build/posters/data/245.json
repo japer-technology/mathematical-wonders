@@ -1,0 +1,14 @@
+{
+ "id": "245",
+ "title": "Partition function",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "Z=Σ_i e^{-βE_i}",
+ "math": "Z = sum_i e^(- beta E_i)",
+ "eq_scale": 1.0,
+ "summary": "A single weighted sum over possible energy states encodes equilibrium probabilities and generates quantities such as energy, entropy and free energy through derivatives.",
+ "connection": "microscopic energy spectrum ↔ macroscopic thermodynamics.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

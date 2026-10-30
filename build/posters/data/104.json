@@ -1,0 +1,14 @@
+{
+ "id": "104",
+ "title": "Gram–Schmidt process",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "statement",
+ "display": "independent vectors ⇒ orthonormal basis",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A messy basis can be converted step by step into perpendicular unit directions spanning the same space.",
+ "connection": "arbitrary coordinates ↔ orthogonal coordinates.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

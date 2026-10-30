@@ -1,0 +1,14 @@
+{
+ "id": "097",
+ "title": "Gaussian elimination",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "statement",
+ "display": "row operations ⇒ echelon form",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A system of linear equations can be solved systematically by replacing equations with equivalent combinations until the structure becomes triangular.",
+ "connection": "simultaneous constraints ↔ simple elimination.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

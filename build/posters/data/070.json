@@ -1,0 +1,14 @@
+{
+ "id": "070",
+ "title": "Roots of unity",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "zⁿ=1",
+ "math": "z^n = 1",
+ "eq_scale": 1.0,
+ "summary": "The solutions of zⁿ=1 sit equally spaced around the unit circle as the vertices of a regular polygon.",
+ "connection": "polynomial roots ↔ geometric symmetry.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "168",
+ "title": "Convolution theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "F{f*g}=F{f}F{g}",
+ "math": "F f * g = F f F g",
+ "eq_scale": 1.0,
+ "summary": "Convolution, an awkward sliding combination in one domain, becomes simple multiplication after a Fourier transform.",
+ "connection": "local mixing ↔ frequency multiplication.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

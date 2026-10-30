@@ -1,0 +1,14 @@
+{
+ "id": "102",
+ "title": "Eigenvalue equation",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "Av=λv",
+ "math": "A v = lambda v",
+ "eq_scale": 1.0,
+ "summary": "Some directions are special under a transformation: they are merely stretched or reversed rather than rotated into new directions.",
+ "connection": "complicated transformation ↔ simple scaling directions.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

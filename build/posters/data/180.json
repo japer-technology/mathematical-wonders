@@ -1,0 +1,14 @@
+{
+ "id": "180",
+ "title": "Green’s functions",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "L G(x,x′)=δ(x-x′)",
+ "math": "L G\\(x\\,x'\\)= delta\\(x - x'\\)",
+ "eq_scale": 1.0,
+ "summary": "If one knows a system’s response to a point source, responses to arbitrary sources can be built by superposition.",
+ "connection": "point response ↔ general solution.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

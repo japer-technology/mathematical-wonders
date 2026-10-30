@@ -1,0 +1,14 @@
+{
+ "id": "034",
+ "title": "Euclid’s parallel postulate",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "statement",
+ "display": "Through a point off a line, exactly one parallel line passes",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "For centuries mathematicians tried to derive the parallel postulate from simpler axioms. Discovering that its alternatives produce consistent geometries revealed that geometry itself is not unique.",
+ "connection": "axiom choice ↔ shape of space.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

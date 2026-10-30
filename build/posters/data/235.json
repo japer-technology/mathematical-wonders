@@ -1,0 +1,14 @@
+{
+ "id": "235",
+ "title": "Antimatter prediction",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "statement",
+ "display": "negative-energy solutions ⇒ antiparticles",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "The mathematical structure of the Dirac equation implied particles corresponding to electrons but with opposite charge before the positron was observed.",
+ "connection": "mathematical consistency ↔ new physical entity.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

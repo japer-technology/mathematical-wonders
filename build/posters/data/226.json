@@ -1,0 +1,14 @@
+{
+ "id": "226",
+ "title": "de Broglie wavelength",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "λ=h/p",
+ "math": "lambda = h\\/p",
+ "eq_scale": 1.0,
+ "summary": "Particles with momentum possess a wavelength. Matter therefore displays wave behaviour just as light displays particle behaviour.",
+ "connection": "matter ↔ waves.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

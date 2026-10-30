@@ -1,0 +1,14 @@
+{
+ "id": "063",
+ "title": "Stirling’s approximation",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "n! ~ √(2πn)(n/e)ⁿ",
+ "math": "n ! tilde.op sqrt(2 pi n)\\(n\\/e\\)^n",
+ "eq_scale": 1.0,
+ "summary": "Factorials grow incredibly rapidly, yet their scale is captured with remarkable precision by an expression involving e and π.",
+ "connection": "discrete product growth ↔ continuous exponential form.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

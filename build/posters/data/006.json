@@ -1,0 +1,14 @@
+{
+ "id": "006",
+ "title": "Euclid’s proof of infinitely many primes",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "N = p₁p₂···pₙ + 1",
+ "math": "N = p_1 p_2 dot.op dot.op dot.op p_n + 1",
+ "eq_scale": 1.0,
+ "summary": "Suppose every prime had already been listed. Multiplying them together and adding one produces a number divisible by none of them, forcing a new prime factor to exist.",
+ "connection": "finite assumption ↔ unavoidable infinity.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

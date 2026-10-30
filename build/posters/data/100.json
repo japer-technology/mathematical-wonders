@@ -1,0 +1,14 @@
+{
+ "id": "100",
+ "title": "Determinant",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "det A",
+ "math": "det A",
+ "eq_scale": 1.0,
+ "summary": "A determinant records how a linear transformation scales oriented volume. Zero means the transformation has flattened space into a lower dimension.",
+ "connection": "algebraic scalar ↔ geometric volume.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

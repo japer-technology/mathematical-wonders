@@ -1,0 +1,14 @@
+{
+ "id": "224",
+ "title": "Hawking temperature",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "T_H = ħc³/(8πGMk_B)",
+ "math": "T_H = ℏ c^3\\/\\(8 pi G M k_B\\)",
+ "eq_scale": 1.0,
+ "summary": "Quantum fields near a black-hole horizon imply that black holes radiate thermally and therefore possess a temperature.",
+ "connection": "quantum theory ↔ gravity ↔ thermodynamics.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

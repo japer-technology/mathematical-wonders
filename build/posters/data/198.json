@@ -1,0 +1,14 @@
+{
+ "id": "198",
+ "title": "Conservation of angular momentum",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "statement",
+ "display": "L = constant",
+ "math": "",
+ "eq_scale": 1.0,
+ "summary": "Rotational motion can be redistributed but not created or destroyed in an isolated system.",
+ "connection": "rotation ↔ conserved quantity.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

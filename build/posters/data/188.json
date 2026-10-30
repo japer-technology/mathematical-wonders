@@ -1,0 +1,14 @@
+{
+ "id": "188",
+ "title": "Lorenz equations",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "ẋ=σ(y-x), ẏ=x(ρ-z)-y, ż=xy-βz",
+ "math": "dot(x) = sigma\\(y - x\\)\\,dot(y) = x\\(rho - z\\)- y\\,dot(z) = x y - beta z",
+ "eq_scale": 0.78,
+ "summary": "Three coupled differential equations designed as a simplified atmospheric model generate a strange attractor and extreme sensitivity to initial conditions.",
+ "connection": "determinism ↔ practical unpredictability.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

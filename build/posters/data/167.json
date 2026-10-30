@@ -1,0 +1,14 @@
+{
+ "id": "167",
+ "title": "Fourier transform",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "f(t) ↔ F(ω)",
+ "math": "f\\(t\\)arrow.l.r F\\(omega\\)",
+ "eq_scale": 1.0,
+ "summary": "A signal can be represented either by how it varies over time or space, or by the frequencies from which it is composed.",
+ "connection": "time/space ↔ frequency.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

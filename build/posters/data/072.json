@@ -1,0 +1,14 @@
+{
+ "id": "072",
+ "title": "Cauchy–Riemann equations",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "uₓ=vᵧ, uᵧ=-vₓ",
+ "math": "u_x = v_y\\,u_y = - v_x",
+ "eq_scale": 1.0,
+ "summary": "For a complex function to be differentiable, its real and imaginary parts must satisfy a tightly coupled pair of partial differential equations.",
+ "connection": "complex differentiability ↔ coupled geometry.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

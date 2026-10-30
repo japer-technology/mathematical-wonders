@@ -1,0 +1,14 @@
+{
+ "id": "125",
+ "title": "Abel–Ruffini theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "no general radicals formula for degree ≥5",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Unlike quadratics, cubics and quartics, general fifth-degree equations cannot be solved using only arithmetic operations and radicals.",
+ "connection": "polynomial degree ↔ algebraic impossibility.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

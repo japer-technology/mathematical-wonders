@@ -1,0 +1,14 @@
+{
+ "id": "236",
+ "title": "Feynman path integral",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "mixed",
+ "display": "amplitude = Σ_paths e^{iS[path]/ħ}",
+ "math": "upright(\"amplitude\") = sum_(p a t h s) e^(i S\\[p a t h\\]\\/ℏ)",
+ "eq_scale": 0.78,
+ "summary": "Quantum evolution can be described as a sum of amplitudes associated with every possible path, weighted by the classical action.",
+ "connection": "all possible histories ↔ observed quantum evolution.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

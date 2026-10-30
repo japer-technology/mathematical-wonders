@@ -1,0 +1,14 @@
+{
+ "id": "089",
+ "title": "Dirichlet’s theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "mixed",
+ "display": "gcd(a,d)=1 ⇒ infinitely many primes a+nd",
+ "math": "gcd\\(a\\,d\\)= 1 arrow.r.double upright(\"infinitely many primes\") a + n d",
+ "eq_scale": 0.78,
+ "summary": "Every arithmetic progression whose starting value and step are coprime contains infinitely many primes.",
+ "connection": "linear pattern ↔ infinitely many primes.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

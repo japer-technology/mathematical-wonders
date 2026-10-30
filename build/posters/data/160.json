@@ -1,0 +1,14 @@
+{
+ "id": "160",
+ "title": "Fisher information and Cramér–Rao bound",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "Var(θ̂) ≥ 1/I(θ)",
+ "math": "\"Var\"\\(hat(theta)\\)gt.eq 1\\/I\\(theta\\)",
+ "eq_scale": 1.0,
+ "summary": "A probability distribution contains a measurable amount of information about an unknown parameter, and that information sets a lower bound on the variance of any unbiased estimator.",
+ "connection": "information ↔ achievable precision.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

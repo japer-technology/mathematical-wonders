@@ -1,0 +1,14 @@
+{
+ "id": "021",
+ "title": "Recurrence relations",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "aₙ = F(aₙ₋₁,aₙ₋₂,…)",
+ "math": "a_n = F\\(a_(n - 1)\\,a_(n - 2)\\,dots.h\\)",
+ "eq_scale": 1.0,
+ "summary": "A recurrence defines the future of a sequence from its past. Such rules can generate everything from Fibonacci numbers to chaotic dynamics.",
+ "connection": "local memory ↔ global sequence.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

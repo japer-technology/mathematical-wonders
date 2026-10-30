@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>256 Mathematical Wonders</title>
+<meta name="author" content="Eric Mourant">
+<meta name="description" content="A curated journey through 256
+mathematical expressions, principles and constructions, tracing what
+they say, why they were discovered, and how they connect to one
+another.">
+<meta name="keywords" content="mathematics, history of
+mathematics, popular science, equations, philosophy of mathematics">
+<meta name="generator" content="pandoc">
+<link rel="stylesheet" href="assets/book.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Read</a>
+      <a href="catalogue.html">Catalogue</a>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Table of contents">
+    <p class="sidebar-label">Contents</p>
+    
+  </aside>
+
+  <main id="main" class="book">
+<h1 id="part-i">I. Numbers &amp; Foundations</h1>
+<p>Mathematics begins with counting, but very quickly it asks questions
+that counting alone cannot answer. These first sixteen wonders show how
+arithmetic grows into proof, infinity, recursion and inevitability.</p>
+<h2 id="w001">001. Peano axioms</h2>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>∧</mo><mo>∀</mo><mi>n</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>⇒</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>⇒</mo><mo>∀</mo><mi>n</mi><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bigl(P(0)\wedge\forall n\,(P(n)\Rightarrow P(n+1))\bigr)\Rightarrow\forall n\,P(n)</annotation></semantics></math></p>
+<h3 id="the-wonder">The wonder</h3>
+<p>Arithmetic feels like the ground floor of mathematics, the one thing
+that does not have to be justified. In 1889 a mathematician in Turin
+asked a question that unsettled that floor: what is the smallest list of
+assumptions from which all of counting follows? The answer is
+startlingly short. A handful of sentences generate addition,
+multiplication, the infinitude of the primes, and every theorem of
+arithmetic anyone has ever used. The same question, pressed harder,
+revealed something less comfortable: no finite list of sentences can
+capture everything that is true about the numbers it describes.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The five axioms, in their modern form, say:</p>
+<ol type="1">
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>
+is a natural number.</li>
+<li>Every natural number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+has a successor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(n)</annotation></semantics></math>,
+also a natural number.</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S(n)\neq 0</annotation></semantics></math>
+for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>:
+zero is nobody’s successor.</li>
+<li>If
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(m)=S(n)</annotation></semantics></math>
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">m=n</annotation></semantics></math>:
+succession never repeats.</li>
+<li>If a property
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+holds of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>,
+and holds of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(n)</annotation></semantics></math>
+whenever it holds of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+then it holds of every natural number.</li>
+</ol>
+<p>The last of these is the induction schema displayed above. Addition
+and multiplication are not assumed at all; they are <em>defined</em>, by
+recursion:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>0</mn><mo>=</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">a+0=a</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">a+S(b)=S(a+b)</annotation></semantics></math>;
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>×</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a\times 0=0</annotation></semantics></math>,
+then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>×</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>a</mi><mo>×</mo><mi>b</mi><mo>+</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">a\times S(b)=a\times b+a</annotation></semantics></math>.
+Everything else in arithmetic is built from these.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The axioms describe a single infinite chain with a first link and no
+branches: every number has exactly one successor, and each nonzero
+number is the successor of exactly one number. The fifth axiom is the
+one that closes the chain. It says that the numbers reached from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>
+by repeated succession are <em>all</em> the natural numbers — there are
+no extra inhabitants hiding outside the chain.</p>
+<p>That is why induction is both a proof technique and a definition. As
+a technique it carries a claim from case to case; as a definition it
+states that the natural numbers are the smallest structure satisfying
+the other four axioms.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math>
+denotes the natural numbers as a completed collection.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>
+is the distinguished starting element.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>
+is the successor function, the formal counterpart of “add one”.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+stands for any property whatsoever — an equation, a divisibility claim,
+a statement about sums.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>∀</mo><annotation encoding="application/x-tex">\forall</annotation></semantics></math>
+means “for all”,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>∧</mi><annotation encoding="application/x-tex">\wedge</annotation></semantics></math>
+means “and”, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>⇒</mo><annotation encoding="application/x-tex">\Rightarrow</annotation></semantics></math>
+means “implies”.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Richard Dedekind published <em>Was sind und was sollen die
+Zahlen?</em> in 1888, characterising the number sequence as a simply
+infinite system: a set with a distinguished element and an injective map
+whose image omits that element, closed under induction. Giuseppe Peano,
+working independently in Turin, published <em>Arithmetices principia,
+nova methodo exposita</em> in 1889 in Latin. He gave nine axioms, some
+redundant, in a notation of his own devising — the symbols
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>∈</mo><annotation encoding="application/x-tex">\in</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>⊂</mo><annotation encoding="application/x-tex">\subset</annotation></semantics></math>
+descend from that project — and he cited Dedekind.</p>
+<p>Two details matter for anyone reading the original. Peano’s list
+began at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>;
+the zero-based presentation above became standard in later editions of
+his <em>Formulario mathematico</em>. And his induction axiom quantifies
+over properties rather than over set-codes, which makes it a
+second-order statement. The first-order version, in which induction
+becomes an infinite scheme of axioms, was isolated in the 1930s by
+Skolem and by Hilbert and Bernays, and it is a different and weaker
+object.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Successor plus induction is a complete description of counting, and
+the economy is the point. Nothing is assumed about magnitude, order, or
+arithmetic operations; they are recovered. Order appears because the
+chain runs forward; addition appears because you can iterate the step;
+multiplication appears because you can iterate the iteration.</p>
+<p>The sting is in what the fifth axiom cannot be. Written in
+first-order logic it admits unintended models: structures that satisfy
+every axiom and still contain infinitely many “non-standard” numbers
+beyond the ordinary ones. Compactness guarantees such models exist. The
+axioms pin down the behaviour of arithmetic but not its identity.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Claim: the sum of the first
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+odd numbers is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding="application/x-tex">n^2</annotation></semantics></math>,
+that is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>5</mn><mo>+</mo><mi>⋯</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1+3+5+\cdots+(2n-1)=n^2</annotation></semantics></math>.</p>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math>
+both sides are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>.
+Suppose the claim holds for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.
+Adding the next odd number gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">n^2+(2n+1)</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">n^2+2n+1=(n+1)^2</annotation></semantics></math>,
+which is the claim for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n+1</annotation></semantics></math>.
+By induction it holds for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.</p>
+<p>The proof is short because the two recursions are the same recursion.
+The sum is defined by adding one more term; the successor is defined by
+taking one more step. Induction is the statement that these two marches
+keep in step forever.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The Peano axioms turned arithmetic into an object of study rather
+than a skill, and in doing so made two later discoveries possible.
+Gödel’s first incompleteness theorem shows that any consistent,
+effectively axiomatised theory strong enough to express arithmetic
+leaves some true statements unprovable; his second shows that such a
+theory cannot prove its own consistency. Both results are <em>about</em>
+systems of the kind Peano built; without a precise axiomatisation there
+would have been nothing to prove incomplete.</p>
+<p>The same structure reappeared in computing. An inductive datatype is
+a Peano algebra: a zero constructor, a successor constructor, and
+structural induction as the matching elimination rule. Recursion,
+termination proofs and the design of proof assistants such as Coq and
+Lean all inherit the shape of these five sentences.</p>
+<h3 id="the-connections">The connections</h3>
+<p>This entry is the foundation of <strong><a
+href="#w002">002</a></strong>, where induction is used as a working
+technique. Its limits are the subject of <strong><a
+href="#w173">173</a></strong> and <strong><a
+href="#w174">174</a></strong>: the incompleteness theorems describe what
+no such axiom system can accomplish.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The wonder is not that five sentences cover arithmetic. It is that
+arithmetic is exactly the kind of thing five sentences can describe, and
+at the same time not the kind of thing any finite description can
+exhaust. Formalisation made counting precise and, in the same gesture,
+made its horizons visible.</p>
+  </main>
+</div>
+
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric
+Mourant</p>
+  <p>Set in Libertinus Serif. Mathematics rendered as MathML: no scripts required to read it.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var saved = localStorage.getItem("mw-theme");
+  if (saved) root.dataset.theme = saved;
+  var button = document.getElementById("theme-toggle");
+  if (!button) return;
+  button.addEventListener("click", function () {
+    var current = root.dataset.theme ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    localStorage.setItem("mw-theme", next);
+  });
+})();
+</script>
+</body>
+</html>

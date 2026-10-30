@@ -1,0 +1,14 @@
+{
+ "id": "113",
+ "title": "Group axioms",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "statement",
+ "display": "closure, associativity, identity, inverses",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "A group captures the essence of reversible composition. Numbers, rotations and permutations can all obey the same abstract rules.",
+ "connection": "apparently different symmetries ↔ one algebraic structure.",
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

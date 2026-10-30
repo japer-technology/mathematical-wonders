@@ -1,0 +1,14 @@
+{
+ "id": "002",
+ "title": "Mathematical induction",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "mixed",
+ "display": "P(0), P(n) ⇒ P(n+1) ⟹ P(n) for all n",
+ "math": "P\\(0\\)\\,P\\(n\\)arrow.r.double P\\(n + 1\\)arrow.r.double P\\(n\\)upright(\"for all\") n",
+ "eq_scale": 0.78,
+ "summary": "Induction proves infinitely many statements by establishing a starting case and a rule that carries truth from one integer to the next. A finite proof can therefore control an infinite sequence of cases.",
+ "connection": "local step ↔ infinite conclusion.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

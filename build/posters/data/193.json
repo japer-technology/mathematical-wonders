@@ -1,0 +1,14 @@
+{
+ "id": "193",
+ "title": "Newton’s second law",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "F=ma",
+ "math": "F = m a",
+ "eq_scale": 1.0,
+ "summary": "The acceleration of a body is determined by the net force acting on it and its resistance to acceleration, measured by mass.",
+ "connection": "force ↔ change of motion.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "088",
+ "title": "Continued fractions",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "x=a₀+1/(a₁+1/(a₂+…))",
+ "math": "x = a_0 + 1\\/\\(a_1 + 1\\/\\(a_2 + dots.h\\)\\)",
+ "eq_scale": 1.0,
+ "summary": "Every real number can be expressed through nested reciprocals, and the finite truncations give exceptionally good rational approximations.",
+ "connection": "irrational number ↔ optimal fractions.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

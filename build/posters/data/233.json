@@ -1,0 +1,14 @@
+{
+ "id": "233",
+ "title": "Spin–statistics theorem",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "statement",
+ "display": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A particle’s intrinsic spin determines whether many identical particles may share a state or must obey exclusion.",
+ "connection": "relativistic quantum symmetry ↔ collective particle behaviour.",
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

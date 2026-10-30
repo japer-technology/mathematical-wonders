@@ -1,0 +1,14 @@
+{
+ "id": "040",
+ "title": "Pythagorean trigonometric identity",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "sin²x+cos²x=1",
+ "math": "sin^2 x + cos^2 x = 1",
+ "eq_scale": 1.0,
+ "summary": "The sine and cosine of an angle are coordinates of a point on the unit circle, so their squares must sum to one.",
+ "connection": "trigonometry ↔ unit-circle geometry.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

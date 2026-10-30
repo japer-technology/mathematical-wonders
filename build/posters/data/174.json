@@ -1,0 +1,14 @@
+{
+ "id": "174",
+ "title": "Gödel’s second incompleteness theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "statement",
+ "display": "such a system cannot generally prove its own consistency",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A sufficiently strong consistent formal system cannot use only its own resources to establish that it will never derive a contradiction.",
+ "connection": "self-reference ↔ limits of self-certification.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

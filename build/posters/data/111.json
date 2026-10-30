@@ -1,0 +1,14 @@
+{
+ "id": "111",
+ "title": "Cayley–Hamilton theorem",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "p_A(A)=0",
+ "math": "p_A\\(A\\)= 0",
+ "eq_scale": 1.0,
+ "summary": "Every square matrix satisfies the polynomial equation determined by its own characteristic polynomial.",
+ "connection": "matrix ↔ its own eigenvalue equation.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

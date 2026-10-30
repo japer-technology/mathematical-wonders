@@ -1,0 +1,14 @@
+{
+ "id": "220",
+ "title": "Friedmann equations",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "H²=(8πG/3)ρ - k/a² + Λ/3",
+ "math": "H^2 =\\(8 pi G\\/3\\)rho - k\\/a^2 + Lambda\\/3",
+ "eq_scale": 1.0,
+ "summary": "Assuming a homogeneous universe reduces Einstein’s field equations to equations governing the cosmic scale factor.",
+ "connection": "local gravity theory ↔ global cosmic evolution.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

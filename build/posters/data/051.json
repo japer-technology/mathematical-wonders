@@ -1,0 +1,14 @@
+{
+ "id": "051",
+ "title": "Chain rule",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "d/dx f(g(x)) = f′(g(x))g′(x)",
+ "math": "d\\/d x f\\(g\\(x\\)\\)= f'\\(g\\(x\\)\\)g'\\(x\\)",
+ "eq_scale": 0.78,
+ "summary": "When one changing quantity depends on another changing quantity, their rates multiply. The effect of a change propagates through layers of dependence.",
+ "connection": "nested dependence ↔ multiplied rates.",
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

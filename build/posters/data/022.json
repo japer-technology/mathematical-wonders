@@ -1,0 +1,14 @@
+{
+ "id": "022",
+ "title": "Generating functions",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "A(x)=Σ aₙxⁿ",
+ "math": "A\\(x\\)= sum a_n x^n",
+ "eq_scale": 1.0,
+ "summary": "A sequence of numbers can be packaged into a formal power series. Operations on the series then translate into identities and recurrences for the original sequence.",
+ "connection": "discrete sequence ↔ algebraic function.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

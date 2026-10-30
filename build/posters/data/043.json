@@ -1,0 +1,14 @@
+{
+ "id": "043",
+ "title": "Ceva’s theorem",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "(AF/FB)(BD/DC)(CE/EA)=1",
+ "math": "\\(A F\\/F B\\)\\(B D\\/D C\\)\\(C E\\/E A\\)= 1",
+ "eq_scale": 1.0,
+ "summary": "Three lines drawn from a triangle’s vertices meet at one point exactly when a simple product of side ratios equals one.",
+ "connection": "concurrency ↔ multiplicative ratio.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

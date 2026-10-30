@@ -1,0 +1,14 @@
+{
+ "id": "222",
+ "title": "Cosmological constant",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "Λ",
+ "math": "Lambda",
+ "eq_scale": 1.0,
+ "summary": "A term allowed by general relativity behaves like an energy intrinsic to empty space and can drive accelerated cosmic expansion.",
+ "connection": "vacuum ↔ gravity.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

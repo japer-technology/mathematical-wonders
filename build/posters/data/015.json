@@ -1,0 +1,14 @@
+{
+ "id": "015",
+ "title": "Golden ratio",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "φ = (1+√5)/2, φ²=φ+1",
+ "math": "phi =\\(1 + sqrt(5)\\)\\/2\\,phi^2 = phi + 1",
+ "eq_scale": 1.0,
+ "summary": "The golden ratio is self-similar under a simple algebraic transformation: adding one is the same as squaring it. It also governs the asymptotic growth of the Fibonacci sequence.",
+ "connection": "geometry ↔ algebra ↔ recursion.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "110",
+ "title": "Matrix exponential",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "mixed",
+ "display": "e^{At}=Σ (At)ⁿ/n!",
+ "math": "e^(A t) = sum\\(A t\\)^n\\/n !",
+ "eq_scale": 1.0,
+ "summary": "The ordinary exponential function extends to matrices, and the result directly solves linear systems of differential equations.",
+ "connection": "linear dynamics ↔ exponentiation.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

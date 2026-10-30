@@ -1,0 +1,14 @@
+{
+ "id": "199",
+ "title": "Principle of least action",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "δS=0",
+ "math": "delta S = 0",
+ "eq_scale": 1.0,
+ "summary": "Physical trajectories are those for which the action is stationary relative to nearby possible trajectories. Instead of pushing a system moment by moment, physics can be formulated globally as an optimisation principle.",
+ "connection": "motion ↔ variational optimisation.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "083",
+ "title": "Euler’s theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "a^{φ(n)} ≡ 1 (mod n)",
+ "math": "a^(phi\\(n\\)) equiv 1\\(med mod med n\\)",
+ "eq_scale": 1.0,
+ "summary": "Fermat’s theorem extends from primes to general moduli using Euler’s totient φ(n), which counts residues coprime to n.",
+ "connection": "coprime residues ↔ finite multiplicative symmetry.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

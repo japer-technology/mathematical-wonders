@@ -1,0 +1,14 @@
+{
+ "id": "151",
+ "title": "Normal distribution",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "f(x)=1/(σ√(2π)) e^{-(x-μ)²/(2σ²)}",
+ "math": "f\\(x\\)= 1\\/\\(sigma sqrt(2 pi)\\)e^(-\\(x - mu\\)^2\\/\\(2 sigma^2\\))",
+ "eq_scale": 0.78,
+ "summary": "The bell curve arises in measurement and aggregated random effects with astonishing frequency.",
+ "connection": "many small influences ↔ Gaussian shape.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "101",
+ "title": "Cramer’s rule",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "xᵢ = det Aᵢ / det A",
+ "math": "x_i = det A_i\\/det A",
+ "eq_scale": 1.0,
+ "summary": "A nonsingular linear system has an explicit solution written entirely in determinants.",
+ "connection": "simultaneous equations ↔ ratios of volumes.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "253",
+ "title": "Nash equilibrium",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "statement",
+ "display": "no player can improve by unilateral deviation",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A strategic system can settle into a state where each participant’s choice is optimal given the choices of the others.",
+ "connection": "individual incentives ↔ stable collective outcome.",
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

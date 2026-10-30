@@ -1,0 +1,14 @@
+{
+ "id": "065",
+ "title": "The imaginary unit",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "i² = -1",
+ "math": "i^2 = - 1",
+ "eq_scale": 1.0,
+ "summary": "Introducing a number whose square is negative resolves equations that have no real solution. The enlarged number system turns out not merely consistent but extraordinarily natural.",
+ "connection": "impossible real equation ↔ expanded arithmetic.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

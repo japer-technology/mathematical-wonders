@@ -1,0 +1,14 @@
+{
+ "id": "044",
+ "title": "Menelaus’ theorem",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "statement",
+ "display": "product of directed side ratios = -1",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Three points on the sides of a triangle lie on one straight line exactly when their directed ratios satisfy a product condition.",
+ "connection": "collinearity ↔ algebraic ratio.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

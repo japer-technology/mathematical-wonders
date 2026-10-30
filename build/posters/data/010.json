@@ -1,0 +1,14 @@
+{
+ "id": "010",
+ "title": "Infinite geometric series",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "1 + r + r² + ··· = 1/(1-r), |r|<1",
+ "math": "1 + r + r^2 + dot.op dot.op dot.op = 1\\/\\(1 - r\\)\\,\\|r\\|< 1",
+ "eq_scale": 0.78,
+ "summary": "An endless addition can have a perfectly finite value. The terms never stop, yet if they shrink quickly enough the partial sums approach a definite limit.",
+ "connection": "infinity ↔ finite quantity.",
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

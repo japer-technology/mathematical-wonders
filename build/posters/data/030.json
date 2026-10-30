@@ -1,0 +1,14 @@
+{
+ "id": "030",
+ "title": "Ramsey’s theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "statement",
+ "display": "Large enough structure ⇒ unavoidable ordered substructure",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Perfect disorder cannot persist indefinitely. In a sufficiently large network, some prescribed pattern of mutual relationships must appear.",
+ "connection": "size ↔ inevitable order.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

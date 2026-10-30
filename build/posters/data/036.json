@@ -1,0 +1,14 @@
+{
+ "id": "036",
+ "title": "Law of cosines",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "c²=a²+b²-2ab cos C",
+ "math": "c^2 = a^2 + b^2 - 2 a b cos C",
+ "eq_scale": 1.0,
+ "summary": "The law of cosines extends Pythagoras to every triangle. The extra cosine term precisely measures how far the included angle departs from a right angle.",
+ "connection": "distance ↔ angle.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "031",
+ "title": "Probabilistic method",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "statement",
+ "display": "P(random object has desired property) > 0 ⇒ such an object exists",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "A mathematical object can be proved to exist without explicitly constructing it: show that a random object has a positive probability of possessing the required property.",
+ "connection": "randomness ↔ deterministic existence.",
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

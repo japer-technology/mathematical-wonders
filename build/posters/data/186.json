@@ -1,0 +1,14 @@
+{
+ "id": "186",
+ "title": "Reaction–diffusion equations",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∂u/∂t = D∇²u + R(u)",
+ "math": "partial u\\/partial t = D nabla^2 u + R\\(u\\)",
+ "eq_scale": 1.0,
+ "summary": "Local chemical reactions combined with diffusion can spontaneously generate stripes, spots and waves from nearly uniform conditions.",
+ "connection": "simple local chemistry ↔ biological pattern.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

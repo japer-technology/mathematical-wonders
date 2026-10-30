@@ -1,0 +1,14 @@
+{
+ "id": "165",
+ "title": "Shannon channel-capacity theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "C=B log₂(1+S/N)",
+ "math": "C = B log_2\\(1 + S\\/N\\)",
+ "eq_scale": 1.0,
+ "summary": "A noisy communication channel has a calculable maximum reliable information rate. Below capacity, arbitrarily low error is theoretically possible; above it, reliability cannot be guaranteed.",
+ "connection": "noise and bandwidth ↔ information limit.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

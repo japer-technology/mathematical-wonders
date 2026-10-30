@@ -1,0 +1,14 @@
+{
+ "id": "202",
+ "title": "Noether’s theorem",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "statement",
+ "display": "continuous symmetry ⇒ conserved quantity",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "Every differentiable symmetry of the action corresponds to a conservation law: time symmetry gives energy, space symmetry gives momentum, rotation gives angular momentum.",
+ "connection": "symmetry ↔ conservation.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "076",
+ "title": "Residue theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "∮ f(z)dz = 2πi Σ Res(f)",
+ "math": "integral.cont f\\(z\\)d z = 2 pi i sum \"Res\"\\(f\\)",
+ "eq_scale": 1.0,
+ "summary": "A contour integral around a complicated region can be computed from a finite sum of local coefficients at singularities inside it.",
+ "connection": "global integral ↔ local singularities.",
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

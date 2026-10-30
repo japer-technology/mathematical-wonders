@@ -1,0 +1,14 @@
+{
+ "id": "178",
+ "title": "Laplace transform",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "F(s)=∫₀∞ e^{-st}f(t)dt",
+ "math": "F\\(s\\)= integral_0 oo e^(- s t) f\\(t\\)d t",
+ "eq_scale": 1.0,
+ "summary": "Differentiation in time becomes multiplication by s in transform space, turning differential equations into algebraic equations.",
+ "connection": "dynamics ↔ algebra.",
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

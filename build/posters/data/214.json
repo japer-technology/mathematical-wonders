@@ -1,0 +1,14 @@
+{
+ "id": "214",
+ "title": "Equivalence principle",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "statement",
+ "display": "locally, uniform acceleration ≈ uniform gravity",
+ "math": "",
+ "eq_scale": 0.6,
+ "summary": "Inside a small freely falling laboratory, gravity can disappear locally; conversely, acceleration can mimic gravity.",
+ "connection": "gravity ↔ acceleration.",
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

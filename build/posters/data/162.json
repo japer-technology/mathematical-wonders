@@ -1,0 +1,14 @@
+{
+ "id": "162",
+ "title": "Mutual information",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "I(X;Y)=H(X)+H(Y)-H(X,Y)",
+ "math": "I\\(X\\;Y\\)= H\\(X\\)+ H\\(Y\\)- H\\(X\\,Y\\)",
+ "eq_scale": 1.0,
+ "summary": "Mutual information measures how much knowing one variable reduces uncertainty about another.",
+ "connection": "statistical dependence ↔ shared bits.",
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

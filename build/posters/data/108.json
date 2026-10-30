@@ -1,0 +1,14 @@
+{
+ "id": "108",
+ "title": "Singular value decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=UΣV*",
+ "math": "A = U sum V *",
+ "eq_scale": 1.0,
+ "summary": "Every matrix, even rectangular or singular ones, can be understood as a rotation, followed by stretching along perpendicular directions, followed by another rotation.",
+ "connection": "arbitrary linear map ↔ pure stretches and rotations.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

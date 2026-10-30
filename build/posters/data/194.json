@@ -1,0 +1,14 @@
+{
+ "id": "194",
+ "title": "Newton’s universal gravitation",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "F=Gm₁m₂/r²",
+ "math": "F = G m_1 m_2\\/r^2",
+ "eq_scale": 1.0,
+ "summary": "The same inverse-square force explains a falling apple and the orbit of the Moon. Earthly and celestial motion become one phenomenon.",
+ "connection": "falling bodies ↔ planetary motion.",
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "148",
+ "title": "Tower property of expectation",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "E[E[X|Y]]=E[X]",
+ "math": "E\\[E\\[X\\|Y\\]\\]= E\\[X\\]",
+ "eq_scale": 1.0,
+ "summary": "An average can be taken in stages without changing the final average. Conditional expectation therefore behaves like a projection that preserves the overall mean.",
+ "connection": "local conditional averages ↔ global average.",
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

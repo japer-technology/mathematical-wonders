@@ -1,0 +1,14 @@
+{
+ "id": "091",
+ "title": "Riemann zeta functional equation",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "statement",
+ "display": "ζ(s) relates symmetrically to ζ(1-s)",
+ "math": "",
+ "eq_scale": 0.78,
+ "summary": "After suitable completion, the zeta function possesses a reflection symmetry across the critical line.",
+ "connection": "complex analysis ↔ arithmetic symmetry.",
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

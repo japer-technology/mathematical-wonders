@@ -1,0 +1,14 @@
+{
+ "id": "045",
+ "title": "Pick’s theorem",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "A = I + B/2 - 1",
+ "math": "A = I + B\\/2 - 1",
+ "eq_scale": 1.0,
+ "summary": "For a polygon whose vertices lie on a square lattice, its area depends only on the number of lattice points inside it and on its boundary.",
+ "connection": "continuous area ↔ discrete counting.",
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

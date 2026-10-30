@@ -1,0 +1,14 @@
+{
+ "id": "107",
+ "title": "Cholesky decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=LLᵀ",
+ "math": "A = L L^top",
+ "eq_scale": 1.0,
+ "summary": "A symmetric positive-definite matrix has a triangular factorisation analogous to a square root.",
+ "connection": "positive quadratic form ↔ matrix square root.",
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}
