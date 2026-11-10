@@ -1,9 +1,9 @@
 {
-  "checks": 1543,
+  "checks": 1290,
   "counts": {
     "error": 0,
-    "warning": 1,
-    "note": 329
+    "warning": 0,
+    "note": 575
   },
   "findings": [
     {
@@ -179,12 +179,6 @@
       "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: LL",
       "where": "107"
-    },
-    {
-      "level": "note",
-      "rule": "notation.review",
-      "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
-      "where": "108"
     },
     {
       "level": "note",
@@ -563,12 +557,6 @@
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
       "where": "031"
-    },
-    {
-      "level": "note",
-      "rule": "a11y.review",
-      "message": "spoken description is machine-generated and needs editorial review",
-      "where": "032"
     },
     {
       "level": "note",
@@ -1588,12 +1576,6 @@
       "level": "note",
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
-      "where": "202"
-    },
-    {
-      "level": "note",
-      "rule": "a11y.review",
-      "message": "spoken description is machine-generated and needs editorial review",
       "where": "203"
     },
     {
@@ -1798,12 +1780,6 @@
       "level": "note",
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
-      "where": "237"
-    },
-    {
-      "level": "note",
-      "rule": "a11y.review",
-      "message": "spoken description is machine-generated and needs editorial review",
       "where": "238"
     },
     {
@@ -1916,33 +1892,399 @@
     },
     {
       "level": "note",
-      "rule": "editorial.thin",
-      "message": "only 39 words",
-      "where": "203"
-    },
-    {
-      "level": "note",
-      "rule": "editorial.thin",
-      "message": "only 37 words",
-      "where": "215"
-    },
-    {
-      "level": "note",
-      "rule": "editorial.thin",
-      "message": "only 39 words",
-      "where": "250"
-    },
-    {
-      "level": "note",
-      "rule": "editorial.thin",
-      "message": "only 39 words",
-      "where": "251"
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "001"
     },
     {
       "level": "note",
       "rule": "preserve.authored",
       "message": "hand-authored entry (not migrated verbatim)",
-      "where": "001"
+      "where": "002"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "003"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "004"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "005"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "006"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "007"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "008"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "009"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "010"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "011"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "012"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "013"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "014"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "015"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "016"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "017"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "018"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "019"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "020"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "021"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "022"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "023"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "024"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "025"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "026"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "027"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "028"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "029"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "030"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "031"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "032"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "033"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "034"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "035"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "036"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "037"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "038"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "039"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "040"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "041"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "042"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "043"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "044"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "045"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "046"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "047"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "048"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "049"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "050"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "051"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "052"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "053"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "054"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "055"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "056"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "057"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "058"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "059"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "060"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "061"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "062"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "063"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "064"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "065"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "066"
     },
     {
       "level": "note",
@@ -1954,36 +2296,1164 @@
       "level": "note",
       "rule": "preserve.authored",
       "message": "hand-authored entry (not migrated verbatim)",
+      "where": "068"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "069"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "070"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "071"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "072"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "073"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "074"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "075"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "076"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "077"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "078"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "079"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "080"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "081"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "082"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "083"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "084"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "085"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "086"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "087"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "088"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "089"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "090"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "091"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "092"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "093"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "094"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "095"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "096"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "097"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "098"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "099"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "100"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "101"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "102"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "103"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "104"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "105"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "106"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "107"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "108"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "109"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "110"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "111"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "112"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "113"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "114"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "115"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "116"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "117"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "118"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "119"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "120"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "121"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "122"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "123"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "124"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "125"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "126"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "127"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "128"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "129"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "130"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "131"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "132"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "133"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "134"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "135"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "136"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "137"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "138"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "139"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "140"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "141"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "142"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "143"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "144"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "145"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "146"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "147"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "148"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "149"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "150"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "151"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "152"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "153"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "154"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "155"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "156"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "157"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "158"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "159"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "160"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "161"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "162"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "163"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "164"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "165"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "166"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "167"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "168"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "169"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "170"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "171"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "172"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "173"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "174"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "175"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "176"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "177"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "178"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "179"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "180"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "181"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "182"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "183"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "184"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "185"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "186"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "187"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "188"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "189"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "190"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "191"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "192"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "193"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "194"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "195"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "196"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "197"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "198"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "199"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "200"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "201"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "202"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "203"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "204"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "205"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "206"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "207"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "208"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "209"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "210"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "211"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "212"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "213"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "214"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "215"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "216"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "217"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "218"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "219"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "220"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "221"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "222"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "223"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "224"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "225"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "226"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "227"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "228"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "229"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "230"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "231"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "232"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "233"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "234"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "235"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "236"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "237"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "238"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "239"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "240"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "241"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "242"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "243"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "244"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "245"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "246"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "247"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "248"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "249"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "250"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "251"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "252"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "253"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "254"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
+      "where": "255"
+    },
+    {
+      "level": "note",
+      "rule": "preserve.authored",
+      "message": "hand-authored entry (not migrated verbatim)",
       "where": "256"
     },
     {
       "level": "note",
       "rule": "artefact.pdf",
-      "message": "107 pages, title '256 Mathematical Wonders'",
+      "message": "748 pages, title '256 Mathematical Wonders'",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.docx",
-      "message": "667 native equations, 256 level-2 headings",
+      "message": "17266 native equations, 256 level-2 headings",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.epub",
-      "message": "31 files, 295 MathML expressions",
+      "message": "31 files, 15858 MathML expressions",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.html",
-      "message": "256 anchors, 295 MathML expressions",
+      "message": "256 anchors, 15858 MathML expressions",
       "where": ""
     },
     {
-      "level": "warning",
+      "level": "note",
       "rule": "fonts",
-      "message": "cannot list typst fonts: typst is not installed or not on PATH. Run: winget install Typst.Typst",
+      "message": "84 fonts available",
       "where": ""
     }
   ]

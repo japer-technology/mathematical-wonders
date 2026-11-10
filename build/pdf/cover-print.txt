@@ -1,5 +1,5 @@
-Interior pages: 107
+Interior pages: 748
 Assumed sheet thickness: 0.0572 mm/page (60# white offset)
-Computed spine width: 6.12 mm
+Computed spine width: 42.79 mm
 Trim: 156 x 234 mm, bleed 3 mm
 Not validated against any printer's template. Check before submission.
