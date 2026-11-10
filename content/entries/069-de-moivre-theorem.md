@@ -1,5 +1,5 @@
 ---
-id: 069
+id: '069'
 slug: de-moivre-theorem
 title: De Moivre’s theorem
 part:
@@ -16,36 +16,204 @@ expression:
   source: (cos θ+i sin θ)ⁿ = cos nθ+i sin nθ
   confidence: high
   notes: []
-symbols: []
-connections: []
+symbols:
+  - symbol: θ
+    meaning: a real angle in radians, the argument of the unit complex number on the left
+    status: unverified
+  - symbol: n
+    meaning: an integer exponent, positive on the main statement and allowed to be zero or negative
+    status: unverified
+  - symbol: i
+    meaning: the imaginary unit, with square equal to minus one
+    status: unverified
+  - symbol: cos θ, sin θ
+    meaning: the horizontal and vertical coordinates of the point of the unit circle at angle theta
+    status: unverified
+  - symbol: cos nθ, sin nθ
+    meaning: those coordinates after the angle has been multiplied by n
+    status: unverified
+connection: "raising to a power ↔ multiplying an angle"
+connections:
+  - '041'
+  - '066'
+  - '070'
 sources: []
 status: draft
 accessibility:
-  spoken: open bracket theta plus i theta close bracket to the power n equals n theta plus
-    i n theta
+  spoken: The quantity cosine theta plus i sine theta, raised to the power n, equals cosine n theta plus i sine n theta.
+  equations:
+    - alt: Expanding cosine theta plus i sine theta cubed gives cosine cubed theta minus three cosine theta sine squared theta, plus i times three cosine squared theta sine theta minus sine cubed theta.
+      note: describes the binomial expansion used in the demonstration
+    - alt: The square root of three plus i has modulus two and angle pi over six, so its sixth power has modulus sixty-four and angle pi, which is minus sixty-four.
+      note: describes the sixth-power computation
   status: auto
 editorial:
-  imported: true
-  word_count: 43
+  imported: false
+  word_count: 1142
   sections:
-  - what-it-says
-  - the-hidden-connection
-  - why-it-matters
+  - the-wonder
+  - the-expression
+  - the-meaning
+  - the-symbols
+  - the-discovery
+  - the-insight
+  - the-demonstration
+  - the-significance
+  - the-connections
+  - the-reflection
   gaps:
-  - historical origin and attribution not researched
-  - derivation or proof not authored
-  - no citations or sources recorded
-  - symbol table not authored
-  - worked example or demonstration not authored
-  - connections to other entries not specified
+  - the 1707 and 1730 publication details and the attribution to De Moivre need checking against primary sources
+  - the Chebyshev approximation remark needs a numerical-analysis review to confirm the error-spreading claim
+  - historical claims are not yet backed by bibliography records in research/references.bib
+  - spoken descriptions are machine-authored and need review by a screen-reader user
+  review_proposed:
+  - math
+  - history
+  - editorial
+  review_confirmed: []
 provenance:
   source_file: archive/original-import/256_Mathematical_Wonders.md
   source_sha256: 93aa07456f1010df1fe403c29ba09aa6e7cf6526071dc8a4bc217d12b8eb7af6
   imported: '2026-10-29'
 ---
 
-**What it says.** Raising a unit complex number to a power multiplies its angle. Repeated multiplication becomes repeated rotation.
+### The wonder
 
-**The hidden connection.** powers ↔ angular multiplication.
+Expand $(\sqrt{3}+i)^6$ by the binomial theorem and you face seven terms, four
+powers of $\sqrt{3}$ and a good deal of cancellation before the imaginary part
+disappears. Notice instead that $\sqrt{3}+i$ has modulus $2$ and angle thirty
+degrees. The sixth power has modulus $2^6$ and angle six times thirty, so it is
+$64$ at a half turn, which is $-64$. The expansion and the rotation are the same
+calculation, and only one of them is short. De Moivre’s theorem is the statement
+that licenses the short one.
 
-**Why it matters.** The theorem provides elegant derivations of trigonometric identities and formulas for roots of complex numbers.
+### The expression
+
+An identity in two variables: a real angle $\theta$ and an integer $n$. The left
+side raises a point of the unit circle to a whole-number power. The right side
+multiplies the angle by the same $n$ and reads off the coordinates of the point
+that results. It holds for every real $\theta$ when $n$ is an integer, including
+$n=0$ and negative $n$.
+
+The restriction to integers matters. If $n$ is replaced by $1/2$, the right side
+gives one square root and silently omits the other, so the equality is no longer
+an identity but one choice among several. The theorem is a statement about
+repeated multiplication, and repetition only makes sense a whole number of times.
+
+### The meaning
+
+Raising a unit complex number to a power is repeating a rotation. Two rotations by
+$\theta$ make a rotation by $2\theta$; $n$ of them make a rotation by $n\theta$.
+The theorem says nothing more than that, in symbols, but the compression is
+considerable: an operation defined by $n$ multiplications is computed by one
+multiplication of angles.
+
+The other reading is exponential. Since the unit circle is $e^{i\theta}$, the
+theorem is the law of exponents restricted to integer powers,
+$(e^{i\theta})^n=e^{in\theta}$. What looks like a trigonometric identity is the
+group law of the circle written out in sine and cosine.
+
+### The symbols
+
+$\theta$ is a real angle measured in radians, the argument of the unit complex
+number on the left. The letter $n$ is an integer; the same $n$ appears as an
+exponent on the left and as a multiplier of the angle on the right, and that
+double role is the whole content of the theorem. $i$ is the imaginary unit with
+$i^2=-1$. $\cos\theta$ and $\sin\theta$ are the coordinates of the point at angle
+$\theta$ on the unit circle, so that $\cos\theta+i\sin\theta$ is that point. Read
+from right to left, the identity says that the point at angle $n\theta$ is the
+$n$-th power of the point at angle $\theta$.
+
+### The discovery
+
+Abraham De Moivre was a French Protestant exile working in London, and the result
+carries his name because he published it first, not because he was the only person
+to see it. The formula for integer powers appears in a note of 1707 and again, in
+more developed form, in his *Miscellanea Analytica* of 1730. He used it to express
+$\cos n\theta$ as a polynomial in $\cos\theta$ and to attack equations of high
+degree, which was the practical business of the period.
+
+Euler’s formula of 1748 absorbed the theorem into a larger statement about
+exponentials, from which it follows in one line. The name “De Moivre’s theorem”
+is a later convention, and the publication history is less tidy than the
+textbook version suggests. The dates in this paragraph are the conventional ones
+and need checking against the sources.
+
+### The insight
+
+On the unit circle, multiplication adds angles. That single fact, once accepted,
+makes the theorem inevitable: an $n$-fold product adds the angle $n$ times, and
+there is nothing left to prove. The intellectual work is therefore not in the
+proof but in the recognition that a power of a complex number is a rotation
+counted $n$ times.
+
+The theorem also explains an otherwise baffling identity among binomial
+coefficients. Expand the left side and the coefficients $1,3,3,1$ appear attached
+to powers of cosine and sine; the theorem asserts that this mess collapses into
+two terms. The collapse is a real constraint on those coefficients, and it is what
+produces the multiple-angle formulas.
+
+### The demonstration
+
+Expand the cube by the binomial theorem and collect real and imaginary parts.
+With $c=\cos\theta$ and $s=\sin\theta$,
+
+$$
+(c+is)^3=c^3+3ic^2s-3cs^2-is^3=\left(c^3-3cs^2\right)+i\left(3c^2s-s^3\right).
+$$
+
+The theorem says the same number equals $\cos3\theta+i\sin3\theta$, so the two
+parts must match. Using $s^2=1-c^2$ in the real part gives
+$\cos3\theta=4c^3-3c$; using $c^2=1-s^2$ in the imaginary part gives
+$\sin3\theta=3s-4s^3$. At $\theta=0.4$ radians, $4\cos^3\theta-3\cos\theta$ equals
+$0.36236$ and $\cos1.2$ equals $0.36236$. The identity survives the arithmetic.
+
+Now the sixth power. Write $\sqrt{3}+i$ in polar form: its modulus is
+$\sqrt{3+1}=2$ and its angle is $\pi/6$. Hence
+
+$$
+\left(\sqrt{3}+i\right)^6=2^6e^{6i\pi/6}=64e^{i\pi}=-64.
+$$
+
+The binomial route would have produced the same answer through six powers of
+$\sqrt{3}$ and a cancellation of every imaginary term. The polar route produced it
+by multiplying $2$ six times and multiplying $\pi/6$ by six.
+
+The integer condition can be tested by trying to break it. Take $n=1/2$ and
+$\theta=2\pi$. The right side reads $\cos\pi+i\sin\pi=-1$, while the left side is
+meant to be a square root of $e^{2\pi i}=1$. The value $-1$ is indeed a square root
+of $1$, so the formula has not lied; it has silently chosen one branch. Taking
+$\theta=0$ instead gives $+1$. For integer $n$ the ambiguity cancels, because
+$e^{2\pi i n}=1$; for fractional $n$ it survives, and the identity becomes a
+statement about one choice among several.
+
+### The significance
+
+The multiple-angle formulas are the first harvest. Because the expansion of
+$(\cos\theta+i\sin\theta)^n$ has real part $\cos n\theta$, that cosine is a
+polynomial of degree $n$ in $\cos\theta$ alone: $4x^3-3x$ for $n=3$, and
+$16x^5-20x^3+5x$ for $n=5$. These are the Chebyshev polynomials, and because
+they oscillate evenly between $-1$ and $1$ on that interval, truncating their
+series spreads the approximation error evenly instead of piling it up at the ends.
+
+The second harvest is roots. Running the theorem backwards divides an angle by
+$n$, which solves $z^n=w$ for every nonzero $w$ and produces $n$ answers rather
+than one. The third is structural: the functions $e^{in\theta}$ for integer $n$
+are the basis of Fourier series, and the theorem is what makes their products
+behave predictably.
+
+### The connections
+
+**[041](#w041)**, the angle-addition formulas, is the case $n=2$ of this theorem,
+obtained by expanding a product of two unit complex numbers. **[066](#w066)**,
+Euler’s formula, contains the theorem as the integer case of the law of exponents.
+**[070](#w070)**, the roots of unity, is the theorem read backwards: the equation
+$z^n=1$ asks which angles survive multiplication by $n$ and return to a full turn.
+
+### The reflection
+
+The theorem is a trigonometric identity only in its clothing. Its content is that
+the unit circle is a group under multiplication and that raising to a power is the
+integer action on that group. Once that is seen, the multiple-angle formulas stop
+being facts to remember and become the arithmetic of angles written in the
+coordinates of the plane.
