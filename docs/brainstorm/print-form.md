@@ -115,7 +115,13 @@ Two or three lines at the back:
 This is the cheapest reliability feature in the programme. It costs no pages and
 gives a reader somewhere to go when the ink, the phone or the network fails.
 
-## 5. Optional: the plate
+## 5. Optional: the wonder image (plate)
+
+A plate is one square picture per wonder, in the same format on every entry. The
+term is borrowed from illustrated reference books, where a plate is a
+standard-format page of pictures rather than a diagram set in the text. For 067 it
+might be the complex exponential's spiral; for 037, a triangle with its incircle;
+for 187, the bifurcation tree.
 
 The full case is in [`destinations/05-plates.md`](destinations/05-plates.md). For
 the print decision, only three numbers matter:

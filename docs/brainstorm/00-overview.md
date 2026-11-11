@@ -57,9 +57,16 @@ a code and to explain it.**
 | 1 | QR block: code, label, printed URL | **Required to show codes** | ~1.5 lines per entry | The transport |
 | 2 | "How to read this book" note on codes | **Required** | 1 page | A code without an explanation is furniture |
 | 3 | Colophon and errata note | **Required** | a few lines | Where to write when a code fails |
-| 4 | Plate per entry | Optional | ~33–80 pages | Visual identity |
+| 4 | Plate: one square image per wonder | Optional | ~33–80 pages | Visual identity |
 | 5 | Chronology appendix | Optional | 4–6 pages | The order of discovery |
 | 6 | Lineage strip or date line | Optional | 0–16 pages | The people and the period |
+
+**What a plate is.** One image per wonder, in one square format throughout. The
+word comes from illustrated reference books, where a plate is a standard-format
+picture page — not a diagram set in the text. For 067 it might be the complex
+exponential's spiral; for 037, a triangle with its incircle; for 187, the
+bifurcation tree. It is the "unique image for each wonder" idea, given a production
+rule so that 256 of them look like one book.
 
 Only the first three are changes to the book’s **form** that the QR programme
 requires. The other three are editorial additions that would exist even if no code

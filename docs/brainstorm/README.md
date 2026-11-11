@@ -8,6 +8,9 @@ changed to test these ideas.
 programme; the printed book gains a code, a note and a colophon line, and
 [`print-form.md`](print-form.md) prices every change to the page.
 
+**The programme that sequences all of it:** [`plan.md`](plan.md) — the missing
+data layer, the view registry, the phases, the costs, and what to decline.
+
 ## 1. The idea in one paragraph
 
 The book argues that each wonder rewards further exploration, and then the page
@@ -64,7 +67,7 @@ third-party URL is not ours to keep.
 | 5 | A menu of stable destinations per entry | Digital | [`destinations/README.md`](destinations/README.md) | 30–60 minutes per entry | One primary exit chosen per entry |
 | 6 | Custom HTML applications for the wonders that move | Digital | [`destinations/02-custom-applications.md`](destinations/02-custom-applications.md) | Half a day to five days each | Three pilot apps and a test harness |
 | 7 | Profession lenses: the same wonder in a reader’s own field | Digital | [`professions/README.md`](professions/README.md) | 2–4 hours per lens, plus a practitioner review | Six to twelve wonders per profession |
-| 8 | A plate for every wonder | Digital, optional print | [`destinations/05-plates.md`](destinations/05-plates.md) | 2–3 weeks for the rules, then curation | A visual system and a print size decision |
+| 8 | A plate (one image) for every wonder | Digital, optional print | [`destinations/05-plates.md`](destinations/05-plates.md) | 2–3 weeks for the rules, then curation | A visual system and a print size decision |
 | 9 | Chronology and lineage: when, and after whom | Digital, optional print | [`history/README.md`](history/README.md) | 30–45 minutes per entry, plus a historian’s review | A date audit of twenty entries |
 
 The recommendation running through the folders: build 1 and 2 thinly, do 3, 5 and

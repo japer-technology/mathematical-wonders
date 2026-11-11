@@ -1,4 +1,4 @@
-# What others built, and what to take
+All # What others built, and what to take
 
 **Status:** survey  
 **Prepared:** 11 November 2026  
