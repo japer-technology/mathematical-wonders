@@ -1,0 +1,73 @@
+schema_version: 1
+id: '251'
+slug: lotka-volterra-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1925
+  last: 1926
+  precision: year
+  display: '1925–1926'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1926
+      who: Vito Volterra
+      basis: unverified
+      status: attributed
+      note: the same equations reached independently, through the mathematics of populations and a fisheries question
+
+people:
+  - name: Alfred Lotka
+    role: author
+    work: the equations of 1925, reached through physical chemistry and demography
+    basis: unverified
+  - name: Vito Volterra
+    role: independent
+    work: the same equations in 1926, reached through the mathematics of populations
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the prey grows at rate alpha times the prey minus beta times prey times predator, and the predator grows at delta times prey times predator minus gamma times predator
+    kind: definition
+    scope: a closed system, with no carrying capacity, no delay, no space, continuous breeding and complete mixing
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the system has a hidden conserved quantity whose level curves are the orbits, so the orbits close
+    kind: theorem
+    scope: the classical two-species system, with the conserved quantity delta x minus gamma log x plus beta y minus alpha log y
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the interior rest point is a centre and not an attractor, so the amplitude is set by the initial condition rather than by the parameters
+    kind: theorem
+    scope: a bounded level curve of a smooth function in the plane, with a pure imaginary pair of eigenvalues at the rest point
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the time average of the prey over one period equals gamma divided by delta, the density at which the predators break even
+    kind: theorem
+    scope: periodic orbits of the classical system, exact over a full period
+    basis: unverified
+    status: attested
+  - id: c5
+    text: adding a logistic self-limitation gives the rest point a negative trace, so the centre becomes a spiral sink and the cycle decays
+    kind: theorem
+    scope: the modified model with a carrying capacity; the neutral cycle is fragile
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [emergence, dynamics, differential-equations]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

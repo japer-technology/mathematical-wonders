@@ -1,0 +1,68 @@
+schema_version: 1
+id: '250'
+slug: landauer-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1961
+  last: 1982
+  precision: year
+  display: '1961–1982'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Rolf Landauer
+    role: author
+    work: the argument of 1961, made at IBM, that only logically irreversible operations must dissipate
+    basis: unverified
+  - name: Charles Bennett
+    role: author
+    work: the constructive half of the argument in 1982, arranging computation so that every step but discarding information is reversible
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: erasing one bit costs at least Boltzmann's constant times the temperature times the logarithm of two, delivered to the surroundings as heat
+    kind: theorem
+    scope: a memory in thermal contact with a bath at temperature T, erased to a standard value by a quasi-static protocol
+    basis: unverified
+    status: attested
+  - id: c2
+    text: erasure maps two states to one, so the state space halves and the entropy of the memory falls by k times the logarithm of two
+    kind: theorem
+    scope: a symmetric bit whose two states have equal energy, so the internal energy does not change
+    basis: unverified
+    status: attested
+  - id: c3
+    text: if erasure were free the Szilard cycle would be a perpetual motion machine of the second kind
+    kind: theorem
+    scope: the cycle of measurement, isothermal expansion and erasure, whose net work is zero
+    basis: unverified
+    status: attested
+  - id: c4
+    text: experiments on a colloidal particle in a double well have measured erasure heat approaching the bound as the protocol slows
+    kind: empirical
+    scope: a single colloidal memory, close to a direct confirmation of the bound
+    basis: unverified
+    status: attributed
+  - id: c5
+    text: at room temperature the bound is about 2.9 times ten to the minus 21 joules, some hundred thousand times smaller than a transistor's switching energy
+    kind: empirical
+    scope: the numerical comparison with CMOS, which is limited by capacitance and voltage rather than by the bound
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [entropy, information, computation, physics]
+  difficulty: 3
+  prerequisites: ['244']
+  open_problem: false
+
+licence: text-default

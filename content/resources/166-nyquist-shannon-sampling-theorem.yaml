@@ -1,0 +1,97 @@
+schema_version: 1
+id: '166'
+slug: nyquist-shannon-sampling-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1928
+  last: 1949
+  precision: year
+  display: '1928–1949'
+  status: disputed
+  basis: unverified
+  region: null
+  also:
+    - first: 1915
+      who: E. T. Whittaker
+      basis: unverified
+      status: attributed
+      note: the interpolation formula, published earlier than the rate
+    - first: 1933
+      who: Vladimir Kotelnikov
+      basis: unverified
+      status: attributed
+      note: a sampling theorem stated in Russian
+    - first: 1949
+      who: Claude Shannon
+      basis: unverified
+      status: attributed
+      note: the information-theoretic form, in which the samples are the channel symbols
+
+people:
+  - name: Harry Nyquist
+    role: author
+    work: the rate of 1928, in an analysis of telegraph transmission
+    basis: unverified
+  - name: Claude Shannon
+    role: author
+    work: the information-theoretic form of 1949
+    basis: unverified
+  - name: E. T. Whittaker
+    role: independent
+    work: the interpolation formula of 1915
+    basis: unverified
+  - name: Vladimir Kotelnikov
+    role: independent
+    work: a sampling theorem stated in 1933
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a signal that contains no frequencies above a highest frequency is determined completely by its samples taken faster than twice that frequency
+    kind: theorem
+    scope: ideal conditions, with the signal observed for all time, exact samples and an ideal low-pass reconstruction
+    basis: unverified
+    status: attested
+  - id: c2
+    text: at or below twice the highest frequency the determination fails, since two different band-limited signals can produce exactly the same samples
+    kind: theorem
+    scope: sampling at or below twice the highest frequency, where the copies of the spectrum touch or overlap
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the reconstruction is a sum of shifted sinc functions
+    kind: theorem
+    scope: an exactly band-limited signal sampled above its Nyquist rate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: sampling in time multiplies by a train of impulses, which repeats the spectrum at intervals of the sampling frequency, so overlap is permanent and no filter can separate the copies
+    kind: proof-sketch
+    scope: the convolution mechanism behind aliasing; the factor of two comes from the width of the copy
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a 2200 Hz tone sampled at 2500 Hz has exactly the samples of a 300 Hz tone, so no reconstruction can tell which was sent
+    kind: theorem
+    scope: the worked aliasing example, where subtracting the sampling frequency shifts the phase by a whole number of turns
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the reconstruction of a cosine at a point halfway between samples, with 401 terms, gave 0.587781 against a true value of 0.587785
+    kind: empirical
+    scope: truncating the sinc series, whose tail falls slowly; the error comes from the truncation, not from the theorem
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [information, analysis, computation]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

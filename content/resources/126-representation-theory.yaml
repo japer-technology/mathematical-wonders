@@ -1,0 +1,72 @@
+schema_version: 1
+id: '126'
+slug: representation-theory
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1890
+  last: 1890
+  precision: decade
+  display: '1890s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Ferdinand Georg Frobenius
+    role: author
+    note: created the character theory of finite groups in the 1890s
+    basis: unverified
+  - name: Dedekind
+    role: author
+    note: posed the question about the group determinant that started the character theory
+    basis: unverified
+  - name: Burnside
+    role: author
+    note: used characters in 1904 to prove that a group whose order has at most two prime factors is solvable
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: A representation of a group on a vector space is a homomorphism into the group of invertible linear maps, equivalently a linear action of the group
+    kind: definition
+    scope: the map must preserve the group law, and the scalars must form a field since invertibility is a field notion
+    basis: unverified
+    status: attested
+  - id: c2
+    text: For a finite group over the complex numbers, every representation is a direct sum of irreducible representations
+    kind: theorem
+    scope: the irreducibles are the atoms, and every representation is built from them
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Averaging any inner product over the group produces an invariant inner product, so every invariant subspace has an invariant partner
+    kind: theorem
+    scope: the averaging device that splits a representation into irreducible pieces
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The character, the trace of the matrix assigned to a group element, is constant on conjugacy classes and unchanged when the basis changes
+    kind: theorem
+    scope: one number per element, the numerical shadow of a representation
+    basis: unverified
+    status: attested
+  - id: c5
+    text: The squares of the degrees of the distinct irreducible representations add up to the order of the group
+    kind: theorem
+    scope: checked in the demonstration, where one plus one plus four equals six
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['113']
+  open_problem: false
+
+licence: text-default

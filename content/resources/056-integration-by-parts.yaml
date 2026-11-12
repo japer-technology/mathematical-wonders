@@ -1,0 +1,78 @@
+schema_version: 1
+id: '056'
+slug: integration-by-parts
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1684
+  last: 1684
+  precision: year
+  display: '1684'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leibniz
+    role: author
+    work: the first published account of the calculus
+    basis: unverified
+    note: the product rule appears there, and the integrated form follows by summing
+  - name: Abel
+    role: independent
+    work: the work on the binomial series of 1826
+    basis: unverified
+    note: used summation by parts, the discrete twin, which carries his name there
+  - name: Euler
+    role: author
+    work: the quadrature formula of the 1730s
+    basis: unverified
+  - name: Maclaurin
+    role: author
+    work: the same quadrature formula
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the integral of u against the change in v equals the product at the endpoints minus the integral of v against the change in u
+    kind: theorem
+    scope: continuously differentiable functions on the interval, in the definite form
+    basis: unverified
+    status: attested
+  - id: c2
+    text: integrating the product rule and applying the fundamental theorem gives the formula
+    kind: proof-sketch
+    scope: the whole proof; the content is in the choice of factors
+    basis: unverified
+    status: attested
+  - id: c3
+    text: with both functions vanishing at the ends, differentiation is skew-adjoint for the integral inner product
+    kind: theorem
+    scope: the boundary term disappears, and the sign changes
+    basis: unverified
+    status: attested
+  - id: c4
+    text: repeated integration by parts makes the Fourier coefficients of a smooth function decay like a power of the frequency
+    kind: theorem
+    scope: a function with k continuous derivatives has coefficients decaying like n to the minus k
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a weak derivative is defined by moving the derivative onto a test function
+    kind: definition
+    scope: for every smooth test function vanishing at the boundary; the basis of Sobolev spaces
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['052']
+  open_problem: false
+
+licence: text-default

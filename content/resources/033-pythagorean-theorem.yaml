@@ -1,0 +1,75 @@
+schema_version: 1
+id: '033'
+slug: pythagorean-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: -1800
+  last: -1800
+  precision: century
+  display: '18th century BCE'
+  status: attributed
+  basis: unverified
+  region: 'Babylonia and China'
+  also: []
+
+people:
+  - name: Pythagoras
+    role: author
+    basis: unverified
+    note: the traditional attribution only; the entry says the reports are centuries later than his death and no contemporary document connects him with the theorem
+  - name: Euclid
+    role: author
+    work: Elements, Book I, Proposition 47
+    basis: unverified
+    note: the earliest surviving proof, with the converse as Proposition 48
+
+places: []
+
+claims:
+  - id: c1
+    text: the square on the hypotenuse equals the sum of the squares on the two legs
+    kind: theorem
+    scope: a triangle in the Euclidean plane with a right angle between the legs
+    basis: unverified
+    status: attested
+  - id: c2
+    text: three lengths that satisfy the equation enclose a right angle
+    kind: theorem
+    scope: the converse; comparing the sum of two squares with the third sorts every triangle into right, acute or obtuse
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the altitude from the right angle divides the hypotenuse so that each leg squared equals the hypotenuse times its adjacent segment
+    kind: theorem
+    scope: the projection relations that carry the similarity proof
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the theorem fails on a sphere, where the squares on two sides of the three-right-angled triangle come to twice the square on the third
+    kind: theorem
+    scope: the octant triangle on the unit sphere, which has three right angles and three equal sides
+    basis: unverified
+    status: attested
+  - id: c5
+    text: over Euclid's other axioms the theorem is equivalent to the parallel postulate
+    kind: theorem
+    scope: a plane in which one fails is a plane in which the other fails
+    basis: unverified
+    status: attested
+  - id: c6
+    text: perpendicular displacements do not interfere, so the areas they sweep out add
+    kind: analogy
+    scope: a mental model for why the areas add cleanly; displacements at another angle interfere by the cosine term
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [geometry, trigonometry]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,80 @@
+schema_version: 1
+id: '084'
+slug: chinese-remainder-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 200
+  last: 499
+  precision: century
+  display: '3rd–5th century'
+  status: disputed
+  basis: unverified
+  region: 'China'
+  also:
+    - first: 1247
+      who: Qin Jiushao
+      basis: unverified
+      status: attested
+      note: a general algorithm, in the Mathematical Treatise in Nine Sections
+    - first: 1801
+      who: Carl Friedrich Gauss
+      basis: unverified
+      status: attested
+      note: the modern statement, with the coprimality condition and the ring isomorphism, in the Disquisitiones Arithmeticae
+
+people:
+  - name: Qin Jiushao
+    role: author
+    work: Mathematical Treatise in Nine Sections
+    basis: unverified
+    note: the general algorithm of 1247
+  - name: Carl Friedrich Gauss
+    role: author
+    work: Disquisitiones Arithmeticae
+    basis: unverified
+    note: the modern statement with the coprimality condition
+
+places: []
+
+claims:
+  - id: c1
+    text: a system of congruences with pairwise coprime moduli has exactly one solution modulo their product
+    kind: theorem
+    scope: existence and uniqueness together; pairwise coprime is stronger than having no factor common to all the moduli
+    basis: unverified
+    status: attested
+  - id: c2
+    text: when the moduli are not pairwise coprime a solution exists exactly when each greatest common divisor divides the difference of the two remainders
+    kind: theorem
+    scope: the compatibility condition for each pair of moduli; without it there is no solution at all
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the map from a residue modulo the product to the tuple of its residues is an isomorphism of rings
+    kind: theorem
+    scope: reduction modulo each modulus is a ring homomorphism, and counting the elements shows the map is bijective
+    basis: unverified
+    status: attested
+  - id: c4
+    text: arithmetic modulo a large number can be split into arithmetic modulo its prime-power factors, done in parallel and recombined
+    kind: model
+    scope: the residue number system; RSA decryption uses the split and is about four times faster
+    basis: unverified
+    status: attested
+  - id: c5
+    text: for coprime ideals the same statement holds in any commutative ring, and in a polynomial ring it becomes Lagrange interpolation
+    kind: theorem
+    scope: the quotient by the product is isomorphic to the product of the quotients; the integer theorem is the case of the ring of integers
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, algebra]
+  difficulty: 3
+  prerequisites: ['081']
+  open_problem: false
+
+licence: text-default

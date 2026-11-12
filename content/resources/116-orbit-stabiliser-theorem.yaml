@@ -1,0 +1,59 @@
+schema_version: 1
+id: '116'
+slug: orbit-stabiliser-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Burnside
+    role: author
+    work: the 1897 textbook
+    note: presents the theorem in recognisable form and uses it for the counting now named after him
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The order of a finite group equals the size of the orbit of a point times the size of its stabiliser
+    kind: theorem
+    scope: a finite group acting on a set, with the stabiliser taken at the chosen point
+    basis: unverified
+    status: attested
+  - id: c2
+    text: The fibres of the orbit map are the left cosets of the stabiliser, so the orbit size is the index of the stabiliser
+    kind: theorem
+    scope: the one idea the proof turns on; Lagrange's theorem then converts the index into the quotient of the orders
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The twenty-four rotations of the cube give orbit and stabiliser sizes multiplying to twenty-four on five different sets of features
+    kind: theorem
+    scope: vertices, faces, edges, pairs of opposite faces and body diagonals, each counted explicitly
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Every orbit size divides the order of the group, which is what makes Burnside's lemma an exact average rather than an approximation
+    kind: theorem
+    scope: the counting application, and the reason the average comes out exact
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: ['114']
+  open_problem: false
+
+licence: text-default

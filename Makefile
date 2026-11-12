@@ -21,7 +21,8 @@ SIZES ?= A4,A3,A2,square
 FORMATS ?= pdf,svg,png
 
 .PHONY: help setup reference status validate catalogue migrate build \
-        book preview epub word web text pdf proof watch posters posters-all clean all
+        book preview epub word web text pdf proof watch posters posters-all clean all \
+        records record-check
 
 help:
 	@sed -n 's/^#   //p' Makefile | head -20
@@ -42,6 +43,12 @@ status:
 
 validate:
 	@$(WONDERS) validate
+
+records:
+	@$(WONDERS) records
+
+record-check:
+	@$(WONDERS) record-check
 
 catalogue:
 	@$(WONDERS) catalogue

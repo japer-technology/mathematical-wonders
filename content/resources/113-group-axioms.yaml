@@ -1,0 +1,71 @@
+schema_version: 1
+id: '113'
+slug: group-axioms
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1854
+  last: 1854
+  precision: year
+  display: '1854'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Cayley
+    role: author
+    work: an 1854 paper on the symbolic equation theta to the n equals one
+    note: set out an abstract definition of a group; the paper was largely ignored for decades
+    basis: unverified
+  - name: von Dyck
+    role: author
+    note: the textbook rewriting of algebra in the 1880s and 1890s
+    basis: unverified
+  - name: Weber
+    role: author
+    note: the textbook rewriting of algebra in the 1880s and 1890s
+    basis: unverified
+  - name: Huntington
+    role: author
+    note: checked which clauses of rival axiom systems were independent, around 1900
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: A group is a set with a binary operation that is closed, associative, has an identity element, and gives every element an inverse
+    kind: definition
+    scope: the four clauses as the entry lists them; commutativity is deliberately absent
+    basis: unverified
+    status: attested
+  - id: c2
+    text: For a fixed element a, the map sending x to a times x is a bijection of the group
+    kind: theorem
+    scope: follows from associativity and inverses; cancellation is the injectivity argument
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The four clauses are not independent as written, since a left identity and left inverses already deliver the two-sided versions
+    kind: theorem
+    scope: the derivation given in the demonstration
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The eight symbols of the quaternion group satisfy the axioms, and their multiplication is not commutative
+    kind: theorem
+    scope: checked exhaustively over all sixty-four ordered products and five hundred and twelve ordered triples
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

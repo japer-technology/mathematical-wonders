@@ -1,0 +1,65 @@
+schema_version: 1
+id: '234'
+slug: dirac-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1928
+  last: 1932
+  precision: year
+  display: '1928–1932'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Paul Dirac
+    role: author
+    work: the two papers of 1928 in the Proceedings of the Royal Society
+    basis: unverified
+    note: he was twenty-five when the first appeared
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the equation is a first-order wave equation for a four-component spinor, built from four gamma matrices that anticommute according to the Minkowski metric'
+    kind: definition
+    scope: 'units with h bar and c equal to one; a free particle, with minimal substitution coupling it to electromagnetism'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'squaring the Dirac operator gives the Klein-Gordon equation, so every component of the spinor satisfies the relativistic wave equation'
+    kind: theorem
+    scope: 'a free particle; the cross terms cancel because the gamma matrices anticommute'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'the gamma matrices are forced by the requirement that the square of the operator be the wave operator, and their dimension fixes the number of components of the field'
+    kind: theorem
+    scope: 'the Clifford algebra of the Minkowski metric'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'in the non-relativistic limit the equation reduces to the Pauli equation for a two-component spinor with a gyromagnetic ratio of two'
+    kind: theorem
+    scope: 'lowest order; the difference from two is accounted for by quantum electrodynamics'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the measured gyromagnetic ratio of the electron is 2.00231930436, and the difference from two is the anomalous magnetic moment'
+    kind: empirical
+    scope: 'measured; the Dirac equation alone gives exactly two'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, relativity]
+  difficulty: 5
+  prerequisites: ['213']
+  open_problem: false
+
+licence: text-default

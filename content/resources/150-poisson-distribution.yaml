@@ -1,0 +1,68 @@
+schema_version: 1
+id: '150'
+slug: poisson-distribution
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1837
+  last: 1837
+  precision: year
+  display: '1837'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Siméon Denis Poisson
+    role: author
+    work: the 1837 book on the probability of judicial decisions
+    basis: unverified
+  - name: Ladislaus Bortkiewicz
+    role: populariser
+    work: the name law of small numbers and the horse-kick counts of 1898
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the probability of a count k is e to the power minus lambda, times lambda to the power k, divided by k factorial
+    kind: definition
+    scope: counts on the non-negative integers, with lambda the expected count in the interval
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Poisson law is the limit of the binomial when the opportunities multiply without bound while the chance at each shrinks and the product stays fixed
+    kind: theorem
+    scope: fixed k as the number of trials grows and the product of trials and probability is held at lambda
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the mean and the variance both equal lambda, so a dataset whose variance sits well above its mean is overdispersed
+    kind: theorem
+    scope: the moments of the law; overdispersion as evidence that the model is misspecified
+    basis: unverified
+    status: attested
+  - id: c4
+    text: counts from independent sources add, so a sum of Poisson variables is Poisson with the rates added
+    kind: theorem
+    scope: independent Poisson counts, checked by convolution at rates two and three
+    basis: unverified
+    status: attested
+  - id: c5
+    text: at a thousand trials and three in a thousand, the binomial and the Poisson agree to three decimal places where the mass is concentrated
+    kind: empirical
+    scope: the numerical comparison at lambda equal to three
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, limits]
+  difficulty: 3
+  prerequisites: ['149']
+  open_problem: false
+
+licence: text-default

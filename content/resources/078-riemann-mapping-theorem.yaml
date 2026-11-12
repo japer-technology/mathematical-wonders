@@ -1,0 +1,81 @@
+schema_version: 1
+id: '078'
+slug: riemann-mapping-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1851
+  last: 1851
+  precision: year
+  display: '1851'
+  status: disputed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Bernhard Riemann
+    role: author
+    work: dissertation of 1851
+    basis: unverified
+    note: stated the theorem for domains with piecewise smooth boundary, deriving it from a variational principle
+  - name: Karl Weierstrass
+    role: critic
+    basis: unverified
+    note: objected in 1870 that the existence of the minimiser had been assumed rather than proved
+  - name: David Hilbert
+    role: author
+    basis: unverified
+    note: the 1904 paper on the Dirichlet principle restored the method
+  - name: William Fogg Osgood
+    role: author
+    basis: unverified
+    note: treated arbitrary simply connected domains in 1900
+  - name: Constantin Carathéodory
+    role: author
+    basis: unverified
+    note: the arguments that became standard, in 1912
+
+places: []
+
+claims:
+  - id: c1
+    text: "every simply connected proper domain of the plane can be mapped one-to-one and conformally onto the unit disk"
+    kind: theorem
+    scope: "open connected simply connected domains other than the whole plane; the inverse must be holomorphic too"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the map is unique once a chosen point is sent to zero with a positive derivative there"
+    kind: theorem
+    scope: "any two such maps differ by a Möbius automorphism of the disk"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "conformal maps are exactly the coordinate changes that a two-dimensional electrostatic or ideal-flow problem cannot detect"
+    kind: theorem
+    scope: "because Laplace's equation survives them"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the theorem sorts all simply connected proper domains into one conformal class"
+    kind: theorem
+    scope: "a coarse classification: shape, size and boundary detail are discarded"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "in three or more dimensions conformal maps of domains are restrictions of Möbius transformations"
+    kind: theorem
+    scope: "so a ball and an ellipsoid are not conformally equivalent"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, geometry]
+  difficulty: 4
+  prerequisites: ['071', '075']
+  open_problem: false
+
+licence: text-default

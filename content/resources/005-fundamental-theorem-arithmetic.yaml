@@ -1,0 +1,78 @@
+schema_version: 1
+id: '005'
+slug: fundamental-theorem-arithmetic
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1801
+  last: 1801
+  precision: year
+  display: '1801'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euclid
+    role: author
+    work: Elements, Book VII
+    basis: unverified
+    note: existence by descent, and the lemma that a prime dividing a product divides one of the factors
+  - name: Gauss
+    role: author
+    work: Disquisitiones Arithmeticae
+    basis: unverified
+    note: usually credited with the explicit statement of uniqueness, which the entry calls disputed ground
+  - name: Kummer
+    role: author
+    basis: unverified
+    note: met the failure of uniqueness while working with cyclotomic integers on the last theorem of Fermat
+  - name: Dedekind
+    role: author
+    basis: unverified
+    note: the repair became the theory of ideals
+
+places: []
+
+claims:
+  - id: c1
+    text: every integer greater than one is a product of powers of distinct primes, and the primes and exponents are determined by the number
+    kind: theorem
+    scope: the ordinary integers; listing the primes in order makes the string literally unique
+    basis: unverified
+    status: attested
+  - id: c2
+    text: uniqueness follows from the lemma that a prime dividing a product divides one of the factors
+    kind: theorem
+    scope: the proof runs through the greatest common divisor and the linear combination it produces
+    basis: unverified
+    status: attested
+  - id: c3
+    text: six has two decompositions into irreducibles in the numbers a plus b root minus five, so factorisation there is not unique
+    kind: theorem
+    scope: two is irreducible but not prime in that ring, which is why the theorem fails
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the greatest common divisor is the coordinate-wise minimum of the exponents and the least common multiple the maximum
+    kind: theorem
+    scope: the address book reading, in which multiplication becomes addition place by place
+    basis: unverified
+    status: attested
+  - id: c5
+    text: RSA depends on a modulus with exactly two prime factors, and its security rests on the asymmetry between multiplying them and recovering them
+    kind: theorem
+    scope: the cryptographic use; the security claim presupposes that the factorisation is unique
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, primes, proof]
+  difficulty: 3
+  prerequisites: ['004']
+  open_problem: false
+
+licence: text-default

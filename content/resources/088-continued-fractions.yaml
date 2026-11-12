@@ -1,0 +1,85 @@
+schema_version: 1
+id: '088'
+slug: continued-fractions
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1500
+  last: 1500
+  precision: century
+  display: '16th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Christiaan Huygens
+    role: author
+    work: the tooth counts of a mechanical planetarium
+    basis: unverified
+    note: chose convergent ratios for the gear train, since a small gear error accumulates over many turns
+  - name: Leonhard Euler
+    role: author
+    work: the modern theory, including the expansion of e
+    basis: unverified
+  - name: Joseph-Louis Lagrange
+    role: author
+    work: the periodicity theorem
+    basis: unverified
+    note: proved that the eventually periodic expansions are exactly the quadratic irrationals
+  - name: Johann Heinrich Lambert
+    role: author
+    work: the continued fraction for the tangent, 1761
+    basis: unverified
+    note: used it to prove that pi is irrational
+
+places: []
+
+claims:
+  - id: c1
+    text: a continued fraction writes a real number as a nested chain of reciprocals, with an integer part and positive partial quotients
+    kind: definition
+    scope: the regular expansion, unique once the last entry of a finite one is required to exceed one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a finite expansion gives a rational number and an infinite one an irrational, and the eventually periodic expansions are exactly the quadratic irrationals
+    kind: theorem
+    scope: the classification of real numbers by the shape of their regular expansion, whose partial quotients are positive integers
+    basis: unverified
+    status: attested
+  - id: c3
+    text: each convergent is the best rational approximation available at its denominator, with error less than one over the product of consecutive denominators
+    kind: theorem
+    scope: no fraction with a smaller denominator is closer; the bound sharpens as the following partial quotient grows
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the denominators grow at least as fast as the Fibonacci numbers, so the truncations converge
+    kind: theorem
+    scope: convergence for any choice of positive partial quotients, which makes the expansion well defined for every real number
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the convergents of root two solve Pell's equation with alternating signs
+    kind: theorem
+    scope: the period of root D supplies the fundamental solution, with its parity deciding between one and minus one
+    basis: unverified
+    status: attested
+  - id: c6
+    text: Lambert used a continued fraction for the tangent to prove that pi is irrational in 1761
+    kind: theorem
+    scope: the proof does not depend on the decimal expansion, which can never settle the question
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, analysis, limits]
+  difficulty: 3
+  prerequisites: ['007']
+  open_problem: false
+
+licence: text-default

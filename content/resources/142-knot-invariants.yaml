@@ -1,0 +1,86 @@
+schema_version: 1
+id: '142'
+slug: knot-invariants
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1928
+  last: 1928
+  precision: year
+  display: '1928'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: James Waddell Alexander
+    role: author
+    basis: unverified
+    note: the first true invariant, a polynomial computable from any diagram, in 1928
+  - name: Vaughan Jones
+    role: author
+    basis: unverified
+    note: a second and quite different invariant in 1984, from a trace in operator algebras
+  - name: Peter Guthrie Tait
+    role: independent
+    basis: unverified
+    note: knot tables by crossing number in the 1870s and 1880s, drawn up from Kelvin's vortex theory of atoms
+  - name: Charles Newton Little
+    role: independent
+    basis: unverified
+    note: knot tables by crossing number in the 1870s and 1880s, with Tait
+  - name: Kurt Reidemeister
+    role: author
+    basis: unverified
+    note: the three local moves; his lemma is what makes diagram-level invariants possible
+
+places: []
+
+claims:
+  - id: c1
+    text: an invariant assigns to a knot algebraic or polynomial data that is the same for every diagram of the knot
+    kind: definition
+    scope: knots as ambient isotopy classes of tame embeddings of a circle in three-space
+    basis: unverified
+    status: attested
+  - id: c2
+    text: two knots with different invariants are certainly different, but equal values prove nothing
+    kind: theorem
+    scope: an invariant proves inequality and never equality unless it is complete, and almost none are
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the Alexander polynomial of the trefoil is neither one nor a unit multiple of one, so the trefoil cannot be untied
+    kind: theorem
+    scope: computed from the skein relation; the value is t minus one plus t inverse
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the Alexander polynomial cannot separate a knot from its mirror image, but the Jones polynomial can
+    kind: theorem
+    scope: replacing t by its inverse leaves the Alexander polynomial unchanged; the Jones polynomial distinguishes the trefoil from its mirror
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a quantity computed from a diagram is an invariant exactly when the three Reidemeister moves leave it unchanged
+    kind: theorem
+    scope: a finite check on three local patterns, together with deformations of the plane
+    basis: unverified
+    status: attested
+  - id: c6
+    text: whether the Jones polynomial detects the unknot is open
+    kind: conjecture
+    scope: no proof is known; a failure would be as informative as a proof
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, invariants]
+  difficulty: 3
+  prerequisites: []
+  open_problem: true
+
+licence: text-default

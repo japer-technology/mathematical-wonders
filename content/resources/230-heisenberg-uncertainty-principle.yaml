@@ -1,0 +1,77 @@
+schema_version: 1
+id: '230'
+slug: heisenberg-uncertainty-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1927
+  last: 1929
+  precision: year
+  display: '1927–1929'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Werner Heisenberg
+    role: author
+    work: the 1927 paper arguing from thought experiments about measurement
+    basis: unverified
+    note: the argument is heuristic and its details depend on the instrument imagined
+  - name: Earle Kennard
+    role: independent
+    work: the proof of the inequality
+    basis: unverified
+  - name: Hermann Weyl
+    role: independent
+    work: the proof of the inequality
+    basis: unverified
+  - name: Howard Robertson
+    role: independent
+    work: the generalisation to arbitrary observables in 1929
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the product of the standard deviations of position and momentum is at least the reduced Planck constant divided by two'
+    kind: theorem
+    scope: 'any state; both spreads are computed in the same preparation'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'for any two observables the product of their spreads is at least half the modulus of the expectation of their commutator'
+    kind: theorem
+    scope: 'the general form; for position and momentum the bound is state-independent'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'the Gaussian packet attains the bound, with a position spread of sigma and a momentum spread of h bar over two sigma'
+    kind: theorem
+    scope: 'the state that sits exactly on the floor, as the coherent states of the harmonic oscillator do'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the energy-time relation is not the same statement, because time is a parameter rather than an operator, and its precise version is the Mandelstam-Tamm inequality'
+    kind: theorem
+    scope: 'a time scale for change, not an operator standard deviation'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'confining an electron to a tenth of a nanometre costs electronvolts, and the size of an atom is the compromise between that cost and the Coulomb attraction'
+    kind: model
+    scope: 'the balance that sets the Bohr radius'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, foundations]
+  difficulty: 3
+  prerequisites: ['226', '167']
+  open_problem: false
+
+licence: text-default

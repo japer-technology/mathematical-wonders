@@ -1,0 +1,73 @@
+schema_version: 1
+id: '080'
+slug: picard-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1879
+  last: 1880
+  precision: year
+  display: '1879–1880'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Émile Picard
+    role: author
+    work: Sur une propriété des fonctions entières
+    basis: unverified
+    note: in his early twenties; the note appeared in the Comptes Rendus in 1879, a second note the same year treated the neighbourhood of an essential singularity, and a memoir followed in 1880
+  - name: Felice Casorati
+    role: independent
+    basis: unverified
+    note: the weaker density statement now named after Casorati and Weierstrass had come earlier, in the 1860s
+  - name: Karl Weierstrass
+    role: independent
+    basis: unverified
+    note: shares the older density statement, which came in the 1860s and 1870s
+
+places: []
+
+claims:
+  - id: c1
+    text: "near an essential singularity a holomorphic function takes every complex value, with at most one exception, infinitely often in every punctured neighbourhood"
+    kind: theorem
+    scope: "the exceptional value is fixed by the function and the radius is arbitrary, so the solutions accumulate at the singularity"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "a nonconstant entire function omits at most one value"
+    kind: theorem
+    scope: "Picard's little theorem, which follows from the great one"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "a meromorphic function omits at most two values"
+    kind: theorem
+    scope: "the bound of two is attained by the tangent, which omits i and minus i"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the exponential of one over z takes every nonzero value infinitely often near the origin and never takes zero"
+    kind: theorem
+    scope: "the solutions have moduli falling like one over two pi k, so every punctured disk contains infinitely many"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "Liouville's theorem is the cruder ancestor: the case of a function omitting every value outside a large circle"
+    kind: theorem
+    scope: "the special case in which the omitted values fill the outside of a disk"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis]
+  difficulty: 4
+  prerequisites: ['075']
+  open_problem: false
+
+licence: text-default

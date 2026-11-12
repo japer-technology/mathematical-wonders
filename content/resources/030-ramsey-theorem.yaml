@@ -1,0 +1,74 @@
+schema_version: 1
+id: '030'
+slug: ramsey-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1930
+  last: 1930
+  precision: year
+  display: '1930'
+  status: attested
+  basis: unverified
+  region: null
+  also:
+    - first: 1935
+      who: Erdős and Szekeres
+      basis: unverified
+      status: attributed
+      note: a geometric Ramsey theorem, later recognised as an instance of the same principle
+
+people:
+  - name: Frank Ramsey
+    role: author
+    work: "On a problem of formal logic"
+    basis: unverified
+    note: proved the result in 1930; he died the same year, aged 26
+  - name: Erdős
+    role: independent
+    work: a geometric Ramsey theorem, with Szekeres
+    basis: unverified
+    note: '1935'
+  - name: Szekeres
+    role: independent
+    work: a geometric Ramsey theorem, with Erdős
+    basis: unverified
+    note: '1935'
+
+places: []
+
+claims:
+  - id: c1
+    text: for every pair of pattern sizes there is a least number of vertices that forces one pattern or the other in any two-colouring
+    kind: theorem
+    scope: complete graphs whose edges are coloured in two colours; the threshold depends only on the two sizes
+    basis: unverified
+    status: attested
+  - id: c2
+    text: six vertices force three mutual acquaintances or three mutual strangers, and five vertices do not
+    kind: theorem
+    scope: the case of pattern size three in both colours; a pentagon colouring escapes at five
+    basis: unverified
+    status: attested
+  - id: c3
+    text: one vertex and a pigeonhole argument give a recurrence bounding each Ramsey number by the two smaller ones
+    kind: proof-sketch
+    scope: the recurrence with the base cases at one; it proves the threshold exists but not its value
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the exact value for five and five is unknown, with published bounds leaving it between forty-three and forty-eight
+    kind: empirical
+    scope: the published bounds; the theorem supplies no value
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['016']
+  open_problem: true
+
+licence: text-default

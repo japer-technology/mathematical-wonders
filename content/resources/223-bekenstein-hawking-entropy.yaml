@@ -1,0 +1,68 @@
+schema_version: 1
+id: '223'
+slug: bekenstein-hawking-entropy
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1972
+  last: 1973
+  precision: year
+  display: '1972–1973'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jacob Bekenstein
+    role: author
+    work: the proposal of 1972 and 1973, which left the constant undetermined
+    basis: unverified
+  - name: Stephen Hawking
+    role: author
+    work: the 1974 and 1975 papers that fixed the coefficient to one quarter
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the entropy of a black hole is one quarter of its horizon area measured in Planck areas, multiplied by Boltzmann's constant
+    kind: definition
+    scope: a stationary hole in thermal equilibrium, much larger than the Planck length, with gravity classical and the matter quantum
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a black hole saturates the Bekenstein bound, with the two sides agreeing exactly rather than approximately
+    kind: theorem
+    scope: a region of radius equal to the horizon radius containing the mass energy
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the first law of black hole mechanics identifies area with entropy and surface gravity with temperature, and the identification forces the coefficient to be one quarter
+    kind: proof-sketch
+    scope: a stationary hole, with the geometric coefficient compared with the temperature quantum field theory assigns
+    basis: unverified
+    status: attested
+  - id: c4
+    text: entropy grows as the square of the mass, so merging two equal holes gives four times the entropy of either
+    kind: theorem
+    scope: Schwarzschild holes, where the area goes as the mass squared
+    basis: unverified
+    status: attested
+  - id: c5
+    text: counting string states for certain extremal black holes in 1996 reproduced the quarter exactly
+    kind: empirical
+    scope: a restricted class of extremal holes, not a general derivation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [gravity, entropy, information]
+  difficulty: 4
+  prerequisites: ['217']
+  open_problem: true
+
+licence: text-default

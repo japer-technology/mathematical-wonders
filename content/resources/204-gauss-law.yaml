@@ -1,0 +1,88 @@
+schema_version: 1
+id: '204'
+slug: gauss-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1830
+  last: 1830
+  precision: decade
+  display: '1830s'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1780
+      who: Charles-Augustin de Coulomb
+      basis: unverified
+      status: attributed
+      note: the inverse-square force between charges, from torsion-balance experiments published in the 1780s
+    - first: null
+      who: Henry Cavendish
+      basis: unverified
+      status: attributed
+      note: reached a similar result earlier and left it unpublished
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    basis: unverified
+    note: stated the flux theorem in the 1830s; it appeared in print much later, in his collected works
+  - name: Charles-Augustin de Coulomb
+    role: independent
+    basis: unverified
+    note: the inverse-square force between charges, from torsion-balance experiments
+  - name: Henry Cavendish
+    role: independent
+    basis: unverified
+    note: reached a similar result earlier and left it unpublished
+
+places: []
+
+claims:
+  - id: c1
+    text: the flux of the electric field through any closed surface equals the net charge enclosed divided by the vacuum permittivity
+    kind: model
+    scope: any closed surface and any charge distribution; the law holds generally, not only in electrostatics, and a charge on the surface needs a limiting argument
+    basis: unverified
+    status: attested
+  - id: c2
+    text: by the divergence theorem the same content can be written locally, as the divergence of E equals the charge density over epsilon-zero
+    kind: theorem
+    scope: where the field is differentiable; the integral form survives at an idealised point charge
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the flux depends only on the enclosed charge because the field falls as the inverse square while the area of a patch grows as the square of the distance
+    kind: proof-sketch
+    scope: the solid-angle argument; shape independence is a fact about how a closed surface wraps a point
+    basis: unverified
+    status: attested
+  - id: c4
+    text: for a uniformly charged sphere the field outside is that of a point charge at the centre, and symmetry gives the field of a line and of a sheet
+    kind: theorem
+    scope: Gauss's law applied with symmetry, without an integral over the charge distribution
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the same argument with minus four pi G in place of one over epsilon-zero gives Gauss's law for gravity and the shell theorem
+    kind: theorem
+    scope: the shell theorem is what lets a planet be treated as a point mass
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the flux through one far face of a cube with a charge at a corner is Q over twenty-four epsilon-zero
+    kind: theorem
+    scope: the worked cube, by symmetry; the total flux is still Q over epsilon-zero
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 3
+  prerequisites: ['141']
+  open_problem: false
+
+licence: text-default

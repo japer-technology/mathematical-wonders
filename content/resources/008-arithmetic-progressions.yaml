@@ -1,0 +1,60 @@
+schema_version: 1
+id: '008'
+slug: arithmetic-progressions
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people: []
+
+places: []
+
+claims:
+  - id: c1
+    text: the term at position n equals the first term plus n minus one times the common difference
+    kind: definition
+    scope: n a positive integer marking position; the first term occurs where the step contributes nothing
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sum of the first n terms equals n times the first plus last term over two
+    kind: theorem
+    scope: any common difference, including zero or negative, by pairing first with last
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an arithmetic progression is a single residue class modulo the common difference, travelled in order
+    kind: theorem
+    scope: every term is congruent to the first modulo d
+    basis: unverified
+    status: attested
+  - id: c4
+    text: if three terms of a progression are prime and all exceed three, the common difference is a multiple of six
+    kind: theorem
+    scope: the run three, five, seven is the exception; the proof counts residues modulo three and parity
+    basis: unverified
+    status: attested
+  - id: c5
+    text: every admissible difference carries infinitely many primes, and progressions of primes of every finite length exist
+    kind: theorem
+    scope: the theorems of Dirichlet and of Green and Tao; neither locates the primes
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, number-theory, proof]
+  difficulty: 2
+  prerequisites: ['002']
+  open_problem: false
+
+licence: text-default

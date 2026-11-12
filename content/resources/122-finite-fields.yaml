@@ -1,0 +1,74 @@
+schema_version: 1
+id: '122'
+slug: finite-fields
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1830
+  last: 1830
+  precision: year
+  display: '1830'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1893
+      who: E. H. Moore
+      basis: unverified
+      status: attributed
+      note: the converse question, that every finite field arises this way and that the field of a given size is unique
+
+people:
+  - name: Galois
+    role: author
+    work: work on the theory of numbers and on which polynomials are solvable modulo a prime
+    note: described these fields in 1830; the date is recorded as provisional
+    basis: unverified
+  - name: E. H. Moore
+    role: independent
+    note: usually credited with the converse and the uniqueness, in 1893
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The number of elements of a finite field is a power of a prime
+    kind: theorem
+    scope: a counting argument, since the field is a vector space over the integers modulo a prime
+    basis: unverified
+    status: attested
+  - id: c2
+    text: For every prime power there is a field of that order, two fields of the same order are isomorphic, and for no other order is there a field
+    kind: theorem
+    scope: the completeness of the classification, which makes the phrase the field with q elements legitimate
+    basis: unverified
+    status: attested
+  - id: c3
+    text: In characteristic p, the p-th power of a sum equals the sum of the p-th powers
+    kind: theorem
+    scope: the binomial coefficients in the expansion are divisible by p except the two ends
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The Frobenius map generates the whole automorphism group of the field with p to the n elements, and has order n
+    kind: theorem
+    scope: the fixed points of the map are exactly the prime field, and no smaller power returns every element
+    basis: unverified
+    status: attested
+  - id: c5
+    text: The field with four elements is built from an irreducible quadratic over the field with two elements, and its nonzero elements form a cyclic group of order three
+    kind: theorem
+    scope: the explicit case, with omega squared equal to omega plus one and the four elements zero, one, omega and omega plus one
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['121']
+  open_problem: false
+
+licence: text-default

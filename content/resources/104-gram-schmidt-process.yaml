@@ -1,0 +1,89 @@
+schema_version: 1
+id: '104'
+slug: gram-schmidt-process
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1883
+  last: 1883
+  precision: year
+  display: '1883'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1907
+      who: Erhard Schmidt
+      basis: unverified
+      status: attributed
+      note: the version for integral equations; the entry says later writers attached the two names
+
+people:
+  - name: Jørgen Pedersen Gram
+    role: author
+    work: an orthogonalisation for series expansions
+    basis: unverified
+  - name: Erhard Schmidt
+    role: independent
+    work: the version for integral equations
+    basis: unverified
+  - name: Pierre-Simon Laplace
+    role: author
+    work: the same elimination of components in least-squares work
+    basis: unverified
+    note: an earlier appearance the entry records, which is why the attribution is less clean
+  - name: Augustin-Louis Cauchy
+    role: author
+    work: the same elimination of components in least-squares work
+    basis: unverified
+    note: an earlier appearance the entry records without a date
+
+places: []
+
+claims:
+  - id: c1
+    text: given linearly independent vectors, orthonormal vectors exist whose first k span the same subspace as the first k inputs
+    kind: theorem
+    scope: a space with a positive-definite inner product
+    basis: unverified
+    status: attested
+  - id: c2
+    text: subtracting the components along the earlier vectors leaves a remainder orthogonal to all of them, because the inner products collapse
+    kind: proof-sketch
+    scope: the inner product of the remainder with each earlier vector comes out zero
+    basis: unverified
+    status: attested
+  - id: c3
+    text: independence guarantees the remainder is never zero, and a dependent list fails at the step where it becomes dependent
+    kind: theorem
+    scope: a zero remainder would express the vector as a combination of its predecessors
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the change of basis at each stage is triangular, which is what makes the factor R possible
+    kind: theorem
+    scope: the k-th new vector depends on the first k old ones and no others
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in floating point the modified ordering loses orthogonality far more slowly than the classical one
+    kind: empirical
+    scope: the two forms agree in exact arithmetic; Householder reflexions became the standard choice for computation
+    basis: unverified
+    status: attested
+  - id: c6
+    text: orthogonalising the powers of x produces the Legendre polynomials, and other weights give the Chebyshev, Laguerre and Hermite families
+    kind: theorem
+    scope: with respect to the integral inner product on the interval from minus one to one
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, geometry]
+  difficulty: 3
+  prerequisites: ['098']
+  open_problem: false
+
+licence: text-default

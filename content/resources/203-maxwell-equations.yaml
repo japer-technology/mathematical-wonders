@@ -1,0 +1,83 @@
+schema_version: 1
+id: '203'
+slug: maxwell-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1865
+  last: 1873
+  precision: year
+  display: '1865–1873'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: James Clerk Maxwell
+    role: author
+    work: the 1865 paper and the 1873 treatise
+    basis: unverified
+    note: introduced the displacement current in the early 1860s and argued that light is an electromagnetic vibration
+  - name: Michael Faraday
+    role: independent
+    basis: unverified
+    note: supplied the lines of force and the law of induction
+  - name: Oliver Heaviside
+    role: editor
+    basis: unverified
+    note: using Gibbs's vector notation, rewrote Maxwell's larger set of scalar equations as four vector equations in the 1880s
+  - name: Heinrich Hertz
+    role: author
+    basis: unverified
+    note: generated the predicted waves at the end of the 1880s
+
+places: []
+
+claims:
+  - id: c1
+    text: the divergence of the electric field equals the charge density divided by the vacuum permittivity, and the divergence of the magnetic field is zero
+    kind: model
+    scope: classical fields, total charge and current densities, SI units; the integral forms follow from the divergence theorem and Stokes' theorem
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a changing magnetic field circulates the electric field, and a changing electric field circulates the magnetic field
+    kind: model
+    scope: the two curl equations, first order in space and time
+    basis: unverified
+    status: attested
+  - id: c3
+    text: eliminating one field gives a wave equation whose speed is one over the square root of mu-zero epsilon-zero
+    kind: theorem
+    scope: vacuum, given the four equations; the equations themselves are the physical input
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the computed speed, 2.998 times ten to the eighth metres per second, is the measured speed of light
+    kind: empirical
+    scope: the agreement that merged optics and electromagnetism, from constants measured in capacitor and coil experiments
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the equations supply a speed without naming a reference frame, which sits badly with Newtonian mechanics
+    kind: theorem
+    scope: the invariance was taken as a postulate in Einstein's 1905 paper, and the constant c moved into the structure of space and time
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the fields carry energy with density one half epsilon-zero E squared plus B squared over mu-zero, and momentum with density E cross B over mu-zero c squared
+    kind: theorem
+    scope: the reason light exerts pressure
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 4
+  prerequisites: ['184']
+  open_problem: false
+
+licence: text-default

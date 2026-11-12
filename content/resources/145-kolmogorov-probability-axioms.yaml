@@ -1,0 +1,72 @@
+schema_version: 1
+id: '145'
+slug: kolmogorov-probability-axioms
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1933
+  last: 1933
+  precision: year
+  display: '1933'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Andrey Kolmogorov
+    role: author
+    work: the 1933 monograph that supplied the definition of a probability space
+    basis: unverified
+  - name: Joseph Bertrand
+    role: critic
+    work: the 1889 example of chords chosen at random
+    basis: unverified
+  - name: Richard von Mises
+    role: independent
+    work: a foundation in limiting frequencies, proposed some years earlier
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a probability is a function from events to real numbers that gives the whole sample space probability one and no event negative probability
+    kind: definition
+    scope: a sample space, a sigma-algebra of events closed under complement and countable union, and a probability measure on it
+    basis: unverified
+    status: attested
+  - id: c2
+    text: for pairwise disjoint events the probability of the union is the sum of the probabilities, and this countable additivity is not implied by the other two conditions
+    kind: definition
+    scope: countably many disjoint events drawn from the sigma-algebra
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the empty event has probability zero, a complement has probability one minus the event, and the union rule subtracts the probability of the intersection
+    kind: theorem
+    scope: consequences of the three axioms, checked by direct count on a fair die
+    basis: unverified
+    status: attested
+  - id: c4
+    text: no uniform distribution exists on a countably infinite set, although a finitely additive measure can be built with the axiom of choice
+    kind: theorem
+    scope: probabilities on the positive integers, where only uneven masses are summable
+    basis: unverified
+    status: attested
+  - id: c5
+    text: countable additivity makes probability continuous under limits, which is what the law of large numbers and the central limit theorem need
+    kind: theorem
+    scope: increasing and decreasing sequences of events; a merely finitely additive set function cannot carry these limit theorems
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, foundations]
+  difficulty: 4
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

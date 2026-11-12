@@ -1,0 +1,83 @@
+schema_version: 1
+id: '068'
+slug: polar-representation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1797
+  last: 1797
+  precision: year
+  display: '1797'
+  status: disputed
+  basis: unverified
+  region: null
+  also:
+    - first: 1806
+      who: Jean-Robert Argand
+      basis: unverified
+      status: attributed
+      note: a small book on the geometric representation; the diagram carries his name
+    - first: 1830
+      who: Carl Friedrich Gauss
+      basis: unverified
+      status: attributed
+      note: used the plane interpretation in print in the 1830s, giving it the authority that made it standard
+
+people:
+  - name: Caspar Wessel
+    role: author
+    basis: unverified
+    note: a Danish surveyor who presented the plane picture to the Royal Danish Academy in 1797, for computing with directed segments
+  - name: Jean-Robert Argand
+    role: independent
+    work: a small book on the geometric representation
+    basis: unverified
+    note: published it in 1806; his name became attached to the diagram
+  - name: Carl Friedrich Gauss
+    role: independent
+    basis: unverified
+    note: used the plane interpretation in print in the 1830s
+
+places: []
+
+claims:
+  - id: c1
+    text: "every nonzero complex number is a distance times a point of the unit circle"
+    kind: definition
+    scope: "a parametrisation rather than an equation to be solved; the distance is a non-negative real number"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "multiplying two complex numbers multiplies their distances and adds their angles"
+    kind: theorem
+    scope: "all nonzero complex numbers; the angle is understood modulo a whole turn"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "every rotation about the origin combined with a scaling is multiplication by a complex number"
+    kind: theorem
+    scope: "asserted in the entry without proof; the two parameters of the operation are size and turning"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the angle is fixed only up to a whole number of turns, so a range for it must be chosen"
+    kind: definition
+    scope: "theta and theta plus two pi give the same point; restricting the range is called choosing a branch"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "a rotation by an angle is multiplication by the corresponding point of the unit circle"
+    kind: theorem
+    scope: "composing two rotations is then multiplying two numbers; phase is an angle in this sense"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, geometry, analysis]
+  difficulty: 2
+  prerequisites: ['066']
+  open_problem: false
+
+licence: text-default

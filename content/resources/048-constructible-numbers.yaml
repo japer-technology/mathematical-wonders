@@ -1,0 +1,78 @@
+schema_version: 1
+id: '048'
+slug: constructible-numbers
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1837
+  last: 1837
+  precision: year
+  display: '1837'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Pierre Wantzel
+    role: author
+    basis: unverified
+    note: proved the algebraic criterion in 1837, working with irreducible equations rather than fields
+  - name: Carl Friedrich Gauss
+    role: author
+    basis: unverified
+    note: had shown in 1796 that the 17-sided polygon can be built, half of the criterion for regular polygons
+  - name: Ferdinand von Lindemann
+    role: author
+    basis: unverified
+    note: proved in 1882 that pi is transcendental, settling the quadrature of the circle with a stronger fact than non-constructibility
+
+places: []
+
+claims:
+  - id: c1
+    text: a length can be constructed with straightedge and compass exactly when it lies in the smallest field containing the rationals and closed under square roots of its positive elements
+    kind: theorem
+    scope: finitely many steps with an unmarked straightedge and a collapsing compass, with non-negative radicands, since only real lengths are at issue
+    basis: unverified
+    status: attested
+  - id: c2
+    text: each construction step adds at most a square root, so after m steps the coordinates lie in a field of degree at most two to the m over the rationals
+    kind: theorem
+    scope: line with line, line with circle and circle with circle all reduce to at most a quadratic, since subtracting two circle equations leaves a line
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a degree that is not a power of two rules construction out, while a degree that is a power of two does not by itself guarantee a route
+    kind: theorem
+    scope: the test is one-directional, since the intermediate fields must also form a tower of quadratics
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the cosine of 20 degrees satisfies a cubic irreducible over the rationals, so an angle of 60 degrees cannot be trisected
+    kind: theorem
+    scope: the rational root check leaves no root, so the degree is three, not a power of two
+    basis: unverified
+    status: attested
+  - id: c5
+    text: doubling the cube is impossible because the cube root of two satisfies a cubic irreducible by Eisenstein's criterion
+    kind: theorem
+    scope: degree three over the rationals, which no tower of quadratics reaches
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a regular polygon is constructible exactly when its number of sides is a power of two times a product of distinct Fermat primes
+    kind: theorem
+    scope: the exact list, which admits the 17-gon and the 257-gon and excludes the 7-gon and the 9-gon
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, algebra]
+  difficulty: 4
+  prerequisites: ['038', '041']
+  open_problem: false
+
+licence: text-default

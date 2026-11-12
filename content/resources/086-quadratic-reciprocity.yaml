@@ -1,0 +1,79 @@
+schema_version: 1
+id: '086'
+slug: quadratic-reciprocity
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1785
+  last: 1801
+  precision: year
+  display: '1785–1801'
+  status: attested
+  basis: unverified
+  region: null
+  also:
+    - first: 1796
+      who: Carl Friedrich Gauss
+      basis: unverified
+      status: attested
+      note: the first proof, published in the Disquisitiones Arithmeticae of 1801
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: a version of the law, which he could not prove in general
+    basis: unverified
+  - name: Adrien-Marie Legendre
+    role: author
+    work: the modern form, stated in 1785
+    basis: unverified
+    note: his attempted proof needed a theorem on primes in arithmetic progressions that was not then available
+  - name: Carl Friedrich Gauss
+    role: author
+    work: a proof found in 1796 and published in 1801
+    basis: unverified
+    note: he called the result the golden theorem and returned to it for decades
+
+places: []
+
+claims:
+  - id: c1
+    text: for distinct odd primes p and q, the Legendre symbol of p over q times the symbol of q over p equals minus one to the power p minus one times q minus one over four
+    kind: theorem
+    scope: the reciprocity law for distinct odd primes, with the sign read off from the residues modulo four
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sign is plus one unless both primes are three modulo four
+    kind: theorem
+    scope: a corollary of the exponent, which is even in every other case
+    basis: unverified
+    status: attested
+  - id: c3
+    text: minus one is a square exactly when p is one modulo four, and two is a square exactly when p is plus or minus one modulo eight
+    kind: theorem
+    scope: the two supplementary laws, needed in practice alongside the main law
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the Legendre symbol of a over p is congruent to a to the power p minus one over two modulo p
+    kind: theorem
+    scope: Euler's criterion, which is Fermat's theorem with the exponent halved
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the proof is a double count of lattice points below the diagonal, whose total is p minus one times q minus one over four
+    kind: proof-sketch
+    scope: Gauss's lemma turns the parity of the count into the symbol, and the two counts together account for every point
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, proof]
+  difficulty: 4
+  prerequisites: ['082', '085']
+  open_problem: false
+
+licence: text-default

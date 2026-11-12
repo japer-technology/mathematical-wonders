@@ -1,0 +1,69 @@
+schema_version: 1
+id: '023'
+slug: inclusion-exclusion-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1700
+  last: 1700
+  precision: century
+  display: 'early 18th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Abraham de Moivre
+    role: author
+    work: the alternating correction applied to derangements
+    basis: unverified
+    note: early eighteenth century
+  - name: Legendre
+    role: independent
+    work: the same idea turned into a sieve for counting primes
+    basis: unverified
+    note: the entry does not date it
+  - name: Poincaré
+    role: populariser
+    work: the name attached to the formula in probability
+    basis: unverified
+    note: there the formula is called the sieve formula
+
+places: []
+
+claims:
+  - id: c1
+    text: the size of a union of two finite sets equals the sum of their sizes minus the size of their intersection
+    kind: theorem
+    scope: any two finite sets; disjoint sets reduce it to addition and containment to subtraction
+    basis: unverified
+    status: attested
+  - id: c2
+    text: for a family of sets the sizes alternate, adding singleton sets, subtracting pairwise overlaps and adding triple overlaps up to the full intersection
+    kind: theorem
+    scope: any finite family; the final sign is fixed by parity
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an element lying in exactly k sets contributes one to the alternating sum, so every element is counted once
+    kind: theorem
+    scope: the binomial identity that carries the whole proof
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the number of permutations of n objects with no fixed point is n factorial times the alternating sum of reciprocal factorials
+    kind: theorem
+    scope: the derangement count; nine for four objects and forty-four for five
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 2
+  prerequisites: ['013']
+  open_problem: false
+
+licence: text-default

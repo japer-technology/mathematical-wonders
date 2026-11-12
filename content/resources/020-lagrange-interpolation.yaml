@@ -1,0 +1,74 @@
+schema_version: 1
+id: '020'
+slug: lagrange-interpolation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1795
+  last: 1795
+  precision: year
+  display: '1795'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1779
+      who: Edward Waring
+      basis: unverified
+      status: attributed
+      note: printed the same construction sixteen years earlier
+
+people:
+  - name: Joseph-Louis Lagrange
+    role: author
+    work: lectures on the theory of analytic functions
+    basis: unverified
+    note: published the formula in 1795
+  - name: Edward Waring
+    role: independent
+    work: the same construction
+    basis: unverified
+    note: printed in 1779; the entry says this attribution in particular should be checked
+  - name: Newton
+    role: independent
+    work: divided differences
+    basis: unverified
+    note: the same interpolation in a different arrangement
+
+places: []
+
+claims:
+  - id: c1
+    text: n plus one data points at distinct nodes determine exactly one polynomial of degree at most n
+    kind: theorem
+    scope: nodes pairwise distinct; the coefficients need not be real, so the formula works over any field
+    basis: unverified
+    status: attested
+  - id: c2
+    text: each basis polynomial equals one at its own node and zero at every other node
+    kind: definition
+    scope: the Lagrange basis for a fixed set of distinct nodes
+    basis: unverified
+    status: attested
+  - id: c3
+    text: evaluation at the nodes is an isomorphism between polynomials of degree at most n and n plus one values
+    kind: theorem
+    scope: a dimension count; the kernel is trivial because a nonzero polynomial of degree n has at most n roots
+    basis: unverified
+    status: attested
+  - id: c4
+    text: interpolating a fixed test function at equally spaced nodes gives errors that grow as nodes are added
+    kind: empirical
+    scope: the example on the interval from minus one to one; the largest deviation rises to about fourteen with seventeen nodes
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

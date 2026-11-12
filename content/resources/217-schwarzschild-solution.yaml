@@ -1,0 +1,81 @@
+schema_version: 1
+id: '217'
+slug: schwarzschild-solution
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1916
+  last: 1916
+  precision: year
+  display: '1916'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: null
+      who: Droste
+      basis: unverified
+      status: attributed
+      note: independently arrived at the same metric at about the same time; the entry gives no separate date
+
+people:
+  - name: Karl Schwarzschild
+    role: author
+    work: the solution found in early 1916 while serving in the German army
+    basis: unverified
+  - name: Droste
+    role: independent
+    work: the same metric, reached independently at about the same time
+    basis: unverified
+  - name: Oppenheimer
+    role: author
+    work: the analysis of collapse with Snyder in the 1930s
+    basis: unverified
+  - name: Snyder
+    role: author
+    work: the analysis of collapse with Oppenheimer in the 1930s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the Schwarzschild radius is twice the gravitational constant times the mass divided by the speed of light squared
+    kind: definition
+    scope: the radius at which the time-time coefficient of the solution vanishes
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the metric holds for a spherically symmetric vacuum outside the source with a vanishing cosmological constant
+    kind: definition
+    scope: asymptotically flat, so the mass can be read from the orbits of distant bodies
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the surface at the Schwarzschild radius is not a singularity of curvature, because the full contraction of the Riemann tensor is finite there and diverges only at the centre
+    kind: theorem
+    scope: the horizon is where the coordinate description fails, not where the geometry ends
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the older reading, that the escape velocity at the horizon reaches the speed of light, gives the right radius for the wrong reason and is an analogy rather than a derivation
+    kind: analogy
+    scope: the Newtonian expression coincides with the relativistic result by construction
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the predicted shadow of the black hole in M87 has an angular diameter of 39.7 microarcseconds, against a reported ring of about 42
+    kind: empirical
+    scope: a hole of 6.5 billion solar masses at 16.8 megaparsecs, compared with the 2019 Event Horizon Telescope report
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, gravity, geometry]
+  difficulty: 3
+  prerequisites: ['216']
+  open_problem: false
+
+licence: text-default

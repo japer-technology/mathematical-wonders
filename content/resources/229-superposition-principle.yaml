@@ -1,0 +1,72 @@
+schema_version: 1
+id: '229'
+slug: superposition-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1926
+  last: 1932
+  precision: year
+  display: '1926–1932'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Erwin Schrödinger
+    role: author
+    work: the linear wave equation of 1926
+    basis: unverified
+  - name: Paul Dirac
+    role: author
+    work: transformation theory, which made the principle a structural axiom
+    basis: unverified
+  - name: John von Neumann
+    role: author
+    work: the formulation of 1932
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'a linear combination of two states with complex coefficients is again a state, and normalisation requires the squared moduli of the coefficients to sum to one'
+    kind: definition
+    scope: 'orthonormal basis states; the state space is a complex vector space'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'the squared modulus of the sum carries a cross term, and that cross term is the whole of interference'
+    kind: theorem
+    scope: 'two states; the term vanishes when the states are orthogonal, when one amplitude is zero, or when the relative phase makes the product purely imaginary'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'being in a superposition is a relation between a state and a basis rather than an absolute property of the state'
+    kind: theorem
+    scope: 'the same vector can be definite in one basis and a superposition in another'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'a mixture is a classical probability distribution over states, described by a density matrix whose off-diagonal entries vanish in that basis'
+    kind: definition
+    scope: 'contrasted with a superposition, which keeps the off-diagonal entries that interfere'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'if which-path information is recorded the fringes disappear and the pattern becomes the sum of the two single-slit patterns'
+    kind: empirical
+    scope: 'an experimental difference between a superposition and a mixture, not a matter of taste'
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [quantum-mechanics, particle-physics, linear-algebra]
+  difficulty: 3
+  prerequisites: ['227']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,81 @@
+schema_version: 1
+id: '220'
+slug: friedmann-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1922
+  last: 1922
+  precision: year
+  display: '1922'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1927
+      who: Georges Lemaître
+      basis: unverified
+      status: attributed
+      note: found the expanding solutions independently and related them to the redshifts of galaxies
+
+people:
+  - name: Friedmann
+    role: author
+    work: the expanding solutions published in 1922
+    basis: unverified
+  - name: Georges Lemaître
+    role: independent
+    work: the independent solutions of 1927, with an estimate of the expansion rate
+    basis: unverified
+  - name: Edwin Hubble
+    role: independent
+    work: the 1929 survey that supplied the observational case
+    basis: unverified
+  - name: Albert Einstein
+    role: author
+    work: the cosmological constant added in 1917 to hold a static universe
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the square of the expansion rate equals eight pi G over three times the density, minus the curvature term, plus the vacuum term
+    kind: definition
+    scope: homogeneity and isotropy assumed; the displayed form takes c equal to one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the equation is the time-time component of the field equations under homogeneity and isotropy
+    kind: model
+    scope: ten partial differential equations reduce to ordinary differential equations in one unknown, the scale factor
+    basis: unverified
+    status: attested
+  - id: c3
+    text: differentiating the first equation and using the conservation law recovers the acceleration equation identically
+    kind: theorem
+    scope: the conservation law is the contracted Bianchi identity, so the pair is not independent
+    basis: unverified
+    status: attested
+  - id: c4
+    text: with the measured expansion rate and matter fraction, the age of the universe comes out at 13.8 billion years
+    kind: model
+    scope: a flat model with matter at 0.315 of the critical density and the constant at 0.685
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the cosmic microwave background fixes the curvature term to a few thousandths, so the curvature radius exceeds the Hubble radius many times
+    kind: empirical
+    scope: a bound of about 0.002 on the curvature fraction, giving a curvature radius near 99 gigaparsecs
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [cosmology, gravity, differential-equations]
+  difficulty: 4
+  prerequisites: ['216']
+  open_problem: false
+
+licence: text-default

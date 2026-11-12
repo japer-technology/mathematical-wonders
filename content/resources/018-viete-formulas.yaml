@@ -1,0 +1,69 @@
+schema_version: 1
+id: '018'
+slug: viete-formulas
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1591
+  last: 1591
+  precision: year
+  display: '1591'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: François Viète
+    role: author
+    work: a treatise on the new symbolic analysis
+    basis: unverified
+    note: published the relations in 1591
+  - name: Albert Girard
+    role: independent
+    work: the extension to roots of either sign
+    basis: unverified
+    note: extended the statement in 1629 and asserted the degree n pattern
+  - name: Newton
+    role: populariser
+    work: his textbook of algebra
+    basis: unverified
+    note: gave the general rule in 1707 that now carries Viète's name
+
+places: []
+
+claims:
+  - id: c1
+    text: the two roots of a quadratic sum to minus b over a and multiply to c over a
+    kind: theorem
+    scope: any quadratic with a nonzero leading coefficient over a field, roots counted with multiplicity
+    basis: unverified
+    status: attested
+  - id: c2
+    text: each coefficient of a degree n polynomial is an elementary symmetric function of its roots, with alternating signs
+    kind: theorem
+    scope: the general form; the quadratic case is proved in full in the entry
+    basis: unverified
+    status: attested
+  - id: c3
+    text: every symmetric polynomial expression in the roots can be rewritten in terms of the coefficients
+    kind: theorem
+    scope: the converse direction; the coefficients record the roots only up to order
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the eigenvalues of a two by two matrix sum to its trace and multiply to its determinant
+    kind: theorem
+    scope: the characteristic polynomial of a two by two matrix
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 2
+  prerequisites: ['017']
+  open_problem: false
+
+licence: text-default

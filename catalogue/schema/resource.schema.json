@@ -1,0 +1,225 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Mathematical Wonders resource record",
+  "description": "The outward-facing record for one wonder: the facts a page, timeline, plate, card, dataset or appendix needs, and the printed book does not. Lives beside the entry at content/resources/NNN-slug.yaml. It never repeats a field the entry owns (title, expression, symbols, connections, sources).",
+  "type": "object",
+  "required": ["schema_version", "id", "slug", "tier", "provenance", "chronology", "people", "claims", "facets", "licence"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[0-9]{3}$" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "tier": {
+      "enum": ["generated", "earned", "flagship"],
+      "description": "generated = every entry; earned = authored exit, claims and plate rule; flagship = plus app, lens, audio, quiz."
+    },
+    "provenance": {
+      "enum": ["extracted", "authored", "imported"],
+      "description": "extracted = machine draft, not yet checked against the entry; authored = read against the entry and confirmed field by field, whether or not a citable source exists yet (see each basis); imported = carried from the archive."
+    },
+    "reviewed": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "The date a human or agent signed the record. Required in practice when provenance is authored."
+    },
+    "chronology": {
+      "type": "object",
+      "required": ["first", "last", "precision", "display", "status", "basis"],
+      "additionalProperties": false,
+      "properties": {
+        "first": {
+          "type": ["integer", "null"],
+          "description": "Year with astronomical numbering: 1 BCE is 0, 2 BCE is -1. Null when unknown."
+        },
+        "last": { "type": ["integer", "null"] },
+        "precision": { "enum": ["year", "decade", "century", "millennium", "unknown"] },
+        "display": {
+          "type": "string",
+          "minLength": 2,
+          "description": "The exact string a page or appendix prints, e.g. '1748', '1740s', '2nd millennium BCE', 'unknown'."
+        },
+        "status": {
+          "enum": ["attested", "attributed", "traditional", "disputed", "unknown"],
+          "description": "The historical standing of the date, independent of this repository's sourcing: attested = a surviving document attests it; attributed = the conventional attribution; traditional = legend; disputed = contested; unknown = undated. Whether we have recorded a source is the separate axis `basis`."
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 3,
+          "description": "A bibliography key from research/references.bib, a stable identifier, or the word 'unverified'."
+        },
+        "region": { "type": ["string", "null"] },
+        "also": {
+          "type": "array",
+          "description": "Independent discoveries of the same result.",
+          "items": {
+            "type": "object",
+            "required": ["first", "who", "basis", "status"],
+            "additionalProperties": false,
+            "properties": {
+              "first": { "type": ["integer", "null"] },
+              "who": { "type": "string", "minLength": 2 },
+              "basis": { "type": "string", "minLength": 3 },
+              "status": { "enum": ["attested", "attributed", "traditional", "disputed", "unknown"] },
+              "note": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "people": {
+      "type": "array",
+      "description": "People the entry names, with the role the entry gives them.",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "role": {
+            "enum": ["author", "independent", "populariser", "critic", "translator", "editor"]
+          },
+          "work": { "type": "string" },
+          "basis": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 2 },
+          "role": { "enum": ["written", "born", "taught", "published"] },
+          "lat": { "type": ["number", "null"] },
+          "lon": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "description": "The claim register. Every derivative that asserts something may quote only from here, keeping the kind.",
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "kind", "scope", "basis", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^c[0-9]+$" },
+          "text": { "type": "string", "minLength": 12 },
+          "kind": {
+            "enum": ["definition", "theorem", "proof-sketch", "conjecture", "empirical", "model", "analogy"]
+          },
+          "scope": { "type": "string", "minLength": 4 },
+          "basis": { "type": "string", "minLength": 3 },
+          "status": { "enum": ["attested", "attributed", "traditional", "disputed", "unknown"] }
+        }
+      }
+    },
+    "facets": {
+      "type": "object",
+      "required": ["themes", "difficulty", "prerequisites", "open_problem"],
+      "additionalProperties": false,
+      "properties": {
+        "themes": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Canonical themes from content/vocab/themes.yaml."
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5,
+          "description": "Editorial judgement: 1 reads in five minutes, 5 needs a first-year course."
+        },
+        "prerequisites": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[0-9]{3}$" },
+          "description": "Wonder ids that genuinely come before this one. Empty is valid."
+        },
+        "open_problem": { "type": "boolean" }
+      }
+    },
+    "exits": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "primary": {
+          "type": ["object", "null"],
+          "required": ["kind", "label", "target", "verified"],
+          "additionalProperties": false,
+          "properties": {
+            "kind": { "enum": ["compute", "read", "look", "cite", "play"] },
+            "label": { "type": "string", "minLength": 3 },
+            "target": { "type": "string", "pattern": "^https://" },
+            "identifier": { "type": ["string", "null"] },
+            "verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        },
+        "secondary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["kind", "label", "target", "verified"],
+            "additionalProperties": false,
+            "properties": {
+              "kind": { "enum": ["compute", "read", "look", "cite", "play"] },
+              "label": { "type": "string", "minLength": 3 },
+              "target": { "type": "string", "pattern": "^https://" },
+              "identifier": { "type": ["string", "null"] },
+              "verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+            }
+          }
+        }
+      }
+    },
+    "plate": {
+      "type": "object",
+      "required": ["rule", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "rule": { "type": "string" },
+        "params": { "type": "object" },
+        "asset": { "type": "string" },
+        "alt": { "type": "string", "minLength": 12 }
+      }
+    },
+    "app": {
+      "type": "object",
+      "required": ["tier", "manifest"],
+      "additionalProperties": false,
+      "properties": {
+        "tier": { "enum": [1, 2, 3] },
+        "manifest": { "type": "string" }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "required": ["voice"],
+      "additionalProperties": false,
+      "properties": {
+        "voice": { "type": "string" },
+        "duration_s": { "type": "integer", "minimum": 0 },
+        "source_hash": { "type": "string" }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["q", "answer", "kind", "from"],
+        "additionalProperties": false,
+        "properties": {
+          "q": { "type": "string", "minLength": 8 },
+          "answer": { "type": "string" },
+          "kind": { "enum": ["numeric", "choice", "true-false"] },
+          "from": { "type": "string", "pattern": "^c[0-9]+$" }
+        }
+      }
+    },
+    "licence": {
+      "enum": ["text-default", "cc-by-nc-nd", "cc-by", "all-rights-reserved", "public-domain"]
+    }
+  }
+}

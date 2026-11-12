@@ -1,0 +1,64 @@
+schema_version: 1
+id: '130'
+slug: gauss-theorema-egregium
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1827
+  last: 1827
+  precision: year
+  display: '1827'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    basis: unverified
+    note: published the theorem in 1827 in a Latin memoir on curved surfaces; the entry says the date and title need a bibliography record, while the attribution is not in doubt
+
+places: []
+
+claims:
+  - id: c1
+    text: Gaussian curvature can be determined from measurements made within the surface
+    kind: theorem
+    scope: smooth surfaces; two locally isometric surfaces have equal curvature at corresponding points
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the curvature defined by how a surface bends in space equals the curvature computed from its metric
+    kind: theorem
+    scope: surfaces smooth enough for second derivatives to exist
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the area of a small geodesic disc differs from the area of a flat disc by an amount proportional to the curvature
+    kind: model
+    scope: to leading order in the radius; the shortfall or excess measures curvature
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a sphere has constant curvature equal to one over the square of its radius, while a cylinder and a cone away from its tip are flat
+    kind: theorem
+    scope: surfaces of revolution, computed from the metric alone
+    basis: unverified
+    status: attested
+  - id: c5
+    text: no flat map of the earth can preserve all distances
+    kind: theorem
+    scope: an isometry preserves curvature, and a sphere and a plane have different constant curvature
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, topology, invariants]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

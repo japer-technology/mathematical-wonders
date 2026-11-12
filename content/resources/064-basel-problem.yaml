@@ -1,0 +1,80 @@
+schema_version: 1
+id: '064'
+slug: basel-problem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1735
+  last: 1735
+  precision: year
+  display: '1735'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euler
+    role: author
+    work: the announcement of 1735
+    basis: unverified
+    note: then in his twenties; he checked the value numerically and generalised it almost immediately
+  - name: Mengoli
+    role: author
+    work: the posing of the problem in 1644
+    basis: unverified
+  - name: Jakob Bernoulli
+    role: author
+    work: the Ars Conjectandi
+    basis: unverified
+    note: left the problem open in the treatise, published posthumously in 1713
+
+places: []
+
+claims:
+  - id: c1
+    text: the sum of the reciprocals of the squares equals pi squared over six
+    kind: theorem
+    scope: the series converges, and its value is exactly one point six four four nine three four
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the same sum equals a product taken over the primes
+    kind: theorem
+    scope: the Euler product, which is unique factorisation restated as an identity between a series and a product
+    basis: unverified
+    status: attested
+  - id: c3
+    text: comparing the coefficient of x squared in the sine product with the Taylor series gives the value
+    kind: proof-sketch
+    scope: Euler's argument; the step from finite to infinite products needs justification he did not supply
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the next coefficient gives the sum of the fourth powers as pi to the fourth over ninety
+    kind: theorem
+    scope: one comparison of coefficients settles two series at once
+    basis: unverified
+    status: attested
+  - id: c5
+    text: ten thousand terms give only four correct decimal places, the error after N terms being about one over N
+    kind: empirical
+    scope: partial sums against pi squared over six, which is not an extrapolation from those terms
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the probability that two integers chosen at random are coprime is six over pi squared
+    kind: theorem
+    scope: in the sense of natural density; a statement about primes derived from a statement about circles
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, number-theory, primes]
+  difficulty: 3
+  prerequisites: ['054']
+  open_problem: false
+
+licence: text-default

@@ -5,6 +5,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 CONTENT = ROOT / "content"
 ENTRIES = CONTENT / "entries"
+RESOURCES = CONTENT / "resources"
+VOCAB = CONTENT / "vocab"
 FRONT_MATTER = CONTENT / "front-matter"
 BACK_MATTER = CONTENT / "back-matter"
 PARTS_FILE = CONTENT / "parts.yaml"

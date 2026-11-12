@@ -1,0 +1,59 @@
+schema_version: 1
+id: '115'
+slug: cayley-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1854
+  last: 1854
+  precision: year
+  display: '1854'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Cayley
+    role: author
+    work: the 1854 paper that also proposed an abstract definition of a group
+    note: mentioned the result in passing; the date is recorded as unverified in the entry
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: Every group is isomorphic to a group of permutations of some set
+    kind: theorem
+    scope: an existence claim; the image is a subgroup of a symmetric group, not the whole of it
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Left multiplication by each element is a distinct permutation of the group, and the map sending an element to that permutation is an injective homomorphism
+    kind: theorem
+    scope: the proof takes the set being permuted to be the group itself
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The embedding puts a group of order n inside a symmetric group of order n factorial, which is far larger than necessary
+    kind: theorem
+    scope: the theorem guarantees a faithful representation, not an economical one
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Since every finite group is a permutation group, algorithms that manipulate permutations apply to a group given only by a multiplication table
+    kind: theorem
+    scope: the computational consequence, exploited by computer algebra systems
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: ['113']
+  open_problem: false
+
+licence: text-default

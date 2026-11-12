@@ -1,0 +1,78 @@
+schema_version: 1
+id: '185'
+slug: navier-stokes-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1757
+  last: 1845
+  precision: year
+  display: '1757–1845'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: the inviscid equations of 1757
+    basis: unverified
+  - name: Claude-Louis Navier
+    role: author
+    work: the memoir read in 1822, adding a term proportional to the Laplacian of velocity
+    basis: unverified
+  - name: George Gabriel Stokes
+    role: independent
+    work: the derivation from a continuum assumption about stress, 1845
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: for an incompressible Newtonian fluid the density times the acceleration of a parcel equals the pressure gradient plus the viscous term plus the body force
+    kind: model
+    scope: the momentum balance for an incompressible Newtonian fluid, with the material derivative replacing ordinary acceleration
+    basis: unverified
+    status: attested
+  - id: c2
+    text: incompressibility requires the velocity field to be divergence-free, and the pressure adjusts itself to keep it so
+    kind: definition
+    scope: a second condition that does not appear in the displayed line, and a pressure that is not an independent input
+    basis: unverified
+    status: attested
+  - id: c3
+    text: dividing by density and rescaling leaves a single dimensionless parameter, the Reynolds number, so the behaviour of a given geometry depends on it alone
+    kind: theorem
+    scope: geometrically similar flows in the same regime, where the rescaled equation has one constant
+    basis: unverified
+    status: attested
+  - id: c4
+    text: at large Reynolds number the nonlinear term transfers energy from large eddies to small ones until the gradients are sharp enough for viscosity to act
+    kind: model
+    scope: the turbulent cascade as the entry describes it, rather than a theorem about solutions
+    basis: unverified
+    status: attested
+  - id: c5
+    text: whether a smooth solution in three dimensions exists for all time is an open problem, one of the Clay Mathematics Institute's Millennium Prize Problems
+    kind: conjecture
+    scope: smooth initial data in three dimensions; the two-dimensional case has a global theory
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the steady flow between parallel plates driven by a pressure gradient has a parabolic profile and no nonlinear term
+    kind: theorem
+    scope: plane Poiseuille flow, where the convective term vanishes identically and the equation reduces to a balance of pressure and viscosity
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, physics, chaos]
+  difficulty: 4
+  prerequisites: ['183']
+  open_problem: true
+
+licence: text-default

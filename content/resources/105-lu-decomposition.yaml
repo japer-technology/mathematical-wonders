@@ -1,0 +1,74 @@
+schema_version: 1
+id: '105'
+slug: lu-decomposition
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1948
+  last: 1948
+  precision: year
+  display: '1948'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Alan Turing
+    role: author
+    work: the 1948 paper on rounding errors in matrix processes
+    basis: unverified
+    note: the entry says this paper gave the factorisation its modern form
+  - name: Myrick Doolittle
+    role: author
+    work: one of the two bookkeeping variants
+    basis: unverified
+    note: the entry says the variants differ over whether the unit diagonal is assigned to L or to U, without saying which
+  - name: Prescott Crout
+    role: author
+    work: the other bookkeeping variant
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a square matrix factors as a unit lower triangular matrix times an upper triangular matrix when every leading principal minor is nonzero
+    kind: theorem
+    scope: no row exchanges; the unit diagonal fixes the factors when they exist
+    basis: unverified
+    status: attested
+  - id: c2
+    text: when a pivot vanishes a permutation is required, and the identity becomes P A equals L U
+    kind: theorem
+    scope: P records the row exchanges
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the entries of L below the diagonal are the multipliers that elimination discarded
+    kind: definition
+    scope: reading L down a column gives the multipliers that cleared that column
+    basis: unverified
+    status: attested
+  - id: c4
+    text: solving splits into a forward substitution in L and a back substitution in U, each about n squared operations
+    kind: theorem
+    scope: against n cubed over three for the factorisation, so a second right-hand side is much cheaper
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the determinant is the product of the diagonal entries of U, with a sign change for each row exchange
+    kind: theorem
+    scope: square matrices; the worked example gives determinant four
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, computation]
+  difficulty: 3
+  prerequisites: ['097']
+  open_problem: false
+
+licence: text-default

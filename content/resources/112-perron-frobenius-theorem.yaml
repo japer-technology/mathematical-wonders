@@ -1,0 +1,74 @@
+schema_version: 1
+id: '112'
+slug: perron-frobenius-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1907
+  last: 1912
+  precision: year
+  display: '1907–1912'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Oskar Perron
+    role: author
+    work: the theorem for strictly positive matrices
+    basis: unverified
+  - name: Georg Frobenius
+    role: author
+    work: the extension to non-negative irreducible matrices, including the periodic case
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a strictly positive square matrix has a real eigenvalue larger in modulus than every other, of algebraic multiplicity one
+    kind: theorem
+    scope: strictly positive entries; the inequality is strict
+    basis: unverified
+    status: attested
+  - id: c2
+    text: for a non-negative irreducible matrix the conclusion survives with a non-strict inequality
+    kind: theorem
+    scope: equality is possible for other eigenvalues when the matrix is periodic
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the matching eigenvector can be chosen with strictly positive entries, as can a left eigenvector
+    kind: theorem
+    scope: both are one-signed; the root is the asymptotic growth rate along the dominant direction
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the normalised iterates converge to a multiple of the Perron vector for any positive starting vector
+    kind: theorem
+    scope: the rate is the ratio of the second largest modulus to the root
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the root lies between the smallest and the largest row sum
+    kind: theorem
+    scope: the Collatz-Wielandt bounds, visible in the row sums of the worked example
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a positive stochastic matrix has root one, and its Perron vector is the stationary distribution
+    kind: theorem
+    scope: each column sums to one; the second eigenvalue controls how fast the chain mixes
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, eigenvalues, probability]
+  difficulty: 4
+  prerequisites: ['102']
+  open_problem: false
+
+licence: text-default

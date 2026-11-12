@@ -1,0 +1,82 @@
+schema_version: 1
+id: '240'
+slug: standard-model-lagrangian
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1961
+  last: 1995
+  precision: year
+  display: '1961–1995'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Sheldon Glashow
+    role: author
+    work: the SU(2) times U(1) electroweak group of 1961
+    basis: unverified
+  - name: Steven Weinberg
+    role: author
+    work: the 1967 paper that supplied the Higgs sector
+    basis: unverified
+  - name: Abdus Salam
+    role: author
+    work: the 1968 paper that supplied the Higgs sector
+    basis: unverified
+  - name: "'t Hooft"
+    role: author
+    work: the demonstration in 1971 that the theory could be renormalised
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the Lagrangian density is a sum of gauge, fermion, Higgs, Yukawa and theta terms, and each term is fixed by the gauge group and by the requirement that no operator have dimension above four'
+    kind: definition
+    scope: 'a schematic symbol for a definition, not a law of nature'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'insisting that the phase of a fermion field can be chosen independently at each point forces a gauge field and a covariant derivative'
+    kind: theorem
+    scope: 'a local symmetry as a machine for producing interactions'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'anomaly cancellation ties quarks to leptons, because a gauge theory with chiral fermions is inconsistent unless the triangle diagrams cancel'
+    kind: theorem
+    scope: 'a consistency condition on the fermion content'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the theory is a renormalisable model with nineteen free parameters, from the electron mass to the strength of the strong coupling'
+    kind: model
+    scope: 'the minimal renormalisable Lagrangian; neutrino masses are not accommodated and cost at least seven more parameters'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the first two gauge couplings meet at about ten to the thirteen GeV, where both equal 0.0236, while the strong coupling there is 0.0272, fifteen per cent higher'
+    kind: model
+    scope: 'one-loop running, scheme-dependent, with two-loop terms omitted; the three lines approach but do not meet'
+    basis: unverified
+    status: attested
+  - id: c6
+    text: 'the predictions have survived tests at the level of a part in a billion in the electron magnetic moment'
+    kind: empirical
+    scope: 'precision tests of the theory'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, symmetry]
+  difficulty: 5
+  prerequisites: ['236', '238', '239']
+  open_problem: true
+
+licence: text-default

@@ -1,0 +1,78 @@
+schema_version: 1
+id: '208'
+slug: reynolds-number
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1883
+  last: 1883
+  precision: year
+  display: '1883'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Osborne Reynolds
+    role: author
+    basis: unverified
+    note: the experiments of 1883, with a thread of dye in water flowing through a glass pipe
+  - name: George Gabriel Stokes
+    role: independent
+    basis: unverified
+    note: similar quantities had been used earlier
+  - name: Edward Mills Purcell
+    role: author
+    basis: unverified
+    note: called the result about reciprocal motion at low Reynolds number the scallop theorem
+
+places: []
+
+claims:
+  - id: c1
+    text: the Reynolds number is the density times the flow speed times a characteristic length, divided by the dynamic viscosity
+    kind: definition
+    scope: a dimensionless group; the length must be stated, and a Reynolds number without one is not well defined
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the number compares the inertial term of the momentum equation with the viscous term
+    kind: theorem
+    scope: after non-dimensionalising Navier-Stokes, one coefficient remains in front of the inertial term
+    basis: unverified
+    status: attested
+  - id: c3
+    text: large Reynolds number means inertia wins and the flow may become turbulent, while small means viscosity wins and motion stops when the driving stops
+    kind: model
+    scope: the transition depends on geometry and on how disturbed the incoming flow already is
+    basis: unverified
+    status: attested
+  - id: c4
+    text: two flows with the same Reynolds number and the same geometry are the same flow, which is why a model can stand in for an aircraft
+    kind: theorem
+    scope: dynamic similarity, a theorem about the equation; surface roughness, compressibility and surface tension are omitted
+    basis: unverified
+    status: attested
+  - id: c5
+    text: at Reynolds numbers well below one a reciprocal motion produces no net displacement, so a bacterium must use a rotating helical flagellum
+    kind: theorem
+    scope: Purcell's scallop theorem in the Stokes regime
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a one-tenth-scale model in the same fluid must run at ten times the speed to match the prototype's Reynolds number
+    kind: theorem
+    scope: the worked scaling argument; often impractical, which is why wind tunnels are pressurised
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 2
+  prerequisites: ['185']
+  open_problem: false
+
+licence: text-default

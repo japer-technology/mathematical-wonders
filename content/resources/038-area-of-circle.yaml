@@ -1,0 +1,76 @@
+schema_version: 1
+id: '038'
+slug: area-of-circle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euclid
+    role: author
+    work: Elements, Book XII
+    basis: unverified
+    note: proved by exhaustion that circles are to one another as the squares on their diameters
+  - name: Archimedes
+    role: author
+    work: Measurement of a Circle
+    basis: unverified
+    note: proved that a disk's area equals that of a right triangle with the circumference as base and the radius as height, and bounded pi with 96-gons
+  - name: Leonhard Euler
+    role: populariser
+    basis: unverified
+    note: his adoption made the symbol pi standard
+  - name: Johann Heinrich Lambert
+    role: author
+    basis: unverified
+    note: proved the number irrational in 1761
+  - name: Ferdinand von Lindemann
+    role: author
+    basis: unverified
+    note: proved it transcendental in 1882
+
+places: []
+
+claims:
+  - id: c1
+    text: the area of a disk equals pi times the square of its radius
+    kind: theorem
+    scope: every positive radius in the Euclidean plane; not a definition of pi and not a definition of area
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a disk's area equals that of a right triangle whose base is the circumference and whose height is the radius
+    kind: theorem
+    scope: Archimedes' proposition, which converts circumference into area without a limit
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the area grows at a rate equal to the circumference, so the two formulas are one fact differentiated
+    kind: theorem
+    scope: a thin ring added to a disk has area about the circumference times its thickness, so the derivative of the area is the circumference
+    basis: unverified
+    status: attested
+  - id: c4
+    text: pi is irrational and transcendental, so the circle cannot be squared
+    kind: theorem
+    scope: irrational by Lambert in 1761, transcendental by Lindemann in 1882, so pi is the root of no polynomial with rational coefficients
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, numbers, analysis]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

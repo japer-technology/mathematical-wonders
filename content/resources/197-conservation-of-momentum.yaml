@@ -1,0 +1,88 @@
+schema_version: 1
+id: '197'
+slug: conservation-of-momentum
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1687
+  last: 1687
+  precision: year
+  display: '1687'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1650
+      who: Christiaan Huygens
+      basis: unverified
+      status: attributed
+      note: working on collisions in the 1650s and 1660s, kept the signs and found rules that hold in any uniformly moving frame
+
+people:
+  - name: René Descartes
+    role: author
+    basis: unverified
+    note: proposed that the total quantity of motion was conserved, but summed the sizes without regard to direction
+  - name: Christiaan Huygens
+    role: independent
+    basis: unverified
+    note: kept the signs in the collision rules
+  - name: Isaac Newton
+    role: author
+    work: the Principia
+    basis: unverified
+    note: made the cancellation an axiom, the third law
+  - name: Emmy Noether
+    role: author
+    basis: unverified
+    note: the 1918 theorem derived momentum conservation from invariance under shifts of position
+
+places: []
+
+claims:
+  - id: c1
+    text: the vector sum of the momenta of all the parts of an isolated system stays constant in time
+    kind: model
+    scope: an isolated system; three scalar equations, one per direction; constant in time but not the same value in every frame
+    basis: unverified
+    status: attested
+  - id: c2
+    text: internal forces cancel in pairs, so only an external force can change the total momentum
+    kind: theorem
+    scope: the third law applied to two bodies at the same instant, then pairwise to any number
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the total momentum is the total mass times the velocity of the centre of mass
+    kind: theorem
+    scope: internal forces move the parts relative to that point but cannot move the point itself
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the total momentum is unchanged in a perfectly inelastic collision while the kinetic energy falls
+    kind: theorem
+    scope: the worked puck collision, where the kinetic energy falls from 3.30 to 0.36 joules and the missing 2.94 joules is heat and sound
+    basis: unverified
+    status: attested
+  - id: c5
+    text: if a force takes time to arrive, momentum appears to disappear in between, and Maxwell's equations restore the balance by giving the field its own momentum
+    kind: model
+    scope: the sum must then include a term for the field that nobody can point at
+    basis: unverified
+    status: attested
+  - id: c6
+    text: momentum is what translation invariance produces
+    kind: theorem
+    scope: Noether's theorem; the third-law derivation is the case where the invariance is visible in pairwise forces
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 2
+  prerequisites: ['193']
+  open_problem: false
+
+licence: text-default

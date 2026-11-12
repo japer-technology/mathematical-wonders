@@ -1,0 +1,83 @@
+schema_version: 1
+id: '205'
+slug: faraday-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1831
+  last: 1831
+  precision: year
+  display: '1831'
+  status: attributed
+  basis: unverified
+  region: 'United States'
+  also:
+    - first: null
+      who: Joseph Henry
+      basis: unverified
+      status: attributed
+      note: reached similar results independently and published a little later
+
+people:
+  - name: Michael Faraday
+    role: author
+    basis: unverified
+    note: the experiments of 1831, with two coils on an iron ring and a galvanometer
+  - name: Joseph Henry
+    role: independent
+    basis: unverified
+    note: reached similar results and published a little later
+  - name: Franz Neumann
+    role: author
+    basis: unverified
+    note: the mathematical form, from the 1840s
+
+places: []
+
+claims:
+  - id: c1
+    text: the circulation of the electric field around a closed loop equals minus the rate of change of the magnetic flux through a spanning surface
+    kind: model
+    scope: a closed loop, with the surface orientation following the traversal by the right-hand rule; the flux is the same through any spanning surface
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a changing magnetic flux is a source of circulation, so the induced electric field is not conservative and no scalar potential describes it globally
+    kind: theorem
+    scope: the durable change in the picture; electrostatics is built on a potential
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the induced current always runs so as to oppose the change that produced it
+    kind: model
+    scope: Lenz's law; the minus sign carries the opposition and keeps the accounts balanced
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Lenz's sign follows from energy, since an induced current that assisted the change would generate energy from nothing
+    kind: theorem
+    scope: the argument from energy conservation
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the flux rule does not distinguish a motional from a transformer electromotive force, since the microscopic cause depends on the frame and the flux does not
+    kind: theorem
+    scope: a rod sliding on rails and a stationary coil in a changing field
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the total charge that flows while the rod moves a distance is the change in flux divided by the resistance, independent of how fast the rod travels
+    kind: theorem
+    scope: the sliding-rod example; a ballistic galvanometer can measure a flux change without measuring speed
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 3
+  prerequisites: ['141']
+  open_problem: false
+
+licence: text-default

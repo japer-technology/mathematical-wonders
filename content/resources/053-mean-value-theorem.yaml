@@ -1,0 +1,84 @@
+schema_version: 1
+id: '053'
+slug: mean-value-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1797
+  last: 1797
+  precision: year
+  display: '1797'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1691
+      who: Rolle
+      basis: unverified
+      status: attributed
+      note: a special case for polynomials, stated in algebraic language before the derivative was separated from the algebra of equations
+    - first: 1823
+      who: Cauchy
+      basis: unverified
+      status: attributed
+      note: the form displayed, with continuity and differentiability as explicit hypotheses
+
+people:
+  - name: Lagrange
+    role: author
+    work: Théorie des fonctions analytiques
+    basis: unverified
+    note: made the general statement the foundation of his calculus and tried to do without limits
+  - name: Rolle
+    role: independent
+    work: the special case of 1691
+    basis: unverified
+  - name: Cauchy
+    role: author
+    work: Résumé of 1823
+    basis: unverified
+    note: gave the theorem in the form above, with continuity and differentiability as explicit hypotheses
+
+places: []
+
+claims:
+  - id: c1
+    text: some point strictly inside the interval has derivative equal to the average rate of change over the interval
+    kind: theorem
+    scope: f continuous on the closed interval and differentiable inside it
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sign of the derivative decides whether a function increases or decreases
+    kind: theorem
+    scope: a consequence of the theorem on any interval where the derivative keeps one sign
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a derivative bounded by a constant gives a Lipschitz bound on the function
+    kind: theorem
+    scope: the bound that contracts the Picard iteration to a single fixed point
+    basis: unverified
+    status: attested
+  - id: c4
+    text: subtracting the chord reduces the theorem to Rolle's theorem
+    kind: proof-sketch
+    scope: the auxiliary function vanishes at both endpoints, so its derivative vanishes inside
+    basis: unverified
+    status: attested
+  - id: c5
+    text: both hypotheses are essential, and the absolute value and one over x fail in different ways
+    kind: theorem
+    scope: the first fails differentiability inside, the second fails continuity at the endpoint
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['050']
+  open_problem: false
+
+licence: text-default

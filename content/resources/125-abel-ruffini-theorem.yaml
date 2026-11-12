@@ -1,0 +1,77 @@
+schema_version: 1
+id: '125'
+slug: abel-ruffini-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1799
+  last: 1824
+  precision: year
+  display: '1799–1824'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Paolo Ruffini
+    role: author
+    work: a proof published in 1799
+    note: not accepted, the usual objection being that it assumed a form for a radical solution that had not been justified
+    basis: unverified
+  - name: Niels Henrik Abel
+    role: author
+    work: a complete proof in 1824
+    basis: unverified
+  - name: Évariste Galois
+    role: author
+    note: supplied a criterion in terms of the group of the equation, deciding solvability for each polynomial
+    basis: unverified
+  - name: Hermite
+    role: independent
+    note: showed in 1858 that elliptic functions solve the general quintic; radicals were only the algebraic route
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: No expression built from the coefficients by arithmetic and the extraction of n-th roots returns all the roots of every polynomial of degree five or more
+    kind: theorem
+    scope: a negative universal claim, quantifying over all formulas and all coefficient choices at once
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Adjoining an n-th root is an abelian step, so a radical formula would give a chain of subgroups with abelian quotients
+    kind: theorem
+    scope: the easy direction of the criterion, and the direction that proves the theorem
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The symmetric group on five letters is not solvable, because its derived series stops at the alternating group and never reaches the identity
+    kind: theorem
+    scope: the commutator subgroup is the alternating group, which is simple and not abelian
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The general quintic has the symmetric group on five letters as its Galois group
+    kind: theorem
+    scope: the coefficients are the elementary symmetric functions of the roots, so the fixed field of all permutations is the coefficient field
+    basis: unverified
+    status: attested
+  - id: c5
+    text: The theorem concerns the general equation rather than every equation, since x to the fifth minus two is solvable by radicals
+    kind: theorem
+    scope: the group of that polynomial has order twenty, with a normal subgroup of order five and quotient of order four
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['124']
+  open_problem: false
+
+licence: text-default

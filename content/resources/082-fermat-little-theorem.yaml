@@ -1,0 +1,74 @@
+schema_version: 1
+id: '082'
+slug: fermat-little-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1640
+  last: 1736
+  precision: year
+  display: '1640–1736'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Pierre de Fermat
+    role: author
+    work: the letter of 1640 to Frénicle de Bessy
+    basis: unverified
+    note: stated the result without a proof
+  - name: Leonhard Euler
+    role: author
+    work: the published proof of 1736
+    basis: unverified
+  - name: Gottfried Wilhelm Leibniz
+    role: independent
+    work: an equivalent argument left in manuscript
+    basis: unverified
+    note: the entry says priority depends on what counts as publication
+
+places: []
+
+claims:
+  - id: c1
+    text: if p is prime and does not divide a, then a to the power p minus one is congruent to one modulo p
+    kind: theorem
+    scope: both hypotheses are needed; if p divides a the left side is zero and the congruence fails
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the unrestricted form says a to the power p is congruent to a modulo p for every integer a
+    kind: theorem
+    scope: an equivalent statement dropping the condition that p does not divide a
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the order of a modulo p divides p minus one, so the theorem supplies a ceiling and not the exact period
+    kind: theorem
+    scope: the order is the least positive exponent returning to one; modulo seven the base two returns after three steps
+    basis: unverified
+    status: attested
+  - id: c4
+    text: multiplication by a permutes the nonzero residues, and cancelling their product gives the theorem
+    kind: proof-sketch
+    scope: the counting argument behind the theorem; the factorial is invertible modulo p because none of its factors is divisible by p
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the converse fails, since 341 is composite and yet two to the 340 is congruent to one modulo 341
+    kind: theorem
+    scope: an explicit counterexample; such a number is a Fermat pseudoprime to base two
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, groups]
+  difficulty: 2
+  prerequisites: ['081']
+  open_problem: false
+
+licence: text-default

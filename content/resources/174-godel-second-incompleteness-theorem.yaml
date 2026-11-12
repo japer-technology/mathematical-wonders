@@ -1,0 +1,80 @@
+schema_version: 1
+id: '174'
+slug: godel-second-incompleteness-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1931
+  last: 1931
+  precision: year
+  display: '1931'
+  status: attested
+  basis: godel1931
+  region: null
+  also: []
+
+people:
+  - name: Kurt Gödel
+    role: author
+    work: the second theorem, stated with a sketch in the paper of 1931
+    basis: godel1931
+  - name: David Hilbert
+    role: author
+    work: the programme the theorem answers, and with Bernays the derivability conditions
+    basis: unverified
+  - name: Paul Bernays
+    role: author
+    work: the derivability conditions, isolated with Hilbert
+    basis: unverified
+  - name: Martin Löb
+    role: independent
+    work: the general form proved in 1955, of which the second theorem is one case
+    basis: unverified
+  - name: Gerhard Gentzen
+    role: independent
+    work: the consistency proof of 1936, by transfinite induction up to epsilon zero
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a formal theory whose axioms a machine can list, which is consistent and strong enough to represent the primitive recursive functions, does not prove the sentence saying that no number codes a proof of a contradiction
+    kind: theorem
+    scope: the three hypotheses; the consistency sentence is built in the theory's own language
+    basis: godel1931
+    status: attested
+  - id: c2
+    text: the theorem does not forbid every proof of consistency, since set theory proves the consistency of arithmetic by exhibiting a model; what it forbids is the self-certifying case
+    kind: theorem
+    scope: a stronger theory may prove the consistency of a weaker one, and inherits the question one level up
+    basis: unverified
+    status: attested
+  - id: c3
+    text: formalising the first theorem needs the derivability conditions, and the condition that lets the system iterate its own provability predicate is the one the first theorem does not need
+    kind: theorem
+    scope: the conditions labelled D1 to D3, which turn a hypothetical proof of the Gödel sentence into a proof of a contradiction
+    basis: godel1931
+    status: attested
+  - id: c4
+    text: for each numeral the bounded consistency statement is provable, while the universal statement over all bounds is not
+    kind: theorem
+    scope: the gap is one quantifier wide; every finite instance is available and the universal statement is not
+    basis: godel1931
+    status: attested
+  - id: c5
+    text: Löb's theorem states that if the system proves that provability of a sentence implies the sentence, then it proves the sentence, and the second theorem is the case of the contradiction
+    kind: theorem
+    scope: the general form of 1955, with the derivability conditions becoming axioms of provability logic
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [foundations, proof, computation]
+  difficulty: 5
+  prerequisites: ['173']
+  open_problem: false
+
+licence: text-default

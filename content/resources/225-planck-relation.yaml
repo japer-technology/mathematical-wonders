@@ -1,0 +1,77 @@
+schema_version: 1
+id: '225'
+slug: planck-relation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1900
+  last: 1923
+  precision: year
+  display: '1900–1923'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Max Planck
+    role: author
+    work: the 1900 fit to the measured cavity spectrum
+    basis: unverified
+    note: the entry says how far he took the step is disputed
+  - name: Albert Einstein
+    role: author
+    work: the 1905 proposal that light consists of quanta of energy h nu
+    basis: unverified
+  - name: Robert Millikan
+    role: independent
+    work: the measurements published between 1914 and 1916
+    basis: unverified
+  - name: Arthur Compton
+    role: independent
+    work: the X-ray scattering of 1923
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the energy exchanged by a mode of frequency nu comes in whole multiples of h nu'
+    kind: empirical
+    scope: 'one mode at a time; a beam of N photons sharing a frequency carries N h nu'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'the average energy of a mode populated thermally is h nu divided by e to the power h nu over k T, minus one'
+    kind: model
+    scope: 'thermal equilibrium; the relation supplies the unit in which the Planck law is written'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'since 2019 the Planck constant has been exact, at 6.62607015 times ten to the minus 34 joule seconds'
+    kind: definition
+    scope: 'the SI revision, which used the constant to define the kilogram'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the stopping potential in the photoelectric effect depends on frequency, not on intensity'
+    kind: empirical
+    scope: 'the observation that separated the quantum account from the classical one'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'one constant converts between the wave description and the particle description, giving energy equal to h bar omega and momentum equal to h bar k'
+    kind: theorem
+    scope: 'a plane wave, whose phase is a number every inertial observer can count'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, physics]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

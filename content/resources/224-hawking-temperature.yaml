@@ -1,0 +1,76 @@
+schema_version: 1
+id: '224'
+slug: hawking-temperature
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1974
+  last: 1975
+  precision: year
+  display: '1974–1975'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Stephen Hawking
+    role: author
+    work: the 1974 paper asking whether black holes explode, and the 1975 calculation
+    basis: unverified
+  - name: Jacob Bekenstein
+    role: independent
+    work: the entropy argument that turned the analogy into an identity
+    basis: unverified
+  - name: Gibbons
+    role: independent
+    work: the Euclidean argument that reproduced the temperature from imaginary time
+    basis: unverified
+  - name: Unruh
+    role: independent
+    work: the thermal bath detected by a uniformly accelerated observer
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the Hawking temperature of a Schwarzschild hole is h bar c cubed divided by eight pi G M k B
+    kind: theorem
+    scope: an uncharged, non-rotating hole, with the temperature measured by an observer far away and the hole much larger than the Planck mass
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the general form for a stationary hole is h bar times the surface gravity divided by two pi c k B
+    kind: theorem
+    scope: substituting the surface gravity of the Schwarzschild solution returns the displayed expression
+    basis: unverified
+    status: attested
+  - id: c3
+    text: regularity of the Euclidean metric near the horizon fixes the imaginary-time period to eight pi G M over c cubed
+    kind: proof-sketch
+    scope: the near-horizon geometry becomes a flat plane whose angle must have period two pi
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the heat capacity is negative, so a hole that radiates a little gets hotter and radiates faster
+    kind: theorem
+    scope: the temperature falls as the mass rises, so the process runs away
+    basis: unverified
+    status: attested
+  - id: c5
+    text: no Hawking radiation has been observed, and every astrophysical black hole is far colder than the microwave background
+    kind: empirical
+    scope: the evidence is theoretical, from several independent methods, and no primordial signal has been found
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [gravity, quantum-mechanics, entropy]
+  difficulty: 4
+  prerequisites: ['223']
+  open_problem: true
+
+licence: text-default

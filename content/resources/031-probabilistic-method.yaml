@@ -1,0 +1,74 @@
+schema_version: 1
+id: '031'
+slug: probabilistic-method
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1947
+  last: 1947
+  precision: year
+  display: '1947'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1948
+      who: Shannon
+      basis: unverified
+      status: attributed
+      note: random coding, the same existence move in coding theory
+
+people:
+  - name: Shannon
+    role: independent
+    work: the 1948 paper on coding
+    basis: unverified
+    note: chose a codebook at random and proved that a good one exists
+  - name: Erdős
+    role: author
+    work: the 1947 application to graphs
+    basis: unverified
+    note: a lower bound for Ramsey numbers that no construction had approached
+  - name: Lovász
+    role: independent
+    work: the local lemma, with Erdős, in 1975
+    basis: unverified
+    note: extended the range of the method to events that are mostly independent
+
+places: []
+
+claims:
+  - id: c1
+    text: if a random object has positive probability of possessing a property, then some object possesses it
+    kind: theorem
+    scope: a finite set of candidates with a probability measure; the step is immediate, the content is the estimate
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the probability of a union of events is at most the sum of their separate probabilities
+    kind: theorem
+    scope: any finite list of events; no independence is required
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a counting variable with expectation below one is zero for some candidate
+    kind: theorem
+    scope: the first moment argument; an average below the threshold forces one candidate below it
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a random two-colouring gives lower bounds for Ramsey numbers that grow exponentially
+    kind: theorem
+    scope: the estimate gives Ramsey numbers above two to the power k over two for every k at least four
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['030']
+  open_problem: false
+
+licence: text-default

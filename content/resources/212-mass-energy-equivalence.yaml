@@ -1,0 +1,64 @@
+schema_version: 1
+id: '212'
+slug: mass-energy-equivalence
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1905
+  last: 1905
+  precision: year
+  display: '1905'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the September 1905 paper asking whether the inertia of a body depends on its energy content
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the rest energy of a body equals its invariant mass times the speed of light squared
+    kind: theorem
+    scope: an isolated system in a frame where the body is at rest, with every internal contribution included in the mass
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the mass of a body falls by the emitted energy divided by c squared when it radiates two equal pulses in opposite directions
+    kind: theorem
+    scope: the body stays at rest by symmetry, and the conclusion is checked in a frame where it moves
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the result follows from conservation of energy and momentum together with the Doppler shift of the emitted pulses
+    kind: proof-sketch
+    scope: the energy and momentum books close in both frames only if the mass falls by the emitted energy over c squared
+    basis: unverified
+    status: attested
+  - id: c4
+    text: nuclear experiments in the 1930s found reaction products falling short of the starting masses by the amount the released energy requires
+    kind: empirical
+    scope: the first quantitative confirmations of the mass defect
+    basis: unverified
+    status: attested
+  - id: c5
+    text: mass is not conserved separately, because the total energy is conserved and the rest masses of the products need not add up
+    kind: theorem
+    scope: any reaction; the difference appears as kinetic energy or radiation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, mechanics, particle-physics]
+  difficulty: 2
+  prerequisites: ['210']
+  open_problem: false
+
+licence: text-default

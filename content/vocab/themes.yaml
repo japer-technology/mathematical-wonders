@@ -1,0 +1,81 @@
+# Controlled vocabularies for the resource records.
+#
+# The entry's own `themes` are the author's words.  A record stores the
+# *canonical* theme, so that a facet view can group 256 entries without guessing
+# whether "primes" and "prime-numbers" are the same idea.  An alias maps a word
+# the author used onto the canonical theme; unmapped themes are reported by
+# `wonders.py record-check`, never silently coerced.
+
+version: 1
+
+themes:
+  - abstract-algebra
+  - algebra
+  - analysis
+  - calculus
+  - chaos
+  - combinatorics
+  - complex-numbers
+  - complexity
+  - computation
+  - cosmology
+  - differential-equations
+  - discrete-mathematics
+  - dynamics
+  - eigenvalues
+  - emergence
+  - entropy
+  - fields
+  - foundations
+  - geometry
+  - gravity
+  - groups
+  - information
+  - invariants
+  - limits
+  - linear-algebra
+  - matrices
+  - mechanics
+  - number-theory
+  - numbers
+  - particle-physics
+  - physics
+  - primes
+  - probability
+  - proof
+  - quantum-mechanics
+  - relativity
+  - statistics
+  - symmetry
+  - topology
+  - trigonometry
+
+aliases:
+  axioms: foundations
+  constants: numbers
+  exponential: analysis
+  holography: gravity
+  induction: proof
+  quantum-field-theory: particle-physics
+  rotation: complex-numbers
+
+# Eras are derived from chronology.first, never authored.  The boundaries are
+# conventional and are stated here so that a timeline cannot invent its own.
+eras:
+  - { id: ancient, label: "to 500", until: 499 }
+  - { id: medieval, label: "500–1499", from: 500, until: 1499 }
+  - { id: early-modern, label: "1500–1699", from: 1500, until: 1699 }
+  - { id: enlightenment, label: "1700–1799", from: 1700, until: 1799 }
+  - { id: nineteenth-century, label: "1800–1899", from: 1800, until: 1899 }
+  - { id: modern, label: "1900–1979", from: 1900, until: 1979 }
+  - { id: contemporary, label: "1980–", from: 1980, until: null }
+  - { id: unclassified, label: "date unknown", from: null, until: null }
+
+# Editorial judgement, not measurement.  Recorded so that two editors grade the
+# same entry the same way.
+difficulty:
+  1: "A reader can follow the expression in five minutes with no notation."
+  2: "One unfamiliar idea; school mathematics is enough."
+  3: "Two or three unfamiliar ideas; a first-year course helps."
+  4: "Requires a defined technical setting; the prose carries the reader through."
+  5: "The setting is the subject; a reader without it follows the argument, not the technique."

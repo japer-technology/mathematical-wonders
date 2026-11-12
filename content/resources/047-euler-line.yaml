@@ -1,0 +1,72 @@
+schema_version: 1
+id: '047'
+slug: euler-line
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1760
+  last: 1760
+  precision: decade
+  display: '1760s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    basis: unverified
+    note: published the collinearity in the 1760s; the exact paper, its date and its place of publication need checking
+  - name: Feuerbach
+    role: author
+    basis: unverified
+    note: his work of the 1820s is the usual reference for the nine-point circle, a nineteenth-century object whose centre was fitted onto a line that already existed
+  - name: Kimberling
+    role: editor
+    basis: unverified
+    note: his encyclopedia of triangle centres is largely a catalogue of fixed affine combinations of the vertices
+
+places: []
+
+claims:
+  - id: c1
+    text: for every triangle that is not equilateral, the circumcentre, the centroid, the nine-point centre and the orthocentre lie on one straight line
+    kind: theorem
+    scope: non-degenerate, non-equilateral triangles in the Euclidean plane; in an equilateral triangle all four coincide and the assertion is vacuous
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the centroid is one third of the way from the circumcentre to the orthocentre, and the nine-point centre is the midpoint of that segment
+    kind: theorem
+    scope: the ratio is fixed for every triangle, whatever its angles and side lengths
+    basis: unverified
+    status: attested
+  - id: c3
+    text: with the origin at the circumcentre, the sum of the three vertex vectors is the orthocentre
+    kind: theorem
+    scope: proved by showing that this point lies on each of the three altitudes, using only that the three vertices are equidistant from the origin
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the nine-point circle has radius half the circumradius and passes through the side midpoints, the feet of the altitudes and the midpoints of the segments from each vertex to the orthocentre
+    kind: theorem
+    scope: the circle whose centre the line supplies
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the circumcentre, the centroid and the orthocentre carry only two independent pieces of information between them
+    kind: theorem
+    scope: the centres are affinely dependent, so no triangle can disturb the proportions
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, trigonometry]
+  difficulty: 3
+  prerequisites: ['033', '043']
+  open_problem: false
+
+licence: text-default

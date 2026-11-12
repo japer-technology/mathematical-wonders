@@ -1,0 +1,64 @@
+schema_version: 1
+id: '044'
+slug: menelaus-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 100
+  last: 100
+  precision: century
+  display: '1st century'
+  status: attributed
+  basis: unverified
+  region: Alexandria
+  also: []
+
+people:
+  - name: Menelaus of Alexandria
+    role: author
+    basis: unverified
+    note: writing around the end of the first century, stated the theorem for spherical triangles; the modern name is a later attribution
+
+places: []
+
+claims:
+  - id: c1
+    text: for any line meeting the three sidelines of a triangle, the product of the three directed ratios equals minus one
+    kind: theorem
+    scope: a triangle and a line meeting its three sidelines but no vertex
+    basis: unverified
+    status: attested
+  - id: c2
+    text: no straight line cuts all three sides of a triangle from within, so exactly one crossing lies on an extension
+    kind: theorem
+    scope: the sign is the topological half; the number of negative ratios is odd
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a ratio of lengths along a side equals a ratio of distances from the vertices to the line, so the three ratios telescope
+    kind: proof-sketch
+    scope: the proof by projecting the vertices onto the transversal, with the sign supplied separately by counting the crossings outside their segments
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the spherical form returns one arc of a spherical triangle from four others
+    kind: theorem
+    scope: the version astronomy needed, from which the spherical law of cosines can be derived
+    basis: unverified
+    status: attested
+  - id: c5
+    text: three points are collinear exactly when a signed area vanishes, which is how a program tests collinearity
+    kind: theorem
+    scope: the determinant form, which uses no ratio at all
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, trigonometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

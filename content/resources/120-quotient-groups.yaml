@@ -1,0 +1,75 @@
+schema_version: 1
+id: '120'
+slug: quotient-groups
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1880
+  last: 1890
+  precision: decade
+  display: '1880s–1890s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Otto Hölder
+    role: author
+    work: papers of the 1880s and 1890s on groups of small order
+    note: the quotient appears there as a tool for building larger groups from smaller ones
+    basis: unverified
+  - name: Galois
+    role: independent
+    note: an earlier decomposition of a permutation group into cosets of a distinguished subgroup, with no abstract group to quotient
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The cosets of a subgroup form a group exactly when the subgroup is normal
+    kind: theorem
+    scope: the set of cosets can be formed for any subgroup; only a normal one gives a group law on the blocks
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Normality, the condition that conjugating the subgroup by any element returns it, is exactly what makes multiplication of cosets well defined
+    kind: theorem
+    scope: the one-line computation with two representatives of each block, forced by the requirement that a product of blocks be a block
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The quotient group has order equal to the index, so for a finite group its order is the order of the group divided by the order of the subgroup
+    kind: theorem
+    scope: finite groups; the index is the number of distinct cosets
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The quotient map sending each element to its coset is a homomorphism whose kernel is the subgroup
+    kind: theorem
+    scope: the map that makes every normal subgroup a kernel
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Every group has a canonical abelian quotient, the quotient by its commutator subgroup
+    kind: theorem
+    scope: the commutator subgroup is normal, and the quotient is abelian
+    basis: unverified
+    status: attested
+  - id: c6
+    text: A group is simple exactly when it has no proper nontrivial normal subgroup, and so no nontrivial quotient
+    kind: definition
+    scope: the definition behind the strategy of building a group up from simple quotients
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: ['114']
+  open_problem: false
+
+licence: text-default

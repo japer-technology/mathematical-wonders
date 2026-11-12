@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import build, loader, migrate, notation, validate
+from . import build, loader, migrate, notation, records, validate
 from .paths import OUT, ROOT
 
 
@@ -175,6 +175,65 @@ def cmd_notation(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_records(args: argparse.Namespace) -> int:
+    """Summarise the resource layer: coverage, provenance, dates, claims."""
+    book = _book()
+    cov = records.coverage(book)
+    print(f"records: {cov.present}/{cov.total}")
+    print("by tier:       " + ", ".join(f"{k}={v}" for k, v in sorted(cov.by_tier.items())))
+    print("by provenance: " + ", ".join(f"{k}={v}" for k, v in sorted(cov.by_provenance.items())))
+    print("by date status:" + " " + ", ".join(f"{k}={v}" for k, v in sorted(cov.by_status.items())))
+    print("by era:        " + ", ".join(f"{k}={v}" for k, v in sorted(cov.by_era.items())))
+    print(f"with a citable basis: {cov.with_basis} · claims: {cov.claims} · "
+          f"people named: {cov.people}")
+    print(f"primary exits: {cov.with_primary_exit} · plates: {cov.with_plate}")
+    if cov.missing:
+        print(f"\nmissing ({len(cov.missing)}): " + " ".join(cov.missing))
+    print("\nby part:")
+    for part in book.parts:
+        ids = [e.id for e in book.entries_in(part["numeral"])]
+        have = sum(1 for i in ids if i not in cov.missing)
+        print(f"  {part['numeral']:>4}  {have:>2}/{len(ids):<2}  {part['title']}")
+    return 0
+
+
+def cmd_record_check(args: argparse.Namespace) -> int:
+    """Audit records against their entries, the schema and the bibliography."""
+    book = _book()
+    only = {i.strip() for i in (args.ids or "").split(",") if i.strip()} or None
+    findings = records.audit(book, only)
+    errors = [f for f in findings if f.level == "error"]
+    warnings = [f for f in findings if f.level == "warning"]
+    for f in errors:
+        print(f"  E {f.where}: {f.message} [{f.rule}]")
+    for f in warnings[:args.limit]:
+        print(f"  W {f.where}: {f.message} [{f.rule}]")
+    if len(warnings) > args.limit:
+        print(f"  … {len(warnings) - args.limit} more warnings")
+    print(f"records checked: {len(only) if only else len(book.entries)} · "
+          f"errors: {len(errors)} · warnings: {len(warnings)}")
+    if errors:
+        return 1
+    if args.strict and warnings:
+        return 1
+    return 0
+
+
+def cmd_record_draft(args: argparse.Namespace) -> int:
+    """Print (or write) a starting record for one wonder."""
+    book = _book()
+    entry = book.by_id.get(args.id)
+    if entry is None:
+        print(f"no entry {args.id}", file=sys.stderr)
+        return 2
+    if args.write:
+        path = records.write_skeleton(entry)
+        print(f"wrote {path.relative_to(ROOT).as_posix()}")
+    else:
+        print(records.skeleton(entry), end="")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wonders",
@@ -223,6 +282,20 @@ def main(argv: list[str] | None = None) -> int:
     p_notation = sub.add_parser("notation", help="show the conversion of one expression")
     p_notation.add_argument("text")
     p_notation.set_defaults(func=cmd_notation)
+
+    p_records = sub.add_parser("records", help="summarise the resource layer")
+    p_records.set_defaults(func=cmd_records)
+
+    p_check = sub.add_parser("record-check", help="audit records against entries and sources")
+    p_check.add_argument("--ids", help="comma-separated ids, e.g. 067,129")
+    p_check.add_argument("--strict", action="store_true", help="warnings fail the check")
+    p_check.add_argument("--limit", type=int, default=40, help="warnings to print")
+    p_check.set_defaults(func=cmd_record_check)
+
+    p_draft = sub.add_parser("record-draft", help="print a starting record for one wonder")
+    p_draft.add_argument("id", help="wonder id, e.g. 067")
+    p_draft.add_argument("--write", action="store_true", help="write it to content/resources/")
+    p_draft.set_defaults(func=cmd_record_draft)
 
     args = parser.parse_args(argv)
     return args.func(args)

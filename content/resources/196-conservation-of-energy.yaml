@@ -1,0 +1,85 @@
+schema_version: 1
+id: '196'
+slug: conservation-of-energy
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1847
+  last: 1847
+  precision: year
+  display: '1847'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1680
+      who: Gottfried Wilhelm Leibniz
+      basis: unverified
+      status: attributed
+      note: argued in the 1680s that m v squared, not m v, was the quantity conserved in collisions
+
+people:
+  - name: Gottfried Wilhelm Leibniz
+    role: independent
+    basis: unverified
+    note: argued that m v squared, not m v, was conserved in collisions
+  - name: James Prescott Joule
+    role: independent
+    work: the paddle-wheel measurements of the 1840s
+    basis: unverified
+  - name: Hermann von Helmholtz
+    role: author
+    basis: unverified
+    note: stated the general principle in 1847
+  - name: Emmy Noether
+    role: author
+    basis: unverified
+    note: the 1918 theorem explained why the conservation holds
+  - name: Wolfgang Pauli
+    role: author
+    basis: unverified
+    note: proposed an unseen particle rather than a failure of the law when beta decay appeared to lose energy
+
+places: []
+
+claims:
+  - id: c1
+    text: in an isolated system the total energy at one moment equals the total at any later moment
+    kind: model
+    scope: no work done on the system and no heat crossing its boundary; every form of energy must be counted; a general curved spacetime has no global conserved energy
+    basis: unverified
+    status: attested
+  - id: c2
+    text: multiplying Newton's second law by the velocity and integrating along the path gives the work-energy statement
+    kind: proof-sketch
+    scope: one particle in one dimension, with a force that is minus the gradient of a potential
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a device cannot deliver work without drawing on an equivalent store
+    kind: theorem
+    scope: the first law of thermodynamics, which energy conservation became once heat was included
+    basis: unverified
+    status: attested
+  - id: c4
+    text: energy is the quantity associated with invariance under shifts of time
+    kind: theorem
+    scope: Noether's 1918 theorem; the constancy proved here is an instance of it
+    basis: unverified
+    status: attested
+  - id: c5
+    text: when beta decay appeared to lose energy around 1930, Pauli proposed an unseen particle, and the neutrino was detected in 1956
+    kind: empirical
+    scope: the choice to enlarge the list of forms rather than abandon the law
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 2
+  prerequisites: ['193']
+  open_problem: false
+
+licence: text-default

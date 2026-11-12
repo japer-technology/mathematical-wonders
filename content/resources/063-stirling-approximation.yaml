@@ -1,0 +1,75 @@
+schema_version: 1
+id: '063'
+slug: stirling-approximation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1730
+  last: 1730
+  precision: year
+  display: '1730'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1730
+      who: De Moivre
+      basis: unverified
+      status: attributed
+      note: got there first, in the 1730s, while approximating the middle binomial coefficient; the square root of two pi is his
+
+people:
+  - name: James Stirling
+    role: author
+    work: Methodus Differentialis
+    basis: unverified
+    note: proved the asymptotic form for n factorial, and the name attached itself to him
+  - name: Abraham De Moivre
+    role: independent
+    work: the normal approximation to the binomial
+    basis: unverified
+    note: the priority is not in serious dispute, which is why the formula is sometimes called De Moivre–Stirling
+
+places: []
+
+claims:
+  - id: c1
+    text: n factorial is asymptotic to the square root of two pi n times n over e to the n
+    kind: theorem
+    scope: the ratio of the two sides tends to one as n grows
+    basis: unverified
+    status: attested
+  - id: c2
+    text: asymptotic equivalence means the ratio tends to one, not that the difference is small
+    kind: definition
+    scope: an error of a million is compatible with the statement if the value approximated is larger still
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the logarithm of the factorial is a Riemann sum for the integral of the logarithm, and the correction supplies the square root of n
+    kind: proof-sketch
+    scope: the integral gives the exponential growth, the sum against the integral gives the polynomial factor
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the constant is fixed by Wallis's product, not by the summation
+    kind: proof-sketch
+    scope: Euler–Maclaurin leaves the constant undetermined however far the error term is refined
+    basis: unverified
+    status: attested
+  - id: c5
+    text: at n equal to sixty the formula is wrong by one part in seven hundred and twenty
+    kind: empirical
+    scope: the first correction term one over twelve n predicts the error at ten and at sixty
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, entropy]
+  difficulty: 3
+  prerequisites: ['062']
+  open_problem: false
+
+licence: text-default

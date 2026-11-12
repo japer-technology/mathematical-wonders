@@ -1,0 +1,90 @@
+schema_version: 1
+id: '155'
+slug: brownian-motion
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1820
+  last: 1820
+  precision: decade
+  display: '1820s'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1900
+      who: Louis Bachelier
+      basis: unverified
+      status: attributed
+      note: the same motion modelled in a thesis on speculative prices
+    - first: 1905
+      who: Albert Einstein
+      basis: unverified
+      status: attributed
+      note: the diffusion equation and the linear growth of mean squared displacement
+
+people:
+  - name: Robert Brown
+    role: author
+    work: the report on pollen grains suspended in water
+    basis: unverified
+  - name: Louis Bachelier
+    role: independent
+    work: a model of the motion in the 1900 thesis on speculative prices
+    basis: unverified
+  - name: Albert Einstein
+    role: independent
+    work: the 1905 paper deriving the diffusion equation
+    basis: unverified
+  - name: Norbert Wiener
+    role: author
+    work: the rigorous construction of the process in 1923
+    basis: unverified
+  - name: Kiyosi Itô
+    role: author
+    work: a calculus for the process, built in the 1940s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: increments over disjoint intervals are independent, an increment is normally distributed with variance equal to the length of the interval, and the paths are continuous
+    kind: definition
+    scope: the four conditions that define the process, with every other property a consequence
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the paths are continuous and have infinite length in every interval, so they are nowhere differentiable
+    kind: theorem
+    scope: a path travels a distance proportional to the square root of time, and the difference quotient has unbounded standard deviation
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the sum of squared increments over a partition converges to the length of the interval, which is the quadratic variation
+    kind: theorem
+    scope: partitions refined within a fixed interval; the limit does not depend on the path
+    basis: unverified
+    status: attested
+  - id: c4
+    text: two thousand simulated paths gave a mean quadratic variation of zero point nine nine nine and a standard deviation of zero point zero four four seven
+    kind: empirical
+    scope: a unit interval partitioned into a thousand steps
+    basis: unverified
+    status: attested
+  - id: c5
+    text: summing against increments in the Itô and midpoint conventions gives different answers, and the difference is half the quadratic variation
+    kind: theorem
+    scope: the correction that Itô's formula adds, measured at about one half over three thousand simulated paths
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, analysis]
+  difficulty: 4
+  prerequisites: ['153', '154']
+  open_problem: false
+
+licence: text-default

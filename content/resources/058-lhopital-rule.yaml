@@ -1,0 +1,69 @@
+schema_version: 1
+id: '058'
+slug: lhopital-rule
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1696
+  last: 1696
+  precision: year
+  display: '1696'
+  status: disputed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Guillaume de l’Hôpital
+    role: author
+    work: Analyse des infiniment petits
+    basis: unverified
+    note: the first textbook of the differential calculus; it presents the rule without acknowledgement
+  - name: Johann Bernoulli
+    role: independent
+    work: the correspondence and the arrangement of 1694
+    basis: unverified
+    note: supplied mathematical discoveries in exchange for a stipend; the rule appears in their correspondence
+  - name: Cauchy
+    role: independent
+    work: the proof of the 1820s
+    basis: unverified
+    note: gave a rigorous proof using the mean value theorem
+
+places: []
+
+claims:
+  - id: c1
+    text: if two functions both vanish or both grow without bound and the ratio of their derivatives has a limit, the ratio of the functions has the same limit
+    kind: theorem
+    scope: differentiable on a punctured neighbourhood, with the denominator derivative nonzero there
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Cauchy's mean value theorem traps the ratio of the functions between derivatives at an intermediate point
+    kind: proof-sketch
+    scope: the point is squeezed towards the limit point as the variable approaches it
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the implication runs one way only, since a function can have a limit while the ratio of derivatives oscillates
+    kind: theorem
+    scope: x squared times sine of one over x over x; the derivative ratio has no limit
+    basis: unverified
+    status: attested
+  - id: c4
+    text: repeated application orders the growth of logarithms, powers and exponentials
+    kind: theorem
+    scope: the hierarchy used in asymptotic analysis and in complexity estimates
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['049', '053']
+  open_problem: false
+
+licence: text-default

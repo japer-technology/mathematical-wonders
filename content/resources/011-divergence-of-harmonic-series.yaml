@@ -1,0 +1,69 @@
+schema_version: 1
+id: '011'
+slug: divergence-of-harmonic-series
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1300
+  last: 1300
+  precision: century
+  display: '14th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Oresme
+    role: author
+    basis: unverified
+    note: the grouping argument is attributed to him; the entry says the attribution rests on manuscript scholarship it has not checked, and should be treated as probable
+  - name: Euler
+    role: author
+    work: the divergence of the reciprocals of the primes, 1737
+    basis: unverified
+    note: used the harmonic series to prove something stronger than Euclid
+
+places: []
+
+claims:
+  - id: c1
+    text: the harmonic series diverges, because for every bound there is a partial sum greater than it
+    kind: theorem
+    scope: infinity on the right is shorthand for unboundedness, not a value attained
+    basis: unverified
+    status: attested
+  - id: c2
+    text: every block of doubling length contributes at least a half, so the running total has no bound
+    kind: theorem
+    scope: the grouping argument, where doubling the block length halves the terms inside it
+    basis: unverified
+    status: attested
+  - id: c3
+    text: adding the bounds gives a partial sum above one plus m over two, so the sum grows like a logarithm
+    kind: theorem
+    scope: the bound is designed to be unbeatable rather than accurate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the sum of one over n to the s converges when s exceeds one and diverges when s is at most one
+    kind: theorem
+    scope: the integral test; the harmonic case is the edge of the family
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the sum of the reciprocals of the primes diverges, which strengthens the statement that there are infinitely many primes
+    kind: theorem
+    scope: the argument of Euler, which joins this divergence to the Euler product
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, analysis, limits]
+  difficulty: 3
+  prerequisites: ['010']
+  open_problem: false
+
+licence: text-default

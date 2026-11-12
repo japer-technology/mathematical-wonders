@@ -1,0 +1,88 @@
+schema_version: 1
+id: '173'
+slug: godel-first-incompleteness-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1931
+  last: 1931
+  precision: year
+  display: '1931'
+  status: attested
+  basis: godel1931
+  region: null
+  also:
+    - first: 1936
+      who: J. Barkley Rosser
+      basis: unverified
+      status: attributed
+      note: weakened the assumption of omega-consistency to plain consistency, at the cost of a more complicated sentence
+    - first: 1936
+      who: Gerhard Gentzen
+      basis: unverified
+      status: attributed
+      note: proved the consistency of arithmetic by transfinite induction, a method the system does not contain
+
+people:
+  - name: Kurt Gödel
+    role: author
+    work: the paper of 1931 on unprovable sentences
+    basis: godel1931
+  - name: J. Barkley Rosser
+    role: independent
+    work: the strengthening of 1936, which removed the assumption of omega-consistency
+    basis: unverified
+  - name: Gerhard Gentzen
+    role: independent
+    work: the consistency proof of 1936 by transfinite induction
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: for a formal system that is consistent, recursively axiomatised and strong enough to represent the primitive recursive functions, some sentence is such that the system proves neither it nor its negation
+    kind: theorem
+    scope: the three hypotheses, each doing work; if the system is consistent the sentence is true in the standard integers
+    basis: godel1931
+    status: attested
+  - id: c2
+    text: if the system is consistent, the undecidable sentence is true in the standard model of the integers, though not in every model of the system
+    kind: theorem
+    scope: a system that cannot prove the sentence has models satisfying its negation
+    basis: godel1931
+    status: attested
+  - id: c3
+    text: the diagonal lemma supplies, for any formula with one free variable, a sentence equivalent in the system to that formula applied to the sentence's own code
+    kind: theorem
+    scope: substitution is primitive recursive, so the system can represent it and a fixed point can be manufactured
+    basis: godel1931
+    status: attested
+  - id: c4
+    text: if the system proved the sentence a proof would exist and the system would prove that it is provable, giving a contradiction, while the other direction needs the exclusion of a false arithmetic statement
+    kind: proof-sketch
+    scope: the three-part argument of the demonstration, with Rosser's variant removing the omega-consistency assumption
+    basis: godel1931
+    status: attested
+  - id: c5
+    text: Presburger arithmetic has addition but not multiplication, is recursively axiomatised, complete, consistent and decidable, so the strength hypothesis is doing real work
+    kind: theorem
+    scope: the test of the strength hypothesis by removing it; the argument fails because sequences of symbols cannot be coded
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a recursively axiomatised system can have any two of completeness, consistency and strength, but not all three
+    kind: theorem
+    scope: the summary of the theorem's content, which is about the certificate rather than about truth
+    basis: godel1931
+    status: attested
+
+facets:
+  themes: [foundations, proof, computation]
+  difficulty: 4
+  prerequisites: ['001']
+  open_problem: false
+
+licence: text-default

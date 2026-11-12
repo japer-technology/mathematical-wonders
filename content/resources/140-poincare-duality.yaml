@@ -1,0 +1,77 @@
+schema_version: 1
+id: '140'
+slug: poincare-duality
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1893
+  last: 1895
+  precision: year
+  display: '1893–1895'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1920
+      who: Solomon Lefschetz
+      basis: unverified
+      status: attributed
+      note: the formulation in terms of the cap product and the fundamental class, in the 1920s
+
+people:
+  - name: Henri Poincaré
+    role: author
+    basis: unverified
+    note: stated the duality in his papers on analysis situs in 1893 and 1895; the first proof was wrong
+  - name: Poul Heegaard
+    role: critic
+    basis: unverified
+    note: found the error in Poincaré's first proof
+  - name: Solomon Lefschetz
+    role: author
+    basis: unverified
+    note: the cap-product formulation in the 1920s, which made the theorem provable in its present generality
+
+places: []
+
+claims:
+  - id: c1
+    text: on a closed connected oriented manifold the homology group in degree k and the cohomology group in degree n minus k are the same group
+    kind: theorem
+    scope: closed, connected and oriented; without orientability the statement survives with two-element coefficients and fails with integers
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the isomorphism is given by capping with the fundamental class
+    kind: theorem
+    scope: a map from cohomology in degree n minus k to homology in degree k
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the matching is read as intersection of cycles of complementary dimension
+    kind: theorem
+    scope: in a closed manifold two cycles of complementary dimension meet in finitely many points, and the count is the pairing
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the Betti numbers are symmetric, so the Euler characteristic of a closed odd-dimensional manifold vanishes
+    kind: theorem
+    scope: a numerical consequence of the duality, with the terms cancelling in pairs
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in dimension four the intersection form is the central invariant in the classification of four-manifolds
+    kind: theorem
+    scope: manifolds with trivial fundamental group; the form over the integers and its definiteness
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [topology, invariants]
+  difficulty: 4
+  prerequisites: ['138', '139']
+  open_problem: false
+
+licence: text-default

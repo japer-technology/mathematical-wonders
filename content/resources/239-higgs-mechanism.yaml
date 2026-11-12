@@ -1,0 +1,96 @@
+schema_version: 1
+id: '239'
+slug: higgs-mechanism
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1963
+  last: 2013
+  precision: year
+  display: '1963–2013'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1964
+      who: Robert Brout and François Englert
+      basis: unverified
+      status: attributed
+      note: one of three papers on the mechanism in the same year
+    - first: 1964
+      who: Gerald Guralnik, Carl Hagen and Tom Kibble
+      basis: unverified
+      status: attributed
+      note: a third independent paper that year
+
+people:
+  - name: Peter Higgs
+    role: author
+    work: the 1964 paper that also noted the surviving scalar
+    basis: unverified
+  - name: François Englert
+    role: author
+    work: the 1964 paper with Brout
+    basis: unverified
+  - name: Robert Brout
+    role: author
+    work: the 1964 paper with Englert
+    basis: unverified
+  - name: Gerald Guralnik
+    role: author
+    work: the 1964 paper with Hagen and Kibble
+    basis: unverified
+  - name: Philip Anderson
+    role: independent
+    work: the condensed-matter argument of 1963
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'a gauge symmetry forbids a mass term for the gauge boson, because such a term is not invariant under a gauge transformation'
+    kind: theorem
+    scope: 'an unbroken gauge symmetry; the photon is the case in point'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'with a scalar potential whose minima form a ring away from zero, the vacuum selects one point and the gauge bosons coupled to the broken generators acquire a mass proportional to the expectation value'
+    kind: model
+    scope: 'a mechanism rather than a theorem about nature; its abelian version can be proved'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'in the abelian model the kinetic term of the scalar contains half g v squared times A mu A mu, so the gauge boson acquires mass g v'
+    kind: theorem
+    scope: 'a complex scalar of charge one coupled to a U(1) field'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the W and Z bosons were found at CERN in 1983 with the masses the theory required, 80.377 and 91.188 GeV'
+    kind: empirical
+    scope: 'measured masses of the weak gauge bosons'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the scalar boson was found in 2012 at 125 GeV, and the measured mass is 125.25 GeV'
+    kind: empirical
+    scope: 'the measured Higgs mass, which with the measured expectation value leaves no freedom in the quartic coupling'
+    basis: unverified
+    status: attested
+  - id: c6
+    text: 'with the measured couplings the quartic term runs to negative values near ten to the ten GeV, which makes the vacuum metastable rather than stable'
+    kind: model
+    scope: 'a calculation subject to theoretical uncertainties'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, symmetry]
+  difficulty: 4
+  prerequisites: ['234', '238']
+  open_problem: true
+
+licence: text-default

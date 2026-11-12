@@ -1,0 +1,76 @@
+schema_version: 1
+id: '222'
+slug: cosmological-constant
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1917
+  last: 1917
+  precision: year
+  display: '1917'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the 1917 paper on cosmology that introduced the term
+    basis: unverified
+  - name: Friedmann
+    role: independent
+    work: the expanding solutions that made a static model unnecessary
+    basis: unverified
+  - name: Georges Lemaître
+    role: independent
+    work: the expanding solutions found independently, and the link to the redshifts
+    basis: unverified
+  - name: Lovelock
+    role: author
+    work: the theorem that leaves exactly one spare constant at second order
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the constant enters the field equations as a term proportional to the metric and acts as a fluid with density Lambda c squared over eight pi G and negative pressure
+    kind: definition
+    scope: the equivalent fluid has pressure equal to minus its energy density times c squared
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the equation-of-state parameter of the constant is exactly minus one
+    kind: theorem
+    scope: the ratio of pressure to energy density for the equivalent fluid
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Lovelock's theorem leaves exactly one spare constant built from the metric and at most two derivatives
+    kind: theorem
+    scope: four dimensions, with the equivalence principle kept and field equations of second order
+    basis: unverified
+    status: attested
+  - id: c4
+    text: supernova surveys in 1998 found the expansion accelerating rather than slowing, and the constant was reinstated as the simplest account of the data
+    kind: empirical
+    scope: two independent programmes using distant type Ia supernovae
+    basis: unverified
+    status: attested
+  - id: c5
+    text: summing zero-point energies to the Planck scale gives a vacuum energy about a hundred and twenty orders of magnitude larger than the measured value
+    kind: empirical
+    scope: the cosmological constant problem, a quantitative disagreement between two well-tested frameworks
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [cosmology, gravity, quantum-mechanics]
+  difficulty: 4
+  prerequisites: ['216']
+  open_problem: true
+
+licence: text-default

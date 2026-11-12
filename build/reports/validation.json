@@ -1,9 +1,9 @@
 {
-  "checks": 1290,
+  "checks": 1308,
   "counts": {
     "error": 0,
     "warning": 0,
-    "note": 575
+    "note": 593
   },
   "findings": [
     {
@@ -3425,6 +3425,114 @@
       "rule": "preserve.authored",
       "message": "hand-authored entry (not migrated verbatim)",
       "where": "256"
+    },
+    {
+      "level": "note",
+      "rule": "people.empty",
+      "message": "no person is named in the entry",
+      "where": "008"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "010"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "029"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "030"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "034"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "043"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "081"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "082"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "085"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "086"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "089"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "090"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "091"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "092"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "095"
+    },
+    {
+      "level": "note",
+      "rule": "chronology.bibliography",
+      "message": "date is documented but no bibliography record exists yet",
+      "where": "096"
+    },
+    {
+      "level": "note",
+      "rule": "people.empty",
+      "message": "no person is named in the entry",
+      "where": "099"
+    },
+    {
+      "level": "note",
+      "rule": "people.empty",
+      "message": "no person is named in the entry",
+      "where": "168"
     },
     {
       "level": "note",

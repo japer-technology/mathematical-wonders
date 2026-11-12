@@ -1,0 +1,75 @@
+schema_version: 1
+id: '090'
+slug: euler-product-zeta-function
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1737
+  last: 1737
+  precision: year
+  display: '1737'
+  status: attested
+  basis: unverified
+  region: null
+  also:
+    - first: 1859
+      who: Bernhard Riemann
+      basis: unverified
+      status: attested
+      note: treated s as a complex variable and used the product to connect the zeros with the distribution of primes
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: the identity, published in 1737
+    basis: unverified
+    note: used it to give a new proof that there are infinitely many primes
+  - name: Bernhard Riemann
+    role: author
+    work: the complex treatment of 1859
+    basis: unverified
+    note: the letter zeta and the systematic study of the complex function are his
+
+places: []
+
+claims:
+  - id: c1
+    text: the sum over the positive integers of n to the power minus s equals the product over primes of one minus p to the power minus s, raised to the power minus one
+    kind: theorem
+    scope: complex s with real part greater than one, where both sides converge absolutely
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the identity is exact rather than approximate, and absolute convergence makes the order of the factors irrelevant
+    kind: theorem
+    scope: for real s greater than one every factor is positive, so the product is an ordinary limit of finite products
+    basis: unverified
+    status: attested
+  - id: c3
+    text: unique factorisation makes each positive integer contribute exactly one term, which is the whole proof
+    kind: proof-sketch
+    scope: expanding a finite product over the primes up to a cutoff and letting the cutoff grow
+    basis: unverified
+    status: attested
+  - id: c4
+    text: at s equal to one both sides diverge, so the sum of the reciprocals of the primes diverges
+    kind: theorem
+    scope: a finite product of finite factors would stay finite while the harmonic series does not
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the product over primes below one hundred at s equal to two is 1.641945, against 1.644934 for the full sum
+    kind: empirical
+    scope: a numerical check of convergence, with the tail bounded by the sum of n to the power minus two beyond one hundred
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, analysis]
+  difficulty: 3
+  prerequisites: ['005']
+  open_problem: false
+
+licence: text-default

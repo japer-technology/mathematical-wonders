@@ -1,0 +1,72 @@
+schema_version: 1
+id: '136'
+slug: invariance-of-domain
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1912
+  last: 1912
+  precision: year
+  display: '1912'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Luitzen Egbertus Jan Brouwer
+    role: author
+    basis: unverified
+    note: proved the result in 1912, after the fixed-point theorem he had established a few years earlier
+  - name: Henri Lebesgue
+    role: critic
+    basis: unverified
+    note: an earlier argument for invariance of dimension that Brouwer judged incomplete; the entry says the sequence of the dispute is unverified
+  - name: Giuseppe Peano
+    role: independent
+    basis: unverified
+    note: the space-filling curve that shows continuity alone allows a square to be filled by an interval
+
+places: []
+
+claims:
+  - id: c1
+    text: a continuous injective map from an open set of n-dimensional space into the same space has an open image
+    kind: theorem
+    scope: an open domain, equal dimensions on the two sides, and injectivity; continuity is the only regularity assumed
+    basis: unverified
+    status: attested
+  - id: c2
+    text: such a map is a homeomorphism onto its image
+    kind: theorem
+    scope: the inverse is continuous on the image once the image is open
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the dimension hypothesis cannot be dropped, since the cusp map from the line to the plane is injective with an image that contains no disc
+    kind: theorem
+    scope: the map sending t to t squared and t cubed; its image is the cuspidal cubic, a curve with empty interior
+    basis: unverified
+    status: attested
+  - id: c4
+    text: spaces of different dimensions are not homeomorphic
+    kind: theorem
+    scope: the argument with the plane and the line; the same argument applies to any two different dimensions
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a continuous bijection need not be a homeomorphism
+    kind: theorem
+    scope: the map from the half-open interval onto the circle, whose inverse fails at a point because the domain is not open
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

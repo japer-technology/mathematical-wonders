@@ -1,0 +1,91 @@
+schema_version: 1
+id: '034'
+slug: euclid-parallel-postulate
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1829
+  last: 1832
+  precision: year
+  display: '1829–1832'
+  status: attested
+  basis: unverified
+  region: null
+  also:
+    - first: 1733
+      who: Girolamo Saccheri
+      basis: unverified
+      status: attested
+      note: assumed the negation, derived a body of hyperbolic geometry, and rejected it on grounds of plausibility
+    - first: 1790
+      who: John Playfair
+      basis: unverified
+      status: attested
+      note: the wording recorded here, which the entry dates to the 1790s
+
+people:
+  - name: Euclid
+    role: author
+    work: the five postulates
+    basis: unverified
+    note: the fifth postulate is a criterion about angles, not the wording recorded here
+  - name: Girolamo Saccheri
+    role: author
+    basis: unverified
+    note: the first substantial body of hyperbolic geometry, discarded as implausible
+  - name: Nikolai Lobachevsky
+    role: independent
+    basis: unverified
+    note: published in 1829
+  - name: János Bolyai
+    role: independent
+    basis: unverified
+    note: published in 1832, independently of Lobachevsky
+  - name: Carl Friedrich Gauss
+    role: independent
+    basis: unverified
+    note: claimed the conviction in letters over decades and published nothing
+
+places: []
+
+claims:
+  - id: c1
+    text: through a point off a line, exactly one parallel line passes
+    kind: definition
+    scope: Playfair's form of the fifth postulate, equivalent to Euclid's angle criterion given the other axioms
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the postulate cannot be proved from the other four, because geometries that deny it are consistent if the Euclidean plane is
+    kind: theorem
+    scope: independence shown by exhibiting a model, as Beltrami and Poincaré did
+    basis: unverified
+    status: attested
+  - id: c3
+    text: zero curvature gives exactly one parallel, positive curvature none, negative curvature infinitely many
+    kind: theorem
+    scope: surfaces of constant curvature, read through the count of lines through a point that miss a given line
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a point in the hyperbolic plane has a continuum of lines through it that never meet a given line
+    kind: theorem
+    scope: the Poincaré disk model, with the given line the real diameter
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the defect of a triangle, two right angles minus its angle sum, is additive
+    kind: theorem
+    scope: absolute geometry, Euclid's other axioms without the fifth; Legendre's theorem bounds every angle sum by two right angles
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, foundations, trigonometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

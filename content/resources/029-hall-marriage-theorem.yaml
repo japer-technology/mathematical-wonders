@@ -1,0 +1,69 @@
+schema_version: 1
+id: '029'
+slug: hall-marriage-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1935
+  last: 1935
+  precision: year
+  display: '1935'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Philip Hall
+    role: author
+    work: "On representatives of subsets"
+    basis: unverified
+    note: published the result in 1935
+  - name: Frobenius
+    role: independent
+    work: earlier work on determinants
+    basis: unverified
+    note: reached a closely related statement; the priority cannot be settled here
+  - name: König
+    role: independent
+    work: earlier work on edge covers
+    basis: unverified
+    note: reached a closely related statement; the priority cannot be settled here
+
+places: []
+
+claims:
+  - id: c1
+    text: a matching covering one side of a finite bipartite graph exists exactly when every set of vertices on that side has at least as many neighbours as members
+    kind: theorem
+    scope: finite bipartite graphs; infinite versions need more than the inequality
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the largest matching leaves unmatched exactly as many vertices as the largest shortfall of a set below its neighbourhood
+    kind: theorem
+    scope: the deficiency form; the witness that proves failure also measures the shortfall
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an alternating path can exchange matched and unmatched edges and enlarge a matching
+    kind: theorem
+    scope: the augmenting path construction, the engine of the Hungarian method
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a regular bipartite graph always has a perfect matching
+    kind: theorem
+    scope: k-regular bipartite graphs, by counting the edges leaving a set
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['016']
+  open_problem: false
+
+licence: text-default

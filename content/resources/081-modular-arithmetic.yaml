@@ -1,0 +1,65 @@
+schema_version: 1
+id: '081'
+slug: modular-arithmetic
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1801
+  last: 1801
+  precision: year
+  display: '1801'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    work: Disquisitiones Arithmeticae
+    basis: unverified
+    note: the symbol for congruence and the parenthetical "mod" are his
+
+places: []
+
+claims:
+  - id: c1
+    text: a is congruent to b modulo n exactly when n divides the difference a minus b
+    kind: definition
+    scope: the congruence relation on integers, for a positive modulus n
+    basis: unverified
+    status: attested
+  - id: c2
+    text: congruence is an equivalence relation, so the integers split into n residue classes
+    kind: theorem
+    scope: reflexive, symmetric and transitive for any positive modulus; the classes are the remainders from zero to n minus one
+    basis: unverified
+    status: attested
+  - id: c3
+    text: addition and multiplication respect congruence, so a sum or product can be computed from the residues
+    kind: theorem
+    scope: any modulus; congruent inputs give congruent outputs, which is what makes arithmetic on residue classes well defined
+    basis: unverified
+    status: attested
+  - id: c4
+    text: division by a class that shares a factor with the modulus fails, and cancellation is then invalid
+    kind: theorem
+    scope: a class has an inverse exactly when it is coprime to the modulus; modulo twelve, two times three and two times nine are congruent but three and nine are not
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the residue classes modulo n form a commutative ring under the inherited operations
+    kind: theorem
+    scope: addition and multiplication inherited from the integers; division is available only for the classes coprime to n
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, algebra]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

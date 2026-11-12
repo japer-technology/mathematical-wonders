@@ -1,0 +1,72 @@
+schema_version: 1
+id: '213'
+slug: relativistic-energy-momentum-relation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1905
+  last: 1908
+  precision: year
+  display: '1905–1908'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the 1905 dynamics in which the relation is implicit
+    basis: unverified
+  - name: Hermann Minkowski
+    role: author
+    work: the 1908 formulation that made the four-vector structure explicit
+    basis: unverified
+  - name: Paul Dirac
+    role: author
+    work: the 1928 wave equation whose square reproduces the relation
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the total energy squared minus momentum squared times c squared equals mass squared times c to the fourth
+    kind: theorem
+    scope: a free particle, with the energy taken to include the rest energy
+    basis: unverified
+    status: attested
+  - id: c2
+    text: energy and momentum form a four-vector whose invariant length is the mass, and a boost slides a point along a hyperbola
+    kind: theorem
+    scope: the components mix as the time and space coordinates do, so the combination is unchanged by boosts
+    basis: unverified
+    status: attested
+  - id: c3
+    text: mass is the invariant length of the energy-momentum four-vector
+    kind: definition
+    scope: a label of the particle, the same in every inertial frame
+    basis: unverified
+    status: attested
+  - id: c4
+    text: setting the mass to zero leaves energy equal to momentum times c, so a massless particle has one speed in every frame
+    kind: theorem
+    scope: the null case, whose hyperbola collapses onto its asymptotes
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the slope of the curve of energy against momentum is the particle's velocity
+    kind: theorem
+    scope: differentiating the relation gives the speed, which approaches c as the momentum grows
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, mechanics, particle-physics]
+  difficulty: 3
+  prerequisites: ['210', '212']
+  open_problem: false
+
+licence: text-default

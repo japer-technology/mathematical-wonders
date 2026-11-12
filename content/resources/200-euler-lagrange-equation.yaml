@@ -1,0 +1,80 @@
+schema_version: 1
+id: '200'
+slug: euler-lagrange-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1744
+  last: 1744
+  precision: year
+  display: '1744'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1750
+      who: Joseph-Louis Lagrange
+      basis: unverified
+      status: attributed
+      note: arrived at the same condition from a different direction in the 1750s, and his analytical mechanics of 1788 rebuilt the subject on it
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: the treatise on the calculus of variations, 1744
+    basis: unverified
+  - name: Joseph-Louis Lagrange
+    role: author
+    work: the analytical mechanics of 1788
+    basis: unverified
+    note: reached the same condition in the 1750s from a different direction
+
+places: []
+
+claims:
+  - id: c1
+    text: the total time derivative of the partial derivative of L with respect to velocity equals the partial derivative of L with respect to position
+    kind: theorem
+    scope: L smooth in q, q-dot and t, fixed endpoints, independent coordinates, and an invertible second derivative with respect to velocity
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the equation is Newton's second law with the bookkeeping done in whatever coordinates fit the problem
+    kind: theorem
+    scope: for L equal to kinetic minus potential energy; the rate of change of conjugate momentum equals the generalised force
+    basis: unverified
+    status: attested
+  - id: c3
+    text: constraint forces never appear when the coordinates already respect the constraint
+    kind: theorem
+    scope: a bead on a wire, a pendulum with a rigid rod, a rolling coin
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the equation is second order, so mechanics needs two initial conditions per coordinate
+    kind: theorem
+    scope: because L depends on velocity, differentiating the conjugate momentum brings in the acceleration
+    basis: unverified
+    status: attested
+  - id: c5
+    text: applied to a Lagrangian density, the same condition produces the Klein-Gordon equation, Maxwell's equations and the equations of the Standard Model
+    kind: model
+    scope: field theory, where the Lagrangian density is integrated over space and time
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the geodesic equation of general relativity is the Euler-Lagrange equation of a metric
+    kind: theorem
+    scope: free bodies follow the straightest available paths in curved spacetime
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 4
+  prerequisites: ['199']
+  open_problem: false
+
+licence: text-default

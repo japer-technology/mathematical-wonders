@@ -1,0 +1,80 @@
+schema_version: 1
+id: '110'
+slug: matrix-exponential
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Sophus Lie
+    role: author
+    work: the theory of one-parameter groups
+    basis: unverified
+    note: the entry places the exponential of a linear substitution in nineteenth-century work on differential equations and Lie theory
+  - name: Cleve Moler
+    role: author
+    work: the survey of nineteen methods
+    basis: unverified
+    note: the entry dates the survey to 1978, revised in 2003
+  - name: Charles Van Loan
+    role: author
+    work: the survey of nineteen methods
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the exponential of A t is the sum over n of A t to the power n divided by n factorial, with the zero-th power the identity
+    kind: definition
+    scope: square matrices with real or complex entries, and a scalar parameter usually read as time
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the series converges for every matrix and every value of the parameter, absolutely and uniformly on bounded intervals
+    kind: theorem
+    scope: the norm of the n-th term is bounded by a convergent scalar series
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the exponential solves the linear system x dot equals A x, and uniqueness makes it the only solution for a given state
+    kind: theorem
+    scope: differentiating the series term by term gives A times the exponential
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the family satisfies the exponential at s times the exponential at t equals the exponential at s plus t, since the two matrices commute
+    kind: theorem
+    scope: moving forward by s and then by t is the same as moving forward by s plus t
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the determinant of the exponential is e to the power t times the trace, so volume changes at one rate fixed by the trace
+    kind: theorem
+    scope: a divergence-free system preserves volume
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the additive rule fails when the matrices do not commute, and the discrepancy is measured by commutators
+    kind: theorem
+    scope: the correct formula is the Baker-Campbell-Hausdorff expansion
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, differential-equations]
+  difficulty: 4
+  prerequisites: ['102']
+  open_problem: false
+
+licence: text-default

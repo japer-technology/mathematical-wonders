@@ -1,0 +1,65 @@
+schema_version: 1
+id: '114'
+slug: lagrange-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1770
+  last: 1771
+  precision: year
+  display: '1770–71'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Lagrange
+    role: author
+    work: a memoir of 1770–71 on the resolution of equations
+    note: the attribution is to a special case about permutations of roots, not to the general theorem
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The order of a subgroup divides the order of the finite group that contains it
+    kind: theorem
+    scope: finite groups only, since the argument counts cosets
+    basis: unverified
+    status: attested
+  - id: c2
+    text: The cosets of a subgroup partition the group into blocks of equal size, so the order of the group is the order of the subgroup times the index
+    kind: theorem
+    scope: left cosets throughout; the right cosets give a different partition of the same size
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Divisibility is necessary but not sufficient, since a group of order twelve can have no subgroup of order six
+    kind: theorem
+    scope: the converse fails in general; the theorem is a filter, not a criterion
+    basis: unverified
+    status: attested
+  - id: c4
+    text: A subgroup of index two is normal, because the left and right coset partitions are then the same two sets
+    kind: proof-sketch
+    scope: argued from the two partitions coinciding; the entry records that the argument is sketched rather than written out
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Fermat's little theorem follows by applying the theorem to the nonzero residues modulo a prime
+    kind: theorem
+    scope: the multiplicative group of order p minus one, so a to the p minus one equals one
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: ['113']
+  open_problem: false
+
+licence: text-default

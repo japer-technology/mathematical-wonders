@@ -1,0 +1,86 @@
+schema_version: 1
+id: '143'
+slug: classification-of-surfaces
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1861
+  last: 1925
+  precision: year
+  display: '1861–1925'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: August Ferdinand Möbius
+    role: author
+    basis: unverified
+    note: a proof for the orientable case in 1861; he described the one-sided band in 1858
+  - name: Johann Benedict Listing
+    role: independent
+    basis: unverified
+    note: described the one-sided band independently in 1858, the year Möbius did
+  - name: Camille Jordan
+    role: author
+    basis: unverified
+    note: a proof for the orientable case in 1866
+  - name: Felix Klein
+    role: author
+    basis: unverified
+    note: the non-orientable family, in the 1870s
+  - name: Tibor Radó
+    role: author
+    basis: unverified
+    note: proved in 1925 that every compact surface can be triangulated, which makes a combinatorial proof legitimate
+
+places: []
+
+claims:
+  - id: c1
+    text: every compact connected surface without boundary is a sphere with handles or a sphere with cross-caps
+    kind: theorem
+    scope: up to homeomorphism; the orientable and non-orientable families never meet
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the two entries in the list are orientability and the Euler characteristic
+    kind: theorem
+    scope: the genus is read from the characteristic, and so is the cross-cap number
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the orientable surface with a given number of handles has characteristic two minus twice that number, and the non-orientable one with a given number of cross-caps has characteristic two minus that number
+    kind: theorem
+    scope: computed from a polygon whose edges are glued in pairs, with one face and one vertex
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the homeomorphism problem for surfaces is decidable
+    kind: theorem
+    scope: compute the characteristic, test orientability, read off the genus or the cross-cap number
+    basis: unverified
+    status: attested
+  - id: c5
+    text: every closed surface carries a metric of constant curvature, positive for the sphere, zero for the torus and the Klein bottle, and negative for every other surface on the list
+    kind: theorem
+    scope: uniformisation; a topological count becomes the sign of a curvature
+    basis: unverified
+    status: attested
+  - id: c6
+    text: in dimension four the homeomorphism problem is undecidable
+    kind: theorem
+    scope: Markov's reduction from the word problem for finitely presented groups
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [topology, geometry, invariants]
+  difficulty: 3
+  prerequisites: ['129']
+  open_problem: false
+
+licence: text-default

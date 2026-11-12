@@ -1,0 +1,78 @@
+schema_version: 1
+id: '167'
+slug: fourier-transform
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1807
+  last: 1822
+  precision: year
+  display: '1807–1822'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Joseph Fourier
+    role: author
+    work: the memoir presented to the Paris Academy in 1807 and the book on heat conduction of 1822
+    basis: unverified
+  - name: Joseph-Louis Lagrange
+    role: critic
+    work: the objection, attributed in later accounts, that smooth oscillations could not represent a function with a corner
+    basis: unverified
+  - name: Peter Gustav Lejeune Dirichlet
+    role: independent
+    work: sufficient conditions for the convergence of the expansion, supplied later
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a function and its Fourier transform are one quantity described two ways, and the conversion is exact and runs both ways with nothing lost
+    kind: theorem
+    scope: absolutely integrable functions, with the factor one over two pi placed on either side by convention
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the forward transform at angular frequency omega is the integral of the function of time times e to the power minus i omega t, and the inverse carries the opposite sign and the factor one over two pi
+    kind: definition
+    scope: the transform pair; the minus sign distinguishes analysis from synthesis and cannot move
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the transform is a change of coordinates in a space of functions, with the complex exponentials as a basis, and it conserves energy up to the factor one over two pi
+    kind: theorem
+    scope: the integral of the squared modulus over time equals one over two pi times the integral over frequency
+    basis: unverified
+    status: attested
+  - id: c4
+    text: differentiation becomes multiplication by i omega, so a linear differential equation becomes algebraic and is solved by division
+    kind: theorem
+    scope: functions for which the transform of the derivative exists; the heat, wave and diffusion equations fall this way
+    basis: unverified
+    status: attested
+  - id: c5
+    text: at a jump the reconstruction converges to the average of the two one-sided values, and a jump in the function forces slow decay in its transform
+    kind: theorem
+    scope: the convergence statement at a discontinuity, which the entry asks an independent analysis review to confirm
+    basis: unverified
+    status: attributed
+  - id: c6
+    text: a pulse confined to a short interval has a transform spread over every frequency, and both descriptions cannot be sharp at once
+    kind: theorem
+    scope: a theorem about the transform, not a shortcoming of instruments
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [analysis, information, computation]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

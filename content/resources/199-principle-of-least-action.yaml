@@ -1,0 +1,87 @@
+schema_version: 1
+id: '199'
+slug: principle-of-least-action
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1744
+  last: 1744
+  precision: year
+  display: '1744'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1660
+      who: Pierre de Fermat
+      basis: unverified
+      status: attributed
+      note: the principle of least time for optics, from the 1660s, which the entry presents as the model for the question about matter
+
+people:
+  - name: Pierre de Fermat
+    role: independent
+    basis: unverified
+    note: turned the quickest route for light into a rule for optics
+  - name: Pierre Louis Maupertuis
+    role: author
+    basis: unverified
+    note: proposed a principle of least action for matter in 1744
+  - name: Leonhard Euler
+    role: author
+    basis: unverified
+    note: developed the variational calculus needed to use the principle, in the same year
+  - name: William Rowan Hamilton
+    role: author
+    basis: unverified
+    note: the modern form of the principle, from the 1830s
+
+places: []
+
+claims:
+  - id: c1
+    text: among all paths between two fixed endpoints, the path the system follows makes the first variation of the action vanish
+    kind: model
+    scope: fixed endpoints in time and configuration, paths smooth enough for the derivatives in L to exist, and L depending on q, q-dot and t only
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the action is a functional, assigning a number to each whole path, and the condition is the infinite-dimensional analogue of setting a derivative to zero
+    kind: definition
+    scope: the action as the integral of the Lagrangian over time between two fixed times
+    basis: unverified
+    status: attested
+  - id: c3
+    text: varying the path and integrating by parts turns the stationarity condition into a differential equation, because the variation vanishes at both ends
+    kind: proof-sketch
+    scope: fixed endpoints; free endpoints would leave a boundary condition instead
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the straight path is a minimum for a free particle, but for a harmonic oscillator over a long interval the stationary path is a saddle
+    kind: theorem
+    scope: the worked examples; stationarity is the correct condition and minimality a special case
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Maupertuis integrated mass times speed with respect to distance, which is a different object from the integral of L over time
+    kind: definition
+    scope: his quantity was not the modern action, although the name stuck
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the classical principle is the short-wavelength limit of a quantum statement, where Feynman's path integral sums a phase over every path
+    kind: model
+    scope: stated as a limit; the entry does not derive it
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 4
+  prerequisites: ['193']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,69 @@
+schema_version: 1
+id: '003'
+slug: positional-number-systems
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: -2000
+  last: -2000
+  precision: millennium
+  display: '2nd millennium BCE'
+  status: attributed
+  basis: unverified
+  region: 'Babylonia'
+  also: []
+
+people:
+  - name: Brahmagupta
+    role: author
+    work: rules for calculating with zero as a number
+    basis: unverified
+    note: writing in the seventh century, as the entry states
+  - name: al-Khwarizmi
+    role: author
+    basis: unverified
+    note: his account of Indian reckoning survives only in Latin, and his Latinised name is the root of the word algorithm
+
+places: []
+
+claims:
+  - id: c1
+    text: a numeral is a sum with one term per position, each a digit multiplied by the base raised to the power of that position
+    kind: definition
+    scope: a base that is an integer of at least two, with every digit between zero and the base minus one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: shifting every digit one place left multiplies the number by the base, and long multiplication elaborates that shift
+    kind: theorem
+    scope: any base; neither operation uses anything special about ten
+    basis: unverified
+    status: attested
+  - id: c3
+    text: restricting every digit to zero through the base minus one makes the sum a canonical name, because the remainder on division by the base is unique
+    kind: theorem
+    scope: a digit allowed to reach the base would be indistinguishable from a carry into the next place
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a numeral with the largest digit in every place after the point equals one, which is why canonical form must exclude the repeating expansion
+    kind: theorem
+    scope: base b, where the geometric series with ratio one over b converges
+    basis: unverified
+    status: attested
+  - id: c5
+    text: one tenth has no finite binary expansion, so in double precision nought point one is not exactly one tenth
+    kind: theorem
+    scope: ten has prime factors two and five while two has only two; the double-precision value is a computed instance
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, computation, proof]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

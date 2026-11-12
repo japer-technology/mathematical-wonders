@@ -1,0 +1,82 @@
+schema_version: 1
+id: '211'
+slug: time-dilation-length-contraction
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1905
+  last: 1905
+  precision: year
+  display: '1905'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1889
+      who: George FitzGerald
+      basis: unverified
+      status: attributed
+      note: the contraction proposed as an effect of motion through the ether
+    - first: 1892
+      who: Hendrik Lorentz
+      basis: unverified
+      status: attributed
+      note: the same contraction, proposed independently and for the same etherial reason
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the derivation of both relations from kinematics in 1905
+    basis: unverified
+  - name: Hendrik Lorentz
+    role: author
+    work: the contraction proposed in 1892
+    basis: unverified
+  - name: George FitzGerald
+    role: independent
+    work: the contraction proposed in 1889
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the coordinate time between two events on a moving clock is the Lorentz factor times the proper time the clock reads
+    kind: theorem
+    scope: uniform motion in an inertial frame; for an accelerating clock the proper time is an integral along the path
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the measured length of a moving rod is its rest length divided by the Lorentz factor
+    kind: theorem
+    scope: the rod moves along its length and both ends are marked at the same time in the measuring frame
+    basis: unverified
+    status: attested
+  - id: c3
+    text: both relations follow from the invariance of the interval, with the clock at rest in its own frame and the two ends of the rod marked at one instant
+    kind: proof-sketch
+    scope: one worldline and two times for the clock; two worldlines and one time for the rod
+    basis: unverified
+    status: attested
+  - id: c4
+    text: fast muons in cosmic rays reach the ground because their laboratory lifetime is about ten times their rest lifetime
+    kind: empirical
+    scope: a muon at 0.995 c gives a lifetime of 22 microseconds and a range of 6.57 kilometres
+    basis: unverified
+    status: attested
+  - id: c5
+    text: airborne caesium clocks in 1971 found differences of the predicted size once kinematic and gravitational contributions were both included
+    kind: empirical
+    scope: the early confirmation of time dilation by a travelling clock
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, geometry, physics]
+  difficulty: 2
+  prerequisites: ['209', '210']
+  open_problem: false
+
+licence: text-default

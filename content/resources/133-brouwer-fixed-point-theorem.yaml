@@ -1,0 +1,64 @@
+schema_version: 1
+id: '133'
+slug: brouwer-fixed-point-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1911
+  last: 1911
+  precision: year
+  display: '1911'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Luitzen Egbertus Jan Brouwer
+    role: author
+    basis: unverified
+    note: proved the general theorem in 1911; the entry says the dates, the priority and the earlier special cases need bibliography records
+
+places: []
+
+claims:
+  - id: c1
+    text: every continuous map of a closed ball into itself has at least one fixed point
+    kind: theorem
+    scope: the closed unit ball in n dimensions; the conclusion is existence only, not location or uniqueness
+    basis: unverified
+    status: attested
+  - id: c2
+    text: there is no continuous retraction of the ball onto its boundary sphere
+    kind: theorem
+    scope: equivalent to the fixed-point theorem; the two statements are the same in different clothes
+    basis: unverified
+    status: attested
+  - id: c3
+    text: any compact convex body may replace the ball
+    kind: theorem
+    scope: since such a body is homeomorphic to a ball
+    basis: unverified
+    status: attested
+  - id: c4
+    text: continuity cannot be dropped from the hypothesis
+    kind: theorem
+    scope: a self-map of the disc with a quarter turn away from the centre and a jump at the centre has no fixed point
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in one dimension the theorem is the intermediate value theorem
+    kind: theorem
+    scope: continuous self-maps of a closed interval; the argument uses nothing but continuity
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

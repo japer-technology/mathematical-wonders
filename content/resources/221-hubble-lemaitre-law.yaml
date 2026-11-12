@@ -1,0 +1,87 @@
+schema_version: 1
+id: '221'
+slug: hubble-lemaitre-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1927
+  last: 1927
+  precision: year
+  display: '1927'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1929
+      who: Edwin Hubble
+      basis: unverified
+      status: attributed
+      note: published a linear velocity-distance relation with a larger sample and Humason's redshifts
+
+people:
+  - name: Georges Lemaître
+    role: author
+    work: the proportional relation derived in 1927, with the coefficient estimated from published data
+    basis: unverified
+  - name: Edwin Hubble
+    role: independent
+    work: the linear velocity-distance relation published in 1929
+    basis: unverified
+  - name: Milton Humason
+    role: independent
+    work: the redshifts used in the 1929 sample
+    basis: unverified
+  - name: Vesto Slipher
+    role: independent
+    work: the redshifts of spiral nebulae measured in the 1910s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a galaxy's recession speed is the present expansion rate times its proper distance
+    kind: definition
+    scope: a proportional relation between two inferred quantities, with the speed read from spectral lines and the distance from standard candles
+    basis: unverified
+    status: attested
+  - id: c2
+    text: homogeneity and isotropy force the velocity field to be linear, because the law must hold with the same coefficient from every origin
+    kind: theorem
+    scope: a continuous function satisfying the additivity condition is linear
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the relation holds to a few per cent between ten megaparsecs and a redshift of about a tenth
+    kind: model
+    scope: peculiar velocities swamp it at small distances and the relation bends at large ones
+    basis: unverified
+    status: attested
+  - id: c4
+    text: distance-ladder measurements give about 73 kilometres per second per megaparsec while the microwave background gives about 67.4
+    kind: empirical
+    scope: if both error budgets are right the disagreement is above four standard deviations, and its cause is unresolved
+    basis: unverified
+    status: attested
+  - id: c5
+    text: redshift is the stretch of wavelength by the same factor as the space crossed, so one plus z is the ratio of the scale factor now to its value at emission
+    kind: definition
+    scope: cosmological redshift, which is not a local Lorentz boost
+    basis: unverified
+    status: attested
+  - id: c6
+    text: Hubble's 1929 coefficient was about 500 kilometres per second per megaparsec, roughly seven times the modern value because the distance calibration was wrong
+    kind: empirical
+    scope: a larger sample than Lemaître's, with redshifts measured by Humason
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [cosmology, relativity, geometry]
+  difficulty: 2
+  prerequisites: ['220']
+  open_problem: true
+
+licence: text-default

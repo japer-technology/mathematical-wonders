@@ -1,0 +1,80 @@
+schema_version: 1
+id: '139'
+slug: cohomology
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1930
+  last: 1930
+  precision: decade
+  display: '1930s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Eduard Čech
+    role: independent
+    basis: unverified
+    note: constructed a theory for arbitrary spaces
+  - name: Georges de Rham
+    role: independent
+    basis: unverified
+    note: proved that closed forms modulo exact forms compute the same groups on a smooth manifold
+  - name: James Waddell Alexander
+    role: independent
+    basis: unverified
+    note: defined the cup product independently, in the middle of the 1930s
+  - name: Andrey Kolmogorov
+    role: independent
+    basis: unverified
+    note: defined the cup product independently, in the middle of the 1930s
+  - name: Hassler Whitney
+    role: independent
+    basis: unverified
+    note: work on products, which with the later axiomatic treatment consolidated the subject
+
+places: []
+
+claims:
+  - id: c1
+    text: the cohomology groups of a space are determined by its homology groups
+    kind: theorem
+    scope: spaces whose homology is finitely generated; the universal coefficient sequence splits, but not canonically
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the cup product combines a class of degree p with one of degree q into a class of degree p plus q
+    kind: definition
+    scope: associative and graded-commutative, with a sign depending on the two degrees
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the complex projective plane and the wedge of a two-sphere with a four-sphere have the same cohomology groups but different rings
+    kind: theorem
+    scope: two degree-two classes multiply to the degree-four class in one and to nothing in the other
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a cohomology class is a way of measuring chains that gives the same answer on chains differing by a boundary
+    kind: definition
+    scope: the pairing with homology is evaluation
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the cup product has a geometric reading as intersection of cycles
+    kind: theorem
+    scope: on a surface, the value of the product on the fundamental class is the signed number of intersections
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, invariants]
+  difficulty: 4
+  prerequisites: ['138']
+  open_problem: false
+
+licence: text-default

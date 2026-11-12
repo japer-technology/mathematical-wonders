@@ -1,0 +1,64 @@
+schema_version: 1
+id: '134'
+slug: borsuk-ulam-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1933
+  last: 1933
+  precision: year
+  display: '1933'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Karol Borsuk
+    role: author
+    basis: unverified
+    note: proved the theorem in 1933, in a paper whose title announces three statements about the n-dimensional sphere
+
+places: []
+
+claims:
+  - id: c1
+    text: every continuous map from the n-dimensional sphere to n-dimensional space takes the same value at some pair of antipodal points
+    kind: theorem
+    scope: spheres of every dimension, with the target of the same dimension as the sphere
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the conclusion is sharp, since three coordinates on the two-sphere distinguish every antipodal pair
+    kind: theorem
+    scope: the number of measurements equals the dimension of the sphere and no more
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a continuous odd map from the sphere to itself has a zero
+    kind: theorem
+    scope: equivalently there is no continuous odd map from the n-sphere to the sphere of one lower dimension
+    basis: unverified
+    status: attested
+  - id: c4
+    text: two planar regions can be bisected by a single line
+    kind: theorem
+    scope: the ham sandwich theorem, derived from the one-dimensional case; continuity of the bisecting line is assumed
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the covering theorem of Lyusternik and Schnirelmann is equivalent to this result
+    kind: theorem
+    scope: an equivalence; the order in which the connections were noticed needs checking
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

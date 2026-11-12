@@ -1,0 +1,68 @@
+schema_version: 1
+id: '170'
+slug: turing-machine
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1936
+  last: 1936
+  precision: year
+  display: '1936'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Alan Turing
+    role: author
+    work: the paper of 1936 on computable numbers
+    basis: unverified
+  - name: Emil Post
+    role: independent
+    work: a closely similar model of symbol manipulation, described independently
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a Turing machine is fixed by a finite set of states, a finite tape alphabet containing a blank, a start state and a transition rule
+    kind: definition
+    scope: a specification rather than a proposition with a truth value; the unbounded tape and the moving head follow from applying the rule repeatedly
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the transition rule maps a state and a read symbol to a new state, a written symbol and a direction, and where it is undefined the machine stops
+    kind: definition
+    scope: the rule is allowed to be undefined on some pairs, and that is how halting is represented
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a configuration is the state together with the tape contents and the head position, and a run is a sequence of configurations
+    kind: definition
+    scope: each step changes exactly one cell, and the next change depends only on a bounded part of the present configuration
+    basis: unverified
+    status: attested
+  - id: c4
+    text: because the transition table is a finite string it can be written on a tape, so one universal machine can carry out any computation that any other machine can carry out
+    kind: theorem
+    scope: programs treated as data; the fact on which stored programs, the halting problem and shortest descriptions all depend
+    basis: unverified
+    status: attested
+  - id: c5
+    text: richer models with more tapes, more heads or a two-dimensional grid of cells can each be simulated by the basic machine with a polynomial slowdown
+    kind: theorem
+    scope: the simulation results that make computability by Turing machine a model-independent notion
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [computation, foundations, information]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,85 @@
+schema_version: 1
+id: '253'
+slug: nash-equilibrium
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1950
+  last: 1951
+  precision: year
+  display: '1950–1951'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1838
+      who: Antoine Augustin Cournot
+      basis: unverified
+      status: attributed
+      note: the equilibrium of a two-firm quantity game, an instance of the idea a century before it was named
+
+people:
+  - name: John Nash
+    role: author
+    work: the general definition and the existence proof, a note of 1950 and a fuller paper of 1951
+    basis: unverified
+  - name: Antoine Augustin Cournot
+    role: independent
+    work: the equilibrium of a two-firm quantity game in 1838
+    basis: unverified
+  - name: John von Neumann
+    role: author
+    work: the two-player zero-sum case in 1944, with Morgenstern
+    basis: unverified
+  - name: Oskar Morgenstern
+    role: author
+    work: the two-player zero-sum case in 1944, with von Neumann
+    basis: unverified
+  - name: Shizuo Kakutani
+    role: author
+    work: the fixed-point theorem of 1941 that the existence proof used
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a profile of strategies is an equilibrium when no player can gain by a unilateral deviation, with the choices of everyone else held fixed
+    kind: definition
+    scope: finite games, compared one player at a time, so that a coalition gaining by moving together is not covered
+    basis: unverified
+    status: attested
+  - id: c2
+    text: in any finite game at least one combination of choices passes the test, provided the players may randomise
+    kind: theorem
+    scope: finitely many players, options and payoffs, with mixed strategies admitted
+    basis: unverified
+    status: attested
+  - id: c3
+    text: existence follows from a fixed point of the best-reply correspondence on the product of the players' simplices, in the form Kakutani proved
+    kind: proof-sketch
+    scope: best replies form a nonempty convex set and vary upper hemicontinuously, so a compact convex set maps to convex subsets with a closed graph
+    basis: unverified
+    status: attested
+  - id: c4
+    text: finding a Nash equilibrium of a general finite game is complete for the complexity class PPAD
+    kind: theorem
+    scope: general finite games, shown in 2006 by two independent groups; existence is not an algorithm
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in the Stag and Hare game the mixed equilibrium has each player choose Stag with probability three quarters, alongside two pure equilibria
+    kind: theorem
+    scope: the two-by-two payoff matrix with rows Stag and Hare and entries four, zero, three, three
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [emergence, probability, computation]
+  difficulty: 3
+  prerequisites: ['133']
+  open_problem: false
+
+licence: text-default

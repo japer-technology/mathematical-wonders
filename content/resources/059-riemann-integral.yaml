@@ -1,0 +1,75 @@
+schema_version: 1
+id: '059'
+slug: riemann-integral
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1854
+  last: 1854
+  precision: year
+  display: '1854'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Riemann
+    role: author
+    work: the habilitation lecture of 1854, published in 1867
+    basis: unverified
+    note: extended the definition to bounded functions and asked for the exact condition under which the sums converge
+  - name: Cauchy
+    role: author
+    work: Résumé of 1823
+    basis: unverified
+    note: gave the first clear definition of the definite integral as a limit of sums, for continuous functions
+  - name: Darboux
+    role: author
+    work: the reformulation of 1875
+    basis: unverified
+    note: upper and lower sums turned a limit over all choices into a comparison of two explicit quantities
+
+places: []
+
+claims:
+  - id: c1
+    text: the integral is the limit of sums over partitions, the same for every fine enough partition and every choice of sample points
+    kind: definition
+    scope: a bounded real function on a closed interval, with the mesh tending to zero
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a bounded function is integrable exactly when the gap between the upper and lower sums can be made arbitrarily small
+    kind: theorem
+    scope: the oscillation criterion, in Darboux's reformulation
+    basis: unverified
+    status: attested
+  - id: c3
+    text: continuity is not required, since a function may jump at many points and remain integrable
+    kind: theorem
+    scope: provided the jumps occupy little total length; it fails when oscillation persists over positive length
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the function that is one on the rationals and zero elsewhere has no Riemann integral
+    kind: theorem
+    scope: every subinterval contains both kinds of point, so the gap never shrinks
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Riemann integrable functions are not closed under pointwise limits
+    kind: theorem
+    scope: thin spikes of height n and width one over n each have integral one, and the limit function is zero
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 4
+  prerequisites: ['049']
+  open_problem: false
+
+licence: text-default

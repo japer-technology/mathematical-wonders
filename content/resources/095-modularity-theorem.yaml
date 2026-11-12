@@ -1,0 +1,87 @@
+schema_version: 1
+id: '095'
+slug: modularity-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1955
+  last: 2001
+  precision: year
+  display: '1955–2001'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Yutaka Taniyama
+    role: author
+    work: a version of the conjecture, raised in 1955
+    basis: unverified
+  - name: Goro Shimura
+    role: author
+    work: the conjecture, credited to him with Taniyama
+    basis: unverified
+    note: Weil's name is often added for a sharper formulation
+  - name: Kenneth Ribet
+    role: author
+    work: level-lowering, 1986
+    basis: unverified
+  - name: Andrew Wiles
+    role: author
+    work: the semistable case, announced in 1993 and published in 1995
+    basis: unverified
+  - name: Christophe Breuil
+    role: author
+    work: the general case of 2001, with Conrad, Diamond and Taylor
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: every elliptic curve over the rationals has a cusp form of weight two and the same level whose coefficients match the point counts at every prime
+    kind: theorem
+    scope: a curve with conductor N has a form of level N, with stated conventions at the primes of bad reduction
+    basis: unverified
+    status: attested
+  - id: c2
+    text: equivalently there is a non-constant morphism from the modular curve of level N to the curve
+    kind: theorem
+    scope: the geometric form, which is stronger than the statement about coefficients
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the theorem matches isogeny classes of curves with newforms, not curves one for one, since isogenous curves share a form
+    kind: theorem
+    scope: the arrow is not a bijection
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the mechanism is the L-function, since both sides satisfy a functional equation with the same conductor and gamma factors
+    kind: proof-sketch
+    scope: Faltings' theorem makes the curve determined up to isogeny by its L-function, and the converse theorem turns the shared symmetry into modularity
+    basis: unverified
+    status: attested
+  - id: c5
+    text: modularity proves Fermat's Last Theorem, because the Frey curve would be semistable and therefore modular
+    kind: theorem
+    scope: the consequence usually named, though the method is the larger result
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the level eleven curve and the eta product agree at five primes, which is evidence and not proof
+    kind: empirical
+    scope: the coefficients match at two, three, five, seven and thirteen; only the proof licenses the step to an identity of L-functions
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, analysis]
+  difficulty: 5
+  prerequisites: ['091']
+  open_problem: false
+
+licence: text-default

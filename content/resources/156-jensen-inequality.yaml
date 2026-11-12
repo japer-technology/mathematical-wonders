@@ -1,0 +1,70 @@
+schema_version: 1
+id: '156'
+slug: jensen-inequality
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1906
+  last: 1906
+  precision: year
+  display: '1906'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Johan Jensen
+    role: author
+    work: the 1906 paper on convex functions and inequalities between mean values
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: for a convex function, the function applied to the expectation is at most the expectation of the function
+    kind: theorem
+    scope: a convex function on an interval containing the support of the variable, with a finite expectation
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the proof is the supporting line at the mean, which touches the graph there and lies below it everywhere, so the linear term averages to zero
+    kind: theorem
+    scope: the tangent inequality together with the fact that expectation preserves order
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the gap between the two sides is approximately one half the second derivative at the mean times the variance
+    kind: theorem
+    scope: a twice differentiable function, to second order; exact for a quadratic
+    basis: unverified
+    status: attested
+  - id: c4
+    text: equality holds when the variable is constant, or when the function is affine on the smallest interval carrying the mass
+    kind: theorem
+    scope: the equality cases, stated informally for this edition
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the Gibbs inequality follows by applying Jensen to minus the logarithm, so a relative entropy is never negative
+    kind: theorem
+    scope: the Kullback-Leibler divergence between two distributions on the same finite set
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the arithmetic and geometric mean inequality, and the Cauchy-Schwarz inequality, are special cases of the same gap
+    kind: theorem
+    scope: the logarithm and the square, each read as a convex function
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, analysis]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

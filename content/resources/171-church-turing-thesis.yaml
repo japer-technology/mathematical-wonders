@@ -1,0 +1,62 @@
+schema_version: 1
+id: '171'
+slug: church-turing-thesis
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1936
+  last: 1936
+  precision: year
+  display: '1936'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Alonzo Church
+    role: author
+    work: the analysis through lambda-definability and recursive functions, 1936
+    basis: unverified
+  - name: Alan Turing
+    role: author
+    work: the analysis through machines carrying out symbolic operations, 1936
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: anything a human could calculate by a finite, exact, mechanical procedure can be calculated by a Turing machine
+    kind: conjecture
+    scope: a thesis about an informal notion; it is supported by converging evidence and is not a theorem with axioms and a proof
+    basis: unverified
+    status: attributed
+  - id: c2
+    text: the formal equivalence of lambda calculus, recursive functions and Turing machines is a theorem, while identifying that common class with informal effectiveness is the thesis
+    kind: theorem
+    scope: the formal models compute the same class of functions; the identification with the informal phrase is a further step
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an effective procedure has a finite description, exact instructions and a finite number of steps for every input, and may be unbearably slow
+    kind: definition
+    scope: effectiveness concerns rule-following in principle, not usefulness in practice
+    basis: unverified
+    status: attested
+  - id: c4
+    text: lambda calculus, recursive functions, Turing machines and later models can simulate one another, and no ordinary step-by-step method has produced a reliably broader class
+    kind: empirical
+    scope: the converging evidence from independent analyses, which is what licenses the thesis without making it a theorem
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [computation, foundations, proof]
+  difficulty: 3
+  prerequisites: ['170']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,72 @@
+schema_version: 1
+id: '182'
+slug: poisson-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1810
+  last: 1810
+  precision: decade
+  display: '1810s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Siméon Denis Poisson
+    role: author
+    work: the memoir of the 1810s on electricity and the attraction of spheroids
+    basis: unverified
+  - name: George Green
+    role: independent
+    work: the solution by a singular kernel in 1828
+    basis: unverified
+  - name: Carl Friedrich Gauss
+    role: independent
+    work: the flux law that the equation rewrites locally
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the Laplacian of the potential equals the source density, and the Laplace equation is the case where the source vanishes
+    kind: definition
+    scope: a second-order linear inhomogeneous equation, with a boundary condition supplied separately
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sign of the source term depends on the convention for the potential, negative in electrostatics and positive in gravitation
+    kind: definition
+    scope: the two conventions stated in the entry; the physics sits in the constants rather than in the sign
+    basis: unverified
+    status: attested
+  - id: c3
+    text: integrating over a region turns the equation into a flux law, with the flux of the gradient through the boundary equal to the total source inside
+    kind: theorem
+    scope: any region with a piecewise smooth boundary, by the divergence theorem
+    basis: unverified
+    status: attested
+  - id: c4
+    text: in three dimensions the potential of a point charge falls off as one over the distance, and its Laplacian is a delta concentrated at the charge
+    kind: theorem
+    scope: the singular solution, fixed by its flux rather than by its values
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the average of the potential over a sphere exceeds the centre value by about the radius squared times the Laplacian divided by six, so a positive source makes the potential sit below the average of its neighbours
+    kind: theorem
+    scope: three dimensions, for a small sphere and a twice differentiable potential
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, physics, fields]
+  difficulty: 3
+  prerequisites: ['181']
+  open_problem: false
+
+licence: text-default

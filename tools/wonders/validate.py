@@ -356,6 +356,25 @@ def check_preservation(book: Book, report: Report) -> None:
                 report.error("preserve.text",
                              f"paragraph no longer matches the archive: {snippet[:60]}", entry.id)
 
+def check_records(book: Book, report: Report) -> None:
+    """The resource layer: one record per wonder, honest about its provenance.
+
+    A missing record is a warning rather than an error, so that the book can
+    still be built while the records are written.  A record that contradicts the
+    schema, its entry or the bibliography is an error, because those are the
+    faults a view would silently propagate.
+    """
+    from . import records as resource_layer
+    for finding in resource_layer.audit(book):
+        report.checks += 1
+        if finding.level == "error":
+            report.error(finding.rule, finding.message, finding.where)
+        elif finding.level == "warning":
+            report.warn(finding.rule, finding.message, finding.where)
+        else:
+            report.note(finding.rule, finding.message, finding.where)
+
+
 def check_fonts(report: Report, run_tool) -> None:
     report.checks += 1
     try:
@@ -380,6 +399,7 @@ def run_validation(verbose: bool = True) -> Report:
     check_manuscript_hygiene(book, report)
     check_preservation(book, report)
     check_status(book, report)
+    check_records(book, report)
     check_artefacts(book, report)
 
     from .build import find_tool, run

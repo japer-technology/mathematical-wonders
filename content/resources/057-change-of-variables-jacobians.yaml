@@ -1,0 +1,70 @@
+schema_version: 1
+id: '057'
+slug: change-of-variables-jacobians
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1841
+  last: 1841
+  precision: year
+  display: '1841'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Carl Gustav Jacob Jacobi
+    role: author
+    work: the memoir on functional determinants
+    basis: unverified
+    note: treated the determinant of a system of partial derivatives as an object in its own right
+  - name: Euler
+    role: populariser
+    work: the calculus texts
+    basis: unverified
+    note: use substitutions freely; the one-variable rule is older than its notation
+
+places: []
+
+claims:
+  - id: c1
+    text: a change of coordinates scales the volume element by the absolute determinant of the derivative matrix
+    kind: theorem
+    scope: the map continuously differentiable, injective on the interior, with Jacobian nonzero except on a null set
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Jacobian determinant of polar coordinates is the radius
+    kind: theorem
+    scope: the standard test; omitting the factor gives twice pi for the unit disc instead of pi
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the determinant is the right factor because volume scales multiplicatively and determinants multiply
+    kind: theorem
+    scope: the absolute value records that volume is positive while the determinant carries orientation
+    basis: unverified
+    status: attested
+  - id: c4
+    text: densities transform by the inverse Jacobian determinant because probability mass is conserved
+    kind: theorem
+    scope: a random variable pushed through a map, with the same computation underlying sampling
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a linear map of determinant five sends the unit square to a parallelogram of area five
+    kind: empirical
+    scope: checked with the shoelace formula; a shear of determinant one preserves area
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, geometry]
+  difficulty: 4
+  prerequisites: ['050', '051']
+  open_problem: false
+
+licence: text-default

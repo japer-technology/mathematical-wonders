@@ -1,0 +1,71 @@
+schema_version: 1
+id: '017'
+slug: quadratic-formula
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: -2000
+  last: -2000
+  precision: millennium
+  display: 'early 2nd millennium BCE'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Al-Khwārizmī
+    role: author
+    work: the case-by-case treatment of quadratics, written in Baghdad
+    basis: unverified
+    note: ninth century; the entry says the dating still needs bibliography records
+  - name: Viète
+    role: author
+    work: the symbolic notation assembled in the sixteenth century
+    basis: unverified
+    note: one expression covering every case needs his sign convention
+  - name: Descartes
+    role: author
+    work: the general notation for powers
+    basis: unverified
+    note: named with Viète as the makers of the apparatus
+
+places:
+  - name: Baghdad
+    role: written
+
+claims:
+  - id: c1
+    text: the formula returns both solutions of a quadratic equation, one for each choice of sign
+    kind: theorem
+    scope: any quadratic with a nonzero leading coefficient, over the real or the complex numbers
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sign of the discriminant decides whether the roots are real and distinct, repeated, or a complex conjugate pair
+    kind: theorem
+    scope: quadratics with real coefficients; the three signs exhaust the cases
+    basis: unverified
+    status: attested
+  - id: c3
+    text: completing the square shifts the unknown to the axis of symmetry and leaves a square equal to a number
+    kind: theorem
+    scope: an identity for any quadratic with a nonzero leading coefficient
+    basis: unverified
+    status: attested
+  - id: c4
+    text: when the squared coefficient greatly exceeds four times the product, the formula subtracts nearly equal numbers and loses accuracy
+    kind: empirical
+    scope: floating-point arithmetic in double precision; the example with coefficient ten to the eighth errs by about a quarter
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,73 @@
+schema_version: 1
+id: '135'
+slug: hairy-ball-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1926
+  last: 1926
+  precision: year
+  display: '1926'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1880
+      who: Henri Poincaré
+      basis: unverified
+      status: attributed
+      note: the index of a singular point and the sum of the indices, in his work on differential equations in the 1880s
+
+people:
+  - name: Heinz Hopf
+    role: author
+    basis: unverified
+    note: proved the general theorem for manifolds in 1926; the entry says the date should be treated as provisional until a bibliography record is added
+  - name: Henri Poincaré
+    role: independent
+    basis: unverified
+    note: the index of a singular point of a planar flow, and the sum of the indices, in the 1880s
+
+places: []
+
+claims:
+  - id: c1
+    text: every continuous tangent vector field on an even-dimensional sphere has at least one zero
+    kind: theorem
+    scope: all even-dimensional spheres; odd-dimensional spheres and the torus admit fields with no zeros
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the sum of the indices of the zeros equals the Euler characteristic of the surface
+    kind: theorem
+    scope: closed surfaces; the statement is the Poincaré-Hopf theorem
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a zero of index plus one cannot disappear while the field changes continuously
+    kind: theorem
+    scope: the total index is conserved; pairs of opposite index can collide and annihilate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a closed manifold admits a field with no zeros exactly when its Euler characteristic vanishes
+    kind: theorem
+    scope: Hopf's criterion for closed manifolds
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the three-sphere carries a continuous tangent field with no zeros
+    kind: theorem
+    scope: the explicit field on the three-sphere vanishes only at the origin, which is not on the sphere
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry, invariants]
+  difficulty: 3
+  prerequisites: ['129']
+  open_problem: false
+
+licence: text-default

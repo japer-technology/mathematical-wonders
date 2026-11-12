@@ -1,0 +1,75 @@
+schema_version: 1
+id: '051'
+slug: chain-rule
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1684
+  last: 1684
+  precision: year
+  display: '1684'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leibniz
+    role: author
+    work: the differential calculus of 1684
+    basis: unverified
+    note: built so that composite expressions differentiate by algebra on differentials
+  - name: l’Hôpital
+    role: populariser
+    work: the textbook of 1696
+    basis: unverified
+    note: works through such expressions routinely
+  - name: Cauchy
+    role: author
+    work: Résumé des leçons sur le calcul infinitésimal
+    basis: unverified
+    note: gave the rule a proof from limits in 1823
+
+places: []
+
+claims:
+  - id: c1
+    text: the derivative of a composite is the derivative of the outer function at the inner value times the derivative of the inner function
+    kind: theorem
+    scope: the inner function differentiable at x and the outer differentiable at the inner value
+    basis: unverified
+    status: attested
+  - id: c2
+    text: linear approximations compose, so the multipliers multiply
+    kind: theorem
+    scope: one-dimensional case; in several variables the factors are matrices and do not commute
+    basis: unverified
+    status: attested
+  - id: c3
+    text: writing the increment as the derivative times the step plus an error avoids dividing by a change that may be zero
+    kind: proof-sketch
+    scope: the repair of the difference-quotient proof when the inner change vanishes
+    basis: unverified
+    status: attested
+  - id: c4
+    text: substitution in integration is the chain rule read backwards
+    kind: theorem
+    scope: the change-of-variables formula, and the Jacobian determinant in several variables
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a bicycle transmission multiplies rates link by link, so one turn of the pedals carries the machine six point three metres
+    kind: model
+    scope: an illustrative gearing; the entry records that no bicycle was measured
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['050']
+  open_problem: false
+
+licence: text-default

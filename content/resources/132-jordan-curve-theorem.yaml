@@ -1,0 +1,72 @@
+schema_version: 1
+id: '132'
+slug: jordan-curve-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1880
+  last: 1880
+  precision: decade
+  display: '1880s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Camille Jordan
+    role: author
+    basis: unverified
+    note: stated the theorem in his lectures on analysis in the 1880s; the proof he offered was later judged to have a gap
+  - name: James Waddell Alexander
+    role: independent
+    basis: unverified
+    note: the horned sphere, which separates three-dimensional space but cannot be straightened by a homeomorphism
+  - name: Luitzen Egbertus Jan Brouwer
+    role: independent
+    basis: unverified
+    note: the separation theorem in higher dimensions, the Jordan-Brouwer theorem
+
+places: []
+
+claims:
+  - id: c1
+    text: a simple closed curve in the plane has a complement with exactly two connected components
+    kind: theorem
+    scope: continuous injective maps of the circle into the plane; both components are open and share the whole curve as boundary
+    basis: unverified
+    status: attested
+  - id: c2
+    text: exactly one of the two components is bounded
+    kind: theorem
+    scope: the plane; on a torus a simple closed curve can wrap round the hole and leave a connected complement
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the winding number of the curve about a point is constant on each component and differs between them
+    kind: theorem
+    scope: points not on the curve; the count is an integer and distinguishes inside from outside
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a homeomorphism of the plane carries a simple closed curve to a circle
+    kind: theorem
+    scope: the plane; Alexander's horned sphere shows that the analogue fails in three dimensions
+    basis: unverified
+    status: attested
+  - id: c5
+    text: an embedded sphere of dimension one less than the space separates that space
+    kind: theorem
+    scope: the Jordan-Brouwer theorem, of which the planar statement is the two-dimensional case
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

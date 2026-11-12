@@ -1,0 +1,64 @@
+schema_version: 1
+id: '128'
+slug: yoneda-lemma
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1950
+  last: 1950
+  precision: decade
+  display: '1950s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Nobuo Yoneda
+    role: author
+    note: published the lemma bearing his name in the 1950s; exact dates and original wording are unverified
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: A natural transformation from the functor of maps out of an object is determined by its value at the identity map of that object
+    kind: theorem
+    scope: the identity map is the single point at which the apparently global statement collapses to one local piece of data
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Natural transformations from the maps out of an object to a set-valued functor correspond naturally to the elements of that functor at the object
+    kind: theorem
+    scope: the covariant form; the contravariant form is dual
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Two objects that respond in the same natural way to every possible probe are isomorphic
+    kind: theorem
+    scope: the complete functorial pattern is required, not one convenient list of maps
+    basis: unverified
+    status: attested
+  - id: c4
+    text: A category embeds fully faithfully into a larger category of set-valued functors, where objects are replaced by their full networks of maps
+    kind: theorem
+    scope: the Yoneda embedding, and the lemma is the reason the embedding remembers the objects
+    basis: unverified
+    status: attested
+  - id: c5
+    text: In the category of sets, maps from a one-element set to a set correspond one to one with the elements of that set
+    kind: theorem
+    scope: the small case used in the demonstration, where naturality forces a chosen element to be paired with itself
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 5
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

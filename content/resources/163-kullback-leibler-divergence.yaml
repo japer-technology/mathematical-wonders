@@ -1,0 +1,78 @@
+schema_version: 1
+id: '163'
+slug: kullback-leibler-divergence
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1951
+  last: 1951
+  precision: year
+  display: '1951'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Solomon Kullback
+    role: author
+    work: the paper on information and sufficiency, 1951
+    basis: unverified
+  - name: Richard Leibler
+    role: author
+    work: the same paper, which fixed the asymmetric form and its properties
+    basis: unverified
+  - name: Harold Jeffreys
+    role: independent
+    work: a similar expression in his work on invariant priors in the 1940s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the divergence of Q from P is the sum over outcomes of the probability under P times the logarithm of the ratio of the two probabilities
+    kind: definition
+    scope: two distributions on the same set of outcomes, with Q positive wherever P is; base two measures it in bits
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the divergence is not a distance, since it is not symmetric, it fails the triangle inequality and it can be infinite
+    kind: theorem
+    scope: the double bar is notation, not a norm; the two directions answer different questions
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the divergence equals the cross-entropy of the pair minus the entropy of P, which is the average excess cost in bits of a code built for Q
+    kind: theorem
+    scope: discrete distributions and an ideal code for Q; the divergence is zero only where the two distributions agree
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the divergence is non-negative, and zero only where the two distributions agree, by Gibbs's inequality
+    kind: theorem
+    scope: an argument of one line from the inequality that the logarithm of u is at most u minus one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: maximum-likelihood estimation is the minimisation of a divergence, since the average log-likelihood of a model differs from the entropy of the true distribution by exactly the divergence
+    kind: theorem
+    scope: data drawn from P and a model Q; the same identity underlies cross-entropy loss in classification and language modelling
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the direction of the divergence is a design decision, because minimising it with the approximation in the first slot concentrates on one region of the target while the other direction forces coverage of the target's mass
+    kind: model
+    scope: variational approximation; neither choice is more correct, and the entry asks for an independent check of this account
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [information, probability, statistics]
+  difficulty: 3
+  prerequisites: ['161']
+  open_problem: false
+
+licence: text-default

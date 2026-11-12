@@ -1,0 +1,79 @@
+schema_version: 1
+id: '248'
+slug: fluctuation-dissipation-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1905
+  last: 1957
+  precision: year
+  display: '1905–1957'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1928
+      who: Harry Nyquist
+      basis: unverified
+      status: attributed
+      note: the electrical version, the voltage noise of a resistor expressed through its resistance
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the zero-frequency case in the 1905 paper on Brownian motion, with diffusion equal to mobility times k T
+    basis: unverified
+  - name: Harry Nyquist
+    role: author
+    work: the electrical version of 1928, explained shortly after Johnson had measured it
+    basis: unverified
+  - name: Herbert Callen
+    role: author
+    work: the general quantum statement of 1951, with Welton
+    basis: unverified
+  - name: Theodore Welton
+    role: author
+    work: the same general quantum statement of 1951
+    basis: unverified
+  - name: Ryogo Kubo
+    role: author
+    work: the linear-response formula of 1957 that turned the theorem into a working tool
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the susceptibility equals beta times the variance of the fluctuating quantity
+    kind: theorem
+    scope: a system in thermal equilibrium, with a perturbation weak enough that the response is linear
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the power spectral density of the fluctuations at angular frequency omega equals two k T over omega times the imaginary part of the susceptibility
+    kind: theorem
+    scope: the frequency-dependent form, for an observable with a steady unperturbed mean
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a resistor of resistance R produces a mean square voltage of four k T R times the bandwidth
+    kind: theorem
+    scope: the electrical case, in equilibrium at temperature T over a bandwidth small enough for the resistance to be constant
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a bead in a harmonic trap of stiffness k has variance k T over k, which is two nanometres for a trap of one piconewton per micrometre at room temperature
+    kind: theorem
+    scope: a quadratic trap, where the response is linear for every force and the identity holds exactly
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [entropy, probability, statistics, physics]
+  difficulty: 4
+  prerequisites: ['245']
+  open_problem: false
+
+licence: text-default

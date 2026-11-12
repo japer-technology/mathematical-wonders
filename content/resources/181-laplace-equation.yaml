@@ -1,0 +1,72 @@
+schema_version: 1
+id: '181'
+slug: laplace-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1780
+  last: 1780
+  precision: decade
+  display: '1780s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Pierre-Simon Laplace
+    role: author
+    work: the systematic use for the gravitational potential in the 1780s
+    basis: unverified
+  - name: Carl Friedrich Gauss
+    role: independent
+    work: the mean value property, in the 1840s
+    basis: unverified
+  - name: Bernhard Riemann
+    role: independent
+    work: the reading through the Cauchy–Riemann equations, in the nineteenth century
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the sum of the second partial derivatives of the unknown in each coordinate direction is zero
+    kind: definition
+    scope: a twice differentiable function on a domain, with a boundary condition supplied separately
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a harmonic function equals its average over any sphere round a point, and has no interior maximum or minimum unless it is constant
+    kind: theorem
+    scope: the mean value property and the maximum principle on a connected domain
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a boundary value problem for the Laplace equation has at most one solution
+    kind: theorem
+    scope: Dirichlet data on the boundary, by the maximum principle
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the real and imaginary parts of a holomorphic function are harmonic, so a conformal map carries a Laplace problem from a difficult domain to an easy one
+    kind: theorem
+    scope: two dimensions, on a simply connected domain where a conjugate harmonic function exists
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a soap film minimises area, and for small slopes its height is harmonic
+    kind: model
+    scope: small slopes, where the area functional is the Dirichlet energy plus higher-order terms
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, analysis, geometry]
+  difficulty: 3
+  prerequisites: ['072']
+  open_problem: false
+
+licence: text-default

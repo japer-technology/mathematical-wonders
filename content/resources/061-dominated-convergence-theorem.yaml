@@ -1,0 +1,70 @@
+schema_version: 1
+id: '061'
+slug: dominated-convergence-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1902
+  last: 1906
+  precision: year
+  display: '1902–1906'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Henri Lebesgue
+    role: author
+    work: the thesis of 1902 and the integral built on measurable sets
+    basis: unverified
+    note: the theorem belongs to the same circle of ideas; the entry says the common attribution to him is not in dispute
+  - name: Pierre Fatou
+    role: author
+    work: the lemma of 1906
+    basis: unverified
+    note: stated the lemma the theorem follows from in a few lines
+
+places: []
+
+claims:
+  - id: c1
+    text: if a sequence converges pointwise and every term is bounded by one fixed integrable function, the integrals converge to the integral of the limit
+    kind: theorem
+    scope: measurable functions on a measure space; convergence may fail on a set of measure zero
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the proof applies Fatou's lemma to twice the dominating function minus the absolute difference
+    kind: proof-sketch
+    scope: the inequality points in the safe direction and needs no domination
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the hypotheses cannot be dropped, since a spike of height n and width one over n has integral one and limit zero
+    kind: theorem
+    scope: the escaping mass; a travelling bump shows the same failure by sliding off to infinity
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the conclusion is stronger than the display, because the integrals of the absolute differences tend to zero
+    kind: theorem
+    scope: convergence of the signed integrals then follows from the absolute value inequality
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the integral from zero to one of one plus x over n to the n, times e to the power minus two x, converges to one minus one over e
+    kind: empirical
+    scope: numerically zero point six three two zero four at n equal to a thousand, against zero point six three two one two one
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [analysis, limits, probability]
+  difficulty: 5
+  prerequisites: ['060']
+  open_problem: false
+
+licence: text-default

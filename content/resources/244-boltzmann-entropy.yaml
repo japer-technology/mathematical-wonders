@@ -1,0 +1,72 @@
+schema_version: 1
+id: '244'
+slug: boltzmann-entropy
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1877
+  last: 1877
+  precision: year
+  display: '1877'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Ludwig Boltzmann
+    role: author
+    work: the combinatorial argument of the 1870s and the paper of 1877 relating the second law to probability
+    basis: unverified
+  - name: Max Planck
+    role: author
+    work: the black-body derivations of 1900 and 1901, which wrote the relation with the constant k
+    basis: unverified
+  - name: Linus Pauling
+    role: author
+    work: the count of orientations for ice in the 1930s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the entropy of a macrostate equals Boltzmann's constant times the logarithm of the number of microstates compatible with it
+    kind: definition
+    scope: an equilibrium macrostate fixed by energy, volume and particle number, with the count finite after coarse-graining
+    basis: unverified
+    status: attested
+  - id: c2
+    text: independent systems multiply their numbers of microstates while entropy has to add, so the only continuous measure is a logarithm
+    kind: theorem
+    scope: two independent systems paired into one, with the constant fixed by matching the thermodynamic definition
+    basis: unverified
+    status: attested
+  - id: c3
+    text: at fixed volume and particle number one over temperature equals the derivative of entropy with respect to energy, which yields the Boltzmann factor
+    kind: theorem
+    scope: a system in contact with a reservoir, with energy exchanged at fixed volume and particle number
+    basis: unverified
+    status: attested
+  - id: c4
+    text: one mole of independent two-state units at equal occupation has entropy equal to the gas constant times the logarithm of two, 5.763 joules per kelvin per mole
+    kind: theorem
+    scope: independent two-level units with both states equally occupied; a measurable residual entropy
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Pauling's count for ice gives R times the logarithm of three halves, 3.37 joules per kelvin per mole, against a measured residual entropy near 3.4
+    kind: empirical
+    scope: a crystal with two equally likely orientations per molecule, from the ice rules; an empirical success of counting rather than a derivation of the rules
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [entropy, information, probability]
+  difficulty: 3
+  prerequisites: ['243']
+  open_problem: false
+
+licence: text-default

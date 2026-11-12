@@ -1,0 +1,78 @@
+schema_version: 1
+id: '214'
+slug: equivalence-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1907
+  last: 1907
+  precision: year
+  display: '1907'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the freely falling observer of 1907, the argument of 1911 and the theory of 1915
+    basis: unverified
+  - name: Loránd Eötvös
+    role: independent
+    work: the torsion-balance comparisons of gravitational and inertial mass in the early twentieth century
+    basis: unverified
+  - name: Galileo
+    role: independent
+    work: the traditional account of weights dropped from the Leaning Tower, which the entry says is thinly documented
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a uniform acceleration and a uniform gravitational field are locally indistinguishable for any experiment confined to a small laboratory
+    kind: definition
+    scope: a laboratory small enough that the field does not vary, and experiments other than a direct measurement of gravity
+    basis: unverified
+    status: attested
+  - id: c2
+    text: mass cancels out of free fall, which is why gravity can be rewritten as geometry
+    kind: theorem
+    scope: the force is proportional to gravitational mass and the response to inertial mass, so the composition disappears
+    basis: unverified
+    status: attested
+  - id: c3
+    text: around any event there are coordinates in which the connection coefficients vanish, but no change of coordinates can also remove the curvature
+    kind: theorem
+    scope: curvature is a tensor; the tidal field is what survives every frame
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the principle predicts a redshift of the frequency by g h over c squared for a photon climbing a height h
+    kind: proof-sketch
+    scope: a uniform field, with the receiver accelerating during the flight of the light
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the Pound–Rebka experiment measured the predicted fractional shift of 2.46 times ten to the minus 15 over a 22.5 metre tower
+    kind: empirical
+    scope: the iron-57 gamma-ray line, a shift of about 8.5 kilohertz
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the principle alone gives half the deflection of light that the full theory gives, because spatial curvature contributes as much as the time effect
+    kind: model
+    scope: 0.88 arcseconds from the principle against 1.75 from the full theory, for light grazing the Sun
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, gravity, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

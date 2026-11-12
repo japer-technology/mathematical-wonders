@@ -1,0 +1,91 @@
+schema_version: 1
+id: '209'
+slug: lorentz-transformation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1890
+  last: 1890
+  precision: decade
+  display: '1890s'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1887
+      who: Woldemar Voigt
+      basis: unverified
+      status: attributed
+      note: a similar pair of equations, written while studying the Doppler shift of elastic waves
+    - first: 1905
+      who: Henri Poincaré
+      basis: unverified
+      status: attributed
+      note: recognised that the transformations form a group and attached Lorentz's name to them
+    - first: 1905
+      who: Albert Einstein
+      basis: unverified
+      status: attributed
+      note: derived the same equations from two postulates and discarded the ether
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the derivation of the same equations from two postulates in 1905
+    basis: unverified
+  - name: Henri Poincaré
+    role: author
+    work: the recognition in 1905 that the transformations form a group
+    basis: unverified
+  - name: Hendrik Lorentz
+    role: author
+    work: the derivation of the 1890s, when the transformed time was a bookkeeping device
+    basis: unverified
+  - name: Woldemar Voigt
+    role: independent
+    work: the similar pair of 1887
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the transformation is a pair of linear equations converting the coordinates of one inertial frame into another
+    kind: definition
+    scope: frames in standard configuration, one moving at speed v along the positive x axis, with origins coinciding at zero time
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the boost leaves the quantity c squared t squared minus x squared unchanged
+    kind: theorem
+    scope: boosts along one axis with the perpendicular coordinates untouched; this invariance is what fixes the Lorentz factor
+    basis: unverified
+    status: attested
+  - id: c3
+    text: linearity, the constancy of the speed of light and the requirement that the inverse boost undo the boost force the factor to be the Lorentz factor
+    kind: proof-sketch
+    scope: empty space offers no distinguished point, so the coordinate map is taken to be linear
+    basis: unverified
+    status: attested
+  - id: c4
+    text: boosts compose as additions of rapidity, so no finite sequence of boosts reaches the speed of light
+    kind: theorem
+    scope: rapidity defined by tanh eta equal to v over c; the speed of light is an asymptote rather than a wall
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the inverse transformation is the same pair with the velocity negated, so neither frame is privileged
+    kind: theorem
+    scope: inertial frames only, with relative speed below the speed of light
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, geometry, invariants]
+  difficulty: 3
+  prerequisites: ['203']
+  open_problem: false
+
+licence: text-default

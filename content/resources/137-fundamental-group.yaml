@@ -1,0 +1,74 @@
+schema_version: 1
+id: '137'
+slug: fundamental-group
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1895
+  last: 1895
+  precision: year
+  display: '1895'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Henri Poincaré
+    role: author
+    basis: unverified
+    note: introduced the group in his 1895 memoir on analysis situs, and the name is his
+  - name: Bernhard Riemann
+    role: independent
+    basis: unverified
+    note: monodromy, the precursor idea of a permutation group attached to a covering of the sphere
+
+places: []
+
+claims:
+  - id: c1
+    text: the fundamental group assigns to a space with a chosen basepoint the group of loops up to homotopy
+    kind: definition
+    scope: loops based at the point; the product is concatenation, the identity is the constant loop
+    basis: unverified
+    status: attested
+  - id: c2
+    text: for a path-connected space the group is determined up to isomorphism without fixing the basepoint
+    kind: theorem
+    scope: a path between basepoints conjugates one group to the other
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the fundamental group of the circle is isomorphic to the integers
+    kind: theorem
+    scope: the winding number gives the correspondence
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the fundamental group of the torus is a pair of integers
+    kind: theorem
+    scope: a loop is recorded by the two winding numbers it makes around the two circles
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the fundamental group of a wedge of two circles is the free group on two generators
+    kind: theorem
+    scope: non-abelian, since the two words are different elements; its abelianisation is the same as the torus
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a knot is studied through the fundamental group of its complement
+    kind: theorem
+    scope: the knot group separates the trefoil from the unknot
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, invariants]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

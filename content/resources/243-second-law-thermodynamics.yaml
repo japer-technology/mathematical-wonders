@@ -1,0 +1,81 @@
+schema_version: 1
+id: '243'
+slug: second-law-thermodynamics
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1824
+  last: 1865
+  precision: year
+  display: '1824–1865'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1851
+      who: Lord Kelvin
+      basis: unverified
+      status: attributed
+      note: an independent formulation of the law
+
+people:
+  - name: Sadi Carnot
+    role: independent
+    work: the reversible cycle and its efficiency bound in 1824, obtained without any concept of entropy
+    basis: unverified
+  - name: Rudolf Clausius
+    role: author
+    work: the quantity unchanged around a reversible cycle, named entropy in 1865
+    basis: unverified
+  - name: Lord Kelvin
+    role: independent
+    work: a formulation of the law in 1851
+    basis: unverified
+  - name: Ludwig Boltzmann
+    role: author
+    work: the statistical reading of entropy in the 1870s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: for an isolated system the entropy of the final equilibrium state is never less than the entropy of the initial state
+    kind: empirical
+    scope: isolated systems, with equality for a reversible process and a strict inequality for an irreversible one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: entropy is defined by heat divided by temperature and also by the logarithm of the number of arrangements behind a macroscopic description
+    kind: definition
+    scope: equilibrium states, where the two definitions agree
+    basis: unverified
+    status: attested
+  - id: c3
+    text: entropy increases because the system moves into a larger region of the space of microstates, not because anything pushes it
+    kind: theorem
+    scope: a statistical account with many particles, where the largest region is found almost always
+    basis: unverified
+    status: attested
+  - id: c4
+    text: no engine working between two temperatures exceeds one minus the cold temperature divided by the hot temperature
+    kind: theorem
+    scope: reversible cycles between two reservoirs; real plant falls short by engineering rather than by a loophole
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the ratio of heats exchanged in a reversible cycle equals the ratio of temperatures, which calibrates a thermometer without reference to any substance
+    kind: theorem
+    scope: reversible cycles and the absolute temperature scale
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [entropy, emergence, probability]
+  difficulty: 3
+  prerequisites: ['242']
+  open_problem: false
+
+licence: text-default

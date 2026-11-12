@@ -1,0 +1,75 @@
+schema_version: 1
+id: '091'
+slug: riemann-zeta-functional-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1859
+  last: 1859
+  precision: year
+  display: '1859'
+  status: attested
+  basis: unverified
+  region: null
+  also:
+    - first: 1740
+      who: Leonhard Euler
+      basis: unverified
+      status: attributed
+      note: an earlier form of the relation, in the 1740s, which presupposed a continuation he could not justify
+
+people:
+  - name: Bernhard Riemann
+    role: author
+    work: the derivation of 1859 from the transformation law of the theta function
+    basis: unverified
+    note: the completed function and its symmetry are his
+  - name: Leonhard Euler
+    role: independent
+    work: an earlier form of the relation, in the 1740s
+    basis: unverified
+    note: the priority is usually assigned to Riemann because he supplied both the proof and the use
+
+places: []
+
+claims:
+  - id: c1
+    text: the completed function xi of s is entire and satisfies xi of s equals xi of one minus s for every complex s
+    kind: theorem
+    scope: xi is zeta multiplied by one half s times s minus one, pi to the power minus s over two and gamma of s over two
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the continuation makes zeta a single function on the whole plane, so a value at a negative integer is defined
+    kind: theorem
+    scope: without the equation there would be no way to speak of zeta at minus one as a number
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the gamma factor forces the trivial zeros at the negative even integers
+    kind: theorem
+    scope: at each such integer xi is finite while s times s minus one is nonzero, so zeta must vanish to cancel the pole
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the zeros pair, so a zero at rho implies a zero at one minus rho and a zero at the conjugate
+    kind: theorem
+    scope: the reflection across the critical line, which maps the critical strip to itself
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the proof runs through Poisson summation applied to a theta function, whose symmetry under t to one over t becomes the reflection of zeta
+    kind: proof-sketch
+    scope: the integral of theta against a power of t is a Mellin transform, and the substitution turns the integral at s into the integral at one minus s
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, analysis, complex-numbers]
+  difficulty: 4
+  prerequisites: ['079', '090']
+  open_problem: false
+
+licence: text-default

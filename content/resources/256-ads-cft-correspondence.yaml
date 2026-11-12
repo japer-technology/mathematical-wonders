@@ -1,0 +1,60 @@
+schema_version: 1
+id: '256'
+slug: ads-cft-correspondence
+tier: generated
+provenance: authored
+reviewed: '2026-11-11'
+
+chronology:
+  first: 1997
+  last: 1997
+  precision: year
+  display: '1997'
+  status: attributed
+  basis: maldacena1998
+  region: null
+  also: []
+
+people:
+  - name: Juan Maldacena
+    role: author
+    work: The large N limit of superconformal field theories and supergravity
+    basis: maldacena1998
+  - name: Gerard 't Hooft
+    role: author
+    work: the large-N observation of 1974
+    basis: thooft1974
+  - name: Leonard Susskind
+    role: author
+    work: the holographic principle
+    basis: susskind1995
+
+places: []
+
+claims:
+  - id: c1
+    text: type IIB string theory on anti-de Sitter space is dual to a four-dimensional gauge theory
+    kind: conjecture
+    scope: asymptotically anti-de Sitter spacetimes, large N and strong 't Hooft coupling; the duality is not proved
+    basis: maldacena1998
+    status: attributed
+  - id: c2
+    text: the 't Hooft coupling is related to the curvature radius by lambda equals R to the fourth over l s to the fourth
+    kind: theorem
+    scope: within the dictionary, in the regime where both descriptions are under control
+    basis: maldacena1998
+    status: attributed
+  - id: c3
+    text: a black hole's entropy grows with the area of its horizon, not its volume
+    kind: theorem
+    scope: semiclassical gravity; the Bekenstein-Hawking result that holography generalises
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [gravity, particle-physics]
+  difficulty: 5
+  prerequisites: ['216', '223']
+  open_problem: true
+
+licence: text-default

@@ -1,0 +1,69 @@
+schema_version: 1
+id: '010'
+slug: infinite-geometric-series
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Zeno
+    role: author
+    basis: unverified
+    note: the dichotomy presents the puzzle in its oldest form, crossing half a room and then half of the remainder
+  - name: Archimedes
+    role: author
+    work: the quadrature of the parabola
+    basis: unverified
+    note: summed a progression with ratio one quarter by exhaustion, without the modern concept of a limit
+
+places: []
+
+claims:
+  - id: c1
+    text: one plus r plus r squared and so on equals one over one minus r when the absolute value of r is less than one
+    kind: theorem
+    scope: the left side is the limit of the partial sums; outside the interval the series has no sum at all
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the manipulation that gives the sum presumes the sum exists, and at r equal to two it returns minus one for a sum of positive terms
+    kind: theorem
+    scope: the algebra is not the proof; establishing that the limit exists is the work
+    basis: unverified
+    status: attested
+  - id: c3
+    text: multiplying the partial sum by r and subtracting leaves one minus r to the n, an identity that holds for every r and every n
+    kind: theorem
+    scope: the finite identity, whose infinite case turns on the behaviour of r to the n
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the repeating decimal nought point nine recurring denotes the number one and not a number just below it
+    kind: theorem
+    scope: a repeating decimal is an infinite geometric series with ratio one tenth
+    basis: unverified
+    status: attested
+  - id: c5
+    text: every recurring decimal is a rational number, and the converse follows from the pigeonhole principle applied to the remainders in long division
+    kind: theorem
+    scope: decimal notation; a terminating decimal is a finite geometric sum
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, analysis, limits]
+  difficulty: 3
+  prerequisites: ['009']
+  open_problem: false
+
+licence: text-default

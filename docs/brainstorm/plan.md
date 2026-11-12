@@ -2,6 +2,7 @@
 
 **Status:** programme proposal for author decision
 **Prepared:** 11 November 2026
+**Programme A status:** delivered 12 November 2026 — 256 records, schema, loader and gate; see `content/resources/README.md`. Programme B is next.
 **Reads with:** [`README.md`](README.md) · [`00-overview.md`](00-overview.md) ·
 [`print-form.md`](print-form.md)
 **Supersedes nothing.** The track documents remain the detailed specifications.

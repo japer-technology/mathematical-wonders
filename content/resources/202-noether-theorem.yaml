@@ -1,0 +1,65 @@
+schema_version: 1
+id: '202'
+slug: noether-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1918
+  last: 1918
+  precision: year
+  display: '1918'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Emmy Noether
+    role: author
+    work: Invariant Variation Problems, 1918
+    basis: unverified
+    note: the paper contains two theorems; the entry marks its historical paragraph as unverified for publication
+
+places: []
+
+claims:
+  - id: c1
+    text: a continuous transformation that leaves the action unchanged up to a boundary term supplies a conserved quantity
+    kind: theorem
+    scope: Noether's first theorem, for a system described by an action; discrete symmetries require different arguments
+    basis: unverified
+    status: attested
+  - id: c2
+    text: time-translation symmetry gives energy, spatial translation gives linear momentum and rotation gives angular momentum
+    kind: theorem
+    scope: three ways an action can fail to distinguish one time, position or direction from another
+    basis: unverified
+    status: attested
+  - id: c3
+    text: if the Lagrangian has no explicit time dependence, the Hamiltonian expression is conserved
+    kind: theorem
+    scope: the worked oscillator, where the derivative of the energy vanishes by the equation of motion
+    basis: unverified
+    status: attested
+  - id: c4
+    text: gauge symmetries lead to a second theorem, identities among the equations rather than one conserved number per symmetry
+    kind: theorem
+    scope: symmetries depending on arbitrary functions
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the theorem predicts the conserved quantity from a symmetry of the formulation before any particular trajectory is known
+    kind: theorem
+    scope: a construction tool, not merely an explanation of familiar laws
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 4
+  prerequisites: ['199', '200']
+  open_problem: false
+
+licence: text-default

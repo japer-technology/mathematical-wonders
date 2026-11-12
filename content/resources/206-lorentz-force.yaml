@@ -1,0 +1,78 @@
+schema_version: 1
+id: '206'
+slug: lorentz-force
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1890
+  last: 1890
+  precision: decade
+  display: '1890s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Hendrik Antoon Lorentz
+    role: author
+    basis: unverified
+    note: the force law emerged from his electron theory of the 1890s
+  - name: Oliver Heaviside
+    role: independent
+    basis: unverified
+    note: the magnetic term had appeared earlier in his work and in the work of others
+  - name: Charles-Augustin de Coulomb
+    role: independent
+    basis: unverified
+    note: the electric term is implicit in Coulomb's law
+
+places: []
+
+claims:
+  - id: c1
+    text: the force on a point charge is the charge times the electric field plus the cross product of its velocity with the magnetic field
+    kind: model
+    scope: a point charge with the fields evaluated at its position; radiation reaction is left out; the law is a separate postulate, not derived from Maxwell's equations
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the magnetic force is perpendicular to the velocity, so it does no work and the speed of the particle never changes
+    kind: theorem
+    scope: the magnetic term alone; the electric term does work as the charge moves
+    basis: unverified
+    status: attested
+  - id: c3
+    text: in a uniform magnetic field the particle moves in a circle whose radius grows with speed and shrinks with field strength
+    kind: theorem
+    scope: motion perpendicular to the field; a helix if the velocity has a component along the field
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the period of the circle, two pi m over q B, does not contain the speed, which is the principle of the cyclotron
+    kind: theorem
+    scope: a fixed-frequency cavity can keep pushing the same bunch of protons turn after turn
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a velocity selector passes charges of one speed, the ratio of E to B, and deflects slower and faster ones away
+    kind: theorem
+    scope: crossed electric and magnetic fields, with the two perpendicular; the device passes a chosen speed
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a velocity-dependent force cannot be written as minus the gradient of a scalar potential, so the momentum conjugate to position is m v plus q A
+    kind: theorem
+    scope: the magnetic field enters through the vector potential
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 3
+  prerequisites: ['193']
+  open_problem: false
+
+licence: text-default

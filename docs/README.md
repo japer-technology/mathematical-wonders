@@ -27,7 +27,7 @@ is `README.md`; this page is the map.
 make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~1.5 s
 make status     # what exists, and how big it is
-make validate   # 1,290 checks: structure, notation, references, artefacts
+make validate   # 1,308 checks: structure, notation, references, records, artefacts
 make all        # every publication format
 ```
 

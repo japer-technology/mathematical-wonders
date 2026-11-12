@@ -1,0 +1,68 @@
+schema_version: 1
+id: '131'
+slug: gauss-bonnet-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1827
+  last: 1827
+  precision: year
+  display: '1827'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    basis: unverified
+    note: proved the local statement for geodesic triangles in the 1827 memoir that also contains the Theorema Egregium
+  - name: Pierre Ossian Bonnet
+    role: author
+    basis: unverified
+    note: extended the account to a boundary curve that is not geodesic; the entry gives no date
+
+places: []
+
+claims:
+  - id: c1
+    text: the total Gaussian curvature of a closed surface is two pi times its Euler characteristic
+    kind: theorem
+    scope: compact orientable smooth surfaces; the sphere gives four pi, the torus zero, a surface with two handles minus four pi
+    basis: unverified
+    status: attested
+  - id: c2
+    text: when the surface has a boundary, the integral of geodesic curvature along it enters as a boundary term
+    kind: theorem
+    scope: a piecewise smooth boundary, with curvature measured within the surface
+    basis: unverified
+    status: attested
+  - id: c3
+    text: on a polyhedron the curvature sits at the vertices as angle defects that sum to two pi times the characteristic
+    kind: theorem
+    scope: a cube has eight defects of pi over two, summing to four pi
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the area of a geodesic triangle on a sphere is the square of the radius times the excess of its angles over pi
+    kind: theorem
+    scope: geodesic triangles; an octant of the unit sphere has area pi over two
+    basis: unverified
+    status: attested
+  - id: c5
+    text: among closed orientable surfaces only the sphere admits positive curvature everywhere
+    kind: theorem
+    scope: a surface of genus two or more must bend negatively somewhere
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry, invariants]
+  difficulty: 3
+  prerequisites: ['129', '130']
+  open_problem: false
+
+licence: text-default

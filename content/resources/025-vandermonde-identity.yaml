@@ -1,0 +1,75 @@
+schema_version: 1
+id: '025'
+slug: vandermonde-identity
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1772
+  last: 1772
+  precision: year
+  display: '1772'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1303
+      who: Zhu Shijie
+      basis: unverified
+      status: attributed
+      note: the corresponding array in the Siyuan yujian
+
+people:
+  - name: Alexandre-Théophile Vandermonde
+    role: author
+    work: the 1772 memoir
+    basis: unverified
+    note: where the nineteenth century found the identity
+  - name: Zhu Shijie
+    role: independent
+    work: the Siyuan yujian
+    basis: unverified
+    note: the corresponding array, 1303; the identity is also called Chu–Vandermonde
+
+places: []
+
+claims:
+  - id: c1
+    text: choosing r objects from two pools equals the sum over k of choosing k from one pool and r minus k from the other
+    kind: theorem
+    scope: non-negative integer parameters, with the binomial coefficient taken as zero outside its range
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the binomial coefficients of a sum are the convolution of the binomial coefficients of the parts
+    kind: theorem
+    scope: coefficient comparison in the product of two binomial expansions
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the identity survives for exponents that are not whole numbers
+    kind: theorem
+    scope: complex parameters, with the binomial coefficient defined by a ratio of gamma functions; the counting interpretation is lost
+    basis: unverified
+    status: attested
+  - id: c4
+    text: setting one pool to a single item reduces the identity to Pascal's rule for building the triangle
+    kind: theorem
+    scope: the smallest case of the convolution, with one factor of degree one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the identity makes the hypergeometric distribution a distribution, because its probabilities sum to one
+    kind: model
+    scope: sampling without replacement from a population of marked and unmarked items
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['012']
+  open_problem: false
+
+licence: text-default

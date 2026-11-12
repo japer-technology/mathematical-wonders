@@ -1,0 +1,83 @@
+schema_version: 1
+id: '055'
+slug: newton-method
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1669
+  last: 1669
+  precision: year
+  display: '1669'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1690
+      who: Raphson
+      basis: unverified
+      status: attributed
+      note: an iterative form, algebraically equivalent for the equations he treated
+    - first: 1740
+      who: Simpson
+      basis: unverified
+      status: attributed
+      note: the version containing the derivative; the entry says this is the part of the account to check first
+
+people:
+  - name: Newton
+    role: author
+    work: De analysi
+    basis: unverified
+    note: a manuscript of 1669, published much later; it corrected digits in succession without the quotient
+  - name: Raphson
+    role: independent
+    work: the iterative form of 1690
+    basis: unverified
+  - name: Simpson
+    role: independent
+    work: the tract of 1740
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: each step replaces the curve by its tangent and takes the crossing with the axis as the next estimate
+    kind: definition
+    scope: a differentiable function with a nonzero derivative at the current estimate
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the new error is the square of the old one times a factor tending to the second derivative over twice the first
+    kind: theorem
+    scope: near a simple root, with the function twice differentiable
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the number of correct digits roughly doubles at each step
+    kind: theorem
+    scope: once the iterate is close enough, which is why four or five steps suffice in double precision
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the iteration can be trapped in a two-cycle and never reach a root that exists
+    kind: theorem
+    scope: the cubic x cubed minus two x plus two started at zero; the cycle is superattracting
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the method is Taylor's theorem truncated after the first derivative, with the truncated equation solved at every step
+    kind: theorem
+    scope: the local model that gives both the speed and the fragility
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits, dynamics]
+  difficulty: 3
+  prerequisites: ['050', '054']
+  open_problem: false
+
+licence: text-default

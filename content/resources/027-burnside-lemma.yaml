@@ -1,0 +1,79 @@
+schema_version: 1
+id: '027'
+slug: burnside-lemma
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1897
+  last: 1897
+  precision: year
+  display: '1897'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1840
+      who: Cauchy
+      basis: unverified
+      status: attributed
+      note: a version of the counting argument in the 1840s
+    - first: null
+      who: Frobenius
+      basis: unverified
+      status: attributed
+      note: stated it a decade before Burnside's book
+
+people:
+  - name: Burnside
+    role: author
+    work: his 1897 book on finite groups
+    basis: unverified
+    note: published the result there and attributed it to Frobenius
+  - name: Frobenius
+    role: independent
+    work: the statement of the result
+    basis: unverified
+    note: had stated it a decade earlier
+  - name: Cauchy
+    role: independent
+    work: a version of the counting argument
+    basis: unverified
+    note: in the 1840s
+
+places: []
+
+claims:
+  - id: c1
+    text: the number of orbits equals the average, over the group, of the number of objects each element fixes
+    kind: theorem
+    scope: a finite group acting on a finite set; the hypotheses are finiteness and a genuine action
+    basis: unverified
+    status: attested
+  - id: c2
+    text: counting the pairs of a group element and an object it fixes by elements and by orbits gives the same total
+    kind: theorem
+    scope: the double count that proves the lemma; each orbit contributes the order of the group
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an orbit is the set of objects that the group carries one object into, and the orbits partition the set
+    kind: definition
+    scope: the action of a finite group on a finite set
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a cube with three colours has fifty-seven genuinely different colourings once rotations are identified
+    kind: empirical
+    scope: the twenty-four rotations acting on six faces; the average is exact, not rounded in either direction
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

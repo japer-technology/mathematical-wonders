@@ -1,0 +1,69 @@
+schema_version: 1
+id: '041'
+slug: angle-addition-formulas
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1700
+  last: 1799
+  precision: century
+  display: '18th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 100
+      who: Ptolemy
+      basis: unverified
+      status: attested
+      note: second-century chord constructions contain relations equivalent to the difference formula, stated for chords rather than for sines and cosines
+
+people:
+  - name: Ptolemy
+    role: author
+    basis: unverified
+    note: the chord-table tradition used the rule to compute one table entry from entries already known; the relation is stated for chords, not for the modern functions
+
+places: []
+
+claims:
+  - id: c1
+    text: the cosine of a sum equals the product of the cosines minus the product of the sines
+    kind: theorem
+    scope: all real angles, in any consistent angular unit; the companion formula for the sine uses the same products with a plus between them
+    basis: unverified
+    status: attested
+  - id: c2
+    text: adding two angles is composing two rotations, and the formula is the visible arithmetic of that composition
+    kind: theorem
+    scope: rotation matrices, where the product of two rotations is again a rotation and the top-left entry is the cosine of the sum
+    basis: unverified
+    status: attested
+  - id: c3
+    text: rearranged, the formula turns the product of two cosines into half the sum of the cosine of the difference and the cosine of the sum
+    kind: theorem
+    scope: product-to-sum, which is why a modulated signal occupies a band rather than a single frequency
+    basis: unverified
+    status: attested
+  - id: c4
+    text: setting one angle equal to the other gives the double-angle formulas, and setting the second to its negative gives the Pythagorean identity
+    kind: theorem
+    scope: the specialisations that recover the earlier results
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a combination of a cosine and a sine at one frequency rewrites as a single sinusoid whose amplitude is the square root of the sum of squares
+    kind: theorem
+    scope: linear systems driven at one frequency, which respond at that frequency with a phase
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, trigonometry]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

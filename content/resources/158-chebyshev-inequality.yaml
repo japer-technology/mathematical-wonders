@@ -1,0 +1,87 @@
+schema_version: 1
+id: '158'
+slug: chebyshev-inequality
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1867
+  last: 1867
+  precision: year
+  display: '1867'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1853
+      who: Irénée-Jules Bienaymé
+      basis: unverified
+      status: attributed
+      note: an equivalent argument printed in 1853, which French texts honour in the name
+
+people:
+  - name: Pafnuty Chebyshev
+    role: author
+    work: the inequality published in 1867
+    basis: unverified
+  - name: Irénée-Jules Bienaymé
+    role: independent
+    work: an equivalent argument printed in 1853
+    basis: unverified
+  - name: Andrey Markov
+    role: author
+    work: the extension of the method under wider conditions
+    basis: unverified
+  - name: Francesco Paolo Cantelli
+    role: independent
+    work: the one-sided refinement
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the probability that a variable lies at least k standard deviations from its mean is at most one over k squared
+    kind: theorem
+    scope: every variable with a finite mean and a finite positive variance, and every positive k
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the inequality is Markov's inequality applied to the squared deviation, so the variance cancels out of the answer
+    kind: theorem
+    scope: the substitution of the squared deviation for the variable, with threshold k squared times the variance
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the bound is attained exactly by a three-point law with mass one over two k squared at each of the two points
+    kind: theorem
+    scope: a discrete law with the rest of the mass at the mean; a continuous law cannot meet the bound
+    basis: unverified
+    status: attested
+  - id: c4
+    text: nothing about the distribution is used beyond a finite variance, so the bound holds for every variable whose variance exists
+    kind: theorem
+    scope: the universality that follows from the proof being blind to shape, symmetry and independence
+    basis: unverified
+    status: attested
+  - id: c5
+    text: at two standard deviations a normal distribution leaves zero point zero four five five, against a bound of zero point two five
+    kind: empirical
+    scope: the standard normal tail compared with the bound at two, three and four standard deviations
+    basis: unverified
+    status: attested
+  - id: c6
+    text: Cantelli's one-sided bound gives one over one plus k squared, and is attained by a two-point law
+    kind: theorem
+    scope: one tail rather than both, which costs an extra structural assumption
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics]
+  difficulty: 2
+  prerequisites: ['157']
+  open_problem: false
+
+licence: text-default

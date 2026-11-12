@@ -1,0 +1,68 @@
+schema_version: 1
+id: '178'
+slug: laplace-transform
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Pierre-Simon Laplace
+    role: author
+    work: integrals of this kind used in probability and for generating functions
+    basis: unverified
+  - name: Oliver Heaviside
+    role: author
+    work: the operational calculus for telegraphy and electrical circuits
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the transform pairs a function of time from zero onward with a function of a complex rate, by integrating the signal against a decaying exponential
+    kind: definition
+    scope: signals on the non-negative time axis whose integral converges for some real part of the rate
+    basis: unverified
+    status: attested
+  - id: c2
+    text: differentiation becomes multiplication, because integration by parts gives the transform of a derivative as the rate times the transform minus the initial value
+    kind: theorem
+    scope: functions whose transform converges and whose boundary term vanishes at infinity
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the transform of a convolution is the product of the transforms, so cascaded systems multiply their transfer functions
+    kind: theorem
+    scope: linear time-invariant systems, where convolution in time becomes multiplication in the rate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the transform exists on the half-plane where the real part of the rate exceeds the abscissa of convergence
+    kind: definition
+    scope: signals bounded by an exponential, so that the integral converges absolutely on that half-plane
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the poles of the transform sit at the exponential rates of the signal, so behaviour in time becomes location in the plane
+    kind: theorem
+    scope: sums of exponentials and damped oscillations; the real part of a pole is a decay rate and the imaginary part a frequency
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, analysis, complex-numbers]
+  difficulty: 3
+  prerequisites: ['167']
+  open_problem: false
+
+licence: text-default

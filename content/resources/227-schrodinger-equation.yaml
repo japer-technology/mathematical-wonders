@@ -1,0 +1,73 @@
+schema_version: 1
+id: '227'
+slug: schrodinger-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1925
+  last: 1933
+  precision: year
+  display: '1925–1933'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Erwin Schrödinger
+    role: author
+    work: the papers of 1926, Quantisierung als Eigenwertproblem
+    basis: unverified
+    note: the sequence of papers needs checking against the originals
+  - name: Werner Heisenberg
+    role: author
+    work: matrix mechanics, which appeared in 1925 and looked like a different theory
+    basis: unverified
+  - name: Max Born
+    role: author
+    work: the probability interpretation, supplied in the same year
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the wave function changes in time at a rate fixed by the Hamiltonian, with i h bar times the time derivative equal to the Hamiltonian applied to the state'
+    kind: model
+    scope: 'a postulate rather than a derivation; non-relativistic speeds, a fixed number of particles and a Hermitian Hamiltonian'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'the Hamiltonian generates time translation, and because it is Hermitian the evolution operator is unitary and the norm of the state is preserved'
+    kind: theorem
+    scope: 'any Hermitian Hamiltonian; the exponential of the operator is unitary'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'probability is conserved locally: the rate of change of the probability density plus the divergence of the probability current equals zero'
+    kind: theorem
+    scope: 'a normalisable state, for which no boundary term survives'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the energies of a particle confined between infinite walls are n squared pi squared h bar squared divided by two m L squared'
+    kind: theorem
+    scope: 'an infinite square well of width L; every level scales as the inverse square of the width'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the equation holds for a plane wave only if h bar omega equals h bar squared k squared over two m, which is the non-relativistic energy-momentum relation'
+    kind: theorem
+    scope: 'a free particle; the check shows consistency with the Planck and de Broglie relations, not a derivation'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, differential-equations]
+  difficulty: 4
+  prerequisites: ['225']
+  open_problem: false
+
+licence: text-default

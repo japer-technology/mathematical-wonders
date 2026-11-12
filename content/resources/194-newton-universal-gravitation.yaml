@@ -1,0 +1,88 @@
+schema_version: 1
+id: '194'
+slug: newton-universal-gravitation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1687
+  last: 1687
+  precision: year
+  display: '1687'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1670
+      who: Robert Hooke
+      basis: unverified
+      status: attributed
+      note: discussed the inverse-square dependence with Wren and Halley through the 1670s and 1680s, and pressed a priority claim afterwards
+
+people:
+  - name: Isaac Newton
+    role: author
+    work: the Principia
+    basis: unverified
+  - name: Robert Hooke
+    role: independent
+    basis: unverified
+    note: pressed a priority claim after the Principia; the entry says the dispute needs the relevant correspondence
+  - name: Henry Cavendish
+    role: author
+    work: the 1798 experiment on lead spheres
+    basis: unverified
+    note: reported the density of the Earth; the value of G is a modern reading of his result
+  - name: Joseph Bertrand
+    role: author
+    work: the 1873 result on closed orbits
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the gravitational force between two bodies is proportional to the product of their masses and falls as the square of the distance between their centres
+    kind: model
+    scope: point masses and uniform spheres beyond the sum of their radii, bodies slow compared with light, and no third body
+    basis: unverified
+    status: attested
+  - id: c2
+    text: an inverse-square force produces elliptical orbits, and the numerical check against the Moon turned a proportionality into a quantitative law
+    kind: theorem
+    scope: the demonstration and the Moon test of Principia Book III
+    basis: unverified
+    status: attested
+  - id: c3
+    text: only the inverse square and the linear spring force give closed orbits for every bound set of initial conditions
+    kind: theorem
+    scope: Bertrand's 1873 result; the reason planetary paths are simple ellipses rather than slowly turning rosettes
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Cavendish's experiment of 1798 measured the attraction between lead spheres and reported the density of the Earth
+    kind: empirical
+    scope: the constant G itself is a modern reading of his result
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Mercury's perihelion precesses by forty-three arcseconds per century more than the other planets can explain, and general relativity accounted for it in 1915
+    kind: empirical
+    scope: the observed anomaly in the orbit of Mercury
+    basis: unverified
+    status: attested
+  - id: c6
+    text: G is absurdly small, so gravity is negligible between laboratory objects and dominant in the sky only because one side of the comparison is a planet
+    kind: empirical
+    scope: two one-kilogram masses a metre apart attract with 6.674 times ten to the minus eleven newtons
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 3
+  prerequisites: ['193']
+  open_problem: false
+
+licence: text-default

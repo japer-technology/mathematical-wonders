@@ -1,0 +1,73 @@
+schema_version: 1
+id: '151'
+slug: normal-distribution
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1733
+  last: 1733
+  precision: year
+  display: '1733'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Abraham de Moivre
+    role: author
+    work: the 1733 approximation of the binomial by a smooth curve
+    basis: unverified
+  - name: Pierre-Simon Laplace
+    role: independent
+    work: the limit theorem for sums of small errors in the 1810s
+    basis: unverified
+  - name: Carl Friedrich Gauss
+    role: populariser
+    work: the least-squares estimation of astronomical orbits in 1809
+    note: the entry says the curve was in use before him and his name attached through the method rather than the discovery
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the density is one over sigma times the square root of two pi, times e to the power minus x minus mu squared over two sigma squared
+    kind: definition
+    scope: a location parameter and a positive scale parameter; a density, so a probability is its integral over an interval
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the density integrates to one, because squaring the integral and passing to polar coordinates gives two pi
+    kind: theorem
+    scope: the normalising constant, forced rather than chosen
+    basis: unverified
+    status: attested
+  - id: c3
+    text: about sixty-eight per cent of the mass lies within one standard deviation, ninety-five within two and ninety-nine point seven within three
+    kind: theorem
+    scope: the standard normal curve; a statement about the density, not a law of nature
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the family is stable under convolution, and among distributions with finite variance it is the only shape with that property
+    kind: theorem
+    scope: conditional on the central limit theorem; the Fourier transform of a Gaussian is a Gaussian
+    basis: unverified
+    status: attested
+  - id: c5
+    text: nineteenth-century writers applied the curve to human measurements, which is an empirical claim about particular data and not a theorem
+    kind: empirical
+    scope: the later use of the curve in anthropometry
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [probability, statistics, analysis]
+  difficulty: 3
+  prerequisites: ['149']
+  open_problem: false
+
+licence: text-default

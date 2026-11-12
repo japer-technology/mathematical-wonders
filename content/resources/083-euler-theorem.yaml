@@ -1,0 +1,70 @@
+schema_version: 1
+id: '083'
+slug: euler-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1760
+  last: 1769
+  precision: decade
+  display: '1760s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: the papers of the 1760s on the totient
+    basis: unverified
+    note: extended Fermat's congruence to composite moduli; the totient function is his
+  - name: Joseph-Louis Lagrange
+    role: author
+    work: the theorem on the order of a subgroup
+    basis: unverified
+    note: the modern proof is a one-line application of it
+
+places: []
+
+claims:
+  - id: c1
+    text: if a is coprime to n then a to the power phi of n is congruent to one modulo n
+    kind: theorem
+    scope: n need not be prime and need not be squarefree; the base must be a unit
+    basis: unverified
+    status: attested
+  - id: c2
+    text: phi of n counts the integers from one to n that are coprime to n
+    kind: definition
+    scope: for a prime it equals p minus one, and for a product of distinct primes pq it equals p minus one times q minus one
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the units modulo n form a group of order phi of n, and raising any unit to that power acts as the identity
+    kind: theorem
+    scope: the restriction to units is what keeps the set closed; a residue sharing a factor with n cannot be inverted
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the exponent that works for every unit can be smaller than phi of n, and the least such exponent divides it
+    kind: theorem
+    scope: the Carmichael function; for an RSA modulus it is the least common multiple of p minus one and q minus one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: RSA is built on the theorem, since the private exponent inverts the public one modulo phi of n
+    kind: model
+    scope: for messages coprime to n; the remaining cases are handled by the Chinese remainder theorem
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, groups]
+  difficulty: 3
+  prerequisites: ['082']
+  open_problem: false
+
+licence: text-default

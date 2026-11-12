@@ -1,0 +1,70 @@
+schema_version: 1
+id: '242'
+slug: first-law-thermodynamics
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1842
+  last: 1847
+  precision: year
+  display: '1842–1847'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Julius Robert Mayer
+    role: author
+    work: the argument from the properties of gases in 1842
+    basis: unverified
+  - name: James Prescott Joule
+    role: author
+    work: the measurement with falling weights driving paddles in insulated water
+    basis: unverified
+  - name: Hermann von Helmholtz
+    role: author
+    work: the general formulation of 1847
+    basis: unverified
+  - name: Sadi Carnot
+    role: independent
+    work: the cycle of 1824, worked in the caloric picture, which still gave the right efficiency bound
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the change in internal energy equals the heat added to the system minus the work done by the system
+    kind: empirical
+    scope: a closed system at rest that exchanges energy but not matter with its surroundings, in the convention where the work is done by the system
+    basis: unverified
+    status: attested
+  - id: c2
+    text: heat and work depend on the route between two states while the change in internal energy does not
+    kind: theorem
+    scope: state functions of a closed system; the difference of the two path-dependent quantities is path-independent
+    basis: unverified
+    status: attested
+  - id: c3
+    text: around any closed cycle the total heat added equals the total work done, which excludes the first kind of perpetual motion
+    kind: theorem
+    scope: cycles returning to the starting state; the exclusion is bookkeeping rather than an extra prohibition
+    basis: unverified
+    status: attested
+  - id: c4
+    text: at constant pressure the heat exchanged equals the change in enthalpy, defined as internal energy plus pressure times volume
+    kind: definition
+    scope: a closed system doing only pressure-volume work
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [entropy, physics, invariants]
+  difficulty: 3
+  prerequisites: ['241']
+  open_problem: false
+
+licence: text-default

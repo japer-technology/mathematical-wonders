@@ -1,0 +1,69 @@
+schema_version: 1
+id: '028'
+slug: polya-enumeration-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1937
+  last: 1937
+  precision: year
+  display: '1937'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1927
+      who: J. Howard Redfield
+      basis: unverified
+      status: attributed
+      note: a comparable method, largely unnoticed for decades
+
+people:
+  - name: Pólya
+    role: author
+    work: the 1937 paper in Acta Mathematica
+    basis: unverified
+    note: its title names chemical compounds alongside groups and graphs
+  - name: J. Howard Redfield
+    role: independent
+    work: a comparable method published in 1927
+    basis: unverified
+    note: went largely unnoticed for decades
+
+places: []
+
+claims:
+  - id: c1
+    text: the number of orbits of colourings with a given weight profile depends on the action only through its cycle types
+    kind: theorem
+    scope: a finite group acting on a finite set of positions, with a palette of weighted colours
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the cycle index averages the cycle monomials over the elements of the group
+    kind: definition
+    scope: a formal variable for each cycle length, averaged over all group elements
+    basis: unverified
+    status: attested
+  - id: c3
+    text: substituting a generating function for each cycle variable turns the cycle index into a polynomial whose coefficients count patterns
+    kind: theorem
+    scope: a cycle of length k holding a colour of weight w contributes w to the k
+    basis: unverified
+    status: attested
+  - id: c4
+    text: benzene with two chlorine atoms has three isomers
+    kind: empirical
+    scope: the six positions of the hexagon under its twelve symmetries; the coefficient of t squared is three
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 4
+  prerequisites: ['027']
+  open_problem: false
+
+licence: text-default

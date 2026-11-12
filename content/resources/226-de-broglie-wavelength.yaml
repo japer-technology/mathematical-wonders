@@ -1,0 +1,81 @@
+schema_version: 1
+id: '226'
+slug: de-broglie-wavelength
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1924
+  last: 1937
+  precision: year
+  display: '1924–1937'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1927
+      who: George Paget Thomson
+      basis: unverified
+      status: attributed
+      note: diffraction from thin films, obtained in the same year as the Davisson–Germer experiment
+
+people:
+  - name: Louis de Broglie
+    role: author
+    work: the doctoral thesis of 1924
+    basis: unverified
+  - name: Clinton Davisson
+    role: independent
+    work: the scattering of electrons from nickel in 1927
+    basis: unverified
+  - name: Lester Germer
+    role: independent
+    work: the scattering of electrons from nickel in 1927
+    basis: unverified
+  - name: George Paget Thomson
+    role: independent
+    work: diffraction from thin films in 1927
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the wavelength associated with a particle of definite momentum is the Planck constant divided by that momentum'
+    kind: theorem
+    scope: 'a state of definite momentum; a localised packet is a sum of many and has no single wavelength'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'momentum generates spatial translations, so the wavelength is the period of the amplitude that describes the particle and not a wobble superposed on it'
+    kind: theorem
+    scope: 'one dimension; a translation by a distance multiplies the momentum amplitude by a phase'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'a wave on a circle closes on itself only if its wavelength divides the circumference a whole number of times, which turns the Bohr condition into a statement about a standing wave'
+    kind: theorem
+    scope: 'the hydrogen ground state, where the angular momentum comes out as h bar to five figures'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'electrons scattered from nickel show maxima at angles that match a wavelength near a tenth of a nanometre'
+    kind: empirical
+    scope: 'the Davisson and Germer experiment of 1927'
+    basis: unverified
+    status: attributed
+  - id: c5
+    text: 'for a slow particle the wavelength falls as the inverse square root of the kinetic energy, and the relativistic form shortens faster at high energy'
+    kind: model
+    scope: 'non-relativistic momentum equal to the square root of two m K; the relativistic form keeps p equal to gamma m v'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, physics]
+  difficulty: 3
+  prerequisites: ['225']
+  open_problem: false
+
+licence: text-default

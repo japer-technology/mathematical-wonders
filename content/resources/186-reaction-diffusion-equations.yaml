@@ -1,0 +1,80 @@
+schema_version: 1
+id: '186'
+slug: reaction-diffusion-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1952
+  last: 1952
+  precision: year
+  display: '1952'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Alan Turing
+    role: author
+    work: the paper on the chemical basis of morphogenesis, 1952
+    basis: unverified
+  - name: Ronald Fisher
+    role: independent
+    work: the analysis of travelling fronts in 1937
+    basis: unverified
+  - name: Andrey Kolmogorov
+    role: independent
+    work: the same travelling-front analysis, independently, in 1937
+    basis: unverified
+  - name: Ivan Petrovsky
+    role: independent
+    work: the same travelling-front analysis, independently, in 1937
+    basis: unverified
+  - name: Nikolai Piskunov
+    role: independent
+    work: the same travelling-front analysis, independently, in 1937
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the rate of change of a concentration equals diffusion plus a local reaction term that depends on the concentration alone
+    kind: definition
+    scope: a scalar balance law of parabolic type, which is a template rather than a mechanism
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a single species with a scalar diffusion coefficient cannot produce a pattern, because diffusion pushes the growth rate further negative at every wavenumber
+    kind: theorem
+    scope: one species near a stable uniform state, where the growth rate is the reaction slope minus the diffusivity times the wavenumber squared
+    basis: unverified
+    status: attested
+  - id: c3
+    text: two species diffusing at different rates can destabilise a uniform state when the inhibitor spreads much faster than the activator
+    kind: theorem
+    scope: two coupled species with nonlinear reaction terms, on a domain large enough to hold several wavelengths
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the selected wavelength is set by the ratio of the diffusion coefficients and by the reaction rates, so changing that ratio changes the spacing in a calculable way
+    kind: model
+    scope: the linearised two-species model, where the dispersion relation fixes a window of unstable wavenumbers
+    basis: unverified
+    status: attested
+  - id: c5
+    text: with two species the trace of the linearised matrix stays negative for every wavenumber, so any instability must come from the determinant changing sign
+    kind: theorem
+    scope: the demonstration model, where a negative determinant with a negative trace gives one real positive eigenvalue
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, dynamics, emergence]
+  difficulty: 4
+  prerequisites: ['183']
+  open_problem: false
+
+licence: text-default

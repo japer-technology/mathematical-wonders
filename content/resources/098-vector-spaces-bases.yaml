@@ -1,0 +1,74 @@
+schema_version: 1
+id: '098'
+slug: vector-spaces-bases
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1844
+  last: 1888
+  precision: year
+  display: '1844–1888'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Hermann Grassmann
+    role: author
+    work: Ausdehnungslehre
+    basis: unverified
+    note: the entry says few contemporaries read the notation
+  - name: Giuseppe Peano
+    role: author
+    work: an axiomatic account of vector spaces over the real numbers
+    basis: unverified
+  - name: Georg Hamel
+    role: author
+    work: a basis of the real numbers viewed as a vector space over the rationals
+    basis: unverified
+    note: the entry dates this to 1905 and says the result needs a choice principle
+
+places: []
+
+claims:
+  - id: c1
+    text: a basis must span the space and be linearly independent
+    kind: definition
+    scope: a finite ordered basis; spanning gives an expansion for every vector, independence makes it unique
+    basis: unverified
+    status: attested
+  - id: c2
+    text: every vector has a unique expansion in the basis, and the coefficients are its coordinates
+    kind: theorem
+    scope: a finite-dimensional space over a field; subtracting one expansion from another is what forces uniqueness
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an independent list can never be longer than a spanning list, so any two bases have the same length
+    kind: theorem
+    scope: the exchange argument, which is why dimension is well defined
+    basis: unverified
+    status: attested
+  - id: c4
+    text: dimension is the number of vectors any basis must contain, the part of the description no choice can alter
+    kind: definition
+    scope: finite-dimensional spaces; a clumsy basis changes the coordinates, not the dimension
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the real numbers viewed as a vector space over the rationals have a basis, necessarily uncountable
+    kind: theorem
+    scope: Hamel in 1905; the entry says the result needs a choice principle
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [linear-algebra, matrices]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

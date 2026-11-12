@@ -1,0 +1,86 @@
+schema_version: 1
+id: '144'
+slug: poincare-conjecture-ricci-flow
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1904
+  last: 2003
+  precision: year
+  display: '1904–2003'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Henri Poincaré
+    role: author
+    basis: unverified
+    note: posed the question in 1904, in the fifth of his complements to analysis situs
+  - name: Stephen Smale
+    role: independent
+    basis: unverified
+    note: settled dimensions five and above in 1961
+  - name: Michael Freedman
+    role: independent
+    basis: unverified
+    note: settled dimension four in 1982
+  - name: Richard Hamilton
+    role: author
+    basis: unverified
+    note: introduced Ricci flow in 1982
+  - name: Grigori Perelman
+    role: author
+    basis: unverified
+    note: preprints of 2002 and 2003 supplied the missing control; the entry says who proved what needs bibliography records
+
+places: []
+
+claims:
+  - id: c1
+    text: a closed simply connected three-manifold is homeomorphic to the three-sphere
+    kind: theorem
+    scope: the conjecture from 1904 until the proof was accepted in the 2000s
+    basis: unverified
+    status: attested
+  - id: c2
+    text: simple connectivity is triviality of the fundamental group
+    kind: definition
+    scope: every loop contracts to a point inside the space
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Ricci flow deforms the metric in the direction that averages curvature out
+    kind: model
+    scope: the flow equation; it is invariant under changes of coordinates, so it moves the geometry without moving the topology
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the round three-sphere shrinks under Ricci flow and vanishes in finite time
+    kind: theorem
+    scope: the square of the radius decreases linearly, reaching zero at one quarter of the initial square
+    basis: unverified
+    status: attested
+  - id: c5
+    text: every closed three-manifold splits into pieces carrying one of eight geometries, and the conjecture is the case with nothing to split
+    kind: theorem
+    scope: geometrisation, the larger result; the entry says the precise statement should be checked
+    basis: unverified
+    status: attributed
+  - id: c6
+    text: in dimension four there are infinitely many simply connected closed manifolds, so no loop condition pins one down
+    kind: theorem
+    scope: the two-sphere times the two-sphere and the complex projective plane are already different
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 4
+  prerequisites: ['137']
+  open_problem: false
+
+licence: text-default

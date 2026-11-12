@@ -1,0 +1,75 @@
+schema_version: 1
+id: '021'
+slug: recurrence-relations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1202
+  last: 1202
+  precision: year
+  display: '1202'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Fibonacci
+    role: author
+    work: the Liber Abaci
+    basis: unverified
+    note: the rabbit problem of 1202
+  - name: Jacques Binet
+    role: author
+    work: the closed form for the Fibonacci numbers
+    basis: unverified
+    note: published in 1843
+  - name: de Moivre
+    role: independent
+    work: the same result and the same method
+    basis: unverified
+    note: known to him a century before Binet's publication
+
+places: []
+
+claims:
+  - id: c1
+    text: a recurrence of fixed order together with that many initial values determines exactly one sequence
+    kind: theorem
+    scope: order k with k initial terms; the determination is by induction on n
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a linear recurrence with constant coefficients is solved by powers of the roots of its characteristic equation
+    kind: theorem
+    scope: distinct roots; a repeated root needs an extra factor of n in the corresponding term
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the Fibonacci numbers have a closed form, phi to the n minus psi to the n over the square root of five
+    kind: theorem
+    scope: the roots of r squared equals r plus one; the ratio of consecutive terms tends to phi
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a merge sort that halves its input obeys a cost recurrence whose solution grows as n log n
+    kind: model
+    scope: the stated cost model with linear merging; at n equals eight both expressions give thirty-two
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a nonlinear recurrence can produce chaotic orbits, and no closed form need exist
+    kind: empirical
+    scope: the logistic map at parameter four; the orbits depend sensitively on the starting value
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['017']
+  open_problem: false
+
+licence: text-default

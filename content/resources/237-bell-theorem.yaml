@@ -1,0 +1,65 @@
+schema_version: 1
+id: '237'
+slug: bell-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1964
+  last: 2022
+  precision: year
+  display: '1964–2022'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: John Bell
+    role: author
+    work: the original inequality of 1964
+    basis: unverified
+    note: the later CHSH form made a practical inequality for laboratory tests
+
+places: []
+
+claims:
+  - id: c1
+    text: 'a local hidden-variable model must satisfy the CHSH inequality: the combination of four correlations has magnitude at most two'
+    kind: theorem
+    scope: 'two separated stations, two settings each, binary outcomes, local causality and measurement independence'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'quantum mechanics predicts settings and entangled states for which the magnitude reaches two times the square root of two'
+    kind: theorem
+    scope: 'a violation rules out the whole class of models used to derive the bound, not every completion of quantum theory'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'for a fixed hidden variable the CHSH combination is always plus or minus two, and averaging cannot enlarge it'
+    kind: theorem
+    scope: 'the four prospective outcomes are each plus or minus one'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'local here means local causality: conditional on the hidden variable, the joint outcome probability is a product of response probabilities, each depending only on its own setting'
+    kind: definition
+    scope: 'measurement independence is the further assumption that the distribution of the hidden variable does not depend on the settings'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'experiments observe correlations that violate the inequality while the relevant loopholes are controlled'
+    kind: empirical
+    scope: 'the 2022 Nobel Prize recognised work on entangled photons, Bell-inequality violations and quantum information'
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [quantum-mechanics, particle-physics, foundations]
+  difficulty: 4
+  prerequisites: ['227', '228', '229']
+  open_problem: false
+
+licence: text-default

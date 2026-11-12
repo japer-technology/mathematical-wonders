@@ -1,0 +1,69 @@
+schema_version: 1
+id: '148'
+slug: tower-property-expectation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1933
+  last: 1933
+  precision: year
+  display: '1933'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Andrey Kolmogorov
+    role: author
+    work: the 1933 monograph that defined conditional expectation through the Radon-Nikodym theorem
+    basis: unverified
+  - name: Joseph Doob
+    role: populariser
+    work: the papers of the 1940s and the 1953 book on stochastic processes
+    note: the entry credits him with making conditional expectation the central object of the subject
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the expectation of the conditional expectation of a variable given another equals the unconditional expectation
+    kind: theorem
+    scope: an integrable variable and any conditioning variable, discrete, continuous or vector-valued
+    basis: unverified
+    status: attested
+  - id: c2
+    text: conditional expectation is the best guess of the variable given the information, measured by squared error
+    kind: theorem
+    scope: the projection characterisation, as a statement about information rather than a formula for each case
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the variance of a variable splits into the expectation of the conditional variance plus the variance of the conditional mean
+    kind: theorem
+    scope: the companion identity for variance, checked on the two-stage uniform example
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the identity holds because the residual is orthogonal to every bounded function of the information, and orthogonality to the constant one gives mean zero
+    kind: proof-sketch
+    scope: the projection argument, taken as the definition of conditional expectation
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a process is a martingale when the conditional expectation of its next value, given everything observed, equals its present value
+    kind: definition
+    scope: the definition of a martingale, from which optional stopping and fair pricing follow
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics]
+  difficulty: 4
+  prerequisites: ['147']
+  open_problem: false
+
+licence: text-default

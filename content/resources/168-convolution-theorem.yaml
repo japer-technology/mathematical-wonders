@@ -1,0 +1,66 @@
+schema_version: 1
+id: '168'
+slug: convolution-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: disputed
+  basis: unverified
+  region: null
+  also: []
+
+people: []
+
+places: []
+
+claims:
+  - id: c1
+    text: the convolution of two functions at a point is the integral over the whole line of one function at an offset times the other at the point minus that offset
+    kind: definition
+    scope: functions on the line for which the integral exists; the operation is smear and add
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Fourier transform of the convolution of two functions equals the product of their separate Fourier transforms
+    kind: theorem
+    scope: both transforms exist, which absolute integrability secures; constants depend on the convention chosen
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a complex exponential is an eigenfunction of translation, so a convolution acts on each exponential by multiplying it by a constant, and the sum of those constants is the transform of the second function
+    kind: proof-sketch
+    scope: the eigenfunction argument, which makes the theorem a statement about a basis rather than a trick about integrals
+    basis: unverified
+    status: attested
+  - id: c4
+    text: an operator that commutes with translation is a convolution, and every such operator is diagonal in the Fourier basis
+    kind: theorem
+    scope: linear operators commuting with translation; the same structure as diagonalising a symmetric matrix
+    basis: unverified
+    status: attested
+  - id: c5
+    text: densities of independent sums convolve, so their characteristic functions multiply and the central limit theorem follows by expanding the logarithm of that product
+    kind: theorem
+    scope: independent random variables with densities; the probability reading of the same identity
+    basis: unverified
+    status: attested
+  - id: c6
+    text: convolving two sequences of length n directly costs n squared steps, while transforming, multiplying and inverting costs of order n log n
+    kind: theorem
+    scope: the cost comparison that makes the multiplication route practical, once the transform can be computed quickly
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [analysis, information, computation]
+  difficulty: 3
+  prerequisites: ['167']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,68 @@
+schema_version: 1
+id: '108'
+slug: singular-value-decomposition
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Eugenio Beltrami
+    role: author
+    work: nineteenth-century work that anticipated the decomposition
+    basis: unverified
+  - name: Camille Jordan
+    role: author
+    work: nineteenth-century work that anticipated the decomposition
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: every matrix factors as U Sigma V star, with orthogonal or unitary factors and a diagonal matrix of non-negative singular values
+    kind: theorem
+    scope: rectangular, singular or otherwise; the middle matrix is rectangular when the matrix is
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a singular value is the amount by which the map stretches one specially chosen perpendicular direction
+    kind: definition
+    scope: conventionally ordered from largest to smallest; the largest is the greatest stretch of any unit vector
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the number of nonzero singular values is the rank of the matrix
+    kind: theorem
+    scope: a zero singular value records a direction that the map sends to zero
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the decomposition follows from the spectral theorem applied to A star A, whose eigenvalues are the squared singular values
+    kind: proof-sketch
+    scope: the hard part is transferred to a self-adjoint matrix, which ordinary spectral theory can handle
+    basis: unverified
+    status: attested
+  - id: c5
+    text: keeping the k largest singular values gives the best rank-k approximation in the spectral and Frobenius norms
+    kind: theorem
+    scope: and more generally in every unitarily invariant norm
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, eigenvalues]
+  difficulty: 4
+  prerequisites: ['103']
+  open_problem: false
+
+licence: text-default

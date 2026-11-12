@@ -1,0 +1,75 @@
+schema_version: 1
+id: '097'
+slug: gaussian-elimination
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1
+  last: 1
+  precision: century
+  display: '1st century'
+  status: disputed
+  basis: unverified
+  region: China
+  also:
+    - first: 1809
+      who: Carl Friedrich Gauss
+      basis: unverified
+      status: attributed
+      note: the same reduction used to fit orbits by least squares, in the 1809 treatise on celestial motion
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    work: the 1809 treatise on celestial motion
+    basis: unverified
+    note: the entry says the label records a famous user rather than an inventor
+  - name: J. H. Wilkinson
+    role: author
+    work: the backward-stability analysis of elimination
+    basis: unverified
+    note: the entry dates this to the 1960s
+
+places: []
+
+claims:
+  - id: c1
+    text: any matrix over a field can be reduced to row echelon form by finitely many elementary row operations
+    kind: theorem
+    scope: exchange, scaling and adding a multiple of one row to another; the process stops because the pivot moves rightwards
+    basis: unverified
+    status: attested
+  - id: c2
+    text: each row operation is reversible, so the solution set is unchanged at every step
+    kind: theorem
+    scope: the three allowed operations, with a zero pivot handled by exchanging rows
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the number of pivots is the rank, and every legal sequence of operations produces that same number
+    kind: theorem
+    scope: the staircase is a property of the matrix, not of the route through it
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a column without a pivot leaves its unknown free, so the general solution carries a parameter for it
+    kind: theorem
+    scope: consistent systems; for comparison a final row of zero equals five leaves no solution
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the pivots multiply to the determinant of the matrix, up to a sign for each row exchange
+    kind: theorem
+    scope: square matrices; the worked example gives pivots one, one and three, and determinant three
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, computation]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

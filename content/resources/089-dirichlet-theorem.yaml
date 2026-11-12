@@ -1,0 +1,65 @@
+schema_version: 1
+id: '089'
+slug: dirichlet-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1837
+  last: 1837
+  precision: year
+  display: '1837'
+  status: attested
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Peter Gustav Lejeune Dirichlet
+    role: author
+    work: the proof of 1837, with characters and their series
+    basis: unverified
+    note: the entry credits him with inventing the instrument that still carries his name
+
+places: []
+
+claims:
+  - id: c1
+    text: for every modulus d and every a coprime to d, the progression a, a plus d, a plus two d contains infinitely many primes
+    kind: theorem
+    scope: proved in 1837; a statement of infinitude, not an asymptotic formula
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the hypothesis is exact, since if a and d share a factor then at most one term of the progression can be prime
+    kind: theorem
+    scope: every term is then divisible by that factor, so the conclusion fails as soon as the condition is dropped
+    basis: unverified
+    status: attested
+  - id: c3
+    text: each of the phi of d admissible classes carries the same Dirichlet density, one over phi of d
+    kind: theorem
+    scope: the primes are shared equally among the classes coprime to d when each is weighted by one over p
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the proof isolates a residue class by averaging Dirichlet characters, and turns on the series at one being nonzero for every non-principal character
+    kind: proof-sketch
+    scope: the principal term survives while the others stay bounded, so the sum over primes in the class diverges
+    basis: unverified
+    status: attested
+  - id: c5
+    text: up to one million the counts are 39175 in one class and 39322 in the other, an empirical lead and not a theorem
+    kind: empirical
+    scope: primes congruent to one and to three modulo four; both classes are infinite regardless
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, analysis]
+  difficulty: 4
+  prerequisites: ['081', '006']
+  open_problem: false
+
+licence: text-default

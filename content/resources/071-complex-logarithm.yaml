@@ -1,0 +1,69 @@
+schema_version: 1
+id: '071'
+slug: complex-logarithm
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1851
+  last: 1851
+  precision: year
+  display: '1851'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    basis: unverified
+    note: established in the middle of the eighteenth century that the logarithm of a negative or imaginary number is an infinite family, with an angle as its imaginary part
+  - name: Bernhard Riemann
+    role: author
+    work: dissertation of 1851
+    basis: unverified
+    note: replaced the plane by a surface spread over it, on which the logarithm becomes single-valued
+
+places: []
+
+claims:
+  - id: c1
+    text: "the logarithm of a nonzero complex number is the natural logarithm of its modulus plus i times its argument plus two pi k"
+    kind: definition
+    scope: "an integer k for each value; the formula defines a family, one member per whole turn"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "each member of the family is an exact logarithm, because exponentiating it returns the number"
+    kind: theorem
+    scope: "since e to the power two pi i k equals one for every integer k"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the rule that a logarithm of a product is the sum of the logarithms can fail by a multiple of two pi i"
+    kind: theorem
+    scope: "principal values of minus one and i: the sum is three pi i over two while the product minus i has principal logarithm minus i pi over two"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "no continuous single-valued logarithm exists on the plane with the origin removed"
+    kind: theorem
+    scope: "the integral of dz over z once around the unit circle is two pi i, not zero"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "the ambiguity of the logarithm measures how many times a path goes round the origin"
+    kind: theorem
+    scope: "the obstruction is countable and is the winding number of the path"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, topology]
+  difficulty: 3
+  prerequisites: ['068']
+  open_problem: false
+
+licence: text-default

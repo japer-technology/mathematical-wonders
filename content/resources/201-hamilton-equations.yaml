@@ -1,0 +1,74 @@
+schema_version: 1
+id: '201'
+slug: hamilton-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1833
+  last: 1833
+  precision: year
+  display: '1833'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: William Rowan Hamilton
+    role: author
+    basis: unverified
+    note: presented the method to the British Association in 1833 and developed it in two papers on dynamics
+  - name: Carl Gustav Jacob Jacobi
+    role: author
+    basis: unverified
+    note: turned the idea into a workable technique for solving problems by finding a complete solution of the resulting partial differential equation
+
+places: []
+
+claims:
+  - id: c1
+    text: q dot equals the partial derivative of H with respect to p, and p dot equals minus the partial derivative of H with respect to q
+    kind: theorem
+    scope: two first-order equations per degree of freedom, requiring the relation between velocity and momentum to be invertible
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Hamiltonian is defined by the Legendre transform p times q dot minus L, and equals the total energy when L is kinetic minus potential
+    kind: definition
+    scope: when L depends explicitly on time, H generally does not coincide with the energy and is not conserved
+    basis: unverified
+    status: attested
+  - id: c3
+    text: phase space is the set of all possible states, and through each point of it passes exactly one trajectory
+    kind: theorem
+    scope: determinism becomes a statement about curves in phase space
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the flow preserves area, which is Liouville's theorem in its smallest instance
+    kind: theorem
+    scope: area in one degree of freedom, volume in higher dimensions, for any smooth H
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the motion stays on a level set of H, so energy conservation is a property of the flow
+    kind: theorem
+    scope: when H does not depend explicitly on time
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the Poisson bracket of two quantities becomes their commutator in quantum mechanics, and the Hamiltonian becomes the operator that generates time evolution
+    kind: model
+    scope: the bridge to quantum mechanics, stated rather than derived
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 4
+  prerequisites: ['200']
+  open_problem: false
+
+licence: text-default

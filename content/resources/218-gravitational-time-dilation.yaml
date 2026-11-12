@@ -1,0 +1,72 @@
+schema_version: 1
+id: '218'
+slug: gravitational-time-dilation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1907
+  last: 1907
+  precision: year
+  display: '1907'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the result reached from the equivalence principle in 1907, and the 1911 prediction of solar redshift
+    basis: unverified
+  - name: Pound
+    role: independent
+    work: the 22.5-metre tower measurement at Harvard in 1959–60
+    basis: unverified
+  - name: Rebka
+    role: independent
+    work: the 22.5-metre tower measurement at Harvard in 1959–60
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: for observers held at fixed position in a stationary field, the ratio of their proper times is the square root of the ratio of the time-time components of the metric
+    kind: definition
+    scope: both observers static; a falling clock follows a different worldline and records a different interval
+    basis: unverified
+    status: attested
+  - id: c2
+    text: in the Schwarzschild geometry a clock at radius r records the square root of one minus the Schwarzschild radius over r times the coordinate time of a distant observer
+    kind: theorem
+    scope: a clock held at fixed radius, with the time kept by a distant static observer
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the local effect is a Doppler shift in an accelerating frame, and the equivalence principle carries it into a gravitational field
+    kind: proof-sketch
+    scope: a pulse climbing a height h in a frame where the emitter is momentarily at rest
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the Pound–Rebka experiment measured a fractional shift of 2.455 times ten to the minus 15 over a 22.5 metre tower, agreeing to about ten per cent
+    kind: empirical
+    scope: the Mössbauer comparison of gamma-ray frequencies at the top and bottom of the tower
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a navigation satellite gains 45.7 microseconds a day from its altitude and loses 7.2 from its speed, for a net 38.5
+    kind: empirical
+    scope: a satellite at a radius of 26,571 kilometres moving at 3.87 kilometres per second
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, gravity, physics]
+  difficulty: 3
+  prerequisites: ['214', '217']
+  open_problem: false
+
+licence: text-default

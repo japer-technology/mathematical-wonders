@@ -1,0 +1,76 @@
+schema_version: 1
+id: '102'
+slug: eigenvalue-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1829
+  last: 1829
+  precision: year
+  display: '1829'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    work: the treatment of the secular inequalities of the planets
+    basis: unverified
+    note: the entry says the symmetric case took recognisably modern form here
+  - name: David Hilbert
+    role: author
+    work: the term Eigenwert, in work on integral equations
+    basis: unverified
+    note: the entry places this at the start of the twentieth century
+
+places: []
+
+claims:
+  - id: c1
+    text: a nonzero vector that the matrix sends to a multiple of itself is an eigenvector, and the scalar is its eigenvalue
+    kind: definition
+    scope: the zero vector is excluded because it satisfies the equation for every scalar
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a nonzero solution exists exactly when the matrix minus lambda times the identity is singular, so the eigenvalues are the roots of the characteristic polynomial
+    kind: theorem
+    scope: square matrices; the polynomial has degree n and its roots are the eigenvalues
+    basis: unverified
+    status: attested
+  - id: c3
+    text: over the complex numbers every matrix has an eigenvalue, while over the reals a quarter turn has none
+    kind: theorem
+    scope: roots counted with multiplicity; a real matrix may have no real eigenvalue
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the trace is the sum of the eigenvalues and the determinant is their product
+    kind: theorem
+    scope: eigenvalues counted with algebraic multiplicity, by Viète on the characteristic polynomial
+    basis: unverified
+    status: attested
+  - id: c5
+    text: eigenvalues belong to the map and not to the coordinates, since a change of basis leaves the characteristic polynomial unchanged
+    kind: theorem
+    scope: similar matrices, using multiplicativity of the determinant
+    basis: unverified
+    status: attested
+  - id: c6
+    text: when the eigenvectors form a basis the matrix is diagonal, and a power acts on each eigenvector by the matching power of the eigenvalue
+    kind: theorem
+    scope: diagonalisation; the worked example computes a fifth power
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, eigenvalues]
+  difficulty: 3
+  prerequisites: ['100']
+  open_problem: false
+
+licence: text-default

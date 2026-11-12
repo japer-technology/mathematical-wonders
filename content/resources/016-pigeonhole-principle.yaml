@@ -1,0 +1,64 @@
+schema_version: 1
+id: '016'
+slug: pigeonhole-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1830
+  last: 1830
+  precision: decade
+  display: '1830s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Dirichlet
+    role: author
+    basis: unverified
+    note: the principle is named after him, and the German name Schubfachprinzip still records the origin
+
+places: []
+
+claims:
+  - id: c1
+    text: if n plus one objects are placed in n boxes, at least one box contains at least two objects
+    kind: theorem
+    scope: finite collections; in set form, a function from a larger finite set to a smaller one takes some value twice
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the general form concludes that some value is taken at least m plus one times when the set is larger than m times the number of boxes
+    kind: theorem
+    scope: no structure assumed on either set; the principle is a statement about cardinalities
+    basis: unverified
+    status: attested
+  - id: c3
+    text: among any five points placed in a unit square, two are at most nought point seven zero seven one apart
+    kind: theorem
+    scope: four quarter-squares as the boxes; the bound cannot be improved
+    basis: unverified
+    status: attested
+  - id: c4
+    text: choosing n plus one integers from one to two n guarantees a coprime pair
+    kind: theorem
+    scope: the n pairs of consecutive integers, whose common divisor must divide a difference of one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: if n objects are put in m boxes, some box contains at least the ceiling of n over m
+    kind: theorem
+    scope: thirteen people and twelve months give two; twenty-five people give three
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [combinatorics, numbers, proof]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

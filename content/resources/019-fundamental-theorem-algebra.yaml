@@ -1,0 +1,74 @@
+schema_version: 1
+id: '019'
+slug: fundamental-theorem-algebra
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1799
+  last: 1799
+  precision: year
+  display: '1799'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Girard
+    role: author
+    work: the statement that a degree n equation has n roots
+    basis: unverified
+    note: stated in 1629, counting roots nobody could exhibit
+  - name: D’Alembert
+    role: independent
+    work: an attempted proof of 1746
+    basis: unverified
+    note: the attempt ran into gaps
+  - name: Euler
+    role: independent
+    work: another attempted route to the proof
+    basis: unverified
+    note: also ran into gaps
+  - name: Gauss
+    role: author
+    work: the 1799 dissertation
+    basis: unverified
+    note: conventionally treated as the first proof, resting on geometric assumptions
+
+places: []
+
+claims:
+  - id: c1
+    text: every polynomial with complex coefficients and positive degree has at least one complex root
+    kind: theorem
+    scope: complex polynomials; the theorem fails over the reals and over finite fields
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a degree n polynomial factors into n linear factors and has exactly n roots counted with multiplicity
+    kind: theorem
+    scope: a consequence of one root, by division
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the complex numbers are algebraically closed, so no polynomial equation forces a further number system
+    kind: theorem
+    scope: the complex field, the smallest field in which factorisation terminates
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the modulus of a nonconstant polynomial attains a minimum, and a nonzero minimum can always be improved, so the minimum is zero
+    kind: proof-sketch
+    scope: the minimum principle argument as the entry gives it; the conclusion is existence, not location
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 4
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

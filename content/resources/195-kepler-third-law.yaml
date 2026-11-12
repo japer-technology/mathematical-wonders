@@ -1,0 +1,69 @@
+schema_version: 1
+id: '195'
+slug: kepler-third-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1610
+  last: 1610
+  precision: decade
+  display: '1610s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Johannes Kepler
+    role: author
+    work: Astronomia Nova and Harmonices Mundi
+    basis: unverified
+  - name: Isaac Newton
+    role: author
+    work: the Principia
+    basis: unverified
+    note: derived the period relation from an inverse-square force
+
+places: []
+
+claims:
+  - id: c1
+    text: the square of an orbit's period is proportional to the cube of its semi-major axis
+    kind: empirical
+    scope: bound orbits of one system, with the sidereal period and a the semi-major axis; the quotient is the same for every orbit of that system
+    basis: unverified
+    status: attested
+  - id: c2
+    text: for Newtonian gravity the quotient is four pi squared divided by G times the sum of the masses
+    kind: theorem
+    scope: derived from an inverse-square force; the one-body form is the approximation in which the central mass dominates
+    basis: unverified
+    status: attested
+  - id: c3
+    text: an exponent of three is the fingerprint of an inverse-square force, since a force going as r to the n gives a squared period going as r to the one minus n
+    kind: theorem
+    scope: circular orbits; the argument fixes the exponent, not the independence from eccentricity
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a moon's period and distance give the mass of the body it circles, which is how the Sun, the planets and the Earth were weighed before G was measured
+    kind: model
+    scope: a bound orbit about a dominant mass; the system must be effectively two bodies
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in spiral galaxies the rotation speed stays roughly constant far out, so the mass grows in proportion to the radius and dark matter was inferred
+    kind: empirical
+    scope: rotation curves instead of the inverse-square-root fall that the visible mass alone would give
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 2
+  prerequisites: ['194']
+  open_problem: false
+
+licence: text-default

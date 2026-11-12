@@ -1,0 +1,79 @@
+schema_version: 1
+id: '141'
+slug: generalised-stokes-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1854
+  last: 1854
+  precision: year
+  display: '1854'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1890
+      who: Élie Cartan
+      basis: unverified
+      status: attributed
+      note: the general form, built with the exterior calculus from the 1890s onward
+
+people:
+  - name: George Gabriel Stokes
+    role: author
+    basis: unverified
+    note: set the result as a Cambridge prize examination question in 1854, which is why the name stuck to the examiner
+  - name: William Thomson
+    role: independent
+    basis: unverified
+    note: sent the result to Stokes in a letter
+  - name: Élie Cartan
+    role: author
+    basis: unverified
+    note: built the exterior calculus from the 1890s onward, and with it this statement
+
+places:
+  - name: Cambridge
+    role: taught
+
+claims:
+  - id: c1
+    text: the integral of a form over a boundary equals the integral of its exterior derivative over the region
+    kind: theorem
+    scope: an oriented manifold with boundary and a smooth form of degree one less than the dimension
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the fundamental theorem of calculus, Green's theorem, the divergence theorem and the classical Stokes theorem are the same statement with nouns substituted
+    kind: theorem
+    scope: each is a case of the general identity
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the identity holds on a box because the exterior derivative was defined to make it true there, and gluing cancels shared faces
+    kind: proof-sketch
+    scope: the unit cube, reducing to the fundamental theorem of calculus along one coordinate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: applying the theorem twice gives zero, so the square of the exterior derivative vanishes and a boundary has no boundary
+    kind: theorem
+    scope: one fact seen from two sides
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a closed form whose integral over some cycle is nonzero cannot be exact, so integration detects holes
+    kind: theorem
+    scope: the bridge to de Rham cohomology
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry]
+  difficulty: 4
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

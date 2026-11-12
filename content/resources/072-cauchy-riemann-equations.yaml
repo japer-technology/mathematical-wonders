@@ -1,0 +1,73 @@
+schema_version: 1
+id: '072'
+slug: cauchy-riemann-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1851
+  last: 1851
+  precision: year
+  display: '1851'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jean le Rond d’Alembert
+    role: author
+    basis: unverified
+    note: met the conditions in the 1750s while studying the motion of fluids
+  - name: Augustin-Louis Cauchy
+    role: independent
+    basis: unverified
+    note: used them in his work on complex integration in the following decades
+  - name: Bernhard Riemann
+    role: independent
+    work: doctoral thesis of 1851
+    basis: unverified
+    note: derived the equations as the coordinate form of differentiability
+
+places: []
+
+claims:
+  - id: c1
+    text: "the partial derivative of u with respect to x equals the partial derivative of v with respect to y, and the partial derivative of u with respect to y equals minus that of v with respect to x"
+    kind: theorem
+    scope: "necessary for every complex-differentiable function; sufficient when the four partial derivatives are continuous"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the derivative of a complex function is multiplication by a complex number, a rotation combined with a scaling"
+    kind: theorem
+    scope: "near a point where the derivative is nonzero; the matrix has equal diagonal entries and opposite off-diagonal entries"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the equations can hold at one point without the function being analytic there"
+    kind: theorem
+    scope: "the modulus squared function satisfies them at the origin and nowhere else"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the real and imaginary parts of an analytic function are harmonic"
+    kind: theorem
+    scope: "differentiating the pair gives Laplace's equation in each part; conversely on a simply connected domain every harmonic function has an analytic partner"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "the Jacobian determinant of an analytic map equals the square of the modulus of its derivative"
+    kind: theorem
+    scope: "wherever the equations hold; the map never reverses orientation and collapses area only where the derivative vanishes"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, geometry]
+  difficulty: 3
+  prerequisites: ['050']
+  open_problem: false
+
+licence: text-default

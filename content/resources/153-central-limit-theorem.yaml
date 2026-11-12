@@ -1,0 +1,85 @@
+schema_version: 1
+id: '153'
+slug: central-limit-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1733
+  last: 1733
+  precision: year
+  display: '1733'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1901
+      who: Aleksandr Lyapunov
+      basis: unverified
+      status: attributed
+      note: a proof of the general theorem under explicit moment conditions
+
+people:
+  - name: Abraham de Moivre
+    role: author
+    work: the normal approximation to binomial probabilities in 1733
+    basis: unverified
+  - name: Pierre-Simon Laplace
+    role: independent
+    work: the extension of the approximation to wider classes of sums
+    basis: unverified
+  - name: Aleksandr Lyapunov
+    role: independent
+    work: the proof of the general theorem in 1901
+    basis: unverified
+  - name: Jarl Lindeberg
+    role: independent
+    work: the condition that no single term dominates the sum, isolated in 1922
+    basis: unverified
+  - name: George Pólya
+    role: populariser
+    work: the name central limit theorem, around 1920
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a sum of independent identically distributed observations, centred and divided by its standard deviation, converges in distribution to the standard normal
+    kind: theorem
+    scope: finite positive variance; the convergence is in distribution at every real threshold
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the characteristic function of a sum multiplies, and after standardising only the second-order term survives in the limit
+    kind: proof-sketch
+    scope: the expansion of the logarithm of the characteristic function near zero, which needs uniformity and a continuity argument
+    basis: unverified
+    status: attested
+  - id: c3
+    text: with a hundred tosses the exact probability of fifty heads is zero point zero seven nine five eight nine, and the local normal approximation gives zero point zero seven nine seven eight eight
+    kind: empirical
+    scope: the binomial case at one hundred trials and one half
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the skewness of the standardised sum falls like one over the square root of the number of terms, and a simulation of four thousand batches matched the predicted value
+    kind: empirical
+    scope: independent exponential terms; the measured skewness was zero point two eight four against zero point two eight three
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the finite variance cannot be relaxed while keeping the square root scaling, since heavier tails obey other limit laws and the Cauchy law has no such limit
+    kind: theorem
+    scope: the hypotheses of the theorem; sums of infinite variance converge to other stable laws or not at all
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, limits]
+  difficulty: 4
+  prerequisites: ['151']
+  open_problem: false
+
+licence: text-default

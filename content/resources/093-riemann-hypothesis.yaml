@@ -1,0 +1,52 @@
+schema_version: 1
+id: '093'
+slug: riemann-hypothesis
+tier: generated
+provenance: authored
+reviewed: '2026-11-11'
+
+chronology:
+  first: 1859
+  last: 1859
+  precision: year
+  display: '1859'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Bernhard Riemann
+    role: author
+    work: the 1859 paper on the number of primes
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: every non-trivial zero of the zeta function has real part one half
+    kind: conjecture
+    scope: the Riemann zeta function; stated in 1859 and still open
+    basis: unverified
+    status: attributed
+  - id: c2
+    text: the prime number theorem was proved without the hypothesis
+    kind: theorem
+    scope: 1896, by two independent arguments
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the hypothesis controls the size of the error in the prime counting function
+    kind: theorem
+    scope: conditional on the hypothesis; the error bound follows from it
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [number-theory, primes, analysis]
+  difficulty: 4
+  prerequisites: ['090', '092']
+  open_problem: true
+
+licence: text-default

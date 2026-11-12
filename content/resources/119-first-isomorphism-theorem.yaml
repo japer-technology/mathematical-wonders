@@ -1,0 +1,69 @@
+schema_version: 1
+id: '119'
+slug: first-isomorphism-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1920
+  last: 1920
+  precision: decade
+  display: '1920s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Emmy Noether
+    role: author
+    note: usually credited with the statement
+    basis: unverified
+  - name: van der Waerden
+    role: populariser
+    work: Moderne Algebra
+    note: gave the theorem a wide readership
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The quotient of a group by the kernel of a homomorphism is isomorphic to the image of that homomorphism
+    kind: theorem
+    scope: an isomorphism of groups, not a bijection of underlying sets
+    basis: unverified
+    status: attested
+  - id: c2
+    text: The kernel of a homomorphism is always a normal subgroup
+    kind: theorem
+    scope: automatic normality, which is what makes the quotient available at all
+    basis: unverified
+    status: attested
+  - id: c3
+    text: Every normal subgroup is the kernel of the quotient map, so every normal subgroup is somebody's kernel
+    kind: theorem
+    scope: the converse direction, which lets quotient constructions be recognised and not only built
+    basis: unverified
+    status: attested
+  - id: c4
+    text: An arbitrary homomorphism is a quotient map followed by an isomorphism followed by an inclusion
+    kind: theorem
+    scope: the decomposition into the three stages, with the quotient taken by the kernel
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Rank and nullity for a linear map are the same theorem, giving the dimension of the space as the dimension of the kernel plus the dimension of the image
+    kind: theorem
+    scope: vector spaces; for finite groups the corresponding count is the order of the group as the product of the orders of kernel and image
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

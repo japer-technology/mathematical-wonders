@@ -1,0 +1,74 @@
+schema_version: 1
+id: '037'
+slug: heron-formula
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 100
+  last: 100
+  precision: century
+  display: '1st century'
+  status: attributed
+  basis: unverified
+  region: Alexandria
+  also:
+    - first: 600
+      who: Brahmagupta
+      basis: unverified
+      status: attested
+      note: the cyclic quadrilateral case, which reduces to this formula when one side is zero
+
+people:
+  - name: Heron of Alexandria
+    role: author
+    work: Metrica
+    basis: unverified
+    note: the work is usually dated to the first century; whether he discovered the formula or recorded an older result the surviving text does not settle
+  - name: Brahmagupta
+    role: independent
+    basis: unverified
+    note: gave the area of a cyclic quadrilateral in the seventh century
+
+places: []
+
+claims:
+  - id: c1
+    text: the area of a triangle equals the square root of the semiperimeter times the three amounts by which the semiperimeter exceeds each side
+    kind: theorem
+    scope: three lengths satisfying the strict triangle inequality
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the product under the root is negative exactly when the three lengths form no triangle
+    kind: theorem
+    scope: the sign of the product is the triangle inequality in disguise
+    basis: unverified
+    status: attested
+  - id: c3
+    text: sixteen times the area squared factorises into the four semiperimeter factors
+    kind: theorem
+    scope: the identity obtained from the cosine law by eliminating the cosine between the area formula and the cosine rule
+    basis: unverified
+    status: attested
+  - id: c4
+    text: for a fixed perimeter the equilateral triangle encloses the largest area
+    kind: theorem
+    scope: the three excesses have a fixed sum, so their product is at most the cube of a third of it
+    basis: unverified
+    status: attested
+  - id: c5
+    text: four sides do not determine a quadrilateral, so no function of four sides gives its area, except in the cyclic case
+    kind: theorem
+    scope: a quadrilateral can flex; Brahmagupta's formula needs the extra hypothesis
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, trigonometry, algebra]
+  difficulty: 2
+  prerequisites: ['033', '036']
+  open_problem: false
+
+licence: text-default

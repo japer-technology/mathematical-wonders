@@ -1,0 +1,80 @@
+schema_version: 1
+id: '062'
+slug: gamma-function
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1729
+  last: 1729
+  precision: year
+  display: '1729'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euler
+    role: author
+    work: the letters to Goldbach
+    basis: unverified
+    note: found the interpolation as an infinite product, which rearranges into the integral
+  - name: Legendre
+    role: author
+    work: the letter gamma and the shift
+    basis: unverified
+    note: usually credited with the notation and the shift, early in the nineteenth century
+  - name: Gauss
+    role: independent
+    work: the function capital pi, with pi of n equal to n factorial
+    basis: unverified
+    note: worked at the same time and avoided the shift
+  - name: Weierstrass
+    role: author
+    work: the product form
+    basis: unverified
+    note: later gave a product that makes the poles explicit
+
+places: []
+
+claims:
+  - id: c1
+    text: gamma of z is the integral from zero to infinity of t to the z minus one times e to the minus t
+    kind: definition
+    scope: complex z with real part positive; elsewhere the function is continued by the recursion
+    basis: unverified
+    status: attested
+  - id: c2
+    text: gamma of z plus one equals z times gamma of z
+    kind: theorem
+    scope: integration by parts, with the boundary terms vanishing at both ends
+    basis: unverified
+    status: attested
+  - id: c3
+    text: gamma of n equals n minus one factorial at every positive integer
+    kind: theorem
+    scope: follows from the recursion and gamma of one equal to one
+    basis: unverified
+    status: attested
+  - id: c4
+    text: gamma of one half equals the square root of pi
+    kind: theorem
+    scope: after the substitution t equals u squared, the last step being the Gaussian integral
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the gamma function is the unique log-convex function that extends the factorial
+    kind: theorem
+    scope: the Bohr–Mollerup theorem; log-convexity with the recursion and the value one at one
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 4
+  prerequisites: ['056']
+  open_problem: false
+
+licence: text-default

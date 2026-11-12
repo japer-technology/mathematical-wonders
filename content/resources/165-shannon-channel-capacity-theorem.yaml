@@ -1,0 +1,70 @@
+schema_version: 1
+id: '165'
+slug: shannon-channel-capacity-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1948
+  last: 1949
+  precision: year
+  display: '1948–1949'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Claude Shannon
+    role: author
+    work: the coding theorem for discrete channels in 1948, and the band-limited Gaussian channel the following year
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the capacity of a band-limited channel with additive white Gaussian noise is the bandwidth times the base-two logarithm of one plus the ratio of signal power to noise power
+    kind: theorem
+    scope: a band-limited link with flat Gaussian noise, an average power constraint and a receiver free to filter; the ratio is a power ratio, not decibels
+    basis: unverified
+    status: attested
+  - id: c2
+    text: below capacity a channel carries information with an error probability as small as you like, and above it reliable communication is impossible
+    kind: theorem
+    scope: the coding theorem for discrete channels; an existence statement, which does not say how to build the codes
+    basis: unverified
+    status: attested
+  - id: c3
+    text: capacity is the largest mutual information between input and output over all input distributions
+    kind: definition
+    scope: the general definition of capacity, of which the Gaussian formula is one evaluated case
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the Gaussian formula is what the maximisation of mutual information yields for the band-limited channel, since a Gaussian input achieves the maximum
+    kind: theorem
+    scope: the band-limited channel with Gaussian noise and an average power constraint
+    basis: unverified
+    status: attested
+  - id: c5
+    text: each hertz of bandwidth buys the base-two logarithm of one plus the signal-to-noise ratio in bits per second, so doubling power adds one bit per hertz while doubling bandwidth doubles the rate
+    kind: theorem
+    scope: the high-ratio reading of the formula; at a low ratio the two become nearly interchangeable
+    basis: unverified
+    status: attested
+  - id: c6
+    text: as the bandwidth grows without limit with the noise power per hertz held fixed, capacity tends to the signal power divided by the noise power per hertz, times the base-two logarithm of e, about one point four four two seven times that ratio
+    kind: theorem
+    scope: the wideband limit, in which total noise power rather than bandwidth settles the answer
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [information, computation]
+  difficulty: 4
+  prerequisites: ['162']
+  open_problem: false
+
+licence: text-default

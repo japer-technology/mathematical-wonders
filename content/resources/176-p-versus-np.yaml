@@ -1,0 +1,87 @@
+schema_version: 1
+id: '176'
+slug: p-versus-np
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1956
+  last: 1972
+  precision: year
+  display: '1956–1972'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1971
+      who: Leonid Levin
+      basis: unverified
+      status: attributed
+      note: reached the completeness of satisfiability independently of Cook
+
+people:
+  - name: Kurt Gödel
+    role: author
+    work: the letter to von Neumann in 1956, asking whether difficulty could be measured in steps rather than in principle
+    basis: unverified
+  - name: Stephen Cook
+    role: author
+    work: the proof of 1971 that satisfiability is NP-complete
+    basis: unverified
+  - name: Leonid Levin
+    role: independent
+    work: the same result, reached independently
+    basis: unverified
+  - name: Richard Karp
+    role: independent
+    work: the paper of 1972 showing twenty-one combinatorial problems to be NP-complete
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: it is not known whether every problem whose yes answer can be checked in polynomial time can also be solved in polynomial time
+    kind: conjecture
+    scope: worst-case and asymptotic decision problems; a proof of equality would give an algorithm for every problem in the class
+    basis: unverified
+    status: attributed
+  - id: c2
+    text: satisfiability of Boolean formulas is NP-complete, so one problem carries all of the class
+    kind: theorem
+    scope: the Cook-Levin reduction, which writes a computation history as a Boolean formula of polynomial size
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a deterministic machine is a special case of a nondeterministic one, so the class of problems solvable in polynomial time is contained in the class with polynomial certificates
+    kind: theorem
+    scope: the inclusion is immediate; the question is whether it is strict
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a decision procedure for satisfiability also finds a satisfying assignment by fixing variables one at a time, so search is no harder than decision up to a factor of n
+    kind: theorem
+    scope: self-reduction, which recovers a witness from a yes-or-no oracle
+    basis: unverified
+    status: attested
+  - id: c5
+    text: relativising arguments cannot separate the classes, since there are oracles making them equal and oracles making them differ
+    kind: theorem
+    scope: the result of Baker, Gill and Solovay, which any proof must avoid
+    basis: unverified
+    status: attested
+  - id: c6
+    text: natural proofs rule out a broad family of circuit lower bounds unless certain cryptographic assumptions fail
+    kind: theorem
+    scope: the barrier of Razborov and Rudich, the second constraint on any proof
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [computation, complexity, information]
+  difficulty: 4
+  prerequisites: ['170']
+  open_problem: true
+
+licence: text-default

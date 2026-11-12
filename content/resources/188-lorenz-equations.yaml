@@ -1,0 +1,74 @@
+schema_version: 1
+id: '188'
+slug: lorenz-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1963
+  last: 1963
+  precision: year
+  display: '1963'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Edward Lorenz
+    role: author
+    work: Deterministic nonperiodic flow, 1963
+    basis: unverified
+  - name: Barry Saltzman
+    role: independent
+    work: the seven-equation model of convection in 1962, of which this is a three-variable truncation
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: three coupled first-order equations with quadratic nonlinearity determine the motion, and the right side contains no explicit time
+    kind: definition
+    scope: an autonomous system with three state variables and three fixed parameters
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the system has a pair of nonzero fixed points that exist only when the parameter rho exceeds one
+    kind: theorem
+    scope: the fixed points found by setting the right sides to zero, with the square root requiring a positive argument
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the divergence of the field is a negative constant, so volumes contract everywhere and the flow is dissipative
+    kind: theorem
+    scope: the sum of the three diagonal entries of the Jacobian, which is minus sigma minus one minus beta
+    basis: unverified
+    status: attested
+  - id: c4
+    text: near the origin the linearisation is a saddle, with one contracting direction and two expanding ones, and the quadratic terms fold the orbits back into a bounded region
+    kind: theorem
+    scope: the standard parameters, where the expanding directions would send orbits to infinity without the folding
+    basis: unverified
+    status: attested
+  - id: c5
+    text: two trajectories starting a tiny distance apart separate exponentially, with a largest Lyapunov exponent near zero point eight nine
+    kind: empirical
+    scope: the standard parameters, from a numerical integration with renormalisation over four hundred time units
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a deterministic system with three variables and no noise can be unpredictable, so unpredictability is not evidence of a complicated cause
+    kind: model
+    scope: this truncation of the convection equations, not the atmosphere itself
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [chaos, dynamics, differential-equations]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

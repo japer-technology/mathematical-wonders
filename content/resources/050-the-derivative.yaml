@@ -1,0 +1,79 @@
+schema_version: 1
+id: '050'
+slug: the-derivative
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1669
+  last: 1669
+  precision: year
+  display: '1669'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1684
+      who: Leibniz
+      basis: unverified
+      status: attributed
+      note: an independent calculus of differentials, in the Acta Eruditorum, with the notation that lasted
+
+people:
+  - name: Newton
+    role: author
+    work: De Analysi, circulated from 1669 and printed in 1711
+    basis: unverified
+    note: fluxions treated quantities as flowing and their rates as velocities
+  - name: Leibniz
+    role: independent
+    work: Nova methodus pro maximis et minimis
+    basis: unverified
+  - name: Lagrange
+    role: populariser
+    work: the prime notation
+    basis: unverified
+    note: the prime is his, from the end of the eighteenth century; the limit definition belongs to the nineteenth
+
+places: []
+
+claims:
+  - id: c1
+    text: the derivative is the limit of the difference quotient as the step tends to zero
+    kind: definition
+    scope: a real function on an open interval; the step approaches zero through positive and negative values
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the derivative is the number for which the change is that number times the step plus an error vanishing faster than the step
+    kind: definition
+    scope: an equivalent form of the definition, and the form that generalises
+    basis: unverified
+    status: attested
+  - id: c3
+    text: differentiability forces continuity, and the converse fails
+    kind: theorem
+    scope: the absolute value at the origin is continuous and has no derivative there
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the derivative converts a small input change into the first-order change in the output
+    kind: model
+    scope: linear approximation near a point, with the remainder measuring what the model ignores
+    basis: unverified
+    status: attested
+  - id: c5
+    text: in several variables the number becomes a matrix, the Jacobian
+    kind: theorem
+    scope: the linear approximation defines the derivative wherever a norm exists
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['049']
+  open_problem: false
+
+licence: text-default

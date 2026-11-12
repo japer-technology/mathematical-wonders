@@ -1,0 +1,79 @@
+schema_version: 1
+id: '004'
+slug: euclidean-algorithm
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euclid
+    role: author
+    work: Elements, Book VII, with a division form in Book X
+    basis: unverified
+    note: the entry gives the procedure in the Elements and dates neither the work nor the author
+  - name: Bézout
+    role: author
+    basis: unverified
+    note: the linear combination is usually attributed to him, though the coefficients fall out of the algorithm
+  - name: Lamé
+    role: author
+    basis: unverified
+    note: his theorem of 1844 bounds the number of divisions by five times the decimal digits of the smaller input
+
+places: []
+
+claims:
+  - id: c1
+    text: the greatest common divisor of two integers equals the greatest common divisor of the second and the remainder of the first divided by the second
+    kind: theorem
+    scope: integers with the second positive, so that the remainder exists; the pair may be taken in either order
+    basis: unverified
+    status: attested
+  - id: c2
+    text: each step transports the problem without altering it, because the two pairs have exactly the same common divisors
+    kind: theorem
+    scope: a divisor of both inputs divides the remainder, and a divisor of the second and the remainder divides the first
+    basis: unverified
+    status: attested
+  - id: c3
+    text: termination follows because each remainder is a smaller non-negative integer, and a descending sequence of non-negative integers cannot be infinite
+    kind: theorem
+    scope: the well-ordering of the natural numbers, the principle that also licenses induction
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the last nonzero remainder is the greatest common divisor, and running the divisions backwards gives it as a combination of the two integers
+    kind: theorem
+    scope: the worked pair of one thousand and seventy-one and four hundred and sixty-two, whose answer is twenty-one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: if the greatest common divisor is one, the coefficients give the inverse of the first number modulo the second
+    kind: theorem
+    scope: modular arithmetic; that inverse is the private exponent in RSA key generation
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the quotients along the way are the partial quotients of the continued fraction, so one run of divisions yields the best rational approximations
+    kind: theorem
+    scope: the continued fraction of the ratio of the two inputs
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, number-theory, proof]
+  difficulty: 2
+  prerequisites: ['002', '003']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,72 @@
+schema_version: 1
+id: '066'
+slug: euler-formula
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1748
+  last: 1748
+  precision: year
+  display: '1748'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: Introductio in analysin infinitorum
+    basis: euler1748
+  - name: Gottfried Wilhelm Leibniz
+    role: critic
+    basis: unverified
+    note: held that the logarithm of minus one had to involve imaginary quantities
+  - name: Johann Bernoulli
+    role: critic
+    basis: unverified
+    note: held that the logarithm of minus one was zero, because minus one squared is one
+
+places: []
+
+claims:
+  - id: c1
+    text: "e to the power i x equals cosine x plus i sine x for every real x"
+    kind: theorem
+    scope: "the exponent must be measured in radians; in degrees the identity fails by the factor pi over one hundred and eighty"
+    basis: euler1748
+    status: attested
+  - id: c2
+    text: "the exponential of an imaginary number stays exactly one unit from the origin"
+    kind: theorem
+    scope: "every real x; the point moves anticlockwise round the unit circle"
+    basis: euler1748
+    status: attested
+  - id: c3
+    text: "a point whose velocity is its position turned through a right angle, at constant speed, moves in a circle"
+    kind: theorem
+    scope: "the equation f prime equals i times f with starting value one; the exponential is the only solution"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the cosine addition formula is the multiplication table of the circle"
+    kind: theorem
+    scope: "comparing real parts in the law of exponents for e to the i x times e to the i y"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "a circuit with a capacitor and an inductor can be solved as a network of resistors by using complex impedance"
+    kind: model
+    scope: "sinusoidal steady state; a capacitor has impedance one over i omega C and an inductor has i omega L"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, trigonometry]
+  difficulty: 3
+  prerequisites: ['065']
+  open_problem: false
+
+licence: text-default

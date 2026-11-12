@@ -1,0 +1,75 @@
+schema_version: 1
+id: '236'
+slug: feynman-path-integral
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1933
+  last: 1965
+  precision: year
+  display: '1933–1965'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Paul Dirac
+    role: author
+    work: the 1933 paper on the Lagrangian in quantum mechanics
+    basis: unverified
+    note: he had the essential formula for an infinitesimal interval and did not develop it into a calculus
+  - name: Richard Feynman
+    role: author
+    work: the 1942 thesis and the 1948 paper
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the amplitude for a particle to travel between two points is the sum over all paths of e to the power i times the action of the path divided by h bar'
+    kind: definition
+    scope: 'a formal object until a measure is supplied; the probability is the squared modulus of the amplitude'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'every path passes through exactly one position at an intermediate time, so the propagator composes as an integral over that position of the two half propagators'
+    kind: theorem
+    scope: 'the composition property, which is also the semigroup property of quantum evolution'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'differentiating the composition property with respect to time gives the Schrodinger equation'
+    kind: theorem
+    scope: 'the path integral is the equation written as a convolution of infinitesimal kernels'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the stationary-phase approximation reproduces classical mechanics, because far from the classical path the phase winds through many turns and the contributions cancel'
+    kind: model
+    scope: 'an approximation; the contributing bundle of paths has width of order the square root of h bar'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the exact kernel for a free particle is the square root of m over two pi i h bar T times the exponential of i m times the displacement squared over two h bar T'
+    kind: theorem
+    scope: 'a free particle of mass m; the time-slicing construction reproduces it in one step'
+    basis: unverified
+    status: attested
+  - id: c6
+    text: 'continuing to imaginary time turns the weight into a positive weight, and the path integral becomes the partition function of a statistical system'
+    kind: theorem
+    scope: 't replaced by minus i tau, which gives the Euclidean action'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, analysis]
+  difficulty: 5
+  prerequisites: ['199', '227', '229']
+  open_problem: false
+
+licence: text-default

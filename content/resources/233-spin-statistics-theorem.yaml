@@ -1,0 +1,81 @@
+schema_version: 1
+id: '233'
+slug: spin-statistics-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1931
+  last: 1940
+  precision: year
+  display: '1931–1940'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1939
+      who: Markus Fierz
+      basis: unverified
+      status: attributed
+      note: related conclusions reached a year before the proof
+
+people:
+  - name: Wolfgang Pauli
+    role: author
+    work: the proof of 1940
+    basis: unverified
+  - name: Paul Ehrenfest
+    role: author
+    work: the 1931 argument with Oppenheimer on molecular wavefunctions and nuclear spin
+    basis: unverified
+  - name: J. Robert Oppenheimer
+    role: author
+    work: the 1931 argument with Ehrenfest
+    basis: unverified
+  - name: Markus Fierz
+    role: author
+    work: the related conclusions of 1939
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'integer spin implies bosonic statistics and half-integer spin implies fermionic statistics'
+    kind: theorem
+    scope: 'a Lorentz-invariant theory in four-dimensional Minkowski space, with energy bounded below and fields that commute or anticommute at spacelike separation'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'the theorem is a consistency condition: of the two quantisations only one gives a Hamiltonian bounded below and a causal theory, and the spin of the field selects which'
+    kind: theorem
+    scope: 'a field of definite spin, with a Lorentz-invariant vacuum'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'exchanging two identical particles twice is the identity, so the eigenvalue of the exchange operator is plus one or minus one'
+    kind: theorem
+    scope: 'three spatial dimensions, where the exchange loop can be contracted to a point'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the hydrogen molecule shows the sign in its spectrum: ortho-hydrogen allows only odd rotational quantum numbers and para-hydrogen only even ones, with statistical weights in the ratio three to one'
+    kind: empirical
+    scope: 'two spin-half protons and the antisymmetry of the molecular wavefunction'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'in two spatial dimensions the exchange loop cannot always be contracted, so particles with fractional statistics, called anyons, are possible'
+    kind: theorem
+    scope: 'realised in fractional quantum Hall systems'
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [quantum-mechanics, particle-physics, symmetry]
+  difficulty: 4
+  prerequisites: ['232']
+  open_problem: false
+
+licence: text-default

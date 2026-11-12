@@ -1,0 +1,78 @@
+schema_version: 1
+id: '193'
+slug: newton-second-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1687
+  last: 1687
+  precision: year
+  display: '1687'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1736
+      who: Leonhard Euler
+      basis: unverified
+      status: attributed
+      note: the compact algebraic form F = ma, in Mechanica; the entry says the attribution needs source records
+
+people:
+  - name: Isaac Newton
+    role: author
+    work: the Principia
+    basis: unverified
+  - name: Leonhard Euler
+    role: author
+    work: Mechanica, 1736
+    basis: unverified
+    note: the compact algebraic form is usually credited to him, and the entry says that attribution needs checking
+  - name: Ernst Mach
+    role: critic
+    basis: unverified
+    note: argued that the equation defines force rather than discovering anything about nature
+
+places: []
+
+claims:
+  - id: c1
+    text: the net force on a body equals that body's mass times the acceleration the force produces
+    kind: model
+    scope: an inertial frame, constant mass, and the force taken as the vector sum of every force on that body
+    basis: unverified
+    status: attested
+  - id: c2
+    text: force equals the rate of change of momentum, and the three-symbol form is the case of constant mass
+    kind: model
+    scope: the form that survives when mass changes, as in a rocket burning fuel
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the law is a second-order differential equation, so position and velocity at one moment fix the whole future path
+    kind: theorem
+    scope: given a rule for the forces; the determinism is a property of second-order equations
+    basis: unverified
+    status: attested
+  - id: c4
+    text: in free fall the mass cancels, so all bodies fall with the same acceleration
+    kind: theorem
+    scope: weight proportional to mass, as Newton checked with pendulums of different materials
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the equation defines force rather than discovering anything about nature
+    kind: definition
+    scope: Mach's objection; the entry says the law is empirical when combined with claims about which forces exist
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

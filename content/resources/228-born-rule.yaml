@@ -1,0 +1,73 @@
+schema_version: 1
+id: '228'
+slug: born-rule
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1926
+  last: 1954
+  precision: year
+  display: '1926–1954'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Max Born
+    role: author
+    work: the 1926 paper on the quantum mechanics of collision processes
+    basis: unverified
+    note: the exact wording of the proposal needs primary-source checking
+  - name: Paul Dirac
+    role: author
+    work: transformation theory, which generalised the statement to any observable
+    basis: unverified
+  - name: John von Neumann
+    role: author
+    work: the formulation of the theory in 1932
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the probability of an outcome is the squared modulus of the inner product of its eigenstate with the state'
+    kind: definition
+    scope: 'a postulate, not a theorem of the formalism; the density integrates to one'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'Gleason theorem shows that any probability assignment on the projections of a Hilbert space of dimension three or more, additive on orthogonal families, has this form'
+    kind: theorem
+    scope: 'dimension three and above; dimension two is the exception, where extra assumptions are needed'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'the squared lengths of the projections onto a complete orthonormal set sum to the squared length of the vector, which is why the probabilities add to one'
+    kind: theorem
+    scope: 'Pythagoras in Hilbert space'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'repeated measurements are multinomial, so a channel predicted at probability 0.1 gives about 100 events in 1000, with a spread near 10'
+    kind: empirical
+    scope: 'the rule fixes the spread of the counts as well as the mean'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'summing the probabilities over the outcomes at one station removes any dependence on the setting chosen at the other, so entanglement cannot carry a message faster than light'
+    kind: theorem
+    scope: 'the no-signalling consequence of the rule'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, probability]
+  difficulty: 3
+  prerequisites: ['145', '103']
+  open_problem: false
+
+licence: text-default

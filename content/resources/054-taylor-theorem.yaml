@@ -1,0 +1,78 @@
+schema_version: 1
+id: '054'
+slug: taylor-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1715
+  last: 1715
+  precision: year
+  display: '1715'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Taylor
+    role: author
+    work: Methodus incrementorum directa et inversa
+    basis: unverified
+    note: published the expansion as a tool for finite differences rather than for approximation
+  - name: Maclaurin
+    role: populariser
+    work: Treatise of Fluxions
+    basis: unverified
+    note: the series that carries his name appeared in 1742, though the cases were known earlier to Newton and to Gregory
+  - name: Lagrange
+    role: author
+    work: the remainder form of 1797
+    basis: unverified
+  - name: Cauchy
+    role: author
+    work: another remainder form, in the 1820s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the derivatives at one point determine the function near it, and the remainder measures what the polynomial loses
+    kind: theorem
+    scope: f differentiable one more time than the degree of the polynomial, on an interval containing both points
+    basis: unverified
+    status: attested
+  - id: c2
+    text: among polynomials of degree at most N exactly one has the same derivatives as the function at the centre
+    kind: theorem
+    scope: the coefficients are forced, since the k-th derivative at the centre is k factorial times one coefficient
+    basis: unverified
+    status: attested
+  - id: c3
+    text: smoothness does not guarantee that the remainder tends to zero
+    kind: theorem
+    scope: the function equal to e to the minus one over x squared away from the origin has every derivative zero there
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the cubic expansion of the exponential at one gives two point six six six seven against two point seven one eight two eight
+    kind: empirical
+    scope: with the Lagrange remainder bounded by e over twenty-four
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a Taylor series can diverge outside its radius of convergence, and no rearrangement repairs it
+    kind: theorem
+    scope: the expansion of one over one minus x at two gives one plus two plus four and so on
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 4
+  prerequisites: ['050', '053']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,75 @@
+schema_version: 1
+id: '179'
+slug: sturm-liouville-theory
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1836
+  last: 1836
+  precision: year
+  display: '1836'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1836
+      who: Joseph Liouville
+      basis: unverified
+      status: attributed
+      note: the companion paper in the same journal volume, written independently
+
+people:
+  - name: Jacques Charles François Sturm
+    role: author
+    work: the paper on heat conduction in bars of varying properties, 1836
+    basis: unverified
+  - name: Joseph Liouville
+    role: author
+    work: the companion paper in the same journal volume, 1836
+    basis: unverified
+
+places:
+  - name: Paris
+    role: written
+
+claims:
+  - id: c1
+    text: a second-order equation in self-adjoint form with two boundary conditions produces a discrete sequence of eigenvalues and eigenfunctions orthogonal with respect to a weight
+    kind: theorem
+    scope: the regular case, with the coefficients continuous and the weight positive on a closed interval
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the boundary conditions make the operator symmetric, and symmetry yields real eigenvalues and orthogonal eigenfunctions
+    kind: theorem
+    scope: separated boundary conditions under which the boundary term in the integration by parts vanishes
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the nth eigenfunction has exactly n minus one interior zeros
+    kind: theorem
+    scope: eigenvalues ordered increasingly; this is Sturm's oscillation theorem
+    basis: unverified
+    status: attested
+  - id: c4
+    text: on the unit interval with Dirichlet conditions the eigenfunctions are sine of n pi x and the eigenvalues are n squared pi squared
+    kind: theorem
+    scope: the case of constant coefficients with the weight equal to one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the Rayleigh quotient makes the first eigenvalue the least value of the integral of y prime squared divided by the integral of y squared
+    kind: theorem
+    scope: nonzero admissible functions satisfying the boundary conditions; the quotient equals the eigenvalue only at an eigenfunction
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, eigenvalues, analysis]
+  difficulty: 3
+  prerequisites: ['103']
+  open_problem: false
+
+licence: text-default

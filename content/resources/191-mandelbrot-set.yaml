@@ -1,0 +1,82 @@
+schema_version: 1
+id: '191'
+slug: mandelbrot-set
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1980
+  last: 1980
+  precision: year
+  display: '1980'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Benoit Mandelbrot
+    role: author
+    work: the study of the set in 1980
+    basis: unverified
+  - name: Adrien Douady
+    role: independent
+    work: the 1982 proof that the set is connected, and the description of its complement
+    basis: unverified
+  - name: John Hubbard
+    role: independent
+    work: the same 1982 work with Douady
+    basis: unverified
+  - name: Mitsuhiro Shishikura
+    role: independent
+    work: the theorem that the boundary has Hausdorff dimension two
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the set consists of the complex parameters for which the orbit of zero under squaring and adding the parameter stays bounded
+    kind: definition
+    scope: the parameter plane of the family z squared plus c, with the orbit started at the critical point zero
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the critical orbit stays bounded exactly when the filled Julia set is connected, so a single test on zero classifies the whole family
+    kind: theorem
+    scope: the quadratic family, where zero is the critical point and the derivative vanishes
+    basis: unverified
+    status: attested
+  - id: c3
+    text: once an orbit leaves the disc of radius two it never returns, which gives a finite escape test
+    kind: theorem
+    scope: parameters inside the disc of radius two; the modulus then grows at least as fast as the square at each step
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Douady and Hubbard proved the set is connected, by building a conformal map from its complement to the exterior of the unit disc
+    kind: theorem
+    scope: the connectedness of the Mandelbrot set, which is a theorem rather than a conjecture
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the boundary of the set has Hausdorff dimension two, a theorem of Shishikura
+    kind: theorem
+    scope: the topological boundary of the set, established by Shishikura as a theorem rather than a numerical observation
+    basis: unverified
+    status: attested
+  - id: c6
+    text: whether the set is locally connected, the MLC conjecture, is not settled
+    kind: conjecture
+    scope: local connectedness of the boundary, which the entry says should not be described as though it were proved
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [chaos, dynamics, complex-numbers, geometry]
+  difficulty: 3
+  prerequisites: ['187']
+  open_problem: true
+
+licence: text-default

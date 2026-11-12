@@ -1,0 +1,58 @@
+schema_version: 1
+id: '252'
+slug: price-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1970
+  last: 1970
+  precision: year
+  display: '1970'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: George Price
+    role: author
+    work: the equation published in 1970, devised while working on the evolution of altruism
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the change in the mean trait equals the covariance between offspring number and trait divided by mean offspring number, plus the offspring-weighted average of the within-family change divided by mean offspring number
+    kind: theorem
+    scope: an identity for any trait, any measure of reproductive success and any rule by which parents resemble their offspring
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the first term is selection, large when individuals with more offspring also have more or less of the trait, and the second is transmission
+    kind: definition
+    scope: the reading of the two terms, with no claim about which dominates
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the identity is not an approximation or a model but holds for any numbers, so it cannot be wrong and cannot by itself predict anything
+    kind: theorem
+    scope: an accounting identity, whose content depends on the model supplied for fitness and transmission
+    basis: unverified
+    status: attested
+  - id: c4
+    text: with faithful transmission the change equals the covariance term alone, and with a linear regression of offspring on parent the total is h squared times the selection differential
+    kind: model
+    scope: the breeder's equation, which requires the offspring trait to be a linear regression on the parental trait with slope h squared
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [statistics, emergence, dynamics]
+  difficulty: 3
+  prerequisites: ['148']
+  open_problem: false
+
+licence: text-default

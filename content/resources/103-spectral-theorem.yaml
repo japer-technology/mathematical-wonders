@@ -1,0 +1,77 @@
+schema_version: 1
+id: '103'
+slug: spectral-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1829
+  last: 1855
+  precision: year
+  display: '1829–1855'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    work: the proof that a real symmetric matrix has real eigenvalues
+    basis: unverified
+  - name: Charles Hermite
+    role: author
+    work: the extension to complex Hermitian matrices
+    basis: unverified
+  - name: David Hilbert
+    role: author
+    work: the operator formulation, from work on integral equations
+    basis: unverified
+    note: the entry places this in the first decades of the twentieth century
+  - name: John von Neumann
+    role: author
+    work: the operator formulation, including the spectrum in infinite dimensions
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a self-adjoint operator on a finite-dimensional inner-product space has an orthonormal basis of eigenvectors
+    kind: theorem
+    scope: real or complex scalars, finite dimension; the hypothesis is self-adjointness, not symmetry of entries
+    basis: unverified
+    status: attested
+  - id: c2
+    text: every eigenvalue of a self-adjoint operator is real
+    kind: theorem
+    scope: the adjoint is taken with respect to the inner product
+    basis: unverified
+    status: attested
+  - id: c3
+    text: eigenvectors belonging to distinct eigenvalues are orthogonal
+    kind: theorem
+    scope: self-adjoint operators on a finite-dimensional inner-product space
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a real symmetric matrix attains the maximum of its quadratic form on the unit sphere at an eigenvector, by Lagrange multipliers
+    kind: proof-sketch
+    scope: the variational step that supplies existence of an eigenvector
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a real symmetric matrix factors as Q D Q transpose, with Q orthogonal and D diagonal
+    kind: theorem
+    scope: the spectral decomposition; a complex Hermitian matrix uses a unitary factor
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, eigenvalues, geometry]
+  difficulty: 4
+  prerequisites: ['102']
+  open_problem: false
+
+licence: text-default

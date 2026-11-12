@@ -1,0 +1,69 @@
+schema_version: 1
+id: '070'
+slug: roots-of-unity
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1801
+  last: 1837
+  precision: year
+  display: '1801–1837'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Carl Friedrich Gauss
+    role: author
+    work: Disquisitiones Arithmeticae
+    basis: unverified
+    note: analysed the cyclotomic equation in 1801, showed the regular seventeen-sided polygon is constructible, and stated the general condition
+  - name: Pierre Wantzel
+    role: author
+    basis: unverified
+    note: supplied the converse in 1837, that no other n works
+
+places: []
+
+claims:
+  - id: c1
+    text: "the equation z to the n equals one has exactly n distinct solutions, at equal angles on the unit circle"
+    kind: theorem
+    scope: "n a positive integer; over the reals the count depends on parity, over the complex numbers it is always n"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the roots form a cyclic group of order n under multiplication"
+    kind: theorem
+    scope: "multiplying two roots adds their hours and reduces modulo n"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the sum of all n roots of unity is zero"
+    kind: theorem
+    scope: "n greater than one; multiplying the sum by a primitive root permutes its terms"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "a regular n-sided polygon is constructible with ruler and compass exactly when n is a power of two times a product of distinct Fermat primes"
+    kind: theorem
+    scope: "Gauss proved that the condition suffices; Wantzel proved the converse"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "the roots of unity are the basis of the discrete Fourier transform"
+    kind: theorem
+    scope: "the transform projects a list onto the n equally spaced directions; the filter relation makes it invertible"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, groups]
+  difficulty: 3
+  prerequisites: ['069']
+  open_problem: false
+
+licence: text-default

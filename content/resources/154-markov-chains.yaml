@@ -1,0 +1,72 @@
+schema_version: 1
+id: '154'
+slug: markov-chains
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1906
+  last: 1906
+  precision: year
+  display: 'c. 1906'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Andrey Markov
+    role: author
+    work: chains of dependent trials, introduced around 1906
+    basis: unverified
+  - name: Nicholas Metropolis
+    role: author
+    work: the use of a chain to sample from a distribution in 1953
+    basis: unverified
+  - name: W. K. Hastings
+    role: independent
+    work: the generalisation of the sampling method in 1970
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the next state is conditionally independent of the whole past once the present state is fixed
+    kind: definition
+    scope: a time-homogeneous chain on a state space that contains everything about the past that affects the future
+    basis: unverified
+    status: attested
+  - id: c2
+    text: when the chain is irreducible and aperiodic, the law of the state tends to the stationary distribution from any starting point
+    kind: theorem
+    scope: a stochastic matrix with one eigenvalue of modulus one
+    basis: unverified
+    status: attested
+  - id: c3
+    text: deviations from the stationary distribution shrink like the second largest eigenvalue raised to the number of steps
+    kind: theorem
+    scope: the Perron-Frobenius argument, named rather than proved
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a two-state weather chain settles at two thirds sunny, and a million simulated steps spent zero point six six six four of the time sunny
+    kind: empirical
+    scope: the transition matrix with entries zero point nine, zero point one, zero point two and zero point eight
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the Markov property belongs to the chosen state space rather than to the process, since a single bit fails where a pair of bits succeeds
+    kind: theorem
+    scope: the example with the next bit equal to the sum of the previous two modulo two
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, matrices, eigenvalues]
+  difficulty: 3
+  prerequisites: ['147']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,68 @@
+schema_version: 1
+id: '172'
+slug: halting-problem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1936
+  last: 1936
+  precision: year
+  display: '1936'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Alan Turing
+    role: author
+    work: the proof of 1936, reached as a step towards the decision problem
+    basis: unverified
+  - name: Alonzo Church
+    role: independent
+    work: an equivalent undecidability reached through the lambda calculus at the same time
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: there is no Turing machine which, given a description of a machine and an input, always halts and answers yes exactly when the machine halts on that input
+    kind: theorem
+    scope: about Turing machines it is proved; the reading as a limit on algorithms in general depends on the Church-Turing thesis
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the halting set is computably enumerable, since running the program gives a yes in finite time when it halts, while no certificate of non-halting is available in finite time for every input
+    kind: theorem
+    scope: the partial method of simulation, which lists the halting cases and never stops
+    basis: unverified
+    status: attested
+  - id: c3
+    text: fixing a number of steps makes the question decidable, so the impossibility comes from the absence of a bound rather than from any inability to simulate
+    kind: theorem
+    scope: the bounded question, decidable by simulating that many steps; every individual instance has a definite answer
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a machine built from a supposed decider halts exactly when the decider says it does not, so the decider is refuted on the pair consisting of that machine and its own description
+    kind: proof-sketch
+    scope: the diagonal construction, which assumes the decider is correct on every pair and derives a contradiction
+    basis: unverified
+    status: attested
+  - id: c5
+    text: no general termination checker can exist, and the same argument rules out a perfect detector of malicious software
+    kind: theorem
+    scope: tools that prove termination work on restricted classes or accept false alarms, and real detectors trade coverage against false positives
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [computation, foundations, proof]
+  difficulty: 3
+  prerequisites: ['170']
+  open_problem: false
+
+licence: text-default

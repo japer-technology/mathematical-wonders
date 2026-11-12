@@ -1,0 +1,79 @@
+schema_version: 1
+id: '198'
+slug: conservation-of-angular-momentum
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Isaac Newton
+    role: author
+    work: the Principia
+    basis: unverified
+    note: proved the equal-area proposition as the first proposition of Book I
+  - name: Johannes Kepler
+    role: independent
+    basis: unverified
+    note: the equal-area law, which the entry calls this proposition in astronomical form
+  - name: Emmy Noether
+    role: author
+    basis: unverified
+    note: the 1918 theorem showed that rotational invariance yields a conserved angular momentum
+
+places: []
+
+claims:
+  - id: c1
+    text: for an isolated system, measured about a fixed point, the total angular momentum does not change with time
+    kind: model
+    scope: the net external torque about that point is zero; the statement must name its reference point
+    basis: unverified
+    status: attested
+  - id: c2
+    text: if the net external torque about a point is zero, the angular momentum about that point is constant, as a theorem of Newtonian mechanics resting on the third law
+    kind: theorem
+    scope: internal torques cancel; the law holds in any theory whose action is rotationally invariant
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the moment of inertia is not a property of the body alone, so a skater who draws in her arms spins faster while the angular momentum holds
+    kind: theorem
+    scope: a rigid body about a fixed axis, with angular momentum equal to I omega; the worked case falls from 4.0 to 1.6 kilogram metre squared
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Kepler's second law, equal areas in equal times, is angular momentum conservation for a central force
+    kind: theorem
+    scope: any central force, not only the inverse square
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a cloud collapsing under its own gravity flattens into a disk because it conserves its angular momentum
+    kind: model
+    scope: planetary systems and accretion disks
+    basis: unverified
+    status: attested
+  - id: c6
+    text: a falling cat has zero angular momentum about its centre of mass and lands on its feet by changing shape in sequence
+    kind: empirical
+    scope: the front and rear halves turn against each other; nothing external supplies the rotation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [physics, mechanics, fields]
+  difficulty: 3
+  prerequisites: ['197']
+  open_problem: false
+
+licence: text-default

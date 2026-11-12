@@ -1,0 +1,64 @@
+schema_version: 1
+id: '129'
+slug: euler-characteristic
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1700
+  last: 1700
+  precision: century
+  display: 'mid-18th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    basis: unverified
+    note: the polyhedron formula is his; the entry says the publication history and the priority order need bibliography records
+
+places: []
+
+claims:
+  - id: c1
+    text: for a convex polyhedron the alternating count of vertices, edges and faces is two
+    kind: theorem
+    scope: a finite cell decomposition of a topological ball with no handle; a cube with a square tunnel bored through it gives zero
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the alternating count is the same for every finite decomposition of the same space
+    kind: theorem
+    scope: the value does not depend on how the space is cut into cells
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a closed orientable surface with a given number of handles has characteristic two minus twice that number
+    kind: theorem
+    scope: the sphere gives two, the torus zero and the double torus minus two
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the count equals the number of connected pieces minus the number of independent loops plus the number of enclosed voids
+    kind: theorem
+    scope: for a surface, where no count beyond the second can be nonzero
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a simple connected planar graph has at most three times as many edges as vertices, minus six
+    kind: theorem
+    scope: the complete graph on five vertices has ten edges against a bound of nine, so it cannot be drawn without crossings
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [topology, geometry, invariants]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

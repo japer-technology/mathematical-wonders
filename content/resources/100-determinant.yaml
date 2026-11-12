@@ -1,0 +1,81 @@
+schema_version: 1
+id: '100'
+slug: determinant
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1600
+  last: 1600
+  precision: century
+  display: 'late 17th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Gottfried Leibniz
+    role: author
+    work: expressions written out for eliminating unknowns from equations
+    basis: unverified
+  - name: Seki Takakazu
+    role: independent
+    work: the same expressions, studied in Japan
+    basis: unverified
+    note: the entry says independently of Leibniz
+  - name: Augustin-Louis Cauchy
+    role: author
+    work: the memoir of 1812 that used the word déterminant
+    basis: unverified
+  - name: Arthur Cayley
+    role: author
+    work: the matrix as an object in its own right
+    basis: unverified
+  - name: James Joseph Sylvester
+    role: author
+    work: the matrix as an object in its own right
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the determinant is a sum over all permutations of the sign of the permutation times a product of entries, one from each row and column
+    kind: definition
+    scope: square matrices; the sign is plus one for an even permutation and minus one for an odd one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the determinant is the signed volume of the parallelepiped spanned by the columns
+    kind: definition
+    scope: real matrices; the magnitude is the volume factor and the sign records whether orientation survived
+    basis: unverified
+    status: attested
+  - id: c3
+    text: exactly one function is linear in each column, alternating and one on the identity, and the permutation sum is that function
+    kind: theorem
+    scope: stated with a proof sketch; the three requirements force the formula
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the determinant of a product is the product of the determinants
+    kind: theorem
+    scope: square matrices of the same size
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a zero determinant means dependent columns, no inverse, and a collapse of volume
+    kind: theorem
+    scope: square matrices; the collapse of volume and the failure of invertibility are one event
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, geometry]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,75 @@
+schema_version: 1
+id: '079'
+slug: analytic-continuation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1860
+  last: 1860
+  precision: decade
+  display: '1860s'
+  status: attributed
+  basis: unverified
+  region: Berlin
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    basis: unverified
+    note: extended the factorial to non-integers in the late 1720s, by a device suited to the single function in hand
+  - name: Bernhard Riemann
+    role: author
+    basis: unverified
+    note: continued the zeta function in his 1859 paper; his own approach, from 1851, was geometric, with the function living on a surface
+  - name: Karl Weierstrass
+    role: author
+    work: the Berlin lectures of the 1860s
+    basis: unverified
+    note: treated a function as a power series together with all its continuations; the lectures circulated in students' notes and were published much later
+
+places:
+  - name: Berlin
+    role: taught
+
+claims:
+  - id: c1
+    text: "if two holomorphic functions agree on a set with an accumulation point inside the domain, they agree everywhere on it"
+    kind: theorem
+    scope: "the identity theorem; it has no exceptions"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "a power series can be re-expanded at a nearby point, and repeating this along a path carries the function past the original disk"
+    kind: theorem
+    scope: "when every re-expansion has positive radius and the path stays within the disks; the process can fail"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "continuing the logarithm once around the origin returns its value plus two pi i"
+    kind: theorem
+    scope: "the value depends on the homotopy class of the path"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "the series of z to the power two to the n has the unit circle as a natural boundary"
+    kind: theorem
+    scope: "no continuation exists past any root of unity, and those are dense on the circle"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "the value minus one twelfth belongs to the continued zeta function, not to the divergent sum"
+    kind: theorem
+    scope: "conflating the two is an error hard to unlearn; the sum of the positive integers diverges"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis]
+  difficulty: 3
+  prerequisites: ['071']
+  open_problem: false
+
+licence: text-default

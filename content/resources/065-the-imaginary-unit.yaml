@@ -1,0 +1,82 @@
+schema_version: 1
+id: '065'
+slug: the-imaginary-unit
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1545
+  last: 1545
+  precision: year
+  display: '1545'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Gerolamo Cardano
+    role: author
+    work: Ars Magna
+    basis: unverified
+    note: printed the first published account of square roots of negative quantities in 1545 and treated them as useless
+  - name: Rafael Bombelli
+    role: author
+    work: L'Algebra
+    basis: unverified
+    note: gave the rules for calculating with them and the first serious use of them to extract a real root from an irreducible cubic, in 1572
+  - name: René Descartes
+    role: critic
+    basis: unverified
+    note: gave them the name imaginary in 1637 and meant it as a dismissal
+  - name: Leonhard Euler
+    role: populariser
+    basis: unverified
+    note: was using the letter i for the unit by the 1770s
+  - name: William Rowan Hamilton
+    role: author
+    basis: unverified
+    note: replaced the mystery with the pair construction in 1837
+
+places: []
+
+claims:
+  - id: c1
+    text: "i squared equals minus one is a stipulation rather than an equation waiting to be solved"
+    kind: definition
+    scope: "it specifies how a new symbol behaves; no real number squares to something negative"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "multiplication by i is a quarter turn in the plane"
+    kind: theorem
+    scope: "a real number on the horizontal axis lands on the vertical axis, and two multiplications give a half turn, which is multiplication by minus one"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the pair rule builds a genuine field in which the new symbol squares to minus one"
+    kind: theorem
+    scope: "pairs of reals multiplied as ac minus bd and ad plus bc; the field axioms are inherited from the reals coordinate by coordinate"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "Cardano's formula routes the real root of x cubed equals fifteen x plus four through square roots of negative numbers"
+    kind: theorem
+    scope: "the case with p equal to fifteen and q equal to four, where the radicand is minus one hundred and twenty-one and two imaginary cube roots cancel"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "a calculation with i that ends at a real number is a theorem about the reals"
+    kind: theorem
+    scope: "the complex numbers contain the reals and the pair construction is a genuine field, so the detour is safe"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, complex-numbers, analysis]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

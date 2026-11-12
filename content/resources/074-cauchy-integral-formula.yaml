@@ -1,0 +1,64 @@
+schema_version: 1
+id: '074'
+slug: cauchy-integral-formula
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1830
+  last: 1830
+  precision: decade
+  display: '1830s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    basis: unverified
+    note: obtained the formula in the early 1830s, a few years after the integral theorem, and used it to expand analytic functions in power series
+
+places: []
+
+claims:
+  - id: c1
+    text: "the value of an analytic function at a point equals one over two pi i times the integral of f of z over z minus a around a contour enclosing the point"
+    kind: theorem
+    scope: "the function analytic on and inside a simple closed contour, the point inside, the contour taken anticlockwise"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the value at the centre of a circle is the average of the values on the circle"
+    kind: theorem
+    scope: "every radius small enough to fit inside the domain; the average is over the circle, not the disk"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "an analytic function cannot have a strict maximum of its modulus in the interior of its domain unless it is constant"
+    kind: theorem
+    scope: "the maximum modulus principle, the first consequence of the averaging property"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "an analytic function equals its Taylor series, with radius of convergence at least the distance to the nearest singularity"
+    kind: theorem
+    scope: "a property with no real analogue: a smooth real function need not equal its series"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "the n-th derivative is n factorial over two pi i times the integral of f over z minus a to the power n plus one"
+    kind: theorem
+    scope: "obtained by carrying the derivative under the integral; the estimate behind Liouville's theorem"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis]
+  difficulty: 3
+  prerequisites: ['073']
+  open_problem: false
+
+licence: text-default

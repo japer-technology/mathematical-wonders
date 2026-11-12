@@ -1,0 +1,81 @@
+schema_version: 1
+id: '231'
+slug: canonical-commutation-relation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1925
+  last: 1930
+  precision: year
+  display: '1925–1930'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1925
+      who: Paul Dirac
+      basis: unverified
+      status: attributed
+      note: identified the commutator with the Poisson bracket up to the factor of i h bar
+
+people:
+  - name: Werner Heisenberg
+    role: author
+    work: the 1925 paper that replaced classical variables by arrays
+    basis: unverified
+  - name: Max Born
+    role: author
+    work: the paper with Jordan that year, where the commutator appears with the value i h bar
+    basis: unverified
+  - name: Pascual Jordan
+    role: author
+    work: the paper with Born that year
+    basis: unverified
+  - name: Paul Dirac
+    role: independent
+    work: the 1925 identification with the Poisson bracket
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the commutator of position with its conjugate momentum equals i h bar times the identity operator'
+    kind: definition
+    scope: 'a conjugate pair in one dimension; the identity holds on the domain where both products are defined'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'in the position representation the commutator applied to a smooth test function returns i h bar times the function, because the two derivative terms cancel'
+    kind: theorem
+    scope: 'a proof for the represented operators on a suitable domain, not a derivation from something more basic'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'no finite matrices satisfy the relation: the trace of a commutator vanishes, while the trace of i h bar times the identity does not'
+    kind: theorem
+    scope: 'the Hilbert space must be infinite-dimensional and at least one operator unbounded'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the uncertainty relation follows from the algebra by Cauchy-Schwarz, with the anticommutator giving a real expectation and the commutator an imaginary one'
+    kind: theorem
+    scope: 'any state in the common domain of the two operator products'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the Stone-von Neumann theorem shows that an irreducible representation of the relation for finitely many degrees of freedom is unique up to unitary equivalence'
+    kind: theorem
+    scope: 'the exponentiated form of the relation, proved around 1930'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, linear-algebra]
+  difficulty: 4
+  prerequisites: ['230', '227']
+  open_problem: false
+
+licence: text-default

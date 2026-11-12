@@ -1,0 +1,65 @@
+schema_version: 1
+id: '006'
+slug: euclid-proof-infinitely-many-primes
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euclid
+    role: author
+    work: Elements, Book IX, Proposition 20
+    basis: unverified
+    note: the entry dates neither the work nor the author
+
+places: []
+
+claims:
+  - id: c1
+    text: for any finite list of distinct primes, the product of the list plus one has a prime factor that is not on the list
+    kind: theorem
+    scope: any finite set of primes; the argument needs nothing beyond division with remainder
+    basis: unverified
+    status: attested
+  - id: c2
+    text: prime numbers are more than any assigned multitude, so no finite set contains every prime
+    kind: theorem
+    scope: the formulation in Book IX, which avoids the hypothesis of a completed infinity
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the first five Euclid numbers are prime and the sixth is composite, so the construction yields a prime factor rather than a prime
+    kind: empirical
+    scope: iterating the construction on the first primes; the argument is unaffected either way
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the new prime is no larger than the product plus one, which is an honest bound that grows far faster than the truth
+    kind: theorem
+    scope: a bound by-product; the prime number theorem puts the nth prime at the scale n log n
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the shape of the argument, building from a list an object the list omits, reappears in the diagonal argument of Cantor and in the computable functions of Turing
+    kind: analogy
+    scope: a structural resemblance rather than a genealogy, as the entry says
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [primes, numbers, proof]
+  difficulty: 2
+  prerequisites: ['005']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,74 @@
+schema_version: 1
+id: '032'
+slug: four-colour-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1976
+  last: 1976
+  precision: year
+  display: '1976'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1852
+      who: Francis Guthrie
+      basis: unverified
+      status: attributed
+      note: the problem is conventionally traced to him
+
+people:
+  - name: Francis Guthrie
+    role: author
+    work: the colouring problem
+    basis: unverified
+    note: conventionally traced to 1852; the entry says the attribution needs checked sources
+  - name: Kenneth Appel
+    role: author
+    work: the computer-assisted proof, with Haken
+    basis: unverified
+    note: announced in 1976
+  - name: Wolfgang Haken
+    role: author
+    work: the computer-assisted proof, with Appel
+    basis: unverified
+    note: a later proof by Robertson, Sanders, Seymour and Thomas used a smaller unavoidable set
+
+places: []
+
+claims:
+  - id: c1
+    text: every finite planar map can be coloured with four colours so that regions sharing a boundary segment receive different colours
+    kind: theorem
+    scope: planar and spherical maps; touching at a single point does not count as adjacency
+    basis: unverified
+    status: attested
+  - id: c2
+    text: four colours are sometimes necessary, because the complete graph on four vertices needs four
+    kind: theorem
+    scope: the lower bound; three colours cannot replace four
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a smallest counterexample can be taken to be a triangulation, whose average vertex degree is less than six
+    kind: theorem
+    scope: 'the Euler count: three faces equal two edges, and vertices minus edges plus faces equals two'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: discharging distributes a charge over vertices and faces to force one of a finite list of reducible patterns
+    kind: proof-sketch
+    scope: the shape of the computer-assisted proof; the finite list and its verification are not reproduced
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

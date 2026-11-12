@@ -1,0 +1,75 @@
+schema_version: 1
+id: '040'
+slug: pythagorean-trigonometric-identity
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1700
+  last: 1899
+  precision: century
+  display: '18th–19th centuries'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 100
+      who: Ptolemy
+      basis: unverified
+      status: attested
+      note: the chord tables of the second century are built from relations that do the same work for supplementary angles
+
+people:
+  - name: Ptolemy
+    role: author
+    basis: unverified
+    note: chord tables from the second century, where the same relation lived before sine and cosine were functions of a continuous variable
+
+places: []
+
+claims:
+  - id: c1
+    text: the square of the sine of an angle plus the square of its cosine equals one, for every angle
+    kind: theorem
+    scope: every real angle, and complex values too, where both sides are power series that agree term by term
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the point whose coordinates are the cosine and the sine lies on the unit circle, so only one of the two numbers is free
+    kind: theorem
+    scope: the parametrisation of the circle by a single angle; knowing one value determines the other up to the sign of the quadrant
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the identity is the statement that rotation preserves length
+    kind: theorem
+    scope: the point at angle x is where the first basis point arrives after a rotation, and the sum of squared coordinates is what rotation leaves alone
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a geometry with a different signature gives the hyperbolic identity, cosh squared t minus sinh squared t equals one
+    kind: theorem
+    scope: the contrast with the Euclidean case, where a minus replaces the plus
+    basis: unverified
+    status: attested
+  - id: c5
+    text: differentiating the sum of the squared sine and cosine gives zero everywhere and the value at zero is one, so the identity holds for all angles
+    kind: proof-sketch
+    scope: a proof given the derivative rules for sine and cosine, which come from the power series rather than from the picture
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the identity is a fingerprint of Euclidean geometry written in coordinates
+    kind: analogy
+    scope: the plus sign is the signature of the quadratic form; changing that one sign changes the geometry
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [geometry, trigonometry, analysis]
+  difficulty: 3
+  prerequisites: ['033']
+  open_problem: false
+
+licence: text-default

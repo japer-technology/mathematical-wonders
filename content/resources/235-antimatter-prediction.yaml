@@ -1,0 +1,82 @@
+schema_version: 1
+id: '235'
+slug: antimatter-prediction
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1928
+  last: 1933
+  precision: year
+  display: '1928–1933'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1933
+      who: Patrick Blackett and Giuseppe Occhialini
+      basis: unverified
+      status: attributed
+      note: showers of positive and negative electrons, consistent with pair production
+
+people:
+  - name: Paul Dirac
+    role: author
+    work: the negative-energy solutions of 1928 and the hole theory of 1930
+    basis: unverified
+    note: the hole was first identified with the proton, then with a particle of the electron mass
+  - name: Carl Anderson
+    role: independent
+    work: the cloud-chamber tracks of 1932
+    basis: unverified
+  - name: Patrick Blackett
+    role: independent
+    work: the confirmation of 1933
+    basis: unverified
+  - name: Giuseppe Occhialini
+    role: independent
+    work: the confirmation of 1933
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the spectrum of the free Dirac Hamiltonian is symmetric about zero, with eigenvalues plus E twice and minus E twice'
+    kind: theorem
+    scope: 'a free particle, where E squared equals p squared plus m squared'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'a hole in the filled negative-energy states behaves as a particle with the mass of the electron and the opposite charge'
+    kind: model
+    scope: 'the hole theory, later replaced by the antiparticle field; the conclusion survives the replacement'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'if a spinor solves the Dirac equation in a potential, its charge conjugate solves the equation with the potential reversed, so the antiparticle has the same mass and the opposite charge'
+    kind: theorem
+    scope: 'the standard representation of the gamma matrices'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the positron was found in 1932 as tracks that could only be produced by a positively charged particle with the electron mass'
+    kind: empirical
+    scope: 'cosmic-ray tracks in a cloud chamber'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'a photon of at least twice m c squared can create an electron-positron pair, and a single photon cannot annihilate a pair because energy and momentum cannot both be conserved'
+    kind: theorem
+    scope: 'pair production in the field of a nucleus; the threshold is 1.022 MeV'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, relativity]
+  difficulty: 3
+  prerequisites: ['234', '213', '212']
+  open_problem: false
+
+licence: text-default

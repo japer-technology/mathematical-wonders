@@ -1,0 +1,74 @@
+schema_version: 1
+id: '177'
+slug: picard-lindelof-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1820
+  last: 1920
+  precision: decade
+  display: '1820s–1920s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    work: the existence argument in his lectures of the 1820s
+    basis: unverified
+  - name: Rudolf Lipschitz
+    role: author
+    work: the condition that carries his name, isolated in the 1870s
+    basis: unverified
+  - name: Émile Picard
+    role: author
+    work: successive approximations in the 1890s
+    basis: unverified
+  - name: Ernst Lindelöf
+    role: author
+    work: the sharpening of Picard's argument within a few years
+    basis: unverified
+  - name: Stefan Banach
+    role: author
+    work: the contraction principle of 1922
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: if the slope rule is continuous in time and satisfies a Lipschitz bound in the unknown, the initial value problem has exactly one local solution
+    kind: theorem
+    scope: an open set about the initial point, on an interval whose half-length depends on the Lipschitz constant and on the region
+    basis: unverified
+    status: attested
+  - id: c2
+    text: continuity alone secures existence, while the Lipschitz condition secures uniqueness
+    kind: theorem
+    scope: the two hypotheses do different jobs, and neither is necessary for the statement to hold
+    basis: unverified
+    status: attested
+  - id: c3
+    text: solutions are the fixed points of the Picard operator, which integrates the slope rule and adds the initial value
+    kind: proof-sketch
+    scope: the integral form of the initial value problem, contracted by Banach's principle when the interval is short enough
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the slope rule y prime equals the square root of the absolute value of y has no Lipschitz bound at the origin, and two different solutions leave the same starting point
+    kind: theorem
+    scope: the initial value zero; the steady solution and the one that rises as t squared over four both satisfy the equation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, analysis, proof]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

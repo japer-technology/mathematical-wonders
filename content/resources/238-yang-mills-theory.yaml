@@ -1,0 +1,87 @@
+schema_version: 1
+id: '238'
+slug: yang-mills-theory
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1954
+  last: 1974
+  precision: year
+  display: '1954–1974'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Chen-Ning Yang
+    role: author
+    work: the 1954 paper in Physical Review
+    basis: unverified
+  - name: Robert Mills
+    role: author
+    work: the 1954 paper in Physical Review
+    basis: unverified
+  - name: Wolfgang Pauli
+    role: critic
+    work: the reported mass objection at a seminar
+    basis: unverified
+    note: the account is second-hand and needs a primary source
+  - name: "'t Hooft"
+    role: author
+    work: the demonstration in 1971 that the quantum theory could be renormalised
+    basis: unverified
+  - name: Kenneth Wilson
+    role: author
+    work: the lattice formulation of 1974
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the field strength is built from the gauge potential as F equals d A plus A wedge A, a Lie-algebra-valued two-form'
+    kind: definition
+    scope: 'a connection on a bundle, defined patch by patch; for an abelian group the quadratic term vanishes'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'no expression linear in the potential and its first derivative transforms covariantly for a nonabelian group, so the quadratic term is the smallest addition that works'
+    kind: theorem
+    scope: 'the covariance of the field strength under a gauge transformation'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'the field carries the charge it couples to, so gluons scatter off gluons and the classical equations are nonlinear before any quantum correction'
+    kind: theorem
+    scope: 'a nonabelian gauge group'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the strong coupling measured at the Z mass is 0.1179'
+    kind: empirical
+    scope: 'the reference value used for the one-loop comparison'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'the coupling falls as the scale rises, and a one-loop estimate gives about 0.090 at one thousand GeV'
+    kind: model
+    scope: 'one-loop running with six flavours; quark-threshold and two-loop corrections are omitted'
+    basis: unverified
+    status: attested
+  - id: c6
+    text: 'the energy spectrum of a four-dimensional Yang-Mills theory has a gap above the vacuum, and neither the construction nor the gap has been established'
+    kind: conjecture
+    scope: 'a compact simple gauge group; a Clay Mathematics Institute open problem'
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [quantum-mechanics, particle-physics, symmetry]
+  difficulty: 5
+  prerequisites: ['234']
+  open_problem: true
+
+licence: text-default

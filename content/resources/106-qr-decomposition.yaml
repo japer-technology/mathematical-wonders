@@ -1,0 +1,91 @@
+schema_version: 1
+id: '106'
+slug: qr-decomposition
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1900
+  last: 1900
+  precision: century
+  display: '20th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jørgen Pedersen Gram
+    role: author
+    work: the orthogonalisation the factorisation rests on
+    basis: unverified
+    note: the entry dates this to 1883
+  - name: Erhard Schmidt
+    role: author
+    work: the version of the orthogonalisation for integral equations
+    basis: unverified
+    note: the entry dates this to 1907
+  - name: Alston Householder
+    role: author
+    work: the reflexions that made the factorisation stable without pivoting
+    basis: unverified
+    note: the entry places these in the late 1950s
+  - name: Vera Kublanovskaya
+    role: independent
+    work: the QR algorithm
+    basis: unverified
+    note: the entry dates this to 1961, independently of Francis
+  - name: John Francis
+    role: independent
+    work: the QR algorithm
+    basis: unverified
+    note: the entry dates this to 1961, independently of Kublanovskaya
+
+places: []
+
+claims:
+  - id: c1
+    text: every real matrix with at least as many rows as columns and independent columns factors as Q R, with orthonormal columns in Q and upper triangular R
+    kind: theorem
+    scope: a positive diagonal on R fixes the pair uniquely
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the diagonal entry of R is the distance from a column to the span of the earlier ones, so a vanishing diagonal reports rank deficiency
+    kind: theorem
+    scope: dependent columns admit no factor with a positive diagonal
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the first k columns of Q span the same subspace as the first k columns of A
+    kind: theorem
+    scope: the nested subspaces the factorisation tracks
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the QR algorithm preserves the eigenvalues because each step is an orthogonal similarity, and the iterates converge to triangular form
+    kind: theorem
+    scope: triangular in the complex case and two-by-two block triangular in the real case
+    basis: unverified
+    status: attested
+  - id: c5
+    text: least squares becomes two triangular solves, with better accuracy than forming the normal equations
+    kind: theorem
+    scope: a tall matrix; Householder transformations give a backward-stable computation
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the split depends on the order of the columns, while the nested subspaces it induces do not
+    kind: theorem
+    scope: unlike the singular value decomposition, where no order is imposed on the columns
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, computation]
+  difficulty: 4
+  prerequisites: ['104']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,70 @@
+schema_version: 1
+id: '015'
+slug: golden-ratio
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Euclid
+    role: author
+    work: Elements
+    basis: unverified
+    note: contains the division of a line in extreme and mean ratio, stated geometrically, without singling the ratio out as a named number
+  - name: Pacioli
+    role: author
+    work: De divina proportione, printed in the early sixteenth century
+    basis: unverified
+    note: gave the ratio a theological reading that the mathematics does not require
+
+places: []
+
+claims:
+  - id: c1
+    text: phi is the positive root of x squared minus x minus one, and the same equation rearranged gives phi squared equals phi plus one
+    kind: definition
+    scope: the positive root, because a ratio of lengths is positive; the negative root solves the equation but is not a ratio
+    basis: unverified
+    status: attested
+  - id: c2
+    text: phi is irrational, since a monic quadratic with integer coefficients has no rational root here
+    kind: theorem
+    scope: the rational root theorem would allow only plus or minus one, and neither value is a root
+    basis: unverified
+    status: attested
+  - id: c3
+    text: phi is the fixed point of the map sending x to one plus one over x, and the derivative there has magnitude about nought point three eight two, which is why the iteration converges
+    kind: theorem
+    scope: the contraction factor sets the rate at which each step reduces the error
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the ratio of the diagonal to the side of a regular pentagon is exactly phi
+    kind: theorem
+    scope: the geometry of the regular pentagon, and the coordinates of the icosahedron and dodecahedron
+    basis: unverified
+    status: attested
+  - id: c5
+    text: claims that a particular building uses the ratio are measurement claims about the building, settled by measurement rather than by the algebra
+    kind: empirical
+    scope: the cultural claims about architecture and beauty, which the algebra does not establish
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, geometry, algebra]
+  difficulty: 3
+  prerequisites: ['014']
+  open_problem: false
+
+licence: text-default

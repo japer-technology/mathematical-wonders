@@ -1,0 +1,69 @@
+schema_version: 1
+id: '024'
+slug: catalan-numbers
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1750
+  last: 1750
+  precision: decade
+  display: '1750s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: the problem of counting triangulations of a convex polygon
+    basis: unverified
+    note: the entry does not date it
+  - name: Johann Andreas Segner
+    role: author
+    work: a recurrence for the triangulation count
+    basis: unverified
+    note: answered in the 1750s
+  - name: Eugène Charles Catalan
+    role: independent
+    work: the sequence taken up in 1838
+    basis: unverified
+    note: the eponym stayed, though not for the displayed formula
+
+places: []
+
+claims:
+  - id: c1
+    text: the nth Catalan number equals the central binomial coefficient divided by n plus one
+    kind: theorem
+    scope: n at least zero, with the zeroth Catalan number equal to one; the division leaves a whole number
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Catalan numbers count triangulations of a polygon, balanced bracketings and lattice routes that stay below the diagonal
+    kind: theorem
+    scope: convex polygons with n plus two sides; the counts agree at fourteen for the hexagon
+    basis: unverified
+    status: attested
+  - id: c3
+    text: every Catalan object splits into a left and a right part of the same kind, which gives a convolution recurrence
+    kind: theorem
+    scope: the shared decomposition, exhibited for brackets, triangulations, paths and binary trees
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the closed form comes from solving the quadratic equation satisfied by the generating function
+    kind: theorem
+    scope: the generating function satisfies C equals one plus x times C squared
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['021', '022']
+  open_problem: false
+
+licence: text-default

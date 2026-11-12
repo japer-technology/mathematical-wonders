@@ -1,0 +1,73 @@
+schema_version: 1
+id: '123'
+slug: fundamental-theorem-finite-abelian-groups
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1878
+  last: 1878
+  precision: year
+  display: '1878'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Frobenius
+    role: author
+    work: a paper of 1878 on groups of commuting elements
+    note: the classification is usually credited to Frobenius and Stickelberger jointly
+    basis: unverified
+  - name: Stickelberger
+    role: author
+    work: a paper of 1878 on groups of commuting elements
+    basis: unverified
+  - name: Kronecker
+    role: independent
+    note: proved related results a few years earlier; the boundary between the contributions is not sharp
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the multiset of prime powers depends only on the group
+    kind: theorem
+    scope: both halves, existence and uniqueness; the uniqueness clause is what makes it a classification
+    basis: unverified
+    status: attested
+  - id: c2
+    text: The elementary divisor form and the invariant factor form are both unique, and each determines the other
+    kind: theorem
+    scope: grouping by prime gives elementary divisors; regrouping gives invariant factors where each divides the next
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The number of abelian groups of order n is the product, over the primes, of the number of partitions of each exponent
+    kind: theorem
+    scope: order 360 gives six groups and order 1024 gives forty-two
+    basis: unverified
+    status: attested
+  - id: c4
+    text: An abelian group is a module over the integers, and the theorem is the case of the structure theorem for finitely generated modules over a principal ideal domain
+    kind: theorem
+    scope: the general structure theorem, which also classifies quotients of a free abelian group by a lattice
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Classifying matrices up to similarity and classifying finite abelian groups are the same theorem
+    kind: theorem
+    scope: an exact correspondence, not an analogy, obtained by making a vector space a module over the polynomial ring
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['118']
+  open_problem: false
+
+licence: text-default

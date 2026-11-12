@@ -1,0 +1,65 @@
+schema_version: 1
+id: '026'
+slug: mobius-inversion
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1832
+  last: 1832
+  precision: year
+  display: '1832'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Möbius
+    role: author
+    work: an 1832 paper on inverting series
+    basis: unverified
+    note: introduced the function, and the formula carries his name for that reason
+
+places: []
+
+claims:
+  - id: c1
+    text: a sum of a function over the divisors of a number can be undone by a signed sum over the same divisors weighted by the Möbius function
+    kind: theorem
+    scope: the divisor lattice of the positive integers; either direction of the biconditional implies the other
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the Möbius function is zero on numbers with a repeated prime factor and otherwise plus or minus one according to the number of prime factors
+    kind: definition
+    scope: positive integers; a function whose only job is to cancel
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the sum of the Möbius function over the divisors of a number is one when the number is one and zero otherwise
+    kind: theorem
+    scope: the single identity on which the inversion rests
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the sum of the totients of the divisors of n is n
+    kind: theorem
+    scope: every positive integer; twelve for the case n equals twelve
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the Möbius function is the coefficient sequence of the reciprocal of the zeta function
+    kind: theorem
+    scope: Dirichlet series; the prime number theorem is equivalent to a growth statement about its partial sums
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [algebra, combinatorics, discrete-mathematics]
+  difficulty: 3
+  prerequisites: ['023']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,65 @@
+schema_version: 1
+id: '147'
+slug: law-of-total-probability
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Pierre-Simon Laplace
+    role: populariser
+    work: routine use of the decomposition in inverse-probability calculations
+    note: the entry states the rule has no single discoverer and makes no priority claim for him
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the probability of an event equals the sum over a partition of the probability of the event given each case, weighted by the probability of the case
+    kind: theorem
+    scope: a finite or countably infinite partition into disjoint cases of positive probability
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the law follows from cutting the event into disjoint pieces and applying countable additivity, so it is not a separate principle
+    kind: theorem
+    scope: the partitioning step followed by the definition of conditional probability
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a treatment can be better than another in every severity group and worse overall, because the overall rate is a weighted average with different weights
+    kind: model
+    scope: the thousand-patient hospital comparison, where each treatment serves a different mixture of severities
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the marginal probability of an outcome is the sum of the joint probabilities in its row or column, so marginalisation is this law in tabular form
+    kind: theorem
+    scope: a joint distribution of two variables displayed as a contingency table
+    basis: unverified
+    status: attested
+  - id: c5
+    text: conditioning reweights the space rather than restricting it, and averaging the conditional probability over the cases returns the original measure
+    kind: theorem
+    scope: the indicator case of the tower property of conditional expectation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics]
+  difficulty: 2
+  prerequisites: ['145']
+  open_problem: false
+
+licence: text-default

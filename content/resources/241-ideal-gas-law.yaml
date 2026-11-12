@@ -1,0 +1,79 @@
+schema_version: 1
+id: '241'
+slug: ideal-gas-law
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1662
+  last: 1834
+  precision: year
+  display: '1662–1834'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1670
+      who: Edme Mariotte
+      basis: unverified
+      status: attributed
+      note: the same pressure-volume relation reported in France in the 1670s
+
+people:
+  - name: Robert Boyle
+    role: author
+    work: the report of 1662 that the product of pressure and volume is constant at fixed temperature
+    basis: unverified
+  - name: Jacques Charles
+    role: author
+    work: the study of volume and temperature in the 1780s, left unpublished
+    basis: unverified
+  - name: Joseph Gay-Lussac
+    role: author
+    work: the linear relation between volume and temperature, published in 1802
+    basis: unverified
+  - name: Amedeo Avogadro
+    role: author
+    work: the proposal of 1811 that equal volumes hold equal numbers of molecules
+    basis: unverified
+  - name: Émile Clapeyron
+    role: author
+    work: the combination of the separate pieces into one equation in 1834
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: pressure times volume equals the number of moles times the gas constant times absolute temperature
+    kind: model
+    scope: a dilute gas at equilibrium, with the molecules occupying a negligible fraction of the container and their interactions negligible against their kinetic energy
+    basis: unverified
+    status: attested
+  - id: c2
+    text: pressure times volume equals one third of the number of molecules times the molecular mass times the mean square speed, which equals two thirds of the internal energy
+    kind: theorem
+    scope: a monatomic gas in a cubical box, with collisions between molecules neglected and the three velocity directions equally populated
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the internal energy of a monatomic gas is three halves of the number of moles times the gas constant times temperature
+    kind: theorem
+    scope: the monatomic case only, obtained by comparing the kinetic result with the equation of state
+    basis: unverified
+    status: attested
+  - id: c4
+    text: real gases depart from the law because their molecules occupy volume and attract one another, and van der Waals wrote both corrections into his equation in 1873
+    kind: empirical
+    scope: dense gases and vapours near condensation; air at room temperature stays within a fraction of a per cent of ideal behaviour
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [entropy, physics, mechanics]
+  difficulty: 2
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

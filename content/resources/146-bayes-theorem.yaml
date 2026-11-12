@@ -1,0 +1,62 @@
+schema_version: 1
+id: '146'
+slug: bayes-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1763
+  last: 1763
+  precision: year
+  display: '1763'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Thomas Bayes
+    role: author
+    work: the posthumous essay communicated to the Royal Society
+    basis: unverified
+  - name: Richard Price
+    role: editor
+    work: the communication of the essay in 1763
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the probability of a hypothesis given the evidence equals the probability of the evidence given the hypothesis times the prior, divided by the probability of the evidence
+    kind: theorem
+    scope: conditional probability with both the hypothesis and the evidence of positive probability
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the theorem follows from writing the probability of the overlap in two orders, so it is a consequence of the definition and not an optional rule
+    kind: theorem
+    scope: the identity for the joint probability of two events, rearranged
+    basis: unverified
+    status: attested
+  - id: c3
+    text: a positive test for a condition affecting one per cent of a population raises its probability to about fifteen point four per cent, not to ninety per cent
+    kind: model
+    scope: a hypothetical test with ninety per cent sensitivity and a five per cent false-positive rate
+    basis: unverified
+    status: attested
+  - id: c4
+    text: when several hypotheses compete, the denominator is the law of total probability, the sum of each likelihood times its prior
+    kind: theorem
+    scope: mutually exclusive and exhaustive hypotheses, each of positive probability
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics]
+  difficulty: 2
+  prerequisites: ['145']
+  open_problem: false
+
+licence: text-default

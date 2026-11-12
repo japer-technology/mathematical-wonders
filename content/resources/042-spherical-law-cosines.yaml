@@ -1,0 +1,70 @@
+schema_version: 1
+id: '042'
+slug: spherical-law-cosines
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1400
+  last: 1400
+  precision: century
+  display: '15th century'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Menelaus
+    role: author
+    basis: unverified
+    note: his theorem for spherical triangles returned one arc from three others and served for a millennium
+
+places: []
+
+claims:
+  - id: c1
+    text: the cosine of one side equals the product of the cosines of the other two plus the product of their sines times the cosine of the included angle
+    kind: theorem
+    scope: a spherical triangle on the unit sphere, with each side measured as the angle it subtends at the centre; for radius R replace each side by the side divided by R
+    basis: unverified
+    status: attested
+  - id: c2
+    text: when the included angle is right the last term vanishes and the relation becomes a spherical Pythagoras
+    kind: theorem
+    scope: the right-angled case, where the two cosines are multiplied alone
+    basis: unverified
+    status: attested
+  - id: c3
+    text: for small sides the formula collapses to the planar law of cosines
+    kind: theorem
+    scope: the flat limit, with corrections of order the square of one side times the square of another
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the formula is the dot product of two unit vectors placed at the vertex opposite the third side
+    kind: theorem
+    scope: coordinates on the unit sphere adapted to one vertex, where the second term comes from the perpendicular components
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a spherical triangle can have three right angles, and its excess over two right angles equals its area on the unit sphere
+    kind: theorem
+    scope: the octant cut by the coordinate planes, and the general spherical excess for radius R
+    basis: unverified
+    status: attested
+  - id: c6
+    text: great-circle distance is this formula applied to two latitudes and a difference of longitudes
+    kind: model
+    scope: treating the Earth as a sphere, with the haversine rearrangement for short distances where subtracting nearly equal cosines loses digits
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [geometry, trigonometry]
+  difficulty: 3
+  prerequisites: ['036', '041']
+  open_problem: false
+
+licence: text-default

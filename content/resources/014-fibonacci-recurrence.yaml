@@ -1,0 +1,73 @@
+schema_version: 1
+id: '014'
+slug: fibonacci-recurrence
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1202
+  last: 1202
+  precision: year
+  display: '1202'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Fibonacci
+    role: author
+    work: Liber Abaci of 1202
+    basis: unverified
+    note: introduced the sequence as a model of rabbit breeding; the nickname is a later coinage
+  - name: Binet
+    role: author
+    basis: unverified
+    note: the closed form is named after him, though de Moivre had it a century earlier
+  - name: de Moivre
+    role: author
+    basis: unverified
+    note: had the closed form a century before it was named after Binet
+
+places: []
+
+claims:
+  - id: c1
+    text: the nth Fibonacci number is the sum of the two preceding terms, with initial values zero and one
+    kind: definition
+    scope: n at least two; other texts start at one and one and shift every index
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the pair of consecutive terms is the state, so a fixed linear map carries one pair to the next
+    kind: theorem
+    scope: the sequence is the orbit of a point under repeated application of that map
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the solutions form a two-dimensional vector space, and the roots of r squared equals r plus one control the growth
+    kind: theorem
+    scope: linearity of the recurrence; the larger root governs and the smaller decays
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the nth term is the nearest integer to phi to the n over the square root of five
+    kind: theorem
+    scope: because the other root has absolute value below one
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the number of ways to tile a strip of length n with squares and dominoes follows the same recurrence
+    kind: theorem
+    scope: the first tile is either a square or a domino, which leaves a shorter strip
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [numbers, algebra, combinatorics]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

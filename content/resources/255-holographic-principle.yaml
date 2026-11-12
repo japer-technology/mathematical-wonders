@@ -1,0 +1,74 @@
+schema_version: 1
+id: '255'
+slug: holographic-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1993
+  last: 1995
+  precision: year
+  display: '1993–1995'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jacob Bekenstein
+    role: author
+    work: the argument of 1973 that a black hole's entropy must be proportional to its horizon area
+    basis: unverified
+  - name: Stephen Hawking
+    role: author
+    work: the calculation of 1974 that fixed the constant at one quarter and gave the hole a temperature
+    basis: unverified
+  - name: Gerard 't Hooft
+    role: author
+    work: the conference contribution of 1993 that put the general statement forward
+    basis: unverified
+  - name: Leonard Susskind
+    role: author
+    work: the paper of 1995 that gave the principle its name and the black-hole argument
+    basis: susskind1995
+  - name: Raphael Bousso
+    role: author
+    work: the light-sheet reformulation of 1999
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the entropy of any region of space is bounded by Boltzmann's constant times the area of its boundary divided by four times the square of the Planck length
+    kind: conjecture
+    scope: any region and any state; no general proof exists, and it has been established only in particular settings and argued for by consistency
+    basis: susskind1995
+    status: attributed
+  - id: c2
+    text: a black hole's entropy equals its horizon area divided by four Planck areas, which fixes the constant at one quarter
+    kind: theorem
+    scope: semiclassical black-hole thermodynamics, where the bound is saturated
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the bound follows from a consistency argument, since packing more entropy than the black hole of the same radius would collapse the region and enlarge the horizon beyond it
+    kind: proof-sketch
+    scope: a heuristic that assumes the second law and the area law for black holes, and does not say what the microscopic degrees of freedom are
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the interior of a region is a projection of its boundary data, the way a three-dimensional image is encoded on a flat plate
+    kind: analogy
+    scope: an analogy, and the source of the name, not a description of the mechanism; it does not say that space is two-dimensional
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [entropy, information, gravity, quantum-mechanics]
+  difficulty: 5
+  prerequisites: ['223', '244']
+  open_problem: true
+
+licence: text-default

@@ -1,0 +1,73 @@
+schema_version: 1
+id: '118'
+slug: sylow-theorems
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1872
+  last: 1872
+  precision: year
+  display: '1872'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Sylow
+    role: author
+    work: the theorems of 1872
+    note: published them while groups were still groups of substitutions
+    basis: unverified
+  - name: Frobenius
+    role: author
+    note: simplified the proofs
+    basis: unverified
+  - name: Wielandt
+    role: populariser
+    note: gave the short argument from the fixed-point congruence that textbooks now use
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: If a prime power divides the order of a finite group exactly, the group has a subgroup of that order
+    kind: theorem
+    scope: the top power of each prime dividing the order, not every divisor
+    basis: unverified
+    status: attested
+  - id: c2
+    text: Any two Sylow p-subgroups are conjugate
+    kind: theorem
+    scope: conjugation by elements of the group, so the Sylow subgroups form a single conjugacy class
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The number of Sylow p-subgroups is congruent to one modulo p and divides the part of the order coprime to p
+    kind: theorem
+    scope: the two arithmetic constraints of the third theorem
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The converse of Lagrange's theorem fails, since the alternating group on four letters has no subgroup of order six
+    kind: theorem
+    scope: order twelve, where six divides the order but no subgroup of that order exists
+    basis: unverified
+    status: attested
+  - id: c5
+    text: Every group of order fifteen is cyclic, because both Sylow subgroups are normal and intersect trivially
+    kind: theorem
+    scope: the congruence forces one Sylow subgroup for each prime; the product is then direct
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['114']
+  open_problem: false
+
+licence: text-default

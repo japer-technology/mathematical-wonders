@@ -1,0 +1,90 @@
+schema_version: 1
+id: '049'
+slug: the-limit
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1860
+  last: 1860
+  precision: decade
+  display: '1860s'
+  status: attributed
+  basis: unverified
+  region: Berlin
+  also:
+    - first: 1817
+      who: Bolzano
+      basis: unverified
+      status: attributed
+      note: an inequality argument that anticipates the modern definition, in a pamphlet the entry says went unread
+
+people:
+  - name: Weierstrass
+    role: author
+    work: lectures in Berlin, printed by his students
+    basis: unverified
+    note: usually credited with the definition in the form displayed; the entry says the priority claims need checking
+  - name: Berkeley
+    role: critic
+    work: The Analyst
+    basis: unverified
+    note: mocked the calculus for reasoning with quantities that vanish, and the objection stood for a century
+  - name: Bolzano
+    role: independent
+    work: the 1817 pamphlet
+    basis: unverified
+  - name: Cauchy
+    role: author
+    work: Cours d'analyse
+    basis: unverified
+    note: placed limits at the base of the subject in 1821, before the epsilon-delta form
+  - name: Fréchet
+    role: independent
+    work: metric spaces, from 1906
+    basis: unverified
+
+places:
+  - name: Berlin
+    role: taught
+
+claims:
+  - id: c1
+    text: the limit of f at a is L when every positive tolerance on the output can be met within some positive distance of a
+    kind: definition
+    scope: real-valued functions of a real variable, on a punctured neighbourhood of a; the value at a plays no part
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a function has at most one limit at a point
+    kind: theorem
+    scope: follows from the definition by taking a tolerance below half the separation of two candidate limits
+    basis: unverified
+    status: attested
+  - id: c3
+    text: values along every sequence approaching the point tend to the limit
+    kind: theorem
+    scope: the sequential criterion, equivalent to the definition over the real line
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the definition holds in any metric space once the absolute value is replaced by a distance function
+    kind: theorem
+    scope: Fréchet's metric spaces, from 1906; the definition mentions only a distance
+    basis: unverified
+    status: attested
+  - id: c5
+    text: putting the distance before the tolerance makes the definition far stronger than intended
+    kind: theorem
+    scope: the order of the quantifiers is the content of the definition
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,76 @@
+schema_version: 1
+id: '232'
+slug: pauli-exclusion-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1924
+  last: 1940
+  precision: year
+  display: '1924–1940'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Wolfgang Pauli
+    role: author
+    work: the rule proposed in 1925
+    basis: unverified
+  - name: Edmund Stoner
+    role: author
+    work: the subshell capacity proposed in 1924, which the rule explained
+    basis: unverified
+  - name: Werner Heisenberg
+    role: author
+    work: the treatment of helium in 1926
+    basis: unverified
+  - name: Paul Dirac
+    role: author
+    work: the paper of 1926 on many-electron systems
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: 'the wavefunction of a system of identical fermions changes sign under every transposition of two labels'
+    kind: definition
+    scope: 'the allowed many-particle functions are antisymmetric under exchange'
+    basis: unverified
+    status: attested
+  - id: c2
+    text: 'if two particles occupy the same one-particle state the antisymmetrised wavefunction vanishes everywhere, so no such state exists'
+    kind: theorem
+    scope: 'the determinant form of the antisymmetrised function, where two identical rows make the determinant zero'
+    basis: unverified
+    status: attested
+  - id: c3
+    text: 'a subshell of orbital quantum number l holds 2(2l+1) electrons and a shell of principal quantum number n holds at most 2n squared'
+    kind: theorem
+    scope: 'the counting that gives the row lengths of the periodic table'
+    basis: unverified
+    status: attested
+  - id: c4
+    text: 'the free electron gas gives copper a Fermi energy of 7.05 electronvolts, about 82000 kelvin, so the electron gas is degenerate at room temperature'
+    kind: model
+    scope: 'a conduction electron density of about 8.5 times ten to the 28 per cubic metre'
+    basis: unverified
+    status: attested
+  - id: c5
+    text: 'degeneracy pressure supports a white dwarf against gravity, and the corresponding pressure of neutrons supports a neutron star'
+    kind: model
+    scope: 'the astrophysical consequence of the filling rule'
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [quantum-mechanics, particle-physics, symmetry]
+  difficulty: 3
+  prerequisites: ['227']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,70 @@
+schema_version: 1
+id: '162'
+slug: mutual-information
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1948
+  last: 1949
+  precision: year
+  display: '1948–1949'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Claude Shannon
+    role: author
+    work: the rate of transmission in 1948, and the paper on secrecy in 1949
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the mutual information between two variables equals the entropy of the first plus the entropy of the second minus the entropy of the pair
+    kind: theorem
+    scope: discrete variables on finite or countable alphabets; the same formula holds for continuous variables with differential entropies
+    basis: unverified
+    status: attested
+  - id: c2
+    text: mutual information is symmetric, so one variable tells you as much about the other as the reverse, even when the two live in different alphabets
+    kind: theorem
+    scope: the identity obtained by expanding the joint entropy by the chain rule and exchanging the roles of the two variables
+    basis: unverified
+    status: attested
+  - id: c3
+    text: mutual information is zero exactly when the two variables are independent, and it is never negative
+    kind: theorem
+    scope: the joint distribution compared with the product of its marginals; the departure from a product is what the quantity measures
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the shared quantity cannot exceed either entropy, since knowing one variable cannot resolve more about the other than its own uncertainty allows
+    kind: theorem
+    scope: both bounds, from the same inequality that makes the quantity non-negative
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a system has perfect secrecy exactly when the mutual information between message and ciphertext is zero
+    kind: definition
+    scope: Shannon's definition of perfect secrecy in the 1949 paper on secrecy
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the plug-in estimate of mutual information from a finite sample is biased upward, so a positive value from a small table is weak evidence of dependence
+    kind: empirical
+    scope: finite-sample estimation; the entry asks for an independent statistical check of the claim
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [information, probability, computation]
+  difficulty: 3
+  prerequisites: ['161']
+  open_problem: false
+
+licence: text-default

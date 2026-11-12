@@ -1,0 +1,69 @@
+schema_version: 1
+id: '109'
+slug: principal-component-analysis
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1901
+  last: 1901
+  precision: year
+  display: '1901'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Karl Pearson
+    role: author
+    work: the line or plane of closest fit to a system of points in many dimensions
+    basis: unverified
+  - name: Harold Hotelling
+    role: author
+    work: the form and the name used now, in a paper on analysing a complex of statistical variables
+    basis: unverified
+    note: the entry dates this to 1933
+
+places: []
+
+claims:
+  - id: c1
+    text: the directions of greatest variance are the eigenvectors of the covariance matrix, and the variance along each is the matching eigenvalue
+    kind: theorem
+    scope: the sample covariance matrix of a centred data matrix; it is a theorem, not a modelling assumption
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the covariance matrix is X transpose X over n minus one, of size p by p and symmetric
+    kind: definition
+    scope: each column is centred by subtracting its mean before the matrix is formed
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the components are ordered because each is the maximum of the projected variance subject to unit length
+    kind: theorem
+    scope: the variational argument, with a Lagrange multiplier giving the eigenvalue equation
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the ratio of the first k eigenvalues to the trace is the fraction of variance carried by the first k components
+    kind: theorem
+    scope: the trace of the covariance matrix is the total variance
+    basis: unverified
+    status: attested
+  - id: c5
+    text: rescaling the columns changes the eigenvectors, so variables in different units can be dominated by the largest numerical spread
+    kind: theorem
+    scope: the method measures variance in the units the columns happen to carry
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, statistics]
+  difficulty: 3
+  prerequisites: ['103']
+  open_problem: false
+
+licence: text-default

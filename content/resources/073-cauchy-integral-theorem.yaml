@@ -1,0 +1,62 @@
+schema_version: 1
+id: '073'
+slug: cauchy-integral-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1820
+  last: 1820
+  precision: decade
+  display: '1820s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    basis: unverified
+    note: proved a first version in the 1820s, for integrals around rectangles
+  - name: Édouard Goursat
+    role: author
+    basis: unverified
+    note: removed the assumption that the derivative is continuous
+
+places: []
+
+claims:
+  - id: c1
+    text: "the integral of an analytic function once around a closed contour is zero"
+    kind: theorem
+    scope: "the function differentiable at every point inside and on the contour; the answer is zero in either orientation"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the integral of an analytic function depends on the endpoints of the path, not on the path"
+    kind: theorem
+    scope: "on a simply connected domain, where a complex primitive exists"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the integral of one over z around the unit circle is two pi i"
+    kind: theorem
+    scope: "the single point where the integrand is undefined creates the circulation"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "when the domain has holes, the integral around the outer boundary equals the sum of the integrals around the holes"
+    kind: theorem
+    scope: "all the contours taken in the same sense; stated without a full proof in the entry"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis, topology]
+  difficulty: 3
+  prerequisites: ['072']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,74 @@
+schema_version: 1
+id: '111'
+slug: cayley-hamilton-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1858
+  last: 1878
+  precision: year
+  display: '1858–1878'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Arthur Cayley
+    role: author
+    work: the memoir on the theory of matrices that stated the result
+    basis: unverified
+    note: the entry says he checked the three by three case and expected the general case to follow
+  - name: William Rowan Hamilton
+    role: author
+    work: the four-dimensional case, in work on quaternions
+    basis: unverified
+    note: the entry places this a few years before 1858 but gives no year
+  - name: Ferdinand Georg Frobenius
+    role: author
+    work: the general proof
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the characteristic polynomial of a matrix, evaluated at the matrix, is the zero matrix
+    kind: theorem
+    scope: every square matrix over a commutative ring; no eigenvalues need exist
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the theorem is a statement about dimension, since the powers of the matrix must become dependent
+    kind: theorem
+    scope: the polynomial names a dependence of length n plus one in an n squared dimensional space
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the adjugate identity with matrix coefficients, comparing coefficients of lambda, gives the proof
+    kind: proof-sketch
+    scope: multiplying the k-th relation by A to the k and summing makes the middle sums cancel
+    basis: unverified
+    status: attested
+  - id: c4
+    text: every higher power of the matrix reduces to a combination of the first n powers
+    kind: theorem
+    scope: which makes matrix functions computable in finite terms
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the minimal polynomial divides the characteristic polynomial
+    kind: theorem
+    scope: the factorisation of both determines the sizes of the Jordan blocks
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, eigenvalues]
+  difficulty: 4
+  prerequisites: ['102']
+  open_problem: false
+
+licence: text-default

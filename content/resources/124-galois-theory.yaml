@@ -1,0 +1,81 @@
+schema_version: 1
+id: '124'
+slug: galois-theory
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1831
+  last: 1846
+  precision: year
+  display: '1831–1846'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Galois
+    role: author
+    work: a memoir of 1831
+    note: rejected by the Academy of Sciences and published in 1846, after his death
+    basis: unverified
+  - name: Liouville
+    role: editor
+    note: published the memoir in 1846
+    basis: unverified
+  - name: Abel
+    role: independent
+    note: proved the impossibility of the general quintic in 1824; Ruffini had argued against it in 1799
+    basis: unverified
+  - name: Artin
+    role: author
+    note: with Noether, gave the abstract formulation of the correspondence in the 1920s
+    basis: unverified
+  - name: Noether
+    role: author
+    note: with Artin, gave the abstract formulation of the correspondence in the 1920s
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The Galois group of an extension is the group of automorphisms of the larger field that fix every element of the base field
+    kind: definition
+    scope: composition is the operation; the group records the renamings of the roots that no algebraic relation detects
+    basis: unverified
+    status: attested
+  - id: c2
+    text: For a finite Galois extension, intermediate fields correspond one to one with subgroups of the Galois group, reversing inclusions, and the degree of an intermediate extension equals the order of the corresponding subgroup
+    kind: theorem
+    scope: finite Galois extensions; a subfield is normal over the base field exactly when its subgroup is normal
+    basis: unverified
+    status: attested
+  - id: c3
+    text: A polynomial is solvable by radicals exactly when its Galois group is solvable
+    kind: theorem
+    scope: the pay-off of the correspondence, stated as the third part of the theory
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The order of the Galois group is at most the degree of the extension, with equality exactly for Galois extensions
+    kind: theorem
+    scope: a degree n extension has at most n embeddings into an algebraic closure
+    basis: unverified
+    status: attested
+  - id: c5
+    text: A regular polygon is constructible with compass and straightedge exactly when the count of integers coprime to its number of sides is a power of two
+    kind: theorem
+    scope: constructing the polygon is a tower of quadratic extensions, and the Galois group of the cyclotomic field is the multiplicative group modulo the number of sides
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['113']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,69 @@
+schema_version: 1
+id: '077'
+slug: argument-principle
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: null
+  last: null
+  precision: unknown
+  display: 'unknown'
+  status: unknown
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Augustin-Louis Cauchy
+    role: author
+    basis: unverified
+    note: the principle is his, and it is the geometric reading of his residue calculus
+  - name: Eugène Rouché
+    role: author
+    work: Rouché's theorem
+    basis: unverified
+    note: proved in the 1860s, turning the principle into a practical test for counting zeros by comparing two functions on a contour
+
+places: []
+
+claims:
+  - id: c1
+    text: "the total change in the argument of a function around a closed contour equals two pi times the number of zeros minus the number of poles inside"
+    kind: theorem
+    scope: "meromorphic on and inside the contour, no zeros or poles on it, multiplicities counted"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "a zero makes the image curve cross the origin in the positive sense and a pole in the negative sense"
+    kind: theorem
+    scope: "multiplicity multiplies the effect, so a double zero adds two turns"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "the integral of f prime over f around the contour equals two pi i times the number of zeros minus poles"
+    kind: theorem
+    scope: "the logarithmic derivative; its real part returns to its starting value"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "if one function is smaller in modulus than another on the contour, their sum has as many zeros inside as the larger"
+    kind: theorem
+    scope: "Rouché's theorem, following in one step from the principle"
+    basis: unverified
+    status: attested
+  - id: c5
+    text: "a frequency-response curve encircling a point gives the number of unstable closed-loop poles"
+    kind: model
+    scope: "the Nyquist criterion; described in outline and awaiting an engineering review"
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [complex-numbers, analysis, topology]
+  difficulty: 3
+  prerequisites: ['076']
+  open_problem: false
+
+licence: text-default

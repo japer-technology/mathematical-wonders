@@ -1,0 +1,82 @@
+schema_version: 1
+id: '160'
+slug: fisher-information-cramer-rao-bound
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1922
+  last: 1922
+  precision: year
+  display: '1922'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1945
+      who: C. R. Rao
+      basis: unverified
+      status: attributed
+      note: the variance bound, published independently
+    - first: 1946
+      who: Harald Cramér
+      basis: unverified
+      status: attributed
+      note: the same bound, which is why the names appear in that order and either order is defensible
+
+people:
+  - name: Ronald Fisher
+    role: author
+    work: the information quantity, introduced in 1922
+    basis: unverified
+  - name: C. R. Rao
+    role: independent
+    work: the variance bound of 1945
+    basis: unverified
+  - name: Harald Cramér
+    role: independent
+    work: the variance bound of 1946
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the Fisher information is the variance of the score, the derivative of the log-likelihood with respect to the parameter
+    kind: definition
+    scope: a regular model with a real parameter, where the score has mean zero
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the variance of any unbiased estimator is at least one divided by the Fisher information that the data carry about the parameter
+    kind: theorem
+    scope: unbiased estimators only, at every value of the parameter in an open set
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the bound is Cauchy-Schwarz applied to the score and the estimator, whose covariance with the score is one when the estimator is unbiased
+    kind: proof-sketch
+    scope: the score has mean zero, and a squared covariance cannot exceed the product of the variances
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the bound fails where its hypotheses fail, as the uniform law on zero to theta shows when the support depends on the parameter
+    kind: theorem
+    scope: the regularity condition, whose failure lets an unbiased estimator beat the formal floor
+    basis: unverified
+    status: attested
+  - id: c5
+    text: for regular models the maximum likelihood estimator is asymptotically normal with variance one over the information, so the floor is attained in the limit
+    kind: theorem
+    scope: the asymptotic statement, which makes the bound a description rather than a barrier
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, information]
+  difficulty: 4
+  prerequisites: ['151']
+  open_problem: false
+
+licence: text-default

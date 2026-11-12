@@ -1,0 +1,85 @@
+schema_version: 1
+id: '254'
+slug: black-scholes-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1973
+  last: 1973
+  precision: year
+  display: '1973'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1900
+      who: Louis Bachelier
+      basis: unverified
+      status: attributed
+      note: options priced from a model of what is now called Brownian motion, with arithmetic motion that allows negative prices
+
+people:
+  - name: Fischer Black
+    role: author
+    work: the formula published in the Journal of Political Economy in 1973, with Scholes
+    basis: unverified
+  - name: Myron Scholes
+    role: author
+    work: the same formula of 1973, and the Nobel memorial prize of 1997 with Merton
+    basis: unverified
+  - name: Robert Merton
+    role: independent
+    work: a more general derivation the same year, and the Nobel memorial prize of 1997
+    basis: unverified
+  - name: Louis Bachelier
+    role: independent
+    work: the thesis of 1900, which priced options by an argument close to the modern one
+    basis: unverified
+  - name: Kiyosi Itô
+    role: author
+    work: the stochastic calculus of the 1940s and 1950s that makes the manipulation rigorous
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the value of the option satisfies a linear second-order partial differential equation, parabolic like the heat equation, with no term for the expected return
+    kind: model
+    scope: a European claim, geometric Brownian motion with constant volatility, a constant rate, no dividends and continuous trading without costs
+    basis: unverified
+    status: attested
+  - id: c2
+    text: holding the option and selling a quantity of stock equal to its delta removes the exposure to the stock's direction
+    kind: theorem
+    scope: at that instant, because the two terms in the price change cancel
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the price is the discounted expected payoff under a measure in which the stock drifts at the risk-free rate rather than at its real expected return
+    kind: theorem
+    scope: a complete market, where every claim is replicable and the price is the cost of the replicating strategy
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the European call is worth the stock price times the normal distribution function of d one minus the strike discounted at the risk-free rate times the same function of d two
+    kind: theorem
+    scope: the closed form for a European call with the stated d one and d two
+    basis: unverified
+    status: attested
+  - id: c5
+    text: after the crash of 1987 implied volatility stopped being constant across strikes, so the smile prices the fat tails and jumps the model excludes
+    kind: empirical
+    scope: market prices against the model's assumptions, which marks the boundary of a controlled approximation
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, differential-equations]
+  difficulty: 4
+  prerequisites: ['155', '183']
+  open_problem: false
+
+licence: text-default

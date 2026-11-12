@@ -1,0 +1,73 @@
+schema_version: 1
+id: '127'
+slug: lie-groups-lie-algebras
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1870
+  last: 1890
+  precision: decade
+  display: '1870s–1890s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Sophus Lie
+    role: author
+    note: came to continuous groups from differential equations, through the 1870s and 1880s
+    basis: unverified
+  - name: Wilhelm Killing
+    role: author
+    note: found the list of simple Lie algebras over the complex numbers in the 1880s
+    basis: unverified
+  - name: Élie Cartan
+    role: author
+    work: his thesis of 1894
+    note: put the classification on a firm footing
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: The Lie algebra of a Lie group is the tangent space at the identity, a vector space of the same dimension carrying a bilinear antisymmetric bracket that obeys the Jacobi identity
+    kind: definition
+    scope: for a group of matrices the bracket is the commutator
+    basis: unverified
+    status: attested
+  - id: c2
+    text: The bracket is the second-order term left over when the flows of two generators are composed and undone in turn
+    kind: theorem
+    scope: the first-order terms cancel, and the bracket is forced by the group law
+    basis: unverified
+    status: attested
+  - id: c3
+    text: The algebra determines the group near the identity, and determines the simply connected group outright, every other group with that algebra being a quotient by a discrete subgroup
+    kind: theorem
+    scope: a local correspondence, with one global qualification
+    basis: unverified
+    status: attested
+  - id: c4
+    text: The three infinitesimal rotations satisfy the cyclic bracket relations, and exponentiating one of them gives the matrix of a rotation through an angle
+    kind: theorem
+    scope: the rotation group of three-dimensional space and its skew-symmetric matrices, checked by direct multiplication
+    basis: unverified
+    status: attested
+  - id: c5
+    text: The rotation group and the unit quaternions share the same three-dimensional algebra, and one covers the other twice
+    kind: theorem
+    scope: a rotation through two pi is the identity in one group and minus the identity in the other
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [groups, symmetry, abstract-algebra]
+  difficulty: 4
+  prerequisites: ['110']
+  open_problem: false
+
+licence: text-default

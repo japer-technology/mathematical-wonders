@@ -1,0 +1,65 @@
+schema_version: 1
+id: '107'
+slug: cholesky-decomposition
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1924
+  last: 1924
+  precision: year
+  display: '1924'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: André-Louis Cholesky
+    role: author
+    work: the least-squares adjustment of triangulation networks
+    basis: unverified
+    note: a French artillery officer and geodesist; he died in 1918 and the method was published in 1924
+
+places: []
+
+claims:
+  - id: c1
+    text: a real symmetric positive-definite matrix has a unique lower triangular factor with a positive diagonal whose product with its transpose is the matrix
+    kind: theorem
+    scope: positive definiteness, not symmetry alone, is what keeps the factor real
+    basis: unverified
+    status: attested
+  - id: c2
+    text: a symmetric matrix is positive definite exactly when all its eigenvalues are positive, and exactly when all its leading principal minors are positive
+    kind: theorem
+    scope: the second test is what elimination performs implicitly, since the leading minors are products of the pivots
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the run fails at a specific entry when the matrix is not positive definite, so the factorisation is a decomposition and a test at once
+    kind: theorem
+    scope: a zero eigenvalue leaves no factor with a positive diagonal, and an indefinite matrix has no real factor
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the change of variable by the transpose of L turns the quadratic form into a sum of squares
+    kind: theorem
+    scope: and the change respects the order of the variables, unlike a rotation
+    basis: unverified
+    status: attested
+  - id: c5
+    text: if z has independent unit-variance entries then the covariance of L z is A, and the squared diagonal entry is the variance left after the earlier variables
+    kind: theorem
+    scope: the statistical reading of the factor, which manufactures correlated data from independent noise
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [linear-algebra, matrices, computation]
+  difficulty: 3
+  prerequisites: ['105']
+  open_problem: false
+
+licence: text-default

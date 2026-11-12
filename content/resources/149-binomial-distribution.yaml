@@ -1,0 +1,72 @@
+schema_version: 1
+id: '149'
+slug: binomial-distribution
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1713
+  last: 1713
+  precision: year
+  display: '1713'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jakob Bernoulli
+    role: author
+    work: Ars Conjectandi, published in 1713
+    basis: unverified
+  - name: Abraham de Moivre
+    role: independent
+    work: the approximation of the binomial by a smooth curve in the 1730s
+    basis: unverified
+  - name: Blaise Pascal
+    role: author
+    work: the treatise on the triangle of binomial coefficients
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the probability of exactly k successes in n independent trials is the number of ways to choose the successes, times p to the power k, times one minus p to the power n minus k
+    kind: definition
+    scope: a fixed number of trials, two outcomes per trial, a constant success probability and independence between trials
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the probabilities sum to one, because adding the formula over every count expands p plus one minus p to the n
+    kind: theorem
+    scope: normalisation by the binomial theorem, for every n and every p between zero and one
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the mean is the number of trials times the success probability, and the variance is that product times one minus the probability
+    kind: theorem
+    scope: the indicator decomposition of the count, used instead of manipulating factorials
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the binomial is the distribution of a sum of independent indicators, so its mean and variance follow from the moments of a single trial
+    kind: theorem
+    scope: independent and identically distributed success indicators
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the binomial passes to the Poisson law when the number of trials grows with the product fixed, and to the normal density when the probability stays away from zero and one
+    kind: theorem
+    scope: the two limits, each treated in its own entry
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [probability, statistics, combinatorics]
+  difficulty: 2
+  prerequisites: ['013']
+  open_problem: false
+
+licence: text-default

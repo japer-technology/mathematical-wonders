@@ -1,0 +1,81 @@
+schema_version: 1
+id: '001'
+slug: peano-axioms
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1889
+  last: 1889
+  precision: year
+  display: '1889'
+  status: attested
+  basis: peano1889
+  region: 'Turin'
+  also:
+    - first: 1888
+      who: Richard Dedekind
+      basis: dedekind1888
+      status: attested
+      note: characterised the number sequence as a simply infinite system, a year earlier and independently
+
+people:
+  - name: Giuseppe Peano
+    role: author
+    work: Arithmetices principia, nova methodo exposita
+    basis: peano1889
+  - name: Richard Dedekind
+    role: independent
+    work: Was sind und was sollen die Zahlen?
+    basis: dedekind1888
+
+places:
+  - name: Turin
+    role: written
+
+claims:
+  - id: c1
+    text: a handful of axioms generate addition, multiplication, the infinitude of the primes and every theorem of arithmetic
+    kind: theorem
+    scope: the five axioms, with addition and multiplication defined by recursion rather than assumed
+    basis: peano1889
+    status: attested
+  - id: c2
+    text: induction is both a proof technique and a definition, since the natural numbers are the smallest structure satisfying the other four axioms
+    kind: definition
+    scope: the second-order reading, where induction quantifies over every property of natural numbers
+    basis: peano1889
+    status: attested
+  - id: c3
+    text: the sum of the first n odd numbers is n squared
+    kind: theorem
+    scope: every natural number n, proved by induction with the two recursions kept in step
+    basis: unverified
+    status: attested
+  - id: c4
+    text: written in first-order logic the axioms admit unintended models, structures that satisfy every axiom and still contain infinitely many non-standard numbers beyond the ordinary ones
+    kind: theorem
+    scope: the first-order schema, where compactness guarantees such models exist
+    basis: skolem1934
+    status: attested
+  - id: c5
+    text: a consistent, effectively axiomatised theory strong enough to express arithmetic leaves some true statements unprovable, and cannot prove its own consistency
+    kind: theorem
+    scope: systems of the kind the Peano axioms build; both incompleteness theorems
+    basis: godel1931
+    status: attested
+  - id: c6
+    text: an inductive datatype is a Peano algebra, with structural induction as its matching elimination rule
+    kind: analogy
+    scope: the correspondence between a zero constructor plus a successor constructor and the five sentences
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [foundations, proof, numbers]
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

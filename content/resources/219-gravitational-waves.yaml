@@ -1,0 +1,86 @@
+schema_version: 1
+id: '219'
+slug: gravitational-waves
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1916
+  last: 1918
+  precision: year
+  display: '1916–1918'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the 1916 paper on gravitational waves and the 1918 quadrupole formula
+    basis: unverified
+  - name: Rosen
+    role: author
+    work: the 1936 paper arguing that the waves were a coordinate artefact, later reversed
+    basis: unverified
+  - name: Weber
+    role: independent
+    work: the resonant bars of 1960, whose claimed detections were not reproduced
+    basis: unverified
+  - name: Hulse
+    role: independent
+    work: the binary pulsar found in 1974, which supplied indirect evidence
+    basis: unverified
+  - name: Taylor
+    role: independent
+    work: the binary pulsar found in 1974, whose orbit decays at the predicted rate
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: a gravitational wave is a small perturbation of the metric that propagates at the speed of light
+    kind: definition
+    scope: a weak field about flat spacetime, in the radiation zone, with the physical content in the transverse traceless part
+    basis: unverified
+    status: attested
+  - id: c2
+    text: linearising the field equations about flat spacetime in the Lorenz gauge leaves a wave equation whose characteristics move at c
+    kind: theorem
+    scope: terms quadratic in the perturbation are dropped, and the vacuum equation gives a phase speed and a group speed equal to c
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the radiation is quadrupole, because a monopole term would change the total mass and a dipole term would change the centre of mass
+    kind: theorem
+    scope: conservation of energy forbids the monopole and momentum conservation forbids the dipole, so a spherical collapse radiates nothing
+    basis: unverified
+    status: attested
+  - id: c4
+    text: the 2015 detection recorded a strain of about ten to the minus 21, with the two detectors three thousand kilometres apart and the signal arriving seven milliseconds apart
+    kind: empirical
+    scope: the first direct detection, on 14 September 2015, from a binary black hole merger
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the 2017 neutron-star merger was seen in gravitational waves and in light, which constrains the speed of gravity to about one part in ten to the 15
+    kind: empirical
+    scope: the waves arrived within about 1.7 seconds of the gamma rays after some 130 million light years
+    basis: unverified
+    status: attested
+  - id: c6
+    text: the Hulse–Taylor binary pulsar's orbit decays at the rate the quadrupole formula predicts
+    kind: empirical
+    scope: the indirect evidence found in 1974, before any direct detection
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, gravity, physics]
+  difficulty: 4
+  prerequisites: ['216']
+  open_problem: false
+
+licence: text-default

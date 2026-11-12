@@ -1,0 +1,86 @@
+schema_version: 1
+id: '052'
+slug: fundamental-theorem-calculus
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1670
+  last: 1670
+  precision: year
+  display: '1670'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1669
+      who: Newton
+      basis: unverified
+      status: attributed
+      note: De Analysi, circulated from 1669 and printed in 1711, turned the relation into a method
+
+people:
+  - name: Barrow
+    role: author
+    work: Lectiones geometricae
+    basis: unverified
+    note: contains the inverse relation between tangents and areas in geometric form; Newton learned the problem from him
+  - name: Newton
+    role: independent
+    work: De Analysi
+    basis: unverified
+  - name: Leibniz
+    role: independent
+    work: the calculus of 1684 and the integral sign
+    basis: unverified
+    note: the integral sign appears in his manuscripts in 1675 and in print in 1686
+  - name: Cauchy
+    role: author
+    work: lectures of the 1820s
+    basis: unverified
+    note: gave the theorem a proof from limits
+
+places:
+  - name: Cambridge
+    role: taught
+
+claims:
+  - id: c1
+    text: the integral of a derivative over an interval equals the net change in the function between the endpoints
+    kind: theorem
+    scope: f differentiable on the closed interval with its derivative Riemann integrable there
+    basis: unverified
+    status: attested
+  - id: c2
+    text: differentiating the accumulation function returns the integrand wherever the integrand is continuous
+    kind: theorem
+    scope: the other half of the theorem, the one used to differentiate integrals
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the proof is telescoping, because the increments sum to the difference of the endpoint values
+    kind: proof-sketch
+    scope: with the mean value theorem turning each increment into a derivative times a width
+    basis: unverified
+    status: attested
+  - id: c4
+    text: Riemann sums for three x squared on the interval from zero to two approach eight, the value the antiderivative gives
+    kind: empirical
+    scope: a worked check at ten, a hundred and a thousand subintervals
+    basis: unverified
+    status: attested
+  - id: c5
+    text: a density is the derivative of its distribution function
+    kind: theorem
+    scope: probability, where the theorem converts between the two descriptions of a random variable
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [calculus, analysis, limits]
+  difficulty: 3
+  prerequisites: ['049']
+  open_problem: false
+
+licence: text-default

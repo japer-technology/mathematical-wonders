@@ -1,0 +1,58 @@
+schema_version: 1
+id: '075'
+slug: liouville-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1840
+  last: 1840
+  precision: decade
+  display: '1840s'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Joseph Liouville
+    role: author
+    basis: unverified
+    note: used the result in lectures in the 1840s to show that a doubly periodic function with no poles must be constant
+
+places: []
+
+claims:
+  - id: c1
+    text: "an entire function whose modulus is bounded by a fixed number must be constant"
+    kind: theorem
+    scope: "analytic on the whole plane and bounded there by a single number"
+    basis: unverified
+    status: attested
+  - id: c2
+    text: "the derivative at a point is bounded by the maximum on a circle divided by the radius, so a free choice of radius forces the derivative to zero"
+    kind: theorem
+    scope: "every radius; the bound shrinks like one over the radius while the derivative does not depend on it"
+    basis: unverified
+    status: attested
+  - id: c3
+    text: "a nonconstant polynomial has a zero, because one over it would otherwise be a bounded entire function"
+    kind: theorem
+    scope: "polynomials of positive degree; dividing by the zero and repeating gives a full factorisation"
+    basis: unverified
+    status: attested
+  - id: c4
+    text: "a bounded entire function extends over the point at infinity, and a function analytic on the whole sphere is constant"
+    kind: theorem
+    scope: "the reading through the maximum modulus principle; the plane closed up has no boundary left"
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [complex-numbers, analysis]
+  difficulty: 3
+  prerequisites: ['074']
+  open_problem: false
+
+licence: text-default

@@ -1,0 +1,73 @@
+schema_version: 1
+id: '216'
+slug: einstein-field-equations
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1915
+  last: 1915
+  precision: year
+  display: '1915'
+  status: attributed
+  basis: unverified
+  region: null
+  also:
+    - first: 1915
+      who: David Hilbert
+      basis: unverified
+      status: disputed
+      note: submitted a paper with the same equations in the same month; the priority has been argued by historians ever since
+
+people:
+  - name: Albert Einstein
+    role: author
+    work: the four papers presented to the Prussian Academy in November 1915
+    basis: unverified
+  - name: David Hilbert
+    role: independent
+    work: the paper with the same equations, submitted in the same month
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the field equations equate the Einstein tensor plus the cosmological constant term to the stress-energy tensor, with the factor eight pi G over c to the fourth
+    kind: definition
+    scope: a symmetric rank-two tensor equation, standing for ten equations for the metric; the connection is the Levi-Civita one
+    basis: unverified
+    status: attested
+  - id: c2
+    text: the contracted Bianchi identity makes the left side divergence-free, so conservation of energy and momentum is a consistency condition rather than a separate law
+    kind: theorem
+    scope: an identity holding for any metric, not an assumption about matter
+    basis: unverified
+    status: attested
+  - id: c3
+    text: in a weak, static field with dust at rest the time-time component reduces to Poisson's equation, which fixes the coefficient
+    kind: model
+    scope: a weak field with the time-time metric coefficient written in terms of the Newtonian potential
+    basis: unverified
+    status: attested
+  - id: c4
+    text: ten equations with four identities leave six independent components, two of which describe the two polarisations of a gravitational wave
+    kind: theorem
+    scope: four components constrain the initial data and two propagate
+    basis: unverified
+    status: attested
+  - id: c5
+    text: binary pulsar timing, black hole shadows and the acoustic peaks in the microwave background are fits of measured data to solutions of this equation
+    kind: empirical
+    scope: the comparison of observation with exact and numerical solutions, with the constant and the cosmological parameters as free numbers
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [relativity, gravity, differential-equations]
+  difficulty: 4
+  prerequisites: []
+  open_problem: false
+
+licence: text-default

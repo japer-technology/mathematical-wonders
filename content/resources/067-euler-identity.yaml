@@ -1,0 +1,65 @@
+schema_version: 1
+id: '067'
+slug: euler-identity
+tier: generated
+provenance: authored
+reviewed: '2026-11-11'
+
+chronology:
+  first: 1748
+  last: 1748
+  precision: year
+  display: '1748'
+  status: attested
+  basis: euler1748
+  region: null
+  also:
+    - first: 1714
+      who: Roger Cotes
+      basis: cotes1714
+      status: attested
+      note: the logarithm form of the same relation, in Logometria
+
+people:
+  - name: Leonhard Euler
+    role: author
+    work: Introductio in analysin infinitorum
+    basis: euler1748
+  - name: Roger Cotes
+    role: independent
+    work: Logometria
+    basis: cotes1714
+  - name: David Wells
+    role: critic
+    work: the Mathematical Intelligencer survey of beautiful theorems
+    basis: wells1988
+
+places: []
+
+claims:
+  - id: c1
+    text: e to the power i pi, plus one, equals zero
+    kind: theorem
+    scope: the case x = pi of Euler's formula, which holds for every complex x
+    basis: euler1748
+    status: attested
+  - id: c2
+    text: the exponential of an imaginary number turns into a rotation of the unit circle
+    kind: theorem
+    scope: real x; e to the i x moves anticlockwise with unit modulus
+    basis: euler1748
+    status: attested
+  - id: c3
+    text: the identity joins five fundamental constants
+    kind: analogy
+    scope: a description of the line, not a mathematical claim; 1 and 0 are identities rather than measured constants
+    basis: unverified
+    status: attributed
+
+facets:
+  themes: [numbers, complex-numbers, analysis]
+  difficulty: 2
+  prerequisites: ['066']
+  open_problem: false
+
+licence: text-default

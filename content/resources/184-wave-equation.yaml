@@ -1,0 +1,72 @@
+schema_version: 1
+id: '184'
+slug: wave-equation
+tier: generated
+provenance: authored
+reviewed: '2026-11-12'
+
+chronology:
+  first: 1747
+  last: 1747
+  precision: year
+  display: '1747'
+  status: attributed
+  basis: unverified
+  region: null
+  also: []
+
+people:
+  - name: Jean le Rond d’Alembert
+    role: author
+    work: the memoir on the vibrating string, 1747
+    basis: unverified
+  - name: Leonhard Euler
+    role: critic
+    work: the broader class of admissible initial curves
+    basis: unverified
+  - name: Daniel Bernoulli
+    role: critic
+    work: the claim that every motion is a superposition of harmonics
+    basis: unverified
+
+places: []
+
+claims:
+  - id: c1
+    text: the second rate of change of displacement in time equals the wave speed squared times the Laplacian of displacement
+    kind: definition
+    scope: a uniform undamped medium, with displacement and velocity supplied as initial data
+    basis: unverified
+    status: attested
+  - id: c2
+    text: in one dimension every solution is a sum of one profile travelling right and one travelling left, each preserving its shape
+    kind: theorem
+    scope: d’Alembert's general solution, for profiles smooth enough to be differentiated twice
+    basis: unverified
+    status: attested
+  - id: c3
+    text: the equation factors into two first-order pieces, one for each direction of travel
+    kind: theorem
+    scope: one dimension, in characteristic coordinates; the factorisation fails in three
+    basis: unverified
+    status: attested
+  - id: c4
+    text: a disturbance travels at the fixed speed of the medium and never faster, so a point stays still until the front arrives
+    kind: theorem
+    scope: finite propagation speed, which follows from the characteristics
+    basis: unverified
+    status: attested
+  - id: c5
+    text: the equation needs two pieces of initial data and is unchanged under reversal of time
+    kind: theorem
+    scope: displacement and velocity, which is why a film of a wave looks plausible played backwards
+    basis: unverified
+    status: attested
+
+facets:
+  themes: [differential-equations, analysis, physics]
+  difficulty: 3
+  prerequisites: ['183']
+  open_problem: false
+
+licence: text-default
