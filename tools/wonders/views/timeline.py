@@ -183,7 +183,7 @@ def render(ctx) -> list[Path]:
   aria-label="Timeline in two panels. Before 1500: {len(early)} wonders. 1500 to the present: {len(late)} wonders. Each mark is a wonder; the table below lists them all.">
   <style>
     .tl-axis-line {{ stroke: #c9c1b4; stroke-width: 1; }}
-    .tl-panel-title {{ font: 600 10px system-ui, sans-serif; fill: #8d857a; letter-spacing: .14em; text-transform: uppercase; }}
+    .tl-panel-title {{ font: 600 10px system-ui, sans-serif; fill: #6d665d; letter-spacing: .14em; text-transform: uppercase; }}
     text {{ font: 11px system-ui, sans-serif; fill: #6d665d; }}
     .tl-attested {{ fill: #7c1f24; stroke: none; }}
     .tl-attributed {{ fill: none; stroke: #7c1f24; stroke-width: 1.4; }}
@@ -191,6 +191,17 @@ def render(ctx) -> list[Path]:
     .tl-traditional {{ fill: #b08a3e; stroke: none; }}
     .tl-unknown {{ fill: #8d857a; stroke: none; }}
     a:hover circle, a:focus circle {{ stroke: #171512; stroke-width: 1.6; }}
+    @media (prefers-color-scheme: dark) {{
+      .tl-axis-line {{ stroke: #3a424b; }}
+      text {{ fill: #b9c0c7; }}
+      .tl-panel-title {{ fill: #8d949c; }}
+      .tl-attested {{ fill: #e0797f; }}
+      .tl-attributed {{ stroke: #e0797f; }}
+      .tl-disputed {{ stroke: #7aa7d4; }}
+      .tl-traditional {{ fill: #d8ab57; }}
+      .tl-unknown {{ fill: #9aa2aa; }}
+      a:hover circle, a:focus circle {{ stroke: #eae6dc; }}
+    }}
   </style>
   <g transform="translate(0,10)">{panel_a}</g>
   <g transform="translate(0,{10 + height_a + gap})">{panel_b}</g>
@@ -219,7 +230,9 @@ def render(ctx) -> list[Path]:
   {_legend()}
   <section class="tl-list">
     <h2>In order</h2>
+    <div class="tl-scroll">
     {_table(dated, href)}
+    </div>
   </section>
   {_undated(undated, href)}
   <nav class="entry-nav" aria-label="Ordering views">

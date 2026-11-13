@@ -3,7 +3,7 @@
   "book": {
     "title": "256 Mathematical Wonders",
     "subtitle": "Beautiful connections that reveal how mathematics, information and reality fit together",
-    "author": "Eric Mourant",
+    "author": "Eric Mourant +AI",
     "edition": "First edition",
     "language": "en-AU"
   },
@@ -508,7 +508,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1147,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -621,7 +621,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1131,
+        "word_count": 1135,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -724,7 +724,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1145,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14595,7 +14595,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1157,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15041,7 +15041,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1085,
+        "word_count": 1089,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15159,7 +15159,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1136,
+        "word_count": 1142,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15267,7 +15267,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1113,
+        "word_count": 1115,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15379,7 +15379,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1115,
+        "word_count": 1119,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15491,7 +15491,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1119,
+        "word_count": 1123,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15598,7 +15598,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1093,
+        "word_count": 1097,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29370,7 +29370,7 @@
   "stats": {
     "entries": 256,
     "parts": 16,
-    "words": 284244,
+    "words": 284286,
     "by_kind": {
       "math": 166,
       "mixed": 18,

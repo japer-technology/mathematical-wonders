@@ -130,7 +130,23 @@ def render(ctx) -> list[Path]:
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" role="img" '
            f'style="width:100%;height:auto" '
            f'aria-label="Connection map of {n} wonders and {len(edges)} links. '
-           f'Across: the part of the book. Down: the date. A table of hubs follows.">']
+           f'Across: the part of the book. Down: the date. A table of hubs follows.">',
+           '<style>'
+           '.cg-rule line{stroke:#e3dbcd;stroke-width:.8}'
+           '.cg-rule .cg-break{stroke:#b9ad99;stroke-width:1.5}'
+           '.cg-rule text{font:10px system-ui,sans-serif;fill:#6d665d}'
+           '.cg-edges line{stroke:#b7ad9c;stroke-width:.6;stroke-opacity:.38}'
+           '.cg-nodes circle{stroke:#fbf8f2;stroke-width:.7}'
+           '.cg-label{font:9px system-ui,sans-serif;fill:#6d665d}'
+           '@media (prefers-color-scheme:dark){'
+           '.cg-rule line{stroke:#262d34}'
+           '.cg-rule .cg-break{stroke:#3d464f}'
+           '.cg-rule text{fill:#98a0a8}'
+           '.cg-edges line{stroke:#3a424b}'
+           '.cg-nodes circle{stroke:#14161a}'
+           '.cg-label{fill:#98a0a8}'
+           '}'
+           '</style>']
 
     svg.append('<g class="cg-rule">')
     for numeral in numerals:
@@ -226,21 +242,6 @@ def render(ctx) -> list[Path]:
         title=f"The connection map — {ctx.book.title}",
         description=f"{n} wonders and {len(edges)} links: part across, date down.",
         canonical=ctx.url("graph/"), depth=1, body=body, page_class="wide",
-        extra_head="""<style>
-  .cg-rule line { stroke: #e3dbcd; stroke-width: .8; }
-  .cg-rule .cg-break { stroke: #b9ad99; stroke-width: 1.5; }
-  .cg-rule text { font: 10px system-ui, sans-serif; fill: #8d857a; }
-  .cg-edges line { stroke: #b7ad9c; stroke-width: .6; stroke-opacity: .38; }
-  .cg-nodes circle { stroke: #fbf8f2; stroke-width: .7; }
-  .cg-label { font: 9px system-ui, sans-serif; fill: #6d665d; }
-  @media (prefers-color-scheme: dark) {
-    .cg-rule line { stroke: #262d34; }
-    .cg-rule .cg-break { stroke: #3d464f; }
-    .cg-edges line { stroke: #3a424b; }
-    .cg-nodes circle { stroke: #14161a; }
-    .cg-label { fill: #98a0a8; }
-  }
-</style>""",
     )
 
     written: list[Path] = []

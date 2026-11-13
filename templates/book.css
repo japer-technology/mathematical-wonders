@@ -329,6 +329,8 @@ body.wide article > p { max-width: 42rem; }
   vertical-align: top;
 }
 .tl-table th:first-child, .tl-table td:first-child { width: 8.5rem; }
+.tl-scroll { overflow-x: auto; }
+.tl-scroll .tl-table { min-width: 34rem; }
 .tl-table td.tl-year { font-variant-numeric: tabular-nums; color: var(--muted); }
 .tl-table code { font-size: .8rem; color: var(--muted); }
 .tl-undated ul { list-style: none; margin: .6rem 0 0; padding: 0; columns: 2; column-gap: 2rem; font-size: .92rem; }

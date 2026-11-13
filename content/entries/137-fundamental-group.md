@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1113
+  word_count: 1115
   sections:
     - the-wonder
     - the-expression
@@ -172,7 +172,9 @@ the line. The line is contractible, so the lift is homotopic to a constant path,
 and composing that homotopy with the exponential map gives a homotopy from
 $\omega$ to the constant loop. Hence
 
-$$\pi_{1}(S^{1})\cong\mathbb{Z}.$$
+$$
+\pi_{1}(S^{1})\cong\mathbb{Z}.
+$$
 
 The same lifting argument, with the plane covering the torus, gives
 $\pi_{1}(T^{2})\cong\mathbb{Z}\oplus\mathbb{Z}$: a loop is recorded by the two

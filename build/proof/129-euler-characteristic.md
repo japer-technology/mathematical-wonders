@@ -2,7 +2,7 @@
 title: "256 Mathematical Wonders"
 subtitle: "Beautiful connections that reveal how mathematics, information and reality fit together"
 short_title: "256 Mathematical Wonders"
-author: "Eric Mourant"
+author: "Eric Mourant +AI"
 edition: "First edition"
 edition_number: "1"
 year: "2026"

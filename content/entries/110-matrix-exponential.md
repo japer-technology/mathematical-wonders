@@ -154,7 +154,7 @@ The exponential converts an infinitesimal rule into a finite one. Differentiate
 the series term by term:
 
 $$
-rac{d}{dt}e^{At}=\sum_{n\ge1}rac{A^nt^{n-1}}{(n-1)!}=A\,e^{At}.
+\frac{d}{dt}e^{At}=\sum_{n\ge1}\frac{A^nt^{n-1}}{(n-1)!}=A\,e^{At}.
 $$
 
 The same computation with the factor on the left gives $e^{At}A$, since $A$

@@ -137,7 +137,7 @@ printer's template.**
 - **No ISBN is assigned or invented.** `book.yaml` has `isbn: ""`; the colophon
   omits the line entirely when it is empty. When an ISBN exists, put it there and
   it will appear in the colophon, the EPUB package and the print cover.
-- **Copyright line** reads "© 2026 Eric Mourant. All rights reserved." — an
+- **Copyright line** reads "© 2026 Eric Mourant +AI. All rights reserved." — an
   assertion of authorship, not a registration. Change it in `book.yaml` if a
   publisher or a licence takes precedence.
 - **Text licence is undecided.** Nothing in this repository grants rights to the

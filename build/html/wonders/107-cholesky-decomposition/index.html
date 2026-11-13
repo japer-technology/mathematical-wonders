@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>107 · Cholesky decomposition — 256 Mathematical Wonders</title>
 <meta name="description" content="Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half.">
-<meta name="author" content="Eric Mourant">
+<meta name="author" content="Eric Mourant +AI">
 <link rel="canonical" href="https://ericmourant.xyz/mw/wonders/107-cholesky-decomposition/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
@@ -34,7 +34,7 @@
 <h3 id="the-wonder">The wonder</h3>
 <p>Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half. In exchange it acquires a property that ordinary elimination lacks: the quantities it divides by, and the quantities it puts under a square root, are all positive when the matrix is positive definite, and the run fails at a specific entry when the matrix is not. The failure is information rather than a wrong answer returned quietly, so the factorisation is a decomposition and a test at once.</p>
 <h3 id="the-expression">The expression</h3>
-<p>For a real symmetric positive-definite matrix there is a lower triangular <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> with positive diagonal entries for which <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>L</mi><msup><mi>L</mi><mrow><mi>o</mi><mi>p</mi></mrow></msup></mrow><annotation encoding="application/x-tex">A=LL^{    op}</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> is unique. Symmetric means <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mrow><mi>o</mi><mi>p</mi></mrow></msup><mo>=</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{    op}=A</annotation></semantics></math>, and positive definite means <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mrow><mi>o</mi><mi>p</mi></mrow></msup><mi>A</mi><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^{    op}Ax&gt;0</annotation></semantics></math> for every nonzero <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Requiring the diagonal to be positive is what removes the ambiguity; without it, each diagonal entry could be negated independently.</p>
+<p>For a real symmetric positive-definite matrix there is a lower triangular <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> with positive diagonal entries for which <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>L</mi><msup><mi>L</mi><mi>⊤</mi></msup></mrow><annotation encoding="application/x-tex">A=LL^{\top}</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> is unique. Symmetric means <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>⊤</mi></msup><mo>=</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{\top}=A</annotation></semantics></math>, and positive definite means <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mi>⊤</mi></msup><mi>A</mi><mi>x</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x^{\top}Ax&gt;0</annotation></semantics></math> for every nonzero <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. Requiring the diagonal to be positive is what removes the ambiguity; without it, each diagonal entry could be negated independently.</p>
 <p>The condition can be tested before factorising. A symmetric matrix is positive definite exactly when all its eigenvalues are positive, and exactly when all its leading principal minors are positive. The second test is what elimination performs implicitly, since the leading minors are the products of the pivots.</p>
 <p>A positive semidefinite matrix with a zero eigenvalue has no factor with a positive diagonal, because some pivot would be zero; an indefinite matrix has no real factor at all.</p>
 <h3 id="the-meaning">The meaning</h3>
@@ -102,7 +102,7 @@
 </article>
 </main>
 <footer class="colophon">
-  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
   <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
 </footer>
 </body>

@@ -53,7 +53,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1093
+  word_count: 1097
   sections:
     - the-wonder
     - the-expression
@@ -100,7 +100,9 @@ For a closed, connected, oriented manifold $M$ of dimension $n$, and for each
 integer $k$, there is an isomorphism between $H_{k}(M;\mathbb{Z})$ and
 $H^{n-k}(M;\mathbb{Z})$. The map is the cap product with the fundamental class,
 
-$$-\cap[M]:H^{n-k}(M;\mathbb{Z})\longrightarrow H_{k}(M;\mathbb{Z}).$$
+$$
+-\cap[M]:H^{n-k}(M;\mathbb{Z})\longrightarrow H_{k}(M;\mathbb{Z}).
+$$
 
 The hypotheses are not decoration. Closed means compact without boundary;
 connected makes the fundamental class a single generator rather than one per
@@ -184,7 +186,9 @@ needs.
 A numerical consequence follows. Duality gives $b_{k}=b_{n-k}$, so when $n$ is odd
 the Betti numbers cancel in pairs in the alternating sum:
 
-$$\chi(M)=\sum_{k=0}^{n}(-1)^{k}b_{k}=0.$$
+$$
+\chi(M)=\sum_{k=0}^{n}(-1)^{k}b_{k}=0.
+$$
 
 Every closed odd-dimensional manifold has Euler characteristic zero.
 

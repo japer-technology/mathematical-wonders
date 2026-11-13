@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1115
+  word_count: 1119
   sections:
     - the-wonder
     - the-expression
@@ -172,7 +172,9 @@ Triangulate the surface of a tetrahedron: four vertices, six edges, four
 triangular faces, no solid. Orient each edge from the lower-indexed vertex to the
 higher, and each face by the order of its vertices. The chain complex is
 
-$$0\longrightarrow\mathbb{Z}^{4}\xrightarrow{\partial_{2}}\mathbb{Z}^{6}\xrightarrow{\partial_{1}}\mathbb{Z}^{4}\longrightarrow 0.$$
+$$
+0\longrightarrow\mathbb{Z}^{4}\xrightarrow{\partial_{2}}\mathbb{Z}^{6}\xrightarrow{\partial_{1}}\mathbb{Z}^{4}\longrightarrow 0.
+$$
 
 The map $\partial_{1}$ sends an edge to head minus tail, so its image is spanned
 by differences of vertices and its rank is three. The kernel of $\partial_{1}$
@@ -187,7 +189,9 @@ $H_{0}=\mathbb{Z}$ because the surface is connected, and
 $H_{2}=\ker\partial_{2}=\mathbb{Z}$ because no 3-simplices exist and the kernel
 has dimension $4-3=1$. The Betti numbers are $1$, $0$ and $1$, and
 
-$$\chi=4-6+4=2=1-0+1.$$
+$$
+\chi=4-6+4=2=1-0+1.
+$$
 
 The count of cells and the count of holes agree, as the Euler–Poincaré formula
 requires. For the circle, one vertex and one edge give $\partial_{1}=0$, so

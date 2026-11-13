@@ -99,8 +99,8 @@ and a test at once.
 ### The expression
 
 For a real symmetric positive-definite matrix there is a lower triangular $L$
-with positive diagonal entries for which $A=LL^{	op}$, and $L$ is unique.
-Symmetric means $A^{	op}=A$, and positive definite means $x^{	op}Ax>0$ for
+with positive diagonal entries for which $A=LL^{\top}$, and $L$ is unique.
+Symmetric means $A^{\top}=A$, and positive definite means $x^{\top}Ax>0$ for
 every nonzero $x$. Requiring the diagonal to be positive is what removes the
 ambiguity; without it, each diagonal entry could be negated independently.
 

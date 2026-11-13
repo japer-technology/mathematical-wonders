@@ -195,6 +195,16 @@ def check_manuscript_hygiene(book: Book, report: Report) -> None:
     for entry in book.entries:
         body = entry.body
         report.checks += 1
+        # A decoded escape (\t in \tau, \f in \frac) leaves a control character
+        # where a backslash used to be.  It prints as a wrong symbol, or as
+        # nothing, so it is an error rather than a style warning.
+        controls = sorted({hex(ord(c)) for c in body
+                           if ord(c) < 32 and ord(c) not in (10, 13)})
+        if controls:
+            report.error("body.control",
+                         "control character(s) " + ", ".join(controls) + " in the body: "
+                         "a backslash escape was decoded (tab, form feed or backspace)",
+                         entry.id)
         lowered = body.lower()
         for phrase, reason in BANNED.items():
             if phrase in lowered:

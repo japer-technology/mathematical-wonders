@@ -160,7 +160,7 @@ means $|f'(x^*)|<1$. For the logistic map $f'(x)=r(1-2x)$, so the nonzero
 fixed point $x^*=1-1/r$ carries the multiplier
 
 $$
-x^{*}=1-rac{1}{r},\qquad f'(x^{*})=2-r .
+x^{*}=1-\frac{1}{r},\qquad f'(x^{*})=2-r .
 $$
 
 That multiplier passes through $-1$ exactly at $r=3$.

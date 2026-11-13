@@ -180,7 +180,7 @@ The top row of $A$ times that matrix is
 $(1\cdot(-2)+2\cdot3/2,\;1\cdot1+2\cdot(-1/2))=(1,0)$, and the bottom row
 similarly gives $(0,1)$.
 
-For a $2	imes2$ matrix the identity reads
+For a $2\times2$ matrix the identity reads
 $A^2-(\operatorname{tr}A)A+(\det A)I=0$, which reproduces the familiar formula
 $A^{-1}=(\operatorname{tr}A\,I-A)/\det A$. Here $\operatorname{tr}A=5$ and
 $\det A=-2$, so $(5I-A)/(-2)$ is the same inverse as before.

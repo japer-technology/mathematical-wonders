@@ -8,7 +8,7 @@
     title: "256 Mathematical Wonders",
     subtitle: "Beautiful connections that reveal how mathematics, information and reality fit together",
     short-title: "256 Mathematical Wonders",
-    author: "Eric Mourant",
+    author: "Eric Mourant +AI",
     edition: "First edition",
     year: "2026",
     rights: "All rights reserved.",
@@ -269,7 +269,7 @@ Read algebraically, each step transports the problem without altering it. The pa
 
 === The symbols
 <the-symbols-3>
-$a$ and $b$ are integers, taken non-negative with $b$ positive in the form displayed. $gcd\(a\,b\)$ is the greatest common divisor, the largest positive integer dividing both, with $gcd\(a\,0\)= a$ by convention. The operator \$\\bmod\$ returns the remainder, so $a med mod med b$ is the $r$ in $a = q b + r$ with $0 lt.eq r < b$. The quotient $q$ is discarded at every step, which is why the subtraction form and the division form compute the same thing. $g$ denotes the final answer.
+$a$ and $b$ are integers, taken non-negative with $b$ positive in the form displayed. $gcd\(a\,b\)$ is the greatest common divisor, the largest positive integer dividing both, with $gcd\(a\,0\)= a$ by convention. The operator $upright("mod")$ returns the remainder, so $a med mod med b$ is the $r$ in $a = q b + r$ with $0 lt.eq r < b$. The quotient $q$ is discarded at every step, which is why the subtraction form and the division form compute the same thing. $g$ denotes the final answer.
 
 === The discovery
 <the-discovery-3>
@@ -7220,7 +7220,7 @@ Elimination on a symmetric matrix spends roughly half its arithmetic recomputing
 
 === The expression
 <the-expression-106>
-For a real symmetric positive-definite matrix there is a lower triangular $L$ with positive diagonal entries for which $A = L L^(o p)$, and $L$ is unique. Symmetric means $A^(o p) = A$, and positive definite means $x^(o p) A x > 0$ for every nonzero $x$. Requiring the diagonal to be positive is what removes the ambiguity; without it, each diagonal entry could be negated independently.
+For a real symmetric positive-definite matrix there is a lower triangular $L$ with positive diagonal entries for which $A = L L^top$, and $L$ is unique. Symmetric means $A^top = A$, and positive definite means $x^top A x > 0$ for every nonzero $x$. Requiring the diagonal to be positive is what removes the ambiguity; without it, each diagonal entry could be negated independently.
 
 The condition can be tested before factorising. A symmetric matrix is positive definite exactly when all its eigenvalues are positive, and exactly when all its leading principal minors are positive. The second test is what elimination performs implicitly, since the leading minors are the products of the pivots.
 
@@ -7390,7 +7390,7 @@ Four observations of two variables: $\(1\,1\)$, $\(2\,3\)$, $\(3\,2\)$ and $\(4\
 
 #figure($ S = 1 / 3 mat(delim: "(", 5, 4; 4, 5) . $, alt: "The principal directions of a data set are the eigenvectors of its covariance matrix, and the variance along each direction is the matching eigenvalue.", supplement: none)
 
-Its trace is $10\/3$ and its determinant is $25\/9 - 16\/9 = 1$, so the eigenvalues satisfy $lambda^2 -\(10\/3\)lambda + 1 = 0$, which factors as $\(lambda - 3\)\(lambda - 1\/3\)= 0$. The eigenvalues are $3$ and $1\/3$, with eigenvectors $\(1\,1\)\/sqrt(2)$ and $\(1\,- 1\)\/sqrt(2)$. Multiplying confirms the first pair: $S\(1\,1\)^(o p)\/sqrt(2) =\(3\,3\)^(o p)\/sqrt(2)$, which is $3$ times the vector, and the second eigenvalue follows from the trace, $10\/3 - 3 = 1\/3$.
+Its trace is $10\/3$ and its determinant is $25\/9 - 16\/9 = 1$, so the eigenvalues satisfy $lambda^2 -\(10\/3\)lambda + 1 = 0$, which factors as $\(lambda - 3\)\(lambda - 1\/3\)= 0$. The eigenvalues are $3$ and $1\/3$, with eigenvectors $\(1\,1\)\/sqrt(2)$ and $\(1\,- 1\)\/sqrt(2)$. Multiplying confirms the first pair: $S\(1\,1\)^top\/sqrt(2) =\(3\,3\)^top\/sqrt(2)$, which is $3$ times the vector, and the second eigenvalue follows from the trace, $10\/3 - 3 = 1\/3$.
 
 The first component carries $3\/\(10\/3\)= 9\/10$ of the total variance. Projecting confirms the eigenvalue: the scores along $\(1\,1\)\/sqrt(2)$ are $- 3\/sqrt(2)$, $0$, $0$ and $3\/sqrt(2)$, whose squares sum to $9$, and dividing by $3$ gives $3$. Along $\(1\,- 1\)\/sqrt(2)$ the scores are $0$, $- 1\/sqrt(2)$, $1\/sqrt(2)$ and $0$, whose squares sum to $1$, giving $1\/3$. The two score vectors are orthogonal, which is the statement that the components are uncorrelated.
 
@@ -7446,7 +7446,7 @@ What is modern is the understanding of how badly the definition behaves in compu
 <the-insight-109>
 The exponential converts an infinitesimal rule into a finite one. Differentiate the series term by term:
 
-#figure($ r a c d d t e^(A t) = sum_(n gt.eq 1) r a c A^n t^(n - 1)\(n - 1\)! = A thin e^(A t) . $, alt: "The derivative with respect to t of e to the power A t equals A times e to the power A t, obtained by differentiating the series term by term.", supplement: none)
+#figure($ frac(d, d t) e^(A t) = sum_(n gt.eq 1) frac(A^n t^(n - 1), \(n - 1\)!) = A thin e^(A t) . $, alt: "The derivative with respect to t of e to the power A t equals A times e to the power A t, obtained by differentiating the series term by term.", supplement: none)
 
 The same computation with the factor on the left gives $e^(A t) A$, since $A$ commutes with its own powers. Hence $x\(t\)= e^(A t) x\(0\)$ solves $dot(x) = A x$, and uniqueness for linear equations makes it the only solution. Solving the system is replaced by evaluating one function.
 
@@ -7530,7 +7530,7 @@ The identity earns its keep by reducing powers. Rearranged, $A^2 = 5 A + 2 I$, s
 
 Inverses come from the same rearrangement. From $A^2 - 5 A = 2 I$ we get $A\(A - 5 I\)= 2 I$, so $A^(- 1) =\(A - 5 I\)\/2$, which has rows $\(- 2\,1\)$ and $\(3\/2\,- 1\/2\)$. The top row of $A$ times that matrix is $\(1 dot.op\(- 2\)+ 2 dot.op 3\/2\,thick 1 dot.op 1 + 2 dot.op\(- 1\/2\)\)=\(1\,0\)$, and the bottom row similarly gives $\(0\,1\)$.
 
-For a $2 i m e s 2$ matrix the identity reads $A^2 -\("tr" A\)A +\(det A\)I = 0$, which reproduces the familiar formula $A^(- 1) =\("tr" A thin I - A\)\/det A$. Here $"tr" A = 5$ and $det A = - 2$, so $\(5 I - A\)\/\(- 2\)$ is the same inverse as before.
+For a $2 times 2$ matrix the identity reads $A^2 -\("tr" A\)A +\(det A\)I = 0$, which reproduces the familiar formula $A^(- 1) =\("tr" A thin I - A\)\/det A$. Here $"tr" A = 5$ and $det A = - 2$, so $\(5 I - A\)\/\(- 2\)$ is the same inverse as before.
 
 A non-diagonalisable example shows that the theorem does not depend on an eigenbasis. For $N$ with rows $\(0\,1\)$ and $\(0\,0\)$, the characteristic polynomial is $lambda^2$, and $N^2 = 0$.
 
@@ -12990,7 +12990,7 @@ Conditions matter here. The reaction terms must be nonlinear, the domain must be
 
 === The meaning
 <the-meaning-185>
-Two processes set two scales. Reaction happens everywhere at once and has no natural length. Diffusion has one: in a time \$ au\$ it carries material a distance of order $sqrt(D a u)$. Pattern appears where the two scales are comparable, and the selected wavelength is a compromise between them.
+Two processes set two scales. Reaction happens everywhere at once and has no natural length. Diffusion has one: in a time $tau$ it carries material a distance of order $sqrt(D tau)$. Pattern appears where the two scales are comparable, and the selected wavelength is a compromise between them.
 
 The trick is that diffusion can act as an inhibitor. If the species that suppresses growth spreads faster than the species that promotes it, then a region that starts to grow suppresses its neighbours over a wider radius than it can expand into itself. The result is a set of isolated peaks at a fixed spacing, not a single expanding patch.
 
@@ -13078,7 +13078,7 @@ The discrete map was studied for other reasons. It was used as a source of pseud
 <the-insight-186>
 A fixed point is stable when the map contracts near it, which in one dimension means $\|f'\(x^(*)\)\|< 1$. For the logistic map $f'\(x\)= r\(1 - 2 x\)$, so the nonzero fixed point $x^(*) = 1 - 1\/r$ carries the multiplier
 
-#figure($ x^(*) = 1 - r a c 1 r\,#h(2em) f'\(x^(*)\)= 2 - r . $, alt: "The nonzero fixed point is one minus one over r, and its multiplier is two minus r.", supplement: none)
+#figure($ x^(*) = 1 - 1 / r\,#h(2em) f'\(x^(*)\)= 2 - r . $, alt: "The nonzero fixed point is one minus one over r, and its multiplier is two minus r.", supplement: none)
 
 That multiplier passes through $- 1$ exactly at $r = 3$.
 

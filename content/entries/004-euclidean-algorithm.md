@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1131
+  word_count: 1135
   sections:
     - the-wonder
     - the-expression
@@ -125,7 +125,7 @@ search is performed.
 
 $a$ and $b$ are integers, taken non-negative with $b$ positive in the form
 displayed. $\gcd(a,b)$ is the greatest common divisor, the largest positive
-integer dividing both, with $\gcd(a,0)=a$ by convention. The operator $\bmod$
+integer dividing both, with $\gcd(a,0)=a$ by convention. The operator $\text{mod}$
 returns the remainder, so $a\bmod b$ is the $r$ in $a=qb+r$ with $0\le r<b$.
 The quotient $q$ is discarded at every step, which is why the subtraction form
 and the division form compute the same thing. $g$ denotes the final answer.
@@ -164,7 +164,9 @@ last nonzero remainder divides its predecessor.
 
 Compute the greatest common divisor of 1071 and 462. Three divisions suffice:
 
-$$1071 = 2\cdot 462 + 147,\quad 462 = 3\cdot 147 + 21,\quad 147 = 7\cdot 21 + 0.$$
+$$
+1071 = 2\cdot 462 + 147,\quad 462 = 3\cdot 147 + 21,\quad 147 = 7\cdot 21 + 0.
+$$
 
 Check the arithmetic: twice 462 is 924, and 1071 − 924 = 147. Three times 147
 is 441, and 462 − 441 = 21. Seven times 21 is 147 exactly. The last nonzero
@@ -173,7 +175,9 @@ remainder is 21. It divides both, since 1071 = 21·51 and 462 = 21·22, and
 
 Running the divisions backwards gives a certificate:
 
-$$21 = 462 - 3\cdot 147 = 462 - 3(1071 - 2\cdot 462) = 7\cdot 462 - 3\cdot 1071.$$
+$$
+21 = 462 - 3\cdot 147 = 462 - 3(1071 - 2\cdot 462) = 7\cdot 462 - 3\cdot 1071.
+$$
 
 That identity is checked by multiplication alone, and it rules out a larger
 common divisor without appeal to factorisation: a common divisor of 1071 and

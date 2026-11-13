@@ -60,6 +60,26 @@ def find_tool(name: str) -> str:
         f"Run: winget install {'Typst.Typst' if name == 'typst' else 'JohnMacFarlane.Pandoc'}")
 
 
+def run_pandoc(cmd: list[str]) -> str:
+    """Run pandoc, and refuse to continue if it could not convert the maths.
+
+    Pandoc exits zero on a TeX command it cannot map and prints the command
+    literally, so a lone ``\\bmod`` reached the printed page as "$\\bmod$".
+    That is a silent defect in a book, so it is promoted to a build failure.
+    """
+    proc = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True,
+                          encoding="utf-8", errors="replace")
+    if proc.returncode != 0:
+        raise BuildError(f"pandoc failed ({proc.returncode}):\n{(proc.stderr or '')[-2000:]}")
+    bad = [line for line in (proc.stderr or "").splitlines()
+           if "Could not convert TeX math" in line]
+    if bad:
+        raise BuildError(
+            "pandoc could not convert TeX; it would print literally:\n  "
+            + "\n  ".join(bad[:12]))
+    return proc.stdout
+
+
 def run(cmd: list[str], cwd: Path | None = None) -> str:
     started = time.time()
     proc = subprocess.run(cmd, cwd=str(cwd or ROOT), capture_output=True,
@@ -595,7 +615,7 @@ def build_proof(book: Book, entry_id: str,
                     f"font_size={profile['base_font_size']}",
                     f"leading={profile['leading']}"):
             cmd += ["-V", var]
-        run(cmd)
+        run_pandoc(cmd)
         cleaned = unwrap_table_figures(typ_file.read_text(encoding="utf-8"))
         cleaned = flatten_internal_links(cleaned)
         cleaned, _ = add_equation_alt(cleaned, book)
@@ -657,7 +677,7 @@ def build_pdf(book: Book, source: Path, profile: str = "print",
            "--from", "markdown+tex_math_dollars+smart", "--wrap=none"]
     for var in variables:
         cmd += ["-V", var]
-    run(cmd)
+    run_pandoc(cmd)
     typst_source = typ_file.read_text(encoding="utf-8")
     cleaned, missing_alt = unwrap_table_figures(typst_source), []
     cleaned, missing_alt = add_equation_alt(cleaned, book)
@@ -736,7 +756,7 @@ def typst_math_map(book: Book) -> dict[str, str]:
             continue
         probe = OUT["machine"] / "_probe.md"
         probe.write_text(f"$$\n{latex}\n$$\n", encoding="utf-8")
-        rendered = run([pandoc, str(probe), "-t", "typst"])
+        rendered = run_pandoc([pandoc, str(probe), "-t", "typst"])
         flat = re.sub(r"\s+", " ", rendered).strip()
         parts = flat.split("$")
         math = "$".join(parts[1:-1]).strip() if len(parts) >= 3 else ""

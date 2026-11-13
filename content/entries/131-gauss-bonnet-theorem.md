@@ -66,7 +66,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1153
+  word_count: 1157
   sections:
   - the-wonder
   - the-expression
@@ -177,7 +177,9 @@ triangles, so $3F=2E$, and Euler gives $V-E+F=\chi$, hence $F=2V-2\chi$.
 Substituting turns $\pi F$ into $2\pi V-2\pi\chi$, and the vertex terms
 cancel:
 
-$$\int_M K\,dA=2\pi\chi-\sum_v\delta_v .$$
+$$
+\int_M K\,dA=2\pi\chi-\sum_v\delta_v .
+$$
 
 For a polyhedron the smooth curvature vanishes and the defects carry the whole
 total.
@@ -188,7 +190,9 @@ Take a sphere of radius $R$ and three geodesic arcs meeting at interior angles
 $\alpha$, $\beta$, $\gamma$. The region is a disc, so $\chi=1$ and the
 boundary is geodesic, which kills the $k_g$ term. Gauss–Bonnet then reads
 
-$$A=R^{2}\left(\alpha+\beta+\gamma-\pi\right).$$
+$$
+A=R^{2}\left(\alpha+\beta+\gamma-\pi\right).
+$$
 
 The octant of the unit sphere is bounded by three great circles meeting at
 right angles, so the bracket is $\pi/2$ and the predicted area is $\pi/2$, one

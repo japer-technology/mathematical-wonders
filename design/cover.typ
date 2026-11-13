@@ -102,8 +102,8 @@
           #text(size: 8.5pt, tracking: 0.34em, fill: muted)[MATHEMATICS]
           #v(12mm)
           #block(width: 100%)[
-            #set par(leading: 0.95em)
-            #text(size: 33pt, weight: "regular", tracking: -0.02em)[#data.title]
+            #set par(leading: 0.95em, linebreaks: "optimized")
+            #text(size: 31pt, weight: "regular", tracking: -0.02em)[#data.title]
           ]
           #v(9mm)
           #line(length: 34mm, stroke: 2pt + accent)

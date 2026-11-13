@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1085
+  word_count: 1089
   sections:
     - the-wonder
     - the-expression
@@ -162,7 +162,9 @@ amount of care evades it. It is the prototype of an obstruction argument.
 Take the sphere $S^{2}$ and the field that rotates each point about the vertical
 axis,
 
-$$\mathbf{v}(x,y,z)=(-y,\,x,\,0).$$
+$$
+\mathbf{v}(x,y,z)=(-y,\,x,\,0).
+$$
 
 The dot product with $(x,y,z)$ is $-xy+xy+0=0$, so the field is tangent
 everywhere, and it vanishes only where $x=y=0$, which on the sphere means the
@@ -177,7 +179,9 @@ $\chi(S^{2})$.
 The odd case shows why parity matters. On $S^{3}$, embedded in $\mathbb{R}^{4}$,
 put
 
-$$\mathbf{v}(p_1,p_2,p_3,p_4)=(-p_2,\,p_1,\,-p_4,\,p_3).$$
+$$
+\mathbf{v}(p_1,p_2,p_3,p_4)=(-p_2,\,p_1,\,-p_4,\,p_3).
+$$
 
 The dot product with $p$ is $-p_1p_2+p_1p_2-p_3p_4+p_3p_4=0$, so the field is
 tangent, and it vanishes only at the origin, which is not on the sphere. So

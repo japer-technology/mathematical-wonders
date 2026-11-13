@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1145
   sections:
     - the-wonder
     - the-expression
@@ -151,7 +151,9 @@ divisor. If $p$ does not divide $a$, then $\gcd(p,a)=1$, since the only
 divisors of $p$ are 1 and $p$. The Euclidean algorithm gives integers $x$ and
 $y$ with $px+ay=1$. Multiply by $b$:
 
-$$pbx + aby = b.$$
+$$
+pbx + aby = b.
+$$
 
 Both terms on the left are multiples of $p$: the first visibly, the second
 because $p$ divides $ab$. So $p$ divides $b$. Every link is load-bearing.
@@ -175,7 +177,9 @@ Now the counterexample ring. In the numbers $a+b\sqrt{-5}$ with integers $a$
 and $b$, define the norm $N(a+b\sqrt{-5})=a^{2}+5b^{2}$. It is multiplicative.
 And
 
-$$6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5}).$$
+$$
+6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5}).
+$$
 
 If 2 factored as $xy$ with neither factor a unit, then $4=N(2)=N(x)N(y)$ with
 both norms integers above 1, so both would equal 2. But $a^{2}+5b^{2}=2$ has

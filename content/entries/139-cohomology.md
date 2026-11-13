@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1119
+  word_count: 1123
   sections:
     - the-wonder
     - the-expression
@@ -105,7 +105,9 @@ $H^{n}=\ker\delta^{n}/\operatorname{im}\delta^{n-1}$. For spaces whose homology 
 finitely generated there is also a formula in terms of homology, the universal
 coefficient sequence, which splits:
 
-$$0\longrightarrow\operatorname{Ext}\bigl(H_{n-1}(X),\mathbb{Z}\bigr)\longrightarrow H^{n}(X;\mathbb{Z})\longrightarrow\operatorname{Hom}\bigl(H_{n}(X),\mathbb{Z}\bigr)\longrightarrow 0.$$
+$$
+0\longrightarrow\operatorname{Ext}\bigl(H_{n-1}(X),\mathbb{Z}\bigr)\longrightarrow H^{n}(X;\mathbb{Z})\longrightarrow\operatorname{Hom}\bigl(H_{n}(X),\mathbb{Z}\bigr)\longrightarrow 0.
+$$
 
 The splitting is not canonical, which is the first sign that cohomology is more
 than the dual of homology.
@@ -180,7 +182,9 @@ is a generator of $H^{4}$ and evaluates on the fundamental class to 1. In $Y$,
 let $\alpha=p^{*}(\beta)$, where $\beta$ generates $H^{2}(S^{2})$ and
 $p:Y\to S^{2}$ is the retraction. Then
 
-$$\alpha\cup\alpha=p^{*}(\beta\cup\beta)=0,$$
+$$
+\alpha\cup\alpha=p^{*}(\beta\cup\beta)=0,
+$$
 
 because $\beta\cup\beta$ lies in $H^{4}(S^{2})$, which is zero. So the same
 groups carry different rings, and the rings separate the two spaces.

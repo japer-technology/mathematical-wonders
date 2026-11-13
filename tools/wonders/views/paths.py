@@ -88,6 +88,8 @@ def _cycles(entries, prereq) -> list[list[str]]:
                         break
                 if len(component) > 1:
                     out.append(sorted(component))
+                elif component and component[0] in prereq.get(component[0], []):
+                    out.append(component)          # a self-prerequisite is a cycle too
             if work:
                 parent = work[-1][0]
                 low[parent] = min(low[parent], low[node])

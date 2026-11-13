@@ -7,6 +7,7 @@ needs a stable record for the page they read.  The sources themselves live in
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 SPEC = {
@@ -23,10 +24,15 @@ SPEC = {
 def _bib(entry, ctx) -> str:
     config = ctx.book.config
     author = str(config.get("author", ""))
-    # BibTeX wants "Surname, Given".
-    if "," not in author and " " in author:
+    # BibTeX wants "Surname, Given" — but only for a personal name.  A credit
+    # like "Eric Mourant +AI" has no surname at the end, and braced double
+    # braces keep BibTeX from splitting it into a family name of "+AI".
+    surname = author.rsplit(" ", 1)[-1] if " " in author else ""
+    if "," not in author and surname and re.fullmatch(r"[^\W\d_][\w'’\-]*", surname):
         given, _, family = author.rpartition(" ")
         author = f"{family}, {given}"
+    elif "," not in author:
+        author = f"{{{author}}}"
     fields = [
         ("author", author),
         ("title", entry.title),

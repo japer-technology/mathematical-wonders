@@ -2,7 +2,7 @@
 title: "256 Mathematical Wonders"
 subtitle: "Beautiful connections that reveal how mathematics, information and reality fit together"
 short_title: "256 Mathematical Wonders"
-author: "Eric Mourant"
+author: "Eric Mourant +AI"
 edition: "First edition"
 edition_number: "1"
 year: "2026"
@@ -386,7 +386,9 @@ uniqueness of the remainder on division by $b$.
 Take 2026 and ask for its base-7 numeral. Divide repeatedly by 7, keeping the
 remainders. The general step is
 
-$$n = qb + d_{0}, \qquad 0 \le d_{0} < b,$$
+$$
+n = qb + d_{0}, \qquad 0 \le d_{0} < b,
+$$
 
 with the remainder as the next digit and the quotient as what remains to
 convert. The divisions run 2026 = 7·289 + 3, 289 = 7·41 + 2, 41 = 7·5 + 6,
@@ -395,7 +397,9 @@ $5623_{7}$.
 
 The check is the definition, with the powers evaluated:
 
-$$2026 = 5\cdot 7^{3} + 6\cdot 7^{2} + 2\cdot 7 + 3.$$
+$$
+2026 = 5\cdot 7^{3} + 6\cdot 7^{2} + 2\cdot 7 + 3.
+$$
 
 Five 343s give 1715, six 49s give 294, two 7s give 14, and adding 3 returns
 2026. Each division extracted the units digit and shifted the number down one
@@ -407,7 +411,9 @@ $x = 0.999\ldots$, so $10x = 9.999\ldots$ and $9x = 9$, giving $x = 1$. In
 base $b$ the same computation says that a numeral with the largest digit in
 every place after the point equals 1:
 
-$$\sum_{k\ge 1}\frac{b-1}{b^{k}} = \frac{b-1}{b}\cdot\frac{1}{1-\frac{1}{b}} = 1.$$
+$$
+\sum_{k\ge 1}\frac{b-1}{b^{k}} = \frac{b-1}{b}\cdot\frac{1}{1-\frac{1}{b}} = 1.
+$$
 
 The series converges, so the subtraction is sound. This is why canonical form
 must exclude the repeating expansion: otherwise 1 and 0.999… would be two
@@ -491,7 +497,7 @@ search is performed.
 
 $a$ and $b$ are integers, taken non-negative with $b$ positive in the form
 displayed. $\gcd(a,b)$ is the greatest common divisor, the largest positive
-integer dividing both, with $\gcd(a,0)=a$ by convention. The operator $\bmod$
+integer dividing both, with $\gcd(a,0)=a$ by convention. The operator $\text{mod}$
 returns the remainder, so $a\bmod b$ is the $r$ in $a=qb+r$ with $0\le r<b$.
 The quotient $q$ is discarded at every step, which is why the subtraction form
 and the division form compute the same thing. $g$ denotes the final answer.
@@ -530,7 +536,9 @@ last nonzero remainder divides its predecessor.
 
 Compute the greatest common divisor of 1071 and 462. Three divisions suffice:
 
-$$1071 = 2\cdot 462 + 147,\quad 462 = 3\cdot 147 + 21,\quad 147 = 7\cdot 21 + 0.$$
+$$
+1071 = 2\cdot 462 + 147,\quad 462 = 3\cdot 147 + 21,\quad 147 = 7\cdot 21 + 0.
+$$
 
 Check the arithmetic: twice 462 is 924, and 1071 − 924 = 147. Three times 147
 is 441, and 462 − 441 = 21. Seven times 21 is 147 exactly. The last nonzero
@@ -539,7 +547,9 @@ remainder is 21. It divides both, since 1071 = 21·51 and 462 = 21·22, and
 
 Running the divisions backwards gives a certificate:
 
-$$21 = 462 - 3\cdot 147 = 462 - 3(1071 - 2\cdot 462) = 7\cdot 462 - 3\cdot 1071.$$
+$$
+21 = 462 - 3\cdot 147 = 462 - 3(1071 - 2\cdot 462) = 7\cdot 462 - 3\cdot 1071.
+$$
 
 That identity is checked by multiplication alone, and it rules out a larger
 common divisor without appeal to factorisation: a common divisor of 1071 and
@@ -661,7 +671,9 @@ divisor. If $p$ does not divide $a$, then $\gcd(p,a)=1$, since the only
 divisors of $p$ are 1 and $p$. The Euclidean algorithm gives integers $x$ and
 $y$ with $px+ay=1$. Multiply by $b$:
 
-$$pbx + aby = b.$$
+$$
+pbx + aby = b.
+$$
 
 Both terms on the left are multiples of $p$: the first visibly, the second
 because $p$ divides $ab$. So $p$ divides $b$. Every link is load-bearing.
@@ -685,7 +697,9 @@ Now the counterexample ring. In the numbers $a+b\sqrt{-5}$ with integers $a$
 and $b$, define the norm $N(a+b\sqrt{-5})=a^{2}+5b^{2}$. It is multiplicative.
 And
 
-$$6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5}).$$
+$$
+6 = 2\cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5}).
+$$
 
 If 2 factored as $xy$ with neither factor a unit, then $4=N(2)=N(x)N(y)$ with
 both norms integers above 1, so both would equal 2. But $a^{2}+5b^{2}=2$ has
@@ -15650,8 +15664,8 @@ and a test at once.
 ### The expression
 
 For a real symmetric positive-definite matrix there is a lower triangular $L$
-with positive diagonal entries for which $A=LL^{	op}$, and $L$ is unique.
-Symmetric means $A^{	op}=A$, and positive definite means $x^{	op}Ax>0$ for
+with positive diagonal entries for which $A=LL^{\top}$, and $L$ is unique.
+Symmetric means $A^{\top}=A$, and positive definite means $x^{\top}Ax>0$ for
 every nonzero $x$. Requiring the diagonal to be positive is what removes the
 ambiguity; without it, each diagonal entry could be negated independently.
 
@@ -16021,7 +16035,7 @@ Its trace is $10/3$ and its determinant is $25/9-16/9=1$, so the eigenvalues
 satisfy $\lambda^2-(10/3)\lambda+1=0$, which factors as
 $(\lambda-3)(\lambda-1/3)=0$. The eigenvalues are $3$ and $1/3$, with
 eigenvectors $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$. Multiplying confirms the
-first pair: $S(1,1)^{	op}/\sqrt2=(3,3)^{	op}/\sqrt2$, which is $3$ times the
+first pair: $S(1,1)^{\top}/\sqrt2=(3,3)^{\top}/\sqrt2$, which is $3$ times the
 vector, and the second eigenvalue follows from the trace, $10/3-3=1/3$.
 
 The first component carries $3/(10/3)=9/10$ of the total variance. Projecting
@@ -16142,7 +16156,7 @@ The exponential converts an infinitesimal rule into a finite one. Differentiate
 the series term by term:
 
 $$
-rac{d}{dt}e^{At}=\sum_{n\ge1}rac{A^nt^{n-1}}{(n-1)!}=A\,e^{At}.
+\frac{d}{dt}e^{At}=\sum_{n\ge1}\frac{A^nt^{n-1}}{(n-1)!}=A\,e^{At}.
 $$
 
 The same computation with the factor on the left gives $e^{At}A$, since $A$
@@ -16328,7 +16342,7 @@ The top row of $A$ times that matrix is
 $(1\cdot(-2)+2\cdot3/2,\;1\cdot1+2\cdot(-1/2))=(1,0)$, and the bottom row
 similarly gives $(0,1)$.
 
-For a $2	imes2$ matrix the identity reads
+For a $2\times2$ matrix the identity reads
 $A^2-(\operatorname{tr}A)A+(\det A)I=0$, which reproduces the familiar formula
 $A^{-1}=(\operatorname{tr}A\,I-A)/\det A$. Here $\operatorname{tr}A=5$ and
 $\det A=-2$, so $(5I-A)/(-2)$ is the same inverse as before.
@@ -19385,7 +19399,9 @@ triangles, so $3F=2E$, and Euler gives $V-E+F=\chi$, hence $F=2V-2\chi$.
 Substituting turns $\pi F$ into $2\pi V-2\pi\chi$, and the vertex terms
 cancel:
 
-$$\int_M K\,dA=2\pi\chi-\sum_v\delta_v .$$
+$$
+\int_M K\,dA=2\pi\chi-\sum_v\delta_v .
+$$
 
 For a polyhedron the smooth curvature vanishes and the defects carry the whole
 total.
@@ -19396,7 +19412,9 @@ Take a sphere of radius $R$ and three geodesic arcs meeting at interior angles
 $\alpha$, $\beta$, $\gamma$. The region is a disc, so $\chi=1$ and the
 boundary is geodesic, which kills the $k_g$ term. Gauss–Bonnet then reads
 
-$$A=R^{2}\left(\alpha+\beta+\gamma-\pi\right).$$
+$$
+A=R^{2}\left(\alpha+\beta+\gamma-\pi\right).
+$$
 
 The octant of the unit sphere is bounded by three great circles meeting at
 right angles, so the bracket is $\pi/2$ and the predicted area is $\pi/2$, one
@@ -19977,7 +19995,9 @@ amount of care evades it. It is the prototype of an obstruction argument.
 Take the sphere $S^{2}$ and the field that rotates each point about the vertical
 axis,
 
-$$\mathbf{v}(x,y,z)=(-y,\,x,\,0).$$
+$$
+\mathbf{v}(x,y,z)=(-y,\,x,\,0).
+$$
 
 The dot product with $(x,y,z)$ is $-xy+xy+0=0$, so the field is tangent
 everywhere, and it vanishes only where $x=y=0$, which on the sphere means the
@@ -19992,7 +20012,9 @@ $\chi(S^{2})$.
 The odd case shows why parity matters. On $S^{3}$, embedded in $\mathbb{R}^{4}$,
 put
 
-$$\mathbf{v}(p_1,p_2,p_3,p_4)=(-p_2,\,p_1,\,-p_4,\,p_3).$$
+$$
+\mathbf{v}(p_1,p_2,p_3,p_4)=(-p_2,\,p_1,\,-p_4,\,p_3).
+$$
 
 The dot product with $p$ is $-p_1p_2+p_1p_2-p_3p_4+p_3p_4=0$, so the field is
 tangent, and it vanishes only at the origin, which is not on the sphere. So
@@ -20103,7 +20125,9 @@ details and the exact sequence of the dispute are unverified here and await a ch
 Suppose the image failed to be open at $f(x)$. Then points $y_k$ outside the
 image would converge to $f(x)$, and for each $k$ the map
 
-$$z \mapsto \frac{f(z)-y_k}{\lvert f(z)-y_k\rvert}$$
+$$
+z \mapsto \frac{f(z)-y_k}{\lvert f(z)-y_k\rvert}
+$$
 
 would send a small closed ball around $x$ to the unit sphere, because the
 denominator never vanishes. On the boundary sphere this map is injective, since
@@ -20119,7 +20143,9 @@ such map exists. The rest is bookkeeping about which ball and which sphere.
 
 The cusp map shows why the dimension condition cannot be dropped:
 
-$$t \mapsto (t^{2},\,t^{3}).$$
+$$
+t \mapsto (t^{2},\,t^{3}).
+$$
 
 It is continuous and injective: from $t^{2}=s^{2}$ and $t^{3}=s^{3}$ it follows
 that $s$ is $\pm t$ and then that the signs agree, so $s=t$. Its image is the
@@ -20130,7 +20156,9 @@ codomain dimension two.
 Now use the theorem to show that dimension is a homeomorphism invariant. Suppose
 $h: \mathbb{R}^{2} \to \mathbb{R}$ were continuous and injective, and define
 
-$$F(p) = (h(p),\,0).$$
+$$
+F(p) = (h(p),\,0).
+$$
 
 Then $F$ is a continuous injection from an open subset of $\mathbb{R}^{2}$ into
 $\mathbb{R}^{2}$, so its image must be open. But the image lies in a line, which
@@ -20272,7 +20300,9 @@ the line. The line is contractible, so the lift is homotopic to a constant path,
 and composing that homotopy with the exponential map gives a homotopy from
 $\omega$ to the constant loop. Hence
 
-$$\pi_{1}(S^{1})\cong\mathbb{Z}.$$
+$$
+\pi_{1}(S^{1})\cong\mathbb{Z}.
+$$
 
 The same lifting argument, with the plane covering the torus, gives
 $\pi_{1}(T^{2})\cong\mathbb{Z}\oplus\mathbb{Z}$: a loop is recorded by the two
@@ -20409,7 +20439,9 @@ Triangulate the surface of a tetrahedron: four vertices, six edges, four
 triangular faces, no solid. Orient each edge from the lower-indexed vertex to the
 higher, and each face by the order of its vertices. The chain complex is
 
-$$0\longrightarrow\mathbb{Z}^{4}\xrightarrow{\partial_{2}}\mathbb{Z}^{6}\xrightarrow{\partial_{1}}\mathbb{Z}^{4}\longrightarrow 0.$$
+$$
+0\longrightarrow\mathbb{Z}^{4}\xrightarrow{\partial_{2}}\mathbb{Z}^{6}\xrightarrow{\partial_{1}}\mathbb{Z}^{4}\longrightarrow 0.
+$$
 
 The map $\partial_{1}$ sends an edge to head minus tail, so its image is spanned
 by differences of vertices and its rank is three. The kernel of $\partial_{1}$
@@ -20424,7 +20456,9 @@ $H_{0}=\mathbb{Z}$ because the surface is connected, and
 $H_{2}=\ker\partial_{2}=\mathbb{Z}$ because no 3-simplices exist and the kernel
 has dimension $4-3=1$. The Betti numbers are $1$, $0$ and $1$, and
 
-$$\chi=4-6+4=2=1-0+1.$$
+$$
+\chi=4-6+4=2=1-0+1.
+$$
 
 The count of cells and the count of holes agree, as the Euler–Poincaré formula
 requires. For the circle, one vertex and one edge give $\partial_{1}=0$, so
@@ -20490,7 +20524,9 @@ $H^{n}=\ker\delta^{n}/\operatorname{im}\delta^{n-1}$. For spaces whose homology 
 finitely generated there is also a formula in terms of homology, the universal
 coefficient sequence, which splits:
 
-$$0\longrightarrow\operatorname{Ext}\bigl(H_{n-1}(X),\mathbb{Z}\bigr)\longrightarrow H^{n}(X;\mathbb{Z})\longrightarrow\operatorname{Hom}\bigl(H_{n}(X),\mathbb{Z}\bigr)\longrightarrow 0.$$
+$$
+0\longrightarrow\operatorname{Ext}\bigl(H_{n-1}(X),\mathbb{Z}\bigr)\longrightarrow H^{n}(X;\mathbb{Z})\longrightarrow\operatorname{Hom}\bigl(H_{n}(X),\mathbb{Z}\bigr)\longrightarrow 0.
+$$
 
 The splitting is not canonical, which is the first sign that cohomology is more
 than the dual of homology.
@@ -20565,7 +20601,9 @@ is a generator of $H^{4}$ and evaluates on the fundamental class to 1. In $Y$,
 let $\alpha=p^{*}(\beta)$, where $\beta$ generates $H^{2}(S^{2})$ and
 $p:Y\to S^{2}$ is the retraction. Then
 
-$$\alpha\cup\alpha=p^{*}(\beta\cup\beta)=0,$$
+$$
+\alpha\cup\alpha=p^{*}(\beta\cup\beta)=0,
+$$
 
 because $\beta\cup\beta$ lies in $H^{4}(S^{2})$, which is zero. So the same
 groups carry different rings, and the rings separate the two spaces.
@@ -20637,7 +20675,9 @@ For a closed, connected, oriented manifold $M$ of dimension $n$, and for each
 integer $k$, there is an isomorphism between $H_{k}(M;\mathbb{Z})$ and
 $H^{n-k}(M;\mathbb{Z})$. The map is the cap product with the fundamental class,
 
-$$-\cap[M]:H^{n-k}(M;\mathbb{Z})\longrightarrow H_{k}(M;\mathbb{Z}).$$
+$$
+-\cap[M]:H^{n-k}(M;\mathbb{Z})\longrightarrow H_{k}(M;\mathbb{Z}).
+$$
 
 The hypotheses are not decoration. Closed means compact without boundary;
 connected makes the fundamental class a single generator rather than one per
@@ -20721,7 +20761,9 @@ needs.
 A numerical consequence follows. Duality gives $b_{k}=b_{n-k}$, so when $n$ is odd
 the Betti numbers cancel in pairs in the alternating sum:
 
-$$\chi(M)=\sum_{k=0}^{n}(-1)^{k}b_{k}=0.$$
+$$
+\chi(M)=\sum_{k=0}^{n}(-1)^{k}b_{k}=0.
+$$
 
 Every closed odd-dimensional manifold has Euler characteristic zero.
 
@@ -27827,8 +27869,8 @@ available.
 ### The meaning
 
 Two processes set two scales. Reaction happens everywhere at once and has no
-natural length. Diffusion has one: in a time $	au$ it carries material a
-distance of order $\sqrt{D	au}$. Pattern appears where the two scales are
+natural length. Diffusion has one: in a time $\tau$ it carries material a
+distance of order $\sqrt{D\tau}$. Pattern appears where the two scales are
 comparable, and the selected wavelength is a compromise between them.
 
 The trick is that diffusion can act as an inhibitor. If the species that
@@ -28026,7 +28068,7 @@ means $|f'(x^*)|<1$. For the logistic map $f'(x)=r(1-2x)$, so the nonzero
 fixed point $x^*=1-1/r$ carries the multiplier
 
 $$
-x^{*}=1-rac{1}{r},\qquad f'(x^{*})=2-r .
+x^{*}=1-\frac{1}{r},\qquad f'(x^{*})=2-r .
 $$
 
 That multiplier passes through $-1$ exactly at $r=3$.

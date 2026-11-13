@@ -128,8 +128,8 @@ available.
 ### The meaning
 
 Two processes set two scales. Reaction happens everywhere at once and has no
-natural length. Diffusion has one: in a time $	au$ it carries material a
-distance of order $\sqrt{D	au}$. Pattern appears where the two scales are
+natural length. Diffusion has one: in a time $\tau$ it carries material a
+distance of order $\sqrt{D\tau}$. Pattern appears where the two scales are
 comparable, and the selected wavelength is a compromise between them.
 
 The trick is that diffusion can act as an inhibitor. If the species that

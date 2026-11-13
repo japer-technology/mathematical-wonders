@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1136
+  word_count: 1142
   sections:
     - the-wonder
     - the-expression
@@ -156,7 +156,9 @@ details and the exact sequence of the dispute are unverified here and await a ch
 Suppose the image failed to be open at $f(x)$. Then points $y_k$ outside the
 image would converge to $f(x)$, and for each $k$ the map
 
-$$z \mapsto \frac{f(z)-y_k}{\lvert f(z)-y_k\rvert}$$
+$$
+z \mapsto \frac{f(z)-y_k}{\lvert f(z)-y_k\rvert}
+$$
 
 would send a small closed ball around $x$ to the unit sphere, because the
 denominator never vanishes. On the boundary sphere this map is injective, since
@@ -172,7 +174,9 @@ such map exists. The rest is bookkeeping about which ball and which sphere.
 
 The cusp map shows why the dimension condition cannot be dropped:
 
-$$t \mapsto (t^{2},\,t^{3}).$$
+$$
+t \mapsto (t^{2},\,t^{3}).
+$$
 
 It is continuous and injective: from $t^{2}=s^{2}$ and $t^{3}=s^{3}$ it follows
 that $s$ is $\pm t$ and then that the signs agree, so $s=t$. Its image is the
@@ -183,7 +187,9 @@ codomain dimension two.
 Now use the theorem to show that dimension is a homeomorphism invariant. Suppose
 $h: \mathbb{R}^{2} \to \mathbb{R}$ were continuous and injective, and define
 
-$$F(p) = (h(p),\,0).$$
+$$
+F(p) = (h(p),\,0).
+$$
 
 Then $F$ is a continuous injection from an open subset of $\mathbb{R}^{2}$ into
 $\mathbb{R}^{2}$, so its image must be open. But the image lies in a line, which

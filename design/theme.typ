@@ -154,12 +154,16 @@
   }
 
   // --- Wonder headings -----------------------------------------------------
+  // Every wonder begins a new page.  The break is weak, so an entry that
+  // already sits at the top of a page (the first after a part opener) does not
+  // leave a blank page behind it.
   show heading.where(level: 2): it => {
     let body-text = plain(it.body)
     let split = body-text.split(". ")
     let number = if split.len() > 1 { split.first() } else { "" }
     let title = if split.len() > 1 { split.slice(1).join(". ") } else { body-text }
-    block(above: 1.9em, below: 0.6em, breakable: false, sticky: true)[
+    pagebreak(weak: true)
+    block(above: 0em, below: 0.6em, breakable: false, sticky: true)[
       #if number != "" {
         block(smallcaps-label(number, size: 8pt, tracking: 0.14em))
         block(above: 0.22em)[
@@ -210,28 +214,40 @@
   show table.cell.where(y: 0): set text(weight: "semibold")
 
   // --- Title page ----------------------------------------------------------
+  // One spacer above the title block and one below it, then a fixed foot.  The
+  // earlier version nested a second `1fr` inside the centred block, which pushed
+  // the author into the lower third and left a dead quarter-page beneath.
   page(numbering: none, header: none, footer: none)[
     #v(1fr)
     #align(center)[
       #text(size: 8.5pt, tracking: 0.34em, fill: palette.muted)[MATHEMATICS]
-      #v(14mm)
-      #text(size: 30pt, weight: "regular", tracking: -0.01em)[#book-title]
-      #v(8mm)
+      #v(16mm)
+      #text(size: 27pt, weight: "regular", tracking: -0.012em)[#book-title]
+      #v(9mm)
       #hairline(width: 34mm, color: palette.accent, weight: 1pt)
-      #v(8mm)
-      #text(size: 11.5pt, style: "italic", fill: palette.muted)[#subtitle]
-      #v(1fr)
+      #v(9mm)
+      #block(width: 104mm)[
+        #set par(justify: false)
+        #set text(hyphenate: false)
+        #text(size: 11.5pt, style: "italic", fill: palette.muted)[#subtitle]
+      ]
+    ]
+    #v(1fr)
+    #align(center)[
       #text(size: 13pt, tracking: 0.06em)[#author]
       #v(4mm)
       #text(size: 8.5pt, fill: palette.muted)[#edition]
     ]
-    #v(1fr)
+    #v(22mm)
   ]
 
   // --- Colophon ------------------------------------------------------------
   page(numbering: none, header: none, footer: none)[
     #v(1fr)
-    #block(inset: (x: 0pt))[
+    #block(inset: (x: 0pt), width: 100%)[
+      // The imprint is a block, not running prose: no first-line indent, no
+      // justification, tighter leading.
+      #set par(first-line-indent: 0pt, leading: 0.72em, justify: false, spacing: 0.7em)
       #text(size: 8.2pt, fill: palette.muted)[
         #book-title \
         #edition, #year \
@@ -242,6 +258,7 @@
         Typeset with typst. Set in Libertinus Serif with New Computer Modern Math.
       ]
     ]
+    #v(6mm)
   ]
 
   // --- Contents ------------------------------------------------------------

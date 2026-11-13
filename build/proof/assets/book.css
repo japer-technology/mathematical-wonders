@@ -76,7 +76,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
 }
 .wordmark {
   font-size: .82rem;
@@ -86,7 +87,7 @@ body {
   text-decoration: none;
   white-space: nowrap;
 }
-.site-nav { display: flex; align-items: center; gap: 1.1rem; }
+.site-nav { display: flex; align-items: center; gap: .5rem 1.1rem; flex-wrap: wrap; }
 .site-nav a {
   font-size: .78rem;
   letter-spacing: .12em;
@@ -290,6 +291,88 @@ a { color: var(--accent); }
   white-space: nowrap; font-size: .92rem;
 }
 .part-summary { display: block; color: var(--muted); font-size: .92rem; margin-top: .3rem; }
+
+/* ---------- ordering views: timeline, people, graph, paths ---------- */
+
+body.wide .book { max-width: 68rem; }
+body.wide article > p { max-width: 42rem; }
+
+.tl-figure, .cg-figure { margin: 2.2rem 0 1rem; }
+.tl-figure svg, .cg-figure svg { display: block; width: 100%; height: auto; }
+.tl-figure figcaption, .cg-figure figcaption {
+  margin-top: .7rem; color: var(--muted); font-size: .84rem; max-width: 46rem;
+}
+
+.tl-legend, .cg-legend {
+  list-style: none; margin: 0 0 2.4rem; padding: 0;
+  display: flex; flex-wrap: wrap; gap: .45rem 1.6rem;
+  font-size: .84rem; color: var(--muted);
+}
+.tl-key, .cg-key {
+  display: inline-block; width: .62rem; height: .62rem; margin-right: .5rem;
+  vertical-align: -0.02rem; border-radius: 50%;
+}
+.tl-key-attested { background: var(--accent); }
+.tl-key-attributed { border: 1.3px solid var(--accent); }
+.tl-key-disputed { border: 1.3px solid #2f5d8a; border-radius: 1px; }
+.tl-key-traditional { background: #b08a3e; border-radius: 0; }
+
+.tl-table, .pp-top table, .cg-hubs table {
+  width: 100%; border-collapse: collapse; font-size: .9rem;
+}
+.tl-table th, .pp-top th, .cg-hubs th {
+  text-align: left; font-weight: 400; color: var(--muted);
+  border-bottom: 1px solid var(--hairline); padding: .35rem .8rem .35rem 0;
+}
+.tl-table td, .pp-top td, .cg-hubs td {
+  padding: .45rem .8rem .45rem 0; border-bottom: 1px solid var(--hairline);
+  vertical-align: top;
+}
+.tl-table th:first-child, .tl-table td:first-child { width: 8.5rem; }
+.tl-scroll { overflow-x: auto; }
+.tl-scroll .tl-table { min-width: 34rem; }
+.tl-table td.tl-year { font-variant-numeric: tabular-nums; color: var(--muted); }
+.tl-table code { font-size: .8rem; color: var(--muted); }
+.tl-undated ul { list-style: none; margin: .6rem 0 0; padding: 0; columns: 2; column-gap: 2rem; font-size: .92rem; }
+.tl-undated li { margin: .25rem 0; break-inside: avoid; }
+
+.pp-strip { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin: 1.6rem 0 2.4rem; font-size: .85rem; letter-spacing: .1em; }
+.pp-strip a { text-decoration: none; }
+.pp-top { margin-bottom: 3rem; }
+.pp-count { text-align: right; font-variant-numeric: tabular-nums; }
+.pp-group h2 {
+  font-size: .78rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--muted); border-top: 1px solid var(--hairline);
+  padding-top: 1rem; margin: 2.4rem 0 .6rem;
+}
+.pp-person { padding: .7rem 0; border-bottom: 1px solid var(--hairline); break-inside: avoid; }
+.pp-person h3 { font-size: 1rem; }
+.pp-summary { color: var(--muted); font-size: .8rem; margin: .15rem 0 .45rem; letter-spacing: .02em; }
+.pp-person ul { list-style: none; margin: 0; padding: 0; font-size: .92rem; }
+.pp-person li { margin: .18rem 0; }
+.pp-role {
+  display: inline-block; min-width: 6.4rem; color: var(--muted);
+  font-size: .72rem; letter-spacing: .1em; text-transform: uppercase;
+}
+.pp-work { color: var(--muted); }
+
+.rp-list { list-style: none; margin: 0; padding: 0; }
+.rp-list li {
+  border-top: 1px solid var(--hairline); padding: .55rem 0;
+  display: grid; grid-template-columns: 1.5rem 1fr; column-gap: .8rem;
+}
+.rp-diff {
+  grid-row: span 2; align-self: start; justify-self: start;
+  width: 1.5rem; height: 1.5rem; border-radius: 50%;
+  border: 1px solid var(--hairline); color: var(--muted);
+  font-size: .72rem; display: flex; align-items: center; justify-content: center;
+}
+.rp-meta { grid-column: 2; color: var(--muted); font-size: .8rem; }
+.rp-chain { margin: 0 0 1.6rem; padding-left: 1.3rem; }
+.rp-chain li { margin: .2rem 0; }
+.rp-band h2 span, .rp-chains h2 span { color: var(--muted); font-size: .8rem; letter-spacing: .04em; }
+.rp-band { margin-top: 2.8rem; }
+.rp-cycles ul { font-size: .92rem; }
 
 /* ---------- print ---------- */
 @media print {

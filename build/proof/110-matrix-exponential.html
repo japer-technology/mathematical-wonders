@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>256 Mathematical Wonders</title>
+<meta name="author" content="Eric Mourant +AI">
+<meta name="description" content="A curated journey through 256
+mathematical expressions, principles and constructions, tracing what
+they say, why they were discovered, and how they connect to one
+another.">
+<meta name="keywords" content="mathematics, history of
+mathematics, popular science, equations, philosophy of mathematics">
+<meta name="generator" content="pandoc">
+<link rel="stylesheet" href="assets/book.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Read</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="timeline/index.html">Timeline</a>
+      <a href="people/index.html">People</a>
+      <a href="graph/index.html">Graph</a>
+      <a href="paths/index.html">Paths</a>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Table of contents">
+    <p class="sidebar-label">Contents</p>
+    
+  </aside>
+
+  <main id="main" class="book">
+<h1 id="part-vii">VII. Linear Algebra</h1>
+<p>Linear algebra is the mathematics of vectors, transformations and
+dimensions. It is also the hidden machinery of modern science,
+engineering, statistics, graphics and machine learning.</p>
+<h2 id="w110">110. Matrix exponential</h2>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><mo>∑</mo><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>t</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mi>/</mi><mi>n</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">e^{At}=\sum (At)^{n}/n!</annotation></semantics></math></p>
+<h3 id="the-wonder">The wonder</h3>
+<p>A number can be exponentiated one term at a time because its powers
+make sense. A square matrix has powers too, so the same series can be
+written for it, and it converges for every matrix and every value of the
+parameter. The object it produces is not a curiosity: it is the map that
+carries an initial state to the state at a later time for any linear
+system of differential equations. One power series therefore contains
+the whole continuous-time behaviour of a linear system, decay and
+oscillation included.</p>
+<h3 id="the-expression">The expression</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><msub><mo>∑</mo><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>t</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mi>/</mi><mi>n</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">e^{At}=\sum_{n\ge0}(At)^n/n!</annotation></semantics></math>
+is a definition, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mn>0</mn></msup><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">A^0=I</annotation></semantics></math>,
+and the content of the entry is that the definition is legitimate and
+useful. The sum is taken among square matrices of a fixed size, with
+entries real or complex, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+is a scalar parameter, usually a time. Convergence is absolute and
+uniform on bounded intervals, because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="postfix">∥</mo><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mi>t</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mo stretchy="false" form="postfix">∥</mo><mi>/</mi><mi>n</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">\|(At)^n\|/n!</annotation></semantics></math>
+is bounded by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="postfix">∥</mo><mi>A</mi><mo stretchy="false" form="postfix">∥</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>t</mi><mo stretchy="false" form="prefix">|</mo><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mi>/</mi><mi>n</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">(\|A\|\,|t|)^n/n!</annotation></semantics></math>,
+whose sum is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mo stretchy="false" form="postfix">∥</mo><mi>A</mi><mo stretchy="false" form="postfix">∥</mo><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>t</mi><mo stretchy="false" form="prefix">|</mo></mrow></msup><annotation encoding="application/x-tex">e^{\|A\|\,|t|}</annotation></semantics></math>;
+the series therefore defines a continuous matrix-valued function of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.</p>
+<p>Two warnings belong here. The exponential is not applied entry by
+entry:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{At}</annotation></semantics></math>
+is not the matrix with entries
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{a_{ij}t}</annotation></semantics></math>.
+And the series is defined only for square matrices, since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mi>n</mi></msup><annotation encoding="application/x-tex">A^n</annotation></semantics></math>
+requires a product of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+with itself.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The exponential is a flow. For each
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{At}</annotation></semantics></math>
+is a linear map on state space, and column
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{At}</annotation></semantics></math>
+is the state at time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+of a system that started at the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>-th
+basis vector. The family satisfies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>s</mi></mrow></msup><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>A</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>+</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow></msup></mrow><annotation encoding="application/x-tex">e^{As}e^{At}=e^{A(s+t)}</annotation></semantics></math>
+for all
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>,</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s,t</annotation></semantics></math>,
+because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>s</mi></mrow><annotation encoding="application/x-tex">As</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">At</annotation></semantics></math>
+commute, so moving forward by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+and then by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+is the same as moving forward by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>+</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s+t</annotation></semantics></math>.
+Each member is invertible, with inverse
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{-At}</annotation></semantics></math>,
+so the flow can be run backwards.</p>
+<p>The determinant measures volume. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>t</mi><mrow><mi mathvariant="normal">tr</mi><mo>&#8289;</mo></mrow><mi>A</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\det e^{At}=e^{t\operatorname{tr}A}</annotation></semantics></math>,
+every volume expands or contracts at one rate fixed by the trace, and a
+divergence-free system preserves volume.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+is a fixed square matrix of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+the generator of the flow.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+are real parameters, the times.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+indexes the terms of the series as well as counting the rows of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>;
+context distinguishes the two.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+is the identity, needed because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mn>0</mn></msup><mo>=</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">A^0=I</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+is an eigenvalue of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x(t)</annotation></semantics></math>
+is a state vector evolving under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>A</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\dot x=Ax</annotation></semantics></math>.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>The series is old: the exponential of a linear substitution appears
+in nineteenth-century work on differential equations and in Lie’s theory
+of one-parameter groups, where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{At}</annotation></semantics></math>
+is the group element generated by the infinitesimal transformation
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.
+This passage is <strong>unverified for publication</strong>; the
+attributions are standard, but the recorded works have not yet been
+checked against the dates.</p>
+<p>What is modern is the understanding of how badly the definition
+behaves in computation. A survey by Cleve Moler and Charles Van Loan,
+published in 1978 and revised in 2003, collected nineteen methods and
+found that most fail on some ordinary matrices. The series that defines
+the object is among the least reliable ways to evaluate it.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The exponential converts an infinitesimal rule into a finite one.
+Differentiate the series term by term:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>d</mi><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><munder><mo>∑</mo><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow></munder><mfrac><mrow><msup><mi>A</mi><mi>n</mi></msup><msup><mi>t</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>!</mi></mrow></mfrac><mo>=</mo><mi>A</mi><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{d}{dt}e^{At}=\sum_{n\ge1}\frac{A^nt^{n-1}}{(n-1)!}=A\,e^{At}.</annotation></semantics></math></p>
+<p>The same computation with the factor on the left gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mi>A</mi></mrow><annotation encoding="application/x-tex">e^{At}A</annotation></semantics></math>,
+since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+commutes with its own powers. Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x(t)=e^{At}x(0)</annotation></semantics></math>
+solves
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>A</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\dot x=Ax</annotation></semantics></math>,
+and uniqueness for linear equations makes it the only solution. Solving
+the system is replaced by evaluating one function.</p>
+<p>The same mechanism explains the limits. Because the exponent is a
+matrix product,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mi>A</mi></msup><msup><mi>e</mi><mi>B</mi></msup></mrow><annotation encoding="application/x-tex">e^{A+B}=e^Ae^B</annotation></semantics></math>
+requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">AB=BA</annotation></semantics></math>.
+When the matrices do not commute, the discrepancy is measured by
+commutators, and the correct formula is the Baker–Campbell–Hausdorff
+expansion.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>First, a nilpotent matrix. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>N</mi><mn>2</mn></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">N^2=0</annotation></semantics></math>,
+the series stops after two terms, so</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>e</mi><mrow><mi>N</mi><mi>t</mi></mrow></msup><mo>=</mo><mi>I</mi><mo>+</mo><mi>N</mi><mi>t</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>t</mi></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">N=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix},
+\qquad
+e^{Nt}=I+Nt=\begin{pmatrix}1&amp;t\\0&amp;1\end{pmatrix},</annotation></semantics></math></p>
+<p>which is exact for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+not an approximation.</p>
+<p>Second, a rotation generator. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math>
+the matrix with rows
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>−</mi><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,-1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,0)</annotation></semantics></math>,
+we have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>J</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">J^2=-I</annotation></semantics></math>,
+and separating even and odd powers gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>J</mi><mi>t</mi></mrow></msup><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mi>I</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mi>J</mi></mrow><annotation encoding="application/x-tex">e^{Jt}=(\cos t)I+(\sin t)J</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>π</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">t=\pi/2</annotation></semantics></math>
+this is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>J</mi><annotation encoding="application/x-tex">J</annotation></semantics></math>
+again, a quarter turn, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><msup><mi>e</mi><mrow><mi>J</mi><mi>t</mi></mrow></msup><mo>=</mo><msup><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mn>2</mn></msup><mi>t</mi><mo>+</mo><msup><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>2</mn></msup><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\det e^{Jt}=\cos^2t+\sin^2t=1</annotation></semantics></math>
+matches
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>t</mi><mrow><mi mathvariant="normal">tr</mi><mo>&#8289;</mo></mrow><mi>J</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mn>0</mn></msup></mrow><annotation encoding="application/x-tex">e^{t\operatorname{tr}J}=e^0</annotation></semantics></math>.</p>
+<p>Third, the failure of the additive rule. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
+be the two elementary matrices with a single
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+off the diagonal:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><mi>B</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><msup><mi>e</mi><mi>A</mi></msup><msup><mi>e</mi><mi>B</mi></msup><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>2</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="1.0em"></mspace><msup><mi>e</mi><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow></msup><mo>≈</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1.543</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1.175</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1.175</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1.543</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}0&amp;1\\0&amp;0\end{pmatrix},\quad
+B=\begin{pmatrix}0&amp;0\\1&amp;0\end{pmatrix},\quad
+e^{A}e^{B}=\begin{pmatrix}2&amp;1\\1&amp;1\end{pmatrix},\quad
+e^{A+B}\approx\begin{pmatrix}1.543&amp;1.175\\1.175&amp;1.543\end{pmatrix}.</annotation></semantics></math></p>
+<p>The two results differ in the first decimal place,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>
+against
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.543</mn><annotation encoding="application/x-tex">1.543</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A+B</annotation></semantics></math>
+is the matrix with rows
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,0)</annotation></semantics></math>,
+whose square is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>,
+its exponential is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">cosh</mi><mo>&#8289;</mo></mrow><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>I</mi><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">sinh</mi><mo>&#8289;</mo></mrow><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(\cosh1)I+(\sinh1)(A+B)</annotation></semantics></math>;
+the entries are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">cosh</mi><mo>&#8289;</mo></mrow><mn>1</mn><mo>≈</mo><mn>1.543</mn></mrow><annotation encoding="application/x-tex">\cosh1\approx1.543</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">sinh</mi><mo>&#8289;</mo></mrow><mn>1</mn><mo>≈</mo><mn>1.175</mn></mrow><annotation encoding="application/x-tex">\sinh1\approx1.175</annotation></semantics></math>.
+The reason for the mismatch is visible in the products:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>B</mi></mrow><annotation encoding="application/x-tex">AB</annotation></semantics></math>
+has its
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+in the top left corner and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">BA</annotation></semantics></math>
+has it in the bottom right, so the matrices do not commute.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Linear systems of differential equations are the first application:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>A</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\dot x=Ax</annotation></semantics></math>
+is solved by one matrix exponential, and inhomogeneous systems by
+integrating it against the forcing. Control theory uses the same object
+as the state-transition matrix, and discretising a controller at sample
+time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+requires
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{A\Delta t}</annotation></semantics></math>.</p>
+<p>Probability supplies the second. A continuous-time Markov chain has a
+generator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+whose off-diagonal entries are transition rates, and the matrix of
+transition probabilities over time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>Q</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{Qt}</annotation></semantics></math>.</p>
+<p>Numerically, the definition is not the method. Software uses scaling
+and squaring with Padé approximants: choose
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+so that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>/</mi><msup><mn>2</mn><mi>s</mi></msup></mrow><annotation encoding="application/x-tex">A/2^s</annotation></semantics></math>
+is small, evaluate a rational approximation there, and square the result
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+times.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="#w102">102</a></strong> gives the eigenvalue
+equation, and the exponential respects it:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>v</mi><mo>=</mo><mi>λ</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">Av=\lambda v</annotation></semantics></math>
+implies
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mi>v</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>λ</mi><mi>t</mi></mrow></msup><mi>v</mi></mrow><annotation encoding="application/x-tex">e^{At}v=e^{\lambda t}v</annotation></semantics></math>,
+so the flow along an eigenvector is a scalar exponential. <strong><a
+href="#w111">111</a></strong> is the reason the exponential is
+computable in finite terms: Cayley–Hamilton reduces every power of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+of order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+or more to lower ones, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{At}</annotation></semantics></math>
+is a polynomial in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+of degree at most
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math>.
+<strong><a href="#w100">100</a></strong> gives the determinant, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><msup><mi>e</mi><mrow><mi>A</mi><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>t</mi><mrow><mi mathvariant="normal">tr</mi><mo>&#8289;</mo></mrow><mi>A</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\det e^{At}=e^{t\operatorname{tr}A}</annotation></semantics></math>
+ties the two together: volume change depends only on the trace.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The matrix exponential is a dictionary between two structures: the
+additive algebra of matrices and the multiplicative group of invertible
+maps. Linearity of the differential equation becomes linearity of the
+flow. What the dictionary does not preserve is addition in the exponent,
+and nearly every mistake in the subject is a failure to notice which
+operation is being translated.</p>
+  </main>
+</div>
+
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric
+Mourant +AI</p>
+  <p>Set in Libertinus Serif. Mathematics rendered as MathML: no scripts required to read it.</p>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var saved = localStorage.getItem("mw-theme");
+  if (saved) root.dataset.theme = saved;
+  var button = document.getElementById("theme-toggle");
+  if (!button) return;
+  button.addEventListener("click", function () {
+    var current = root.dataset.theme ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    localStorage.setItem("mw-theme", next);
+  });
+})();
+</script>
+</body>
+</html>

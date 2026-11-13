@@ -49,6 +49,19 @@ def _anchor(name: str) -> str:
     return "p-" + re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+def _identity(name: str) -> str:
+    """A person's identity: letters and digits only, case and accents folded."""
+    text = unicodedata.normalize("NFKD", name)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def _merge(target: dict, source: dict) -> None:
+    for role, count in source["roles"].items():
+        target["roles"][role] += count
+    target["entries"].extend(source["entries"])
+
+
 def _people(ctx):
     people: dict[str, dict] = {}
     for entry in ctx.book.entries:
@@ -66,6 +79,19 @@ def _people(ctx):
                 "role": str(person.get("role") or "author"),
                 "work": str(person.get("work") or ""),
             })
+    # Two spellings of one name — "De Moivre" and "de Moivre", "Al-Khwārizmī"
+    # and "al-Khwarizmi" — are one person.  Fold them, keeping the spelling the
+    # records use most (longest, then alphabetical, when the counts tie).
+    by_identity: dict[str, list[str]] = defaultdict(list)
+    for name in people:
+        by_identity[_identity(name)].append(name)
+    for group in by_identity.values():
+        if len(group) == 1:
+            continue
+        group.sort(key=lambda n: (-len(people[n]["entries"]), -len(n), n))
+        target = people[group[0]]
+        for name in group[1:]:
+            _merge(target, people.pop(name))
     # A record that names only the surname is naming the same person as the
     # record that gives the full name.  Merge only when the surname is
     # unambiguous; two different Gausses stay apart.
@@ -78,10 +104,8 @@ def _people(ctx):
         if len(full) == 1 and bare:
             target = people[full[0]]
             for name in bare:
-                source = people.pop(name)
-                for role, count in source["roles"].items():
-                    target["roles"][role] += count
-                target["entries"].extend(source["entries"])
+                _merge(target, people.pop(name))
+    used: dict[str, int] = {}
     for row in people.values():
         seen: set[tuple[str, str]] = set()
         unique = []
@@ -94,7 +118,9 @@ def _people(ctx):
         row["entries"] = sorted(unique, key=lambda r: r["entry"].id)
         row["roles"] = Counter(a["role"] for a in row["entries"])
         row["order"] = _key(row["name"])
-        row["anchor"] = _anchor(row["name"])
+        base = _anchor(row["name"])
+        used[base] = used.get(base, 0) + 1
+        row["anchor"] = base if used[base] == 1 else f"{base}-{used[base]}"
     return sorted(people.values(), key=lambda r: (r["order"], r["name"]))
 
 

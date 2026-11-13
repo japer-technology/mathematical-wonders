@@ -175,7 +175,7 @@ Its trace is $10/3$ and its determinant is $25/9-16/9=1$, so the eigenvalues
 satisfy $\lambda^2-(10/3)\lambda+1=0$, which factors as
 $(\lambda-3)(\lambda-1/3)=0$. The eigenvalues are $3$ and $1/3$, with
 eigenvectors $(1,1)/\sqrt2$ and $(1,-1)/\sqrt2$. Multiplying confirms the
-first pair: $S(1,1)^{	op}/\sqrt2=(3,3)^{	op}/\sqrt2$, which is $3$ times the
+first pair: $S(1,1)^{\top}/\sqrt2=(3,3)^{\top}/\sqrt2$, which is $3$ times the
 vector, and the second eigenvalue follows from the trace, $10/3-3=1/3$.
 
 The first component carries $3/(10/3)=9/10$ of the total variance. Projecting

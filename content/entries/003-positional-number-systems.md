@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1147
   sections:
     - the-wonder
     - the-expression
@@ -162,7 +162,9 @@ uniqueness of the remainder on division by $b$.
 Take 2026 and ask for its base-7 numeral. Divide repeatedly by 7, keeping the
 remainders. The general step is
 
-$$n = qb + d_{0}, \qquad 0 \le d_{0} < b,$$
+$$
+n = qb + d_{0}, \qquad 0 \le d_{0} < b,
+$$
 
 with the remainder as the next digit and the quotient as what remains to
 convert. The divisions run 2026 = 7·289 + 3, 289 = 7·41 + 2, 41 = 7·5 + 6,
@@ -171,7 +173,9 @@ $5623_{7}$.
 
 The check is the definition, with the powers evaluated:
 
-$$2026 = 5\cdot 7^{3} + 6\cdot 7^{2} + 2\cdot 7 + 3.$$
+$$
+2026 = 5\cdot 7^{3} + 6\cdot 7^{2} + 2\cdot 7 + 3.
+$$
 
 Five 343s give 1715, six 49s give 294, two 7s give 14, and adding 3 returns
 2026. Each division extracted the units digit and shifted the number down one
@@ -183,7 +187,9 @@ $x = 0.999\ldots$, so $10x = 9.999\ldots$ and $9x = 9$, giving $x = 1$. In
 base $b$ the same computation says that a numeral with the largest digit in
 every place after the point equals 1:
 
-$$\sum_{k\ge 1}\frac{b-1}{b^{k}} = \frac{b-1}{b}\cdot\frac{1}{1-\frac{1}{b}} = 1.$$
+$$
+\sum_{k\ge 1}\frac{b-1}{b^{k}} = \frac{b-1}{b}\cdot\frac{1}{1-\frac{1}{b}} = 1.
+$$
 
 The series converges, so the subtraction is sound. This is why canonical form
 must exclude the repeating expansion: otherwise 1 and 0.999… would be two
