@@ -60,7 +60,7 @@ editorial:
   gaps:
     - the correspondence between Euclid II.12 and II.13 and the modern algebraic form needs primary-source checking
     - the numerical examples are quoted to four decimal places and need independent verification
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

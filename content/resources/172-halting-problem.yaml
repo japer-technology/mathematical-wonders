@@ -10,8 +10,8 @@ chronology:
   last: 1936
   precision: year
   display: '1936'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: turing1936
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Alan Turing
     role: author
     work: the proof of 1936, reached as a step towards the decision problem
-    basis: unverified
+    basis: turing1936
   - name: Alonzo Church
     role: independent
     work: an equivalent undecidability reached through the lambda calculus at the same time
-    basis: unverified
+    basis: church1936
 
 places: []
 

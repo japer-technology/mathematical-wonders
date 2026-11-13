@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Cayley’s theorem",
+  "identifier": "115",
+  "description": "A group of order 6 sits inside a group of order 720. A group of order 1000 sits inside one of order 1000!, a number with 2568 digits.",
+  "url": "https://ericmourant.xyz/mw/wonders/115-cayley-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "every group ≅ a permutation group",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

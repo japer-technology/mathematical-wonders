@@ -10,15 +10,15 @@ chronology:
   last: 1883
   precision: year
   display: '1883'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: reynolds1883
   region: null
   also: []
 
 people:
   - name: Osborne Reynolds
     role: author
-    basis: unverified
+    basis: reynolds1883
     note: the experiments of 1883, with a thread of dye in water flowing through a glass pipe
   - name: George Gabriel Stokes
     role: independent

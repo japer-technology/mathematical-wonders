@@ -16,14 +16,14 @@ chronology:
   also:
     - first: 100
       who: Ptolemy
-      basis: unverified
+      basis: ptolemy1984
       status: attested
       note: second-century chord constructions contain relations equivalent to the difference formula, stated for chords rather than for sines and cosines
 
 people:
   - name: Ptolemy
     role: author
-    basis: unverified
+    basis: ptolemy1984
     note: the chord-table tradition used the rule to compute one table entry from entries already known; the relation is stated for chords, not for the modern functions
 
 places: []

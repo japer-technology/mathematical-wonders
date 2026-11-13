@@ -61,7 +61,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1144
+  word_count: 1148
   sections:
     - the-wonder
     - the-expression
@@ -74,10 +74,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Chernoff in 1952, and the earlier appearance of the same argument in Lundberg and Cramér, rest on secondary accounts and need bibliography records
+    - the attribution to Chernoff in 1952, and the earlier appearance of the same argument in Lundberg and Cramér, rest on secondary accounts and await a check against the recorded works
     - the identity between the optimised exponent and n times the relative entropy is verified numerically here and needs independent mathematical review
     - Hoeffding’s bounded-variable corollary is quoted without a source and its constant needs checking
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -154,8 +154,7 @@ moments had already served in actuarial risk theory, in Lundberg’s work of the
 What 1952 supplied was a clean statement for the binomial and an argument that
 the exponent is asymptotically exact, which is why the name attached itself to
 the family rather than to the device. Hoeffding’s 1963 paper added the
-bounded-variable form now standard in algorithm analysis. The chronology needs
-bibliography records before it can be called settled.
+bounded-variable form now standard in algorithm analysis. The chronology awaits a check against the recorded works before it can be called settled.
 
 ### The insight
 

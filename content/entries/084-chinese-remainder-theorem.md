@@ -68,7 +68,7 @@ editorial:
   gaps:
     - the date of the Sunzi Suanjing and the attribution of the general algorithm to Qin Jiushao need sinological sources
     - the estimate that recombination is about four times faster for RSA decryption needs a measured reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

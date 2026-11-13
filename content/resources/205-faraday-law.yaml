@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1831'
   status: attributed
-  basis: unverified
+  basis: faraday1832
   region: 'United States'
   also:
     - first: null
@@ -23,7 +23,7 @@ chronology:
 people:
   - name: Michael Faraday
     role: author
-    basis: unverified
+    basis: faraday1832
     note: the experiments of 1831, with two coils on an iron ring and a galvanometer
   - name: Joseph Henry
     role: independent

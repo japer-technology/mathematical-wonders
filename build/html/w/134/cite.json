@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Borsuk–Ulam theorem",
+  "identifier": "134",
+  "description": "At every point of the earth’s surface record two numbers, temperature and pressure.",
+  "url": "https://ericmourant.xyz/mw/wonders/134-borsuk-ulam-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

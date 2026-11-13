@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1950–1951'
   status: attributed
-  basis: unverified
+  basis: nash1950
   region: null
   also:
     - first: 1838
@@ -24,7 +24,7 @@ people:
   - name: John Nash
     role: author
     work: the general definition and the existence proof, a note of 1950 and a fuller paper of 1951
-    basis: unverified
+    basis: nash1950
   - name: Antoine Augustin Cournot
     role: independent
     work: the equilibrium of a two-firm quantity game in 1838

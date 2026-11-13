@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Euclid’s proof of infinitely many primes",
+  "identifier": "006",
+  "description": "Take any finite list of primes. Multiply them and add one. The result leaves remainder one on division by every prime on the list, so none of them divides it, and its prime factors must come from outside.",
+  "url": "https://ericmourant.xyz/mw/wonders/006-euclid-proof-infinitely-many-primes/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "N = p₁p₂···pₙ + 1",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

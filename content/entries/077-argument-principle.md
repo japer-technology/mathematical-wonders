@@ -72,7 +72,7 @@ editorial:
     - the argument is treated as a continuous function along the contour without a formal construction
     - Rouché’s theorem is stated as a corollary and not proved in full
     - the Nyquist application is described in outline and needs an engineering review before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

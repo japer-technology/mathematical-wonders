@@ -11,14 +11,14 @@ chronology:
   precision: century
   display: '1st century'
   status: attributed
-  basis: unverified
+  basis: menelaus1758
   region: Alexandria
   also: []
 
 people:
   - name: Menelaus of Alexandria
     role: author
-    basis: unverified
+    basis: menelaus1758
     note: writing around the end of the first century, stated the theorem for spherical triangles; the modern name is a later attribution
 
 places: []

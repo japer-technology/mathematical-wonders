@@ -10,13 +10,13 @@ chronology:
   last: 1713
   precision: year
   display: '1713'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: bernoulli1713
   region: null
   also:
     - first: 1909
       who: Émile Borel
-      basis: unverified
+      basis: borel1909
       status: attributed
       note: the almost sure form for coin tossing
 
@@ -24,7 +24,7 @@ people:
   - name: Jacob Bernoulli
     role: author
     work: the binomial case in Ars Conjectandi, published in 1713
-    basis: unverified
+    basis: bernoulli1713
   - name: Siméon Denis Poisson
     role: populariser
     work: the name of the general phenomenon, given in 1837
@@ -32,7 +32,7 @@ people:
   - name: Émile Borel
     role: independent
     work: the almost sure form for coin tossing in 1909
-    basis: unverified
+    basis: borel1909
   - name: Andrey Kolmogorov
     role: independent
     work: the general almost sure theorem under a finite mean in the 1930s

@@ -10,8 +10,8 @@ chronology:
   last: 1763
   precision: year
   display: '1763'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: bayes1763
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Thomas Bayes
     role: author
     work: the posthumous essay communicated to the Royal Society
-    basis: unverified
+    basis: bayes1763
   - name: Richard Price
     role: editor
     work: the communication of the essay in 1763
-    basis: unverified
+    basis: bayes1763
 
 places: []
 

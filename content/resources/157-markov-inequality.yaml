@@ -23,11 +23,11 @@ people:
   - name: Pafnuty Chebyshev
     role: independent
     work: the special case for the squared deviation, published in 1867
-    basis: unverified
+    basis: chebyshev1867
   - name: Irénée-Jules Bienaymé
     role: independent
     work: a version of the same comparison in 1853
-    basis: unverified
+    basis: bienayme1853
 
 places: []
 

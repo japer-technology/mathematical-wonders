@@ -68,8 +68,8 @@ editorial:
   gaps:
     - the 1737 publication date and the description of Euler’s use of the identity rest on secondary sources not yet recorded in research/references.bib
     - the numerical values for the partial product and for the sum of reciprocal primes should be recomputed independently of the script used here
-    - the appeal to Mertens’ theorem and its constant needs a bibliography record before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the appeal to Mertens’ theorem and its constant needs its recorded source checked before publication
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

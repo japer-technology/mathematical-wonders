@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1925–1926'
   status: attributed
-  basis: unverified
+  basis: lotka1925
   region: null
   also:
     - first: 1926
       who: Vito Volterra
-      basis: unverified
+      basis: volterra1926
       status: attributed
       note: the same equations reached independently, through the mathematics of populations and a fisheries question
 
@@ -24,11 +24,11 @@ people:
   - name: Alfred Lotka
     role: author
     work: the equations of 1925, reached through physical chemistry and demography
-    basis: unverified
+    basis: lotka1925
   - name: Vito Volterra
     role: independent
     work: the same equations in 1926, reached through the mathematics of populations
-    basis: unverified
+    basis: volterra1926
 
 places: []
 

@@ -71,7 +71,7 @@ editorial:
   gaps:
   - the date and the exact form of Newton’s 1669 manuscript method, and the extent of Raphson’s and Simpson’s contributions, need primary-source checking
   - the claim that the two-cycle in the failure example is superattracting needs independent mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -19,7 +19,7 @@ people:
   - name: Euclid
     role: author
     work: Elements, Book VII, with a division form in Book X
-    basis: unverified
+    basis: euclid300bce
     note: the entry gives the procedure in the Elements and dates neither the work nor the author
   - name: Bézout
     role: author
@@ -27,7 +27,7 @@ people:
     note: the linear combination is usually attributed to him, though the coefficients fall out of the algorithm
   - name: Lamé
     role: author
-    basis: unverified
+    basis: lame1844
     note: his theorem of 1844 bounds the number of divisions by five times the decimal digits of the smaller input
 
 places: []

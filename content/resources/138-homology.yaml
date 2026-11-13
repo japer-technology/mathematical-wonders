@@ -18,7 +18,7 @@ chronology:
 people:
   - name: Henri Poincaré
     role: author
-    basis: unverified
+    basis: poincare1895
     note: analysis situs, where incidence numbers between cells were introduced to compute the numbers Betti had studied
   - name: Emmy Noether
     role: author
@@ -26,11 +26,11 @@ people:
     note: the suggestion, around 1925, that Betti numbers be defined as ranks of quotient groups rather than counts of independent cycles
   - name: Samuel Eilenberg
     role: author
-    basis: unverified
+    basis: eilenbergsteenrod1945
     note: the axioms that make homology unique, isolated with Steenrod in 1945
   - name: Norman Steenrod
     role: author
-    basis: unverified
+    basis: eilenbergsteenrod1945
     note: the axioms that make homology unique, isolated with Eilenberg in 1945
 
 places: []

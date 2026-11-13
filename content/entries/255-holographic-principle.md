@@ -76,7 +76,7 @@ editorial:
   - the principle is a conjecture in general; the entry argues for it from black-hole thermodynamics and does not present a proof
   - the numerical examples were computed from the constants quoted and need independent checking in math review
   - cosmological horizons, and the de Sitter case in particular, are named but not analysed
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

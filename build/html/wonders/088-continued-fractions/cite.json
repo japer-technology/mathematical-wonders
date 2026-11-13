@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Continued fractions",
+  "identifier": "088",
+  "description": "Divide 355 by 113 and the result is 3.14159292, which differs from $\\pi$ by less than three parts in ten million. No fraction with a smaller denominator comes close.",
+  "url": "https://ericmourant.xyz/mw/wonders/088-continued-fractions/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "x=a₀+1/(a₁+1/(a₂+…))",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

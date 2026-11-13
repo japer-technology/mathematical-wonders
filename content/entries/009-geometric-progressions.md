@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the pre-history of compounding in commercial arithmetic is summarised without a source and needs a bibliography record
+    - the pre-history of compounding in commercial arithmetic is summarised without a source and awaits a check against the sources the entry names
     - the summary of Malthus needs checking against the 1798 text before the entry advances
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

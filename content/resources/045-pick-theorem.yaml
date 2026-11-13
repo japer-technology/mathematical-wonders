@@ -10,15 +10,15 @@ chronology:
   last: 1899
   precision: year
   display: '1899'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: pick1899
   region: null
   also: []
 
 people:
   - name: Georg Pick
     role: author
-    basis: unverified
+    basis: pick1899
     note: published the theorem in 1899; the entry marks its historical section unverified for publication
 
 places: []

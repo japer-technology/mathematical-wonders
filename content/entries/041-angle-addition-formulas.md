@@ -49,7 +49,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1102
+  word_count: 1108
   sections:
     - the-wonder
     - the-expression
@@ -63,9 +63,9 @@ editorial:
     - the-reflection
   gaps:
     - the route from chord tables to the modern function form needs a historian's check before the discovery section leaves draft
-    - the attribution of the first published sine and cosine addition rules is deliberately left vague and needs bibliography records
+    - the attribution of the first published sine and cosine addition rules is deliberately left vague and awaits a check against the sources the entry names
     - the claim about amplitude-modulation sidebands should be confirmed against a radio-engineering source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,7 +139,7 @@ The algebraic shape on display belongs to the eighteenth-century calculus of
 functions, when sine and cosine became functions of a real variable rather than
 lengths in a diagram. The proof by rotation is later still: for a thousand years
 the rule was a computational device before it was explained as a statement about
-composition. The priority chain needs bibliography records, which this entry does
+composition. The priority chain awaits a check against the sources the entry names, which this entry does
 not yet have.
 
 ### The insight

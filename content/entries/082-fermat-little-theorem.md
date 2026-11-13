@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Fermat’s 1640 letter to Frénicle de Bessy and Euler’s 1736 proof need bibliography records before the priority account can stand
+    - Fermat’s 1640 letter to Frénicle de Bessy and Euler’s 1736 proof await a check against the recorded works before the priority account can stand
     - the claims that 341 is the smallest base-2 pseudoprime and that 561 is the smallest Carmichael number need a checked source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

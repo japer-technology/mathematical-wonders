@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>008 · Arithmetic progressions — 256 Mathematical Wonders</title>
+<meta name="description" content="Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/008-arithmetic-progressions/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 008 · Part I · Numbers &amp; Foundations</p>
+  <h1>Arithmetic progressions</h1>
+  
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a_{n} = a_{1} + (n-1)d</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain. The compression is extreme, and this is the first place where a local rule can be watched generating a global pattern.</p>
+<p>The pattern is a straight line sampled at whole numbers. That is why arithmetic progressions appear wherever even spacing matters, in calendars and instalments and the residues of modular arithmetic, and why they serve as the baseline against which faster and slower growth is measured.</p>
+<h3 id="the-expression">The expression</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a_n = a_1 + (n-1)d</annotation></semantics></math> is a closed form: an explicit rule for the term at position <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, not a statement waiting to be proved. What it encodes is a starting value and a step size.</p>
+<p>The <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> is not decoration. Reaching the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th term from the first takes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> steps, so the first term occurs at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math>, where the step contributes nothing. An equivalent description is the recurrence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>a</mi><mi>n</mi></msub><mo>+</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a_{n+1} = a_n + d</annotation></semantics></math>, which says the same thing one step at a time. The closed form is what makes the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th term computable without walking through the sequence.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>A constant difference is the discrete form of a constant slope. Plot the terms and they lie on a straight line; difference consecutive terms and the same number comes out every time; difference again and zero does.</p>
+<p>There is a second reading that matters later. Fix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> and look at the terms modulo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>: every one of them is congruent to the first. An arithmetic progression is a single residue class modulo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>, travelled in order, and modular arithmetic is the study of how the integers split into such classes.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mn>1</mn></msub><annotation encoding="application/x-tex">a_1</annotation></semantics></math> is the first term and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is the common difference, which may be negative or zero. The index <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> is a positive integer marking position rather than value, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>n</mi></msub><annotation encoding="application/x-tex">a_n</annotation></semantics></math> is the term at that position. In the demonstration <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>n</mi></msub><annotation encoding="application/x-tex">S_n</annotation></semantics></math> denotes the sum of the first <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> terms, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> is the running index in the pairing. The front-matter table records each symbol.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>An arithmetic progression is a definition, so there is no discovery date to report; what has a history is the closed form for its sum. That formula is old, appearing in problem texts from several traditions, and the familiar anecdote about a schoolchild summing the numbers from one to a hundred is reported long after the event and belongs to anecdote rather than record.</p>
+<p>The useful historical observation is different. Before algebraic notation, the relation between a progression and its sum had to be argued spatially, as a property of a staircase of counters. The formula is unchanged; only the language of the proof moves.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Write the sum forwards and then backwards, and add the two lines column by column. Every column has the same total, because moving one place to the right adds <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> and moving one place to the left subtracts it. Doubling the sum therefore multiplies the first-plus-last total by the number of terms.</p>
+<p>The pairing is a reflection of the index: the map taking <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">n+1-i</annotation></semantics></math> preserves the sum <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><msub><mi>a</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn><mo>−</mo><mi>i</mi></mrow></msub></mrow><annotation encoding="application/x-tex">a_i + a_{n+1-i}</annotation></semantics></math>. When <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> is odd one term sits alone in the middle, and its value is exactly the average of the first and last, so the count still works. Nothing about individual values matters beyond their even spacing.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">a_1 = 7</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">d = 3</annotation></semantics></math>. The progression begins <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>13</mn><mo>,</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">7, 10, 13, 16</annotation></semantics></math>, and its hundredth term is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mo>+</mo><mn>99</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>304</mn></mrow><annotation encoding="application/x-tex">7 + 99 \times 3 = 304</annotation></semantics></math>. Pairing first with last gives the total</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>S</mi><mn>100</mn></msub><mo>=</mo><mn>100</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>7</mn><mo>+</mo><mn>304</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>31100</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>S</mi><mn>100</mn></msub><mo>=</mo><mn>15550</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">2S_{100} = 100 \times (7 + 304) = 31100, \qquad S_{100} = 15550.</annotation></semantics></math></p>
+<p>The closed form for the sum agrees. It gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>×</mo><mn>7</mn><mo>+</mo><mn>99</mn><mo>×</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mo>=</mo><mn>15550</mn></mrow><annotation encoding="application/x-tex">100 \times (2 \times 7 + 99 \times 3)/2 = 15550</annotation></semantics></math>, and in general <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mn>2</mn><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>d</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">S_n = n(2a_1 + (n-1)d)/2</annotation></semantics></math>, the same statement as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>a</mi><mn>1</mn></msub><mo>+</mo><msub><mi>a</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">n(a_1 + a_n)/2</annotation></semantics></math>.</p>
+<p>The spacing also constrains where primes can sit. Suppose <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">a+d</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>+</mo><mn>2</mn><mi>d</mi></mrow><annotation encoding="application/x-tex">a+2d</annotation></semantics></math> are all prime. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is not divisible by 3, the three terms occupy the three residue classes modulo 3, so one of them is divisible by 3 and, being prime, must equal 3. That forces the run <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">3, 5, 7</annotation></semantics></math>. If all three terms exceed 3, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is divisible by 3; and an odd <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> would make the terms alternate in parity, producing an even prime above 2, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is also even. Hence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is a multiple of 6, as in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>,</mo><mn>11</mn><mo>,</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">5, 11, 17</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">d = 6</annotation></semantics></math>.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Arithmetic progressions are the arithmetic of residues. Modular arithmetic partitions the integers into progressions with common difference <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>, and the Chinese remainder theorem describes how two such partitions intersect. Dirichlet’s theorem states that every progression <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>a</mi><mo>+</mo><mi>d</mi><mo>,</mo><mi>a</mi><mo>+</mo><mn>2</mn><mi>d</mi><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">a, a+d, a+2d, \ldots</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>d</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(a,d) = 1</annotation></semantics></math> contains infinitely many primes, and the Green–Tao theorem states that progressions of primes of every finite length exist.</p>
+<p>The sum formula has a geometric reading worth keeping. The staircase of terms and the trapezium whose parallel sides are the first and last terms enclose the same area, which is why one formula serves for both. The contrast with compound growth is the cleanest way to see what linearity means: simple interest adds a fixed amount, compound interest multiplies.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/002/">002</a></strong> proves the closed form and the sum formula by induction; the inductive step is exactly “add <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> to both sides”. <strong><a href="/mw/w/081/">081</a></strong> treats modular arithmetic, where an arithmetic progression is one residue class and its common difference is the modulus. <strong><a href="/mw/w/089/">089</a></strong> is Dirichlet’s theorem, which turns the progression from a sequence into a distribution statement: every admissible difference carries infinitely many primes.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The arithmetic progression is the case where change is constant, and the only case whose graph is straight. Replace the addition by multiplication and the same economy of description produces behaviour that no line can follow.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>aₙ</code></td><td>the term at position n in the progression</td></tr>
+      <tr><td><code>a₁</code></td><td>the first term, the value at position one</td></tr>
+      <tr><td><code>d</code></td><td>the common difference, the fixed amount added at every step; it may be negative or zero</td></tr>
+      <tr><td><code>n</code></td><td>a positive integer marking position in the sequence, not a value</td></tr>
+      <tr><td><code>Sₙ</code></td><td>the sum of the first n terms, used in the demonstration</td></tr>
+      <tr><td><code>i</code></td><td>the running index in the pairing argument, ranging from 1 to n</td></tr>
+      </tbody>
+    </table>
+  </section>
+  
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/002/">002</a> · Mathematical induction</li>
+      <li><a href="/mw/w/081/">081</a> · Modular arithmetic</li>
+      <li><a href="/mw/w/089/">089</a> · Dirichlet’s theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/008-arithmetic-progressions/">https://ericmourant.xyz/mw/wonders/008-arithmetic-progressions/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/007/">← 007 Irrationality of √2</a><a rel="next" href="/mw/w/009/">009 Geometric progressions →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

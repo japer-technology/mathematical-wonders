@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Mandelbrot set",
+  "identifier": "191",
+  "description": "Probably the most reproduced image in mathematics is not a picture of one solution. It is a picture of every solution at once.",
+  "url": "https://ericmourant.xyz/mw/wonders/191-mandelbrot-set/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "zₙ₊₁=zₙ²+c",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

@@ -78,8 +78,8 @@ editorial:
   gaps:
     - the extent of the gap in Ruffini’s 1799 argument, and its priority relation to Abel’s 1824 memoir, need checking against the originals
     - the claim that the general quintic has Galois group S5 is asserted as standard; a reviewer should confirm the fixed-field argument sketched in the demonstration
-    - Hermite’s 1858 elliptic-function solution is named without a bibliography record
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - Hermite’s 1858 elliptic-function solution is named without a recorded source
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

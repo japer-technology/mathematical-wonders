@@ -10,13 +10,13 @@ chronology:
   last: 1733
   precision: year
   display: '1733'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: demoivre1733
   region: null
   also:
     - first: 1901
       who: Aleksandr Lyapunov
-      basis: unverified
+      basis: lyapunov1901
       status: attributed
       note: a proof of the general theorem under explicit moment conditions
 
@@ -24,7 +24,7 @@ people:
   - name: Abraham de Moivre
     role: author
     work: the normal approximation to binomial probabilities in 1733
-    basis: unverified
+    basis: demoivre1733
   - name: Pierre-Simon Laplace
     role: independent
     work: the extension of the approximation to wider classes of sums
@@ -32,7 +32,7 @@ people:
   - name: Aleksandr Lyapunov
     role: independent
     work: the proof of the general theorem in 1901
-    basis: unverified
+    basis: lyapunov1901
   - name: Jarl Lindeberg
     role: independent
     work: the condition that no single term dominates the sum, isolated in 1922

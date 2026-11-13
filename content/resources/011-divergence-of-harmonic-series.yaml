@@ -11,19 +11,19 @@ chronology:
   precision: century
   display: '14th century'
   status: attributed
-  basis: unverified
+  basis: oresme1350
   region: null
   also: []
 
 people:
   - name: Oresme
     role: author
-    basis: unverified
+    basis: oresme1350
     note: the grouping argument is attributed to him; the entry says the attribution rests on manuscript scholarship it has not checked, and should be treated as probable
   - name: Euler
     role: author
     work: the divergence of the reciprocals of the primes, 1737
-    basis: unverified
+    basis: euler1737
     note: used the harmonic series to prove something stronger than Euclid
 
 places: []

@@ -63,7 +63,7 @@ editorial:
   gaps:
   - the exact statement and wording of Lagrange’s 1770–71 result need checking against the memoir
   - the index-two normality argument is sketched rather than written out in full
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -10,8 +10,8 @@ chronology:
   last: 1963
   precision: year
   display: '1963'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: lorenz1963
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Edward Lorenz
     role: author
     work: Deterministic nonperiodic flow, 1963
-    basis: unverified
+    basis: lorenz1963
   - name: Barry Saltzman
     role: independent
     work: the seven-equation model of convection in 1962, of which this is a three-variable truncation

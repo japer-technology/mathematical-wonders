@@ -70,7 +70,7 @@ editorial:
   gaps:
     - the equality conditions are stated informally and need a measure-theoretic check, including the case where the expectation is infinite
     - the 1906 date and the journal for Jensen’s paper rest on a secondary account that is not yet recorded as a bibliography entry
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

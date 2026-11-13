@@ -61,7 +61,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1068
+  word_count: 1070
   sections:
     - the-wonder
     - the-expression
@@ -76,7 +76,7 @@ editorial:
   gaps:
     - the natural-units convention and metric signature are stated in prose, because the expression itself does not encode them
     - the derivation of g equals two from the nonrelativistic limit is summarised rather than carried out
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -154,7 +154,7 @@ years on them, proposing in 1930 that the filled negative-energy states form a s
 and that a hole in the sea is a positive particle. Identifying the hole with the
 proton failed on mass grounds, and by 1931 he had predicted a particle with the
 electron’s mass and the opposite charge. The positron was found in 1932. The publication details above are
-**unverified for publication**, since the pilot may not add bibliography records.
+**unverified for publication**, since those works have not yet been checked in detail.
 
 ### The insight
 

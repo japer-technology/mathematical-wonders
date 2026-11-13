@@ -71,7 +71,7 @@ editorial:
     - the relation between Kolmogorov’s 1933 monograph and earlier axiomatisations, including von Mises’s frequency theory, needs primary-source checking
     - the Vitali argument that some subsets of the unit interval cannot be events is cited without its construction
     - the claim that a finitely additive uniform measure on the integers needs a choice principle should be checked by a set theorist
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

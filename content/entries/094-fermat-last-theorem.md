@@ -68,7 +68,7 @@ editorial:
   gaps:
     - the descent for n = 4 is a proof sketch; its coprimality and parity steps need independent checking
     - the sequence of nineteenth-century cases and the 1993–95 publication history need primary sources
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1854'
   status: attributed
-  basis: unverified
+  basis: cayley1854
   region: null
   also: []
 
@@ -20,7 +20,7 @@ people:
     role: author
     work: the 1854 paper that also proposed an abstract definition of a group
     note: mentioned the result in passing; the date is recorded as unverified in the entry
-    basis: unverified
+    basis: cayley1854
 
 places: []
 

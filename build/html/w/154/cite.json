@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Markov chains",
+  "identifier": "154",
+  "description": "A game of snakes and ladders has no memory. Where the next throw takes you depends on the square you occupy and on the die, not on the route that brought you there.",
+  "url": "https://ericmourant.xyz/mw/wonders/154-markov-chains/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(X_{n+1}|past)=P(X_{n+1}|X_n)",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

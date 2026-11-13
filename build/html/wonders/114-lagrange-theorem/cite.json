@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Lagrange’s theorem",
+  "identifier": "114",
+  "description": "Divisibility is a duller constraint than it looks. A group with fifteen elements can have subgroups of one, three, five or fifteen elements, and of no other size: not two, not four, not six.",
+  "url": "https://ericmourant.xyz/mw/wonders/114-lagrange-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "|H| divides |G|",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

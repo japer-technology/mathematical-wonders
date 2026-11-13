@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1900–1902'
   status: attributed
-  basis: unverified
+  basis: planck1900
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Josiah Willard Gibbs
     role: author
     work: the systematic use of the canonical ensemble in the book of 1902 on statistical mechanics
-    basis: unverified
+    basis: gibbs1902
   - name: Max Planck
     role: author
     work: the sum over oscillator states in 1900 and 1901, which produced the black-body spectrum
-    basis: unverified
+    basis: planck1900
   - name: Ludwig Boltzmann
     role: author
     work: the exponential weighting of states

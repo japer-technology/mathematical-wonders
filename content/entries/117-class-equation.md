@@ -67,7 +67,7 @@ editorial:
   gaps:
   - the 1897 and 1904 Burnside attributions need checking against the printed sources
   - the classification of groups of order p cubed is quoted, not proved
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

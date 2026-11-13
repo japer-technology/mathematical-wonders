@@ -19,12 +19,12 @@ people:
   - name: Euclid
     role: author
     work: Elements
-    basis: unverified
+    basis: euclid300bce
     note: contains the division of a line in extreme and mean ratio, stated geometrically, without singling the ratio out as a named number
   - name: Pacioli
     role: author
     work: De divina proportione, printed in the early sixteenth century
-    basis: unverified
+    basis: pacioli1509
     note: gave the ratio a theological reading that the mathematics does not require
 
 places: []

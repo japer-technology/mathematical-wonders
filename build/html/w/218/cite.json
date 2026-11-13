@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gravitational time dilation",
+  "identifier": "218",
+  "description": "Put one clock on the floor and an identical one on a table a metre above it. Leave them for a year. They disagree by about three nanoseconds. The difference is not drift or a fault in either instrument.",
+  "url": "https://ericmourant.xyz/mw/wonders/218-gravitational-time-dilation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "clocks deeper in gravity run slower relative to distant clocks",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

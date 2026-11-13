@@ -68,7 +68,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1149
   sections:
     - the-wonder
     - the-expression
@@ -83,7 +83,7 @@ editorial:
   gaps:
     - the path-integral measure and the time-slicing limit are described informally and need a rigorous treatment
     - the numerical examples use a free particle only and do not test an interacting theory
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -166,8 +166,7 @@ that became Feynman diagrams. The formulation was extended to quantum
 electrodynamics, and the 1965 Nobel Prize in Physics recognised Feynman, Schwinger
 and Tomonaga for that work.
 
-The priority and the dates above are **unverified for publication**, as the pilot
-may not add bibliography records.
+The priority and the dates above are **unverified for publication**, as those works have not yet been checked in detail.
 
 ### The insight
 

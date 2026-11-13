@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Cauchy integral formula",
+  "identifier": "074",
+  "description": "A circle drawn around a point carries enough information to fix the value at that point.",
+  "url": "https://ericmourant.xyz/mw/wonders/074-cauchy-integral-formula/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f(a)=1/(2πi) ∮ f(z)/(z-a) dz",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

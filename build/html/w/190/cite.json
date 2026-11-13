@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Feigenbaum universality",
+  "identifier": "190",
+  "description": "Two different equations, one a population model and one a trigonometric map, run through their own period-doubling cascades at entirely different parameter values.",
+  "url": "https://ericmourant.xyz/mw/wonders/190-feigenbaum-universality/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "δ≈4.6692016…",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

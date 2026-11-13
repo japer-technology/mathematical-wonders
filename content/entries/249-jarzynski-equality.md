@@ -77,9 +77,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1997 paper and the Crooks refinement need bibliography records, and the single-molecule experiments that tested the equality should be named only once those records exist
+    - the 1997 paper and the Crooks refinement await a check against the recorded works, and the single-molecule experiments that tested the equality should be named only once those records exist
     - the treatment of the bath coupling and the definition of work used here should be checked by a statistical physicist
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

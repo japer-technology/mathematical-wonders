@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>045 · Pick’s theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="A square grid may seem a crude measuring device. Here one counts points rather than measuring side lengths or angles. Yet for a polygon whose corners land on grid intersections, the grid determines the exact area.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/045-pick-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 045 · Part III · Geometry &amp; Trigonometry</p>
+  <h1>Pick’s theorem</h1>
+  <p class="entry-date"><time>1899</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>I</mi><mo>+</mo><mfrac><mi>B</mi><mn>2</mn></mfrac><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">A=I+\frac{B}{2}-1</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A square grid may seem a crude measuring device. Here one counts points rather than measuring side lengths or angles. Yet for a polygon whose corners land on grid intersections, the grid determines the exact area. Count the points inside the boundary. Count the points on it. Combine the two counts in one short expression, and the polygon’s shape has disappeared from the calculation.</p>
+<p>That compression has limits, which make it more interesting rather than less. The formula is not about every planar region. It is about a polygon tied to a lattice, and it uses the lattice as part of the geometry. Move a vertex off the grid and the same two counts need not determine the area at all.</p>
+<h3 id="the-expression">The expression</h3>
+<p>For a simple lattice polygon with no holes, the displayed expression applies. A lattice polygon has vertices with integer coordinates, such as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,0)</annotation></semantics></math> or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,3)</annotation></semantics></math>. “Simple” means that its boundary does not cross itself. The formula counts all lattice points on the boundary, not only the corners. A long sloping edge may pass through several grid points, and each of those points contributes to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>.</p>
+<p>The restriction against holes is essential to this form. A version for a polygon with holes needs an extra topological correction. That is an early hint that the constant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> is recording more than a numerical accident.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Interior points count in whole units because they belong wholly to the region. Boundary points count in halves because cutting a lattice polygon into pieces makes most boundary points become shared points. The formula is balanced so that cutting and rejoining do not change the final value.</p>
+<p>This does not mean that every individual point owns a little square of area one or one half. A point has no area. The weights arise from how a lattice polygon can be assembled from elementary pieces. Pick’s theorem is a global statement about a whole boundary, expressed through local counts.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is the Euclidean area in units of one grid square. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math> counts lattice points strictly inside the polygon, while <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> counts points lying on its edges, including vertices. The capital letters are counts and an area, not arbitrary coordinates. If the grid spacing changes, the unit used for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> changes with it; the formula should be read in the natural area units of that lattice.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>This historical section is <strong>unverified for publication</strong> because the works behind it have not yet been checked in detail. The theorem was published by Georg Pick in 1899 and remained much less famous than many results of comparable power. The original publication details and the route by which the result entered modern textbooks must be checked against primary and reliable secondary sources before this account can be treated as final.</p>
+<p>Its later setting is clearer than its origin story. Pick’s theorem belongs to lattice geometry, where geometric questions are constrained by integer coordinates. In that setting, an area formula can become a statement about counting, divisibility and combinatorial structure.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Define the Pick count of a lattice polygon by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>+</mo><mi>B</mi><mi>/</mi><mn>2</mn><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">I+B/2-1</annotation></semantics></math>. The central fact is that this count behaves like area under a permitted cut. When two lattice polygons are glued along a lattice edge, points in the middle of that shared edge cease to be on the outer boundary and become interior points. The changes in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">B/2</annotation></semantics></math> exactly compensate.</p>
+<p>That additivity permits a reduction. A polygon can be triangulated, and lattice triangles can be subdivided into simpler lattice pieces. Once the formula is established for elementary pieces and shown to survive gluing, it holds for the assembled polygon. This is the same strategic shape as many geometric proofs: find a quantity that is easy on atoms and stable under composition.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Take the rectangle with corners <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,0)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,0)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,3)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,3)</annotation></semantics></math>. Ordinary geometry gives it area <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">4\times3=12</annotation></semantics></math>. Its interior lattice points have coordinates with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=1,2,3</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">y=1,2</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">I=6</annotation></semantics></math>. Its boundary contains <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> lattice points: five along each horizontal edge and four new points along each vertical edge. Thus <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">B=14</annotation></semantics></math>.</p>
+<p>Pick’s count gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>+</mo><mfrac><mi>B</mi><mn>2</mn></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>6</mn><mo>+</mo><mfrac><mn>14</mn><mn>2</mn></mfrac><mo>−</mo><mn>1</mn><mo>=</mo><mn>12</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">I+\frac{B}{2}-1=6+\frac{14}{2}-1=12,</annotation></semantics></math></p>
+<p>which agrees with the measured area. The example is not a proof for all polygons, but it makes the half-weight visible. The rectangle’s <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>14</mn><annotation encoding="application/x-tex">14</annotation></semantics></math> boundary points would be overcounted if each supplied a full unit of area.</p>
+<p>A full proof continues by checking suitable elementary triangles and showing that the formula is preserved when pieces meet along lattice edges. The bookkeeping, not a hidden appeal to visual plausibility, carries the general case.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Pick’s theorem gives an exact bridge between discrete and continuous mathematics. It can prove, for example, that the area of a simple square-lattice polygon is always an integer or a half-integer. It also exposes a sharp limit: in three dimensions, the number of interior and boundary lattice points alone does not determine a polyhedron’s volume. The two-dimensional formula is special.</p>
+<p>Later lattice-point theory studies what happens when a polygon is enlarged by a whole-number factor. The resulting counts are governed by polynomials whose leading terms encode area or volume. Pick’s theorem is a small, lucid instance of that general relation between geometry and arithmetic.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/038/">038</a></strong> gives the area of a circle from its radius; Pick’s theorem instead gets an exact area from a discrete grid. <strong><a href="/mw/w/129/">129</a></strong> explains Euler characteristic, whose boundary correction has the same topological flavour as Pick’s constant term. <strong><a href="/mw/w/131/">131</a></strong>, Gauss–Bonnet, is another formula in which local geometric data sum to a global property of a surface.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The formula does not make geometry disappear into arithmetic. It shows that a lattice has already imposed enough geometry for a count to remember the area. The answer is exact because the grid is not decoration; it is the structure doing the measuring.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>A</code></td><td>the area of the polygon measured in unit lattice squares</td></tr>
+      <tr><td><code>I</code></td><td>the number of lattice points strictly inside the polygon</td></tr>
+      <tr><td><code>B</code></td><td>the number of lattice points on the polygon boundary, including vertices</td></tr>
+      <tr><td><code>x, y</code></td><td>the horizontal and vertical integer coordinates of lattice points in the rectangle example</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Pick, Georg, <em>Geometrisches zur Zahlenlehre</em>, 1899.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/038/">038</a> · Area of a circle</li>
+      <li><a href="/mw/w/129/">129</a> · Euler characteristic</li>
+      <li><a href="/mw/w/131/">131</a> · Gauss–Bonnet theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/045-pick-theorem/">https://ericmourant.xyz/mw/wonders/045-pick-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/044/">← 044 Menelaus’ theorem</a><a rel="next" href="/mw/w/046/">046 Descartes’ circle theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

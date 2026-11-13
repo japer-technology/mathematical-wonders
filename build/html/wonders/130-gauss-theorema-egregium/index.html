@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>130 · Gauss’s Theorema Egregium — 256 Mathematical Wonders</title>
+<meta name="description" content="A sheet of paper is flat, and it stays flat in the only sense a printer cares about: you can roll it into a cylinder or twist it into a cone without stretching it anywhere. You cannot wrap it smoothly round a ball.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/130-gauss-theorema-egregium/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 130 · Part IX · Topology &amp; Deep Geometry</p>
+  <h1>Gauss’s Theorema Egregium</h1>
+  <p class="entry-date"><time>1827</time></p>
+  <div class="entry-expression proposition">Gaussian curvature is intrinsic</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A sheet of paper is flat, and it stays flat in the only sense a printer cares about: you can roll it into a cylinder or twist it into a cone without stretching it anywhere. You cannot wrap it smoothly round a ball. Nothing in the paper’s own measurements forbids the attempt — every patch of paper is indistinguishable from every other patch — and yet the ball refuses it.</p>
+<p>The obstruction is a curvature the paper can compute from inside itself. Gauss thought that surprising enough to give the result the name it still carries: the remarkable theorem.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The expression is a proposition rather than an equation: Gaussian curvature is intrinsic. It quantifies over smooth surfaces in space and says that a quantity defined by how a surface sits there coincides with one determined by its metric.</p>
+<p>The proposition is a theorem, proved, not a conjecture: an identity between two definitions that look independent. The extrinsic definition measures how the surface bends in space: cut it with planes through a point, record each resulting curve’s curvature, and multiply the largest by the smallest. The intrinsic definition uses only the first fundamental form — the rule giving the length of every curve on the surface and the angle between two. Gauss’s theorem says the second determines the first.</p>
+<p>Two surfaces that are locally isometric, agreeing in every length and angle, therefore have equal curvature at corresponding points, provided both are smooth enough for second derivatives to exist.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Curvature becomes a local measurement of area. On a sphere both principal curvatures are positive, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K&gt;0</annotation></semantics></math>: a small region has less area than a flat one of the same radius. On a saddle one curvature is positive and one negative, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K&lt;0</annotation></semantics></math>: there is more area than flat. On a cylinder one principal curvature is zero, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K=0</annotation></semantics></math>, and the same holds on a cone away from its tip, which is why paper rolls into both without protest.</p>
+<p>The measurement that makes this operational is a disc. Draw a circle of geodesic radius <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> and measure the area <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> it encloses. To leading order</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><mrow><mi>K</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mn>12</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">A=\pi r^{2}\left(1-\frac{K r^{2}}{12}\right).</annotation></semantics></math></p>
+<p>The shortfall or excess is proportional to curvature, so a two-dimensional surveyor with a tape measure can determine the curvature of its world and needs nothing outside it.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> is the Gaussian curvature at a point, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>κ</mi><mn>1</mn></msub><annotation encoding="application/x-tex">\kappa_1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>κ</mi><mn>2</mn></msub><annotation encoding="application/x-tex">\kappa_2</annotation></semantics></math> are the principal curvatures there, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><msub><mi>κ</mi><mn>1</mn></msub><msub><mi>κ</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">K=\kappa_1\kappa_2</annotation></semantics></math>. The coefficients <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> of the first fundamental form are the inner products of the coordinate tangent vectors of a parametrisation; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> belong to the second fundamental form, built from the unit normal, and in those terms <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mi>N</mi><mo>−</mo><msup><mi>M</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mi>G</mi><mo>−</mo><msup><mi>F</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">K=(LN-M^{2})/(EG-F^{2})</annotation></semantics></math>. The symbol <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> is a geodesic radius measured along the surface, while <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> is arc length along a meridian of a surface of revolution and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> the angle around its axis.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Gauss published the theorem in 1827, in a Latin memoir on the general theory of curved surfaces, and the name he gave it is still in use. <strong>The date and title await a check against the recorded works</strong>; the attribution to Gauss is not in doubt.</p>
+<p>What the theorem did to geometry is easier to describe than to date. Curvature had been a property of a surface within space; afterwards it was a property of a metric, which needs no surrounding space to be defined. Riemann extended the idea to spaces of any dimension, and general relativity made it physical: the curvature of spacetime is intrinsic, and no embedding space is needed.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The mechanism is an elimination. The Christoffel symbols, which say how to differentiate a vector field along the surface, are built from the metric coefficients and their first derivatives, so an inhabitant can compute them. The second fundamental form is defined extrinsically, using the normal; but its determinant can be rewritten in terms of the metric, the Christoffel symbols and their derivatives. The normal drops out of the final expression, and what remains depends on the metric alone.</p>
+<p>In geodesic normal coordinates the metric is Euclidean to first order at the chosen point, and curvature appears at second order as the coefficient of the quadratic term. Curvature is the obstruction to flattening a metric beyond first order, and an obstruction stated in the metric is intrinsic by construction.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Parametrise a surface of revolution by arc length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> along a meridian and angle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math> around the axis. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r(s)</annotation></semantics></math> is the radius of the circle of latitude at height <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, the metric is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><msup><mi>s</mi><mn>2</mn></msup><mo>+</mo><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mspace width="0.167em"></mspace><mi>d</mi><msup><mi>θ</mi><mn>2</mn></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">ds^{2}+r(s)^{2}\,d\theta^{2}.</annotation></semantics></math></p>
+<p>Nothing in it refers to the axis. For a metric of this shape the Gaussian curvature is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mi>r</mi></mfrac><mfrac><mrow><msup><mi>d</mi><mn>2</mn></msup><mi>r</mi></mrow><mrow><mi>d</mi><msup><mi>s</mi><mn>2</mn></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">K=-\frac{1}{r}\frac{d^{2}r}{ds^{2}}.</annotation></semantics></math></p>
+<p>Three checks. A sphere of radius <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>R</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mi>/</mi><mi>R</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">r(s)=R\cos(s/R)</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>r</mi><mo>″</mo></msup><mo>=</mo><mi>−</mi><mi>r</mi><mi>/</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">r&#39;&#39;=-r/R^{2}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>1</mn><mi>/</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">K=1/R^{2}</annotation></semantics></math>. A cylinder has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> constant, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K=0</annotation></semantics></math>. A cone has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> falling linearly with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>r</mi><mo>″</mo></msup><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r&#39;&#39;=0</annotation></semantics></math> and again <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K=0</annotation></semantics></math>, which is why a flat sheet becomes a cone without stretching.</p>
+<p>The same curvature can be measured by area. On a sphere of radius 2, a geodesic disc of radius 0.2 has area <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>0.2</mn><mi>/</mi><mi>R</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.12555902</mn></mrow><annotation encoding="application/x-tex">2\pi R^{2}(1-\cos(0.2/R))=0.12555902</annotation></semantics></math>, while <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>r</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>12</mn><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.12555899</mn></mrow><annotation encoding="application/x-tex">\pi r^{2}(1-r^{2}/(12R^{2}))=0.12555899</annotation></semantics></math>. The two agree to six significant figures. Inverting the leading formula on the measured area returns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0.2499</mn></mrow><annotation encoding="application/x-tex">K=0.2499</annotation></semantics></math>, against the true value <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">1/R^{2}=0.25</annotation></semantics></math>.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Map-making is the immediate casualty. A sphere of radius <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>1</mn><mi>/</mi><msup><mi>R</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">K=1/R^{2}</annotation></semantics></math> everywhere, a plane has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K=0</annotation></semantics></math>, and an isometry preserves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>, so no flat map of the earth can preserve all distances. Every projection must distort lengths, areas or angles; the theorem says why the choice cannot be avoided.</p>
+<p>Engineering is the second. A sheet with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">K=0</annotation></semantics></math> bends without stretching, which is why paper forms cylinders and cones easily and why a curved shell resists bending: changing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> requires stretching the material, and stretching costs energy.</p>
+<p>The third consequence is general: the theorem licensed the study of spaces whose curvature is defined by their own metric, with no embedding in a larger one. Riemannian geometry is that study.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/131/">131</a></strong>, Gauss–Bonnet, integrates this curvature: the total of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> over a closed surface equals <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><mi>χ</mi></mrow><annotation encoding="application/x-tex">2\pi\chi</annotation></semantics></math>, so the local quantity has a topological sum.</p>
+<p><strong><a href="/mw/w/129/">129</a></strong> supplies that sum’s value from a count of cells, and the genus which fixes the count also fixes how much curvature the surface must carry.</p>
+<p><strong><a href="/mw/w/144/">144</a></strong> follows the line further: Ricci flow evolves a metric by its own curvature, a procedure that presupposes curvature belongs to the metric rather than to a picture.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>After the theorem, “curved” is a statement about a ruler rather than about a picture. An inhabitant of a surface can measure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> and so tell a sphere from a plane; it cannot tell whether its world is embedded in a larger space, or how. That distinction separates nineteenth-century geometry from what followed.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>K</code></td><td>the Gaussian curvature at a point of a surface, the product of the two principal curvatures</td></tr>
+      <tr><td><code>κ₁, κ₂</code></td><td>the principal curvatures at a point, the largest and smallest bending of curves through it</td></tr>
+      <tr><td><code>E, F, G</code></td><td>the coefficients of the first fundamental form, the inner products of the coordinate tangent vectors</td></tr>
+      <tr><td><code>L, M, N</code></td><td>the coefficients of the second fundamental form, built from the unit normal</td></tr>
+      <tr><td><code>r</code></td><td>the geodesic radius of a small disc drawn on a surface</td></tr>
+      <tr><td><code>s</code></td><td>arc length along a meridian of a surface of revolution</td></tr>
+      <tr><td><code>θ</code></td><td>the angle around the axis of a surface of revolution</td></tr>
+      <tr><td><code>R</code></td><td>the radius of a sphere or of the generating circle of a torus</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Gauss, Carl Friedrich, <em>Disquisitiones generales circa superficies curvas</em>, 1828.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/131/">131</a> · Gauss–Bonnet theorem</li>
+      <li><a href="/mw/w/129/">129</a> · Euler characteristic</li>
+      <li><a href="/mw/w/144/">144</a> · Poincaré conjecture and Ricci flow</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/130-gauss-theorema-egregium/">https://ericmourant.xyz/mw/wonders/130-gauss-theorema-egregium/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/129/">← 129 Euler characteristic</a><a rel="next" href="/mw/w/131/">131 Gauss–Bonnet theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

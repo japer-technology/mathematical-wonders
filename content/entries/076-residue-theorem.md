@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1092
+  word_count: 1093
   sections:
     - the-wonder
     - the-expression
@@ -76,7 +76,7 @@ editorial:
     - the Laurent expansion is used without being derived from the integral formula
     - the deformation argument is described geometrically and needs a formal proof for contours that wind more than once
     - the residue formula for a pole of order m is stated without proof
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ integrals over the real line, sums of series and the inversion of transforms all
 reduced to the same short list of coefficients. By the end of the century the
 residue calculus was less a theorem to be cited than a habit of calculation.
 
-None of this is yet backed by a bibliography record, and the dates need
+None of this has yet been checked against the recorded works, and the dates need
 checking.
 
 ### The insight

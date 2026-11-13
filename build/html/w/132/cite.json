@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Jordan curve theorem",
+  "identifier": "132",
+  "description": "Lay a loop of string on a table, close it, and do not let it cross itself. The loop has an inside and an outside, and no one who has looked at one doubts it. The theorem is that this holds for every such loop, without exception.",
+  "url": "https://ericmourant.xyz/mw/wonders/132-jordan-curve-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "simple closed curve ⇒ inside + outside",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

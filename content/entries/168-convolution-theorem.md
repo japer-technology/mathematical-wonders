@@ -71,7 +71,7 @@ editorial:
   gaps:
     - the attribution of the theorem is left deliberately unnamed and needs bibliography work to fix a first publication
     - the variance-addition check in the demonstration needs an independent probability review for its framing
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -154,8 +154,7 @@ source.
 The theorem’s attribution is genuinely unsettled. Versions appear in
 nineteenth-century work on the Laplace and Fourier transforms, and the result
 was rediscovered in probability, in optics and in electrical engineering under
-different names. This paragraph is **unverified for publication**: the
-bibliography records needed to name a first publication are not in place, and
+different names. This paragraph is **unverified for publication**: the works that would name a first publication have not yet been examined, and
 the honest statement is that the result has several independent lineages.
 
 What is not in doubt is the twentieth-century consequence. Once the transform

@@ -74,10 +74,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates and publication details for Taylor, Maclaurin, Lagrange and Cauchy need bibliography records
+  - the dates and publication details for Taylor, Maclaurin, Lagrange and Cauchy await a check against the recorded works
   - the claim that the series named after Maclaurin was known to earlier writers needs a history-of-mathematics source
   - the demonstration uses two analytic functions, so the non-analytic example in the insight is asserted rather than computed
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

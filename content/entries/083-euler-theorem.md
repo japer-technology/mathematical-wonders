@@ -65,9 +65,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Euler’s papers of the 1760s on the totient need bibliography records before the dating is kept
+    - Euler’s papers of the 1760s on the totient await a check against the recorded works before the dating is kept
     - the claim that some RSA implementations use the Carmichael exponent rather than phi needs a standards reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

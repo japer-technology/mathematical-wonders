@@ -10,19 +10,19 @@ chronology:
   last: 1928
   precision: year
   display: '1928'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: alexander1928
   region: null
   also: []
 
 people:
   - name: James Waddell Alexander
     role: author
-    basis: unverified
+    basis: alexander1928
     note: the first true invariant, a polynomial computable from any diagram, in 1928
   - name: Vaughan Jones
     role: author
-    basis: unverified
+    basis: jones1985
     note: a second and quite different invariant in 1984, from a trace in operator algebras
   - name: Peter Guthrie Tait
     role: independent

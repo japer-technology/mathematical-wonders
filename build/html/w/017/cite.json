@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Quadratic formula",
+  "identifier": "017",
+  "description": "Write down any quadratic — $3x^2-5x+2$, say — and the formula returns both solutions without a search.",
+  "url": "https://ericmourant.xyz/mw/wonders/017-quadratic-formula/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "x = (-b ± √(b²-4ac))/(2a)",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

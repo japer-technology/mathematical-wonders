@@ -10,8 +10,8 @@ chronology:
   last: 1917
   precision: year
   display: '1917'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: einstein1917
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the 1917 paper on cosmology that introduced the term
-    basis: unverified
+    basis: einstein1917
   - name: Friedmann
     role: independent
     work: the expanding solutions that made a static model unnecessary

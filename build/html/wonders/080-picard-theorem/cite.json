@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Picard’s theorem",
+  "identifier": "080",
+  "description": "Put $z=1/(\\ln 2+2\\pi i k)$ for any integer $k$ and $e^{1/z}$ equals exactly $2$. The points crowd towards the origin, and each is a solution of the same equation. Nothing in the exponential has been arranged for this;",
+  "url": "https://ericmourant.xyz/mw/wonders/080-picard-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "near an essential singularity, almost every complex value occurs infinitely often",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

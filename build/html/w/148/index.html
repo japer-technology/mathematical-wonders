@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>148 · Tower property of expectation — 256 Mathematical Wonders</title>
+<meta name="description" content="Split a population by whatever you know about it, average the quantity within each group, then average the group results in proportion to group size. The answer is the average you would have got without splitting.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/148-tower-property-expectation/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 148 · Part X · Probability &amp; Statistics</p>
+  <h1>Tower property of expectation</h1>
+  <p class="entry-date"><time>1933</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="prefix">|</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[E[X|Y]]=E[X]</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Split a population by whatever you know about it, average the quantity within each group, then average the group results in proportion to group size. The answer is the average you would have got without splitting. For a payroll of two departments this is arithmetic, and it looks too obvious to need a name. It survives when the information is a continuous variable, the groups are uncountable, and the conditional average is defined by an equation rather than by a formula. What survives is a statement about information: two stages of coarsening do the same work as one, and averaging cannot recover detail that was thrown away.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The display is an identity between two expectations, and both sides are numbers. The inner object <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X\mid Y]</annotation></semantics></math> is a random variable, not a number: it is a function of Y, taking a different value at each value of Y. The outer expectation averages that function over the distribution of Y. The right side is the ordinary expectation of X.</p>
+<p>The identity holds when X is integrable, meaning that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">E|X|</annotation></semantics></math> is finite; otherwise neither side need exist. In the general form the random variable Y is replaced by a σ-algebra G, the information available, and the statement reads <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>G</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[E[X\mid G]]=E[X]</annotation></semantics></math>. The name comes from the nested version: if <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>⊆</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">H\subseteq G</annotation></semantics></math>, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>G</mi><mo stretchy="false" form="postfix">]</mo><mo>∣</mo><mi>H</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>H</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[E[X\mid G]\mid H]=E[X\mid H]</annotation></semantics></math>. Averaging in two stages down a tower of information equals averaging once to the coarser level.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Conditional expectation is the best guess of X given what Y reveals, measured by squared error. Averaging that guess over Y returns the unconditional mean because the errors cancel: some groups are overestimated, some underestimated, and the weights are the group sizes.</p>
+<p>The identity says that guessing in stages cannot shift the overall average. It does not say the conditional guesses are accurate, or that Y is informative. If Y carries nothing, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X\mid Y]</annotation></semantics></math> is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X]</annotation></semantics></math> and the identity is a tautology. If Y determines X, the outer average still returns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X]</annotation></semantics></math>. Both extremes satisfy it, which is a sign that the content lies in the definition rather than in the arithmetic.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>X is the variable being averaged, with finite mean. Y is the conditioning variable, discrete, continuous or vector-valued. E is expectation under the underlying probability measure. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X\mid Y]</annotation></semantics></math> is the conditional expectation, a random variable measurable with respect to the information Y carries, while <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo>=</mo><mi>y</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X\mid Y=y]</annotation></semantics></math> is the number it takes at the value y. σ(Y) denotes that information as a σ-algebra. G and H are σ-algebras with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>⊆</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">H\subseteq G</annotation></semantics></math>. As a statement about random variables the identity holds almost surely; after the outer expectation is taken it holds exactly.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Conditional expectation in its modern sense comes from Kolmogorov’s 1933 monograph, which defined it through the Radon–Nikodym theorem rather than through a formula for each case. That definition made the tower property immediate and made conditional expectation available for arbitrary variables, not only for the discrete and density cases that had been handled separately.</p>
+<p>The name and the prominence arrived later, with martingale theory. Doob’s papers of the 1940s and his 1953 book made conditional expectation the central object of stochastic processes and the tower property the first line of many arguments. When the terminology entered textbooks is a question for source records; the mathematics is already in the definition.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The definition is the idea. Conditional expectation is characterised by two properties: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>G</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">E[X\mid G]</annotation></semantics></math> is G-measurable, and it has the same integral as X over every event in G. Equivalently, the residual <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>G</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">X-E[X\mid G]</annotation></semantics></math> is orthogonal to every bounded G-measurable function. That orthogonality makes the conditional expectation a projection, and projections compose.</p>
+<p>Once the residual is orthogonal to every G-measurable function, take the constant function 1, which is always G-measurable. Orthogonality to 1 says the residual has mean zero, and that is the tower property. The identity is therefore not an independent fact about averaging. It says that the part of X left unexplained by the information has no mean left in it, which is why discarding information and then averaging cannot bias the answer.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>In the finite case the identity is a weighted average. A firm pays 60 staff in one department a mean salary of 90 thousand, and 40 staff in another a mean of 60 thousand. The overall mean is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>60</mn><mo>×</mo><mn>90</mn><mo>+</mo><mn>40</mn><mo>×</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>100</mn><mo>=</mo><mn>78</mn></mrow><annotation encoding="application/x-tex">(60\times90+40\times60)/100=78</annotation></semantics></math>. The inner stage averages within departments, the outer stage averages the two department means with weights 0.6 and 0.4, and no individual salary is needed at either stage.</p>
+<p>The continuous case is where the identity stops being arithmetic. Let Y be uniform on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>, and given <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>y</mi></mrow><annotation encoding="application/x-tex">Y=y</annotation></semantics></math> let X be uniform on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,y)</annotation></semantics></math>. Then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo>=</mo><mi>y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">E[X\mid Y=y]=y/2</annotation></semantics></math>, and since Y has density 1 on the unit interval,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo>=</mo><mi>y</mi><mo stretchy="false" form="postfix">]</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>y</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mfrac><mi>y</mi><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">E[X]=\int_0^1 E[X\mid Y=y]\,dy=\int_0^1\frac{y}{2}\,dy=\frac14.</annotation></semantics></math></p>
+<p>A direct double integral confirms it. The joint density is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">1/y</annotation></semantics></math> on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mi>y</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;x&lt;y&lt;1</annotation></semantics></math>, so</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mfrac><mn>1</mn><mi>y</mi></mfrac><msubsup><mo>∫</mo><mn>0</mn><mi>y</mi></msubsup><mi>x</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>y</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mfrac><mi>y</mi><mn>2</mn></mfrac><mspace width="0.167em"></mspace><mi>d</mi><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\int_0^1\frac{1}{y}\int_0^y x\,dx\,dy=\int_0^1\frac{y}{2}\,dy=\frac14 .</annotation></semantics></math></p>
+<p>The two routes agree because the tower property is a theorem rather than an approximation.</p>
+<p>The same example checks the companion identity for variance. The conditional variance is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mi>/</mi><mn>12</mn></mrow><annotation encoding="application/x-tex">y^{2}/12</annotation></semantics></math>, so its expectation is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>36</mn></mrow><annotation encoding="application/x-tex">1/36</annotation></semantics></math>. The conditional mean is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y/2</annotation></semantics></math>, whose variance over Y is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>48</mn></mrow><annotation encoding="application/x-tex">1/48</annotation></semantics></math>. Directly, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><msup><mi>X</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>9</mn></mrow><annotation encoding="application/x-tex">E[X^{2}]=1/9</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="postfix">]</mo><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mn>1</mn><mi>/</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">(E[X])^{2}=1/16</annotation></semantics></math>, and the difference is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7</mn><mi>/</mi><mn>144</mn></mrow><annotation encoding="application/x-tex">7/144</annotation></semantics></math>.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Var</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mrow><mi mathvariant="normal">Var</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>+</mo><mrow><mi mathvariant="normal">Var</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>∣</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><mn>36</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>48</mn></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>144</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\operatorname{Var}(X)=E[\operatorname{Var}(X\mid Y)]
++\operatorname{Var}(E[X\mid Y])
+=\frac{1}{36}+\frac{1}{48}=\frac{7}{144}.</annotation></semantics></math></p>
+<h3 id="the-significance">The significance</h3>
+<p>Martingales are defined by the tower property in conditional form. A process is a martingale when the conditional expectation of its next value, given everything observed so far, equals its present value; the tower property then extends that equality to any later time. Optional stopping, the gambler’s ruin calculation and the fair-price argument of mathematical finance all rest on the iteration.</p>
+<p>In statistics the companion variance identity splits the error of an estimator into a part explained by the conditioning variable and a part left over, which is how conditioning on a sufficient statistic improves an estimator. In dynamic programming the same step appears as the Bellman equation, where the value of a state is the expected value of the next state.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/147/">147</a></strong> is the indicator case: take X to be the indicator of B and the tower property becomes the law of total probability. <strong><a href="/mw/w/154/">154</a></strong> uses the property to collapse the past of a Markov chain, since conditioning on the whole history and then on the present gives the same transition probability. <strong><a href="/mw/w/156/">156</a></strong> supplies the inequality that turns conditional Jensen into unconditional Jensen once the outer expectation is taken.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The tower property is usually introduced as a convenience for computation. It is better read as a conservation law. Averaging cannot create or destroy mean: whatever structure the conditioning adds, the outer expectation removes, and the books balance exactly.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>X</code></td><td>the random variable being averaged, assumed to have finite mean</td></tr>
+      <tr><td><code>Y</code></td><td>the conditioning random variable, discrete, continuous or vector-valued</td></tr>
+      <tr><td><code>E</code></td><td>expectation with respect to the underlying probability measure</td></tr>
+      <tr><td><code>E[X|Y]</code></td><td>conditional expectation of X given Y, a random variable that is a function of Y</td></tr>
+      <tr><td><code>E[X|Y=y]</code></td><td>the number taken by the conditional expectation at the value y</td></tr>
+      <tr><td><code>G, H</code></td><td>σ-algebras representing information, with H contained in G</td></tr>
+      <tr><td><code>σ(Y)</code></td><td>the σ-algebra generated by Y, the information that knowing Y provides</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Kolmogorov, Andrey, <em>Grundbegriffe der Wahrscheinlichkeitsrechnung</em>, 1933.</li>
+      <li>Doob, Joseph L., <em>Stochastic Processes</em>, 1953.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/147/">147</a> · Law of total probability</li>
+      <li><a href="/mw/w/154/">154</a> · Markov chains</li>
+      <li><a href="/mw/w/156/">156</a> · Jensen’s inequality</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/148-tower-property-expectation/">https://ericmourant.xyz/mw/wonders/148-tower-property-expectation/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/147/">← 147 Law of total probability</a><a rel="next" href="/mw/w/149/">149 Binomial distribution →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

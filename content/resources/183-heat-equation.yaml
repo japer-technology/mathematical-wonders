@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1807–1822'
   status: attributed
-  basis: unverified
+  basis: fourier1822
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Joseph Fourier
     role: author
     work: the memoir of 1807 and the Théorie analytique de la chaleur of 1822
-    basis: unverified
+    basis: fourier1822
 
 places: []
 

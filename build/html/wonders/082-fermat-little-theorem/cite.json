@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fermat’s little theorem",
+  "identifier": "082",
+  "description": "Modulo $7$ the powers of $3$ run $3,2,6,4,5,1$ and then repeat. Six multiplications and the sequence is home, without anyone having asked it to return. The stopping point is not a property of $3$; it is a property of $7$.",
+  "url": "https://ericmourant.xyz/mw/wonders/082-fermat-little-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "a^{p-1} ≡ 1 (mod p)",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "de Broglie wavelength",
+  "identifier": "226",
+  "description": "Fire electrons at a crystal and they come away in rings, at angles a wave would produce. The electrons have mass and charge and a momentum set by the accelerating voltage; nothing in Newtonian mechanics gives them a wavelength.",
+  "url": "https://ericmourant.xyz/mw/wonders/226-de-broglie-wavelength/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "λ=h/p",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

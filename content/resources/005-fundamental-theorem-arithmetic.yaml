@@ -10,8 +10,8 @@ chronology:
   last: 1801
   precision: year
   display: '1801'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: gauss1801
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Euclid
     role: author
     work: Elements, Book VII
-    basis: unverified
+    basis: euclid300bce
     note: existence by descent, and the lemma that a prime dividing a product divides one of the factors
   - name: Gauss
     role: author
     work: Disquisitiones Arithmeticae
-    basis: unverified
+    basis: gauss1801
     note: usually credited with the explicit statement of uniqueness, which the entry calls disputed ground
   - name: Kummer
     role: author

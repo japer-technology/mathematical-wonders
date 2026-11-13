@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Poincaré conjecture and Ricci flow",
+  "identifier": "144",
+  "description": "In two dimensions the question is easy and old: a closed surface on which every loop shrinks to a point is a sphere.",
+  "url": "https://ericmourant.xyz/mw/wonders/144-poincare-conjecture-ricci-flow/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "simply connected closed 3-manifold ⇒ 3-sphere",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

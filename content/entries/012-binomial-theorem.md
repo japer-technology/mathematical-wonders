@@ -51,7 +51,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1137
+  word_count: 1141
   sections:
     - the-wonder
     - the-expression
@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority relations among the medieval Chinese, Persian and Arabic accounts of the coefficients need bibliography records
+    - the priority relations among the medieval Chinese, Persian and Arabic accounts of the coefficients await a check against the recorded works
     - the combinatorial proof needs independent mathematical review before the entry can advance to math-review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -134,7 +134,7 @@ Pascal’s treatise on that triangle was written in 1654 and published after his
 death. Newton, in the 1660s, extended the expansion to fractional and negative
 exponents, which turned a finite identity into an infinite series and made it a
 tool of calculus. The priority relations among the medieval sources and the
-exact publication dates need bibliography records before this paragraph can be
+exact publication dates await a check against the recorded works before this paragraph can be
 treated as final.
 
 ### The insight

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1933–1965'
   status: attributed
-  basis: unverified
+  basis: dirac1933
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Paul Dirac
     role: author
     work: the 1933 paper on the Lagrangian in quantum mechanics
-    basis: unverified
+    basis: dirac1933
     note: he had the essential formula for an infinitesimal interval and did not develop it into a calculus
   - name: Richard Feynman
     role: author
     work: the 1942 thesis and the 1948 paper
-    basis: unverified
+    basis: feynman1948
 
 places: []
 

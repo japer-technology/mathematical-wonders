@@ -24,7 +24,7 @@ people:
   - name: Archimedes
     role: author
     work: Measurement of a Circle
-    basis: unverified
+    basis: archimedes1897
     note: proved that a disk's area equals that of a right triangle with the circumference as base and the radius as height, and bounded pi with 96-gons
   - name: Leonhard Euler
     role: populariser
@@ -36,7 +36,7 @@ people:
     note: proved the number irrational in 1761
   - name: Ferdinand von Lindemann
     role: author
-    basis: unverified
+    basis: lindemann1882
     note: proved it transcendental in 1882
 
 places: []

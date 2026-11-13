@@ -19,12 +19,12 @@ people:
   - name: Al-Khwārizmī
     role: author
     work: the case-by-case treatment of quadratics, written in Baghdad
-    basis: unverified
-    note: ninth century; the entry says the dating still needs bibliography records
+    basis: alkhwarizmi820
+    note: ninth century; the entry dates the work to the ninth century, not to a single year
   - name: Viète
     role: author
     work: the symbolic notation assembled in the sixteenth century
-    basis: unverified
+    basis: viete1591
     note: one expression covering every case needs his sign convention
   - name: Descartes
     role: author

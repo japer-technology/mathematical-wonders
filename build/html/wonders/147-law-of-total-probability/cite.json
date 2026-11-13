@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Law of total probability",
+  "identifier": "147",
+  "description": "Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a…",
+  "url": "https://ericmourant.xyz/mw/wonders/147-law-of-total-probability/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(B)=Σ P(B|Aᵢ)P(Aᵢ)",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

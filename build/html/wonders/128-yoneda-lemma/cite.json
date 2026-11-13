@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Yoneda lemma",
+  "identifier": "128",
+  "description": "Most mathematics identifies an object by its internal ingredients. A group has an operation; a topological space has open sets; a vector space has addition and scalar multiplication. The Yoneda lemma begins elsewhere.",
+  "url": "https://ericmourant.xyz/mw/wonders/128-yoneda-lemma/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "an object is determined by its maps to or from all other objects",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

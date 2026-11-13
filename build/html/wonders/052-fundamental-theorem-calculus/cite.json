@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fundamental theorem of calculus",
+  "identifier": "052",
+  "description": "Sweep a vertical line under the parabola $y=x^{2}$ from $0$ to $x$ and track the area it has passed. The area is $x^{3}/3$. Differentiate that and the height of the curve returns, $x^{2}$.",
+  "url": "https://ericmourant.xyz/mw/wonders/052-fundamental-theorem-calculus/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∫ₐᵇ f′(x)dx = f(b)-f(a)",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

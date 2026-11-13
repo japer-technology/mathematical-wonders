@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>197 · Conservation of momentum — 256 Mathematical Wonders</title>
+<meta name="description" content="Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/197-conservation-of-momentum/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 197 · Part XIII · Mechanics, Fields &amp; Classical Physics</p>
+  <h1>Conservation of momentum</h1>
+  <p class="entry-date"><time>1687</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mi>p</mi><mo>=</mo><mtext mathvariant="normal">constant</mtext></mrow><annotation encoding="application/x-tex">\sum p = \text{constant}</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound. The total momentum is exactly what it was.</p>
+<p>A quantity that survives a collision in which motion is visibly destroyed is doing something energy cannot, and the reason is direction: equal and opposite changes cancel in the sum, while scalar energy changes subtract. Momentum asks where the motion is going; energy asks how much there is.</p>
+<h3 id="the-expression">The expression</h3>
+<p>Σp = constant is an equation with a word in it, and the word carries the conditions. The sum runs over every part of an isolated system, and it is a vector sum: three scalar equations, one per direction. Constant means constant in time, not the same in every frame. Change to a frame moving at velocity V and every momentum shifts by −mV, so the total shifts by −MV; the law says the total does not change, not that it has a particular value.</p>
+<p>The isolation clause is the substantive one. Internal forces cancel in pairs and cannot alter the total; an external force can. A ball thrown upward has constant horizontal momentum and changing vertical momentum, and the Earth supplies the difference, which is why the law is stated for a closed system rather than for a body.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Momentum is the motion of the centre of mass. Write P = MV_cm: the total is the mass of everything times the velocity of the point that balances it. Internal forces — a spring releasing, an explosion, a collision — move the parts relative to that point but cannot move the point itself. A person walking along a boat sees the boat slide the other way, and the pair’s centre of mass stays put.</p>
+<p>The model is a conversation with no external audience. Whatever the parts say to each other, the centre of mass hears none of it and keeps its straight line.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>p is the momentum of one body, mv, in kg m s⁻¹ or equivalently newton seconds; bold or arrow notation marks a vector, and the three components are conserved separately. The index i labels the bodies, and Σ means add over all of them. P is the total momentum, M the total mass and V_cm the velocity of the centre of mass; F is a force in newtons. Lower case belongs to a part, upper case to the whole.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Descartes proposed that the total quantity of motion was conserved but summed the sizes mv without regard to direction, which fails as soon as two bodies move oppositely. Huygens, working on collisions in the 1650s and 1660s, kept the signs and found rules that hold in any uniformly moving frame. Newton made the cancellation an axiom, the third law, in the Principia of 1687; Noether’s theorem of 1918 derived it from invariance under shifts of position.</p>
+<p>The sequence is often flattened: the conservation law came first as an empirical rule, the third-law explanation second, the symmetry explanation last. Each account is more general than the one before.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The cancellation is the whole mechanism. For two bodies the third law says the force of 1 on 2 is minus the force of 2 on 1, at the same instant, so</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><msub><mi mathvariant="bold-italic">𝒑</mi><mn>1</mn></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi mathvariant="bold-italic">𝑭</mi><mn>21</mn></msub><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mi>d</mi><msub><mi mathvariant="bold-italic">𝒑</mi><mn>2</mn></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi mathvariant="bold-italic">𝑭</mi><mn>12</mn></msub><mo>=</mo><mi>−</mi><msub><mi mathvariant="bold-italic">𝑭</mi><mn>21</mn></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">\frac{d\mathbf p_1}{dt} = \mathbf F_{21}, \qquad
+\frac{d\mathbf p_2}{dt} = \mathbf F_{12} = -\mathbf F_{21},</annotation></semantics></math></p>
+<p>and the derivative of the sum vanishes. Add bodies and the argument repeats pair by pair, each internal force appearing twice with opposite signs, so that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><msub><mo>∑</mo><mi>i</mi></msub><msub><mi mathvariant="bold-italic">𝒑</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>d</mi><mi>t</mi><mo>=</mo><msub><mo>∑</mo><mi>i</mi></msub><msubsup><mi mathvariant="bold-italic">𝑭</mi><mi>i</mi><mtext mathvariant="normal">ext</mtext></msubsup></mrow><annotation encoding="application/x-tex">d(\sum_i \mathbf p_i)/dt = \sum_i \mathbf F_i^{\text{ext}}</annotation></semantics></math>.</p>
+<p>What matters is how little the cancellation needs: not the magnitude of the force, not its distance dependence, not whether the collision is elastic. That is why momentum conservation outlives situations in which energy conservation fails, and why it was found before the forces were understood.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Take the pucks: masses 0.30 kg and 0.20 kg, velocities +4.0 m/s and −3.0 m/s along a line. Before the collision</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.30</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>4.0</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mo stretchy="false" form="prefix">(</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>3.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1.20</mn><mo>−</mo><mn>0.60</mn><mo>=</mo><mi>+</mi><mn>0.60</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">m</mi><mspace width="0.167em"></mspace><msup><mi mathvariant="normal">s</mi><mrow><mi mathvariant="normal">−</mi><mn mathvariant="normal">1</mn></mrow></msup></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">P = (0.30)(4.0) + (0.20)(-3.0) = 1.20 - 0.60 = +0.60\ \mathrm{kg\,m\,s^{-1}}.</annotation></semantics></math></p>
+<p>They stick, so the mass is 0.50 kg and the pair moves at 0.60/0.50 = +1.20 m/s, giving 0.50 × 1.20 = +0.60 again. The kinetic energy is not conserved: it falls from 3.30 J to 0.36 J, and the missing 2.94 J is the heat and sound of the impact.</p>
+<p>Now change frames. An observer moving at +2.0 m/s sees +2.0 and −5.0 before, and −0.80 after. The total is (0.30)(2.0) + (0.20)(−5.0) = −0.40 before and (0.50)(−0.80) = −0.40 after. Conserved in the second frame too, with a value that differs from the first by MV = (0.50)(2.0) = 1.00 kg m s⁻¹. The law is frame-independent; the constant is not.</p>
+<p>A scale check: 0.60 kg m s⁻¹ is a 0.60 kg ball at 1 m/s, while a 1,200 kg car at 13.4 m/s carries 1.6 × 10⁴ kg m s⁻¹, twenty-six thousand times more. Momentum weights motion by inertia, which is why a bullet and a truck behave so differently.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Momentum conservation is the accounting behind every collision calculation. It is also how unseen particles are found: in a decay the observed momenta must add to the parent’s, and a shortfall in the vector sum is evidence that something escaped. The neutrino entered physics this way, and collider analyses reconstruct the mass of a short-lived particle from its decay products, which appear as a peak in the distribution.</p>
+<p>At larger scales the law forces a change in what a force is. If a charge here pushes a charge there and the force takes time to arrive, the two do not cancel at the same instant, and momentum appears to disappear in between. Maxwell’s equations restore the balance by giving the field its own momentum. The price is that Σp must include a term nobody can point at.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/196/">196</a></strong> is the scalar companion, conserved under a different symmetry and lost in inelastic collisions, where momentum survives. <strong><a href="/mw/w/198/">198</a></strong> applies the argument to rotations, with r × p conserved under a change of orientation rather than of position. <strong><a href="/mw/w/202/">202</a></strong> states the general result: momentum is what translation invariance produces, and the third-law derivation is the case where the invariance is visible in pairwise forces.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>Momentum conservation does not say that motion is indestructible. Two pucks can stop each other, and a rocket can trade its own motion for the motion of its exhaust. What cannot happen is a change in the total from inside the system, and the reason is a symmetry rather than a force: the laws do not care where the system is.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>p</code></td><td>the momentum of one body, mass times velocity, in kilogram metres per second</td></tr>
+      <tr><td><code>m</code></td><td>the mass of a body in kilograms</td></tr>
+      <tr><td><code>v</code></td><td>the velocity of a body in metres per second</td></tr>
+      <tr><td><code>Σ</code></td><td>the sum over every body in the system</td></tr>
+      <tr><td><code>i</code></td><td>the index labelling a body in the sum</td></tr>
+      <tr><td><code>P</code></td><td>the total momentum of the system</td></tr>
+      <tr><td><code>M</code></td><td>the total mass of the system in kilograms</td></tr>
+      <tr><td><code>V_cm</code></td><td>the velocity of the centre of mass</td></tr>
+      <tr><td><code>V</code></td><td>the velocity of a second inertial frame relative to the first</td></tr>
+      <tr><td><code>F</code></td><td>a force in newtons</td></tr>
+      <tr><td><code>F₂₁, F₁₂</code></td><td>the force exerted by body 2 on body 1, and the force exerted by body 1 on body 2</td></tr>
+      <tr><td><code>t</code></td><td>the time in seconds</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Newton, Isaac, <em>Philosophiae naturalis principia mathematica</em>, 1687.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/196/">196</a> · Conservation of energy</li>
+      <li><a href="/mw/w/198/">198</a> · Conservation of angular momentum</li>
+      <li><a href="/mw/w/202/">202</a> · Noether’s theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/197-conservation-of-momentum/">https://ericmourant.xyz/mw/wonders/197-conservation-of-momentum/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/196/">← 196 Conservation of energy</a><a rel="next" href="/mw/w/198/">198 Conservation of angular momentum →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

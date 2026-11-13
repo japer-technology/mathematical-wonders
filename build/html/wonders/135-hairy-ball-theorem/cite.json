@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Hairy-ball theorem",
+  "identifier": "135",
+  "description": "Weather maps draw wind as a field of arrows lying flat against the Earth. Wherever you look, the arrow points along the ground and never into the sky.",
+  "url": "https://ericmourant.xyz/mw/wonders/135-hairy-ball-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

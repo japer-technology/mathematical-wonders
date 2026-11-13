@@ -67,7 +67,7 @@ editorial:
   gaps:
     - the 1931 publication details, Rosser’s 1936 strengthening and Gentzen’s consistency proof need primary-source checking
     - the statement that G is true in the standard model needs a model-theory review for its precise formulation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,8 +139,7 @@ every well-formed statement is decidable within it.
 
 This paragraph is **unverified for publication**: the 1931 publication
 details, the reception and the later strengthening come from secondary
-accounts, and the bibliography records that would support them are not in
-place.
+accounts, and the works that would support them have not yet been examined.
 
 Two refinements matter. Rosser showed in 1936 that the assumption of
 ω-consistency could be weakened to plain consistency, at the cost of a more

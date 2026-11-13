@@ -10,13 +10,13 @@ chronology:
   last: 1948
   precision: year
   display: '1948'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: shannon1948
   region: null
   also:
     - first: 1952
       who: David Huffman
-      basis: unverified
+      basis: huffman1952
       status: attributed
       note: the optimal prefix code, devised as a term-paper alternative to the method Fano had taught him
 
@@ -24,11 +24,11 @@ people:
   - name: Claude Shannon
     role: author
     work: both halves of the theorem, published in 1948
-    basis: unverified
+    basis: shannon1948
   - name: David Huffman
     role: independent
     work: the optimal prefix code, 1952
-    basis: unverified
+    basis: huffman1952
 
 places: []
 

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Principal component analysis",
+  "identifier": "109",
+  "description": "A cloud of points in twenty dimensions cannot be seen, and a table of twenty columns cannot be read.",
+  "url": "https://ericmourant.xyz/mw/wonders/109-principal-component-analysis/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "principal directions = eigenvectors of covariance",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

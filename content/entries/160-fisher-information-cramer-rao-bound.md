@@ -78,10 +78,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority claims for Fisher in 1922, Rao in 1945 and Cramér in 1946 need bibliography records before the discovery section can be treated as settled
+    - the priority claims for Fisher in 1922, Rao in 1945 and Cramér in 1946 await a check against the recorded works before the discovery section can be treated as settled
     - the regularity conditions are stated informally and need a precise formulation, including the version of the differentiation condition assumed, before mathematical review
     - the uniform-distribution counterexample needs checking against the standard treatment of non-regular models
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

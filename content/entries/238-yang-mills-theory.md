@@ -73,7 +73,7 @@ editorial:
     - the claim that Pauli reached a similar construction in unpublished work rests on second-hand accounts and needs a primary source
     - the covariance check in the demonstration is a numerical test on a two-dimensional slice, not a general proof
     - the one-loop running quoted here omits quark-threshold and two-loop corrections
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

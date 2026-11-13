@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Holographic principle",
+  "identifier": "255",
+  "description": "Fill a room with matter and ask how much information it can hold. Volume suggests the answer grows with the room: twice the space, twice the bits. The holographic principle says the answer grows with the wallpaper.",
+  "url": "https://ericmourant.xyz/mw/wonders/255-holographic-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "information in a volume may scale with boundary area",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1925–1933'
   status: attributed
-  basis: unverified
+  basis: heisenberg1925
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Erwin Schrödinger
     role: author
     work: the papers of 1926, Quantisierung als Eigenwertproblem
-    basis: unverified
+    basis: schrodinger1926
     note: the sequence of papers needs checking against the originals
   - name: Werner Heisenberg
     role: author
     work: matrix mechanics, which appeared in 1925 and looked like a different theory
-    basis: unverified
+    basis: heisenberg1925
   - name: Max Born
     role: author
     work: the probability interpretation, supplied in the same year

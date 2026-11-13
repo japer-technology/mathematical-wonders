@@ -68,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the earliest computer pictures needs a primary check; the claims about Douady, Hubbard and Shishikura need bibliography records
+    - the attribution of the earliest computer pictures needs a primary check; the claims about Douady, Hubbard and Shishikura await a check against the recorded works
     - the current status of the MLC conjecture needs checking against the latest literature before the entry advances
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

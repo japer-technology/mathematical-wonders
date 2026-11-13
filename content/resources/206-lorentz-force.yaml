@@ -11,14 +11,14 @@ chronology:
   precision: decade
   display: '1890s'
   status: attributed
-  basis: unverified
+  basis: lorentz1892
   region: null
   also: []
 
 people:
   - name: Hendrik Antoon Lorentz
     role: author
-    basis: unverified
+    basis: lorentz1892
     note: the force law emerged from his electron theory of the 1890s
   - name: Oliver Heaviside
     role: independent

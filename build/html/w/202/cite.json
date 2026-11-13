@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Noether’s theorem",
+  "identifier": "202",
+  "description": "Energy, momentum and angular momentum can look like separate entries in a ledger. One is associated with motion through time, one with motion through space, and one with turning.",
+  "url": "https://ericmourant.xyz/mw/wonders/202-noether-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "continuous symmetry ⇒ conserved quantity",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

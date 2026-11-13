@@ -70,8 +70,8 @@ editorial:
     - the-reflection
   gaps:
     - the distinction between the weak and strong laws is stated but the almost-sure proof is only sketched, and needs a probabilist’s review
-    - the Bernoulli, Poisson, Chebyshev, Borel and Kolmogorov attributions rest on standard secondary accounts that are not yet recorded as bibliography entries
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Bernoulli, Poisson, Chebyshev, Borel and Kolmogorov attributions rest on standard secondary accounts that have not yet been checked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

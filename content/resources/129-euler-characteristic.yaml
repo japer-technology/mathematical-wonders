@@ -11,15 +11,15 @@ chronology:
   precision: century
   display: 'mid-18th century'
   status: attributed
-  basis: unverified
+  basis: euler1758
   region: null
   also: []
 
 people:
   - name: Leonhard Euler
     role: author
-    basis: unverified
-    note: the polyhedron formula is his; the entry says the publication history and the priority order need bibliography records
+    basis: euler1758
+    note: the polyhedron formula is his; the publication history and the priority order remain unsettled
 
 places: []
 

@@ -75,7 +75,7 @@ editorial:
   - the attribution of the streamline integral to Bernoulli rather than to Euler needs primary-source checking
   - the claim that Bernoulli’s equation does not by itself explain aerodynamic lift is stated without a full aerodynamic argument
   - the derivation assumes constant density, which fails for gases above roughly a third of the speed of sound
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

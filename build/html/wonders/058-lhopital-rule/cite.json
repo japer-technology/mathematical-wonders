@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "L’Hôpital’s rule",
+  "identifier": "058",
+  "description": "Put $x=0$ into $\\sin x/x$ and the expression becomes $0/0$, which is not a number but a stand-off. The ratio of two vanishing quantities can settle anywhere: $x/x$ tends to $1$, $x^2/x$ to $0$, $x/x^2$ blows up.",
+  "url": "https://ericmourant.xyz/mw/wonders/058-lhopital-rule/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "lim f/g = lim f′/g′ under suitable conditions",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

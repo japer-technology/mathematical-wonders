@@ -10,8 +10,8 @@ chronology:
   last: 1933
   precision: year
   display: '1933'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: kolmogorov1933
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Andrey Kolmogorov
     role: author
     work: the 1933 monograph that supplied the definition of a probability space
-    basis: unverified
+    basis: kolmogorov1933
   - name: Joseph Bertrand
     role: critic
     work: the 1889 example of chords chosen at random

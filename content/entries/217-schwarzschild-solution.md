@@ -76,7 +76,7 @@ editorial:
     - the closed-form value of the proper-distance integral is quoted numerically, not derived step by step
     - the priority relation between Schwarzschild and Droste needs primary sources
     - the claim that the horizon was reinterpreted only in the 1950s and 1960s needs a history-of-physics review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

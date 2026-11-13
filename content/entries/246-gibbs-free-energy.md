@@ -75,9 +75,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority and publication details of Gibbs’s free-energy work and of Helmholtz’s parallel treatment need bibliography records
+    - the priority and publication details of Gibbs’s free-energy work and of Helmholtz’s parallel treatment have not yet been checked
     - the thermochemical values for ice and for ATP hydrolysis are quoted from memory and need a source before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

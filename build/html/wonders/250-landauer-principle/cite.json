@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Landauer’s principle",
+  "identifier": "250",
+  "description": "A bit is a distinction, not a substance. Overwrite a file, reset a register, flip a switch back: the distinction vanishes and nothing visible happens. Landauer’s claim is that the vanishing is never free.",
+  "url": "https://ericmourant.xyz/mw/wonders/250-landauer-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "E ≥ k_BT ln 2 per erased bit",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

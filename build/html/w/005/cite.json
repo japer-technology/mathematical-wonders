@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fundamental theorem of arithmetic",
+  "identifier": "005",
+  "description": "Six factors as 2·3, and in the ordinary integers that is the end of the matter. In a slightly larger system it is not: 6 also equals $(1+\\sqrt{-5})(1-\\sqrt{-5})$, and none of those four factors can be broken further.",
+  "url": "https://ericmourant.xyz/mw/wonders/005-fundamental-theorem-arithmetic/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "n = p₁^{a₁} p₂^{a₂} ··· pₖ^{aₖ}",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

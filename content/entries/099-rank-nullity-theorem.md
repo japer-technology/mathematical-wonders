@@ -74,7 +74,7 @@ editorial:
   gaps:
     - a precise first attribution of the theorem needs checking against nineteenth- and twentieth-century sources
     - the proof sketch needs independent mathematical review before the entry advances
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

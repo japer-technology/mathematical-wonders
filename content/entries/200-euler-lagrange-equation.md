@@ -78,9 +78,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the division of credit between Euler’s 1744 treatise and Lagrange’s later work needs bibliography records and a reading of the originals
+    - the division of credit between Euler’s 1744 treatise and Lagrange’s later work awaits a check against the recorded works and a reading of the originals
     - the claim that the Mécanique analytique contains no diagrams should be checked against a printed copy
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

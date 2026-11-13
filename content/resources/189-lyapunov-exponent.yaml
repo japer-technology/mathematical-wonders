@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1892'
   status: attributed
-  basis: unverified
+  basis: lyapunov1892
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Aleksandr Lyapunov
     role: author
     work: the memoir on stability, 1892, which introduced characteristic exponents for linear systems
-    basis: unverified
+    basis: lyapunov1892
   - name: Valery Oseledets
     role: independent
     work: the multiplicative ergodic theorem of 1968, which gives a full set of exponents for a typical orbit
-    basis: unverified
+    basis: oseledets1968
 
 places: []
 

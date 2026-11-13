@@ -78,7 +78,7 @@ editorial:
   gaps:
   - the 1831 memoir, its rejection and its 1846 publication need checking against the sources
   - the claim that x to the fifth minus x minus one has Galois group the symmetric group is standard but unproved here
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

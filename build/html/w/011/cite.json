@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Divergence of the harmonic series",
+  "identifier": "011",
+  "description": "Four terms take the sum past 2. Twenty-seven more take it past 4. Passing 20 takes roughly two hundred and seventy million terms.",
+  "url": "https://ericmourant.xyz/mw/wonders/011-divergence-of-harmonic-series/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "1 + 1/2 + 1/3 + ··· = ∞",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

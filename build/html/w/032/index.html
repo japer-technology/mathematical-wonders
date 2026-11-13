@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>032 · Four-colour theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/032-four-colour-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 032 · Part II · Algebra, Combinatorics &amp; Discrete Structure</p>
+  <h1>Four-colour theorem</h1>
+  <p class="entry-date"><time>1976</time></p>
+  <div class="entry-expression proposition">Every planar map is 4-colourable</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour. That claim is easy to state because it ignores every feature that makes a map look geographic: area, length, direction and scale do not matter. Only adjacency matters.</p>
+<p>The surprise is not that a particular map can be coloured. A greedy colouring method handles many maps immediately. The surprise is a uniform limit. Whatever finite arrangement of regions is drawn on a sphere or a plane, four colours suffice when regions that share a boundary segment must differ. Touching at one corner does not count as adjacency.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The clean formulation uses a planar graph. Put a vertex in every region and join two vertices when their regions share an edge. The theorem says that there is a function</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>:</mo><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="postfix">)</mo><mo>→</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">c:V(G)\longrightarrow\{1,2,3,4\}</annotation></semantics></math></p>
+<p>such that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(u)\ne c(v)</annotation></semantics></math> whenever <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> are joined by an edge. A map has a planar dual graph of this kind, so the map language and graph language describe the same colouring problem from opposite sides of the drawing.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>“Four-colourable” means “at most four-colourable”. A map that needs only two or three colours is still a four-colour theorem case. Nor does the theorem claim that four colours are more attractive or easier to use. It sets a worst-case bound.</p>
+<p>The sphere is the more natural surface because it has no special outer region. A planar map becomes a spherical one by adding the point at infinity, and a spherical map can be opened at any one region and drawn on the plane. The theorem changes when the surface changes. Maps on a torus, for example, can require more colours because a handle permits adjacency patterns that a sphere forbids.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> denotes the graph made from the map, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">V(G)</annotation></semantics></math> is its vertex set. The colouring <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math> assigns a label from a set of four labels to each vertex. The labels need not be pigments: they might be radio channels, exam slots or storage classes, provided only that adjacent items receive different labels. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>4</mn></msub><annotation encoding="application/x-tex">K_4</annotation></semantics></math> is the complete graph on four vertices. It provides a small configuration in which every pair of vertices conflicts with every other, so four colours can genuinely be necessary.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>This historical section is <strong>unverified for publication</strong> because the works behind it have not yet been checked in detail. The problem is conventionally traced to Francis Guthrie in 1852. After several failed proofs, Kenneth Appel and Wolfgang Haken announced a computer-assisted proof in 1976. A later proof by Robertson, Sanders, Seymour and Thomas used the same broad strategy with a smaller unavoidable set of configurations. These dates and attributions need checked source records before this entry can advance.</p>
+<p>The historical controversy was not merely about whether a computer was allowed in mathematics. It concerned the object that readers were being asked to trust: a long case analysis, the program implementing it, and the machine execution. That question changed how mathematicians discussed reproducibility and formal proof.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Assume, for contradiction, that some planar graph cannot be coloured with four colours, and choose a smallest such counterexample. It can be shown to have a very rigid shape. In particular, after standard reductions it is a triangulation: every face is a triangle.</p>
+<p>For a triangulation with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> vertices, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> edges and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> faces, edge-face counting and Euler’s formula give</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>F</mi><mo>=</mo><mn>2</mn><mi>E</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>V</mi><mo>−</mo><mi>E</mi><mo>+</mo><mi>F</mi><mo>=</mo><mn>2</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">3F=2E,\qquad V-E+F=2.</annotation></semantics></math></p>
+<p>Together they imply <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>3</mn><mi>V</mi><mo>−</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">E=3V-6</annotation></semantics></math>, so the average vertex degree is less than six. Some vertex has degree at most five. That observation does not finish the proof, but it begins the discharging method: distribute a numerical charge over vertices and faces, then show that a hypothetical smallest counterexample would be forced to contain one of a finite set of local patterns.</p>
+<p>Each pattern is proved reducible. If it occurred, it could be replaced by a smaller piece, four-coloured, and then restored without creating a conflict. An unavoidable set is a list guaranteed to occur; a reducible set is a list forbidden in a smallest counterexample. A list with both properties leaves no smallest counterexample.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>The lower bound already has a compact witness. Draw <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mn>4</mn></msub><annotation encoding="application/x-tex">K_4</annotation></semantics></math> in the plane: it has four vertices, with an edge between every pair. Choose a colour for one vertex. Every remaining vertex is adjacent to it, so none may use that colour. Choose a second colour for another vertex; the remaining two cannot use either chosen colour. The third vertex needs a third colour, and the final vertex is adjacent to all three earlier vertices, so it needs a fourth.</p>
+<p>This proves that the number four cannot be replaced by three. The difficult half is sufficiency. The reduction-and-discharge argument above explains its shape, but a full proof needs the finite configuration list and a verification that every listed configuration is reducible. That finite verification is where computation enters; it is not a picture-based argument that can be reconstructed from the theorem statement alone.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The theorem made a lasting distinction between discovery, proof and checking. A program may search for a strategy, but its output becomes part of a proof only when the mathematical reduction tells us what the program must verify and the implementation can be independently checked. That standard now matters in areas where exhaustive cases exceed what one reader can inspect by hand.</p>
+<p>The result also belongs to the larger subject of graph colouring. The planar assumption is the source of the four-colour bound; without it, complete graphs of arbitrarily large size require arbitrarily many colours. A geometric restriction has become a combinatorial guarantee.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/129/">129</a></strong> supplies Euler characteristic, the count behind the average-degree argument. <strong><a href="/mw/w/143/">143</a></strong> explains why the topology of the surface matters: a sphere and a torus do not admit the same map-colouring bounds. <strong><a href="/mw/w/027/">027</a></strong>, Burnside’s lemma, addresses a different colouring question: how to count colourings once symmetries identify arrangements that look the same.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>Four colours are enough because a planar map cannot sustain arbitrary local complexity everywhere at once. Euler’s count turns a global surface constraint into a forced local weakness. The proof succeeds by finding and exhausting that weakness, not by colouring maps one at a time.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>G</code></td><td>a finite planar graph representing the adjacency of map regions</td></tr>
+      <tr><td><code>V(G)</code></td><td>the set of vertices of G</td></tr>
+      <tr><td><code>c</code></td><td>a colouring function assigning one colour to each vertex or map region</td></tr>
+      <tr><td><code>K₄</code></td><td>the graph on four vertices with every pair joined by an edge</td></tr>
+      <tr><td><code>u, v</code></td><td>arbitrary vertices of G; in the colouring condition they are joined by an edge</td></tr>
+      <tr><td><code>V</code></td><td>the number of vertices in the planar triangulation</td></tr>
+      <tr><td><code>E</code></td><td>the number of edges in the planar triangulation</td></tr>
+      <tr><td><code>F</code></td><td>the number of faces in the planar triangulation</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Appel, Kenneth; Haken, Wolfgang, <em>Every planar map is four colorable</em>, 1976.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/027/">027</a> · Burnside’s lemma</li>
+      <li><a href="/mw/w/129/">129</a> · Euler characteristic</li>
+      <li><a href="/mw/w/143/">143</a> · Classification of surfaces</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/032-four-colour-theorem/">https://ericmourant.xyz/mw/wonders/032-four-colour-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/031/">← 031 Probabilistic method</a><a rel="next" href="/mw/w/033/">033 Pythagorean theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

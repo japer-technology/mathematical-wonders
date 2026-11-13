@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Stirling’s approximation",
+  "identifier": "063",
+  "description": "Sixty factorial is an 82-digit number: $8.3209871\\times10^{81}$. Multiplying it out takes sixty steps and produces mostly noise, since only the leading digits are wanted, and those can be had without multiplying anything at all.",
+  "url": "https://ericmourant.xyz/mw/wonders/063-stirling-approximation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "n! ~ √(2πn)(n/e)ⁿ",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

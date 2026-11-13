@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1151
   sections:
   - the-wonder
   - the-expression
@@ -70,10 +70,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Jordan’s proof, its gap and the later rigorous proofs need bibliography records and a defensible attribution sequence
+  - Jordan’s proof, its gap and the later rigorous proofs await a check against the recorded works and a defensible attribution sequence
   - the claim that a Jordan curve may enclose a region of positive area is stated without a reference or an example
   - the Alexander horned sphere example needs a source and a figure before publication
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -150,7 +150,7 @@ carries the curve to a circle, so both sides can be straightened out. That
 fails one dimension up. Alexander’s horned sphere separates three-dimensional
 space, yet its exterior is not a ball, so no homeomorphism of space untangles
 it. Separation survives in every dimension; straightening does not. **The
-dates and the order of attribution need bibliography records.**
+dates and the order of attribution await a check against the recorded works.**
 
 ### The insight
 

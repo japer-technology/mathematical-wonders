@@ -73,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the measure estimates for the Diophantine set were computed here, but the historical attributions to Kolmogorov, Arnold and Moser need bibliography records
+    - the measure estimates for the Diophantine set were computed here, but the historical attributions to Kolmogorov, Arnold and Moser await a check against the recorded works
     - the claim about plasma and accelerator applications is stated generally and needs a specific, checkable source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

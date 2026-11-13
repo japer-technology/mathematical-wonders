@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Liouville’s theorem",
+  "identifier": "075",
+  "description": "The complex plane is crowded with entire functions: every polynomial, the exponential, the sine, the cosine. Every one of them grows without bound.",
+  "url": "https://ericmourant.xyz/mw/wonders/075-liouville-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "bounded entire ⇒ constant",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

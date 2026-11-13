@@ -10,8 +10,8 @@ chronology:
   last: 1859
   precision: year
   display: '1859'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: riemann1859
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Bernhard Riemann
     role: author
     work: the 1859 paper on the number of primes
-    basis: unverified
+    basis: riemann1859
 
 places: []
 

@@ -71,9 +71,9 @@ editorial:
     - the-reflection
   gaps:
     - the account of Kolmogorov’s definition of conditional expectation through the Radon–Nikodym theorem needs checking against the 1933 text
-    - the role of Doob’s 1940s papers in establishing the tower property as a standard tool needs bibliography records
+    - the role of Doob’s 1940s papers in establishing the tower property as a standard tool awaits a check against the recorded works
     - an independent probability review is required for the projection argument in the insight section
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

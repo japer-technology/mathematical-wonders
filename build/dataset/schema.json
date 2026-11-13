@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "title": "256 Mathematical Wonders — corpus dataset",
+  "description": "One row per wonder, compiled from content/entries and content/resources.",
+  "columns": [
+    {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent identifier, 001–256"
+    },
+    {
+      "name": "slug",
+      "type": "string",
+      "description": "Stable URL slug"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "description": "Entry title"
+    },
+    {
+      "name": "part",
+      "type": "string",
+      "description": "Part numeral, I–XVI"
+    },
+    {
+      "name": "part_title",
+      "type": "string",
+      "description": "Part name"
+    },
+    {
+      "name": "discipline",
+      "type": "string",
+      "description": "The entry's discipline, from its front matter"
+    },
+    {
+      "name": "kind",
+      "type": "string",
+      "description": "math, mixed, statement or absent"
+    },
+    {
+      "name": "expression_latex",
+      "type": "string",
+      "description": "Canonical LaTeX, without delimiters"
+    },
+    {
+      "name": "expression_source",
+      "type": "string",
+      "description": "The imported source string, unchanged"
+    },
+    {
+      "name": "date_first",
+      "type": "integer",
+      "description": "First year, astronomical numbering; empty if unknown"
+    },
+    {
+      "name": "date_last",
+      "type": "integer",
+      "description": "Last year, when the work spans years"
+    },
+    {
+      "name": "date_precision",
+      "type": "string",
+      "description": "year, decade, century, millennium or unknown"
+    },
+    {
+      "name": "date_display",
+      "type": "string",
+      "description": "The date as the book prints it"
+    },
+    {
+      "name": "date_status",
+      "type": "string",
+      "description": "attested, attributed, traditional, disputed or unknown"
+    },
+    {
+      "name": "date_basis",
+      "type": "string",
+      "description": "Bibliography key, or 'unverified'"
+    },
+    {
+      "name": "era",
+      "type": "string",
+      "description": "Derived from date_first"
+    },
+    {
+      "name": "themes",
+      "type": "string",
+      "description": "Canonical themes, semicolon-separated"
+    },
+    {
+      "name": "difficulty",
+      "type": "integer",
+      "description": "1 (five minutes) to 5 (the setting is the subject)"
+    },
+    {
+      "name": "prerequisites",
+      "type": "string",
+      "description": "Entry ids the text builds on, semicolon-separated"
+    },
+    {
+      "name": "connections",
+      "type": "string",
+      "description": "Declared connections, semicolon-separated"
+    },
+    {
+      "name": "people",
+      "type": "string",
+      "description": "Named people with roles, semicolon-separated"
+    },
+    {
+      "name": "claims",
+      "type": "integer",
+      "description": "Number of claims in the register"
+    },
+    {
+      "name": "theorems",
+      "type": "integer",
+      "description": "Claims of kind theorem"
+    },
+    {
+      "name": "conjectures",
+      "type": "integer",
+      "description": "Claims of kind conjecture"
+    },
+    {
+      "name": "open_problem",
+      "type": "boolean",
+      "description": "Whether the entry presents the question as open"
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "description": "Canonical URL of the entry page"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Determinant",
+  "identifier": "100",
+  "description": "Ask four questions about a square array of numbers. Are its columns independent? Has the system it encodes exactly one solution? Does the transformation preserve orientation or reverse it? By what factor does it multiply volume?",
+  "url": "https://ericmourant.xyz/mw/wonders/100-determinant/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "det A",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

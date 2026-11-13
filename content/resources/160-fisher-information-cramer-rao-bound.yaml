@@ -10,13 +10,13 @@ chronology:
   last: 1922
   precision: year
   display: '1922'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: fisher1922
   region: null
   also:
     - first: 1945
       who: C. R. Rao
-      basis: unverified
+      basis: rao1945
       status: attributed
       note: the variance bound, published independently
     - first: 1946
@@ -29,11 +29,11 @@ people:
   - name: Ronald Fisher
     role: author
     work: the information quantity, introduced in 1922
-    basis: unverified
+    basis: fisher1922
   - name: C. R. Rao
     role: independent
     work: the variance bound of 1945
-    basis: unverified
+    basis: rao1945
   - name: Harald Cramér
     role: independent
     work: the variance bound of 1946

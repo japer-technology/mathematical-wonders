@@ -10,8 +10,8 @@ chronology:
   last: 1687
   precision: year
   display: '1687'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: newton1687
   region: null
   also:
     - first: 1650
@@ -32,7 +32,7 @@ people:
   - name: Isaac Newton
     role: author
     work: the Principia
-    basis: unverified
+    basis: newton1687
     note: made the cancellation an axiom, the third law
   - name: Emmy Noether
     role: author

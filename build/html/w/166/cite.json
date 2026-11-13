@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Nyquist–Shannon sampling theorem",
+  "identifier": "166",
+  "description": "A compact disc stores 44,100 numbers per second for each channel and is expected to reproduce a symphony.",
+  "url": "https://ericmourant.xyz/mw/wonders/166-nyquist-shannon-sampling-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f_s > 2f_max",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

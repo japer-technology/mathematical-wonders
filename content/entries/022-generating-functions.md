@@ -52,7 +52,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1152
   sections:
     - the-wonder
     - the-expression
@@ -65,9 +65,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Euler, Laplace and Flajolet–Sedgewick attributions need bibliography records, including the 1748 and 1812 publication details
+    - the Euler, Laplace and Flajolet–Sedgewick attributions await a check against the recorded works, including the 1748 and 1812 publication details
     - the partition asymptotic and the value of p of 100 should be checked against a reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +140,7 @@ generating function $\prod_{k\ge1}(1-x^k)^{-1}$ appears as a tool for proving id
 about partitions. The name is Laplace’s, from the Théorie analytique des probabilités of
 1812, where generating functions organise sums of independent random variables.
 
-**These dates need bibliography records**, and so does the claim about the naming. The
+**These dates await a check against the recorded works**, and so does the claim about the naming. The
 twentieth century added the formal theory and the asymptotic machinery; Flajolet and
 Sedgewick’s analytic combinatorics, published as a book in 2009, turned the correspondence
 between combinatorial constructions and series operations into a systematic method rather

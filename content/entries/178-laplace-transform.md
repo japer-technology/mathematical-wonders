@@ -79,9 +79,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Laplace and Heaviside attributions and the dates of the operational calculus need bibliography records
+    - the Laplace and Heaviside attributions and the dates of the operational calculus await a check against the recorded works
     - the convergence condition is stated only for exponentially bounded signals and needs a fuller review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

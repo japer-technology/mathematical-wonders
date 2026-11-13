@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Area of a circle",
+  "identifier": "038",
+  "description": "π enters geometry as a ratio of lengths: a circle’s circumference divided by its diameter. It then appears, unchanged, in a formula for an area, where lengths are multiplied rather than divided.",
+  "url": "https://ericmourant.xyz/mw/wonders/038-area-of-circle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "A=πr²",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

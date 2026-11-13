@@ -32,11 +32,11 @@ people:
   - name: Andrew Wiles
     role: author
     work: the semistable case, announced in 1993 and published in 1995
-    basis: unverified
+    basis: wiles1995
   - name: Christophe Breuil
     role: author
     work: the general case of 2001, with Conrad, Diamond and Taylor
-    basis: unverified
+    basis: breuil2001
 
 places: []
 

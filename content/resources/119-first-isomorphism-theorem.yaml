@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1920s'
   status: attributed
-  basis: unverified
+  basis: noether1927
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Emmy Noether
     role: author
     note: usually credited with the statement
-    basis: unverified
+    basis: noether1927
   - name: van der Waerden
     role: populariser
     work: Moderne Algebra
     note: gave the theorem a wide readership
-    basis: unverified
+    basis: waerden1930
 
 places: []
 

@@ -16,7 +16,7 @@ chronology:
   also:
     - first: 1936
       who: J. Barkley Rosser
-      basis: unverified
+      basis: rosser1936
       status: attributed
       note: weakened the assumption of omega-consistency to plain consistency, at the cost of a more complicated sentence
     - first: 1936
@@ -33,7 +33,7 @@ people:
   - name: J. Barkley Rosser
     role: independent
     work: the strengthening of 1936, which removed the assumption of omega-consistency
-    basis: unverified
+    basis: rosser1936
   - name: Gerhard Gentzen
     role: independent
     work: the consistency proof of 1936 by transfinite induction

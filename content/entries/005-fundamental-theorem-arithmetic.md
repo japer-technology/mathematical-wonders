@@ -63,10 +63,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the explicit uniqueness statement to Gauss needs a bibliography record and a check against the Disquisitiones themselves
+    - the attribution of the explicit uniqueness statement to Gauss needs its recorded source checked and a check against the Disquisitiones themselves
     - the Kummer and Dedekind passage is a summary and needs primary or authoritative secondary sources before the discovery section is final
     - the irreducibility argument for the ring of numbers a plus b root minus five needs independent review of the unit convention
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

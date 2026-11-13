@@ -58,7 +58,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1142
   sections:
     - the-wonder
     - the-expression
@@ -72,8 +72,8 @@ editorial:
     - the-reflection
   gaps:
     - the derivation is checked only in the position representation, and the domain questions for unbounded operators need a functional-analysis review
-    - the attributions to Born, Jordan and Dirac rest on secondary accounts that this content-only pilot cannot record
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the attributions to Born, Jordan and Dirac rest on secondary accounts
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -150,7 +150,7 @@ exponentiated form an irreducible representation of the relation for finitely ma
 degrees of freedom is unique up to unitary equivalence. That is a theorem: the
 kinematics of a finite collection of particles has essentially one representation.
 
-Because the pilot may not add bibliography records, the dates above are
+The dates above are
 **unverified for publication**.
 
 ### The insight

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Laplace equation",
+  "identifier": "181",
+  "description": "A soap film stretched across a bent wire has no choice about its shape. It settles, and the surface has a strange property: the height at each interior point is the average of the heights on any small circle round it.",
+  "url": "https://ericmourant.xyz/mw/wonders/181-laplace-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∇²u=0",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

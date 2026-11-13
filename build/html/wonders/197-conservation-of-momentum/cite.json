@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Conservation of momentum",
+  "identifier": "197",
+  "description": "Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound.",
+  "url": "https://ericmourant.xyz/mw/wonders/197-conservation-of-momentum/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Σp = constant",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

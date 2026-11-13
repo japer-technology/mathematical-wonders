@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1974–1975'
   status: attributed
-  basis: unverified
+  basis: hawking1974
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Stephen Hawking
     role: author
     work: the 1974 paper asking whether black holes explode, and the 1975 calculation
-    basis: unverified
+    basis: hawking1974
   - name: Jacob Bekenstein
     role: independent
     work: the entropy argument that turned the analogy into an identity

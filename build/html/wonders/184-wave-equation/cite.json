@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Wave equation",
+  "identifier": "184",
+  "description": "Pluck a guitar string and the disturbance reaches the bridge without changing shape. A shout crosses a valley and arrives as a shout, not as a smear of sound.",
+  "url": "https://ericmourant.xyz/mw/wonders/184-wave-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∂²u/∂t²=c²∇²u",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

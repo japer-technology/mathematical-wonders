@@ -2,7 +2,12 @@
 
 **Status:** programme proposal for author decision
 **Prepared:** 11 November 2026
-**Programme A status:** delivered 12 November 2026 — 256 records, schema, loader and gate; see `content/resources/README.md`. Programme B is next.
+**Programme A status:** delivered 12 November 2026 — 256 records, schema, loader and gate; see `content/resources/README.md`.
+**Programme B status:** phase 1 delivered 12 November 2026 — six views, 528 pages,
+citations, sitemap, search index, dataset. Phase 2 delivered 13 November 2026 —
+four ordering views (timeline, people index, connection map, reading paths),
+532 pages, 1,564 files; `views --check` reports zero problems. See
+`docs/10-web-and-views.md`.
 **Reads with:** [`README.md`](README.md) · [`00-overview.md`](00-overview.md) ·
 [`print-form.md`](print-form.md)
 **Supersedes nothing.** The track documents remain the detailed specifications.

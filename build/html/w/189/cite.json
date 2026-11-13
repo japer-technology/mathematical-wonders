@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Lyapunov exponent",
+  "identifier": "189",
+  "description": "Two solutions of the same equation, starting $10^{-10}$ apart, can end up doing entirely different things.",
+  "url": "https://ericmourant.xyz/mw/wonders/189-lyapunov-exponent/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "|δx(t)|≈e^{λt}|δx(0)|",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

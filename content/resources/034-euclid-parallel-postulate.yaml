@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1829–1832'
   status: attested
-  basis: unverified
+  basis: lobachevsky1829
   region: null
   also:
     - first: 1733
@@ -37,11 +37,11 @@ people:
     note: the first substantial body of hyperbolic geometry, discarded as implausible
   - name: Nikolai Lobachevsky
     role: independent
-    basis: unverified
+    basis: lobachevsky1829
     note: published in 1829
   - name: János Bolyai
     role: independent
-    basis: unverified
+    basis: bolyai1832
     note: published in 1832, independently of Lobachevsky
   - name: Carl Friedrich Gauss
     role: independent

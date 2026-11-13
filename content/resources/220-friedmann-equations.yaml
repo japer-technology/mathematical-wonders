@@ -10,13 +10,13 @@ chronology:
   last: 1922
   precision: year
   display: '1922'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: friedmann1922
   region: null
   also:
     - first: 1927
       who: Georges Lemaître
-      basis: unverified
+      basis: lemaitre1927
       status: attributed
       note: found the expanding solutions independently and related them to the redshifts of galaxies
 
@@ -24,11 +24,11 @@ people:
   - name: Friedmann
     role: author
     work: the expanding solutions published in 1922
-    basis: unverified
+    basis: friedmann1922
   - name: Georges Lemaître
     role: independent
     work: the independent solutions of 1927, with an estimate of the expansion rate
-    basis: unverified
+    basis: lemaitre1927
   - name: Edwin Hubble
     role: independent
     work: the 1929 survey that supplied the observational case

@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1142
   sections:
   - the-wonder
   - the-expression
@@ -66,7 +66,7 @@ editorial:
   - the Cardano, Bombelli, Descartes, Euler and Gauss dates are the conventional account and need primary-source verification
   - the claim that no route through real radicals can solve an irreducible cubic needs a citation to its nineteenth-century proof
   - the demonstration needs independent checking of the sign convention in Cardano's formula
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -139,8 +139,7 @@ Gauss’s work on biquadratic residues in the 1830s settled both the notation an
 the plane picture among working mathematicians. Hamilton replaced the mystery
 with the pair construction in 1837.
 
-The chronology above is conventional and not yet backed by bibliography
-records.
+The chronology above is conventional and not yet checked against the recorded works.
 
 ### The insight
 

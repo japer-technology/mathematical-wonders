@@ -58,7 +58,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1152
   sections:
     - the-wonder
     - the-expression
@@ -73,7 +73,7 @@ editorial:
   gaps:
     - the 1956 Gödel letter, its exact wording and its relation to the later formulation need primary-source checking
     - the statements of the relativisation and natural-proof barriers are summaries and need a complexity-theory review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -154,7 +154,7 @@ Poincaré conjecture, one of the seven, has since been settled; this one has
 not.
 
 This paragraph is **unverified for publication**: the Gödel letter, the Cook
-and Levin papers and Karp’s list need bibliography records.
+and Levin papers and Karp’s list have not yet been checked.
 
 ### The insight
 

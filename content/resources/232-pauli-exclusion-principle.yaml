@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1924–1940'
   status: attributed
-  basis: unverified
+  basis: stoner1924
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Wolfgang Pauli
     role: author
     work: the rule proposed in 1925
-    basis: unverified
+    basis: pauli1925
   - name: Edmund Stoner
     role: author
     work: the subshell capacity proposed in 1924, which the rule explained
-    basis: unverified
+    basis: stoner1924
   - name: Werner Heisenberg
     role: author
     work: the treatment of helium in 1926

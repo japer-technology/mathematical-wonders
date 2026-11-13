@@ -61,7 +61,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1132
+  word_count: 1135
   sections:
   - the-wonder
   - the-expression
@@ -74,10 +74,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Borsuk’s paper and its exact statement need a bibliography record, and so do the equivalences with the ham sandwich and covering theorems
+  - Borsuk’s paper and its exact statement await a check against the recorded works, and so do the equivalences with the ham sandwich and covering theorems
   - the cohomology argument in the insight section is a sketch and needs a reviewer to check the coefficient field and the injection claim
   - the ham sandwich derivation asserts continuity of the bisecting line and needs a proof or a reference
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -146,7 +146,7 @@ takes the same value at some pair of opposite points — and it follows from the
 intermediate value theorem alone, so the general theorem is a genuinely
 higher-dimensional fact rather than a sharpening of a one-dimensional one.
 
-**The date and the paper need a bibliography record**, and so does the later
+**The date and the paper await a check against the recorded works**, and so does the later
 history: the ham sandwich theorem follows from it and the
 Lyusternik–Schnirelmann covering theorem is equivalent to it, and the order in
 which those connections were noticed needs checking.

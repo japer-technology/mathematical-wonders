@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Infinite geometric series",
+  "identifier": "010",
+  "description": "Cut a square in half. Keep one piece, cut the other in half, keep one of those, and continue without ever stopping. The pieces never run out, and their areas are $1/2$, $1/4$, $1/8$ and so on.",
+  "url": "https://ericmourant.xyz/mw/wonders/010-infinite-geometric-series/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "1 + r + r² + ··· = 1/(1-r), |r|<1",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

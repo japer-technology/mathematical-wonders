@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Euclidean algorithm",
+  "identifier": "004",
+  "description": "The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible.",
+  "url": "https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "gcd(a,b) = gcd(b, a mod b)",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

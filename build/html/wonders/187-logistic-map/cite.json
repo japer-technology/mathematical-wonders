@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Logistic map",
+  "identifier": "187",
+  "description": "A population grows until it runs out of room, and the rule for next year’s numbers is two multiplications and a subtraction. Set the growth parameter low and the population settles to a steady value.",
+  "url": "https://ericmourant.xyz/mw/wonders/187-logistic-map/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "xₙ₊₁ = r xₙ(1-xₙ)",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

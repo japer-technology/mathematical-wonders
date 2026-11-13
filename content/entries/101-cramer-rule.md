@@ -72,10 +72,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the priority question between Cramer and Maclaurin needs bibliography records for both treatises before it can advance
+  - the priority question between Cramer and Maclaurin awaits a check against the recorded works for both treatises before it can advance
   - the cost comparison with elimination should be checked against a numerical linear algebra reference
   - the finite-field remark in the significance section needs a review by an algebraist
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

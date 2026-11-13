@@ -78,7 +78,7 @@ editorial:
   - the attribution of the force law to Lorentz rather than to Heaviside or others needs primary-source checking
   - the statement that the force follows from a Lagrangian is given without deriving the Euler–Lagrange equations
   - relativistic corrections to the circular motion are mentioned but not calculated
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

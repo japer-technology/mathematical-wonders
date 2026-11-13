@@ -75,9 +75,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1952 paper’s exact title, journal and the 1990 experimental report need bibliography records
+    - the 1952 paper’s exact title, journal and the 1990 experimental report await a check against the recorded works
     - the two-species demonstration is a linearised calculation and does not show that the nonlinear system settles into a pattern
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

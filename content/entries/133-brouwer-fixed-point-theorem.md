@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1128
+  word_count: 1132
   sections:
   - the-wonder
   - the-expression
@@ -69,10 +69,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date and publication of Brouwer’s paper, and the earlier special cases, need bibliography records
+  - the date and publication of Brouwer’s paper, and the earlier special cases, await a check against the recorded works
   - the appeal to homology in the insight section is a sketch and needs a reviewer to check the degree argument
   - the claim that any compact convex body may replace the ball needs a stated homeomorphism argument
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -141,8 +141,7 @@ because of that paper rather than because nothing was known before it: special
 cases had been obtained earlier by others. The no-retraction formulation came
 with the same circle of ideas and turned out to generalise better.
 
-**The dates, the priority and the earlier special cases need bibliography
-records.** What is not in doubt is the reception: the theorem gave topology a
+**The dates, the priority and the earlier special cases await a check against the recorded works.** What is not in doubt is the reception: the theorem gave topology a
 clean example of an existence result no construction could supply, and became
 a test case for later methods.
 

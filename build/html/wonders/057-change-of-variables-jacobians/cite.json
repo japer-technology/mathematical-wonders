@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Change of variables and Jacobians",
+  "identifier": "057",
+  "description": "Describe the unit disc in polar coordinates and integrate the constant 1 over it in the obvious way. The angle runs from $0$ to $2\\pi$, the radius from $0$ to $1$, and the answer comes out as $2\\pi$. The area of the disc is $\\pi$.",
+  "url": "https://ericmourant.xyz/mw/wonders/057-change-of-variables-jacobians/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "dV = |det J| du",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

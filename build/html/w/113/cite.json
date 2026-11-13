@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Group axioms",
+  "identifier": "113",
+  "description": "A definition is not usually a discovery. These four clauses look like the least interesting page of an algebra course, yet they are where mathematics stopped treating a symmetry as a picture of one object and started treating it as an…",
+  "url": "https://ericmourant.xyz/mw/wonders/113-group-axioms/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "closure, associativity, identity, inverses",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

@@ -11,18 +11,18 @@ chronology:
   precision: decade
   display: '1930s'
   status: attributed
-  basis: unverified
+  basis: cech1932
   region: null
   also: []
 
 people:
   - name: Eduard Čech
     role: independent
-    basis: unverified
+    basis: cech1932
     note: constructed a theory for arbitrary spaces
   - name: Georges de Rham
     role: independent
-    basis: unverified
+    basis: derham1931
     note: proved that closed forms modulo exact forms compute the same groups on a smooth manifold
   - name: James Waddell Alexander
     role: independent

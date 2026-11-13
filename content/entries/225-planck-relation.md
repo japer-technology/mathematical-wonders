@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1143
+  word_count: 1147
   sections:
     - the-wonder
     - the-expression
@@ -70,8 +70,8 @@ editorial:
     - the-reflection
   gaps:
     - the move from Planck’s formal energy elements to Einstein’s light quanta needs primary-source checking
-    - the claim that Millikan’s photoelectric slope matched h needs a bibliography record for the original papers
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the claim that Millikan’s photoelectric slope matched h needs its recorded source checked for the original papers
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,8 +149,7 @@ $h\nu$, and used them to explain the photoelectric effect: the stopping potentia
 should depend on frequency, not on intensity. Robert Millikan’s measurements,
 published between 1914 and 1916, gave a straight line between stopping potential
 and frequency with slope $h$. Arthur Compton’s X-ray scattering of 1923 showed the
-quanta carrying momentum as well as energy. These attributions still need
-bibliography records.
+quanta carrying momentum as well as energy. These attributions still await a check against the recorded works.
 
 ### The insight
 

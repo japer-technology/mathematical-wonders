@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1842–1847'
   status: attributed
-  basis: unverified
+  basis: mayer1842
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Julius Robert Mayer
     role: author
     work: the argument from the properties of gases in 1842
-    basis: unverified
+    basis: mayer1842
   - name: James Prescott Joule
     role: author
     work: the measurement with falling weights driving paddles in insulated water
@@ -27,7 +27,7 @@ people:
   - name: Hermann von Helmholtz
     role: author
     work: the general formulation of 1847
-    basis: unverified
+    basis: helmholtz1847
   - name: Sadi Carnot
     role: independent
     work: the cycle of 1824, worked in the caloric picture, which still gave the right efficiency bound

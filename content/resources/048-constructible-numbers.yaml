@@ -10,15 +10,15 @@ chronology:
   last: 1837
   precision: year
   display: '1837'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: wantzel1837
   region: null
   also: []
 
 people:
   - name: Pierre Wantzel
     role: author
-    basis: unverified
+    basis: wantzel1837
     note: proved the algebraic criterion in 1837, working with irreducible equations rather than fields
   - name: Carl Friedrich Gauss
     role: author
@@ -26,7 +26,7 @@ people:
     note: had shown in 1796 that the 17-sided polygon can be built, half of the criterion for regular polygons
   - name: Ferdinand von Lindemann
     role: author
-    basis: unverified
+    basis: lindemann1882
     note: proved in 1882 that pi is transcendental, settling the quadrature of the circle with a stronger fact than non-constructibility
 
 places: []

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1879–1880'
   status: attributed
-  basis: unverified
+  basis: picard1879
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Émile Picard
     role: author
     work: Sur une propriété des fonctions entières
-    basis: unverified
+    basis: picard1879
     note: in his early twenties; the note appeared in the Comptes Rendus in 1879, a second note the same year treated the neighbourhood of an essential singularity, and a memoir followed in 1880
   - name: Felice Casorati
     role: independent
-    basis: unverified
+    basis: casorati1868
     note: the weaker density statement now named after Casorati and Weierstrass had come earlier, in the 1860s
   - name: Karl Weierstrass
     role: independent

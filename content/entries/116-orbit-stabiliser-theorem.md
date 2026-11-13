@@ -66,7 +66,7 @@ editorial:
   gaps:
   - the absence of a single originating paper is stated but not documented
   - the body-diagonal stabiliser is described in words and checked by computation, not proved geometrically
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

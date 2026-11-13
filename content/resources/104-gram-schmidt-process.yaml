@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1883'
   status: attributed
-  basis: unverified
+  basis: gram1883
   region: null
   also:
     - first: 1907
       who: Erhard Schmidt
-      basis: unverified
+      basis: schmidt1907
       status: attributed
       note: the version for integral equations; the entry says later writers attached the two names
 
@@ -24,11 +24,11 @@ people:
   - name: Jørgen Pedersen Gram
     role: author
     work: an orthogonalisation for series expansions
-    basis: unverified
+    basis: gram1883
   - name: Erhard Schmidt
     role: independent
     work: the version for integral equations
-    basis: unverified
+    basis: schmidt1907
   - name: Pierre-Simon Laplace
     role: author
     work: the same elimination of components in least-squares work

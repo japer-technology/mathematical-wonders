@@ -10,8 +10,8 @@ chronology:
   last: 1905
   precision: year
   display: '1905'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: einstein1905d
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the September 1905 paper asking whether the inertia of a body depends on its energy content
-    basis: unverified
+    basis: einstein1905d
 
 places: []
 

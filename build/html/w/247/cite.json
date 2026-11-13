@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Stefan–Boltzmann law",
+  "identifier": "247",
+  "description": "Iron pulled from a forge glows dull red at 900 K and white at 2800 K. The light shifts colour, and the total power leaving each square metre rises by two orders of magnitude as the temperature triples.",
+  "url": "https://ericmourant.xyz/mw/wonders/247-stefan-boltzmann-law/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P/A=σT⁴",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

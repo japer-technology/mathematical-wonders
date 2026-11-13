@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1083
+  word_count: 1087
   sections:
     - the-wonder
     - the-expression
@@ -75,7 +75,7 @@ editorial:
     - the Taylor expansion is described rather than derived term by term
     - the differentiation-under-the-integral step needs a formal justification that the entry only sketches
     - the history of the mean value reading needs a source check
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -152,7 +152,7 @@ The formula also made the subject computational. Once a value can be written as
 a contour integral, evaluating it becomes a matter of locating singularities,
 and that is the shape most of nineteenth-century complex analysis takes.
 
-The dates in this paragraph are unverified pending bibliography records.
+The dates in this paragraph are unverified pending a check against the recorded works.
 
 ### The insight
 

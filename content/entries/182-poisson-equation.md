@@ -67,7 +67,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1154
   sections:
     - the-wonder
     - the-expression
@@ -80,9 +80,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Poisson’s original memoir and its relation to Gauss’s flux law need bibliography records
+    - Poisson’s original memoir and its relation to Gauss’s flux law await a check against the recorded works
     - the sign conventions for gravitational and electrostatic potentials are stated but need a physics review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -170,7 +170,7 @@ The solution by a singular kernel came from Green in 1828; the distributional
 reading, in which a point-source potential is literally the inverse of the
 Laplacian, came in the twentieth century and made the older manipulations
 rigorous. Exact dates, and the relation between Poisson’s and Gauss’s
-formulations, need bibliography records.
+formulations, await a check against the recorded works.
 
 ### The insight
 

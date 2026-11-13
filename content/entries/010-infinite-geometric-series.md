@@ -64,8 +64,8 @@ editorial:
     - the-reflection
   gaps:
     - the account of Archimedes’ quadrature is a summary and needs checking against a translation before the entry advances
-    - the attribution of the limit definition to nineteenth-century analysis needs bibliography records
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the attribution of the limit definition to nineteenth-century analysis awaits a check against the sources the entry names
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

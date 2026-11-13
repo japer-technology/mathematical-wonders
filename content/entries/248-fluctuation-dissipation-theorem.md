@@ -70,7 +70,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
     - the-wonder
     - the-expression
@@ -83,9 +83,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Einstein, Nyquist, Callen, Welton and Kubo need bibliography records, and the precise division of credit between Nyquist and Johnson should be checked
+    - the attributions to Einstein, Nyquist, Callen, Welton and Kubo await a check against the recorded works, and the precise division of credit between Nyquist and Johnson should be checked
     - the quantum form of the theorem is mentioned only in passing and needs review by a statistical physicist
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -157,7 +157,7 @@ formula that turned the theorem into a working tool is due to Kubo in 1957.
 
 Einstein had one relation for one system, Nyquist another for a different one, and
 the mid-century work showed both to be instances of a single identity. Dates and the
-division of credit between Nyquist and Johnson need bibliography records.
+division of credit between Nyquist and Johnson await a check against the recorded works.
 
 ### The insight
 

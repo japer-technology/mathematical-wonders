@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1954–1974'
   status: attributed
-  basis: unverified
+  basis: yang1954
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Chen-Ning Yang
     role: author
     work: the 1954 paper in Physical Review
-    basis: unverified
+    basis: yang1954
   - name: Robert Mills
     role: author
     work: the 1954 paper in Physical Review
-    basis: unverified
+    basis: yang1954
   - name: Wolfgang Pauli
     role: critic
     work: the reported mass objection at a seminar
@@ -32,7 +32,7 @@ people:
   - name: "'t Hooft"
     role: author
     work: the demonstration in 1971 that the quantum theory could be renormalised
-    basis: unverified
+    basis: thooft1971
   - name: Kenneth Wilson
     role: author
     work: the lattice formulation of 1974

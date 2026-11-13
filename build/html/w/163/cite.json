@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Kullback–Leibler divergence",
+  "identifier": "163",
+  "description": "A weather service says rain with probability $0.9$ and it rains; nobody complains.",
+  "url": "https://ericmourant.xyz/mw/wonders/163-kullback-leibler-divergence/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "D_KL(P||Q)=Σ P log(P/Q)",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

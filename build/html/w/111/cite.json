@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Cayley–Hamilton theorem",
+  "identifier": "111",
+  "description": "Form the characteristic polynomial of a matrix, then put the matrix itself where the variable was.",
+  "url": "https://ericmourant.xyz/mw/wonders/111-cayley-hamilton-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "p_A(A)=0",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

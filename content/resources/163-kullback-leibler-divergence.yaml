@@ -10,8 +10,8 @@ chronology:
   last: 1951
   precision: year
   display: '1951'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: kullback1951
   region: null
   also: []
 
@@ -19,15 +19,15 @@ people:
   - name: Solomon Kullback
     role: author
     work: the paper on information and sufficiency, 1951
-    basis: unverified
+    basis: kullback1951
   - name: Richard Leibler
     role: author
     work: the same paper, which fixed the asymmetric form and its properties
-    basis: unverified
+    basis: kullback1951
   - name: Harold Jeffreys
     role: independent
     work: a similar expression in his work on invariant priors in the 1940s
-    basis: unverified
+    basis: jeffreys1946
 
 places: []
 

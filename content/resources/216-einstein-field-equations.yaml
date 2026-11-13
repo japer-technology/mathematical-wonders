@@ -10,13 +10,13 @@ chronology:
   last: 1915
   precision: year
   display: '1915'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: einstein1915
   region: null
   also:
     - first: 1915
       who: David Hilbert
-      basis: unverified
+      basis: hilbert1915
       status: disputed
       note: submitted a paper with the same equations in the same month; the priority has been argued by historians ever since
 
@@ -24,11 +24,11 @@ people:
   - name: Albert Einstein
     role: author
     work: the four papers presented to the Prussian Academy in November 1915
-    basis: unverified
+    basis: einstein1915
   - name: David Hilbert
     role: independent
     work: the paper with the same equations, submitted in the same month
-    basis: unverified
+    basis: hilbert1915
 
 places: []
 

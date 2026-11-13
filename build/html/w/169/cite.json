@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fast Fourier transform",
+  "identifier": "169",
+  "description": "A million samples transformed by the definition cost a million million multiply-adds. The same job by the fast transform costs about ten million. Both produce identical output, digit for digit, and neither approximates the other.",
+  "url": "https://ericmourant.xyz/mw/wonders/169-fast-fourier-transform/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "DFT in O(n log n) rather than O(n²)",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

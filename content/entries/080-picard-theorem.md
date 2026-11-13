@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1138
+  word_count: 1142
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
     - the publication details of Picard’s two 1879 notes and the 1880 memoir need primary sources; only the year and journal are asserted here
     - the proof sketch through the modular function needs independent review, and the Schottky and Bloch attributions need sources
     - the Nevanlinna defect statement is compressed and needs a specialist check before it is treated as more than a pointer
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ Normale Supérieure in 1880. The proof went through the elliptic modular
 function, an apparatus remote from the statement; later proofs replaced it
 with theorems of Schottky and Bloch. The weaker density statement now named
 after Casorati and Weierstrass had come earlier, in the 1860s and 1870s. This
-paragraph is **unverified for publication** until bibliography records exist.
+paragraph is **unverified for publication** until those works have been checked in detail.
 
 ### The insight
 

@@ -82,9 +82,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - historical sources for the nineteenth-century and modern formulations need bibliography records outside this content-only pilot
+    - historical sources for the nineteenth-century and modern formulations have not yet been checked
     - an independent linear-algebra review is required for the complex-case conventions and proof sketch
     - the spoken descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -142,8 +143,7 @@ summation sign.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot excludes the bibliography records needed to support it. Work by Beltrami,
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Work by Beltrami,
 Jordan and others in the nineteenth century anticipated the decomposition, while
 its modern matrix form became central to numerical analysis in the twentieth
 century. Exact priority, terminology and the history of low-rank approximation

@@ -49,7 +49,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1010
+  word_count: 1013
   sections:
     - the-wonder
     - the-expression
@@ -62,9 +62,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and secondary historical sources on Yoneda’s formulation and category theory need bibliography records outside this content-only pilot
+    - primary and secondary historical sources on Yoneda’s formulation and category theory have not yet been checked
     - an independent category-theory review is required for the covariant and contravariant terminology
     - the spoken description needs review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -126,8 +127,7 @@ transformation.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot does not extend the bibliography. Category theory was developed in the
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Category theory was developed in the
 mid-twentieth century as a language for structural relationships, and Nobuo Yoneda
 published the lemma bearing his name in the 1950s. Exact dates, original wording
 and the relationship between Yoneda’s work and the earlier development of category

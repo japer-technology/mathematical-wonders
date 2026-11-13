@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Eigenvalue equation",
+  "identifier": "102",
+  "description": "Push a vector through a typical linear map and both its length and its direction change, because every coordinate is mixed with every other. A few directions escape the mixing: the map sends them to multiples of themselves.",
+  "url": "https://ericmourant.xyz/mw/wonders/102-eigenvalue-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Av=λv",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

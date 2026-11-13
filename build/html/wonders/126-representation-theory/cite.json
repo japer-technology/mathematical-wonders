@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Representation theory",
+  "identifier": "126",
+  "description": "Turn an equilateral triangle by a third of a turn. The triangle returns to itself, and so does the plane, but no point of the plane returns to where it was.",
+  "url": "https://ericmourant.xyz/mw/wonders/126-representation-theory/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "group elements ↦ matrices",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1907'
   status: attributed
-  basis: unverified
+  basis: einstein1907
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the freely falling observer of 1907, the argument of 1911 and the theory of 1915
-    basis: unverified
+    basis: einstein1907
   - name: Loránd Eötvös
     role: independent
     work: the torsion-balance comparisons of gravitational and inertial mass in the early twentieth century

@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1810s'
   status: attributed
-  basis: unverified
+  basis: poisson1813
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Siméon Denis Poisson
     role: author
     work: the memoir of the 1810s on electricity and the attraction of spheroids
-    basis: unverified
+    basis: poisson1813
   - name: George Green
     role: independent
     work: the solution by a singular kernel in 1828
-    basis: unverified
+    basis: green1828
   - name: Carl Friedrich Gauss
     role: independent
     work: the flux law that the equation rewrites locally

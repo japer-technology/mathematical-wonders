@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Modular arithmetic",
+  "identifier": "081",
+  "description": "Eleven and forty-seven are different numbers. For every question about multiples of twelve they answer alike, because both leave remainder eleven.",
+  "url": "https://ericmourant.xyz/mw/wonders/081-modular-arithmetic/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "a ≡ b (mod n)",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

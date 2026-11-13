@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1785–1801'
   status: attested
-  basis: unverified
+  basis: legendre1785
   region: null
   also:
     - first: 1796
       who: Carl Friedrich Gauss
-      basis: unverified
+      basis: gauss1801
       status: attested
       note: the first proof, published in the Disquisitiones Arithmeticae of 1801
 
@@ -28,12 +28,12 @@ people:
   - name: Adrien-Marie Legendre
     role: author
     work: the modern form, stated in 1785
-    basis: unverified
+    basis: legendre1785
     note: his attempted proof needed a theorem on primes in arithmetic progressions that was not then available
   - name: Carl Friedrich Gauss
     role: author
     work: a proof found in 1796 and published in 1801
-    basis: unverified
+    basis: gauss1801
     note: he called the result the golden theorem and returned to it for decades
 
 places: []

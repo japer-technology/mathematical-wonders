@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Ceva’s theorem",
+  "identifier": "043",
+  "description": "Choose a point on each side of a triangle and join each to the opposite vertex. The three lines usually miss one another and enclose a small triangle in the middle; concurrency looks like a coincidence that ought to be rare.",
+  "url": "https://ericmourant.xyz/mw/wonders/043-ceva-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "(AF/FB)(BD/DC)(CE/EA)=1",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

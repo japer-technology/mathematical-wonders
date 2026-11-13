@@ -16,7 +16,7 @@ chronology:
   also:
     - first: 1890
       who: Élie Cartan
-      basis: unverified
+      basis: cartan1899
       status: attributed
       note: the general form, built with the exterior calculus from the 1890s onward
 
@@ -31,7 +31,7 @@ people:
     note: sent the result to Stokes in a letter
   - name: Élie Cartan
     role: author
-    basis: unverified
+    basis: cartan1899
     note: built the exterior calculus from the 1890s onward, and with it this statement
 
 places:

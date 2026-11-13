@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Laplace transform",
+  "identifier": "178",
+  "description": "A signal arrives, and time runs on. One integral compresses the whole of it — every value from the present moment to the infinite future — into a single number, and does so once for each choice of a decay rate.",
+  "url": "https://ericmourant.xyz/mw/wonders/178-laplace-transform/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "F(s)=∫₀∞ e^{-st}f(t)dt",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

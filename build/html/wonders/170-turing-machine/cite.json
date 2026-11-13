@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Turing machine",
+  "identifier": "170",
+  "description": "The machine has no arithmetic. It reads the symbol under its head, replaces it, moves one square, and changes state. That is the whole repertoire. It cannot add, compare, index an array or store a variable.",
+  "url": "https://ericmourant.xyz/mw/wonders/170-turing-machine/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "finite control + tape + read/write head",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

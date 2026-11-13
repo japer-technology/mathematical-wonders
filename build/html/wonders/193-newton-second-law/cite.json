@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Newton’s second law",
+  "identifier": "193",
+  "description": "One line connects the push of a hand to the fall of a planet. Put the force on the left, the product of mass and acceleration on the right, and the same arithmetic covers a braking car, a football and a satellite.",
+  "url": "https://ericmourant.xyz/mw/wonders/193-newton-second-law/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "F=ma",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1156
   sections:
     - the-wonder
     - the-expression
@@ -78,7 +78,7 @@ editorial:
   gaps:
     - the attribution of the orthogonalisation to Gram, Schmidt, Laplace and Cauchy needs primary-source checking
     - the claims about Householder reflexions, the 1961 QR algorithm and floating-point behaviour need independent numerical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,9 +144,9 @@ a projection.
 The computational content is older than the name. The orthogonalisation now
 called Gram–Schmidt carries the names of Jørgen Pedersen Gram, whose treatment
 appeared in 1883, and Erhard Schmidt, whose version appeared in 1907; Laplace
-and Cauchy had used the same construction earlier. This passage is
-**unverified for publication**: no bibliography record supports those
-attributions, and the dates need checking against the original papers.
+and Cauchy had used the same construction earlier. This passage is **unverified for publication**: the sources the entry names have not
+yet been checked against those attributions, and the dates still need checking
+against the original papers.
 
 The identity, and the letters $Q$ and $R$, belong to twentieth-century
 numerical analysis. Householder’s reflexions, published in the late 1950s, made

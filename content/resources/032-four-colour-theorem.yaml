@@ -10,8 +10,8 @@ chronology:
   last: 1976
   precision: year
   display: '1976'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: appel1976
   region: null
   also:
     - first: 1852
@@ -29,12 +29,12 @@ people:
   - name: Kenneth Appel
     role: author
     work: the computer-assisted proof, with Haken
-    basis: unverified
+    basis: appel1976
     note: announced in 1976
   - name: Wolfgang Haken
     role: author
     work: the computer-assisted proof, with Appel
-    basis: unverified
+    basis: appel1976
     note: a later proof by Robertson, Sanders, Seymour and Thomas used a smaller unavoidable set
 
 places: []

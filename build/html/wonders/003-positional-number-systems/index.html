@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>003 · Positional number systems — 256 Mathematical Wonders</title>
+<meta name="description" content="Two strings of the same seven digits, 1000000 and 0000001, name a million and one. Nothing in the shapes distinguishes them; only the position of the single 1 does the work.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/003-positional-number-systems/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 003 · Part I · Numbers &amp; Foundations</p>
+  <h1>Positional number systems</h1>
+  <p class="entry-date"><time>2nd millennium BCE · Babylonia</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>.</mi><mi>.</mi><mi>.</mi><msub><mi>d</mi><mn>2</mn></msub><msub><mi>d</mi><mn>1</mn></msub><msub><mi>d</mi><mn>0</mn></msub><mo>=</mo><mo>∑</mo><msub><mi>d</mi><mi>k</mi></msub><msup><mi>b</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">... d_{2}d_{1}d_{0} = \sum d_{k} b^{k}</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Two strings of the same seven digits, 1000000 and 0000001, name a million and one. Nothing in the shapes distinguishes them; only the position of the single 1 does the work. Ten signs, reused and repositioned, name numbers of any size: twice the quantity costs at most one more digit, where a tally costs twice as many marks. So a written number can be far shorter than the thing it counts.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The left side, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mn>2</mn></msub><msub><mi>d</mi><mn>1</mn></msub><msub><mi>d</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">d_{2}d_{1}d_{0}</annotation></semantics></math>, is a numeral in some base <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, and the equation is a definition rather than an identity: the string is not the product of its digits. The right side sums one term per position, each a digit multiplied by the base raised to that position’s power, and the ellipsis marks the higher places left unwritten.</p>
+<p>Two conditions are folded in. Every digit must lie between 0 and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b-1</annotation></semantics></math>, and the base must be an integer of at least 2; drop the first and a string would have more than one value, drop the second and the places would not separate. A third is convention: leading zeros are suppressed, so 007 and 7 are two strings for one number.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>A positional numeral is a polynomial in the base, evaluated at the base. Digits are coefficients, places are powers. Addition is addition of polynomials, with carrying as the rewrite that replaces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> units in one place by one unit in the next; multiplication is a convolution of coefficient lists, followed by carrying. Both work in any base because neither uses anything special about ten.</p>
+<p>The same reading gives the most useful fact about the notation: shifting every digit one place left multiplies the number by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. Long multiplication and long division are elaborations of that shift.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> is the base, an integer of at least 2; ten is a habit, not a requirement. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mi>k</mi></msub><annotation encoding="application/x-tex">d_{k}</annotation></semantics></math> is the digit in position <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, between 0 and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b-1</annotation></semantics></math>. Position 0 is the rightmost place, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>0</mn></msub><annotation encoding="application/x-tex">d_{0}</annotation></semantics></math> is the units digit, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>1</mn></msub><annotation encoding="application/x-tex">d_{1}</annotation></semantics></math> counts the base and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>d</mi><mn>2</mn></msub><annotation encoding="application/x-tex">d_{2}</annotation></semantics></math> its square. The index <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> doubles as the exponent of the base in that position. The capital sigma is a summation sign, not a variable: it adds one term for every position, from 0 to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> counts the digits.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Place value was invented more than once, and the versions differ over the empty place. Babylonian scribes wrote sexagesimal numbers on clay in the early second millennium BCE, with a sign’s value set by its column but no sign for an absent column; readers supplied it from context. Chinese counting rods gave a decimal system in which a gap did the work of a zero, and the Maya a vigesimal one with a shell glyph.</p>
+<p>The decimal system reached Europe through Indian mathematics by way of Arabic. Brahmagupta, writing in the seventh century, set out rules for calculating with zero as a number. The treatises that carried the system westward are associated with al-Khwarizmi, whose account of Indian reckoning survives only in Latin; his Latinised name is the root of the word algorithm. The dates need checking against editions, not summaries.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The mechanism is the separation of a digit’s value from its place. Once a numeral is a sum of terms <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>d</mi><mi>k</mi></msub><msup><mi>b</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">d_{k}b^{k}</annotation></semantics></math>, each digit carries its own scale in the exponent, and the base is the only thing the positions share, so the same ten signs serve at every scale.</p>
+<p>The digit range is the second half. A digit allowed to reach <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> would be indistinguishable from a carry into the next place. Restricting every digit to 0 through <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">b-1</annotation></semantics></math> makes the sum a canonical name; uniqueness follows from the uniqueness of the remainder on division by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Take 2026 and ask for its base-7 numeral. Divide repeatedly by 7, keeping the remainders. The general step is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>q</mi><mi>b</mi><mo>+</mo><msub><mi>d</mi><mn>0</mn></msub><mo>,</mo><mspace width="2.0em"></mspace><mn>0</mn><mo>≤</mo><msub><mi>d</mi><mn>0</mn></msub><mo>&lt;</mo><mi>b</mi><mo>,</mo></mrow><annotation encoding="application/x-tex">n = qb + d_{0}, \qquad 0 \le d_{0} &lt; b,</annotation></semantics></math></p>
+<p>with the remainder as the next digit and the quotient as what remains to convert. The divisions run 2026 = 7·289 + 3, 289 = 7·41 + 2, 41 = 7·5 + 6, 5 = 7·0 + 5. Reading the remainders backwards gives 5623, so the numeral is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mn>5623</mn><mn>7</mn></msub><annotation encoding="application/x-tex">5623_{7}</annotation></semantics></math>.</p>
+<p>The check is the definition, with the powers evaluated:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2026</mn><mo>=</mo><mn>5</mn><mo>⋅</mo><msup><mn>7</mn><mn>3</mn></msup><mo>+</mo><mn>6</mn><mo>⋅</mo><msup><mn>7</mn><mn>2</mn></msup><mo>+</mo><mn>2</mn><mo>⋅</mo><mn>7</mn><mo>+</mo><mn>3</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">2026 = 5\cdot 7^{3} + 6\cdot 7^{2} + 2\cdot 7 + 3.</annotation></semantics></math></p>
+<p>Five 343s give 1715, six 49s give 294, two 7s give 14, and adding 3 returns 2026. Each division extracted the units digit and shifted the number down one place, which is the definition run backwards. A remainder of 7 or more would have spilled into the next place.</p>
+<p>The edge of the digit range matters as much as its interior. In base 10, let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.999</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">x = 0.999\ldots</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mi>x</mi><mo>=</mo><mn>9.999</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">10x = 9.999\ldots</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mi>x</mi><mo>=</mo><mn>9</mn></mrow><annotation encoding="application/x-tex">9x = 9</annotation></semantics></math>, giving <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x = 1</annotation></semantics></math>. In base <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> the same computation says that a numeral with the largest digit in every place after the point equals 1:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mo>∑</mo><mrow><mi>k</mi><mo>≥</mo><mn>1</mn></mrow></munder><mfrac><mrow><mi>b</mi><mo>−</mo><mn>1</mn></mrow><msup><mi>b</mi><mi>k</mi></msup></mfrac><mo>=</mo><mfrac><mrow><mi>b</mi><mo>−</mo><mn>1</mn></mrow><mi>b</mi></mfrac><mo>⋅</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><mfrac><mn>1</mn><mi>b</mi></mfrac></mrow></mfrac><mo>=</mo><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\sum_{k\ge 1}\frac{b-1}{b^{k}} = \frac{b-1}{b}\cdot\frac{1}{1-\frac{1}{b}} = 1.</annotation></semantics></math></p>
+<p>The series converges, so the subtraction is sound. This is why canonical form must exclude the repeating expansion: otherwise 1 and 0.999… would be two strings for one number.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Binary arithmetic is this arithmetic with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">b=2</annotation></semantics></math>; it suits electronics because a circuit either conducts or does not. Hexadecimal sits beside it because 16 = 2⁴, so one hexadecimal digit is exactly four binary digits.</p>
+<p>A fixed number of digits names only <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>b</mi><mi>n</mi></msup><annotation encoding="application/x-tex">b^{n}</annotation></semantics></math> strings, so every machine word has a largest value and a smallest step; overflow and rounding belong to the representation, not to arithmetic. And because 10 has prime factors 2 and 5 while 2 has only 2, the fraction 1/10 has no finite binary expansion. In double precision, 0.1 is not exactly one tenth, and 0.1 + 0.2 misses 0.3 in the last bits.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/004/">004</a></strong> uses the division step above as its engine: the Euclidean algorithm is division with remainder repeated, and the sequence of remainders carries the information. <strong><a href="/mw/w/005/">005</a></strong> proves a uniqueness theorem of a harder kind. That a numeral in a given base is unique follows from the digit range in a line or two; that a prime factorisation is unique took two millennia to state properly. <strong><a href="/mw/w/081/">081</a></strong> records that the units digit of a number in base <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> is its remainder on division by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, so reading from the right is reading residues.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>A base is a choice of unit, not a fact about numbers. Change it and the same integer gets a different string, while terminating and recurring expansions trade places: one third is 0.1 in base 3 and recurs in base 10, and one fifth is 0.2 in base 10 but recurs in base 3. What survives every choice is the polynomial.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>b</code></td><td>the base of the system, an integer of at least two</td></tr>
+      <tr><td><code>d_{k}</code></td><td>the digit in position k, counted from zero at the rightmost place, with 0 ≤ d_k &lt; b</td></tr>
+      <tr><td><code>k</code></td><td>the index of a position, which is also the exponent of the base attached to that position</td></tr>
+      <tr><td><code>Σ</code></td><td>the summation sign, instructing the reader to add one term for every position the numeral occupies</td></tr>
+      <tr><td><code>n</code></td><td>the number of digits in the numeral, so that the highest position is n − 1</td></tr>
+      <tr><td><code>x</code></td><td>a real number introduced in the demonstration of the repeating-numeral boundary case</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Brahmagupta, <em>Brahmasphutasiddhanta</em>, 628.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/004/">004</a> · Euclidean algorithm</li>
+      <li><a href="/mw/w/005/">005</a> · Fundamental theorem of arithmetic</li>
+      <li><a href="/mw/w/081/">081</a> · Modular arithmetic</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/003-positional-number-systems/">https://ericmourant.xyz/mw/wonders/003-positional-number-systems/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/002/">← 002 Mathematical induction</a><a rel="next" href="/mw/w/004/">004 Euclidean algorithm →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1094
+  word_count: 1097
   sections:
     - the-wonder
     - the-expression
@@ -75,7 +75,7 @@ editorial:
   gaps:
     - the hole-theory history, including Dirac’s initial identification of the hole with the proton, needs primary-source checks
     - the charge-conjugation identity is verified only in the standard representation of the gamma matrices
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -152,8 +152,7 @@ confirmed the result in 1933, in showers of positive and negative electrons
 consistent with pair production. Dirac shared the 1933 Nobel Prize in Physics with
 Schrödinger.
 
-The chronology above is **unverified for publication** for want of bibliography
-records in this pilot.
+The chronology above is **unverified for publication** because the recorded works have not yet been checked in detail.
 
 ### The insight
 

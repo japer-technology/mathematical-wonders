@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1902–1906'
   status: attributed
-  basis: unverified
+  basis: lebesgue1902
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Henri Lebesgue
     role: author
     work: the thesis of 1902 and the integral built on measurable sets
-    basis: unverified
+    basis: lebesgue1902
     note: the theorem belongs to the same circle of ideas; the entry says the common attribution to him is not in dispute
   - name: Pierre Fatou
     role: author
     work: the lemma of 1906
-    basis: unverified
+    basis: fatou1906
     note: stated the lemma the theorem follows from in a few lines
 
 places: []

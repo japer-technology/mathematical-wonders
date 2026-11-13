@@ -10,8 +10,8 @@ chronology:
   last: 1841
   precision: year
   display: '1841'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: jacobi1841
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Carl Gustav Jacob Jacobi
     role: author
     work: the memoir on functional determinants
-    basis: unverified
+    basis: jacobi1841
     note: treated the determinant of a system of partial derivatives as an object in its own right
   - name: Euler
     role: populariser

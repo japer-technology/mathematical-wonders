@@ -10,8 +10,8 @@ chronology:
   last: 1970
   precision: year
   display: '1970'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: price1970
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: George Price
     role: author
     work: the equation published in 1970, devised while working on the evolution of altruism
-    basis: unverified
+    basis: price1970
 
 places: []
 

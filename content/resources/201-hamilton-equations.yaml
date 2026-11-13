@@ -11,14 +11,14 @@ chronology:
   precision: year
   display: '1833'
   status: attributed
-  basis: unverified
+  basis: hamilton1834
   region: null
   also: []
 
 people:
   - name: William Rowan Hamilton
     role: author
-    basis: unverified
+    basis: hamilton1834
     note: presented the method to the British Association in 1833 and developed it in two papers on dynamics
   - name: Carl Gustav Jacob Jacobi
     role: author

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Taylor’s theorem",
+  "identifier": "054",
+  "description": "Four decimal places of the sine come almost free. Take $0.3$, subtract $0.3^{3}/6$, and the result is $0.29550$, against a true value of $0.2955202$. The polynomial was not fitted to a table;",
+  "url": "https://ericmourant.xyz/mw/wonders/054-taylor-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f(x)=Σ f⁽ⁿ⁾(a)(x-a)ⁿ/n! + remainder",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

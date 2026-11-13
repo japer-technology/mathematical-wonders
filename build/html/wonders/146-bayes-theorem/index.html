@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>146 · Bayes’ theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/146-bayes-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 146 · Part X · Probability &amp; Statistics</p>
+  <h1>Bayes’ theorem</h1>
+  <p class="entry-date"><time>1763</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise. Evidence changes the probability of a hypothesis, but it does so through two separate facts: how likely the evidence would be if the hypothesis were true, and how common the hypothesis was before the evidence arrived.</p>
+<p>The distinction is easy to lose because the two conditional probabilities use the same letters. The chance of a positive test given a disease is not generally the chance of disease given a positive test. Bayes’ theorem is the exact conversion between those directions.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The displayed formula applies when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A)&gt;0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(B)&gt;0</annotation></semantics></math>. The numerator first gives joint probability: both <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is true and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> is observed. The denominator asks how often <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> occurs under all relevant possibilities. Division therefore turns the part of the evidence associated with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> into a share of all the cases in which the evidence appears.</p>
+<p>The formula is not an optional rule for people who prefer a Bayesian view of statistics. It follows from the definition of conditional probability. What varies between applications is the model: which hypotheses are included, what probabilities are assigned before observation, and whether the evidence model is defensible.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A)</annotation></semantics></math> is called the prior because it is the state of information before seeing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B\mid A)</annotation></semantics></math> is the likelihood: how compatible the evidence would be with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A\mid B)</annotation></semantics></math> is the posterior, the revised probability after conditioning on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>. The denominator <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B)</annotation></semantics></math> is the normalising quantity that makes posterior probabilities sum to one across a mutually exclusive, exhaustive set of hypotheses.</p>
+<p>A prior is not necessarily a personal hunch. It can come from a population rate, a previous experiment, a physical model or an explicitly chosen symmetry assumption. It must be stated, because different priors can lead to different posteriors when the evidence is limited.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> denotes a hypothesis or event, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> denotes observed evidence. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> is a probability measure, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A)</annotation></semantics></math> is the probability assigned to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>. The vertical bar in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A\mid B)</annotation></semantics></math> reads “given”: it restricts attention to cases where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> has occurred. Reversing the two letters changes the question. The elementary formula requires both <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(A)&gt;0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(B)&gt;0</annotation></semantics></math>, because each conditional probability in it conditions on one of those events.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>This historical paragraph is <strong>unverified for publication</strong> because the works behind it have not yet been checked in detail. Thomas Bayes’s posthumous essay was communicated to the Royal Society by Richard Price in 1763. The modern formula and the broad practice now called Bayesian inference developed through later work, not from one finished eighteenth-century package. The role of Price and the precise relation between the essay and contemporary notation need source records before this entry can advance.</p>
+<p>The historical caution matters because “Bayes’ theorem” names a simple identity, while “Bayesianism” names several philosophical and practical approaches to using that identity. They should not be treated as interchangeable.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Bayes’ theorem comes from writing the probability of the overlap <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∩</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A\cap B</annotation></semantics></math>—the event that both <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> occur—in two orders:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">P(A\cap B)=P(A\mid B)P(B)=P(B\mid A)P(A).</annotation></semantics></math></p>
+<p>Solve this equality for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A\mid B)</annotation></semantics></math> and the theorem follows. Its apparent asymmetry is therefore bookkeeping. The hard intellectual work in an application is not rearranging the equation; it is deciding whether the events and conditional probabilities faithfully represent the situation.</p>
+<p>When the hypotheses <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mi>i</mi></msub><annotation encoding="application/x-tex">A_i</annotation></semantics></math> are mutually exclusive and exhaustive, and each has positive probability, the denominator is obtained by the law of total probability: add <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∣</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B\mid A_i)P(A_i)</annotation></semantics></math> over all <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>. Evidence then redistributes probability mass rather than declaring one hypothesis proved.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Consider a hypothetical condition affecting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\%</annotation></semantics></math> of a population. Suppose a test is positive for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>90</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">90\%</annotation></semantics></math> of people with the condition and has a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">5\%</annotation></semantics></math> false-positive rate for people without it. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> mean “has the condition” and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> mean “tests positive”. Then</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>0.90</mn><mo>×</mo><mn>0.01</mn></mrow><mrow><mn>0.90</mn><mo>×</mo><mn>0.01</mn><mo>+</mo><mn>0.05</mn><mo>×</mo><mn>0.99</mn></mrow></mfrac><mo>=</mo><mfrac><mn>2</mn><mn>13</mn></mfrac><mo>≈</mo><mn>15.4</mn><mi>%</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">P(A\mid B)=\frac{0.90\times0.01}
+{0.90\times0.01+0.05\times0.99}
+=\frac{2}{13}\approx15.4\%.</annotation></semantics></math></p>
+<p>The positive test is meaningful: it raises the probability from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1\%</annotation></semantics></math> to about <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">15.4\%</annotation></semantics></math>. But it is not a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>90</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">90\%</annotation></semantics></math> diagnosis, because false positives arise from the much larger group without the condition. This is a deliberately simplified example, not a medical decision rule; a real application must model the tested population, test accuracy and possible outcomes with care.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Bayes’ theorem is used wherever evidence must be weighed against alternatives: scientific inference, spam filtering, fault diagnosis, data analysis and sequential decision-making. Its contribution is conceptual as much as computational. It forces a model to distinguish a hypothesis, an observation, a prior rate and a likelihood.</p>
+<p>It does not turn uncertainty into certainty. A posterior can be badly misleading if the hypotheses omit a plausible cause, the likelihood is estimated poorly, or the prior is quietly chosen to obtain a preferred answer. The theorem is exact; its inputs may not be.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/145/">145</a></strong> supplies the axioms from which conditional probability is defined. <strong><a href="/mw/w/147/">147</a></strong> supplies the total-probability calculation in the denominator when several hypotheses compete. <strong><a href="/mw/w/149/">149</a></strong> gives a common likelihood model: a binomial distribution for repeated successes and failures.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>Bayes’ theorem does not tell us what to believe before evidence arrives. It tells us how each stated belief must change when stated evidence is observed. Its discipline is not certainty, but refusing to reverse a conditional probability without paying for the base rate.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>A</code></td><td>the hypothesis or event whose probability is being updated</td></tr>
+      <tr><td><code>B</code></td><td>the observed evidence or conditioning event</td></tr>
+      <tr><td><code>P</code></td><td>a probability measure</td></tr>
+      <tr><td><code>P(A)</code></td><td>the prior probability of A before the evidence B is observed</td></tr>
+      <tr><td><code>P(A|B)</code></td><td>the posterior probability of A conditional on B</td></tr>
+      <tr><td><code>P(B)</code></td><td>the probability that the evidence B is observed</td></tr>
+      <tr><td><code>P(B|A)</code></td><td>the likelihood, the probability that B is observed conditional on A</td></tr>
+      <tr><td><code>A∩B</code></td><td>the event that both A and B occur</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Bayes, Thomas, <em>An essay towards solving a problem in the doctrine of chances</em>, 1763.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/145/">145</a> · Kolmogorov probability axioms</li>
+      <li><a href="/mw/w/147/">147</a> · Law of total probability</li>
+      <li><a href="/mw/w/149/">149</a> · Binomial distribution</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/146-bayes-theorem/">https://ericmourant.xyz/mw/wonders/146-bayes-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/145/">← 145 Kolmogorov probability axioms</a><a rel="next" href="/mw/w/147/">147 Law of total probability →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

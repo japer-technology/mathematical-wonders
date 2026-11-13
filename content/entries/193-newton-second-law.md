@@ -70,9 +70,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the algebraic form to Euler’s Mechanica of 1736 needs a bibliography record and a check against the original text
+    - the attribution of the algebraic form to Euler’s Mechanica of 1736 needs its recorded source checked and a check against the original text
     - the paraphrase of Newton’s second law should be compared with the 1687 Latin and a published translation before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -10,8 +10,8 @@ chronology:
   last: 1837
   precision: year
   display: '1837'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: poisson1837
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Siméon Denis Poisson
     role: author
     work: the 1837 book on the probability of judicial decisions
-    basis: unverified
+    basis: poisson1837
   - name: Ladislaus Bortkiewicz
     role: populariser
     work: the name law of small numbers and the horse-kick counts of 1898
-    basis: unverified
+    basis: bortkiewicz1898
 
 places: []
 

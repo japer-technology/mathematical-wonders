@@ -74,10 +74,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Lie, Killing and Cartan, and Cartan’s 1894 thesis date, need checking against bibliography records
+    - the attributions to Lie, Killing and Cartan, and Cartan’s 1894 thesis date, need checking against the recorded works
     - the collapse of the exponential series for J3 is argued from J3 cubed equals minus J3 and checked at one angle; a reviewer should confirm the series manipulation
     - the physics statements about gauge fields and the Standard Model are summaries without sources
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

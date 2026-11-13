@@ -80,7 +80,7 @@ editorial:
     - the parameter count of nineteen excludes neutrino masses, which the minimal renormalisable Lagrangian cannot accommodate
     - the unification calculation is one-loop and scheme-dependent, with two-loop and threshold corrections omitted
     - dates and attributions in the discovery section rest on secondary accounts
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

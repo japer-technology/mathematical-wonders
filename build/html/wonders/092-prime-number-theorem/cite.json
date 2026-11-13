@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Prime number theorem",
+  "identifier": "092",
+  "description": "Below one million there are 78,498 primes; below two million, 148,933. The gaps between consecutive primes jump about without a visible pattern, yet the running count stays within a few per cent of a smooth curve.",
+  "url": "https://ericmourant.xyz/mw/wonders/092-prime-number-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "π(x) ~ x/ln x",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

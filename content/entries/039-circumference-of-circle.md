@@ -70,8 +70,8 @@ editorial:
   gaps:
     - the relation between a constant circumference ratio and the parallel postulate needs a reviewed source in the foundations of geometry
     - the hyperbolic and spherical circumference formulas need a check by a geometer before the demonstration is relied on
-    - the dates for Lambert and Lindemann are textbook values that still need bibliography records
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the dates for Lambert and Lindemann are textbook values that still await a check against the recorded works
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1972–1973'
   status: attributed
-  basis: unverified
+  basis: bekenstein1973
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Jacob Bekenstein
     role: author
     work: the proposal of 1972 and 1973, which left the constant undetermined
-    basis: unverified
+    basis: bekenstein1973
   - name: Stephen Hawking
     role: author
     work: the 1974 and 1975 papers that fixed the coefficient to one quarter
-    basis: unverified
+    basis: hawking1974
 
 places: []
 

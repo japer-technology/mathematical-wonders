@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '19th century'
   status: attributed
-  basis: unverified
+  basis: lie1888
   region: null
   also: []
 
@@ -19,17 +19,17 @@ people:
   - name: Sophus Lie
     role: author
     work: the theory of one-parameter groups
-    basis: unverified
+    basis: lie1888
     note: the entry places the exponential of a linear substitution in nineteenth-century work on differential equations and Lie theory
   - name: Cleve Moler
     role: author
     work: the survey of nineteen methods
-    basis: unverified
+    basis: moler1978
     note: the entry dates the survey to 1978, revised in 2003
   - name: Charles Van Loan
     role: author
     work: the survey of nineteen methods
-    basis: unverified
+    basis: moler1978
 
 places: []
 

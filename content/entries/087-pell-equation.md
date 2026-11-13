@@ -72,7 +72,7 @@ editorial:
     - the attribution to Brahmagupta, Bhāskara II and the Euler–Pell naming tradition rests on secondary sources that are not yet recorded in research/references.bib
     - the claim that Lagrange’s proof covers every positive nonsquare D needs checking against the original memoir
     - the numerical claim about the continued fraction of √61 should be re-derived independently of the script used here
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,14 +11,14 @@ chronology:
   precision: year
   display: '1851'
   status: attributed
-  basis: unverified
+  basis: riemann1851
   region: null
   also: []
 
 people:
   - name: Jean le Rond d’Alembert
     role: author
-    basis: unverified
+    basis: dalembert1752
     note: met the conditions in the 1750s while studying the motion of fluids
   - name: Augustin-Louis Cauchy
     role: independent
@@ -27,7 +27,7 @@ people:
   - name: Bernhard Riemann
     role: independent
     work: doctoral thesis of 1851
-    basis: unverified
+    basis: riemann1851
     note: derived the equations as the coordinate form of differentiability
 
 places: []

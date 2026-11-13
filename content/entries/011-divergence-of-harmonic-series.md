@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the grouping proof to Nicole Oresme rests on manuscript scholarship that needs a bibliography record
+    - the attribution of the grouping proof to Nicole Oresme rests on manuscript scholarship that needs its recorded source checked
     - the claim about Euler’s 1737 paper on the reciprocals of the primes needs checking against the paper
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

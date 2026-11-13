@@ -49,7 +49,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1152
   sections:
     - the-wonder
     - the-expression
@@ -64,7 +64,7 @@ editorial:
   gaps:
     - the attribution to Descartes’ 1643 correspondence and the priority of the later restatements need checking against primary sources
     - the sphere-packing and integer-curvature claims need an independent number-theory review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -130,7 +130,7 @@ of degree two, so it survives a change of units.
 
 The relation is usually attributed to René Descartes, in correspondence with
 Princess Elisabeth of Bohemia in 1643. The date and the wording need checking
-against the letters, and no bibliography record stands behind them here. It then
+against the letters, and the recorded works have not yet been checked against them. It then
 left the record for a long stretch, and was rediscovered more than once before
 the chemist Frederick Soddy published a verse version in *Nature* in 1936 and
 called the curvature a bend. The circles are still sometimes named after him.

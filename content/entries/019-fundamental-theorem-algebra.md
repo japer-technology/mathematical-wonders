@@ -58,7 +58,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
     - the-wonder
     - the-expression
@@ -71,9 +71,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Girard, d’Alembert, Euler and Gauss attributions need bibliography records, including the status of the 1799 proof
+    - the Girard, d’Alembert, Euler and Gauss attributions await a check against the recorded works, including the status of the 1799 proof
     - the analysis in the insight and demonstration needs review by a complex-analysis specialist
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +144,7 @@ into gaps. Gauss’s 1799 dissertation is conventionally treated as the first pr
 it rested on geometric assumptions about algebraic curves that later authors had to
 justify.
 
-**The attributions in this paragraph still need bibliography records**, and so does the
+**The attributions in this paragraph still await a check against the recorded works**, and so does the
 question of how much of Gauss’s argument survives modern standards of rigour. What the
 record does show is a change in what counted as a proof: the early attempts argued from
 curves, the later ones from the topology of the plane.

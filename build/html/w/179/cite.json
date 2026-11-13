@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Sturm–Liouville theory",
+  "identifier": "179",
+  "description": "A guitar string clamped at both ends will not sound at any pitch you ask for. It sounds at a discrete set, decided by the clamps as much as by the string.",
+  "url": "https://ericmourant.xyz/mw/wonders/179-sturm-liouville-theory/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "-(py′)′+qy=λwy",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

@@ -11,18 +11,18 @@ chronology:
   precision: decade
   display: '1760s'
   status: attributed
-  basis: unverified
+  basis: euler1767
   region: null
   also: []
 
 people:
   - name: Leonhard Euler
     role: author
-    basis: unverified
+    basis: euler1767
     note: published the collinearity in the 1760s; the exact paper, its date and its place of publication need checking
   - name: Feuerbach
     role: author
-    basis: unverified
+    basis: feuerbach1822
     note: his work of the 1820s is the usual reference for the nine-point circle, a nineteenth-century object whose centre was fitted onto a line that already existed
   - name: Kimberling
     role: editor

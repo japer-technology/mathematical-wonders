@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1151
   sections:
     - the-wonder
     - the-expression
@@ -76,7 +76,7 @@ editorial:
     - the historical discussion of Galileo and Eötvös needs primary and secondary sources before it can be trusted
     - the statement distinguishes the weak and strong forms only briefly and needs a review for the precise formulations
     - the light-deflection calculation is a heuristic order-of-magnitude argument and should be replaced or backed by a derivation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -156,7 +156,7 @@ different materials, and found no difference at the precision available.
 Einstein reported that the thought of a freely falling observer came to him in
 1907. He used the principle in 1911 to argue that light must fall and that
 clocks at different heights must run at different rates, and the full theory
-followed in 1915. These attributions need bibliography records before the
+followed in 1915. These attributions await a check against the recorded works before the
 section can be trusted.
 
 ### The insight

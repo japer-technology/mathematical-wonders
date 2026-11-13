@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: 'early 18th century'
   status: attributed
-  basis: unverified
+  basis: demoivre1718
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Abraham de Moivre
     role: author
     work: the alternating correction applied to derangements
-    basis: unverified
+    basis: demoivre1718
     note: early eighteenth century
   - name: Legendre
     role: independent
     work: the same idea turned into a sieve for counting primes
-    basis: unverified
+    basis: legendre1798
     note: the entry does not date it
   - name: Poincaré
     role: populariser

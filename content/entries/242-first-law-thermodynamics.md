@@ -71,9 +71,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the first law among Mayer, Joule and Helmholtz needs bibliography records and a primary-source check
+    - the attribution of the first law among Mayer, Joule and Helmholtz awaits a check against the recorded works and a primary-source check
     - the sign convention used here is the physics convention and differs from most chemistry texts; a reviewer should confirm the entry states this clearly enough
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

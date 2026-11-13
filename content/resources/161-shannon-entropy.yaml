@@ -10,13 +10,13 @@ chronology:
   last: 1948
   precision: year
   display: '1948'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: shannon1948
   region: null
   also:
     - first: null
       who: R. V. L. Hartley
-      basis: unverified
+      basis: hartley1928
       status: unknown
       note: argued two decades before 1948 for the logarithm of the number of possible messages, which is the formula restricted to the uniform case
 
@@ -24,11 +24,11 @@ people:
   - name: Claude Shannon
     role: author
     work: A Mathematical Theory of Communication, 1948
-    basis: unverified
+    basis: shannon1948
   - name: R. V. L. Hartley
     role: independent
     work: the logarithm of the number of possible messages, two decades earlier
-    basis: unverified
+    basis: hartley1928
 
 places: []
 

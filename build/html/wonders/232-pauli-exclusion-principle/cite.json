@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Pauli exclusion principle",
+  "identifier": "232",
+  "description": "Carbon has six electrons. Two fill the lowest orbital, and the remaining four occupy the second shell and give carbon its four bonds. Electrostatics alone does not dictate that arrangement.",
+  "url": "https://ericmourant.xyz/mw/wonders/232-pauli-exclusion-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "no two identical fermions share the same complete quantum state",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

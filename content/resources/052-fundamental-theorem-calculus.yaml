@@ -10,13 +10,13 @@ chronology:
   last: 1670
   precision: year
   display: '1670'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: barrow1670
   region: null
   also:
     - first: 1669
       who: Newton
-      basis: unverified
+      basis: newton1711
       status: attributed
       note: De Analysi, circulated from 1669 and printed in 1711, turned the relation into a method
 
@@ -24,12 +24,12 @@ people:
   - name: Barrow
     role: author
     work: Lectiones geometricae
-    basis: unverified
+    basis: barrow1670
     note: contains the inverse relation between tangents and areas in geometric form; Newton learned the problem from him
   - name: Newton
     role: independent
     work: De Analysi
-    basis: unverified
+    basis: newton1711
   - name: Leibniz
     role: independent
     work: the calculus of 1684 and the integral sign

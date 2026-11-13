@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1928–1932'
   status: attributed
-  basis: unverified
+  basis: dirac1928a
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Paul Dirac
     role: author
     work: the two papers of 1928 in the Proceedings of the Royal Society
-    basis: unverified
+    basis: dirac1928a
     note: he was twenty-five when the first appeared
 
 places: []

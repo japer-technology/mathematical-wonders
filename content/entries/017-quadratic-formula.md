@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1137
+  word_count: 1143
   sections:
     - the-wonder
     - the-expression
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Babylonian and al-Khwārizmī material needs checked bibliography records, especially the tablet dates
+    - the Babylonian and al-Khwārizmī material awaits a check against the sources the entry names, especially the tablet dates
     - the numerical-conditioning paragraph should be reviewed against a standard floating-point reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +144,7 @@ cases because his arithmetic did not admit negative coefficients; each case need
 its own recipe. One expression covering all cases requires a sign convention, a
 symbol for the unknown and a general notation for powers — the apparatus Viète and
 Descartes assembled in the sixteenth and seventeenth centuries. **The dating and
-attribution here still need bibliography records**, and so does the route by which
+attribution here still await a check against the sources the entry names**, and so does the route by which
 the $\pm$ form became standard.
 
 ### The insight

@@ -11,14 +11,14 @@ chronology:
   precision: year
   display: '1904–2003'
   status: attributed
-  basis: unverified
+  basis: poincare1904
   region: null
   also: []
 
 people:
   - name: Henri Poincaré
     role: author
-    basis: unverified
+    basis: poincare1904
     note: posed the question in 1904, in the fifth of his complements to analysis situs
   - name: Stephen Smale
     role: independent
@@ -34,8 +34,8 @@ people:
     note: introduced Ricci flow in 1982
   - name: Grigori Perelman
     role: author
-    basis: unverified
-    note: preprints of 2002 and 2003 supplied the missing control; the entry says who proved what needs bibliography records
+    basis: perelman2002
+    note: preprints of 2002 and 2003 supplied the missing control; the division of credit is not yet checked
 
 places: []
 

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Lorenz equations",
+  "identifier": "188",
+  "description": "In 1963 a meteorologist at MIT reran a forecast from a printed list of numbers rather than from the values stored inside the machine. The printout carried three decimal places where the machine held six.",
+  "url": "https://ericmourant.xyz/mw/wonders/188-lorenz-equations/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ẋ=σ(y-x), ẏ=x(ρ-z)-y, ż=xy-βz",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

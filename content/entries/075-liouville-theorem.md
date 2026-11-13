@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1124
+  word_count: 1128
   sections:
     - the-wonder
     - the-expression
@@ -73,7 +73,7 @@ editorial:
     - the proof uses the differentiation formula without deriving it, and the passage from zero derivative everywhere to constancy is asserted for a connected domain
     - the attribution to Liouville rests on lecture use rather than a publication and needs a source check
     - the fundamental theorem of algebra argument needs independent review for the multiplicity step
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +140,7 @@ step from Cauchy’s integral formula, and the estimate at its heart was Cauchy�
 some older texts call the statement Cauchy’s theorem on entire functions.
 
 The content was available before the name; the name records the use that made
-it famous. This account is unverified pending bibliography records.
+it famous. This account is unverified pending a check against the recorded works.
 
 ### The insight
 

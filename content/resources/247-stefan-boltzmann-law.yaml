@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1879–1884'
   status: attributed
-  basis: unverified
+  basis: stefan1879
   region: null
   also: []
 
@@ -19,15 +19,15 @@ people:
   - name: Josef Stefan
     role: author
     work: the fourth-power law inferred from measurements of cooling in 1879
-    basis: unverified
+    basis: stefan1879
   - name: Ludwig Boltzmann
     role: author
     work: the thermodynamic derivation of 1884, treating radiation as a working fluid
-    basis: unverified
+    basis: boltzmann1884
   - name: Max Planck
     role: author
     work: the spectral distribution of 1900 that made the constant computable
-    basis: unverified
+    basis: planck1900
 
 places: []
 

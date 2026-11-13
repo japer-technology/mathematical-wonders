@@ -55,7 +55,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1142
   sections:
   - the-wonder
   - the-expression
@@ -70,7 +70,7 @@ editorial:
   gaps:
   - the publication history of the polyhedron formula and the attribution of the alternating-sum definition need primary sources
   - the cell counts given for the torus, the Klein bottle and the projective plane need a reviewer’s check against standard cell structures
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -145,8 +145,7 @@ written down. The general definition — an alternating sum of Betti numbers —
 belongs to the twentieth century, when homology gave the symbol a meaning
 independent of any particular decomposition.
 
-**The dates, the priority order and the intermediate attributions need
-bibliography records** that this edition does not yet carry. What survives
+**The dates, the priority order and the intermediate attributions await a check against the recorded works**. What survives
 without them is the shape of the development: a combinatorial observation
 about solids became a computable invariant of spaces.
 

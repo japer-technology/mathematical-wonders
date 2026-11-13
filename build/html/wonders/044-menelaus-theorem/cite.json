@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Menelaus’ theorem",
+  "identifier": "044",
+  "description": "Draw a line across a triangle. It can meet two sides from the inside, but it cannot meet all three. To reach the third side it has to pass beyond a vertex, and the meeting point falls on the extension.",
+  "url": "https://ericmourant.xyz/mw/wonders/044-menelaus-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "product of directed side ratios = -1",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

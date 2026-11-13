@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Cholesky decomposition",
+  "identifier": "107",
+  "description": "Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half.",
+  "url": "https://ericmourant.xyz/mw/wonders/107-cholesky-decomposition/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "A=LLᵀ",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

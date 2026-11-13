@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
     - the-wonder
     - the-expression
@@ -75,7 +75,7 @@ editorial:
     - the light-clock argument assumes a particular clock design and needs a remark on why the result is independent of the mechanism
     - the historical claims about FitzGerald, Lorentz, Ives and Stilwell, and the airborne-clock experiments need source records
     - the treatment of acceleration is confined to the statement that the travelling clock reads less, without integrating proper time
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -155,7 +155,7 @@ survival of fast muons in cosmic rays were early confirmations of time
 dilation; airborne
 caesium clocks in 1971 found differences of the predicted size once kinematic
 and gravitational contributions were both included. The historical details
-await bibliography records.
+await a check against the recorded works.
 
 ### The insight
 

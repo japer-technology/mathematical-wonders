@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1896'
   status: attested
-  basis: unverified
+  basis: hadamard1896
   region: null
   also:
     - first: 1798
@@ -43,11 +43,11 @@ people:
   - name: Jacques Hadamard
     role: independent
     work: a proof in 1896
-    basis: unverified
+    basis: hadamard1896
   - name: Charles de la Vallée Poussin
     role: independent
     work: a proof in 1896
-    basis: unverified
+    basis: valleepoussin1896
 
 places: []
 

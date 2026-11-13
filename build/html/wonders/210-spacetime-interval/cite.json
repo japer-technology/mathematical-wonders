@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Spacetime interval",
+  "identifier": "210",
+  "description": "A flash of light expands as a sphere. Every inertial observer sees a sphere, centred on the emission point, growing at $c$. That is already odd.",
+  "url": "https://ericmourant.xyz/mw/wonders/210-spacetime-interval/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "s²=c²t²-x²-y²-z²",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

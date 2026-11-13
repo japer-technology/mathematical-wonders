@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gram–Schmidt process",
+  "identifier": "104",
+  "description": "Finding the coordinate of a vector in a basis means solving a linear system. In an orthonormal basis there is nothing to solve: each coefficient is a single inner product.",
+  "url": "https://ericmourant.xyz/mw/wonders/104-gram-schmidt-process/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "independent vectors ⇒ orthonormal basis",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

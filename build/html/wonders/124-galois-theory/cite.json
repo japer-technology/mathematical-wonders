@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Galois theory",
+  "identifier": "124",
+  "description": "The polynomial $x^{3}-2$ has three roots and only one is real. No equation with rational coefficients can single out the real root from the other two: any statement true of one is true of all three.",
+  "url": "https://ericmourant.xyz/mw/wonders/124-galois-theory/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "polynomial roots ↔ symmetry group",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import build, loader, migrate, notation, records, validate
+from . import build, loader, migrate, notation, records, validate, views
 from .paths import OUT, ROOT
 
 
@@ -234,6 +234,22 @@ def cmd_record_draft(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_views(args: argparse.Namespace) -> int:
+    """Build every view, or prove that the views are sound."""
+    book = _book()
+    if args.check:
+        problems = views.check(book)
+        for problem in problems[:args.limit]:
+            print(f"  E {problem}")
+        print(f"views checked · problems: {len(problems)}")
+        return 1 if problems else 0
+    only = {i.strip() for i in (args.only or "").split(",") if i.strip()} or None
+    written = views.build(book, only=only)
+    site = sum(1 for p in written if p.suffix == ".html")
+    print(f"{len(written)} files written ({site} pages)")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wonders",
@@ -296,6 +312,13 @@ def main(argv: list[str] | None = None) -> int:
     p_draft.add_argument("id", help="wonder id, e.g. 067")
     p_draft.add_argument("--write", action="store_true", help="write it to content/resources/")
     p_draft.set_defaults(func=cmd_record_draft)
+
+    p_views = sub.add_parser("views", help="build the derived views (site, citations, dataset)")
+    p_views.add_argument("--check", action="store_true",
+                         help="coverage, determinism and internal links")
+    p_views.add_argument("--only", help="comma-separated view ids")
+    p_views.add_argument("--limit", type=int, default=40)
+    p_views.set_defaults(func=cmd_views)
 
     args = parser.parse_args(argv)
     return args.func(args)

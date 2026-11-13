@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Mass–energy equivalence",
+  "identifier": "212",
+  "description": "One gram of matter, converted entirely, would release about $9.0\\times10^{13}\\ \\mathrm{J}$ — the output of a gigawatt power station running for a day. The equation behind that number is not a recipe for conversion.",
+  "url": "https://ericmourant.xyz/mw/wonders/212-mass-energy-equivalence/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "E=mc²",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

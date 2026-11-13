@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1112
+  word_count: 1111
   sections:
     - the-wonder
     - the-expression
@@ -66,7 +66,7 @@ editorial:
     - the dates and publication details of De Moivre’s and Stirling’s treatises need primary sources before the priority discussion can be published
     - the claim that the constant cannot be reached by Euler–Maclaurin is stated as a sketch and needs a review by an analyst
     - the entropy connection states the multinomial-to-entropy step without deriving the normalisation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -142,8 +142,7 @@ why the formula is sometimes called De Moivre–Stirling.
 
 The constant has a second life: it is the normalising constant of the normal
 density, and De Moivre met it in exactly that form, as the limit of a sum of
-binomial probabilities. The publication details of the two treatises need
-bibliography records that this pilot cannot add.
+binomial probabilities. The publication details of the two treatises await a check against the recorded works.
 
 ### The insight
 

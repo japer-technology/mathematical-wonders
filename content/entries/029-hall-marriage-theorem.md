@@ -66,10 +66,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority relations between Hall, Frobenius and König need bibliography records before this account can be treated as settled
+    - the priority relations between Hall, Frobenius and König await a check against the recorded works before this account can be treated as settled
     - the alternating-path argument is sketched rather than proved in full and needs review by a combinatorialist
     - the claim about when the marriage nickname entered use is unsupported and needs a textual source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

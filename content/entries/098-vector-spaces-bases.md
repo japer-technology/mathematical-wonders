@@ -71,8 +71,8 @@ editorial:
     - the-reflection
   gaps:
     - the attribution of the axiomatic definition to Grassmann, Peano and their successors needs primary-source checking
-    - the Hamel basis example needs a bibliography record before it is treated as settled
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Hamel basis example needs its recorded source checked before it is treated as settled
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

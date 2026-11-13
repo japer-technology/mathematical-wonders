@@ -10,13 +10,13 @@ chronology:
   last: 1937
   precision: year
   display: '1937'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: polya1937
   region: null
   also:
     - first: 1927
       who: J. Howard Redfield
-      basis: unverified
+      basis: redfield1927
       status: attributed
       note: a comparable method, largely unnoticed for decades
 
@@ -24,12 +24,12 @@ people:
   - name: Pólya
     role: author
     work: the 1937 paper in Acta Mathematica
-    basis: unverified
+    basis: polya1937
     note: its title names chemical compounds alongside groups and graphs
   - name: J. Howard Redfield
     role: independent
     work: a comparable method published in 1927
-    basis: unverified
+    basis: redfield1927
     note: went largely unnoticed for decades
 
 places: []

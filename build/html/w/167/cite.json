@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fourier transform",
+  "identifier": "167",
+  "description": "A clarinet and a violin playing the same note at the same loudness produce recordings that look nothing alike. Plotted against time, the two pressure traces are different squiggles.",
+  "url": "https://ericmourant.xyz/mw/wonders/167-fourier-transform/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f(t) ↔ F(ω)",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

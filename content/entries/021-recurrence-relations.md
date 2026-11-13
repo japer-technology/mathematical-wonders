@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1146
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -67,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Liber Abaci, Indian prosody and Binet attributions need bibliography records
+    - the Liber Abaci, Indian prosody and Binet attributions await a check against the recorded works
     - the merge-sort cost model should be checked against a standard algorithms reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,8 +144,7 @@ rule; the priority belongs to neither tradition in any simple sense.
 The method for solving linear recurrences developed in the eighteenth century, alongside
 the theory of difference equations. The closed form for the Fibonacci numbers is named
 after Jacques Binet, who published it in 1843, though the same result and the same method
-were known to de Moivre a century earlier. **These attributions need bibliography
-records**, and the Indian material needs a source this entry does not yet have.
+were known to de Moivre a century earlier. **These attributions await a check against the recorded works**, and the Indian material needs a source this entry does not yet have.
 
 ### The insight
 

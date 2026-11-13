@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gamma function",
+  "identifier": "062",
+  "description": "Ask what $3.5!$ should mean and the question looks like a category error. A factorial counts arrangements of a whole number of objects, and there is no half of an arrangement.",
+  "url": "https://ericmourant.xyz/mw/wonders/062-gamma-function/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Γ(z)=∫₀∞ t^{z-1}e^{-t}dt",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

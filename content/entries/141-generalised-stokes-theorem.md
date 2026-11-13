@@ -69,7 +69,7 @@ editorial:
     - the transmission of the classical theorem through Thomson, Stokes and the 1854 examination needs nineteenth-century journal records before the account is final
     - the attribution of the general form to Cartan compresses several partial statements and needs a history review
     - the partition-of-unity step in the proof sketch is asserted rather than carried out
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

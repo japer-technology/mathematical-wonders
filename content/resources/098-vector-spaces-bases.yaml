@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1844–1888'
   status: attributed
-  basis: unverified
+  basis: grassmann1844
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Hermann Grassmann
     role: author
     work: Ausdehnungslehre
-    basis: unverified
+    basis: grassmann1844
     note: the entry says few contemporaries read the notation
   - name: Giuseppe Peano
     role: author
     work: an axiomatic account of vector spaces over the real numbers
-    basis: unverified
+    basis: peano1888
   - name: Georg Hamel
     role: author
     work: a basis of the real numbers viewed as a vector space over the rationals

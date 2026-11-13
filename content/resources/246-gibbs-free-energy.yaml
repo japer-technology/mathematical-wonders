@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1870s'
   status: attributed
-  basis: unverified
+  basis: gibbs1876
   region: null
   also:
     - first: 1880
@@ -24,7 +24,7 @@ people:
   - name: Josiah Willard Gibbs
     role: author
     work: the memoir on heterogeneous equilibrium, issued through the 1870s, with the free-energy criterion and the chemical potential
-    basis: unverified
+    basis: gibbs1876
   - name: Hermann von Helmholtz
     role: independent
     work: the constant-volume analogue in the early 1880s, which he called free energy because it was the part available for work
@@ -32,11 +32,11 @@ people:
   - name: Gilbert N. Lewis
     role: populariser
     work: the textbook of 1923 that made the free energy a working tool of chemistry
-    basis: unverified
+    basis: lewis1923
   - name: Merle Randall
     role: populariser
     work: the same textbook of 1923
-    basis: unverified
+    basis: lewis1923
 
 places: []
 

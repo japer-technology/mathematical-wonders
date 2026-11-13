@@ -10,8 +10,8 @@ chronology:
   last: 1799
   precision: year
   display: '1799'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: gauss1799
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Girard
     role: author
     work: the statement that a degree n equation has n roots
-    basis: unverified
+    basis: girard1629
     note: stated in 1629, counting roots nobody could exhibit
   - name: D’Alembert
     role: independent
@@ -34,7 +34,7 @@ people:
   - name: Gauss
     role: author
     work: the 1799 dissertation
-    basis: unverified
+    basis: gauss1799
     note: conventionally treated as the first proof, resting on geometric assumptions
 
 places: []

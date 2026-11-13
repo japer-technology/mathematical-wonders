@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1669'
   status: attributed
-  basis: unverified
+  basis: newton1711
   region: null
   also:
     - first: 1690
       who: Raphson
-      basis: unverified
+      basis: raphson1690
       status: attributed
       note: an iterative form, algebraically equivalent for the equations he treated
     - first: 1740
@@ -29,12 +29,12 @@ people:
   - name: Newton
     role: author
     work: De analysi
-    basis: unverified
+    basis: newton1711
     note: a manuscript of 1669, published much later; it corrected digits in succession without the quotient
   - name: Raphson
     role: independent
     work: the iterative form of 1690
-    basis: unverified
+    basis: raphson1690
   - name: Simpson
     role: independent
     work: the tract of 1740

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1696'
   status: disputed
-  basis: unverified
+  basis: lhopital1696
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Guillaume de l’Hôpital
     role: author
     work: Analyse des infiniment petits
-    basis: unverified
+    basis: lhopital1696
     note: the first textbook of the differential calculus; it presents the rule without acknowledgement
   - name: Johann Bernoulli
     role: independent
@@ -29,7 +29,7 @@ people:
   - name: Cauchy
     role: independent
     work: the proof of the 1820s
-    basis: unverified
+    basis: cauchy1823
     note: gave a rigorous proof using the mean value theorem
 
 places: []

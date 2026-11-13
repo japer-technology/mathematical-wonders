@@ -59,7 +59,7 @@ editorial:
   gaps:
     - the attribution to Pythagoras and the dating of the Babylonian tablet need primary-source checking
     - the equivalence of this theorem with the parallel postulate is asserted in outline and needs independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

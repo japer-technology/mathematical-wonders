@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1831–1846'
   status: attributed
-  basis: unverified
+  basis: galois1846
   region: null
   also: []
 
@@ -20,15 +20,15 @@ people:
     role: author
     work: a memoir of 1831
     note: rejected by the Academy of Sciences and published in 1846, after his death
-    basis: unverified
+    basis: galois1846
   - name: Liouville
     role: editor
     note: published the memoir in 1846
-    basis: unverified
+    basis: galois1846
   - name: Abel
     role: independent
     note: proved the impossibility of the general quintic in 1824; Ruffini had argued against it in 1799
-    basis: unverified
+    basis: abel1824
   - name: Artin
     role: author
     note: with Noether, gave the abstract formulation of the correspondence in the 1920s

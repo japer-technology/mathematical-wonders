@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1924–1937'
   status: attributed
-  basis: unverified
+  basis: debroglie1924
   region: null
   also:
     - first: 1927
@@ -24,15 +24,15 @@ people:
   - name: Louis de Broglie
     role: author
     work: the doctoral thesis of 1924
-    basis: unverified
+    basis: debroglie1924
   - name: Clinton Davisson
     role: independent
     work: the scattering of electrons from nickel in 1927
-    basis: unverified
+    basis: davisson1927
   - name: Lester Germer
     role: independent
     work: the scattering of electrons from nickel in 1927
-    basis: unverified
+    basis: davisson1927
   - name: George Paget Thomson
     role: independent
     work: diffraction from thin films in 1927

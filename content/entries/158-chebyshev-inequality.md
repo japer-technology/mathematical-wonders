@@ -66,7 +66,7 @@ editorial:
     - the priority question between Bienaymé in 1853 and Chebyshev in 1867 needs primary-source checking before the discovery section can be treated as settled
     - the claim that Chebyshev wrote the 1867 paper to prove a limit theorem for averages needs verification against the original text
     - the one-sided Cantelli refinement is quoted without a citation to its source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

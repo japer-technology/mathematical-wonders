@@ -10,8 +10,8 @@ chronology:
   last: 1769
   precision: decade
   display: '1760s'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: euler1763
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Leonhard Euler
     role: author
     work: the papers of the 1760s on the totient
-    basis: unverified
+    basis: euler1763
     note: extended Fermat's congruence to composite moduli; the totient function is his
   - name: Joseph-Louis Lagrange
     role: author

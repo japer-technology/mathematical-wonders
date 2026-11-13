@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1948'
   status: attributed
-  basis: unverified
+  basis: turing1948
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Alan Turing
     role: author
     work: the 1948 paper on rounding errors in matrix processes
-    basis: unverified
+    basis: turing1948
     note: the entry says this paper gave the factorisation its modern form
   - name: Myrick Doolittle
     role: author
@@ -29,7 +29,7 @@ people:
   - name: Prescott Crout
     role: author
     work: the other bookkeeping variant
-    basis: unverified
+    basis: crout1941
 
 places: []
 

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Brouwer fixed-point theorem",
+  "identifier": "133",
+  "description": "Stir a cup of coffee and let it settle. When the surface comes to rest, at least one point of it is exactly where it was before the stirring began.",
+  "url": "https://ericmourant.xyz/mw/wonders/133-brouwer-fixed-point-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "continuous f:Bⁿ→Bⁿ ⇒ ∃x, f(x)=x",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

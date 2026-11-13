@@ -77,9 +77,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority dispute with Hooke needs a bibliography record and a reading of the relevant correspondence before the discovery section can be treated as settled
+    - the priority dispute with Hooke needs its recorded source checked and a reading of the relevant correspondence before the discovery section can be treated as settled
     - the claim that Newton delayed publication over a wrong figure for the Earth’s radius is traditional and needs a primary source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

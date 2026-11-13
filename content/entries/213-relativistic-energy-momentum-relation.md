@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1069
+  word_count: 1073
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
     - the account of Dirac’s 1928 construction is a summary and needs a mathematical-physics review
     - the claim that a neutrino is only approximately massless should be checked against current oscillation data
     - the threshold discussion in the significance is qualitative and needs a worked collider example
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -147,8 +147,7 @@ The equation acquired a second life in 1928. Paul Dirac looked for a wave
 equation linear in energy and momentum whose square would reproduce this
 relation, and the matrix square root he found carried negative-energy
 solutions. Those solutions became the prediction of antimatter. The details of
-that construction, and the priority questions around it, need bibliography
-records.
+that construction, and the priority questions around it, await a check against the recorded works.
 
 ### The insight
 

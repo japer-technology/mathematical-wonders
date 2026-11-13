@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1930'
   status: attested
-  basis: unverified
+  basis: ramsey1930
   region: null
   also:
     - first: 1935
       who: Erdős and Szekeres
-      basis: unverified
+      basis: erdos1935
       status: attributed
       note: a geometric Ramsey theorem, later recognised as an instance of the same principle
 
@@ -24,17 +24,17 @@ people:
   - name: Frank Ramsey
     role: author
     work: "On a problem of formal logic"
-    basis: unverified
+    basis: ramsey1930
     note: proved the result in 1930; he died the same year, aged 26
   - name: Erdős
     role: independent
     work: a geometric Ramsey theorem, with Szekeres
-    basis: unverified
+    basis: erdos1935
     note: '1935'
   - name: Szekeres
     role: independent
     work: a geometric Ramsey theorem, with Erdős
-    basis: unverified
+    basis: erdos1935
     note: '1935'
 
 places: []

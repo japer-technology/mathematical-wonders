@@ -60,7 +60,7 @@ accessibility:
   status: missing
 editorial:
   imported: false
-  word_count: 1059
+  word_count: 1057
   sections:
     - the-wonder
     - the-expression
@@ -73,9 +73,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - checked historical sources and formal-verification literature need bibliography records; the authorised pilot changes entries only
+    - checked historical sources and formal-verification literature have not yet been checked; the authorised pilot changes entries only
     - an independent combinatorics review is required for the proof outline
     - the display-equation descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -137,8 +138,7 @@ vertices conflicts with every other, so four colours can genuinely be necessary.
 
 ### The discovery
 
-This historical section is **unverified for publication** because the approved
-pilot does not permit the corresponding bibliography records to be added. The
+This historical section is **unverified for publication** because the works behind it have not yet been checked in detail. The
 problem is conventionally traced to Francis Guthrie in 1852. After several failed
 proofs, Kenneth Appel and Wolfgang Haken announced a computer-assisted proof in
 1976. A later proof by Robertson, Sanders, Seymour and Thomas used the same broad

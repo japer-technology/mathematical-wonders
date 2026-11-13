@@ -10,13 +10,13 @@ chronology:
   last: 1927
   precision: year
   display: '1927'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: lemaitre1927
   region: null
   also:
     - first: 1929
       who: Edwin Hubble
-      basis: unverified
+      basis: hubble1929
       status: attributed
       note: published a linear velocity-distance relation with a larger sample and Humason's redshifts
 
@@ -24,11 +24,11 @@ people:
   - name: Georges Lemaître
     role: author
     work: the proportional relation derived in 1927, with the coefficient estimated from published data
-    basis: unverified
+    basis: lemaitre1927
   - name: Edwin Hubble
     role: independent
     work: the linear velocity-distance relation published in 1929
-    basis: unverified
+    basis: hubble1929
   - name: Milton Humason
     role: independent
     work: the redshifts used in the 1929 sample

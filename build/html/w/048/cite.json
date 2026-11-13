@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Constructible numbers",
+  "identifier": "048",
+  "description": "Three construction problems were posed in Greek antiquity and stayed open for more than two thousand years: trisecting a general angle, doubling a cube, and building a square equal in area to a given circle.",
+  "url": "https://ericmourant.xyz/mw/wonders/048-constructible-numbers/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "straightedge-and-compass ⇔ field operations + square roots",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

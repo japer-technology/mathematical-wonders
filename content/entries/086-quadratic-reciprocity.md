@@ -62,9 +62,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates of Legendre’s 1785 statement and Gauss’s 1796 proof need bibliography records
+    - the dates of Legendre’s 1785 statement and Gauss’s 1796 proof await a check against the recorded works
     - the count of Gauss’s published proofs is usually given as six and should be checked against the collected works
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

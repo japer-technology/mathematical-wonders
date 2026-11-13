@@ -22,7 +22,7 @@ people:
     note: extended the factorial to non-integers in the late 1720s, by a device suited to the single function in hand
   - name: Bernhard Riemann
     role: author
-    basis: unverified
+    basis: riemann1851
     note: continued the zeta function in his 1859 paper; his own approach, from 1851, was geometric, with the function living on a surface
   - name: Karl Weierstrass
     role: author

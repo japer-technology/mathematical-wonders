@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Argument principle",
+  "identifier": "077",
+  "description": "Follow a closed curve in the plane and watch its image under $f$. The image is another closed curve, and it may loop around the origin several times, or not at all. The number of loops is an integer, so it cannot change gradually;",
+  "url": "https://ericmourant.xyz/mw/wonders/077-argument-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Δarg f = 2π(Z-P)",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

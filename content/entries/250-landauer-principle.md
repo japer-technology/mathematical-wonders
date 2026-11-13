@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1152
   sections:
     - the-wonder
     - the-expression
@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1961 argument and Bennett’s 1982 reply need bibliography records, and the current dispute over whether the principle is derived or assumed should be given a citation
+    - the 1961 argument and Bennett’s 1982 reply await a check against the recorded works, and the current dispute over whether the principle is derived or assumed should be given a citation
     - the experimental tests of the bound on colloidal systems are referred to only generically and need named sources
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -142,7 +142,7 @@ principle need not dissipate, and erasure is the one that cannot.
 
 Charles Bennett supplied the constructive half of the argument in 1982, showing that
 computation can be arranged so that every step except discarding information is
-reversible. The details need bibliography records. So does a live dispute among
+reversible. The details await a check against the recorded works. So does a live dispute among
 philosophers of physics over whether the principle follows from the second law or is
 smuggled in alongside it.
 

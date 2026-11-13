@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1961–1995'
   status: attributed
-  basis: unverified
+  basis: glashow1961
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Sheldon Glashow
     role: author
     work: the SU(2) times U(1) electroweak group of 1961
-    basis: unverified
+    basis: glashow1961
   - name: Steven Weinberg
     role: author
     work: the 1967 paper that supplied the Higgs sector
-    basis: unverified
+    basis: weinberg1967
   - name: Abdus Salam
     role: author
     work: the 1968 paper that supplied the Higgs sector
@@ -31,7 +31,7 @@ people:
   - name: "'t Hooft"
     role: author
     work: the demonstration in 1971 that the theory could be renormalised
-    basis: unverified
+    basis: thooft1971
 
 places: []
 

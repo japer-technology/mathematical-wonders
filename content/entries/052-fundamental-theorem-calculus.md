@@ -70,10 +70,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates for Barrow’s Lectiones geometricae, Newton’s De Analysi and Leibniz’s integral sign need bibliography records
+  - the dates for Barrow’s Lectiones geometricae, Newton’s De Analysi and Leibniz’s integral sign await a check against the recorded works
   - the claim that the theorem was used as a technique before it was stated as a theorem needs a history-of-mathematics source
   - the Volterra example is named without a citation and needs checking before the significance section can be treated as final
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

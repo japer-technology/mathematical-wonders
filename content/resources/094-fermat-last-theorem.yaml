@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1637–1995'
   status: attributed
-  basis: unverified
+  basis: fermat1637
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Pierre de Fermat
     role: author
     work: the marginal note, usually dated 1637
-    basis: unverified
+    basis: fermat1637
     note: he claimed a proof, and none appears in his papers
   - name: Gerhard Frey
     role: author
@@ -32,7 +32,7 @@ people:
   - name: Andrew Wiles
     role: author
     work: the announcement of 1993 and the published proof of 1995
-    basis: unverified
+    basis: wiles1995
   - name: Richard Taylor
     role: author
     work: the repair with Wiles

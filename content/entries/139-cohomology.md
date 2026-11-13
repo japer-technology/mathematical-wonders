@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1115
+  word_count: 1119
   sections:
     - the-wonder
     - the-expression
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions for the cup product to Alexander and to Kolmogorov, and the dates of Čech and de Rham, need bibliography records
+    - the attributions for the cup product to Alexander and to Kolmogorov, and the dates of Čech and de Rham, await a check against the recorded works
     - the claim that the cohomology ring of the projective plane over two elements is a truncated polynomial ring is stated from the standard computation and needs a citation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -150,7 +150,7 @@ Kolmogorov in the middle of the decade. Whitney’s work on products and the lat
 axiomatic treatment consolidated the subject.
 
 The chronology is crowded and the attributions are easy to garble, so the dates
-here are unverified and need bibliography records.
+here are unverified and await a check against the recorded works.
 
 ### The insight
 

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1901'
   status: attributed
-  basis: unverified
+  basis: pearson1901
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Karl Pearson
     role: author
     work: the line or plane of closest fit to a system of points in many dimensions
-    basis: unverified
+    basis: pearson1901
   - name: Harold Hotelling
     role: author
     work: the form and the name used now, in a paper on analysing a complex of statistical variables
-    basis: unverified
+    basis: hotelling1933
     note: the entry dates this to 1933
 
 places: []

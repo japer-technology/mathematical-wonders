@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Newton’s method",
+  "identifier": "055",
+  "description": "Solving an equation exactly is a rare luxury: most functions do not invert in closed form. Newton’s method turns the difficulty into arithmetic.",
+  "url": "https://ericmourant.xyz/mw/wonders/055-newton-method/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "xₙ₊₁=xₙ-f(xₙ)/f′(xₙ)",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

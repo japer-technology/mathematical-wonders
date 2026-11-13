@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Bell’s theorem",
+  "identifier": "237",
+  "description": "Two particles can be prepared together and then sent far apart. Measure one along a chosen direction; measure the other along another.",
+  "url": "https://ericmourant.xyz/mw/wonders/237-bell-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "quantum correlations can violate Bell inequalities",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

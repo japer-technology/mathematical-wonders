@@ -77,7 +77,7 @@ editorial:
   gaps:
     - the point counts and eta-product coefficients in the demonstration were computed during this edit and need independent re-derivation
     - the conductor and discriminant of the example curve need checking against a curated elliptic-curve database
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

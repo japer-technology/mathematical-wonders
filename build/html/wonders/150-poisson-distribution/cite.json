@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Poisson distribution",
+  "identifier": "150",
+  "description": "Count the alpha particles a gram of radium emits in a short window, the calls reaching a switchboard in a minute, or the misprints on a page. None of these has a natural number of trials.",
+  "url": "https://ericmourant.xyz/mw/wonders/150-poisson-distribution/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(X=k)=e^{-λ}λ^k/k!",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

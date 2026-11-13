@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1978'
   status: attributed
-  basis: unverified
+  basis: feigenbaum1978
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Mitchell Feigenbaum
     role: author
     work: the ratio published in 1978
-    basis: unverified
+    basis: feigenbaum1978
   - name: Oscar Lanford
     role: independent
     work: the computer-assisted proof of 1982
-    basis: unverified
+    basis: lanford1982
 
 places: []
 

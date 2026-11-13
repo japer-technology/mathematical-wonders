@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1735'
   status: attributed
-  basis: unverified
+  basis: euler1740
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Euler
     role: author
     work: the announcement of 1735
-    basis: unverified
+    basis: euler1740
     note: then in his twenties; he checked the value numerically and generalised it almost immediately
   - name: Mengoli
     role: author
@@ -28,7 +28,7 @@ people:
   - name: Jakob Bernoulli
     role: author
     work: the Ars Conjectandi
-    basis: unverified
+    basis: bernoulli1713
     note: left the problem open in the treatise, published posthumously in 1713
 
 places: []

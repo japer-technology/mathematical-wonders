@@ -66,7 +66,7 @@ editorial:
   gaps:
     - the claim that Euclid’s version uses the least common multiple rather than the product needs checking against a translation of the Elements
     - the account of this argument as the ancestor of diagonal proofs is an editorial judgement and needs mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

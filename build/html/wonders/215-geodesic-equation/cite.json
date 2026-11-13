@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Geodesic equation",
+  "identifier": "215",
+  "description": "The geodesic equation has the shape of Newton’s second law with a term bolted on. That term is built from the Christoffel symbols, and it is not a force.",
+  "url": "https://ericmourant.xyz/mw/wonders/215-geodesic-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "d²x^μ/dτ² + Γ^μ_{αβ}(dx^α/dτ)(dx^β/dτ)=0",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

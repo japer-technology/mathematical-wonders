@@ -11,19 +11,19 @@ chronology:
   precision: year
   display: '1851'
   status: attributed
-  basis: unverified
+  basis: riemann1851
   region: null
   also: []
 
 people:
   - name: Leonhard Euler
     role: author
-    basis: unverified
+    basis: euler1749
     note: established in the middle of the eighteenth century that the logarithm of a negative or imaginary number is an infinite family, with an angle as its imaginary part
   - name: Bernhard Riemann
     role: author
     work: dissertation of 1851
-    basis: unverified
+    basis: riemann1851
     note: replaced the plane by a surface spread over it, on which the logarithm becomes single-valued
 
 places: []

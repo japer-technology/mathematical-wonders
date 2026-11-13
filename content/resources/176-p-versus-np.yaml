@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1956–1972'
   status: attributed
-  basis: unverified
+  basis: godel1956
   region: null
   also:
     - first: 1971
@@ -24,11 +24,11 @@ people:
   - name: Kurt Gödel
     role: author
     work: the letter to von Neumann in 1956, asking whether difficulty could be measured in steps rather than in principle
-    basis: unverified
+    basis: godel1956
   - name: Stephen Cook
     role: author
     work: the proof of 1971 that satisfiability is NP-complete
-    basis: unverified
+    basis: cook1971
   - name: Leonid Levin
     role: independent
     work: the same result, reached independently

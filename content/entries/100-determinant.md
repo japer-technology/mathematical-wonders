@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1153
   sections:
   - the-wonder
   - the-expression
@@ -76,10 +76,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the earliest work on elimination expressions to Leibniz and Seki Takakazu needs bibliography records before it can advance
+  - the attribution of the earliest work on elimination expressions to Leibniz and Seki Takakazu awaits a check against the recorded works before it can advance
   - the uniqueness theorem for the determinant function is stated with a proof sketch and needs independent mathematical review
   - the numerical remark about small determinants and conditioning needs review by a numerical analyst
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -169,7 +169,7 @@ Sylvester; Cauchy had used the French word “déterminant” in a memoir of 181
 
 Once the array was the object and the determinant a function of it, questions
 about equations became questions about one scalar. These attributions are
-unverified for publication and need bibliography records.
+unverified for publication and have not been checked against the recorded works.
 
 ### The insight
 

@@ -74,7 +74,7 @@ editorial:
   gaps:
     - the eighteenth-century origin of the equation and the attribution of the mean value property to Gauss need primary-source checks
     - the convergence of the averaging iteration is asserted without a proof and needs review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

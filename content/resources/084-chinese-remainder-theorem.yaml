@@ -16,12 +16,12 @@ chronology:
   also:
     - first: 1247
       who: Qin Jiushao
-      basis: unverified
+      basis: qin1247
       status: attested
       note: a general algorithm, in the Mathematical Treatise in Nine Sections
     - first: 1801
       who: Carl Friedrich Gauss
-      basis: unverified
+      basis: gauss1801
       status: attested
       note: the modern statement, with the coprimality condition and the ring isomorphism, in the Disquisitiones Arithmeticae
 
@@ -29,12 +29,12 @@ people:
   - name: Qin Jiushao
     role: author
     work: Mathematical Treatise in Nine Sections
-    basis: unverified
+    basis: qin1247
     note: the general algorithm of 1247
   - name: Carl Friedrich Gauss
     role: author
     work: Disquisitiones Arithmeticae
-    basis: unverified
+    basis: gauss1801
     note: the modern statement with the coprimality condition
 
 places: []

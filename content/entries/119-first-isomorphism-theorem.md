@@ -79,7 +79,7 @@ editorial:
   gaps:
   - the attribution to Noether and the route through van der Waerden need checking against the primary papers
   - the claim that the numbering of the isomorphism theorems varies between textbooks is stated from memory and needs a survey of editions
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

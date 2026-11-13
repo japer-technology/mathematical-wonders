@@ -58,7 +58,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1152
   sections:
   - the-wonder
   - the-expression
@@ -71,9 +71,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 and 1952 papers and the later arithmetic-coding literature need bibliography records before this account can be treated as final
+  - the 1948 and 1952 papers and the later arithmetic-coding literature await a check against the recorded works before this account can be treated as final
   - the Huffman lengths and block-code figures were computed here and need an independent check
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -152,7 +152,7 @@ existence proof rather than replacing the theorem.
 
 The one-bit gap was closed much later by arithmetic coding, which represents a
 whole message as an interval rather than symbol by symbol and so approaches the
-bound without blocking. The publication history here needs bibliography records.
+bound without blocking. The publication history here awaits a check against the recorded works.
 
 ### The insight
 

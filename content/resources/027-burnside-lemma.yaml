@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1897'
   status: attributed
-  basis: unverified
+  basis: burnside1897
   region: null
   also:
     - first: 1840
@@ -21,7 +21,7 @@ chronology:
       note: a version of the counting argument in the 1840s
     - first: null
       who: Frobenius
-      basis: unverified
+      basis: frobenius1887
       status: attributed
       note: stated it a decade before Burnside's book
 
@@ -29,12 +29,12 @@ people:
   - name: Burnside
     role: author
     work: his 1897 book on finite groups
-    basis: unverified
+    basis: burnside1897
     note: published the result there and attributed it to Frobenius
   - name: Frobenius
     role: independent
     work: the statement of the result
-    basis: unverified
+    basis: frobenius1887
     note: had stated it a decade earlier
   - name: Cauchy
     role: independent

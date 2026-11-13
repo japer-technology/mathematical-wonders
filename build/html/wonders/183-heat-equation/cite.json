@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Heat equation",
+  "identifier": "183",
+  "description": "Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome.",
+  "url": "https://ericmourant.xyz/mw/wonders/183-heat-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∂u/∂t=α∇²u",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

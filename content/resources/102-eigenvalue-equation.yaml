@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1829'
   status: attributed
-  basis: unverified
+  basis: cauchy1829
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Augustin-Louis Cauchy
     role: author
     work: the treatment of the secular inequalities of the planets
-    basis: unverified
+    basis: cauchy1829
     note: the entry says the symmetric case took recognisably modern form here
   - name: David Hilbert
     role: author
     work: the term Eigenwert, in work on integral equations
-    basis: unverified
+    basis: hilbert1904
     note: the entry places this at the start of the twentieth century
 
 places: []

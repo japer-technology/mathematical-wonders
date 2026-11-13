@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Chernoff bounds",
+  "identifier": "159",
+  "description": "A thousand fair coins land heads six hundred times with probability about one part in seven billion. Told only the variance, Chebyshev’s inequality can say no more than one part in forty.",
+  "url": "https://ericmourant.xyz/mw/wonders/159-chernoff-bounds/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "tail probabilities ≤ exponentially small bounds",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

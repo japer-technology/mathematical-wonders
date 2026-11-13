@@ -78,7 +78,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1146
+  word_count: 1147
   sections:
   - the-wonder
   - the-expression
@@ -93,7 +93,7 @@ editorial:
   gaps:
   - the remark about energy in a general curved spacetime needs a relativity review before the entry advances
   - the beta-decay and neutrino dates need checking against a history-of-physics source
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -167,7 +167,7 @@ measurements in the 1840s gave the exchange rate between work and heat a
 number, Helmholtz stated the general principle in 1847, and Noether’s 1918
 theorem explained why it holds.
 
-The dates are standard and not yet backed by bibliography records.
+The dates are standard and not yet checked against the recorded works.
 
 ### The insight
 

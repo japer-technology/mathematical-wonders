@@ -10,8 +10,8 @@ chronology:
   last: 1877
   precision: year
   display: '1877'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: boltzmann1877
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Ludwig Boltzmann
     role: author
     work: the combinatorial argument of the 1870s and the paper of 1877 relating the second law to probability
-    basis: unverified
+    basis: boltzmann1877
   - name: Max Planck
     role: author
     work: the black-body derivations of 1900 and 1901, which wrote the relation with the constant k
-    basis: unverified
+    basis: planck1900
   - name: Linus Pauling
     role: author
     work: the count of orientations for ice in the 1930s

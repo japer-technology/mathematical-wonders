@@ -11,12 +11,12 @@ chronology:
   precision: century
   display: '1st century'
   status: attributed
-  basis: unverified
+  basis: heron1903
   region: Alexandria
   also:
     - first: 600
       who: Brahmagupta
-      basis: unverified
+      basis: brahmagupta628
       status: attested
       note: the cyclic quadrilateral case, which reduces to this formula when one side is zero
 
@@ -24,11 +24,11 @@ people:
   - name: Heron of Alexandria
     role: author
     work: Metrica
-    basis: unverified
+    basis: heron1903
     note: the work is usually dated to the first century; whether he discovered the formula or recorded an older result the surviving text does not settle
   - name: Brahmagupta
     role: independent
-    basis: unverified
+    basis: brahmagupta628
     note: gave the area of a cyclic quadrilateral in the seventh century
 
 places: []

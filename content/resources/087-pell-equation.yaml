@@ -11,12 +11,12 @@ chronology:
   precision: century
   display: '7th century'
   status: attributed
-  basis: unverified
+  basis: brahmagupta628
   region: null
   also:
     - first: 1100
       who: Bhāskara
-      basis: unverified
+      basis: bhaskara1150
       status: attributed
       note: the chakravala, a systematic method for reaching the fundamental solution, in the twelfth century
     - first: 1657
@@ -29,12 +29,12 @@ people:
   - name: Brahmagupta
     role: author
     work: the composition identity, in the seventh century
-    basis: unverified
+    basis: brahmagupta628
     note: stated that two solutions of a related equation could be combined into a third
   - name: Bhāskara
     role: author
     work: the chakravala, in the twelfth century
-    basis: unverified
+    basis: bhaskara1150
   - name: Pierre de Fermat
     role: author
     work: the challenge of 1657

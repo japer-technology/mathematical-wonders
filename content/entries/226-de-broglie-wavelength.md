@@ -71,7 +71,7 @@ editorial:
   gaps:
     - de Broglie’s 1924 thesis argument and Einstein’s endorsement need primary-source records
     - the Davisson–Germer discovery route is often described as an accident and needs checking against the original papers
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

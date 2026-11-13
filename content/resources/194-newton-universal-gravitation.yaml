@@ -10,8 +10,8 @@ chronology:
   last: 1687
   precision: year
   display: '1687'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: newton1687
   region: null
   also:
     - first: 1670
@@ -24,7 +24,7 @@ people:
   - name: Isaac Newton
     role: author
     work: the Principia
-    basis: unverified
+    basis: newton1687
   - name: Robert Hooke
     role: independent
     basis: unverified
@@ -32,7 +32,7 @@ people:
   - name: Henry Cavendish
     role: author
     work: the 1798 experiment on lead spheres
-    basis: unverified
+    basis: cavendish1798
     note: reported the density of the Earth; the value of G is a modern reading of his result
   - name: Joseph Bertrand
     role: author

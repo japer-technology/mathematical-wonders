@@ -69,10 +69,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the epsilon-delta definition to Weierstrass, and its route into print, needs bibliography records
+  - the attribution of the epsilon-delta definition to Weierstrass, and its route into print, awaits a check against the sources the entry names
   - the claim that Bolzano's 1817 pamphlet went unread needs a source
   - the numerical illustration uses a linear function, so a second example with a non-constant delta would strengthen the demonstration
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -71,8 +71,8 @@ editorial:
     - the-reflection
   gaps:
     - the dating and content of the fang cheng chapter need checking against a scholarly edition of the Nine Chapters
-    - the naming history of Gaussian and Gauss–Jordan elimination needs bibliography records before it can be treated as settled
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the naming history of Gaussian and Gauss–Jordan elimination awaits a check against the recorded works before it can be treated as settled
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

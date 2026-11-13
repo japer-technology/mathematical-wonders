@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1926–1932'
   status: attributed
-  basis: unverified
+  basis: schrodinger1926
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Erwin Schrödinger
     role: author
     work: the linear wave equation of 1926
-    basis: unverified
+    basis: schrodinger1926
   - name: Paul Dirac
     role: author
     work: transformation theory, which made the principle a structural axiom
-    basis: unverified
+    basis: dirac1927
   - name: John von Neumann
     role: author
     work: the formulation of 1932

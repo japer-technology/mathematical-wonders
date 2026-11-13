@@ -10,8 +10,8 @@ chronology:
   last: 1902
   precision: year
   display: '1902'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: lebesgue1902
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Henri Lebesgue
     role: author
     work: Intégrale, longueur, aire
-    basis: unverified
+    basis: lebesgue1902
     note: the doctoral thesis; the idea of partitioning the range had appeared in special cases, but the general theory of measurable sets was his
 
 places: []

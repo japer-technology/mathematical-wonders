@@ -69,9 +69,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 paper, Hartley’s earlier proposal and the naming of the quantity need bibliography records before this account can be treated as final
+  - the 1948 paper, Hartley’s earlier proposal and the naming of the quantity await a check against the recorded works before this account can be treated as final
   - the claim that Shannon’s requirements determine the formula needs an independent check against the appendix in which he argues it
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

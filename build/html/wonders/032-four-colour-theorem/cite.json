@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Four-colour theorem",
+  "identifier": "032",
+  "description": "A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour.",
+  "url": "https://ericmourant.xyz/mw/wonders/032-four-colour-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Every planar map is 4-colourable",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

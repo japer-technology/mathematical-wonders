@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Perron–Frobenius theorem",
+  "identifier": "112",
+  "description": "A positive matrix moves mass between components and scales it, but it never cancels a term or reverses a sign. That single restriction settles the long-run behaviour completely.",
+  "url": "https://ericmourant.xyz/mw/wonders/112-perron-frobenius-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

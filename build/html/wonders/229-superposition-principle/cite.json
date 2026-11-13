@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Superposition principle",
+  "identifier": "229",
+  "description": "Open two slits and a particle can arrive where closing one of them would have let it through. At a point that was a minimum, blocking a path raises the count.",
+  "url": "https://ericmourant.xyz/mw/wonders/229-superposition-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ψ = aψ₁+bψ₂",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Kolmogorov probability axioms",
+  "identifier": "145",
+  "description": "Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third.",
+  "url": "https://ericmourant.xyz/mw/wonders/145-kolmogorov-probability-axioms/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(Ω)=1, P(A)≥0, countable additivity",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

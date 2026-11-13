@@ -62,9 +62,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1832 Möbius paper and the priority of the totient relation need bibliography records
+  - the 1832 Möbius paper and the priority of the totient relation await a check against the recorded works
   - the equivalence between the prime number theorem and the growth of the partial sums of the Möbius function is stated without proof
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

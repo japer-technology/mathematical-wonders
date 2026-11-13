@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Bekenstein–Hawking entropy",
+  "identifier": "223",
+  "description": "Entropy counts arrangements. A black hole, as far as classical general relativity is concerned, has none: its mass, charge and spin fix it completely, and two holes with the same three numbers are the same hole.",
+  "url": "https://ericmourant.xyz/mw/wonders/223-bekenstein-hawking-entropy/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "S = k_B A/(4ℓ_P²)",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

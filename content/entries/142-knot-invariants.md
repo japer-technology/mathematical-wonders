@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1151
   sections:
     - the-wonder
     - the-expression
@@ -71,9 +71,9 @@ editorial:
     - the-reflection
   gaps:
     - the attribution of the knot tables to Tait and Little rests on secondary accounts and needs primary sources
-    - the claim that the HOMFLY polynomial was found independently by several groups in the same year needs a bibliography record
+    - the claim that the HOMFLY polynomial was found independently by several groups in the same year needs its recorded source checked
     - the status of the question whether the Jones polynomial detects the unknot should be rechecked before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,8 +146,7 @@ from any diagram. Jones found a second and quite different one in 1984, from a
 trace in operator algebras, and within a year several groups had generalised
 it, in a result known by the initials of six of the authors. Quantum groups
 reinterpreted both, and Khovanov’s construction in 2000 made the Jones
-polynomial the shadow of a homology theory. These dates need bibliography
-records before they can stand.
+polynomial the shadow of a homology theory. These dates await a check against the recorded works before they can stand.
 
 ### The insight
 

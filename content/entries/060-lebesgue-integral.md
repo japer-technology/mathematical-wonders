@@ -65,9 +65,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the relation between Lebesgue’s 1902 thesis and earlier range-partitioning arguments needs bibliography records
+  - the relation between Lebesgue’s 1902 thesis and earlier range-partitioning arguments awaits a check against the recorded works
   - the completeness and convergence claims attached to L¹ need independent mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

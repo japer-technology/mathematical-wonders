@@ -10,13 +10,13 @@ chronology:
   last: 1867
   precision: year
   display: '1867'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: chebyshev1867
   region: null
   also:
     - first: 1853
       who: Irénée-Jules Bienaymé
-      basis: unverified
+      basis: bienayme1853
       status: attributed
       note: an equivalent argument printed in 1853, which French texts honour in the name
 
@@ -24,11 +24,11 @@ people:
   - name: Pafnuty Chebyshev
     role: author
     work: the inequality published in 1867
-    basis: unverified
+    basis: chebyshev1867
   - name: Irénée-Jules Bienaymé
     role: independent
     work: an equivalent argument printed in 1853
-    basis: unverified
+    basis: bienayme1853
   - name: Andrey Markov
     role: author
     work: the extension of the method under wider conditions

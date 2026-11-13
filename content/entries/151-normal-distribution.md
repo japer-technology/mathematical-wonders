@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1086
+  word_count: 1090
   sections:
     - the-wonder
     - the-expression
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to de Moivre, Laplace, Gauss and the later spread of the name normal need bibliography records
+    - the attributions to de Moivre, Laplace, Gauss and the later spread of the name normal await a check against the recorded works
     - the claim that the Gaussian is the only stable law with finite variance is stated without its proof
     - an independent probability review is required for the polar-coordinate argument
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -147,7 +147,7 @@ The name “normal” is a nineteenth-century label, and the curve was in use
 before Gauss, whose name attached to it through the method rather than the
 discovery. Nineteenth-century writers then applied it to human measurements,
 which is an empirical claim about particular data and not a theorem. These
-attributions need bibliography records before the paragraph can stand as
+attributions await a check against the recorded works before the paragraph can stand as
 history.
 
 ### The insight

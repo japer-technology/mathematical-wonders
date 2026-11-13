@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Integration by parts",
+  "identifier": "056",
+  "description": "Differentiating a product is mechanical: two terms, no judgement required. Integrating a product is a different matter, and many products of elementary functions have no elementary antiderivative at all.",
+  "url": "https://ericmourant.xyz/mw/wonders/056-integration-by-parts/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∫u dv = uv - ∫v du",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

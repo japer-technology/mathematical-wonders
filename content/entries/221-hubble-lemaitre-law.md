@@ -58,7 +58,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1144
   sections:
     - the-wonder
     - the-expression
@@ -74,7 +74,7 @@ editorial:
     - Lemaître’s 1927 estimate and the content of the 1931 English translation need primary-source checking before the discovery section is final
     - the present disagreement between distance-ladder and microwave-background values of the expansion rate is quoted from memory and needs a current literature check
     - the claim that the linear law is accurate to a few per cent between ten megaparsecs and a redshift of a tenth should be checked against a standard review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -148,8 +148,7 @@ The naming has its own history. For decades the relation carried Hubble’s name
 alone; in 2018 the International Astronomical Union recommended the compound name
 used here. An English translation of Lemaître’s paper, printed in 1931, is
 reported to have omitted the paragraph containing his estimate. These historical
-claims are **unverified for publication**: the bibliography records that would
-settle them are not yet in place, and the translation story rests on secondary
+claims are **unverified for publication**: the works that would settle them have not yet been examined, and the translation story rests on secondary
 accounts.
 
 ### The insight

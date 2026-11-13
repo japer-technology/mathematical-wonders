@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Bayes’ theorem",
+  "identifier": "146",
+  "description": "A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise.",
+  "url": "https://ericmourant.xyz/mw/wonders/146-bayes-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(A|B)=P(B|A)P(A)/P(B)",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

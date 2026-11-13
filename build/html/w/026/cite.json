@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Möbius inversion",
+  "identifier": "026",
+  "description": "The divisors of 12 are 1, 2, 3, 4, 6 and 12. Add the totients of those divisors, the counts of numbers coprime to each, and the total is 1 + 1 + 2 + 2 + 2 + 4 = 12: the number you started from.",
+  "url": "https://ericmourant.xyz/mw/wonders/026-mobius-inversion/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "g(n)=Σ_{d|n} f(d) ⇔ f(n)=Σ_{d|n} μ(d)g(n/d)",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

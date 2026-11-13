@@ -10,8 +10,8 @@ chronology:
   last: 1713
   precision: year
   display: '1713'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: bernoulli1713
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Jakob Bernoulli
     role: author
     work: Ars Conjectandi, published in 1713
-    basis: unverified
+    basis: bernoulli1713
   - name: Abraham de Moivre
     role: independent
     work: the approximation of the binomial by a smooth curve in the 1730s
-    basis: unverified
+    basis: demoivre1733
   - name: Blaise Pascal
     role: author
     work: the treatise on the triangle of binomial coefficients

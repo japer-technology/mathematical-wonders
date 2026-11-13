@@ -83,7 +83,7 @@ editorial:
     - Bekenstein’s and Hawking’s papers are cited from memory; the priority sequence and the wording of Bekenstein’s proposal need primary sources
     - the account of Hawking’s initial opposition to the entropy proposal rests on secondary reports and must be checked before publication
     - the claim that Strominger and Vafa reproduced the quarter exactly applies only to a class of extremal black holes and needs a precise statement
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

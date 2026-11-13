@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Reynolds number",
+  "identifier": "208",
+  "description": "A bacterium swims through water as if through treacle, stopping almost the instant it stops beating its flagellum. A whale, in the same water, coasts for its own length and more. The fluid has not changed;",
+  "url": "https://ericmourant.xyz/mw/wonders/208-reynolds-number/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Re=ρvL/μ",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

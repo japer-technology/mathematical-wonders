@@ -72,9 +72,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the integrated form to Leibniz’s papers of the 1680s, and the date at which the name entered English usage, need bibliography records
+  - the attribution of the integrated form to Leibniz’s papers of the 1680s, and the date at which the name entered English usage, await a check against the recorded works
   - the claim about Fourier coefficient decay and the weak-derivative definition needs independent mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '18th century BCE'
   status: attributed
-  basis: unverified
+  basis: neugebauer1945
   region: 'Babylonia and China'
   also: []
 
@@ -23,7 +23,7 @@ people:
   - name: Euclid
     role: author
     work: Elements, Book I, Proposition 47
-    basis: unverified
+    basis: euclid1908
     note: the earliest surviving proof, with the converse as Proposition 48
 
 places: []

@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 910
+  word_count: 912
   sections:
     - the-wonder
     - the-expression
@@ -72,9 +72,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - historical sources for Bayes’s essay, Richard Price’s editorial role and later interpretations need bibliography records outside this content-only pilot
+    - historical sources for Bayes’s essay, Richard Price’s editorial role and later interpretations have not yet been checked
     - an independent probability review is required for the conditional-probability exposition
     - the spoken descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -136,8 +137,7 @@ in it conditions on one of those events.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot excludes the bibliography records it requires. Thomas Bayes’s posthumous
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Thomas Bayes’s posthumous
 essay was communicated to the Royal Society by Richard Price in 1763. The modern
 formula and the broad practice now called Bayesian inference developed through
 later work, not from one finished eighteenth-century package. The role of Price and

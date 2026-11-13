@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1149
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
   gaps:
     - the dates and the account of Lagrange’s objection follow conventional secondary summaries and need checking against the 1807 memoir and the 1822 book
     - the statement about convergence at a jump discontinuity needs independent analysis review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,8 +160,7 @@ rough a function could be; sufficient conditions arrived later, with Dirichlet
 among those who supplied them.
 
 This historical paragraph is **unverified for publication**: the dates are
-conventional, and the records that would let a reader check them are not in
-place.
+conventional, and the works that would let a reader check them have not yet been examined.
 
 The integral form is the limit of the series as the interval grows without
 bound, and that step belongs to later writers, as do the notation and the

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Euler product for the zeta function",
+  "identifier": "090",
+  "description": "Two expressions that appear unrelated give the same number. The sum of $1/n^2$ over the positive integers and the product of $(1-p^{-2})^{-1}$ over the primes both equal $\\pi^2/6$.",
+  "url": "https://ericmourant.xyz/mw/wonders/090-euler-product-zeta-function/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ζ(s)=∏ₚ(1-p^{-s})^{-1}",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

@@ -64,10 +64,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates for Newton’s tract De Analysi and for the Leibniz paper of 1684 need bibliography records before they can be cited
+  - the dates for Newton’s tract De Analysi and for the Leibniz paper of 1684 await a check against the recorded works before they can be cited
   - the claim that Lagrange introduced the prime notation needs a source and a precise date
   - the single worked example is a cubic, so a second function, differentiated by the product or quotient rule, would test the definition further
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

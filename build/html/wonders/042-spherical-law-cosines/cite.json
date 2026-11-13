@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Spherical law of cosines",
+  "identifier": "042",
+  "description": "A triangle on a sphere can have three right angles. Cut an octant from a globe with the three coordinate planes: the vertices sit on the three axes, every side is a quarter of a great circle, and every angle is a right angle.",
+  "url": "https://ericmourant.xyz/mw/wonders/042-spherical-law-cosines/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "cos c = cos a cos b + sin a sin b cos C",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

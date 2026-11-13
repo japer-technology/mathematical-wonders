@@ -67,7 +67,7 @@ editorial:
     - the attribution of the theorem to Lebesgue and the date of Fatou’s lemma need primary sources before this history can be published
     - the Fatou argument in the body needs an independent real-analysis review before it is treated as a proof
     - the claim that uniform integrability is the standard martingale hypothesis needs a probability source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,8 +139,7 @@ ideas: once the integral is built from level sets, passing to the limit becomes
 bookkeeping about measures. Pierre Fatou stated his lemma in 1906, and the
 theorem follows from it in a few lines. The common attribution of the theorem to
 Lebesgue is not in dispute. The first textbook form, and the date at which the
-result acquired its present name, need bibliography records that this pilot
-cannot add.
+result acquired its present name, await a check against the recorded works .
 
 ### The insight
 

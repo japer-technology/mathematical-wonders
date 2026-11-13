@@ -10,13 +10,13 @@ chronology:
   last: 1730
   precision: year
   display: '1730'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: stirling1730
   region: null
   also:
     - first: 1730
       who: De Moivre
-      basis: unverified
+      basis: demoivre1730
       status: attributed
       note: got there first, in the 1730s, while approximating the middle binomial coefficient; the square root of two pi is his
 
@@ -24,12 +24,12 @@ people:
   - name: James Stirling
     role: author
     work: Methodus Differentialis
-    basis: unverified
+    basis: stirling1730
     note: proved the asymptotic form for n factorial, and the name attached itself to him
   - name: Abraham De Moivre
     role: independent
     work: the normal approximation to the binomial
-    basis: unverified
+    basis: demoivre1730
     note: the priority is not in serious dispute, which is why the formula is sometimes called De Moivre–Stirling
 
 places: []

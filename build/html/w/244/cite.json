@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Boltzmann entropy",
+  "identifier": "244",
+  "description": "Clausius gave thermodynamics a quantity that only ever increases. Boltzmann gave it a count.",
+  "url": "https://ericmourant.xyz/mw/wonders/244-boltzmann-entropy/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "S=k_B ln Ω",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

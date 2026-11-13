@@ -68,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the details of Turing’s 1936 paper and of Post’s independent model come from secondary summaries and need bibliography records
+    - the details of Turing’s 1936 paper and of Post’s independent model come from secondary summaries and have not been checked against the recorded works
     - the claim about the route from the universal machine to stored-program design is stated cautiously and needs historical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,8 +146,7 @@ paper: write symbols in squares, look at one square, erase and rewrite, move
 attention. Strip that to its minimum and the machine remains.
 
 This paragraph is **unverified for publication**: the framing of the 1936
-paper comes from secondary accounts, and the bibliography records that would
-support it are not in place.
+paper comes from secondary accounts, and the works that would support it have not yet been examined.
 
 The naming is later than the result: Turing wrote of a-machines, for
 automatic, and the eponymous term was fixed by later readers. Independently,

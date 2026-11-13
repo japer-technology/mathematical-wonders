@@ -64,7 +64,7 @@ editorial:
     - the relation between the planar and spherical forms in Menelaus's own text needs a source checked against the Greek or Arabic tradition
     - the sign convention used for directed ratios should be reviewed by a geometer
     - the computational statement about determinant tests is asserted in outline and needs a reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

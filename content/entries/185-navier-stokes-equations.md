@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates for Navier’s and Stokes’s derivations need bibliography records before they are published
+    - the dates for Navier’s and Stokes’s derivations await a check against the recorded works before they are published
     - the claim that smooth three-dimensional solutions are not known to exist should be checked against the current statement of the prize problem
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

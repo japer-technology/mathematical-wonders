@@ -80,7 +80,7 @@ editorial:
     - the attribution of an earlier form of the relation to Euler rests on secondary sources not yet recorded in research/references.bib
     - the derivation from the theta function is a sketch and needs independent mathematical review
     - the numerical value of the first zero and the computed size of zeta there should be re-derived independently of the script used here
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

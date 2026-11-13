@@ -81,6 +81,7 @@ editorial:
     - the duality is a conjecture; the text says so, but the strength of evidence should be reviewed before publication
     - parameter conventions differ between papers; the relations quoted here are stated up to conventional factors
     - "no figure yet: a boundary-versus-bulk diagram would carry most of this entry’s argument"
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

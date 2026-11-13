@@ -10,8 +10,8 @@ chronology:
   last: 1952
   precision: year
   display: '1952'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: chernoff1952
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Herman Chernoff
     role: author
     work: the 1952 paper on the efficiency of tests built from sums of observations
-    basis: unverified
+    basis: chernoff1952
   - name: Harald Cramér
     role: independent
     work: the large-deviation theorem of the late 1930s
@@ -27,7 +27,7 @@ people:
   - name: Wassily Hoeffding
     role: independent
     work: the bounded-variable form of 1963
-    basis: unverified
+    basis: hoeffding1963
 
 places: []
 

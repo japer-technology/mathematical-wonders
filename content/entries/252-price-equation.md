@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1104
+  word_count: 1108
   sections:
     - the-wonder
     - the-expression
@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1970 publication and the relation to Robertson’s secondary theorem need bibliography records
+    - the 1970 publication and the relation to Robertson’s secondary theorem await a check against the recorded works
     - the claim that the identity carries no empirical content without a model for fitness and transmission needs an explicit citation in the philosophy of biology literature
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -148,7 +148,7 @@ theorem of natural selection.
 
 The equation’s later reputation rests on that generality rather than on its origin. It is
 now used wherever a population changes and the change can be attributed to parents.
-Details and priority need bibliography records.
+Details and priority await a check against the recorded works.
 
 ### The insight
 

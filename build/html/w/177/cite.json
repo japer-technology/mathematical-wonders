@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Picard–Lindelöf theorem",
+  "identifier": "177",
+  "description": "Two curves leave the origin at the same instant and obey the same rule. One stays at zero for ever. The other stays at zero until that instant, then rises as $t^{2}/4$.",
+  "url": "https://ericmourant.xyz/mw/wonders/177-picard-lindelof-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Lipschitz conditions ⇒ local existence and uniqueness",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

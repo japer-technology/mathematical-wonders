@@ -64,10 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the party puzzle and the early computations of small Ramsey numbers need bibliography records before they can be stated as settled history
+    - the attribution of the party puzzle and the early computations of small Ramsey numbers await a check against the recorded works before they can be stated as settled history
     - the bounds quoted for R of five and five need a dated source record before publication
     - the Paris–Harrington statement is summarised here and needs review by a logician
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

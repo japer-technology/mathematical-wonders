@@ -10,8 +10,8 @@ chronology:
   last: 1973
   precision: year
   display: '1973'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: black1973
   region: null
   also:
     - first: 1900
@@ -24,15 +24,15 @@ people:
   - name: Fischer Black
     role: author
     work: the formula published in the Journal of Political Economy in 1973, with Scholes
-    basis: unverified
+    basis: black1973
   - name: Myron Scholes
     role: author
     work: the same formula of 1973, and the Nobel memorial prize of 1997 with Merton
-    basis: unverified
+    basis: black1973
   - name: Robert Merton
     role: independent
     work: a more general derivation the same year, and the Nobel memorial prize of 1997
-    basis: unverified
+    basis: merton1973
   - name: Louis Bachelier
     role: independent
     work: the thesis of 1900, which priced options by an argument close to the modern one

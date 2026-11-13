@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1900–1923'
   status: attributed
-  basis: unverified
+  basis: planck1900
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Max Planck
     role: author
     work: the 1900 fit to the measured cavity spectrum
-    basis: unverified
+    basis: planck1900
     note: the entry says how far he took the step is disputed
   - name: Albert Einstein
     role: author
     work: the 1905 proposal that light consists of quanta of energy h nu
-    basis: unverified
+    basis: einstein1905a
   - name: Robert Millikan
     role: independent
     work: the measurements published between 1914 and 1916

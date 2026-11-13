@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "The imaginary unit",
+  "identifier": "065",
+  "description": "Gerolamo Cardano’s formula for the cubic is a machine for producing real answers, and in one case it refuses to run unless square roots of negative numbers are allowed to appear on the way. Take $x^3 = 15x + 4$.",
+  "url": "https://ericmourant.xyz/mw/wonders/065-the-imaginary-unit/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "i² = -1",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Riemann hypothesis",
+  "identifier": "093",
+  "description": "Prime numbers look like interruptions. The gaps between them stretch and contract without a simple repeating pattern, even though every whole number is assembled from primes.",
+  "url": "https://ericmourant.xyz/mw/wonders/093-riemann-hypothesis/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "nontrivial zeros of ζ(s) have Re(s)=1/2",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

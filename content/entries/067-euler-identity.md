@@ -70,6 +70,7 @@ editorial:
     - mathematical review by the author not yet recorded
     - the Peirce quotation is reported at second hand and needs a primary source before publication
     - "'five fundamental constants' is rhetorical: 1 and 0 are identities, not measured constants. The text says so explicitly; check the author is content with that correction"
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

@@ -10,8 +10,8 @@ chronology:
   last: 1905
   precision: year
   display: '1905'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: einstein1905c
   region: null
   also:
     - first: 1889
@@ -21,7 +21,7 @@ chronology:
       note: the contraction proposed as an effect of motion through the ether
     - first: 1892
       who: Hendrik Lorentz
-      basis: unverified
+      basis: lorentz1892
       status: attributed
       note: the same contraction, proposed independently and for the same etherial reason
 
@@ -29,7 +29,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the derivation of both relations from kinematics in 1905
-    basis: unverified
+    basis: einstein1905c
   - name: Hendrik Lorentz
     role: author
     work: the contraction proposed in 1892

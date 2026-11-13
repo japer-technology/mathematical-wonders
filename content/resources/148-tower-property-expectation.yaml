@@ -10,8 +10,8 @@ chronology:
   last: 1933
   precision: year
   display: '1933'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: kolmogorov1933
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Andrey Kolmogorov
     role: author
     work: the 1933 monograph that defined conditional expectation through the Radon-Nikodym theorem
-    basis: unverified
+    basis: kolmogorov1933
   - name: Joseph Doob
     role: populariser
     work: the papers of the 1940s and the 1953 book on stochastic processes
     note: the entry credits him with making conditional expectation the central object of the subject
-    basis: unverified
+    basis: doob1953
 
 places: []
 

@@ -11,14 +11,14 @@ chronology:
   precision: decade
   display: '1840s'
   status: attributed
-  basis: unverified
+  basis: liouville1847
   region: null
   also: []
 
 people:
   - name: Joseph Liouville
     role: author
-    basis: unverified
+    basis: liouville1847
     note: used the result in lectures in the 1840s to show that a doubly periodic function with no poles must be constant
 
 places: []

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Partition function",
+  "identifier": "245",
+  "description": "Almost every quantity in equilibrium thermodynamics can be obtained from one sum. Energy, heat capacity, pressure, entropy and free energy are each a derivative of it.",
+  "url": "https://ericmourant.xyz/mw/wonders/245-partition-function/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Z=Σ_i e^{-βE_i}",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

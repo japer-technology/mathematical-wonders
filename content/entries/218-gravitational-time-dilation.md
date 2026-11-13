@@ -79,7 +79,7 @@ editorial:
     - the satellite-navigation figures use a circular orbit and neglect eccentricity and Earth’s rotation
     - the 1907 and 1911 attributions to Einstein need primary sources
     - the quoted laboratory and rocket measurements need their published uncertainties checked
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Finite fields",
+  "identifier": "122",
+  "description": "There is no field with six elements, and the reason is a counting argument rather than an exhaustive search. A finite field must contain a copy of the integers modulo some prime, and must then be a vector space over that copy.",
+  "url": "https://ericmourant.xyz/mw/wonders/122-finite-fields/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "GF(pⁿ)",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

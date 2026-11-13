@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "De Moivre’s theorem",
+  "identifier": "069",
+  "description": "Expand $(\\sqrt{3}+i)^6$ by the binomial theorem and you face seven terms, four powers of $\\sqrt{3}$ and a good deal of cancellation before the imaginary part disappears.",
+  "url": "https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "(cos θ+i sin θ)ⁿ = cos nθ+i sin nθ",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

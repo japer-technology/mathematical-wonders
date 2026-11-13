@@ -10,8 +10,8 @@ chronology:
   last: 1738
   precision: year
   display: '1738'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: bernoulli1738
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Daniel Bernoulli
     role: author
     work: Hydrodynamica, 1738
-    basis: unverified
+    basis: bernoulli1738
   - name: Leonhard Euler
     role: author
     basis: unverified

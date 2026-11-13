@@ -76,6 +76,7 @@ editorial:
     - historical review by the author not yet recorded
     - Peano’s own numbering of his axioms should be checked against the 1889 text
     - spoken description drafted by an editor; not yet checked with a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

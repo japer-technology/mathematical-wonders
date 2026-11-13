@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1820s–1920s'
   status: attributed
-  basis: unverified
+  basis: picard1890
   region: null
   also: []
 
@@ -27,7 +27,7 @@ people:
   - name: Émile Picard
     role: author
     work: successive approximations in the 1890s
-    basis: unverified
+    basis: picard1890
   - name: Ernst Lindelöf
     role: author
     work: the sharpening of Picard's argument within a few years
@@ -35,7 +35,7 @@ people:
   - name: Stefan Banach
     role: author
     work: the contraction principle of 1922
-    basis: unverified
+    basis: banach1922
 
 places: []
 

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1757–1845'
   status: attributed
-  basis: unverified
+  basis: navier1822
   region: null
   also: []
 
@@ -23,11 +23,11 @@ people:
   - name: Claude-Louis Navier
     role: author
     work: the memoir read in 1822, adding a term proportional to the Laplacian of velocity
-    basis: unverified
+    basis: navier1822
   - name: George Gabriel Stokes
     role: independent
     work: the derivation from a continuum assumption about stress, 1845
-    basis: unverified
+    basis: stokes1845
 
 places: []
 

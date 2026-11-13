@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the group formulation to Noether and the dates of Poincaré’s supplements need bibliography records
+    - the attribution of the group formulation to Noether and the dates of Poincaré’s supplements await a check against the sources the entry names
     - the claim that simplicial, singular and cellular homology agree is stated from the axiomatic literature and needs a citation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Lorentz force",
+  "identifier": "206",
+  "description": "A magnetic field cannot speed a charge up or slow it down. The force it exerts is always perpendicular to the velocity, so it does no work, and the kinetic energy of the particle never changes.",
+  "url": "https://ericmourant.xyz/mw/wonders/206-lorentz-force/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "F=q(E+v×B)",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

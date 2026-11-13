@@ -11,23 +11,23 @@ chronology:
   precision: year
   display: '1926'
   status: attributed
-  basis: unverified
+  basis: hopf1927
   region: null
   also:
     - first: 1880
       who: Henri Poincaré
-      basis: unverified
+      basis: poincare1881
       status: attributed
       note: the index of a singular point and the sum of the indices, in his work on differential equations in the 1880s
 
 people:
   - name: Heinz Hopf
     role: author
-    basis: unverified
-    note: proved the general theorem for manifolds in 1926; the entry says the date should be treated as provisional until a bibliography record is added
+    basis: hopf1927
+    note: proved the general theorem for manifolds in 1926; the date is provisional
   - name: Henri Poincaré
     role: independent
-    basis: unverified
+    basis: poincare1881
     note: the index of a singular point of a planar flow, and the sum of the indices, in the 1880s
 
 places: []

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1828'
   status: attributed
-  basis: unverified
+  basis: green1828
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: George Green
     role: author
     work: the self-published essay on electricity and magnetism, 1828
-    basis: unverified
+    basis: green1828
   - name: William Thomson
     role: populariser
     work: the revival of the essay in the 1840s

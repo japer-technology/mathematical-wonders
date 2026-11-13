@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1799–1824'
   status: attributed
-  basis: unverified
+  basis: ruffini1799
   region: null
   also: []
 
@@ -20,11 +20,11 @@ people:
     role: author
     work: a proof published in 1799
     note: not accepted, the usual objection being that it assumed a form for a radical solution that had not been justified
-    basis: unverified
+    basis: ruffini1799
   - name: Niels Henrik Abel
     role: author
     work: a complete proof in 1824
-    basis: unverified
+    basis: abel1824
   - name: Évariste Galois
     role: author
     note: supplied a criterion in terms of the group of the equation, deciding solvability for each polynomial

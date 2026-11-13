@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Riemann zeta functional equation",
+  "identifier": "091",
+  "description": "The zeta function is defined by a series that converges only when the real part of $s$ exceeds $1$. Yet its values on the other side of the plane are not independent of its values on the right.",
+  "url": "https://ericmourant.xyz/mw/wonders/091-riemann-zeta-functional-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ζ(s) relates symmetrically to ζ(1-s)",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

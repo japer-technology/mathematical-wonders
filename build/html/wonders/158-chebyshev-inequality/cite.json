@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Chebyshev’s inequality",
+  "identifier": "158",
+  "description": "A bound that knows nothing about a distribution ought to be weak, and this one usually is. At two standard deviations it permits a quarter of the probability to sit in the tails, where a normal distribution leaves less than a twentieth.",
+  "url": "https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(|X-μ|≥kσ) ≤ 1/k²",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

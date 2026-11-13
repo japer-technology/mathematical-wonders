@@ -10,8 +10,8 @@ chronology:
   last: 1832
   precision: year
   display: '1832'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: mobius1832
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Möbius
     role: author
     work: an 1832 paper on inverting series
-    basis: unverified
+    basis: mobius1832
     note: introduced the function, and the formula carries his name for that reason
 
 places: []

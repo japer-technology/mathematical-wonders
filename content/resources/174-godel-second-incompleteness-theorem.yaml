@@ -31,7 +31,7 @@ people:
   - name: Martin Löb
     role: independent
     work: the general form proved in 1955, of which the second theorem is one case
-    basis: unverified
+    basis: loeb1955
   - name: Gerhard Gentzen
     role: independent
     work: the consistency proof of 1936, by transfinite induction up to epsilon zero

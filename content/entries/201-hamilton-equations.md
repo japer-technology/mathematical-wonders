@@ -76,9 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dating and title of Hamilton’s two papers need bibliography records before the discovery section can be treated as final
+    - the dating and title of Hamilton’s two papers await a check against the recorded works before the discovery section can be treated as final
     - the attribution of the term symplectic to twentieth-century geometry needs a citable source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '13th century'
   status: attributed
-  basis: unverified
+  basis: tusi1260
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Nasir al-Din al-Tusi
     role: author
     work: the treatise on the complete quadrilateral
-    basis: unverified
+    basis: tusi1260
     note: set out the ratio form for plane and spherical triangles, with the plane case a corollary of the spherical one
   - name: Regiomontanus
     role: author
     work: De triangulis
-    basis: unverified
+    basis: regiomontanus1533
     note: written in the 1460s and published in the 1530s, the route by which the rule reached print in Europe
   - name: Ptolemy
     role: author

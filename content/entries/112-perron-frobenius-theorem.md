@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
     - the-wonder
     - the-expression
@@ -76,10 +76,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Perron’s 1907 paper and Frobenius’s 1912 paper need bibliography records
+    - Perron’s 1907 paper and Frobenius’s 1912 paper have not yet been checked
     - the PageRank and demographic applications need sources before they are stated as anything more than instances
     - the irreducible and periodic cases need independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -151,9 +151,8 @@ $Av=\rho v$ and $w^{\top}A=\rho w^{\top}$. $k$ is a positive integer exponent.
 
 Oskar Perron proved the theorem for strictly positive matrices in 1907. Georg
 Frobenius extended it in 1912 to non-negative irreducible matrices and described
-the periodic case, which is why the result carries both names. This passage is
-**unverified for publication**: the attributions are standard, but no
-bibliography record yet supports them.
+the periodic case, which is why the result carries both names. This passage is **unverified for publication**: the attributions are standard,
+but the recorded works have not yet been checked against them.
 
 The applications arrived from several directions. Demographic models use
 non-negative matrices whose entries are birth and survival rates, and the Perron

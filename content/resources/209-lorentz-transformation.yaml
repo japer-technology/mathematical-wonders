@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1890s'
   status: attributed
-  basis: unverified
+  basis: lorentz1895
   region: null
   also:
     - first: 1887
@@ -26,7 +26,7 @@ chronology:
       note: recognised that the transformations form a group and attached Lorentz's name to them
     - first: 1905
       who: Albert Einstein
-      basis: unverified
+      basis: einstein1905c
       status: attributed
       note: derived the same equations from two postulates and discarded the ether
 
@@ -34,7 +34,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the derivation of the same equations from two postulates in 1905
-    basis: unverified
+    basis: einstein1905c
   - name: Henri Poincaré
     role: author
     work: the recognition in 1905 that the transformations form a group
@@ -42,7 +42,7 @@ people:
   - name: Hendrik Lorentz
     role: author
     work: the derivation of the 1890s, when the transformed time was a bookkeeping device
-    basis: unverified
+    basis: lorentz1895
   - name: Woldemar Voigt
     role: independent
     work: the similar pair of 1887

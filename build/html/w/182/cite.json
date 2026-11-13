@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Poisson equation",
+  "identifier": "182",
+  "description": "Laplace’s equation forbids interior peaks. Its solutions are averages of their surroundings, so a maximum in the middle of a region is impossible unless the function is constant.",
+  "url": "https://ericmourant.xyz/mw/wonders/182-poisson-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∇²φ=f",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

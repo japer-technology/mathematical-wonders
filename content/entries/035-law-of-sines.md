@@ -59,7 +59,7 @@ editorial:
   gaps:
     - the attributions to Nasir al-Din al-Tusi and the printing history of De triangulis need primary-source checking
     - the two-solution example should be checked independently before the entry leaves draft
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

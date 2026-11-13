@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1610s'
   status: attributed
-  basis: unverified
+  basis: kepler1619
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Johannes Kepler
     role: author
     work: Astronomia Nova and Harmonices Mundi
-    basis: unverified
+    basis: kepler1619
   - name: Isaac Newton
     role: author
     work: the Principia
-    basis: unverified
+    basis: newton1687
     note: derived the period relation from an inverse-square force
 
 places: []

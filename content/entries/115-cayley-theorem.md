@@ -67,7 +67,7 @@ editorial:
   gaps:
   - the exact wording of Cayley’s 1854 statement needs checking against the paper
   - the claim that the minimal faithful degree is a genuine invariant is asserted without proof
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

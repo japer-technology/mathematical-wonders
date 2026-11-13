@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -71,8 +71,8 @@ editorial:
   gaps:
     - the attribution of the first complete proof needs primary sources; Osgood, Carathéodory and Koebe are all candidates depending on how completeness is judged
     - the extremal argument in the insight section is a sketch and needs independent review, especially the derivative factor that forces surjectivity
-    - the Joukowski map’s role in aerofoil theory needs bibliography records before the attribution is treated as settled
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Joukowski map’s role in aerofoil theory awaits a check against the recorded works before the attribution is treated as settled
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -145,7 +145,7 @@ generation. Hilbert’s 1904 paper on the Dirichlet principle restored the
 method. Arbitrary simply connected domains were treated by Osgood in 1900; the
 arguments that became standard belong to Carathéodory, in 1912, and to Koebe.
 Priority is genuinely contested, and this paragraph is **unverified for
-publication** until bibliography records exist.
+publication** until those works have been checked.
 
 ### The insight
 

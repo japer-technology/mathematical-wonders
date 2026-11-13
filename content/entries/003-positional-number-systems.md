@@ -70,9 +70,9 @@ editorial:
     - the-reflection
   gaps:
     - the Babylonian, Chinese and Mayan accounts of place value need primary-source records and dates before the discovery section can be treated as final
-    - the transmission route through al-Khwarizmi and the Latin translations needs bibliography records rather than summaries
+    - the transmission route through al-Khwarizmi and the Latin translations awaits a check against the sources the entry names, not against summaries
     - the floating-point example needs a check against a specific binary64 implementation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

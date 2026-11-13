@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1750s'
   status: attributed
-  basis: unverified
+  basis: segner1758
   region: null
   also: []
 
@@ -24,12 +24,12 @@ people:
   - name: Johann Andreas Segner
     role: author
     work: a recurrence for the triangulation count
-    basis: unverified
+    basis: segner1758
     note: answered in the 1750s
   - name: Eugène Charles Catalan
     role: independent
     work: the sequence taken up in 1838
-    basis: unverified
+    basis: catalan1838
     note: the eponym stayed, though not for the displayed formula
 
 places: []

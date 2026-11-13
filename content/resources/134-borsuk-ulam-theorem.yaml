@@ -10,15 +10,15 @@ chronology:
   last: 1933
   precision: year
   display: '1933'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: borsuk1933
   region: null
   also: []
 
 people:
   - name: Karol Borsuk
     role: author
-    basis: unverified
+    basis: borsuk1933
     note: proved the theorem in 1933, in a paper whose title announces three statements about the n-dimensional sphere
 
 places: []

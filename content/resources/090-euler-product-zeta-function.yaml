@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1737'
   status: attested
-  basis: unverified
+  basis: euler1737
   region: null
   also:
     - first: 1859
       who: Bernhard Riemann
-      basis: unverified
+      basis: riemann1859
       status: attested
       note: treated s as a complex variable and used the product to connect the zeros with the distribution of primes
 
@@ -24,12 +24,12 @@ people:
   - name: Leonhard Euler
     role: author
     work: the identity, published in 1737
-    basis: unverified
+    basis: euler1737
     note: used it to give a new proof that there are infinitely many primes
   - name: Bernhard Riemann
     role: author
     work: the complex treatment of 1859
-    basis: unverified
+    basis: riemann1859
     note: the letter zeta and the systematic study of the complex function are his
 
 places: []

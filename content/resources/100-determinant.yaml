@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: 'late 17th century'
   status: attributed
-  basis: unverified
+  basis: leibniz1693
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Gottfried Leibniz
     role: author
     work: expressions written out for eliminating unknowns from equations
-    basis: unverified
+    basis: leibniz1693
   - name: Seki Takakazu
     role: independent
     work: the same expressions, studied in Japan
@@ -28,7 +28,7 @@ people:
   - name: Augustin-Louis Cauchy
     role: author
     work: the memoir of 1812 that used the word déterminant
-    basis: unverified
+    basis: cauchy1812
   - name: Arthur Cayley
     role: author
     work: the matrix as an object in its own right

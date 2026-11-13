@@ -77,8 +77,8 @@ editorial:
     - the-reflection
   gaps:
     - the attributions to Gram in 1883 and Schmidt in 1907, and the earlier appearances in Laplace and Cauchy, need primary-source checking
-    - the numerical stability remark about classical and modified Gram–Schmidt needs a bibliography record
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the numerical stability remark about classical and modified Gram–Schmidt needs its recorded source checked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

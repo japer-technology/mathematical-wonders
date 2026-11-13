@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '19th century'
   status: attributed
-  basis: unverified
+  basis: laplace1812
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Pierre-Simon Laplace
     role: author
     work: integrals of this kind used in probability and for generating functions
-    basis: unverified
+    basis: laplace1812
   - name: Oliver Heaviside
     role: author
     work: the operational calculus for telegraphy and electrical circuits
-    basis: unverified
+    basis: heaviside1893
 
 places: []
 

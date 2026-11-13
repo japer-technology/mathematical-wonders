@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1880s–1890s'
   status: attributed
-  basis: unverified
+  basis: holder1889
   region: null
   also: []
 
@@ -20,7 +20,7 @@ people:
     role: author
     work: papers of the 1880s and 1890s on groups of small order
     note: the quotient appears there as a tool for building larger groups from smaller ones
-    basis: unverified
+    basis: holder1889
   - name: Galois
     role: independent
     note: an earlier decomposition of a permutation group into cosets of a distinguished subgroup, with no abstract group to quotient

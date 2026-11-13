@@ -68,7 +68,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1144
   sections:
   - the-wonder
   - the-expression
@@ -81,10 +81,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date and title of Gauss’s memoir, and the transmission of the theorem into Riemannian geometry, need bibliography records
+  - the date and title of Gauss’s memoir, and the transmission of the theorem into Riemannian geometry, await a check against the recorded works
   - the derivation of the area formula for a geodesic disc is quoted to leading order and needs a reviewer’s check
   - the worked example omits the Christoffel symbol calculation that produces the curvature formula
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -162,7 +162,7 @@ revolution and $\theta$ the angle around its axis.
 
 Gauss published the theorem in 1827, in a Latin memoir on the general theory
 of curved surfaces, and the name he gave it is still in use. **The date and
-title need a bibliography record**; the attribution to Gauss is not in doubt.
+title await a check against the recorded works**; the attribution to Gauss is not in doubt.
 
 What the theorem did to geometry is easier to describe than to date. Curvature
 had been a property of a surface within space; afterwards it was a property of

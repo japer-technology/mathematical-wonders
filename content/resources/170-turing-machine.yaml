@@ -10,8 +10,8 @@ chronology:
   last: 1936
   precision: year
   display: '1936'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: turing1936
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Alan Turing
     role: author
     work: the paper of 1936 on computable numbers
-    basis: unverified
+    basis: turing1936
   - name: Emil Post
     role: independent
     work: a closely similar model of symbol manipulation, described independently
-    basis: unverified
+    basis: post1936
 
 places: []
 

@@ -10,8 +10,8 @@ chronology:
   last: 1748
   precision: year
   display: '1748'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: euler1748
   region: null
   also: []
 

@@ -24,7 +24,7 @@ people:
   - name: Leonhard Euler
     role: author
     work: the modern theory, including the expansion of e
-    basis: unverified
+    basis: euler1744
   - name: Joseph-Louis Lagrange
     role: author
     work: the periodicity theorem

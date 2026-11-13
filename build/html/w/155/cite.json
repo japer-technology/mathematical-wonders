@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Brownian motion",
+  "identifier": "155",
+  "description": "A pollen grain in water moves without pause, and its path is continuous: a photograph with a short enough exposure shows a connected trail. Yet the path has no tangent at any point.",
+  "url": "https://ericmourant.xyz/mw/wonders/155-brownian-motion/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "W_t",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

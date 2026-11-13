@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>172 · Halting problem — 256 Mathematical Wonders</title>
+<meta name="description" content="Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/172-halting-problem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 172 · Part XI · Information &amp; Computation</p>
+  <h1>Halting problem</h1>
+  <p class="entry-date"><time>1936</time></p>
+  <div class="entry-expression proposition">No algorithm decides for every program whether it halts</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them. A yes-or-no answer about this one program would settle Goldbach’s conjecture.</p>
+<p>A general halting decider would give that answer, and every similar answer, for every program. The halting problem is the proof that no such decider exists. The impossibility is not about the current state of programming or hardware. It is a theorem, proved before electronic computers existed.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The sentence is a theorem with a precise scope: there is no Turing machine which, given a description of a machine <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> and an input <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>, always halts and answers yes exactly when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> halts on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>. The quantifier carries the content; the claim is about every candidate decider.</p>
+<p>Two readings have to be kept apart. About Turing machines it is proved, and the demonstration below gives the proof. About algorithms in general it is a corollary: identifying effective procedures with Turing machines is the Church–Turing thesis, so the corollary inherits the status of a thesis.</p>
+<p>What the statement does not say matters as much. It does not deny that large classes of programs can be analysed; it says that no single procedure answers for all pairs.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Undecidability is a proved absence, not a gap in present knowledge. “Nobody knows whether this program halts” and “no method can decide, in general, whether a program halts” are different claims, and only the second is the theorem.</p>
+<p>There is a partial method: run the program. If it halts, the run ends and the answer is yes. If it does not, the run continues and no answer arrives. The halting set is therefore computably enumerable, listable by a process that never stops. What cannot be done is the other half: a certificate of non-halting, in finite time, for every input.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> is a machine, identified with its finite description, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> is its input, a finite string. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>M</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle M,w\rangle</annotation></semantics></math> is a single string encoding both, which is what allows a machine to be handed a machine. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> is the halting set, the collection of encoded pairs whose machine halts. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> is the hypothetical decider, assumed to halt on every input and to answer correctly. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> is the machine constructed from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> in the proof, and the contradiction lies in the pair <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>C</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle C,C\rangle</annotation></semantics></math>.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Turing’s 1936 paper proved the result as a step towards the Entscheidungsproblem, Hilbert’s demand for a procedure deciding first-order validity. To show that no procedure decides validity he needed a precise model of procedure, and the machine supplied it. Undecidability of halting then gave him what he wanted.</p>
+<p>This paragraph is <strong>unverified for publication</strong>: the order of Turing’s arguments, his term for the diagonal machine and the later naming of the problem come from secondary accounts .</p>
+<p>The result was in the air. Gödel’s incompleteness theorem already implied that no consistent formal system settles every arithmetic question, and halting is one of them. Church’s lambda calculus reached an equivalent undecidability at the same time. What Turing added was a model close enough to mechanical procedure for the identification to be believed, which is why his formulation became standard.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Programs are data. Because a machine’s description is a finite string, it can be placed on a tape and read by another machine, including one that simulates it. The halting question therefore applies to machines themselves: does <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> halt when given its own description?</p>
+<p>That self-application is the mechanism. It turns a question about prediction into a question a machine can be made to ask about itself, with an answer arranged to contradict the prediction. Cantor used the same move against a claimed enumeration of the reals, and Gödel against a claimed complete proof procedure.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>The proof is a labelled argument, and every step is a construction rather than an appeal to difficulty.</p>
+<p>Suppose, for contradiction, that a machine <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> decides halting: on input <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>M</mi><mo>,</mo><mi>w</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle M,w\rangle</annotation></semantics></math> it halts and prints yes if <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> halts on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>, and prints no otherwise.</p>
+<p>Build a second machine <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>. On input <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>, it runs <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>M</mi><mo>,</mo><mi>M</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle M,M\rangle</annotation></semantics></math>. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> answers yes, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> enters a loop and never stops. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> answers no, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> halts immediately.</p>
+<p>Now run <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> on its own description, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>C</mi><mo>,</mo><mi>C</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle C,C\rangle</annotation></semantics></math>. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> says that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> halts on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>, then by the construction <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> loops, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> was wrong. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> says that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> loops, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> halts, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> was wrong again. Either answer is refuted, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> was assumed to be correct on every pair. No such <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> exists.</p>
+<p>It is worth seeing where the argument does not bite. Fix a number of steps <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>. The question “does <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> halt on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> within <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> steps” is decidable, by simulating <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> steps and watching. The impossibility comes from the absence of a bound, not from any inability to simulate. Every individual instance has a definite answer; what fails is a uniform method that finds it.</p>
+<h3 id="the-significance">The significance</h3>
+<p>No general termination checker can exist. Tools that prove programs terminate work on restricted classes or accept false alarms, and the restriction is not a temporary limitation of engineering. A type system that guarantees termination must reject some programs that do.</p>
+<p>The same argument rules out a perfect detector of malicious software: a program that decides whether an arbitrary binary misbehaves would decide halting, by wrapping the candidate in a harness that reports misbehaviour on non-termination. Real detectors trade coverage against false positives, which is a consequence of the theorem.</p>
+<p>The halting set also serves as the reference point for undecidability. Most negative results in the subject are proved by reducing a problem to it: show that a decider for your problem would decide halting, and the impossibility transfers.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/170/">170</a></strong> supplies the machine, and in particular the universal machine that can read a description and simulate it, without which the diagonal construction has nothing to work on. <strong><a href="/mw/w/171/">171</a></strong> is the thesis that turns the theorem about machines into a statement about algorithms. <strong><a href="/mw/w/173/">173</a></strong> is the same diagonal move carried out inside formal arithmetic, where it yields a true sentence that the system cannot prove rather than a set that no machine can decide.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The theorem limits prediction, not computation. Each program either halts or does not, and that fact holds whether or not anyone can find it out. What cannot exist is a method that answers for all programs in advance. The boundary runs between the individual case, which has an answer, and the general question, which has none.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>M</code></td><td>a Turing machine, or equivalently a program, identified by its finite description</td></tr>
+      <tr><td><code>w</code></td><td>the finite input string on which the machine is run</td></tr>
+      <tr><td><code>⟨M, w⟩</code></td><td>a single string encoding both the machine and its input, so that a machine can be given a machine as data</td></tr>
+      <tr><td><code>H</code></td><td>the halting set, the set of encoded pairs whose machine halts on its input</td></tr>
+      <tr><td><code>D</code></td><td>the supposed decision procedure that always halts and answers yes or no for any pair</td></tr>
+      <tr><td><code>C</code></td><td>the diagonal machine built from D, which halts exactly when D says it does not</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Turing, Alan M., <em>On Computable Numbers, with an Application to the Entscheidungsproblem</em>, 1936.</li>
+      <li>Church, Alonzo, <em>An Unsolvable Problem of Elementary Number Theory</em>, 1936.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/170/">170</a> · Turing machine</li>
+      <li><a href="/mw/w/171/">171</a> · Church–Turing thesis</li>
+      <li><a href="/mw/w/173/">173</a> · Gödel’s first incompleteness theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/172-halting-problem/">https://ericmourant.xyz/mw/wonders/172-halting-problem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/171/">← 171 Church–Turing thesis</a><a rel="next" href="/mw/w/173/">173 Gödel’s first incompleteness theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

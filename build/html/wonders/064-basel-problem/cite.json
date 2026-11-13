@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Basel problem",
+  "identifier": "064",
+  "description": "Add the reciprocals of the squares and something odd happens. The sum creeps upward: $1$ after one term, $1.4636$ after five, $1.5498$ after ten, $1.6350$ after a hundred, and it never passes $1.65$.",
+  "url": "https://ericmourant.xyz/mw/wonders/064-basel-problem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Σ_{n≥1} 1/n² = π²/6",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

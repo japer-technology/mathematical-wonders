@@ -71,7 +71,7 @@ editorial:
   gaps:
     - Born’s 1926 paper and the exact wording of the statistical interpretation need primary-source checking
     - the claim that Gleason’s theorem forces the Born form in dimension three and above needs a mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1143
+  word_count: 1145
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
   gaps:
     - the sketch of Gödel’s 1931 statement of the second theorem, and the exact form of his derivability assumptions, need primary-source checking
     - the claim that set theory proves the consistency of arithmetic needs a precise statement of the metatheory and a model-theory review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -152,7 +152,7 @@ general form: if $S$ proves that provability of $\phi$ implies $\phi$, then
 $S$ proves $\phi$. The second theorem is the case $\phi=\bot$.
 
 This paragraph is **unverified for publication**: the 1931 paper, the
-Hilbert–Bernays conditions and Löb’s note need bibliography records.
+Hilbert–Bernays conditions and Löb’s note have not yet been checked.
 
 ### The insight
 

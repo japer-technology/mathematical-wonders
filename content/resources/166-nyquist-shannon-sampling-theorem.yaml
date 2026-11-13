@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1928–1949'
   status: disputed
-  basis: unverified
+  basis: nyquist1928
   region: null
   also:
     - first: 1915
@@ -26,7 +26,7 @@ chronology:
       note: a sampling theorem stated in Russian
     - first: 1949
       who: Claude Shannon
-      basis: unverified
+      basis: shannon1949b
       status: attributed
       note: the information-theoretic form, in which the samples are the channel symbols
 
@@ -34,11 +34,11 @@ people:
   - name: Harry Nyquist
     role: author
     work: the rate of 1928, in an analysis of telegraph transmission
-    basis: unverified
+    basis: nyquist1928
   - name: Claude Shannon
     role: author
     work: the information-theoretic form of 1949
-    basis: unverified
+    basis: shannon1949b
   - name: E. T. Whittaker
     role: independent
     work: the interpolation formula of 1915

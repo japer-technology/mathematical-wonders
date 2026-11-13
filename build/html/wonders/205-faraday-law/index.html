@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>205 · Faraday’s law — 256 Mathematical Wonders</title>
+<meta name="description" content="Push a magnet towards a coil and the galvanometer needle jumps. Hold the magnet still, with the same field threading the same coil, and the needle falls back to zero.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/205-faraday-law/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 205 · Part XIII · Mechanics, Fields &amp; Classical Physics</p>
+  <h1>Faraday’s law</h1>
+  <p class="entry-date"><time>1831 · United States</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∮</mo><mi>E</mi><mo>⋅</mo><mi>d</mi><mi>l</mi><mo>=</mo><mi>−</mi><mi>d</mi><msub><mi mathvariant="normal">Φ</mi><mi>B</mi></msub><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\oint E\cdot dl = -d\Phi _{B}/dt</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Push a magnet towards a coil and the galvanometer needle jumps. Hold the magnet still, with the same field threading the same coil, and the needle falls back to zero. Nothing about the arrangement has changed except that it has stopped changing. Induction responds to rate, not to presence.</p>
+<p>The direction of the effect is the second surprise. The induced current always runs so as to oppose the change that produced it. Push the magnet in, and the coil pushes back. Pull it out, and the coil pulls it in. The opposition is not an extra rule bolted onto the law; it is carried by a minus sign, and that sign is what keeps the accounts balanced.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The display is an integral law. The left side is the circulation of the electric field around a closed loop: the work done on a unit charge carried once around it, called the induced electromotive force and measured in volts. The right side is the rate at which the magnetic flux through a spanning surface changes, with a minus sign.</p>
+<p>The flux is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="normal">Φ</mi><mi>B</mi></msub><mo>=</mo><mo>∫</mo><mi>B</mi><mo>⋅</mo><mi>d</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">\Phi_B=\int B\cdot dA</annotation></semantics></math> over any surface bounded by the loop. The surface is not unique and the answer does not depend on the choice, because <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∇</mi><mo>⋅</mo><mi>B</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\nabla\cdot B=0</annotation></semantics></math>: two spanning surfaces together enclose a volume with zero net flux.</p>
+<p>Two conditions matter. The loop must be closed, and the surface orientation must follow the traversal by the right-hand rule.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>A changing flux is a source of circulation. The electric field that it produces is not conservative: its integral around a closed path can be nonzero, so no scalar potential describes it globally. That is the durable change in the picture. Electrostatics is built on a potential; Faraday’s law says the electric field can curl, and a curl is exactly what drives charge around a circuit.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> is the electric field on the loop and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">dl</annotation></semantics></math> a line element along it. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Φ</mi><mi>B</mi></msub><annotation encoding="application/x-tex">\Phi_B</annotation></semantics></math> is the flux in webers, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> the field in tesla and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>A</mi></mrow><annotation encoding="application/x-tex">dA</annotation></semantics></math> the area element of the spanning surface. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="script">ℰ</mi><annotation encoding="application/x-tex">\mathcal{E}</annotation></semantics></math> denotes the electromotive force, the left-hand integral, in volts.</p>
+<p>In the worked example a rod of length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℓ</mi><annotation encoding="application/x-tex">\ell</annotation></semantics></math> moves at speed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> through a uniform field, so the flux changes at the rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>ℓ</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">B\ell v</annotation></semantics></math>; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℓ</mi><annotation encoding="application/x-tex">\ell</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math> are properties of the conductor, not of the field.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Faraday’s experiments of 1831 established the effect. He wound two coils on an iron ring, passed a current through one and watched a galvanometer on the other twitch at the moment the current was switched on and again, in the opposite direction, when it was switched off. A steady current produced nothing. In the United States, Joseph Henry reached similar results and published a little later.</p>
+<p>The mathematical form came later, from Franz Neumann and others in the 1840s, and the law became one of Maxwell’s four equations in the next decade. How much belongs to Faraday, who worked with lines of force and had no calculus of fields, and how much to his successors, needs the primary sources; this entry does not yet cite them.</p>
+<h3 id="the-insight">The insight</h3>
+<p>There are two mechanisms. When the rod slides, the charges inside it move through a magnetic field and feel a force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mi>v</mi><mo>×</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">qv\times B</annotation></semantics></math> along the rod: a motional electromotive force, in the frame of the rails. When the coil is stationary and the field changes, no charge moves through the field; the changing field produces a circulating electric field that pushes the charges: a transformer electromotive force.</p>
+<p>The flux rule does not distinguish them. It asks only how fast the flux changes, and returns the same number whether the field moved or the circuit did. That is why it is useful and why it can mislead: the microscopic cause depends on the frame, the flux does not. Lenz’s sign follows from energy. If the induced current assisted the change, a small push would generate current, the current would push harder, and energy would appear from nothing.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>A rod of length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℓ</mi><mo>=</mo><mn>0.20</mn></mrow><annotation encoding="application/x-tex">\ell=0.20</annotation></semantics></math> m slides at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>3.0</mn></mrow><annotation encoding="application/x-tex">v=3.0</annotation></semantics></math> m/s along two parallel rails separated by the same distance, in a uniform field <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">B=0.50</annotation></semantics></math> T perpendicular to the plane of the rails. The circuit is closed by a resistor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>0.15</mn></mrow><annotation encoding="application/x-tex">R=0.15</annotation></semantics></math> Ω.</p>
+<p>The area grows at rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℓ</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">\ell v</annotation></semantics></math>, so the flux grows at rate <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mi>ℓ</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">B\ell v</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="script">ℰ</mi><mo>=</mo><mi>−</mi><mfrac><mrow><mi>d</mi><msub><mi mathvariant="normal">Φ</mi><mi>B</mi></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mi>B</mi><mi>ℓ</mi><mi>v</mi><mo>=</mo><mi>−</mi><mo stretchy="false" form="prefix">(</mo><mn>0.50</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>3.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mn>0.30</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathcal{E}=-\frac{d\Phi_B}{dt}=-B\ell v=-(0.50)(0.20)(3.0)=-0.30\ \text{V}.</annotation></semantics></math></p>
+<p>The magnitude drives a current through the resistor:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="script">ℰ</mi><mo stretchy="false" form="prefix">|</mo></mrow><mi>R</mi></mfrac><mo>=</mo><mfrac><mn>0.30</mn><mn>0.15</mn></mfrac><mo>=</mo><mn>2.0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext><mo>,</mo><mspace width="2.0em"></mspace><mi>F</mi><mo>=</mo><mi>B</mi><mi>I</mi><mi>ℓ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.50</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>2.0</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.20</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">N</mtext><mi>.</mi></mrow><annotation encoding="application/x-tex">I=\frac{|\mathcal{E}|}{R}=\frac{0.30}{0.15}=2.0\ \text{A},
+\qquad
+F=BI\ell=(0.50)(2.0)(0.20)=0.20\ \text{N}.</annotation></semantics></math></p>
+<p>The force opposes the motion, as Lenz’s law requires. Now check the energy. The mechanical power needed to keep the rod moving is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>v</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.20</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>3.0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.60</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>2.0</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup><mo stretchy="false" form="prefix">(</mo><mn>0.15</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.60</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext><mo>,</mo></mrow><annotation encoding="application/x-tex">Fv=(0.20)(3.0)=0.60\ \text{W},
+\qquad
+I^2R=(2.0)^2(0.15)=0.60\ \text{W},</annotation></semantics></math></p>
+<p>so the work done against the magnetic force appears exactly as heat in the resistor. Nothing is lost or created; the generator transforms mechanical into electrical energy, and the minus sign makes the balance close.</p>
+<p>The total charge that flows while the rod moves a distance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\Delta x</annotation></semantics></math> is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi mathvariant="normal">Δ</mi><msub><mi mathvariant="normal">Φ</mi><mi>B</mi></msub><mi>/</mi><mi>R</mi><mo>=</mo><mi>B</mi><mi>ℓ</mi><mi mathvariant="normal">Δ</mi><mi>x</mi><mi>/</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">q=\Delta\Phi_B/R=B\ell\Delta x/R</annotation></semantics></math>. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>x</mi><mo>=</mo><mn>0.30</mn></mrow><annotation encoding="application/x-tex">\Delta x=0.30</annotation></semantics></math> m this is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.03</mn><mi>/</mi><mn>0.15</mn><mo>=</mo><mn>0.20</mn></mrow><annotation encoding="application/x-tex">0.03/0.15=0.20</annotation></semantics></math> C, independent of how fast the rod travels. A ballistic galvanometer can therefore measure a flux change without measuring speed.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The law is the principle of the generator. A coil of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> turns and area <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> rotating at angular speed <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ω</mi><annotation encoding="application/x-tex">\omega</annotation></semantics></math> in a field <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> has flux <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>B</mi><mi>A</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>ω</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">NBA\cos\omega t</annotation></semantics></math> and electromotive force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>B</mi><mi>A</mi><mi>ω</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>ω</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">NBA\omega\sin\omega t</annotation></semantics></math>; the sinusoid that comes out of a power station is this formula. Transformers use the same law with a changing current in one coil driving a changing flux in a shared core. Induction motors, eddy-current brakes, metal detectors and wireless chargers all depend on it.</p>
+<p>The conceptual consequence runs further. Because the induced field has a curl, no scalar potential describes it; the vector potential enters, and with it effects in regions where the field itself is zero. The Aharonov–Bohm experiment of 1960 detected such an effect in the phase of an electron interference pattern.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/203/">203</a></strong> contains this law as its third equation, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∇</mi><mo>×</mo><mi>E</mi><mo>=</mo><mi>−</mi><mi>∂</mi><mi>B</mi><mi>/</mi><mi>∂</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\nabla\times E=-\partial B/\partial t</annotation></semantics></math>, the local form of the same circulation. <strong><a href="/mw/w/206/">206</a></strong> supplies the force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mi>v</mi><mo>×</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">qv\times B</annotation></semantics></math> that pushes charges along the moving rod, so the motional case follows from the Lorentz force. <strong><a href="/mw/w/141/">141</a></strong> is the generalised Stokes theorem, which converts the circulation of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math> into the flux of its curl.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The law says that a steady magnetic field is invisible to a stationary circuit, and that only change counts. The minus sign is not decoration: it is the statement that the induced current pays for itself, and without it the first generator would have produced more energy than it consumed.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>E</code></td><td>the electric field along the loop, in volts per metre</td></tr>
+      <tr><td><code>dl</code></td><td>the vector line element of the loop, pointing along the chosen direction of traversal</td></tr>
+      <tr><td><code>Φ_B</code></td><td>the magnetic flux through a surface spanning the loop, in webers</td></tr>
+      <tr><td><code>B</code></td><td>the magnetic field, in tesla</td></tr>
+      <tr><td><code>dA</code></td><td>the vector area element of the spanning surface, oriented by the right-hand rule from the loop</td></tr>
+      <tr><td><code>t</code></td><td>time, in seconds</td></tr>
+      <tr><td><code>ℰ</code></td><td>the induced electromotive force, the line integral of E around the loop, in volts</td></tr>
+      <tr><td><code>v</code></td><td>the speed of a conductor moving through the field, in metres per second</td></tr>
+      <tr><td><code>ℓ</code></td><td>the length of the moving conductor that cuts the field, in metres</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Faraday, Michael, <em>Experimental researches in electricity</em>, 1832.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/203/">203</a> · Maxwell’s equations</li>
+      <li><a href="/mw/w/206/">206</a> · Lorentz force</li>
+      <li><a href="/mw/w/141/">141</a> · Generalised Stokes theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/205-faraday-law/">https://ericmourant.xyz/mw/wonders/205-faraday-law/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/204/">← 204 Gauss’s law</a><a rel="next" href="/mw/w/206/">206 Lorentz force →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

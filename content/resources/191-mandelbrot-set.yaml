@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1980'
   status: attributed
-  basis: unverified
+  basis: mandelbrot1980
   region: null
   also: []
 
@@ -19,15 +19,15 @@ people:
   - name: Benoit Mandelbrot
     role: author
     work: the study of the set in 1980
-    basis: unverified
+    basis: mandelbrot1980
   - name: Adrien Douady
     role: independent
     work: the 1982 proof that the set is connected, and the description of its complement
-    basis: unverified
+    basis: douadyhubbard1982
   - name: John Hubbard
     role: independent
     work: the same 1982 work with Douady
-    basis: unverified
+    basis: douadyhubbard1982
   - name: Mitsuhiro Shishikura
     role: independent
     work: the theorem that the boundary has Hausdorff dimension two

@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1012
+  word_count: 1016
   sections:
     - the-wonder
     - the-expression
@@ -69,7 +69,7 @@ editorial:
   gaps:
     - Cayley’s 1858 statement and Frobenius’s 1878 proof need primary-source checks
     - the adjugate proof sketch needs independent mathematical review, especially the coefficient comparison
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -136,7 +136,7 @@ should follow. William Rowan Hamilton had proved the four-dimensional case in
 his work on quaternions a few years earlier, which is why the theorem carries
 both names. The general proof came from Ferdinand Georg Frobenius in 1878. This
 passage is **unverified for publication**: the dates and attributions are
-standard, but no bibliography record yet supports them.
+standard, but the recorded works have not yet been checked against them.
 
 The gap between statement and proof is instructive. For a diagonalisable matrix
 the result is immediate, since $p_A(A)=Pp_A(D)P^{-1}$ and $p_A$ vanishes at each

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1801'
   status: attested
-  basis: unverified
+  basis: gauss1801
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Carl Friedrich Gauss
     role: author
     work: Disquisitiones Arithmeticae
-    basis: unverified
+    basis: gauss1801
     note: the symbol for congruence and the parenthetical "mod" are his
 
 places: []

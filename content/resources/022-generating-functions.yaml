@@ -10,8 +10,8 @@ chronology:
   last: 1748
   precision: year
   display: '1748'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: euler1748
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Leonhard Euler
     role: author
     work: the Introductio in analysin infinitorum
-    basis: unverified
+    basis: euler1748
     note: used the device systematically in 1748
   - name: Laplace
     role: author
     work: the Théorie analytique des probabilités
-    basis: unverified
+    basis: laplace1812
     note: the name is his, from 1812
   - name: Flajolet
     role: author

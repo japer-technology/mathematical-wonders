@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Modularity theorem",
+  "identifier": "095",
+  "description": "Count the points of $y^{2}+y=x^{3}-x^{2}-10x-20$ over the fields with 2, 3, 5, 7 and 13 elements. Including the point at infinity the counts are 5, 5, 5, 10 and 10.",
+  "url": "https://ericmourant.xyz/mw/wonders/095-modularity-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "elliptic curves over ℚ ↔ modular forms",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

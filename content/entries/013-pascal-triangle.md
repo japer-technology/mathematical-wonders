@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1111
+  word_count: 1117
   sections:
     - the-wonder
     - the-expression
@@ -63,9 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority relations among the Chinese, Persian and Arabic sources need bibliography records
+    - the priority relations among the Chinese, Persian and Arabic sources await a check against the sources the entry names
     - the induction step and the row-sum argument need independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -132,8 +132,7 @@ Al-Karaji described the addition rule in Baghdad. Pascal’s contribution was a
 systematic treatise, written in 1654 and published posthumously, which used the
 triangle to organise problems in probability and to run inductive arguments.
 The name “Pascal’s triangle” is a later convention. The priority claims among
-the earlier sources are contested in detail, and the dating here needs
-bibliography records before it can be treated as settled.
+the earlier sources are contested in detail, and the dating here awaits a check against the sources the entry names before it can be treated as settled.
 
 ### The insight
 

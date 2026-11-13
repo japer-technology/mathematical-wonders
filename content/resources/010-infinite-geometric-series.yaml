@@ -23,7 +23,7 @@ people:
   - name: Archimedes
     role: author
     work: the quadrature of the parabola
-    basis: unverified
+    basis: archimedes250bce
     note: summed a progression with ratio one quarter by exhaustion, without the modern concept of a limit
 
 places: []

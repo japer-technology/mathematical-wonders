@@ -51,7 +51,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1152
   sections:
     - the-wonder
     - the-expression
@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Viète, Girard and Newton attributions need bibliography records, including the 1591 and 1707 publication details
+    - the Viète, Girard and Newton attributions await a check against the recorded works, including the 1591 and 1707 publication details
     - the matrix paragraph needs a linear-algebra review to confirm the characteristic-polynomial convention used
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,7 +135,7 @@ statement in 1629 to roots of either sign and asserted the degree-$n$ pattern
 explicitly. Newton’s textbook of algebra, published in 1707, gave the general rule
 that now carries Viète’s name.
 
-**These dates and attributions need bibliography records before publication**, and so
+**These dates and attributions await a check against the recorded works before publication**, and so
 does the claim that the naming convention is later than the mathematics. What is not
 in doubt is the direction of travel: the identities became more general as the number
 system and the notation widened, not as the algebra was discovered.

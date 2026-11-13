@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1148
   sections:
     - the-wonder
     - the-expression
@@ -74,7 +74,7 @@ editorial:
   gaps:
     - the link between a full rotation and particle exchange is presented as a heuristic, and the field-theoretic proof needs specialist review
     - the two-dimensional anyon exception and the fractional quantum Hall realisation need an independent check
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -152,8 +152,7 @@ theorem together with Lorentz invariance.
 The exceptions came later. In two spatial dimensions the exchange loop cannot
 always be contracted, and particles with fractional statistics, called anyons, are
 possible; they are realised in fractional quantum Hall systems. The dates above
-are **unverified for publication**; the pilot cannot add bibliography records that
-would settle them.
+are **unverified for publication**; those works have not yet been checked in detail.
 
 ### The insight
 

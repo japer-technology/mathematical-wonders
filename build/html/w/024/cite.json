@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Catalan numbers",
+  "identifier": "024",
+  "description": "A convex hexagon can be cut into four triangles by three diagonals that do not cross, and there are fourteen ways to do it.",
+  "url": "https://ericmourant.xyz/mw/wonders/024-catalan-numbers/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Cₙ = (1/(n+1)) C(2n,n)",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

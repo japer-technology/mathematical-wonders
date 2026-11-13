@@ -70,7 +70,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1067
+  word_count: 1071
   sections:
     - the-wonder
     - the-expression
@@ -83,9 +83,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1879 and 1884 publications by Stefan and Boltzmann, and the earlier cooling data behind them, need bibliography records before the attribution can be treated as settled
+    - the 1879 and 1884 publications by Stefan and Boltzmann, and the earlier cooling data behind them, await a check against the recorded works before the attribution can be treated as settled
     - the numerical agreement between the calculated and measured constant should be checked against a stated CODATA release rather than asserted
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -161,7 +161,7 @@ relate one thermal quantity to another.
 
 The constant became computable in 1900, when Planck’s spectral distribution made
 the radiation field a countable set of oscillators. Dates and priority details
-need bibliography records before this account can be treated as final.
+await a check against the recorded works before this account can be treated as final.
 
 ### The insight
 

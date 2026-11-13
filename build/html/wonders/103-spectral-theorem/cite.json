@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Spectral theorem",
+  "identifier": "103",
+  "description": "Set a rigid body spinning. It turns steadily about some axes and wobbles about others, and the steady axes are perpendicular to one another.",
+  "url": "https://ericmourant.xyz/mw/wonders/103-spectral-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "self-adjoint operator ⇒ orthogonal eigenbasis",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

@@ -30,12 +30,12 @@ people:
     note: wrote of the array in Persia in the same period
   - name: Al-Karaji
     role: author
-    basis: unverified
+    basis: alkaraji1010
     note: described the addition rule in Baghdad
   - name: Pascal
     role: author
     work: the systematic treatise, written in 1654 and published posthumously
-    basis: unverified
+    basis: pascal1665
     note: used the triangle to organise problems in probability and to run inductive arguments
 
 places:

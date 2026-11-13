@@ -66,8 +66,8 @@ editorial:
     - the-reflection
   gaps:
     - the claim that Brownian paths have infinite variation is asserted from the divergence of the expected variation, not proved path by path
-    - the Brown, Bachelier, Einstein, Wiener, Itô and Black–Scholes attributions rest on secondary accounts that are not yet recorded as bibliography entries
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Brown, Bachelier, Einstein, Wiener, Itô and Black–Scholes attributions rest on secondary accounts that have not yet been checked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

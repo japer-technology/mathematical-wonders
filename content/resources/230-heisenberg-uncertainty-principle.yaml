@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1927–1929'
   status: attributed
-  basis: unverified
+  basis: heisenberg1927
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Werner Heisenberg
     role: author
     work: the 1927 paper arguing from thought experiments about measurement
-    basis: unverified
+    basis: heisenberg1927
     note: the argument is heuristic and its details depend on the instrument imagined
   - name: Earle Kennard
     role: independent
     work: the proof of the inequality
-    basis: unverified
+    basis: kennard1927
   - name: Hermann Weyl
     role: independent
     work: the proof of the inequality

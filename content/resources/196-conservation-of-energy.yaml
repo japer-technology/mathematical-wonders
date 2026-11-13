@@ -10,8 +10,8 @@ chronology:
   last: 1847
   precision: year
   display: '1847'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: helmholtz1847
   region: null
   also:
     - first: 1680
@@ -31,7 +31,7 @@ people:
     basis: unverified
   - name: Hermann von Helmholtz
     role: author
-    basis: unverified
+    basis: helmholtz1847
     note: stated the general principle in 1847
   - name: Emmy Noether
     role: author

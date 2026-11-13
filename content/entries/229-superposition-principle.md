@@ -71,7 +71,7 @@ editorial:
   gaps:
     - the claim that superposition entered as a corollary of linearity rather than as a separate postulate needs a history-of-physics source
     - the two-slit numbers are illustrative and are not tied to a specific published experiment
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

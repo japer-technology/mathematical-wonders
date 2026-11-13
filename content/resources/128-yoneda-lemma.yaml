@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1950s'
   status: attributed
-  basis: unverified
+  basis: yoneda1954
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Nobuo Yoneda
     role: author
     note: published the lemma bearing his name in the 1950s; exact dates and original wording are unverified
-    basis: unverified
+    basis: yoneda1954
 
 places: []
 

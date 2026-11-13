@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -75,7 +75,7 @@ editorial:
     - the emission argument follows Einstein’s 1905 paper in outline but the exact wording and title translation need a source record
     - the numerical mass defect uses a round figure of 200 MeV per fission and should be checked against evaluated nuclear data
     - the claim about the proton mass budget needs a particle-physics review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -154,7 +154,7 @@ Einstein wrote the conclusion in words, as a body losing energy $L$ losing
 mass $L/c^2$. The compact form $E=mc^2$ belongs to later exposition. Nuclear
 experiments in the 1930s confirmed that reaction products fall short of the
 starting masses by the amount the released energy requires. The
-details of the 1905 paper need a bibliography record.
+details of the 1905 paper await a check against the recorded works.
 
 ### The insight
 

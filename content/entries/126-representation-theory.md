@@ -81,9 +81,9 @@ editorial:
     - the-reflection
   gaps:
     - the statement that two representations of a finite group with the same character are isomorphic is used without proof and needs the orthogonality relations
-    - the Frobenius, Burnside and Dedekind attributions, and the claim about the word Darstellung, need checking against bibliography records
+    - the Frobenius, Burnside and Dedekind attributions, and the claim about the word Darstellung, need checking against the recorded works
     - the chemical and particle-physics examples are named without sources
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

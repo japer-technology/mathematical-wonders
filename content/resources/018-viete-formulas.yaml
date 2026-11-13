@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1591'
   status: attributed
-  basis: unverified
+  basis: viete1591
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: François Viète
     role: author
     work: a treatise on the new symbolic analysis
-    basis: unverified
+    basis: viete1591
     note: published the relations in 1591
   - name: Albert Girard
     role: independent
     work: the extension to roots of either sign
-    basis: unverified
+    basis: girard1629
     note: extended the statement in 1629 and asserted the degree n pattern
   - name: Newton
     role: populariser

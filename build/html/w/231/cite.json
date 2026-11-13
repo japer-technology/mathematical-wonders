@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Canonical commutation relation",
+  "identifier": "231",
+  "description": "A classical state is a point in phase space. Give a particle’s position and momentum and, in principle, you have said everything about it.",
+  "url": "https://ericmourant.xyz/mw/wonders/231-canonical-commutation-relation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "[x,p]=iħ",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

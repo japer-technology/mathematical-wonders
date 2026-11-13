@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>150 · Poisson distribution — 256 Mathematical Wonders</title>
+<meta name="description" content="Count the alpha particles a gram of radium emits in a short window, the calls reaching a switchboard in a minute, or the misprints on a page. None of these has a natural number of trials.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/150-poisson-distribution/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 150 · Part X · Probability &amp; Statistics</p>
+  <h1>Poisson distribution</h1>
+  <p class="entry-date"><time>1837</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup><msup><mi>λ</mi><mi>k</mi></msup><mi>/</mi><mi>k</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">P(X=k)=e^{-\lambda}\lambda ^{k}/k!</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Count the alpha particles a gram of radium emits in a short window, the calls reaching a switchboard in a minute, or the misprints on a page. None of these has a natural number of trials. There is no n to fix and no p to estimate, only a rate, and yet one number determines the entire distribution of counts. The Poisson law produces it as a limit of the binomial in which the opportunities multiply without bound while the chance at each shrinks, so that the product of the two stays fixed. What survives the limit is a formula containing only that product.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The display is a probability mass function, and its support is infinite: k runs through the non-negative integers, so the mass function must sum to one over an infinite series. The parameter λ is the expected count in the interval, which is what “rate” means here.</p>
+<p>Each part has a job. The factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup><annotation encoding="application/x-tex">e^{-\lambda}</annotation></semantics></math> normalises the series, since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>∑</mo><mrow><mi>k</mi><mo>≥</mo><mn>0</mn></mrow></msub><msup><mi>λ</mi><mi>k</mi></msup><mi>/</mi><mi>k</mi><mi>!</mi><mo>=</mo><msup><mi>e</mi><mi>λ</mi></msup></mrow><annotation encoding="application/x-tex">\sum_{k\ge0}\lambda^{k}/k!=e^{\lambda}</annotation></semantics></math>. The factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mi>k</mi></msup><mi>/</mi><mi>k</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">\lambda^{k}/k!</annotation></semantics></math> is the weight of the count k, and the factorial grows fast enough to make the series converge. The conditions are those of a Poisson process: events in disjoint intervals are independent, the rate is constant in time, two events cannot occur at the same instant, and the distribution of the count depends only on the length of the interval. If the rate is r per unit time and the interval has length t, then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mi>r</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\lambda=rt</annotation></semantics></math>.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>λ is both the mean and the scale. Doubling the window doubles λ and shifts the distribution, but its shape relative to the mean stays put. The Poisson is what many opportunities, each unlikely, look like when the opportunities are too numerous to count.</p>
+<p>That economy is also the model’s blind spot. At a given λ it cannot distinguish a thousand trials at one in a thousand from a million trials at one in a million. When that distinction matters, as it does in insurance underwriting, the Poisson is the wrong description even when it fits the counts.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>X is the count of events in the interval and k is a value it takes, a non-negative integer. λ is the expected count, positive, measured in events per interval; it is a number, not a rate per unit time unless the interval has unit length. e is the base of natural logarithms. k! is the factorial of k, the product of the integers from 1 to k, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mi>!</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0!=1</annotation></semantics></math> because an empty product is 1. The support is written ℕ₀. The notation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>∼</mo><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi></mrow><mo stretchy="false" form="prefix">(</mo><mi>λ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">X\sim\mathrm{Poisson}(\lambda)</annotation></semantics></math> records the distribution.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Poisson’s name attaches to a book of 1837 on the probability of judicial decisions, where the law appears as a limit of the binomial in a problem about convictions. The distribution was incidental to the book’s argument and drew little attention for decades.</p>
+<p>Bortkiewicz, in 1898, gave it the name “law of small numbers” and illustrated it with counts of soldiers killed by horse kicks in Prussian army corps, a table that became the standard demonstration. The counts are usually quoted without the caveats that belong to them, and the original should be consulted before any of its numbers are repeated. The use of the law for arrivals, decays and failures belongs to the twentieth century, when the Poisson process became an object of study in its own right.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The limit is a product of three convergences, each elementary and each taken at fixed k. Put <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mi>λ</mi><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">p=\lambda/n</annotation></semantics></math> in the binomial and divide the combinatorial factor by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mi>k</mi></msup><annotation encoding="application/x-tex">n^{k}</annotation></semantics></math>: what remains is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>⋯</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><msup><mi>n</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">n(n-1)\cdots(n-k+1)/n^{k}</annotation></semantics></math>, which tends to 1 and leaves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mi>k</mi></msup><mi>/</mi><mi>k</mi><mi>!</mi></mrow><annotation encoding="application/x-tex">\lambda^{k}/k!</annotation></semantics></math>. The factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mi>/</mi><mi>n</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">(1-\lambda/n)^{n}</annotation></semantics></math> tends to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup><annotation encoding="application/x-tex">e^{-\lambda}</annotation></semantics></math>, and the leftover <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>λ</mi><mi>/</mi><mi>n</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mi>k</mi></mrow></msup></mrow><annotation encoding="application/x-tex">(1-\lambda/n)^{-k}</annotation></semantics></math> tends to 1. Multiply them and the Poisson formula appears.</p>
+<p>What matters is what the limit forgets. Only the product survives; n and p vanish separately. That is why one law describes radium decays and misprints alike, and why no Poisson count can recover the number of opportunities that produced it.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Numbers make the limit concrete. Take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">n=1{,}000</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>0.003</mn></mrow><annotation encoding="application/x-tex">p=0.003</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mi>n</mi><mi>p</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\lambda=np=3</annotation></semantics></math>. The binomial gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.997</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>1000</mn></msup><mo>≈</mo><mn>0.04956</mn></mrow><annotation encoding="application/x-tex">P(X=0)=(0.997)^{1000}\approx0.04956</annotation></semantics></math> against <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>≈</mo><mn>0.04979</mn></mrow><annotation encoding="application/x-tex">e^{-3}\approx0.04979</annotation></semantics></math> for the Poisson. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=2</annotation></semantics></math> the two values are</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>≈</mo><mn>0.22415</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>P</mi><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>≈</mo><mn>0.22404</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">P_{\mathrm{Bin}}(X=2)\approx0.22415,
+\qquad
+P_{\mathrm{Pois}}(X=2)\approx0.22404,</annotation></semantics></math></p>
+<p>which agree to three decimal places where the mass is concentrated.</p>
+<p>When λ is a whole number the distribution has two modes. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\lambda=3</annotation></semantics></math>,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>9</mn><mn>2</mn></mfrac><msup><mi>e</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">P(X=2)=\frac{9}{2}e^{-3}=P(X=3),</annotation></semantics></math></p>
+<p>because the ratio <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>=</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(X=k)/P(X=k-1)</annotation></semantics></math> equals <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\lambda/k</annotation></semantics></math>, which exceeds 1 while <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&lt;</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">k&lt;\lambda</annotation></semantics></math> and falls below it afterwards. For λ = 3 the ratio is exactly 1 at k = 3. In numbers, the successive ratios are 3, 3/2, 1 and 3/4 as k runs from 1 to 4, rising while the count is below the rate and falling once it is above.</p>
+<p>Both moments equal λ. The mean follows from the series by shifting the index: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><mi>k</mi><msup><mi>λ</mi><mi>k</mi></msup><mi>/</mi><mi>k</mi><mi>!</mi><mo>=</mo><mi>λ</mi><mo>∑</mo><msup><mi>λ</mi><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>!</mi><mo>=</mo><mi>λ</mi><msup><mi>e</mi><mi>λ</mi></msup></mrow><annotation encoding="application/x-tex">\sum k\lambda^{k}/k!=\lambda\sum\lambda^{k-1}/(k-1)!=\lambda e^{\lambda}</annotation></semantics></math>, and multiplying by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>λ</mi></mrow></msup><annotation encoding="application/x-tex">e^{-\lambda}</annotation></semantics></math> leaves λ. The same shift gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msup><mi>λ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">E[X(X-1)]=\lambda^{2}</annotation></semantics></math>, so the variance is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mn>2</mn></msup><mo>+</mo><mi>λ</mi><mo>−</mo><msup><mi>λ</mi><mn>2</mn></msup><mo>=</mo><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda^{2}+\lambda-\lambda^{2}=\lambda</annotation></semantics></math>.</p>
+<p>Counts from independent sources add. If X has rate 2 and Y has rate 3, the convolution over all ways of splitting a total of 4 gives 0.17547, which is exactly the Poisson value at λ = 5.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The Poisson is the default model for counts of arrivals and rare events: calls, component failures, particles, insurance claims, misprints, mutations. Additivity makes it the natural count law inside a Poisson process, and that process is the scaffolding of queueing theory and of continuous-time Markov chains.</p>
+<p>Its most useful property in practice is the one most often violated. Variance equals mean, so a dataset whose variance sits well above its mean is overdispersed and the model is misspecified. Insurance claims and biological counts usually are, which is why the negative binomial is preferred there. A model that predicts the shape of its own failure is worth more than one that merely fits.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/149/">149</a></strong> is the parent: the Poisson is the binomial limit taken with np held fixed. <strong><a href="/mw/w/151/">151</a></strong> takes over when λ is large, since the standardised count approaches the normal. <strong><a href="/mw/w/063/">063</a></strong> supplies Stirling’s approximation, which turns k! into the exponential factors that make the Poisson’s large-k behaviour readable.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The law is a statement about what can be counted when the opportunities cannot be. Its authority comes not from fitting everything but from saying, in one line, how much variation a pure rate should produce — and therefore what it means when the data vary more.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>X</code></td><td>the number of events counted in a fixed interval</td></tr>
+      <tr><td><code>k</code></td><td>a particular count, a non-negative integer</td></tr>
+      <tr><td><code>λ</code></td><td>the expected number of events in the interval, equal to the rate multiplied by the length of the interval</td></tr>
+      <tr><td><code>e</code></td><td>the base of natural logarithms, approximately 2.71828</td></tr>
+      <tr><td><code>k!</code></td><td>the factorial of k, the product of all integers from 1 to k, with 0! defined as 1</td></tr>
+      <tr><td><code>ℕ₀</code></td><td>the non-negative integers, the support of the distribution</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Poisson, Sim{\&#x27;e}on Denis, <em>Recherches sur la probabilit{\&#x27;e} des jugements en mati{\`e}re criminelle et en mati{\`e}re civile, pr{\&#x27;e}c{\&#x27;e}d{\&#x27;e}es des r{\`e}gles g{\&#x27;e}n{\&#x27;e}rales du calcul des probabilit{\&#x27;e}s</em>, 1837.</li>
+      <li>Bortkiewicz, Ladislaus von, <em>Das Gesetz der kleinen Zahlen</em>, 1898.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/149/">149</a> · Binomial distribution</li>
+      <li><a href="/mw/w/151/">151</a> · Normal distribution</li>
+      <li><a href="/mw/w/063/">063</a> · Stirling’s approximation</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/150-poisson-distribution/">https://ericmourant.xyz/mw/wonders/150-poisson-distribution/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/149/">← 149 Binomial distribution</a><a rel="next" href="/mw/w/151/">151 Normal distribution →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Shannon entropy",
+  "identifier": "161",
+  "description": "A message that arrives exactly as expected tells its receiver nothing they did not already have. A message that could have been any of a thousand things tells them a great deal.",
+  "url": "https://ericmourant.xyz/mw/wonders/161-shannon-entropy/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "H(X)=-Σ p(x)log₂p(x)",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

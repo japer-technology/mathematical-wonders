@@ -81,7 +81,7 @@ editorial:
     - the 1837 date and the description of Dirichlet’s introduction of characters rest on secondary sources not yet recorded in research/references.bib
     - the statement that the case of modulus four can be settled elementarily needs checking against a standard textbook treatment
     - the prime counts modulo four at each range should be recomputed independently of the script used here
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

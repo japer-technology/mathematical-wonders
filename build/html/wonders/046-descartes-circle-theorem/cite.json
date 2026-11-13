@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Descartes’ circle theorem",
+  "identifier": "046",
+  "description": "Three coins pushed together so that each touches the other two leave a curved triangular gap, and the coin that fills it has a radius a little under a sixth of theirs.",
+  "url": "https://ericmourant.xyz/mw/wonders/046-descartes-circle-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "(k₁+k₂+k₃+k₄)² = 2(k₁²+k₂²+k₃²+k₄²)",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

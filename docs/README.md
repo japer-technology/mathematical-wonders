@@ -16,6 +16,7 @@ is `README.md`; this page is the map.
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
 | [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |
 | [`08-corpus-enhancement-plan.md`](08-corpus-enhancement-plan.md) | Proposed research, writing and review programme for bringing every entry to exemplar depth |
+| [`10-web-and-views.md`](10-web-and-views.md) | The view layer: entry and part pages, citations, sitemap, search index, dataset — and how to add a view |
 | [`brainstorm/00-overview.md`](brainstorm/00-overview.md) | What the programme is: digital resources first, with the few print-form changes priced separately |
 | [`brainstorm/plan.md`](brainstorm/plan.md) | **The programme that sequences all of it**: augment the record, compile the views, with gates and costs |
 | [`../design/DESIGN.md`](../design/DESIGN.md) | Typography, colour, grid, poster and cover specifications |
@@ -27,7 +28,7 @@ is `README.md`; this page is the map.
 make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~1.5 s
 make status     # what exists, and how big it is
-make validate   # 1,308 checks: structure, notation, references, records, artefacts
+make validate   # 1,295 checks: structure, notation, references, records, artefacts
 make all        # every publication format
 ```
 

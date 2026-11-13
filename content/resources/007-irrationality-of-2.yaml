@@ -31,7 +31,7 @@ people:
   - name: Dedekind
     role: author
     work: the construction of the reals by cuts
-    basis: unverified
+    basis: dedekind1872
     note: published in 1872, as the entry states, and giving the same diagnosis in set-theoretic language
 
 places: []

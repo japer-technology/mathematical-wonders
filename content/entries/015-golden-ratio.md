@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1064
+  word_count: 1070
   sections:
     - the-wonder
     - the-expression
@@ -63,9 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the name and the details of Pacioli’s text need bibliography records
+    - the attribution of the name and the details of Pacioli’s text await a check against the sources the entry names
     - the fixed-point convergence argument needs independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -130,7 +130,7 @@ usually traced to the nineteenth century, and the Greek letter came later
 still. Luca Pacioli’s De divina proportione, printed in the early sixteenth
 century, gave the ratio a theological reading that the mathematics does not
 require. The attribution of the modern name and the details of Pacioli’s text
-need bibliography records before this paragraph can be treated as final; the
+await a check against the sources the entry names before this paragraph can be treated as final; the
 mathematics does not depend on them.
 
 ### The insight

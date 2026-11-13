@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1931–1940'
   status: attributed
-  basis: unverified
+  basis: pauli1940
   region: null
   also:
     - first: 1939
       who: Markus Fierz
-      basis: unverified
+      basis: fierz1939
       status: attributed
       note: related conclusions reached a year before the proof
 
@@ -24,7 +24,7 @@ people:
   - name: Wolfgang Pauli
     role: author
     work: the proof of 1940
-    basis: unverified
+    basis: pauli1940
   - name: Paul Ehrenfest
     role: author
     work: the 1931 argument with Oppenheimer on molecular wavefunctions and nuclear spin
@@ -36,7 +36,7 @@ people:
   - name: Markus Fierz
     role: author
     work: the related conclusions of 1939
-    basis: unverified
+    basis: fierz1939
 
 places: []
 

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Normal distribution",
+  "identifier": "151",
+  "description": "The function $e^{-x^{2}}$ has no elementary antiderivative. Every integral of it between finite limits has to be computed numerically.",
+  "url": "https://ericmourant.xyz/mw/wonders/151-normal-distribution/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f(x)=1/(σ√(2π)) e^{-(x-μ)²/(2σ²)}",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "LU decomposition",
+  "identifier": "105",
+  "description": "Elimination throws information away. Each step computes a multiplier, uses it to clear an entry, then discards it; only the surviving triangular array is kept.",
+  "url": "https://ericmourant.xyz/mw/wonders/105-lu-decomposition/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "A=LU",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

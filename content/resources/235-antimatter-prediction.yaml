@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1928–1933'
   status: attributed
-  basis: unverified
+  basis: dirac1928a
   region: null
   also:
     - first: 1933
@@ -24,12 +24,12 @@ people:
   - name: Paul Dirac
     role: author
     work: the negative-energy solutions of 1928 and the hole theory of 1930
-    basis: unverified
+    basis: dirac1931
     note: the hole was first identified with the proton, then with a particle of the electron mass
   - name: Carl Anderson
     role: independent
     work: the cloud-chamber tracks of 1932
-    basis: unverified
+    basis: anderson1932
   - name: Patrick Blackett
     role: independent
     work: the confirmation of 1933

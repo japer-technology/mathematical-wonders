@@ -78,7 +78,7 @@ editorial:
   gaps:
   - the 1871 date for Dedekind’s ideals and the relation to Kummer’s ideal numbers need checking against the sources
   - the irreducibility argument in the demonstration is written for one ring only and needs independent review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

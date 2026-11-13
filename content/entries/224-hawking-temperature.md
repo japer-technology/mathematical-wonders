@@ -67,7 +67,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1132
+  word_count: 1137
   sections:
     - the-wonder
     - the-expression
@@ -80,10 +80,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Hawking’s 1974 and 1975 papers and the Euclidean argument of Gibbons and Hawking are cited from memory and need bibliography records
+    - Hawking’s 1974 and 1975 papers and the Euclidean argument of Gibbons and Hawking are cited from memory and have not been checked against the recorded works
     - no observation of Hawking radiation exists; the entry must not be read as reporting a measured effect
     - the numerical lifetime uses the blackbody approximation and omits greybody factors, which change it by factors of order unity
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,8 +160,8 @@ as conceptual. It made the analogy between black hole mechanics and thermodynami
 into an identity, which meant a black hole must have entropy, which Bekenstein
 had already argued. A Euclidean argument by Gibbons and Hawking later reproduced
 the temperature from the periodicity of imaginary time, with no mode counting at
-all. The historical detail in this section is **unverified for publication** and
-needs primary sources.
+all. The historical detail in this section is **unverified for publication** and has
+not yet been checked against primary sources.
 
 ### The insight
 

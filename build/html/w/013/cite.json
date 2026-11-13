@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Pascal’s triangle",
+  "identifier": "013",
+  "description": "The triangle is usually drawn as a pyramid, but its rule is local: each entry is the sum of the two entries above it, with ones along the edges.",
+  "url": "https://ericmourant.xyz/mw/wonders/013-pascal-triangle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Roots of unity",
+  "identifier": "070",
+  "description": "An equation of degree $n$ is allowed $n$ solutions, and usually has fewer. The equation $z^n=1$ has all $n$ of them, distinct, and they are not scattered. They sit at equal angles on the unit circle, at the vertices of a regular $n$-gon.",
+  "url": "https://ericmourant.xyz/mw/wonders/070-roots-of-unity/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "zⁿ=1",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

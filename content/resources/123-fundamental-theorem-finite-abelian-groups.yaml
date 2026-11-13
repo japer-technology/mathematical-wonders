@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1878'
   status: attributed
-  basis: unverified
+  basis: frobeniusstickelberger1878
   region: null
   also: []
 
@@ -20,11 +20,11 @@ people:
     role: author
     work: a paper of 1878 on groups of commuting elements
     note: the classification is usually credited to Frobenius and Stickelberger jointly
-    basis: unverified
+    basis: frobeniusstickelberger1878
   - name: Stickelberger
     role: author
     work: a paper of 1878 on groups of commuting elements
-    basis: unverified
+    basis: frobeniusstickelberger1878
   - name: Kronecker
     role: independent
     note: proved related results a few years earlier; the boundary between the contributions is not sharp

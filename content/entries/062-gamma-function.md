@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1046
+  word_count: 1045
   sections:
     - the-wonder
     - the-expression
@@ -70,7 +70,7 @@ editorial:
     - the dates of Euler’s letters to Goldbach and the attribution of the letter gamma to Legendre need primary sources before this history can be published
     - the uniqueness claim rests on the Bohr–Mollerup theorem, whose original statement and date are not yet checked
     - the last step of the half-integer evaluation cites the Gaussian integral without deriving it
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +144,7 @@ integral above. The letter $\Gamma$ and the shift built into it are usually
 credited to Legendre, early in the nineteenth century. Gauss, working at the
 same time, used a function $\Pi$ with $\Pi(n)=n!$ and so avoided the shift, and
 Weierstrass later gave a product that makes the poles explicit. The chronology of
-the notation needs bibliography records that this pilot cannot add.
+the notation awaits a check against the recorded works.
 
 ### The insight
 

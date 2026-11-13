@@ -10,8 +10,8 @@ chronology:
   last: 1545
   precision: year
   display: '1545'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: cardano1545
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Gerolamo Cardano
     role: author
     work: Ars Magna
-    basis: unverified
+    basis: cardano1545
     note: printed the first published account of square roots of negative quantities in 1545 and treated them as useless
   - name: Rafael Bombelli
     role: author
     work: L'Algebra
-    basis: unverified
+    basis: bombelli1572
     note: gave the rules for calculating with them and the first serious use of them to extract a real root from an irreducible cubic, in 1572
   - name: René Descartes
     role: critic

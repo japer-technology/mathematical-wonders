@@ -59,7 +59,7 @@ accessibility:
   status: missing
 editorial:
   imported: false
-  word_count: 926
+  word_count: 928
   sections:
     - the-wonder
     - the-expression
@@ -72,9 +72,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary sources for Bell’s 1964 paper, CHSH and modern loophole-free experiments need bibliography records outside this content-only pilot
+    - primary sources for Bell’s 1964 paper, CHSH and modern loophole-free experiments have not yet been checked
     - an independent quantum-foundations review is required for the assumptions behind the CHSH formulation
     - the display-equation descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -141,8 +142,7 @@ for opposite spin values, two detector outputs or any binary result.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot may not add the required bibliography. John Bell derived his original
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. John Bell derived his original
 inequality in 1964, turning an argument about quantum completeness into a proposed
 experimental distinction. The later CHSH form made a particularly practical
 inequality for laboratory tests. Experiments by several groups progressively closed

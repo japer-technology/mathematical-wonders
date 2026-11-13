@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1961–1982'
   status: attributed
-  basis: unverified
+  basis: landauer1961
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Rolf Landauer
     role: author
     work: the argument of 1961, made at IBM, that only logically irreversible operations must dissipate
-    basis: unverified
+    basis: landauer1961
   - name: Charles Bennett
     role: author
     work: the constructive half of the argument in 1982, arranging computation so that every step but discarding information is reversible
-    basis: unverified
+    basis: bennett1982
 
 places: []
 

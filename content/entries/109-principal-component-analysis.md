@@ -52,7 +52,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1116
+  word_count: 1120
   sections:
     - the-wonder
     - the-expression
@@ -67,7 +67,7 @@ editorial:
   gaps:
     - Pearson’s 1901 paper and Hotelling’s 1933 paper need to be checked before the discovery section is final
     - the statistical reading needs review by a statistician, since the entry proves a theorem about a matrix and not a claim about a population
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,9 +139,8 @@ plane of closest fit to a system of points in many dimensions. Harold Hotelling
 gave it the form and the name used now in 1933, in a paper on analysing a
 complex of statistical variables. The same construction appears in probability
 as the Karhunen–Loève expansion, and in numerical analysis as the singular value
-decomposition of the data matrix, which is how it is computed. This passage is
-**unverified for publication**: the attributions are standard, but no
-bibliography record yet supports the dates.
+decomposition of the data matrix, which is how it is computed. This passage is **unverified for publication**: the attributions are standard,
+but the recorded works have not yet been checked against the dates.
 
 What changed after 1933 was not the mathematics but the cost. The method became
 routine when data sets with thousands of columns became routine.

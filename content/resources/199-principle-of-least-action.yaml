@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1744'
   status: attributed
-  basis: unverified
+  basis: maupertuis1744
   region: null
   also:
     - first: 1660
@@ -27,7 +27,7 @@ people:
     note: turned the quickest route for light into a rule for optics
   - name: Pierre Louis Maupertuis
     role: author
-    basis: unverified
+    basis: maupertuis1744
     note: proposed a principle of least action for matter in 1744
   - name: Leonhard Euler
     role: author

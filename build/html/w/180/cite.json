@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Green’s functions",
+  "identifier": "180",
+  "description": "A point source is an impossibility taken seriously. Put a finite charge into a space of no width and the density is infinite; no function has that graph.",
+  "url": "https://ericmourant.xyz/mw/wonders/180-green-functions/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "L G(x,x′)=δ(x-x′)",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

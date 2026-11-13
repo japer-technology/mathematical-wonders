@@ -73,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the letter Z and the term Zustandssumme to a particular author needs bibliography records
+    - the attribution of the letter Z and the term Zustandssumme to a particular author awaits a check against the recorded works
     - the derivation assumes weak coupling to a reservoir and needs a reviewer’s note on that idealisation
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

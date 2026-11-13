@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1935'
   status: attested
-  basis: unverified
+  basis: hall1935
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Philip Hall
     role: author
     work: "On representatives of subsets"
-    basis: unverified
+    basis: hall1935
     note: published the result in 1935
   - name: Frobenius
     role: independent

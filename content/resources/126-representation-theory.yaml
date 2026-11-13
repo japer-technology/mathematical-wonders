@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1890s'
   status: attributed
-  basis: unverified
+  basis: frobenius1896
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Ferdinand Georg Frobenius
     role: author
     note: created the character theory of finite groups in the 1890s
-    basis: unverified
+    basis: frobenius1896
   - name: Dedekind
     role: author
     note: posed the question about the group determinant that started the character theory
@@ -27,7 +27,7 @@ people:
   - name: Burnside
     role: author
     note: used characters in 1904 to prove that a group whose order has at most two prime factors is solvable
-    basis: unverified
+    basis: burnside1904
 
 places: []
 

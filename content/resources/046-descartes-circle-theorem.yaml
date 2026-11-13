@@ -11,23 +11,23 @@ chronology:
   precision: year
   display: '1643'
   status: attributed
-  basis: unverified
+  basis: descartes1643
   region: null
   also:
     - first: 1936
       who: Frederick Soddy
-      basis: unverified
+      basis: soddy1936
       status: attested
       note: published a verse version in Nature and called the curvature a bend; the circles are still sometimes named after him
 
 people:
   - name: René Descartes
     role: author
-    basis: unverified
+    basis: descartes1643
     note: the relation is usually attributed to him, in correspondence with Princess Elisabeth of Bohemia in 1643; the entry says the date and the wording need checking against the letters
   - name: Frederick Soddy
     role: independent
-    basis: unverified
+    basis: soddy1936
     note: a chemist, whose verse version of 1936 rediscovered the relation and named the curvature a bend
 
 places: []

@@ -10,8 +10,8 @@ chronology:
   last: 1997
   precision: year
   display: '1997'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: jarzynski1997
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Christopher Jarzynski
     role: author
     work: the equality published in 1997
-    basis: unverified
+    basis: jarzynski1997
   - name: Gavin Crooks
     role: author
     work: the stronger relation between the forward and time-reversed work distributions, derived shortly afterwards
-    basis: unverified
+    basis: crooks1999
 
 places: []
 

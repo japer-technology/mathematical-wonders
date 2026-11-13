@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1770–1771'
   status: attested
-  basis: unverified
+  basis: waring1770
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Edward Waring
     role: author
     work: Meditationes Algebraicae
-    basis: unverified
+    basis: waring1770
     note: published the statement in 1770 and attributed it to Wilson
   - name: John Wilson
     role: author
@@ -29,7 +29,7 @@ people:
   - name: Joseph-Louis Lagrange
     role: author
     work: proofs of both directions in 1771
-    basis: unverified
+    basis: lagrange1771
     note: the result is sometimes called the Wilson-Lagrange theorem
   - name: Gottfried Wilhelm Leibniz
     role: independent

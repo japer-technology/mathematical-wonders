@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>183 · Heat equation — 256 Mathematical Wonders</title>
+<meta name="description" content="Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/183-heat-equation/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 183 · Part XII · Differential Equations, Nonlinearity &amp; Chaos</p>
+  <h1>Heat equation</h1>
+  <p class="entry-date"><time>1807–1822</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∂</mi><mi>u</mi><mi>/</mi><mi>∂</mi><mi>t</mi><mo>=</mo><mi>α</mi><msup><mi>∇</mi><mn>2</mn></msup><mi>u</mi></mrow><annotation encoding="application/x-tex">\partial u/\partial t=\alpha \nabla ^{2}u</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome. The motion is driven by differences and continues until no differences remain.</p>
+<p>Fourier’s equation states that process in one line, and it is the simplest partial differential equation with a direction of time built into it. Every solution drifts towards uniformity; none drifts away unless energy enters from outside. Compress a profile into a narrow spike and the equation erases the spike. Broaden it into a gentle swell and the same equation barely touches it.</p>
+<p>That selectivity is why the result reaches beyond heat. It is the equation that defined the parabolic class, the source of Fourier series, and the model that gave probability theory its Gaussian densities.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The displayed expression is a linear parabolic partial differential equation: first order in time, second order in space. The left side is the rate at which temperature at a fixed point changes; the right side is the thermal diffusivity multiplied by the Laplacian, which in three Cartesian coordinates is the sum of the three second spatial derivatives.</p>
+<p>Two conditions belong to the statement. The diffusivity must be constant, so the material is homogeneous and its conductivity does not depend on temperature. And the equation alone does not determine <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math>: an initial field and a boundary condition are needed before the solution is unique. Change the boundary condition and the same line describes a rod with insulated ends, a rod held at fixed temperatures, or a rod radiating into air.</p>
+<p>The sign of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> fixes the arrow. Replacing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">-t</annotation></semantics></math> gives an equation whose solutions grow, so this one cannot be run backwards stably.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The Laplacian is a local comparison. At a point, the average temperature of the surrounding points differs from the temperature at the point itself by an amount proportional to the Laplacian. The equation therefore says something concrete: a point warms at a rate proportional to how much colder it is than its own neighbourhood. Heat does not travel because a distant place is cold. It travels because the place next door is.</p>
+<p>That is repeated averaging, and averaging removes fine detail first. A maximum cannot appear in the interior, since a point cannot be hotter than all of its neighbours and still be warming. And a narrow feature is an average over very little, so it is erased quickly.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> is the temperature, or another diffusing quantity such as a concentration, at position <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> and time <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>; the two are independent, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> depends on both. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> is the thermal diffusivity in square metres per second, folding density, specific heat and conductivity into one number. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>∇</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\nabla^2</annotation></semantics></math> is the Laplacian, acting on the spatial variables only.</p>
+<p>In the demonstration, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> is the wavenumber of a sinusoidal profile, in radians per metre, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> is the rod length. The product <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\alpha k^2</annotation></semantics></math> has units of inverse seconds, so it is a rate.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Heat conduction drew several French mathematicians at the start of the nineteenth century, and the equation carries one name because Joseph Fourier made it a theory rather than a calculation. He presented a memoir on heat propagation to the Institut de France in 1807 and published the full treatment as the Théorie analytique de la chaleur in 1822. The book is remembered less for the equation than for the method it forced him to invent: writing an arbitrary initial temperature as a sum of sines and cosines.</p>
+<p>That claim was resisted. A general function could not, by the standards of the period, be assumed to have a trigonometric expansion, and the convergence question took most of the century to settle. The publication details still need checking against the original memoir.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Because the equation is linear and its coefficients depend on neither position nor time, a sinusoidal profile is an eigenfunction. Feed in a cosine and a cosine comes out, same wavelength, same crests; only the amplitude has changed.</p>
+<p>The rate is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\alpha k^2</annotation></semantics></math>, so wavelength controls the timescale quadratically. Halve the wavelength and the feature decays four times faster. An arbitrary initial profile is a superposition of such cosines, each decaying independently. Smoothing is not one process but a race between modes, and the short modes lose.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>A rod one metre long, insulated along its sides and at both ends, carries the initial temperature <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>π</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">u(x,0)=\cos(\pi x)</annotation></semantics></math>. Insulation at an end means the spatial derivative vanishes there, and this cosine satisfies that condition at both <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">x=0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">x=1</annotation></semantics></math>.</p>
+<p>Try the separated solution</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup><mi>t</mi></mrow></msup><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mi>k</mi><mo>=</mo><mi>π</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">u(x,t)=e^{-\alpha k^{2}t}\cos (kx),\qquad k=\pi .</annotation></semantics></math></p>
+<p>Differentiating gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>u</mi></mrow><mrow><mi>∂</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup><mi>t</mi></mrow></msup><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mi>u</mi></mrow><mrow><mi>∂</mi><msup><mi>x</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mi>−</mi><msup><mi>k</mi><mn>2</mn></msup><msup><mi>e</mi><mrow><mi>−</mi><mi>α</mi><msup><mi>k</mi><mn>2</mn></msup><mi>t</mi></mrow></msup><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{\partial u}{\partial t}=-\alpha k^{2}e^{-\alpha k^{2}t}\cos (kx),
+\qquad
+\frac{\partial^{2}u}{\partial x^{2}}=-k^{2}e^{-\alpha k^{2}t}\cos (kx).</annotation></semantics></math></p>
+<p>The first expression is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math> times the second, so the trial function satisfies the equation at every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>, and at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t=0</annotation></semantics></math> it reduces to the initial cosine. That is a verification rather than a derivation, but it settles the arithmetic.</p>
+<p>Now put in copper, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>1.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>4</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\alpha=1.1\times 10^{-4}</annotation></semantics></math> square metres per second. Since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>k</mi><mn>2</mn></msup><mo>=</mo><msup><mi>π</mi><mn>2</mn></msup><mo>=</mo><mn>9.8696</mn></mrow><annotation encoding="application/x-tex">k^2=\pi^2=9.8696</annotation></semantics></math>, the decay rate is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.086</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.086\times 10^{-3}</annotation></semantics></math> per second. The time constant is 921 seconds and the half-life 638 seconds, a little under eleven minutes. After ten minutes the amplitude has fallen to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>0.651</mn></mrow></msup><mo>=</mo><mn>0.521</mn></mrow><annotation encoding="application/x-tex">e^{-0.651}=0.521</annotation></semantics></math> of its starting value.</p>
+<p>The second harmonic, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mi>π</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\cos (2\pi x)</annotation></semantics></math>, decays at four times that rate, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.343</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></mrow><annotation encoding="application/x-tex">4.343\times 10^{-3}</annotation></semantics></math> per second, with a half-life of 160 seconds. After the same ten minutes its amplitude is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>−</mi><mn>2.606</mn></mrow></msup><mo>=</mo><mn>0.074</mn></mrow><annotation encoding="application/x-tex">e^{-2.606}=0.074</annotation></semantics></math>. Two modes that began equal now differ by a factor of seven.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Fourier series came out of this equation, and with them the apparatus of representing functions by their frequency content. Signal processing, crystallography and quantum mechanics inherited the method.</p>
+<p>The equation itself became the model parabolic problem. Its Green’s function on the whole line is the Gaussian kernel, which is also the transition density of Brownian motion; the same formula appears in the Black–Scholes equation after a change of variable.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/181/">181</a></strong> sets the time derivative to zero, and what remains is Laplace’s equation; steady heat flow is the long-time limit of this entry. <strong><a href="/mw/w/184/">184</a></strong> replaces the first time derivative with a second and loses the smoothing altogether, so the same Laplacian carries shapes instead of erasing them. <strong><a href="/mw/w/180/">180</a></strong> supplies the Green’s function, and for the heat operator that object is the Gaussian kernel used above.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The equation does not merely say that heat spreads. It fixes the rate at which a feature disappears by its width, with a factor of four in decay rate for every factor of two in wavelength. Irreversibility here is a measured ratio rather than a remark: the fine structure of a temperature field is a clock that announces its own wavelength.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>u</code></td><td>the temperature, or another diffusing quantity, at position x and time t</td></tr>
+      <tr><td><code>t</code></td><td>time, the single independent variable that the equation is first order in</td></tr>
+      <tr><td><code>x</code></td><td>position in space, a vector in two or three dimensions and a single coordinate on a rod</td></tr>
+      <tr><td><code>α</code></td><td>the thermal diffusivity of the material, in square metres per second, assumed constant</td></tr>
+      <tr><td><code>∇²</code></td><td>the Laplacian, the sum of the second partial derivatives in the spatial variables</td></tr>
+      <tr><td><code>k</code></td><td>the wavenumber of a sinusoidal temperature profile, in radians per metre</td></tr>
+      <tr><td><code>L</code></td><td>the length of the insulated rod in the worked example</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Fourier, Joseph, <em>Th{\&#x27;e}orie analytique de la chaleur</em>, 1822.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/181/">181</a> · Laplace equation</li>
+      <li><a href="/mw/w/184/">184</a> · Wave equation</li>
+      <li><a href="/mw/w/180/">180</a> · Green’s functions</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/183-heat-equation/">https://ericmourant.xyz/mw/wonders/183-heat-equation/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/182/">← 182 Poisson equation</a><a rel="next" href="/mw/w/184/">184 Wave equation →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

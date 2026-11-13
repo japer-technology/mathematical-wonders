@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Antimatter prediction",
+  "identifier": "235",
+  "description": "An equation written for the electron turned out to describe a particle that had never been seen. The Dirac equation of 1928 gave the electron its spin and magnetic moment, and it also gave every energy level a partner of the opposite sign.",
+  "url": "https://ericmourant.xyz/mw/wonders/235-antimatter-prediction/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "negative-energy solutions ⇒ antiparticles",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

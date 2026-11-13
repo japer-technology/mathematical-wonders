@@ -45,7 +45,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 976
+  word_count: 977
   sections:
     - the-wonder
     - the-expression
@@ -58,9 +58,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - historical source records for Pick’s original paper and later expositions need to be added outside this content-only pilot
+    - the sources for Pick’s original paper and later expositions have not yet been checked
     - the proof sketch needs independent mathematical review, especially its treatment of lattice cuts
     - the spoken descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -119,8 +120,7 @@ be read in the natural area units of that lattice.
 
 ### The discovery
 
-This historical section is **unverified for publication** because the authorised
-pilot may not add the required bibliography records. The theorem was published by
+This historical section is **unverified for publication** because the works behind it have not yet been checked in detail. The theorem was published by
 Georg Pick in 1899 and remained much less famous than many results of comparable
 power. The original publication details and the route by which the result entered
 modern textbooks must be checked against primary and reliable secondary sources

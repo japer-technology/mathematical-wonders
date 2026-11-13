@@ -55,7 +55,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1154
   sections:
     - the-wonder
     - the-expression
@@ -68,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Waring and Lagrange publication details need bibliography records, as does the Indian interpolation material
+    - the Waring and Lagrange publication details await a check against the recorded works, as does the Indian interpolation material
     - the Runge example numbers should be checked against a numerical-analysis reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -136,7 +136,7 @@ a different arrangement. Interpolation from tables is older than all of them: se
 rules for computing sines appear in Indian astronomical texts more than a thousand years
 before the European formula.
 
-**These dates and the priority question need bibliography records**, and the attribution
+**These dates and the priority question await a check against the recorded works**, and the attribution
 to Waring in particular should be checked against the original memoir. The mathematics is
 not in doubt; the credit is.
 

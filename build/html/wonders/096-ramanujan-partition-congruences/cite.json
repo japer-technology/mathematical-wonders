@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Ramanujan partition congruences",
+  "identifier": "096",
+  "description": "The partitions of four are 4, 3 + 1, 2 + 2, 2 + 1 + 1 and 1 + 1 + 1 + 1, so $p(4)=5$. At nine the count is 30, at fourteen 135, at nineteen 490, at twenty-four 1575: every count at those indices is divisible by 5.",
+  "url": "https://ericmourant.xyz/mw/wonders/096-ramanujan-partition-congruences/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "p(5n+4) ≡ 0 (mod 5), etc.",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

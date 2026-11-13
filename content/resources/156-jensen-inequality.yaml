@@ -10,8 +10,8 @@ chronology:
   last: 1906
   precision: year
   display: '1906'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: jensen1906
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Johan Jensen
     role: author
     work: the 1906 paper on convex functions and inequalities between mean values
-    basis: unverified
+    basis: jensen1906
 
 places: []
 

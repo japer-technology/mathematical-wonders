@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Standard Model Lagrangian",
+  "identifier": "240",
+  "description": "One symbol stands for every nongravitational interaction measured in a laboratory. Written out, $\\mathcal{L}_{SM}$ is a sum of dozens of terms; written as a symbol, it is a claim that a short list of symmetries fixes almost everything.",
+  "url": "https://ericmourant.xyz/mw/wonders/240-standard-model-lagrangian/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ℒ_SM",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

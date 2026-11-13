@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Riemann mapping theorem",
+  "identifier": "078",
+  "description": "A region with a jagged boundary and a region bounded by a perfect circle are, from the inside, the same object. That is the claim, and at first sight it cannot be right.",
+  "url": "https://ericmourant.xyz/mw/wonders/078-riemann-mapping-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "simply connected proper planar domains ≅ unit disk conformally",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

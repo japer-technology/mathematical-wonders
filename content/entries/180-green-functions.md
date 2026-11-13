@@ -75,9 +75,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Green’s 1828 essay, its printing history and Thomson’s later role need bibliography records
+    - Green’s 1828 essay, its printing history and Thomson’s later role await a check against the recorded works
     - the distributional reading of the delta source needs review by a mathematician working with distributions
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

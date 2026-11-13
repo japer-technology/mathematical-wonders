@@ -82,7 +82,7 @@ editorial:
     - the attributions to Legendre, Gauss, Chebyshev, Hadamard, de la Vallée Poussin, Erdős and Selberg rest on secondary sources not yet recorded in research/references.bib
     - the numerical table of prime counts should be recomputed independently of the script used here
     - the Chebyshev bound is given as a sketch and needs independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

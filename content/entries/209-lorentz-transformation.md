@@ -64,7 +64,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1092
+  word_count: 1093
   sections:
     - the-wonder
     - the-expression
@@ -80,7 +80,7 @@ editorial:
     - the derivation sketch assumes that the coordinate map is linear without deriving that assumption from the two postulates
     - the attributions to Voigt, Lorentz, Poincaré and Einstein need primary and secondary source records before the history section can be trusted
     - the reciprocity discussion needs a mathematical review for sign and orientation conventions
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -162,8 +162,7 @@ introduced was a bookkeeping device rather than the reading of a clock.
 Henri Poincaré recognised in 1905 that the transformations form a group and
 attached Lorentz’s name to them. In the same year Albert Einstein derived the
 same equations from two postulates, relativity and the constancy of light
-speed, and discarded the ether. The historical record here is not yet backed
-by bibliography records, so dates and credit need checking.
+speed, and discarded the ether. The historical record here is not yet checked against the recorded works, so dates and credit need checking.
 
 ### The insight
 

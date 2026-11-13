@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1830'
   status: attributed
-  basis: unverified
+  basis: galois1830
   region: null
   also:
     - first: 1893
@@ -25,7 +25,7 @@ people:
     role: author
     work: work on the theory of numbers and on which polynomials are solvable modulo a prime
     note: described these fields in 1830; the date is recorded as provisional
-    basis: unverified
+    basis: galois1830
   - name: E. H. Moore
     role: independent
     note: usually credited with the converse and the uniqueness, in 1893

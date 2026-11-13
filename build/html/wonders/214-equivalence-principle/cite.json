@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Equivalence principle",
+  "identifier": "214",
+  "description": "Inside a freely falling lift, a released pen hangs where it was released. Gravity has not been switched off; the floor is falling at the same rate as the pen.",
+  "url": "https://ericmourant.xyz/mw/wonders/214-equivalence-principle/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "locally, uniform acceleration ≈ uniform gravity",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

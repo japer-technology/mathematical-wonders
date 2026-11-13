@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Feynman path integral",
+  "identifier": "236",
+  "description": "Two slits produce fringes, and the standard explanation adds two amplitudes, one for each route. The electron does not go through one slit or the other, and the pattern is not the sum of the two single-slit patterns.",
+  "url": "https://ericmourant.xyz/mw/wonders/236-feynman-path-integral/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "amplitude = Σ_paths e^{iS[path]/ħ}",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

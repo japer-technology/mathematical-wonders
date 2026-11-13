@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1824–1865'
   status: attributed
-  basis: unverified
+  basis: carnot1824
   region: null
   also:
     - first: 1851
@@ -24,11 +24,11 @@ people:
   - name: Sadi Carnot
     role: independent
     work: the reversible cycle and its efficiency bound in 1824, obtained without any concept of entropy
-    basis: unverified
+    basis: carnot1824
   - name: Rudolf Clausius
     role: author
     work: the quantity unchanged around a reversible cycle, named entropy in 1865
-    basis: unverified
+    basis: clausius1865
   - name: Lord Kelvin
     role: independent
     work: a formulation of the law in 1851

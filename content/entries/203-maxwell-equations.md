@@ -84,7 +84,7 @@ editorial:
   - the relation between Maxwell’s original quaternion formulation and the modern vector form needs primary-source checking
   - the priority of the displacement current and of the four-equation vector form is stated here only in outline
   - the sign conventions and unit system are stated for SI; Gaussian-unit forms differ
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

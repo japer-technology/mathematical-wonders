@@ -11,14 +11,14 @@ chronology:
   precision: century
   display: '3rd century BCE'
   status: attributed
-  basis: unverified
+  basis: archimedes1897
   region: null
   also: []
 
 people:
   - name: Archimedes
     role: author
-    basis: unverified
+    basis: archimedes1897
     note: trapped the circle between regular 96-gons and placed the ratio between 223 over 71 and 22 over 7
   - name: William Jones
     role: author
@@ -34,7 +34,7 @@ people:
     note: proved the ratio irrational in 1761
   - name: Ferdinand von Lindemann
     role: author
-    basis: unverified
+    basis: lindemann1882
     note: proved it transcendental in 1882, settling the squaring of the circle in the negative
 
 places: []

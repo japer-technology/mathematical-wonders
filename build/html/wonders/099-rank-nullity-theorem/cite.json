@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Rank–nullity theorem",
+  "identifier": "099",
+  "description": "A linear map can flatten a three-dimensional space onto a plane, and something is destroyed when it does: an entire direction is crushed to a point. The rank–nullity theorem says that nothing else is lost.",
+  "url": "https://ericmourant.xyz/mw/wonders/099-rank-nullity-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "dim V = rank T + nullity T",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Schrödinger equation",
+  "identifier": "227",
+  "description": "Newton’s second law answers where a particle will be. The Schrödinger equation answers a different question: how a complex number attached to every point of space changes with time.",
+  "url": "https://ericmourant.xyz/mw/wonders/227-schrodinger-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "iħ ∂ψ/∂t = Ĥψ",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

@@ -63,9 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority question between the Liber Abaci and the Indian prosody tradition needs bibliography records
+    - the priority question between the Liber Abaci and the Indian prosody tradition awaits a check against the recorded works
     - the induction proofs of Cassini's identity and Binet's formula need independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

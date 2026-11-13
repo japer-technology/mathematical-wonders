@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gauss–Bonnet theorem",
+  "identifier": "131",
+  "description": "Take a sphere and deform it: dent one side, pull out a bulge, flatten a patch. The Gaussian curvature at a point swings wildly, and no two points need agree.",
+  "url": "https://ericmourant.xyz/mw/wonders/131-gauss-bonnet-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∫ K dA + boundary terms = 2πχ",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

@@ -10,8 +10,8 @@ chronology:
   last: 1913
   precision: year
   display: '1913'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: einsteingrossmann1913
   region: null
   also: []
 
@@ -23,11 +23,11 @@ people:
   - name: Albert Einstein
     role: author
     work: the 1913 collaboration that read the metric as the gravitational field
-    basis: unverified
+    basis: einsteingrossmann1913
   - name: Marcel Grossmann
     role: author
     work: the 1913 collaboration with Einstein
-    basis: unverified
+    basis: einsteingrossmann1913
 
 places: []
 

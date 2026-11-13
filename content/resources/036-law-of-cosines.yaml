@@ -19,7 +19,7 @@ people:
   - name: Euclid
     role: author
     work: Elements, Book II, Propositions 12 and 13
-    basis: unverified
+    basis: euclid1908
     note: the obtuse and acute cases stated separately, as claims about squares on a cut line
 
 places: []

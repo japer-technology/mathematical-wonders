@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1919'
   status: attested
-  basis: unverified
+  basis: ramanujan1919
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Srinivasa Ramanujan
     role: author
     work: the three congruences, published in 1919
-    basis: unverified
+    basis: ramanujan1919
     note: the patterns were found empirically in a table of values, and the paper supplies proofs
   - name: Freeman Dyson
     role: author
@@ -29,11 +29,11 @@ people:
   - name: A. O. L. Atkin
     role: author
     work: the rank conjecture proved in 1954
-    basis: unverified
+    basis: atkin1954
   - name: Peter Swinnerton-Dyer
     role: author
     work: the rank conjecture proved in 1954
-    basis: unverified
+    basis: atkin1954
   - name: Ken Ono
     role: author
     work: infinitely many congruences for every prime modulus, in 2000

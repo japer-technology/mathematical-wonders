@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1142
+  word_count: 1146
   sections:
     - the-wonder
     - the-expression
@@ -70,7 +70,7 @@ editorial:
     - the proof given is the Green’s theorem route, which assumes continuous partial derivatives; Goursat’s removal of that hypothesis is described but not proved
     - the multiply connected version is stated without a diagram or a full proof
     - Cauchy’s exact publication sequence needs checking against primary sources
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,7 +146,7 @@ trick and became the founding theorem of a subject.
 
 The name on a theorem usually marks the person who made it unavoidable rather
 than the only person who found it, and this case is no exception. The paragraph
-is unverified pending bibliography records.
+is unverified pending a check against the recorded works.
 
 ### The insight
 

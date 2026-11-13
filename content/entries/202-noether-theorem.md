@@ -70,7 +70,7 @@ accessibility:
   status: missing
 editorial:
   imported: false
-  word_count: 887
+  word_count: 888
   sections:
     - the-wonder
     - the-expression
@@ -83,9 +83,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and reliable secondary sources on Noether’s 1918 paper and the two theorems need bibliography records outside this content-only pilot
+    - primary and reliable secondary sources on Noether’s 1918 paper and the two theorems have not yet been checked
     - an independent mathematical-physics review is required for the assumptions and field-theory terminology
     - the display-equation descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -151,8 +152,7 @@ Lagrangian of kinetic minus potential energy, it agrees with total energy.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot does not permit the necessary bibliography additions. Emmy Noether published
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Emmy Noether published
 “Invariant Variation Problems” in 1918. The paper contains two theorems: the first
 connects finite-parameter continuous symmetries with conservation laws, while the
 second concerns symmetries depending on arbitrary functions and the identities they

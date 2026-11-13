@@ -64,7 +64,7 @@ editorial:
   gaps:
   - the 1707 and 1730 publication details and the attribution to De Moivre need checking against primary sources
   - the Chebyshev approximation remark needs a numerical-analysis review to confirm the error-spreading claim
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

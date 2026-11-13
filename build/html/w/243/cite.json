@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Second law of thermodynamics",
+  "identifier": "243",
+  "description": "Newton’s laws run equally well backwards. A film of two billiard balls colliding looks plausible played in reverse, and so does a film of planets orbiting. Nothing in the microscopic equations distinguishes past from future.",
+  "url": "https://ericmourant.xyz/mw/wonders/243-second-law-thermodynamics/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ΔS ≥ 0 for an isolated system",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

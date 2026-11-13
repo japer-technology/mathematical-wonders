@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1146
+  word_count: 1150
   sections:
   - the-wonder
   - the-expression
@@ -72,9 +72,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1951 paper, the earlier uses in coding arguments and in Jeffreys’s work need bibliography records before this account can be treated as final
+  - the 1951 paper, the earlier uses in coding arguments and in Jeffreys’s work await a check against the recorded works before this account can be treated as final
   - the account of how the two directions of the divergence behave in variational approximation needs an independent check
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -157,8 +157,7 @@ paper is the usual attribution for the asymmetric form and its properties.
 
 The vocabulary is unsettled. Relative entropy, discrimination information and
 information gain all name the same functional, and each name carries the habits
-of the field that adopted it. The historical detail in this paragraph needs
-bibliography records before it can be treated as final.
+of the field that adopted it. The historical detail in this paragraph awaits a check against the recorded works before it can be treated as final.
 
 ### The insight
 

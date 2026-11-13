@@ -10,8 +10,8 @@ chronology:
   last: 1684
   precision: year
   display: '1684'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: leibniz1684
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Leibniz
     role: author
     work: the first published account of the calculus
-    basis: unverified
+    basis: leibniz1684
     note: the product rule appears there, and the integrated form follows by summing
   - name: Abel
     role: independent
     work: the work on the binomial series of 1826
-    basis: unverified
+    basis: abel1826
     note: used summation by parts, the discrete twin, which carries his name there
   - name: Euler
     role: author

@@ -67,7 +67,7 @@ editorial:
   gaps:
   - the Gauss and Wantzel attributions and the 1801 and 1837 dates need primary-source checking
   - the claim about Kummer's use of cyclotomic fields is stated without a citation and needs a number-theory review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

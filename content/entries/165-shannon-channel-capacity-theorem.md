@@ -66,9 +66,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 and 1949 papers and the exact provenance of the band-limited formula need bibliography records before this account can be treated as final
+  - the 1948 and 1949 papers and the exact provenance of the band-limited formula await a check against the recorded works before this account can be treated as final
   - the sphere-packing argument is a heuristic sketch and needs an independent check against a rigorous converse
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

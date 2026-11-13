@@ -10,8 +10,8 @@ chronology:
   last: 1202
   precision: year
   display: '1202'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: fibonacci1202
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Fibonacci
     role: author
     work: Liber Abaci of 1202
-    basis: unverified
+    basis: fibonacci1202
     note: introduced the sequence as a model of rabbit breeding; the nickname is a later coinage
   - name: Binet
     role: author
-    basis: unverified
+    basis: binet1843
     note: the closed form is named after him, though de Moivre had it a century earlier
   - name: de Moivre
     role: author

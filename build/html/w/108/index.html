@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>108 · Singular value decomposition — 256 Mathematical Wonders</title>
+<meta name="description" content="A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/108-singular-value-decomposition/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 108 · Part VII · Linear Algebra</p>
+  <h1>Singular value decomposition</h1>
+  <p class="entry-date"><time>19th century</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>U</mi><mi mathvariant="normal">Σ</mi><msup><mi>V</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">A=U\Sigma V^{*}</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special. The singular value decomposition says that none of this complexity is irreducible. Every linear map can be read as a change of orthogonal coordinates, a collection of independent stretches, and another change of orthogonal coordinates.</p>
+<p>The claim holds even when the matrix is rectangular, singular or badly behaved for ordinary diagonalisation. That is its practical force. Eigenvectors can fail to give a usable basis for a general matrix; singular vectors do not.</p>
+<h3 id="the-expression">The expression</h3>
+<p>For every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>×</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">m\times n</annotation></semantics></math> matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>, there are orthogonal matrices in the real case, or unitary matrices in the complex case, for which the displayed decomposition holds. Read the product from right to left. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>V</mi><mo>*</mo></msup><annotation encoding="application/x-tex">V^{*}</annotation></semantics></math> chooses orthonormal input directions. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math> stretches or shrinks them by non-negative amounts and may discard some by assigning stretch zero. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> chooses orthonormal output directions. The middle matrix is rectangular when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is rectangular, but its only possible nonzero entries lie on the main diagonal.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>A singular value is the amount by which the map stretches one specially chosen perpendicular direction. The largest singular value is the greatest stretch applied to any unit input vector. A zero singular value records a direction that the map sends to zero; the number of nonzero singular values is the rank of the matrix.</p>
+<p>This turns a matrix from a table of coupled coefficients into a geometric machine. One orthonormal basis identifies the directions the machine pays attention to. Another identifies their output directions. Between them, nothing is mixed: each chosen axis is simply scaled.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is the original linear map. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> contains the left singular vectors, the orthonormal directions in the output space. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> contains right singular vectors in the input space. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>V</mi><mo>*</mo></msup><annotation encoding="application/x-tex">V^{*}</annotation></semantics></math> means transpose for real matrices and conjugate transpose for complex matrices. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Σ</mi><annotation encoding="application/x-tex">\Sigma</annotation></semantics></math> is the diagonal-shaped matrix of singular values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mn>1</mn></msub><mo>≥</mo><msub><mi>σ</mi><mn>2</mn></msub><mo>≥</mo><mi>⋯</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\sigma_1\geq\sigma_2\geq\cdots\geq0</annotation></semantics></math>. The capital sigma is a matrix, not a summation sign.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>This historical paragraph is <strong>unverified for publication</strong> because the works behind it have not yet been checked in detail. Work by Beltrami, Jordan and others in the nineteenth century anticipated the decomposition, while its modern matrix form became central to numerical analysis in the twentieth century. Exact priority, terminology and the history of low-rank approximation need checked sources before this entry can advance.</p>
+<p>The mathematics does not depend on that history. Its decisive step is the spectral theorem for the self-adjoint matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mo>*</mo></msup><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{*}A</annotation></semantics></math>, which is why the decomposition belongs as much to the theory of eigenvalues as to matrix computation.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mo>*</mo></msup><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{*}A</annotation></semantics></math> is self-adjoint and positive semidefinite. It therefore has an orthonormal basis of eigenvectors, and all its eigenvalues are non-negative. If</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mo>*</mo></msup><mi>A</mi><msub><mi>v</mi><mi>i</mi></msub><mo>=</mo><msubsup><mi>σ</mi><mi>i</mi><mn>2</mn></msubsup><msub><mi>v</mi><mi>i</mi></msub><mo>,</mo></mrow><annotation encoding="application/x-tex">A^{*}A v_i=\sigma_i^2 v_i,</annotation></semantics></math></p>
+<p>then, for every positive <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\sigma_i</annotation></semantics></math>, the vector <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>i</mi></msub><mo>=</mo><mi>A</mi><msub><mi>v</mi><mi>i</mi></msub><mi>/</mi><msub><mi>σ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">u_i=Av_i/\sigma_i</annotation></semantics></math> has length one. The equation becomes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><msub><mi>v</mi><mi>i</mi></msub><mo>=</mo><msub><mi>σ</mi><mi>i</mi></msub><msub><mi>u</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">Av_i=\sigma_i u_i</annotation></semantics></math>: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> sends a right singular direction to the matching left singular direction, scaled by its singular value.</p>
+<p>Choose the remaining basis vectors in the null spaces and collect them into <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>. The individual equations assemble into <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>U</mi><mi mathvariant="normal">Σ</mi><msup><mi>V</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">A=U\Sigma V^{*}</annotation></semantics></math>. The hard part has been transferred to a matrix with the symmetry that ordinary spectral theory can handle.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Consider</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">A=\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix}.</annotation></semantics></math></p>
+<p>Its columns are perpendicular and both have length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>2</mn></msqrt><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>T</mi></msup><mi>A</mi><mo>=</mo><mn>2</mn><mi>I</mi></mrow><annotation encoding="application/x-tex">A^{T}A=2I</annotation></semantics></math>. Take</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mfrac><mn>1</mn><msqrt><mn>2</mn></msqrt></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>1</mn></mtd><mtd columnalign="center" style="text-align: center"><mi>−</mi><mn>1</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi mathvariant="normal">Σ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><msqrt><mn>2</mn></msqrt></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd><mtd columnalign="center" style="text-align: center"><msqrt><mn>2</mn></msqrt></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>V</mi><mo>=</mo><mi>I</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">U=\frac{1}{\sqrt{2}}\begin{pmatrix}1&amp;1\\1&amp;-1\end{pmatrix},
+\qquad \Sigma=\begin{pmatrix}\sqrt{2}&amp;0\\0&amp;\sqrt{2}\end{pmatrix},
+\qquad V=I.</annotation></semantics></math></p>
+<p>The matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math> is orthogonal, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mi mathvariant="normal">Σ</mi><msup><mi>V</mi><mi>T</mi></msup><mo>=</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">U\Sigma V^{T}=A</annotation></semantics></math>. In this case the map is a rotation or reflection encoded by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>, followed by the same stretch in both orthogonal directions. More typical matrices have unequal singular values, which turn a circle into an ellipse with unequal axes.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Keeping the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> largest singular values gives a best rank-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> approximation in the spectral and Frobenius norms and, more generally, in every unitarily invariant norm. In plain terms, it retains the directions that carry most of the action and discards directions with small effect. That supports image compression, noise reduction and the latent-factor models used in data analysis.</p>
+<p>The decomposition also diagnoses inverse problems. Dividing by a small singular value magnifies errors, so a matrix may have an inverse in principle but behave unreliably with measured data. Singular values make that instability visible before a calculation is trusted.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/102/">102</a></strong> introduces eigenvalues, while <strong><a href="/mw/w/103/">103</a></strong> supplies the spectral theorem used on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mo>*</mo></msup><mi>A</mi></mrow><annotation encoding="application/x-tex">A^{*}A</annotation></semantics></math>. <strong><a href="/mw/w/109/">109</a></strong>, principal component analysis, uses the same orthogonal directions to identify large-variance features of a data set. The SVD is the broader factorisation that still works when the data matrix is rectangular.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The singular value decomposition does not claim that a matrix is simple in its given coordinates. It says that complexity caused by a poor choice of perpendicular axes can be separated from the map’s genuine distortions. What remains after the coordinate changes is a short list of stretches.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>A</code></td><td>an arbitrary m by n real or complex matrix</td></tr>
+      <tr><td><code>U</code></td><td>an orthogonal or unitary matrix of left singular vectors</td></tr>
+      <tr><td><code>Σ</code></td><td>the rectangular diagonal matrix containing non-negative singular values</td></tr>
+      <tr><td><code>V</code></td><td>an orthogonal or unitary matrix of right singular vectors</td></tr>
+      <tr><td><code>V*</code></td><td>the transpose of V in the real case or its conjugate transpose in the complex case</td></tr>
+      <tr><td><code>σᵢ</code></td><td>the i-th singular value, conventionally ordered from largest to smallest</td></tr>
+      <tr><td><code>m, n</code></td><td>the row and column counts of the matrix A</td></tr>
+      <tr><td><code>A*</code></td><td>the transpose of A in the real case or its conjugate transpose in the complex case</td></tr>
+      <tr><td><code>vᵢ, uᵢ</code></td><td>respectively matching right and left singular vectors</td></tr>
+      <tr><td><code>I</code></td><td>the identity matrix in the worked decomposition</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Beltrami, Eugenio, <em>Sulle funzioni bilineari</em>, 1873.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/102/">102</a> · Eigenvalue equation</li>
+      <li><a href="/mw/w/103/">103</a> · Spectral theorem</li>
+      <li><a href="/mw/w/109/">109</a> · Principal component analysis</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/108-singular-value-decomposition/">https://ericmourant.xyz/mw/wonders/108-singular-value-decomposition/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/107/">← 107 Cholesky decomposition</a><a rel="next" href="/mw/w/109/">109 Principal component analysis →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

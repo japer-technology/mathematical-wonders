@@ -72,9 +72,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date of Jacobi’s memoir on functional determinants and the earlier use of substitutions in Euler’s calculus texts need bibliography records
+  - the date of Jacobi’s memoir on functional determinants and the earlier use of substitutions in Euler’s calculus texts await a check against the recorded works
   - the claim that the absolute value records orientation needs independent mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

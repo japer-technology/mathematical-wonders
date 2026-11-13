@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "P versus NP",
+  "identifier": "176",
+  "description": "A completed Sudoku grid can be checked in a minute; filling one can take an hour. A number is certified composite by displaying a factor; the multiplication takes microseconds.",
+  "url": "https://ericmourant.xyz/mw/wonders/176-p-versus-np/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P ?= NP",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

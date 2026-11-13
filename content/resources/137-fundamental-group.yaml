@@ -10,19 +10,19 @@ chronology:
   last: 1895
   precision: year
   display: '1895'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: poincare1895
   region: null
   also: []
 
 people:
   - name: Henri Poincaré
     role: author
-    basis: unverified
+    basis: poincare1895
     note: introduced the group in his 1895 memoir on analysis situs, and the name is his
   - name: Bernhard Riemann
     role: independent
-    basis: unverified
+    basis: riemann1857
     note: monodromy, the precursor idea of a permutation group attached to a covering of the sphere
 
 places: []

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Kolmogorov complexity",
+  "identifier": "175",
+  "description": "Take a thousand zeros. Take the string that a thousand coin tosses produce. They have the same length and nothing else in common. A compressor separates them at once: the first collapses to a few dozen bytes, the second refuses to shrink.",
+  "url": "https://ericmourant.xyz/mw/wonders/175-kolmogorov-complexity/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "K(x)=length of shortest program producing x",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

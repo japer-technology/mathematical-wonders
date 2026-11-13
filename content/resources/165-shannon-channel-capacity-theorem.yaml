@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1948–1949'
   status: attributed
-  basis: unverified
+  basis: shannon1948
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Claude Shannon
     role: author
     work: the coding theorem for discrete channels in 1948, and the band-limited Gaussian channel the following year
-    basis: unverified
+    basis: shannon1948
 
 places: []
 

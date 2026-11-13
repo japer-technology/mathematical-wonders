@@ -11,14 +11,14 @@ chronology:
   precision: year
   display: '1861–1925'
   status: attributed
-  basis: unverified
+  basis: mobius1861
   region: null
   also: []
 
 people:
   - name: August Ferdinand Möbius
     role: author
-    basis: unverified
+    basis: mobius1861
     note: a proof for the orientable case in 1861; he described the one-sided band in 1858
   - name: Johann Benedict Listing
     role: independent
@@ -34,7 +34,7 @@ people:
     note: the non-orientable family, in the 1870s
   - name: Tibor Radó
     role: author
-    basis: unverified
+    basis: rado1925
     note: proved in 1925 that every compact surface can be triangulated, which makes a combinatorial proof legitimate
 
 places: []

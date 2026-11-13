@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Singular value decomposition",
+  "identifier": "108",
+  "description": "A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special.",
+  "url": "https://ericmourant.xyz/mw/wonders/108-singular-value-decomposition/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "A=UΣV*",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

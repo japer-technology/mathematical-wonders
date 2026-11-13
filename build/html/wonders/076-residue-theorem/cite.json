@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Residue theorem",
+  "identifier": "076",
+  "description": "An integral around a closed curve samples a function at infinitely many points. The residue theorem says that for an analytic function the answer depends on finitely many numbers, one for each place where the function blows up, and on…",
+  "url": "https://ericmourant.xyz/mw/wonders/076-residue-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∮ f(z)dz = 2πi Σ Res(f)",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gödel’s second incompleteness theorem",
+  "identifier": "174",
+  "description": "Hilbert’s programme asked for a proof that mathematics will never contradict itself, using only methods no one could doubt: finite strings, finite checks, no completed infinity. Gödel’s second theorem closes the most natural route.",
+  "url": "https://ericmourant.xyz/mw/wonders/174-godel-second-incompleteness-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "such a system cannot generally prove its own consistency",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

@@ -53,7 +53,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1146
+  word_count: 1149
   sections:
     - the-wonder
     - the-expression
@@ -68,7 +68,7 @@ editorial:
   gaps:
     - the date and place of Euler’s publication, and the attribution of the nine-point circle, need checking against primary sources
     - the parallel drawn between the vector argument and the modern catalogue of triangle centres needs an independent check before publication
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,8 +135,7 @@ points and lower-case letters vectors.
 ### The discovery
 
 Euler published the collinearity in the 1760s; the exact paper, its date and its
-place of publication need checking against the collected works, and no
-bibliography record stands behind them here. What the record shows is the order
+place of publication need checking against the collected works, and the recorded works have not yet been checked against them. What the record shows is the order
 of events. Euler’s result was a line through three points. The nine-point circle
 is a nineteenth-century object — Feuerbach’s work of the 1820s is the usual
 reference — and its centre was fitted onto a line that already existed.

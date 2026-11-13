@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Principle of least action",
+  "identifier": "199",
+  "description": "A ray of light crossing from air into water bends. Nothing in the ray measures angles; the bend is what you get if the light takes the quickest route between two points, which is not the straightest.",
+  "url": "https://ericmourant.xyz/mw/wonders/199-principle-of-least-action/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "δS=0",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

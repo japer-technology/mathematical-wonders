@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Relativistic energy–momentum relation",
+  "identifier": "213",
+  "description": "A photon has no mass. It still carries energy and momentum, and in empty space their magnitudes satisfy $E=pc$. A proton at rest has mass and no momentum, and it still has energy, $E=mc^2$.",
+  "url": "https://ericmourant.xyz/mw/wonders/213-relativistic-energy-momentum-relation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "E²=p²c²+m²c⁴",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1640–1736'
   status: attested
-  basis: unverified
+  basis: fermat1640
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Pierre de Fermat
     role: author
     work: the letter of 1640 to Frénicle de Bessy
-    basis: unverified
+    basis: fermat1640
     note: stated the result without a proof
   - name: Leonhard Euler
     role: author
     work: the published proof of 1736
-    basis: unverified
+    basis: euler1736
   - name: Gottfried Wilhelm Leibniz
     role: independent
     work: an equivalent argument left in manuscript

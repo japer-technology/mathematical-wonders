@@ -65,7 +65,7 @@ editorial:
     - the claim that the identity appears in substance in Ptolemy's chord constructions needs a checked source
     - the role of the identity in the history of function notation is asserted in outline and needs a reviewer with a history-of-mathematics background
     - the hyperbolic comparison should be confirmed by a geometer before the entry leaves draft
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

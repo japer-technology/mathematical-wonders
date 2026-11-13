@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Cosmological constant",
+  "identifier": "222",
+  "description": "One letter can be added to Einstein’s field equations without contradicting any local experiment, and its value decides whether the expansion of the universe accelerates forever. Einstein added it to hold a static cosmos together.",
+  "url": "https://ericmourant.xyz/mw/wonders/222-cosmological-constant/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Λ",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

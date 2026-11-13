@@ -54,7 +54,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1086
+  word_count: 1085
   sections:
     - the-wonder
     - the-expression
@@ -67,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the index-sum theorem to Hopf, and its relation to Poincaré’s earlier index theory for planar flows, need bibliography records
+    - the attribution of the index-sum theorem to Hopf, and its relation to Poincaré’s earlier index theory for planar flows, await a check against the recorded works
     - the origin and first appearance of the name hairy-ball theorem are not established here
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -141,8 +141,7 @@ named after him. The two-dimensional case, the one the nickname invokes, was
 within reach of Brouwer’s degree theory a decade earlier.
 
 The name itself is a twentieth-century joke whose first appearance is unverified
-here, so the 1926 date should be treated as provisional until the bibliography
-record is added.
+here, so the 1926 date should be treated as provisional until those works are checked.
 
 ### The insight
 

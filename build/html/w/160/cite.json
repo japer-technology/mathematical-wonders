@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fisher information and Cramér–Rao bound",
+  "identifier": "160",
+  "description": "Halving the uncertainty of an average costs four times the observations. Every measurement programme meets this arithmetic, and it is not a property of instruments.",
+  "url": "https://ericmourant.xyz/mw/wonders/160-fisher-information-cramer-rao-bound/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Var(θ̂) ≥ 1/I(θ)",
+  "keywords": [
+    "probability",
+    "statistics"
+  ]
+}

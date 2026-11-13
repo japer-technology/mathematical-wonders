@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Polar representation",
+  "identifier": "068",
+  "description": "Two complex numbers can be added by adding their coordinates, which is the easiest operation in the subject.",
+  "url": "https://ericmourant.xyz/mw/wonders/068-polar-representation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "z = re^{iθ}",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

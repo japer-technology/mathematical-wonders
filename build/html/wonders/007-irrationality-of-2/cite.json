@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Irrationality of √2",
+  "identifier": "007",
+  "description": "A square with sides of length one has a diagonal, and the Pythagorean theorem gives the square of that diagonal as two. Its length is the positive number whose square is two. The diagonal can be drawn in one stroke.",
+  "url": "https://ericmourant.xyz/mw/wonders/007-irrationality-of-2/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "√2 ∉ ℚ",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

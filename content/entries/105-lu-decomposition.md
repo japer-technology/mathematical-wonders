@@ -79,9 +79,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Turing in 1948 and the Doolittle and Crout variants need bibliography records
+    - the attribution to Turing in 1948 and the Doolittle and Crout variants await a check against the recorded works
     - the leading-principal-minor condition for existence needs independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

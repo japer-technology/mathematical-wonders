@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1149
   sections:
     - the-wonder
     - the-expression
@@ -73,7 +73,7 @@ editorial:
     - the attribution of the orientable classification to Möbius and Jordan, and the non-orientable case to Klein, rests on secondary accounts and needs primary sources
     - the claim that the homeomorphism problem is undecidable for compact four-manifolds should be checked against Markov’s argument before publication
     - the induction in the insight section is a sketch; the existence lemma for a non-separating curve is asserted, not proved
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -150,7 +150,7 @@ family.
 The rigorous version belongs to the next century. Dehn and Heegaard published
 an enumeration in 1907, and Radó proved in 1925 that every compact surface can
 be triangulated, which is what makes a combinatorial proof legitimate at all.
-These dates need bibliography records.
+These dates await a check against the recorded works.
 
 ### The insight
 

@@ -55,7 +55,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1145
   sections:
     - the-wonder
     - the-expression
@@ -68,10 +68,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sequence from Poincaré’s 1904 complement through Smale, Freedman, Hamilton and Perelman needs bibliography records before the dates can stand
+    - the sequence from Poincaré’s 1904 complement through Smale, Freedman, Hamilton and Perelman awaits a check against the recorded works before the dates can stand
     - the account of Ricci flow with surgery compresses Perelman’s three preprints into a paragraph and needs mathematical review
     - the claim that geometrisation yields a complete classification of closed three-manifolds should be checked against the precise statement
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,7 +146,7 @@ Dimension three resisted, because the available techniques either needed room
 to manoeuvre or could not control singularities. Hamilton introduced Ricci
 flow in 1982; Perelman’s preprints of 2002 and 2003 supplied the missing
 control, and verification took several years through other mathematicians’
-expositions. Who proved what needs bibliography records.
+expositions. Who proved what awaits a check against the recorded works.
 
 ### The insight
 

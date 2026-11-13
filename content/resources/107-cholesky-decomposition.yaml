@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1924'
   status: attributed
-  basis: unverified
+  basis: cholesky1924
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: André-Louis Cholesky
     role: author
     work: the least-squares adjustment of triangulation networks
-    basis: unverified
+    basis: cholesky1924
     note: a French artillery officer and geodesist; he died in 1918 and the method was published in 1924
 
 places: []

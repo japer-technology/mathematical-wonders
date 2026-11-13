@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gödel’s first incompleteness theorem",
+  "identifier": "173",
+  "description": "“This sentence is not provable.” The liar paradox is old and never troubled mathematics, because a sentence about words is not a sentence about numbers.",
+  "url": "https://ericmourant.xyz/mw/wonders/173-godel-first-incompleteness-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

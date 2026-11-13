@@ -77,7 +77,7 @@ editorial:
   gaps:
   - the 1830 date for Galois and the 1893 attribution to Moore need checking against the original memoirs
   - the description of the field with four elements omits a full multiplication table and needs independent review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

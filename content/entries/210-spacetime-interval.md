@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -75,7 +75,7 @@ editorial:
     - the claim that Poincaré used x squared minus c squared t squared in 1905 needs a primary-source check
     - the demonstration covers only boosts along one axis and should be checked for the general case
     - the transition from the constant interval to a metric tensor is asserted rather than derived
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -159,7 +159,7 @@ dates from that setting.
 
 The reorganisation changed what the theory was about. Special relativity
 became a geometry with a signature rather than a set of corrections to
-mechanics. These attributions are not yet backed by bibliography records in
+mechanics. These attributions are not yet checked against the recorded works in
 this repository, so the dates and the priority need checking.
 
 ### The insight

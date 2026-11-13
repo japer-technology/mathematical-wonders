@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Burnside’s lemma",
+  "identifier": "027",
+  "description": "Paint each face of a cube one of three colours: held still, the cube can be painted in 729 ways.",
+  "url": "https://ericmourant.xyz/mw/wonders/027-burnside-lemma/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "#orbits = (1/|G|) Σ_g |Fix(g)|",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

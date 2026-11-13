@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1829–1855'
   status: attributed
-  basis: unverified
+  basis: cauchy1829
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Augustin-Louis Cauchy
     role: author
     work: the proof that a real symmetric matrix has real eigenvalues
-    basis: unverified
+    basis: cauchy1829
   - name: Charles Hermite
     role: author
     work: the extension to complex Hermitian matrices
-    basis: unverified
+    basis: hermite1855
   - name: David Hilbert
     role: author
     work: the operator formulation, from work on integral equations

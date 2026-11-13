@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1854'
   status: attributed
-  basis: unverified
+  basis: riemann1867
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Riemann
     role: author
     work: the habilitation lecture of 1854, published in 1867
-    basis: unverified
+    basis: riemann1867
     note: extended the definition to bounded functions and asked for the exact condition under which the sums converge
   - name: Cauchy
     role: author
@@ -29,7 +29,7 @@ people:
   - name: Darboux
     role: author
     work: the reformulation of 1875
-    basis: unverified
+    basis: darboux1875
     note: upper and lower sums turned a limit over all choices into a comparison of two explicit quantities
 
 places: []

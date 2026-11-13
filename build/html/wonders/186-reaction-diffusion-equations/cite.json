@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Reaction–diffusion equations",
+  "identifier": "186",
+  "description": "Two chemicals in a shallow dish can settle into stripes. Either one alone would spread until the dish was uniform;",
+  "url": "https://ericmourant.xyz/mw/wonders/186-reaction-diffusion-equations/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∂u/∂t = D∇²u + R(u)",
+  "keywords": [
+    "differential-equations",
+    "dynamics",
+    "chaos"
+  ]
+}

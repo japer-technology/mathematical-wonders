@@ -11,14 +11,14 @@ chronology:
   precision: decade
   display: '1830s'
   status: attributed
-  basis: unverified
+  basis: cauchy1831
   region: null
   also: []
 
 people:
   - name: Augustin-Louis Cauchy
     role: author
-    basis: unverified
+    basis: cauchy1831
     note: obtained the formula in the early 1830s, a few years after the integral theorem, and used it to expand analytic functions in power series
 
 places: []

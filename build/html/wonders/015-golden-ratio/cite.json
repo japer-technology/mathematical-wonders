@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Golden ratio",
+  "identifier": "015",
+  "description": "A number that equals its own reciprocal plus one is forced to be irrational, and forced to be approximately $1.618$.",
+  "url": "https://ericmourant.xyz/mw/wonders/015-golden-ratio/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "φ = (1+√5)/2, φ²=φ+1",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

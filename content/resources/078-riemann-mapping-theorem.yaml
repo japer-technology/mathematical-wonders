@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1851'
   status: disputed
-  basis: unverified
+  basis: riemann1851
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Bernhard Riemann
     role: author
     work: dissertation of 1851
-    basis: unverified
+    basis: riemann1851
     note: stated the theorem for domains with piecewise smooth boundary, deriving it from a variational principle
   - name: Karl Weierstrass
     role: critic
@@ -35,7 +35,7 @@ people:
     note: treated arbitrary simply connected domains in 1900
   - name: Constantin Carathéodory
     role: author
-    basis: unverified
+    basis: caratheodory1912
     note: the arguments that became standard, in 1912
 
 places: []

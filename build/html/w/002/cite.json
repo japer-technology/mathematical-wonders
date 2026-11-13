@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Mathematical induction",
+  "identifier": "002",
+  "description": "A proof about every natural number cannot inspect every natural number. There are too many of them. Induction escapes that impasse by asking a narrower question: can the claim begin, and can it survive one more step?",
+  "url": "https://ericmourant.xyz/mw/wonders/002-mathematical-induction/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "P(0), P(n) ⇒ P(n+1) ⟹ P(n) for all n",
+  "keywords": [
+    "numbers",
+    "proof",
+    "infinity"
+  ]
+}

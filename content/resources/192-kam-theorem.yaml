@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1954–1963'
   status: attributed
-  basis: unverified
+  basis: kolmogorov1954
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Andrey Kolmogorov
     role: author
     work: the announcement at the 1954 international congress in Amsterdam
-    basis: unverified
+    basis: kolmogorov1954
   - name: Vladimir Arnold
     role: author
     work: the proof for analytic Hamiltonian systems, 1963
-    basis: unverified
+    basis: arnold1963
   - name: Jürgen Moser
     role: independent
     work: the version for twist maps, 1962

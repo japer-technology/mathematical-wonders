@@ -10,15 +10,15 @@ chronology:
   last: 1880
   precision: decade
   display: '1880s'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: jordan1887
   region: null
   also: []
 
 people:
   - name: Camille Jordan
     role: author
-    basis: unverified
+    basis: jordan1887
     note: stated the theorem in his lectures on analysis in the 1880s; the proof he offered was later judged to have a gap
   - name: James Waddell Alexander
     role: independent
@@ -26,7 +26,7 @@ people:
     note: the horned sphere, which separates three-dimensional space but cannot be straightened by a homeomorphism
   - name: Luitzen Egbertus Jan Brouwer
     role: independent
-    basis: unverified
+    basis: brouwer1910
     note: the separation theorem in higher dimensions, the Jordan-Brouwer theorem
 
 places: []

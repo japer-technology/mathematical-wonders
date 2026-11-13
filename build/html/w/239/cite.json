@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Higgs mechanism",
+  "identifier": "239",
+  "description": "A gauge symmetry forbids mass. The photon is massless because a term $m^2A_\\mu A^\\mu$ is not invariant under $A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\alpha$, and the same prohibition covers the $W$ and $Z$ bosons of the weak interaction.",
+  "url": "https://ericmourant.xyz/mw/wonders/239-higgs-mechanism/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "spontaneous symmetry breaking + Higgs field ⇒ masses",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

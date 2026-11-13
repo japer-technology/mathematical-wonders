@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date and content of d’Alembert’s 1747 memoir and the subsequent priority dispute need bibliography records
+    - the date and content of d’Alembert’s 1747 memoir and the subsequent priority dispute await a check against the recorded works
     - the small-amplitude derivation from tension and linear density is asserted, not carried out
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

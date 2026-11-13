@@ -16,14 +16,14 @@ chronology:
   also:
     - first: 100
       who: Ptolemy
-      basis: unverified
+      basis: ptolemy1984
       status: attested
       note: the chord tables of the second century are built from relations that do the same work for supplementary angles
 
 people:
   - name: Ptolemy
     role: author
-    basis: unverified
+    basis: ptolemy1984
     note: chord tables from the second century, where the same relation lived before sine and cosine were functions of a continuous variable
 
 places: []

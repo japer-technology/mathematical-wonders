@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fermat’s Last Theorem",
+  "identifier": "094",
+  "description": "Nine plus sixteen is twenty-five: two squares can make a third, and multiplying by any square gives infinitely many such triples. Cubes give nothing. One plus eight is nine, not a cube, and checking small cases turns up nothing.",
+  "url": "https://ericmourant.xyz/mw/wonders/094-fermat-last-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

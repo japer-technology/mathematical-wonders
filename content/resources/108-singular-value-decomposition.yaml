@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '19th century'
   status: attributed
-  basis: unverified
+  basis: beltrami1873
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Eugenio Beltrami
     role: author
     work: nineteenth-century work that anticipated the decomposition
-    basis: unverified
+    basis: beltrami1873
   - name: Camille Jordan
     role: author
     work: nineteenth-century work that anticipated the decomposition

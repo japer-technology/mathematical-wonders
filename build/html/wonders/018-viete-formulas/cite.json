@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Viète’s formulas",
+  "identifier": "018",
+  "description": "A quadratic carries its roots’ collective behaviour in plain sight. For $x^2-7x+12$ the roots are $3$ and $4$, and the coefficients announce their sum and their product before anyone solves anything: the sum is $7$, the product $12$.",
+  "url": "https://ericmourant.xyz/mw/wonders/018-viete-formulas/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "r₁+r₂ = -b/a, r₁r₂ = c/a",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

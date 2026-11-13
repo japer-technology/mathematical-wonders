@@ -10,8 +10,8 @@ chronology:
   last: 1952
   precision: year
   display: '1952'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: turing1952
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Alan Turing
     role: author
     work: the paper on the chemical basis of morphogenesis, 1952
-    basis: unverified
+    basis: turing1952
   - name: Ronald Fisher
     role: independent
     work: the analysis of travelling fronts in 1937
-    basis: unverified
+    basis: fisher1937
   - name: Andrey Kolmogorov
     role: independent
     work: the same travelling-front analysis, independently, in 1937

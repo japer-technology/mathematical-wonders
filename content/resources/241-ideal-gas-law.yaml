@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1662–1834'
   status: attributed
-  basis: unverified
+  basis: boyle1662
   region: null
   also:
     - first: 1670
@@ -24,7 +24,7 @@ people:
   - name: Robert Boyle
     role: author
     work: the report of 1662 that the product of pressure and volume is constant at fixed temperature
-    basis: unverified
+    basis: boyle1662
   - name: Jacques Charles
     role: author
     work: the study of volume and temperature in the 1780s, left unpublished
@@ -40,7 +40,7 @@ people:
   - name: Émile Clapeyron
     role: author
     work: the combination of the separate pieces into one equation in 1834
-    basis: unverified
+    basis: clapeyron1834
 
 places: []
 

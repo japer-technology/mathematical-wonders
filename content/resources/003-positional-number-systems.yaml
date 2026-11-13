@@ -19,7 +19,7 @@ people:
   - name: Brahmagupta
     role: author
     work: rules for calculating with zero as a number
-    basis: unverified
+    basis: brahmagupta628
     note: writing in the seventh century, as the entry states
   - name: al-Khwarizmi
     role: author

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1871'
   status: attributed
-  basis: unverified
+  basis: dedekind1871
   region: null
   also: []
 
@@ -20,7 +20,7 @@ people:
     role: author
     work: his treatment of algebraic number fields
     note: replaced Kummer's ideal numbers with subsets of the ring; the date is usually given as 1871 and is recorded as provisional
-    basis: unverified
+    basis: dedekind1871
   - name: Kummer
     role: author
     note: introduced ideal numbers, the device ideals replaced, after rings of algebraic integers were found to lack unique factorisation

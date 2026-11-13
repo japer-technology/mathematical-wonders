@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1830s'
   status: attributed
-  basis: unverified
+  basis: gauss1839
   region: null
   also:
     - first: 1780
@@ -28,7 +28,7 @@ chronology:
 people:
   - name: Carl Friedrich Gauss
     role: author
-    basis: unverified
+    basis: gauss1839
     note: stated the flux theorem in the 1830s; it appeared in print much later, in his collected works
   - name: Charles-Augustin de Coulomb
     role: independent

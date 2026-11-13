@@ -11,14 +11,14 @@ chronology:
   precision: decade
   display: '1820s–1830s'
   status: attributed
-  basis: unverified
+  basis: cauchy1826
   region: null
   also: []
 
 people:
   - name: Augustin-Louis Cauchy
     role: author
-    basis: unverified
+    basis: cauchy1826
     note: built the calculus of residues in the 1820s and 1830s; the word residue is his
 
 places: []

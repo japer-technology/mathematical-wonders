@@ -52,7 +52,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1047
+  word_count: 1051
   sections:
     - the-wonder
     - the-expression
@@ -65,10 +65,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates for Bernoulli’s Ars Conjectandi and de Moivre’s approximation need bibliography records before they are stated as settled
+    - the dates for Bernoulli’s Ars Conjectandi and de Moivre’s approximation await a check against the recorded works before they are stated as settled
     - the pre-European history of the binomial coefficients is asserted in outline only and needs a source
     - an independent probability review is required for the moment calculations
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +140,7 @@ this distribution.
 De Moivre went further in the 1730s, showing that the binomial’s shape
 approaches a smooth curve as n grows, which is the normal approximation before
 the normal distribution had a name. The label “binomial distribution” is later
-still. These dates need bibliography records before they can be treated as
+still. These dates await a check against the recorded works before they can be treated as
 settled.
 
 ### The insight

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>132 · Jordan curve theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="Lay a loop of string on a table, close it, and do not let it cross itself. The loop has an inside and an outside, and no one who has looked at one doubts it. The theorem is that this holds for every such loop, without exception.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/132-jordan-curve-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 132 · Part IX · Topology &amp; Deep Geometry</p>
+  <h1>Jordan curve theorem</h1>
+  <p class="entry-date"><time>1880s</time></p>
+  <div class="entry-expression proposition">simple closed curve ⇒ inside + outside</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Lay a loop of string on a table, close it, and do not let it cross itself. The loop has an inside and an outside, and no one who has looked at one doubts it. The theorem is that this holds for every such loop, without exception.</p>
+<p>The loop may be nowhere smooth: it can turn at every scale, have no tangent anywhere, and enclose a region of positive area while having no width. None of that affects the conclusion, which is a fact about the plane rather than about drawings.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The expression is a proposition, stated as a sentence rather than an equation. It quantifies over curves: continuous injective maps from the circle into the plane, so the loop is closed and never meets itself. The complement — the plane with the curve removed — then has exactly two connected components. Both are open, and each has the whole curve as its boundary. Exactly one is bounded; that one is the inside.</p>
+<p>Each hypothesis does work. On a torus a simple closed curve can wrap round the hole and leave a connected complement, so the ambient space matters. A figure-eight, which crosses itself once, divides the plane into three regions, so injectivity matters. And an arbitrary closed set need not separate anything, so being an image of a circle matters.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Separation is a global property of a one-dimensional object. The curve is a wall of no thickness that nonetheless has two sides, and the sides are not parts of the curve: they are what remains when the curve is removed. Because the definition mentions only the complement, it is preserved by every continuous deformation of the plane, which makes “inside” a topological word rather than a metric one.</p>
+<p>The computable witness is the winding number. For a point not on the curve, count how many times the curve travels round it, with sign. That count is an integer, it is constant on each component of the complement, and it differs between the two components. Inside and outside are therefore distinguishable by an integral.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> is the curve, a continuous injective map from the circle <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mn>1</mn></msup><annotation encoding="application/x-tex">S^{1}</annotation></semantics></math> into the plane <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi mathvariant="double-struck">ℝ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\mathbb{R}^{2}</annotation></semantics></math>. The complement <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="double-struck">ℝ</mi><mn>2</mn></msup><mo>\</mo><mi>γ</mi></mrow><annotation encoding="application/x-tex">\mathbb{R}^{2}\setminus\gamma</annotation></semantics></math> is written as a set difference: the points of the plane that are not on the curve. A component is a maximal connected subset. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>γ</mi><mo>,</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">n(\gamma,p)</annotation></semantics></math> is the winding number of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> about a point <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> not on it, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mrow><mi mathvariant="normal">arg</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d\arg(z-p)</annotation></semantics></math> is the infinitesimal change of the argument of the complex number <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">z-p</annotation></semantics></math> as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>z</mi><annotation encoding="application/x-tex">z</annotation></semantics></math> runs along the curve, so the integral adds up those changes.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Jordan stated the theorem in his lectures on analysis in the 1880s. The proof he offered was later judged to have a gap, and rigorous proofs came from several hands over the following decades. The episode is often cited as the moment topology discovered that its intuitions about the plane needed axioms: a curve, a region and a boundary all had to be defined before the sentence could be proved.</p>
+<p>A strengthening belongs to the same story: a homeomorphism of the plane carries the curve to a circle, so both sides can be straightened out. That fails one dimension up. Alexander’s horned sphere separates three-dimensional space, yet its exterior is not a ball, so no homeomorphism of space untangles it. Separation survives in every dimension; straightening does not. <strong>The dates and the order of attribution await a check against the recorded works.</strong></p>
+<h3 id="the-insight">The insight</h3>
+<p>The mechanism is the winding number, and the property doing the work is local constancy. Move the point <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> a little without crossing the curve; the integral changes continuously and takes only integer values, so it does not change at all. Crossing the curve changes it by one. So the complement contains at least two components, one where the winding number is 0 and one where it is 1 or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math>, and the curve bounds both.</p>
+<p>That gives separation. The hard half is the upper bound: proving that any two points with the same winding number can be joined without crossing the curve. Intuition fails here, and the proof needs a careful argument about rays leaving the curve and the order in which they meet it.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>For a closed curve and a point <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> not on it, the winding number is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>γ</mi><mo>,</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><msub><mo>∮</mo><mi>γ</mi></msub><mi>d</mi><mrow><mi mathvariant="normal">arg</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo>−</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">n(\gamma,p)=\frac{1}{2\pi}\oint_{\gamma}d\arg(z-p).</annotation></semantics></math></p>
+<p>Take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> to be the unit circle traversed anticlockwise. At the centre the integral accumulates a full turn and returns 1. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=(2,0)</annotation></semantics></math>, outside the curve, the argument rises and falls but returns to its starting value, so the integral returns 0. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=(0.5,0.5)</annotation></semantics></math> it returns 1; at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1.4</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p=(0,1.4)</annotation></semantics></math> it returns 0. Numerically, with two hundred thousand sample points, the four values come out as 1.000000, 0.000000, 1.000000 and 0.000000.</p>
+<p>For a polygon the same distinction is a parity count. Send a horizontal ray to the right from the test point and count the edges it crosses. Take the L-shaped hexagon with corners <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,0)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,0)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>3</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(3,1)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,1)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,3)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,3)</annotation></semantics></math>. From <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.5,0.5)</annotation></semantics></math> the ray crosses one edge; from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>0.5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,0.5)</annotation></semantics></math>, one edge; from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0.5,2)</annotation></semantics></math>, one edge; from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,2)</annotation></semantics></math>, none. Odd counts are inside, even counts outside. The point <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,2)</annotation></semantics></math> is instructive: it lies right of the upright of the L and above its foot, outside both, and the count of zero reports that.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The theorem supplies a definition later mathematics uses without comment: every statement about the interior of a simple polygon depends on the interior being a genuine region bounded by the polygon.</p>
+<p>It is also the two-dimensional case of a family: the Jordan–Brouwer theorem says that an embedded sphere of dimension <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math> separates <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>-dimensional space. And the argument principle of complex analysis counts the same winding number along a contour, giving zeros minus poles inside.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/136/">136</a></strong>, invariance of domain, generalises the phenomenon: a continuous injective map between open sets of the same dimension is open, which is what makes “inside” stable under the maps the theorem allows.</p>
+<p><strong><a href="/mw/w/133/">133</a></strong>, the Brouwer fixed-point theorem, rests on the same refusal: a disc cannot be retracted onto its boundary circle, which is the statement that inside and outside cannot be identified continuously.</p>
+<p><strong><a href="/mw/w/137/">137</a></strong>, the fundamental group, measures the difference between the two sides: the unbounded component contains loops winding once round the curve that cannot be contracted, so its fundamental group is infinite cyclic, while the bounded component is simply connected.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The inside of a Jordan curve is not a region the curve encloses in any visual sense. It is the bounded component of the complement, and that definition is what survives when the curve has no tangent anywhere. The theorem is a warning about the word obvious: what the eye reports as one fact is a statement about dimension, and dimension had to be invented before it could be proved.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>γ</code></td><td>the curve, a continuous injective map from the circle into the plane</td></tr>
+      <tr><td><code>S¹</code></td><td>the circle, the domain of the curve</td></tr>
+      <tr><td><code>ℝ²</code></td><td>the plane, the space in which the curve is drawn</td></tr>
+      <tr><td><code>ℝ² ∖ γ</code></td><td>the complement of the curve, the plane with the curve removed</td></tr>
+      <tr><td><code>n(γ, p)</code></td><td>the winding number of the curve about a point p not on it</td></tr>
+      <tr><td><code>d arg(z − p)</code></td><td>the infinitesimal change in the argument of the complex number z minus p as z moves along the curve</td></tr>
+      <tr><td><code>p</code></td><td>a point of the plane that does not lie on the curve</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Jordan, Camille, <em>Cours d&#x27;analyse de l&#x27;{\&#x27;E}cole polytechnique</em>, 1887.</li>
+      <li>Brouwer, Luitzen Egbertus Jan, <em>Beweis des Jordanschen Kurvensatzes</em>, 1910.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/136/">136</a> · Invariance of domain</li>
+      <li><a href="/mw/w/133/">133</a> · Brouwer fixed-point theorem</li>
+      <li><a href="/mw/w/137/">137</a> · Fundamental group</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/132-jordan-curve-theorem/">https://ericmourant.xyz/mw/wonders/132-jordan-curve-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/131/">← 131 Gauss–Bonnet theorem</a><a rel="next" href="/mw/w/133/">133 Brouwer fixed-point theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

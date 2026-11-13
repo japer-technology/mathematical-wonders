@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Chinese remainder theorem",
+  "identifier": "084",
+  "description": "A single integer modulo $105$ has $105$ possible values. Three remainders — modulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations.",
+  "url": "https://ericmourant.xyz/mw/wonders/084-chinese-remainder-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "x mod coprime moduli ↔ unique x mod their product",
+  "keywords": [
+    "number-theory",
+    "primes"
+  ]
+}

@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1126
+  word_count: 1131
   sections:
     - the-wonder
     - the-expression
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the linear combination to Bézout and the date of Lamé’s bound need bibliography records before the discovery section can be treated as final
+    - the attribution of the linear combination to Bézout and the date of Lamé’s bound await a check against the sources the entry names before the discovery section can be treated as final
     - the claim that Book X uses a division form of the procedure needs checking against a specific edition of the Elements
     - the continued-fraction consequence is stated without a worked convergent and needs a reviewer to confirm the indexing
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +144,7 @@ The name is later than the method. The linear combination $ax+by=g$ is usually
 attributed to Bézout, though the coefficients fall out of the algorithm as a
 by-product. Lamé’s theorem, published in 1844, bounds the number of divisions
 by five times the number of decimal digits of the smaller input; date and
-attribution still need a bibliography record.
+attribution still await a check against the sources the entry names.
 
 ### The insight
 

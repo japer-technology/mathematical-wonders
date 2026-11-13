@@ -70,9 +70,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1937 Pólya paper and the neglected 1927 Redfield paper need bibliography records
+  - the 1937 Pólya paper and the neglected 1927 Redfield paper await a check against the recorded works
   - the induced action on pairs of vertices that counts graphs is described but not carried out
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

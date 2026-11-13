@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Analytic continuation",
+  "identifier": "079",
+  "description": "A power series converges inside a disk and diverges outside it. The divergence is a fact about the formula, not about the function the formula names.",
+  "url": "https://ericmourant.xyz/mw/wonders/079-analytic-continuation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "local analytic definition ⇒ potentially larger unique function",
+  "keywords": [
+    "complex-numbers",
+    "analysis"
+  ]
+}

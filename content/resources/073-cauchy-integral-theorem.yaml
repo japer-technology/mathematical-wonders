@@ -11,18 +11,18 @@ chronology:
   precision: decade
   display: '1820s'
   status: attributed
-  basis: unverified
+  basis: cauchy1825
   region: null
   also: []
 
 people:
   - name: Augustin-Louis Cauchy
     role: author
-    basis: unverified
+    basis: cauchy1825
     note: proved a first version in the 1820s, for integrals around rectangles
   - name: Édouard Goursat
     role: author
-    basis: unverified
+    basis: goursat1900
     note: removed the assumption that the derivative is continuous
 
 places: []

@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1797'
   status: attributed
-  basis: unverified
+  basis: lagrange1797
   region: null
   also:
     - first: 1691
       who: Rolle
-      basis: unverified
+      basis: rolle1691
       status: attributed
       note: a special case for polynomials, stated in algebraic language before the derivative was separated from the algebra of equations
     - first: 1823
@@ -29,12 +29,12 @@ people:
   - name: Lagrange
     role: author
     work: Théorie des fonctions analytiques
-    basis: unverified
+    basis: lagrange1797
     note: made the general statement the foundation of his calculus and tried to do without limits
   - name: Rolle
     role: independent
     work: the special case of 1691
-    basis: unverified
+    basis: rolle1691
   - name: Cauchy
     role: author
     work: Résumé of 1823

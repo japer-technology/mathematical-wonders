@@ -65,9 +65,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the congruence notation to the Disquisitiones of 1801 needs a bibliography record
+    - the attribution of the congruence notation to the Disquisitiones of 1801 needs its recorded source checked
     - the ISBN-10 check-digit weights and its error-detecting claims need a standards reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

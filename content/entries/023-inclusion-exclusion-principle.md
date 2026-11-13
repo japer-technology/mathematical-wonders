@@ -65,7 +65,7 @@ editorial:
   gaps:
   - the attributions to de Moivre, Legendre and Poincaré need primary-source checking before the discovery section can advance
   - the general n-set form is stated and used but its derivation is only sketched
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

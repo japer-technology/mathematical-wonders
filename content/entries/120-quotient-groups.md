@@ -76,7 +76,7 @@ editorial:
   gaps:
   - the attribution to Hölder needs checking against his papers on groups of small order
   - the claim that Galois used a decomposition into cosets of a distinguished subgroup needs a primary-source check
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

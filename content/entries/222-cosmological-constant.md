@@ -83,9 +83,9 @@ editorial:
     - the-reflection
   gaps:
     - the remark usually translated as Einstein’s “biggest blunder” is second-hand and needs a primary source before it is quoted
-    - the 1998 supernova results are cited from memory and need bibliography records
+    - the 1998 supernova results are cited from memory and await a check against the recorded works
     - the numerical value of the constant is computed here from an assumed expansion rate and density fraction, not taken from a data release
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

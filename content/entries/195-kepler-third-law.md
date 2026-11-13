@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1135
+  word_count: 1139
   sections:
   - the-wonder
   - the-expression
@@ -78,7 +78,7 @@ editorial:
   gaps:
   - the numerical constants for the Earth, Mars and the Moon come from standard tables and have not been checked against a recorded source
   - the step from the circular-orbit derivation to the general elliptical case needs a mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -155,7 +155,7 @@ Newton supplied the cause in the Principia of 1687, deriving the period
 relation from an inverse-square force and using the Moon’s period against its
 distance as a test of whether terrestrial gravity reaches that far.
 
-The dates are standard; the primary texts still need bibliography records.
+The dates are standard; the primary texts still await a check against the recorded works.
 
 ### The insight
 

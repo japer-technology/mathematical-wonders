@@ -53,7 +53,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
   - the-wonder
   - the-expression
@@ -66,9 +66,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 and 1949 papers and the later reformulation as a divergence need bibliography records before this account can be treated as final
+  - the 1948 and 1949 papers and the later reformulation as a divergence await a check against the recorded works before this account can be treated as final
   - the claim that the plug-in estimator is biased upward needs an independent statistical check
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -148,7 +148,7 @@ Shannon used it again in his 1949 paper on secrecy, where a system has perfect
 secrecy exactly when the mutual information between message and ciphertext is
 zero. The terminology has been unstable ever since: transinformation and
 information gain name the same quantity in different literatures. The
-publication details behind this paragraph still need bibliography records.
+publication details behind this paragraph still await a check against the recorded works.
 
 ### The insight
 

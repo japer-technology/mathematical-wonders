@@ -10,13 +10,13 @@ chronology:
   last: 1795
   precision: year
   display: '1795'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: lagrange1795
   region: null
   also:
     - first: 1779
       who: Edward Waring
-      basis: unverified
+      basis: waring1779
       status: attributed
       note: printed the same construction sixteen years earlier
 
@@ -24,12 +24,12 @@ people:
   - name: Joseph-Louis Lagrange
     role: author
     work: lectures on the theory of analytic functions
-    basis: unverified
+    basis: lagrange1795
     note: published the formula in 1795
   - name: Edward Waring
     role: independent
     work: the same construction
-    basis: unverified
+    basis: waring1779
     note: printed in 1779; the entry says this attribution in particular should be checked
   - name: Newton
     role: independent

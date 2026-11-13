@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1926–1954'
   status: attributed
-  basis: unverified
+  basis: born1926
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Max Born
     role: author
     work: the 1926 paper on the quantum mechanics of collision processes
-    basis: unverified
+    basis: born1926
     note: the exact wording of the proposal needs primary-source checking
   - name: Paul Dirac
     role: author
     work: transformation theory, which generalised the statement to any observable
-    basis: unverified
+    basis: dirac1927
   - name: John von Neumann
     role: author
     work: the formulation of the theory in 1932

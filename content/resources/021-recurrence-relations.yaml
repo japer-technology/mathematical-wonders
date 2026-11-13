@@ -10,8 +10,8 @@ chronology:
   last: 1202
   precision: year
   display: '1202'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: fibonacci1202
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Fibonacci
     role: author
     work: the Liber Abaci
-    basis: unverified
+    basis: fibonacci1202
     note: the rabbit problem of 1202
   - name: Jacques Binet
     role: author
     work: the closed form for the Fibonacci numbers
-    basis: unverified
+    basis: binet1843
     note: published in 1843
   - name: de Moivre
     role: independent

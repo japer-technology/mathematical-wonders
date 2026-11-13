@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Matrix exponential",
+  "identifier": "110",
+  "description": "A number can be exponentiated one term at a time because its powers make sense. A square matrix has powers too, so the same series can be written for it, and it converges for every matrix and every value of the parameter.",
+  "url": "https://ericmourant.xyz/mw/wonders/110-matrix-exponential/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "e^{At}=Σ (At)ⁿ/n!",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

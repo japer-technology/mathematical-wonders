@@ -10,13 +10,13 @@ chronology:
   last: 1836
   precision: year
   display: '1836'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: sturm1836
   region: null
   also:
     - first: 1836
       who: Joseph Liouville
-      basis: unverified
+      basis: liouville1836
       status: attributed
       note: the companion paper in the same journal volume, written independently
 
@@ -24,11 +24,11 @@ people:
   - name: Jacques Charles François Sturm
     role: author
     work: the paper on heat conduction in bars of varying properties, 1836
-    basis: unverified
+    basis: sturm1836
   - name: Joseph Liouville
     role: author
     work: the companion paper in the same journal volume, 1836
-    basis: unverified
+    basis: liouville1836
 
 places:
   - name: Paris

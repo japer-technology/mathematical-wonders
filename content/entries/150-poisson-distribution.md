@@ -65,10 +65,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the context of Poisson’s 1837 book and the later naming by Bortkiewicz in 1898 need bibliography records
+    - the context of Poisson’s 1837 book and the later naming by Bortkiewicz in 1898 await a check against the recorded works
     - the horse-kick dataset is cited as a standard illustration without its original table
     - an independent probability review is required for the limit argument in the insight section
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

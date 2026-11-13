@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gibbs free energy",
+  "identifier": "246",
+  "description": "A reaction flask sits open on a bench in a room. Its temperature is fixed by the room and its pressure is fixed by the atmosphere; nothing else is.",
+  "url": "https://ericmourant.xyz/mw/wonders/246-gibbs-free-energy/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "G=H-TS",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

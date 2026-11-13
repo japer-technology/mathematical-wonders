@@ -10,13 +10,13 @@ chronology:
   last: 1947
   precision: year
   display: '1947'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: erdos1947
   region: null
   also:
     - first: 1948
       who: Shannon
-      basis: unverified
+      basis: shannon1948
       status: attributed
       note: random coding, the same existence move in coding theory
 
@@ -24,12 +24,12 @@ people:
   - name: Shannon
     role: independent
     work: the 1948 paper on coding
-    basis: unverified
+    basis: shannon1948
     note: chose a codebook at random and proved that a good one exists
   - name: Erdős
     role: author
     work: the 1947 application to graphs
-    basis: unverified
+    basis: erdos1947
     note: a lower bound for Ramsey numbers that no construction had approached
   - name: Lovász
     role: independent

@@ -61,10 +61,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates and wording for Rolle, Lagrange and Cauchy need bibliography records before the discovery section can be cited
+  - the dates and wording for Rolle, Lagrange and Cauchy await a check against the recorded works before the discovery section can be cited
   - the claim that Lagrange built his calculus on this theorem needs a source
   - the car in the opening is illustrative, and a measured speed trace would make the connection to enforcement concrete
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>060 · Lebesgue integral — 256 Mathematical Wonders</title>
+<meta name="description" content="A loaf sliced vertically gives slices of equal thickness and unequal crust; sliced horizontally, slices of equal crust and unequal thickness.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/060-lebesgue-integral/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 060 · Part IV · Calculus &amp; Real Analysis</p>
+  <h1>Lebesgue integral</h1>
+  <p class="entry-date"><time>1902</time></p>
+  <div class="entry-expression proposition">integrate by values and measurable sets</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A loaf sliced vertically gives slices of equal thickness and unequal crust; sliced horizontally, slices of equal crust and unequal thickness. Riemann’s integral slices the domain, cutting the interval into pieces of equal width and asking how high the function stands on each. Lebesgue’s integral slices the range, asking how much of the domain stands at each height, measuring that part, and adding. The change of axis looks like bookkeeping. It decides which functions can be integrated at all, and whether a limit of integrable functions is integrable.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The expression is a verbal proposition, not an equation: it names a construction, not a theorem. To integrate a nonnegative function, partition its range into bands between consecutive heights. For each band take the set of points where the function falls in it, measure that set, multiply by a height from the band, and add. The integral is the supremum over all finite bandings.</p>
+<p>What the construction quantifies over is the function’s values, not its domain. That is why the sets matter: the recipe needs each level set to have a measure, which is the requirement that the function be measurable. The proposition is a definition, so it cannot be false. What can be false, and is a theorem, is that the construction agrees with the Riemann integral whenever the latter exists, and that it behaves well under limits.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The integral depends on the function only through the sizes of its level sets. Two functions that differ on a set of measure zero have the same level sets up to null sets, so they have the same integral; in the space of integrable functions they are the same element. Point values carry no weight, and a single bad point cannot break an integral.</p>
+<p>The picture is a stack of horizontal slabs. Each slab has a height and a footprint, the footprint is a measurable set, and the measure supplies its size. A function that jumps at every rational can still have modest slabs if the wild part occupies no area.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> is a nonnegative measurable function; a general function is split into positive and negative parts and integrated piece by piece. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math> is the measure, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\mu(A)</annotation></semantics></math> the size of a measurable set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>. Each <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mi>k</mi></msub><annotation encoding="application/x-tex">A_k</annotation></semantics></math> is a level set, the part of the domain where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> lies in a given band of values. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mn>1</mn><mi>A</mi></msub><annotation encoding="application/x-tex">1_A</annotation></semantics></math> is the indicator of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>, equal to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> elsewhere; finite sums of multiples of indicators are the simple functions from which the construction is built. Almost everywhere, abbreviated a.e., means except on a set of measure zero. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mn>1</mn></msup><annotation encoding="application/x-tex">L^1</annotation></semantics></math> is the resulting space of integrable functions.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Henri Lebesgue presented the construction in his doctoral thesis of 1902, Intégrale, longueur, aire. The idea of partitioning the range had appeared in special cases before, but the general theory of measurable sets, and with it the class of functions the construction could reach, was his.</p>
+<p>The convergence theorems followed quickly and changed the subject: monotone and dominated convergence gave conditions under which a limit and an integral may be exchanged, and the completeness of the resulting spaces turned integration into functional analysis rather than a collection of techniques.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Closure under countable operations is the hinge. The measure is countably additive, so the integral of a limit of simple functions can be computed band by band, and the bands are countable. Monotone limits are then free: if the functions increase to a limit, their integrals increase to the integral of the limit, because each level set of the limit is a countable union of level sets of the approximants.</p>
+<p>Riemann’s definition has no such closure. It demands a single number that works for every partition at once, a uniformity over the domain that a pointwise limit can destroy. Lebesgue’s definition asks only that the level sets be measurable, a property preserved under countable operations, so the class of integrable functions is closed under the needed limits.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>A step function shows the recipe plainly. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f=1</annotation></semantics></math> on the interval from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">f=2</annotation></semantics></math> on the rest of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math>. The level sets are the two halves, each of measure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1/2</annotation></semantics></math>, and the sum is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>⋅</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>+</mo><mn>2</mn><mo>⋅</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mo>=</mo><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">1\cdot\tfrac{1}{2}+2\cdot\tfrac{1}{2}=3/2</annotation></semantics></math>.</p>
+<p>One way to state the construction, used constantly in proofs, is the layer-cake identity:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>f</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>μ</mi><mo>=</mo><msubsup><mo>∫</mo><mn>0</mn><mi>∞</mi></msubsup><mi>μ</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">{</mo><mi>x</mi><mo>:</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mi>t</mi><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\int f\,d\mu=\int_0^\infty \mu(\{x:f(x)&gt;t\})\,dt.</annotation></semantics></math></p>
+<p>For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>x</mi></mrow><annotation encoding="application/x-tex">f(x)=x</annotation></semantics></math> on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math> the set where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>&gt;</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">f&gt;t</annotation></semantics></math> has measure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">1-t</annotation></semantics></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le t&lt;1</annotation></semantics></math> and measure <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> above, so the right side is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mo>∫</mo><mn>0</mn><mn>1</mn></msubsup><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>t</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\int_0^1(1-t)\,dt=1/2</annotation></semantics></math>, which is the value direct integration gives. The identity is an equivalent description, not a second definition.</p>
+<p>Now take Dirichlet’s function: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">f=1</annotation></semantics></math> on the rationals in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> elsewhere. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>≤</mo><mi>t</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0\le t&lt;1</annotation></semantics></math> the set where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>&gt;</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">f&gt;t</annotation></semantics></math> is the rationals in the interval, which has measure zero, so every level set contributes nothing and the integral is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>. The Riemann integral of the same function does not exist, because every interval contains both rationals and irrationals.</p>
+<p>The gain appears with a sequence. Enumerate the rationals in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[0,1]</annotation></semantics></math> as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mn>1</mn></msub><mo>,</mo><msub><mi>q</mi><mn>2</mn></msub><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">q_1,q_2,\ldots</annotation></semantics></math> and let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>n</mi></msub><annotation encoding="application/x-tex">f_n</annotation></semantics></math> be the indicator of the first <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> of them. Each <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>n</mi></msub><annotation encoding="application/x-tex">f_n</annotation></semantics></math> is integrable with integral <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mi>n</mi></msub><annotation encoding="application/x-tex">f_n</annotation></semantics></math> increases pointwise to Dirichlet’s function, whose integral is also <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>. Monotone convergence licenses the passage to the limit. Riemann’s theory has no integral for the limit function.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Completeness is the deepest consequence. The space <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mn>1</mn></msup><annotation encoding="application/x-tex">L^1</annotation></semantics></math> is complete in its norm, so a Cauchy sequence of integrable functions has an integrable limit; Fourier series and the solution of partial differential equations rely on that guarantee. Without it, limits of approximations could leave the space.</p>
+<p>Probability was rebuilt on the same foundation. A random variable is a measurable function, its expectation is a Lebesgue integral, and the convergence theorems say when limiting distributions may be passed through expectations. The Kolmogorov axioms are axioms for a measure, which is not a coincidence of vocabulary.</p>
+<p>The theory also licenses what applied mathematics does without comment: differentiating under an integral sign, interchanging sums and integrals, discarding sets of measure zero.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/059/">059</a></strong> is the theory this one replaces: Riemann’s definition partitions the domain and demands uniformity over partitions, while this one partitions the range. <strong><a href="/mw/w/061/">061</a></strong> is the payoff, a theorem that would be false for the Riemann integral and is true here. <strong><a href="/mw/w/145/">145</a></strong> builds probability as a measure space, so that expectation is exactly the integral defined here.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The Lebesgue integral is not a better approximation to area. It is a definition of integral built so that the space of integrable functions is complete and the limit operations of analysis stay inside the theory. The cost is that integrability now means measurability rather than continuity, and the gain is that almost every theorem about limits can be stated without a separate hypothesis of uniform convergence.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>f</code></td><td>a nonnegative measurable function on a measure space</td></tr>
+      <tr><td><code>μ</code></td><td>a measure on the space, assigning a size to each measurable set</td></tr>
+      <tr><td><code>A_k</code></td><td>the level set where the function lies between two consecutive heights</td></tr>
+      <tr><td><code>1_A</code></td><td>the indicator function of a set A, equal to one on the set and zero outside</td></tr>
+      <tr><td><code>a.e.</code></td><td>almost everywhere, that is, except on a set of measure zero</td></tr>
+      <tr><td><code>L¹</code></td><td>the space of integrable functions, with functions equal almost everywhere identified</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Lebesgue, Henri, <em>Int{\&#x27;e}grale, longueur, aire</em>, 1902.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/059/">059</a> · Riemann integral</li>
+      <li><a href="/mw/w/061/">061</a> · Dominated convergence theorem</li>
+      <li><a href="/mw/w/145/">145</a> · Kolmogorov probability axioms</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/060-lebesgue-integral/">https://ericmourant.xyz/mw/wonders/060-lebesgue-integral/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/059/">← 059 Riemann integral</a><a rel="next" href="/mw/w/061/">061 Dominated convergence theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

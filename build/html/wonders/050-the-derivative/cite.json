@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "The derivative",
+  "identifier": "050",
+  "description": "Draw a curve and the eye supplies a tangent at almost every point. The eye is wrong at a corner.",
+  "url": "https://ericmourant.xyz/mw/wonders/050-the-derivative/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "f′(x)=lim_{h→0}[f(x+h)-f(x)]/h",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

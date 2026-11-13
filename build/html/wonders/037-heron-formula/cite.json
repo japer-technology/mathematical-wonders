@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Heron’s formula",
+  "identifier": "037",
+  "description": "A triangle built from three rigid rods cannot change its shape. Push a corner and the whole figure turns; nothing else moves, because the three lengths leave no freedom.",
+  "url": "https://ericmourant.xyz/mw/wonders/037-heron-formula/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "A=√[s(s-a)(s-b)(s-c)]",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

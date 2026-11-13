@@ -19,7 +19,7 @@ people:
   - name: Euclid
     role: author
     work: Elements, Book IX, Proposition 20
-    basis: unverified
+    basis: euclid300bce
     note: the entry dates neither the work nor the author
 
 places: []

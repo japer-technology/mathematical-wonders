@@ -81,7 +81,7 @@ editorial:
     - the strain estimate uses an optimal-orientation prefactor and is accurate only to order of magnitude
     - the 1936 Einstein-Rosen episode and the 1957 conference need history-of-physics sources
     - the quoted detector and source parameters need checking against the published event catalogue
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

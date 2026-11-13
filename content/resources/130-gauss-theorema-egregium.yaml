@@ -11,15 +11,15 @@ chronology:
   precision: year
   display: '1827'
   status: attributed
-  basis: unverified
+  basis: gauss1828
   region: null
   also: []
 
 people:
   - name: Carl Friedrich Gauss
     role: author
-    basis: unverified
-    note: published the theorem in 1827 in a Latin memoir on curved surfaces; the entry says the date and title need a bibliography record, while the attribution is not in doubt
+    basis: gauss1828
+    note: published the theorem in 1827 in a Latin memoir on curved surfaces; the title and the exact date are not yet checked
 
 places: []
 

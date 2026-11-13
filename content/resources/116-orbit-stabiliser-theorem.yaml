@@ -20,7 +20,7 @@ people:
     role: author
     work: the 1897 textbook
     note: presents the theorem in recognisable form and uses it for the counting now named after him
-    basis: unverified
+    basis: burnside1897
 
 places: []
 

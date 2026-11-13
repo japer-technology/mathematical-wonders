@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>253 · Nash equilibrium — 256 Mathematical Wonders</title>
+<meta name="description" content="Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/253-nash-equilibrium/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 253 · Part XVI · Entropy, Emergence, Life &amp; Frontiers</p>
+  <h1>Nash equilibrium</h1>
+  <p class="entry-date"><time>1950–1951</time></p>
+  <div class="entry-expression proposition">no player can improve by unilateral deviation</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move. Written down, that condition is almost trivially weak: for each participant separately, no alternative choice pays better than the one taken. Nothing is said about whether the outcome is good, unique or reachable.</p>
+<p>Weakness of that kind usually kills a definition. Here it is the source of the idea’s reach. In any finite game — finitely many players, options and payoffs — at least one combination of choices passes the test, provided the players may randomise. A condition that sounds like stalemate is satisfiable always.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The source string names a property rather than a quantity. Fix a game, a player <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>, and a profile <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> assigning one choice to each player. The profile is an equilibrium when, for every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> and every alternative <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>s</mi><mi>i</mi><mi>′</mi></msubsup><annotation encoding="application/x-tex">s_i^{\prime}</annotation></semantics></math> available to that player,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.278em"></mspace><mo>≥</mo><mspace width="0.278em"></mspace><msub><mi>u</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>s</mi><mrow><mi>−</mi><mi>i</mi></mrow></msub><mo>,</mo><mspace width="0.167em"></mspace><msubsup><mi>s</mi><mi>i</mi><mi>′</mi></msubsup><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">u_i(s) \;\ge\; u_i(s_{-i},\, s_i^{\prime}),</annotation></semantics></math></p>
+<p>with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mrow><mi>−</mi><mi>i</mi></mrow></msub><annotation encoding="application/x-tex">s_{-i}</annotation></semantics></math> the choices of everyone except <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>. The comparison is made one player at a time, and inside each comparison everyone else is held fixed; a coalition that would gain by moving together is not covered.</p>
+<p>That restriction is what “unilateral” is doing, and it is why the concept is weak enough to exist. It is a definition, not a theorem; the existence claim is separate, and holds once mixed strategies are admitted.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Each player’s best reply is a function of everyone else’s choices. An equilibrium is a profile that every best reply maps back to itself, the point where all the arrows of self-interest land where they started.</p>
+<p>The same picture shows what is missing. Efficiency: the prisoners’ dilemma has an equilibrium both players would pay to escape. Uniqueness: coordination games have several. Stability: a small tremble can make another profile better. Arrival: nothing says play ever gets there. Each silence was filled later by a separate theory.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math> is the number of players and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>i</mi></msub><annotation encoding="application/x-tex">S_i</annotation></semantics></math> the finite set of pure strategies open to player <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>i</mi></msub><mo>∈</mo><msub><mi>S</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">s_i\in S_i</annotation></semantics></math> is the one picked. The profile <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>s</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>s</mi><mi>N</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s=(s_1,\dots,s_N)</annotation></semantics></math> lists all the picks, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mrow><mi>−</mi><mi>i</mi></mrow></msub><annotation encoding="application/x-tex">s_{-i}</annotation></semantics></math> is that list with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>’s entry removed. The payoff function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>u</mi><mi>i</mi></msub><annotation encoding="application/x-tex">u_i</annotation></semantics></math> returns a real number for each profile; utilities compare within one player’s ranking, not across players. A mixed strategy <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>i</mi></msub><annotation encoding="application/x-tex">p_i</annotation></semantics></math> is a probability distribution on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>i</mi></msub><annotation encoding="application/x-tex">S_i</annotation></semantics></math>, the set of them is a simplex <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="normal">Δ</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\Delta_i</annotation></semantics></math>, and payoffs under mixing are expectations.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Antoine Augustin Cournot found the equilibrium of a two-firm quantity game in 1838, an instance of the idea a century before it was named; John von Neumann and Oskar Morgenstern treated the two-player zero-sum case in 1944. The general definition and the existence proof are John Nash’s: a short note in the Proceedings of the National Academy of Sciences in 1950, a fuller paper in the Annals of Mathematics in 1951.</p>
+<p>Nash called the objects “equilibrium points”; the label “Nash equilibrium” came later, as did the refinements — Selten’s subgame perfection in 1965, Harsanyi’s incomplete information in the late 1960s, Maynard Smith and Price’s evolutionarily stable strategy in 1973. The proof used a fixed-point theorem Shizuo Kakutani had published in 1941, and Nash, Harsanyi and Selten shared the economics Nobel in 1994. These dates are standard but not yet checked against the bibliography.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The mechanism is a fixed point, and a fixed point needs convexity. Pure strategies are a finite set, and a map from a finite set to itself need not have a fixed point: matching pennies has none. Randomising replaces that set with a simplex, which is convex and compact, and replaces the best-reply function with a correspondence, which is what Kakutani’s theorem accepts.</p>
+<p>Two properties must hold, and both are easy once randomisation is in place. Best replies to a fixed profile form a face of the simplex, hence a nonempty convex set; and the correspondence varies upper hemicontinuously, because payoffs are continuous in the probabilities. The product therefore maps a compact convex set to convex subsets with a closed graph, and Kakutani supplies a point inside every player’s correspondence.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Two players choose Stag or Hare at once. Stag succeeds only if both choose it; Hare is worth something either way. The row player’s payoffs are</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtable><mtr><mtd columnalign="center" style="text-align: center"><mn>4</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>0</mn></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd><mtd columnalign="center" style="text-align: center"><mn>3</mn></mtd></mtr></mtable><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">\begin{pmatrix} 4 &amp; 0 \\ 3 &amp; 3 \end{pmatrix},</annotation></semantics></math></p>
+<p>rows for Stag and Hare, columns for the opponent’s choice; symmetry lets one matrix serve both.</p>
+<p>If the opponent plays Stag with probability <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>, Stag pays <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>q</mi></mrow><annotation encoding="application/x-tex">4q</annotation></semantics></math> and Hare pays <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>q</mi><mo>+</mo><mn>3</mn><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>q</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">3q+3(1-q)=3</annotation></semantics></math>. The two are equal at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">q=3/4</annotation></semantics></math>; above that Stag is the better reply, below it Hare is.</p>
+<p>Three profiles pass the test. (Stag, Stag): against a certain Stag, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>&gt;</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">4&gt;3</annotation></semantics></math>. (Hare, Hare): against a certain Hare, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">3&gt;0</annotation></semantics></math>. And the mixed profile in which each plays Stag with probability <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">3/4</annotation></semantics></math>: against <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">q=3/4</annotation></semantics></math>, Stag pays <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> and Hare pays <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, so every mixture pays <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math> and no deviation improves on it.</p>
+<p>The decisive check is the mixed one, where indifference must be exact. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">q=1/2</annotation></semantics></math> the same arithmetic gives Stag <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> and Hare <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1/2,1/2)</annotation></semantics></math> fails. The best-reply correspondence jumps at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>3</mn><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">q=3/4</annotation></semantics></math>, and its graph meets the diagonal three times — the fixed-point argument drawn in one dimension.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Auction design is the clearest application: the spectrum auctions governments ran in the 1990s were specified by analysing the equilibria of the proposed rules. The concept also gave computer science a measure of the cost of selfish behaviour. When every driver takes the currently fastest route, the equilibrium can take up to four thirds as long as the best coordinated arrangement, provided travel times grow linearly with load.</p>
+<p>Existence is not an algorithm: finding a Nash equilibrium of a general finite game is complete for the complexity class PPAD, shown in 2006 by two independent groups.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/133/">133</a></strong>, the Brouwer fixed-point theorem, is the engine, in the correspondence form Kakutani proved: the best-reply map carries the product of the players’ simplices into itself, and a fixed point is exactly a profile no one can improve alone. <strong><a href="/mw/w/251/">251</a></strong>, Lotka–Volterra, states the same indifference for populations — the interior steady state is where no species can grow by changing its own behaviour — and the closed orbits around it show that such a point need not attract. <strong><a href="/mw/w/252/">252</a></strong>, the Price equation, splits change into selection and transmission; the selection term vanishes when every surviving strategy earns the same payoff — the mixed-equilibrium condition in the language of inheritance.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The definition asks little of each player in isolation and nothing of them together. That is why it exists in every finite game, and why it settles so little alone. It tells you which profiles survive the question “would I do better on my own?”; not that the answer is good, or unique, or reachable.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>N</code></td><td>the number of players in the game</td></tr>
+      <tr><td><code>S_i</code></td><td>the set of pure strategies available to player i</td></tr>
+      <tr><td><code>s_i</code></td><td>the strategy actually chosen by player i, an element of S_i</td></tr>
+      <tr><td><code>s_{-i}</code></td><td>the strategies chosen by every player except i</td></tr>
+      <tr><td><code>u_i</code></td><td>player i’s payoff function, assigning a real number to every profile of strategies</td></tr>
+      <tr><td><code>p_i</code></td><td>a mixed strategy for player i, a probability distribution over S_i</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Nash, John, <em>Equilibrium points in n-person games</em>, 1950.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/133/">133</a> · Brouwer fixed-point theorem</li>
+      <li><a href="/mw/w/251/">251</a> · Lotka–Volterra equations</li>
+      <li><a href="/mw/w/252/">252</a> · Price equation</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/253-nash-equilibrium/">https://ericmourant.xyz/mw/wonders/253-nash-equilibrium/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/252/">← 252 Price equation</a><a rel="next" href="/mw/w/254/">254 Black–Scholes equation →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

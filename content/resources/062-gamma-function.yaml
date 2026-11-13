@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1729'
   status: attributed
-  basis: unverified
+  basis: euler1729
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Euler
     role: author
     work: the letters to Goldbach
-    basis: unverified
+    basis: euler1729
     note: found the interpolation as an infinite product, which rearranges into the integral
   - name: Legendre
     role: author
@@ -29,7 +29,7 @@ people:
   - name: Gauss
     role: independent
     work: the function capital pi, with pi of n equal to n factorial
-    basis: unverified
+    basis: gauss1812
     note: worked at the same time and avoided the shift
   - name: Weierstrass
     role: author

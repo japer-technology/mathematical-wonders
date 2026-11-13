@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1707–1730'
   status: attributed
-  basis: unverified
+  basis: demoivre1707
   region: London
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Abraham De Moivre
     role: author
     work: Miscellanea Analytica
-    basis: unverified
+    basis: demoivre1730
     note: a French Protestant exile working in London; the formula appears in a note of 1707 and again, more developed, in the book of 1730
 
 places:

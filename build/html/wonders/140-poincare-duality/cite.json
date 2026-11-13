@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Poincaré duality",
+  "identifier": "140",
+  "description": "On a closed oriented surface, holes come in pairs of complementary dimension. A torus has two independent loops and one cavity; a sphere has no loops and one cavity; a surface of genus two has four loops and one cavity.",
+  "url": "https://ericmourant.xyz/mw/wonders/140-poincare-duality/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "H_k(M) ↔ H^{n-k}(M)",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

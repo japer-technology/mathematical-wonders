@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Rings and ideals",
+  "identifier": "121",
+  "description": "In the integers, $6$ factors as $2\\cdot3$, and no other factorisation into irreducibles exists. Adjoin $\\sqrt{-5}$ to the integers and the same number acquires a second: $6=(1+\\sqrt{-5})(1-\\sqrt{-5})$, with all four factors irreducible.",
+  "url": "https://ericmourant.xyz/mw/wonders/121-rings-and-ideals/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "(R,+,×)",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

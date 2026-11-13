@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Maxwell’s equations",
+  "identifier": "203",
+  "description": "Four equations, and between them every classical electric and magnetic field. Two state where field lines begin and end; two state how those lines curl. The curl equations refer to each other.",
+  "url": "https://ericmourant.xyz/mw/wonders/203-maxwell-equations/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∇·E=ρ/ε₀, ∇·B=0, ∇×E=-∂B/∂t, ∇×B=μ₀J+μ₀ε₀∂E/∂t",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

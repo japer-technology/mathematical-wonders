@@ -275,7 +275,7 @@ $a$ and $b$ are integers, taken non-negative with $b$ positive in the form displ
 <the-discovery-3>
 Euclid gives the procedure in the Elements, Book VII, for whole numbers, in subtraction form: take the less from the greater until what remains measures the one before it. Book X applies a division form to lengths, where the question is whether two magnitudes have a common measure at all. The remainder version displayed here is a compression of the subtraction, not a different method: subtracting $b$ until the result falls below $b$ is division with remainder.
 
-The name is later than the method. The linear combination $a x + b y = g$ is usually attributed to Bézout, though the coefficients fall out of the algorithm as a by-product. Lamé's theorem, published in 1844, bounds the number of divisions by five times the number of decimal digits of the smaller input; date and attribution still need a bibliography record.
+The name is later than the method. The linear combination $a x + b y = g$ is usually attributed to Bézout, though the coefficients fall out of the algorithm as a by-product. Lamé's theorem, published in 1844, bounds the number of divisions by five times the number of decimal digits of the smaller input; date and attribution still await a check against the sources the entry names.
 
 === The insight
 <the-insight-3>
@@ -789,7 +789,7 @@ $x$ and $y$ are the two terms of the binomial. They may be numbers, indeterminat
 
 === The discovery
 <the-discovery-11>
-Binomial coefficients were tabulated long before anyone wrote the expansion with a summation sign. Al-Karaji, working in Baghdad in the early eleventh century, described the numbers and their addition rule, and Chinese sources of the same era arranged them in the triangle that now carries Pascal's name. Pascal's treatise on that triangle was written in 1654 and published after his death. Newton, in the 1660s, extended the expansion to fractional and negative exponents, which turned a finite identity into an infinite series and made it a tool of calculus. The priority relations among the medieval sources and the exact publication dates need bibliography records before this paragraph can be treated as final.
+Binomial coefficients were tabulated long before anyone wrote the expansion with a summation sign. Al-Karaji, working in Baghdad in the early eleventh century, described the numbers and their addition rule, and Chinese sources of the same era arranged them in the triangle that now carries Pascal's name. Pascal's treatise on that triangle was written in 1654 and published after his death. Newton, in the 1660s, extended the expansion to fractional and negative exponents, which turned a finite identity into an infinite series and made it a tool of calculus. The priority relations among the medieval sources and the exact publication dates await a check against the recorded works before this paragraph can be treated as final.
 
 === The insight
 <the-insight-11>
@@ -847,7 +847,7 @@ $n$ is the row index, counted from $0$ in this entry, so row $n$ has $n + 1$ ent
 
 === The discovery
 <the-discovery-12>
-Rows of the triangle appear in Chinese, Persian and Indian sources centuries before Pascal. The Chinese tradition attributes the earliest surviving account to Jia Xian in the eleventh century, known through Yang Hui's treatise of the thirteenth, and Omar Khayyam wrote of the array in Persia in the same period. Al-Karaji described the addition rule in Baghdad. Pascal's contribution was a systematic treatise, written in 1654 and published posthumously, which used the triangle to organise problems in probability and to run inductive arguments. The name “Pascal's triangle” is a later convention. The priority claims among the earlier sources are contested in detail, and the dating here needs bibliography records before it can be treated as settled.
+Rows of the triangle appear in Chinese, Persian and Indian sources centuries before Pascal. The Chinese tradition attributes the earliest surviving account to Jia Xian in the eleventh century, known through Yang Hui's treatise of the thirteenth, and Omar Khayyam wrote of the array in Persia in the same period. Al-Karaji described the addition rule in Baghdad. Pascal's contribution was a systematic treatise, written in 1654 and published posthumously, which used the triangle to organise problems in probability and to run inductive arguments. The name “Pascal's triangle” is a later convention. The priority claims among the earlier sources are contested in detail, and the dating here awaits a check against the sources the entry names before it can be treated as settled.
 
 === The insight
 <the-insight-12>
@@ -963,7 +963,7 @@ $phi$ is the golden ratio, the positive root of $x^2 = x + 1$. $psi$ is the othe
 
 === The discovery
 <the-discovery-14>
-Euclid's Elements contains the division of a line in extreme and mean ratio, which is this ratio stated geometrically; the construction is there, but the ratio is not singled out as a number with a name. The label “golden section” is usually traced to the nineteenth century, and the Greek letter came later still. Luca Pacioli's De divina proportione, printed in the early sixteenth century, gave the ratio a theological reading that the mathematics does not require. The attribution of the modern name and the details of Pacioli's text need bibliography records before this paragraph can be treated as final; the mathematics does not depend on them.
+Euclid's Elements contains the division of a line in extreme and mean ratio, which is this ratio stated geometrically; the construction is there, but the ratio is not singled out as a number with a name. The label “golden section” is usually traced to the nineteenth century, and the Greek letter came later still. Luca Pacioli's De divina proportione, printed in the early sixteenth century, gave the ratio a theological reading that the mathematics does not require. The attribution of the modern name and the details of Pacioli's text await a check against the sources the entry names before this paragraph can be treated as final; the mathematics does not depend on them.
 
 === The insight
 <the-insight-14>
@@ -1025,7 +1025,7 @@ $n$ is the number of boxes, a positive integer. $n + 1$ is the number of objects
 
 === The discovery
 <the-discovery-15>
-The principle is named after Dirichlet, who used it in the 1830s in work on Diophantine approximation, and the German name Schubfachprinzip, the drawer principle, still records that origin. The idea is older than the name: any argument that counts residues, intervals or remainders uses it implicitly. What Dirichlet supplied was a conspicuous application, showing that every irrational number has infinitely many rational approximations $p\/q$ with $\|alpha - p\/q\|< 1\/q^2$. That application made the principle a named tool. The exact publication and the priority of earlier uses need bibliography records before this paragraph can be treated as final.
+The principle is named after Dirichlet, who used it in the 1830s in work on Diophantine approximation, and the German name Schubfachprinzip, the drawer principle, still records that origin. The idea is older than the name: any argument that counts residues, intervals or remainders uses it implicitly. What Dirichlet supplied was a conspicuous application, showing that every irrational number has infinitely many rational approximations $p\/q$ with $\|alpha - p\/q\|< 1\/q^2$. That application made the principle a named tool. The exact publication and the priority of earlier uses await a check against the sources the entry names before this paragraph can be treated as final.
 
 === The insight
 <the-insight-15>
@@ -1083,7 +1083,7 @@ $a$, $b$ and $c$ are coefficients from a field in which $2 a eq.not 0$, which ov
 <the-discovery-16>
 Quadratic problems are older than algebra. Babylonian scribes solved them with step-by-step word recipes, stated for particular numbers and checked by substitution, on tablets usually dated to the early second millennium BCE. They are algorithms, not formulas: they say which quantity to take, which to add, which root to extract, in an order that works.
 
-The symbolic formula arrives much later, and its history is a history of notation. Al-Khwārizmī, writing in Baghdad in the ninth century, sorted quadratics into several cases because his arithmetic did not admit negative coefficients; each case needed its own recipe. One expression covering all cases requires a sign convention, a symbol for the unknown and a general notation for powers --- the apparatus Viète and Descartes assembled in the sixteenth and seventeenth centuries. #strong[The dating and attribution here still need bibliography records], and so does the route by which the $plus.minus$ form became standard.
+The symbolic formula arrives much later, and its history is a history of notation. Al-Khwārizmī, writing in Baghdad in the ninth century, sorted quadratics into several cases because his arithmetic did not admit negative coefficients; each case needed its own recipe. One expression covering all cases requires a sign convention, a symbol for the unknown and a general notation for powers --- the apparatus Viète and Descartes assembled in the sixteenth and seventeenth centuries. #strong[The dating and attribution here still await a check against the sources the entry names], and so does the route by which the $plus.minus$ form became standard.
 
 === The insight
 <the-insight-16>
@@ -1153,7 +1153,7 @@ $r_1$ and $r_2$ are the two roots, counted with multiplicity, so a repeated root
 <the-discovery-17>
 François Viète published the relations in 1591, in a treatise on the new symbolic analysis. His statement was limited by the conventions of his time: he worked with positive quantities and did not admit negative roots, so the general pattern was visible only in the cases his notation could express. Albert Girard extended the statement in 1629 to roots of either sign and asserted the degree-$n$ pattern explicitly. Newton's textbook of algebra, published in 1707, gave the general rule that now carries Viète's name.
 
-#strong[These dates and attributions need bibliography records before publication], and so does the claim that the naming convention is later than the mathematics. What is not in doubt is the direction of travel: the identities became more general as the number system and the notation widened, not as the algebra was discovered.
+#strong[These dates and attributions await a check against the recorded works before publication], and so does the claim that the naming convention is later than the mathematics. What is not in doubt is the direction of travel: the identities became more general as the number system and the notation widened, not as the algebra was discovered.
 
 === The insight
 <the-insight-17>
@@ -1219,7 +1219,7 @@ $p$ is a polynomial, $z$ its complex variable, $n$ its degree and $a_k$ the coef
 <the-discovery-18>
 The result took about two centuries to move from assertion to proof. Girard stated in 1629 that a degree-$n$ equation has $n$ roots, counting the ones nobody could exhibit. D'Alembert published an attempted proof in 1746, and Euler tried another route; both ran into gaps. Gauss's 1799 dissertation is conventionally treated as the first proof, though it rested on geometric assumptions about algebraic curves that later authors had to justify.
 
-#strong[The attributions in this paragraph still need bibliography records], and so does the question of how much of Gauss's argument survives modern standards of rigour. What the record does show is a change in what counted as a proof: the early attempts argued from curves, the later ones from the topology of the plane.
+#strong[The attributions in this paragraph still await a check against the recorded works], and so does the question of how much of Gauss's argument survives modern standards of rigour. What the record does show is a change in what counted as a proof: the early attempts argued from curves, the later ones from the topology of the plane.
 
 === The insight
 <the-insight-18>
@@ -1287,7 +1287,7 @@ $P$ is the interpolating polynomial and $x$ the variable. There are $n + 1$ data
 <the-discovery-19>
 The formula is named after Joseph-Louis Lagrange, who published it in 1795 in lectures on the theory of analytic functions. Edward Waring had printed the same construction in 1779, and Newton's earlier work on divided differences contains the same interpolation in a different arrangement. Interpolation from tables is older than all of them: second-order rules for computing sines appear in Indian astronomical texts more than a thousand years before the European formula.
 
-#strong[These dates and the priority question need bibliography records], and the attribution to Waring in particular should be checked against the original memoir. The mathematics is not in doubt; the credit is.
+#strong[These dates and the priority question await a check against the recorded works], and the attribution to Waring in particular should be checked against the original memoir. The mathematics is not in doubt; the credit is.
 
 === The insight
 <the-insight-19>
@@ -1355,7 +1355,7 @@ $a_n$ is the $n$th term, with $n$ a non-negative integer. $F$ computes the next 
 <the-discovery-20>
 Fibonacci's rabbit problem appeared in the Liber Abaci of 1202, and it is the oldest well-known recurrence in the European tradition. The same numbers had appeared earlier in Indian prosody, where counting patterns of long and short syllables produces the identical rule; the priority belongs to neither tradition in any simple sense.
 
-The method for solving linear recurrences developed in the eighteenth century, alongside the theory of difference equations. The closed form for the Fibonacci numbers is named after Jacques Binet, who published it in 1843, though the same result and the same method were known to de Moivre a century earlier. #strong[These attributions need bibliography records], and the Indian material needs a source this entry does not yet have.
+The method for solving linear recurrences developed in the eighteenth century, alongside the theory of difference equations. The closed form for the Fibonacci numbers is named after Jacques Binet, who published it in 1843, though the same result and the same method were known to de Moivre a century earlier. #strong[These attributions await a check against the recorded works], and the Indian material needs a source this entry does not yet have.
 
 === The insight
 <the-insight-20>
@@ -1427,7 +1427,7 @@ $A\(x\)$ is the generating function, $x$ the indeterminate, and $a_n$ the coeffi
 <the-discovery-21>
 Euler used the device systematically in the Introductio of 1748, where the partition generating function $product_(k gt.eq 1)\(1 - x^k\)^(- 1)$ appears as a tool for proving identities about partitions. The name is Laplace's, from the Théorie analytique des probabilités of 1812, where generating functions organise sums of independent random variables.
 
-#strong[These dates need bibliography records], and so does the claim about the naming. The twentieth century added the formal theory and the asymptotic machinery; Flajolet and Sedgewick's analytic combinatorics, published as a book in 2009, turned the correspondence between combinatorial constructions and series operations into a systematic method rather than a collection of individual techniques.
+#strong[These dates await a check against the recorded works], and so does the claim about the naming. The twentieth century added the formal theory and the asymptotic machinery; Flajolet and Sedgewick's analytic combinatorics, published as a book in 2009, turned the correspondence between combinatorial constructions and series operations into a systematic method rather than a collection of individual techniques.
 
 === The insight
 <the-insight-21>
@@ -2103,7 +2103,7 @@ $G$ denotes the graph made from the map, and $V\(G\)$ is its vertex set. The col
 
 === The discovery
 <the-discovery-31>
-This historical section is #strong[unverified for publication] because the approved pilot does not permit the corresponding bibliography records to be added. The problem is conventionally traced to Francis Guthrie in 1852. After several failed proofs, Kenneth Appel and Wolfgang Haken announced a computer-assisted proof in 1976. A later proof by Robertson, Sanders, Seymour and Thomas used the same broad strategy with a smaller unavoidable set of configurations. These dates and attributions need checked source records before this entry can advance.
+This historical section is #strong[unverified for publication] because the works behind it have not yet been checked in detail. The problem is conventionally traced to Francis Guthrie in 1852. After several failed proofs, Kenneth Appel and Wolfgang Haken announced a computer-assisted proof in 1976. A later proof by Robertson, Sanders, Seymour and Thomas used the same broad strategy with a smaller unavoidable set of configurations. These dates and attributions need checked source records before this entry can advance.
 
 The historical controversy was not merely about whether a computer was allowed in mathematics. It concerned the object that readers were being asked to trust: a long case analysis, the program implementing it, and the machine execution. That question changed how mathematicians discussed reproducibility and formal proof.
 
@@ -2723,7 +2723,7 @@ $a$ and $b$ are angles, not points: real numbers whose size is the amount of rot
 <the-discovery-40>
 The substance is ancient and the written form is modern, which makes discovery unusually slippery here. In the chord-table tradition running from Greek astronomy through Indian and Islamic astronomy to the Latin West, astronomers needed exactly this rule to compute one table entry from entries already known. Ptolemy's second-century chord constructions contain relations equivalent to the difference formula, though stated for chords rather than sines and cosines.
 
-The algebraic shape on display belongs to the eighteenth-century calculus of functions, when sine and cosine became functions of a real variable rather than lengths in a diagram. The proof by rotation is later still: for a thousand years the rule was a computational device before it was explained as a statement about composition. The priority chain needs bibliography records, which this entry does not yet have.
+The algebraic shape on display belongs to the eighteenth-century calculus of functions, when sine and cosine became functions of a real variable rather than lengths in a diagram. The proof by rotation is later still: for a thousand years the rule was a computational device before it was explained as a statement about composition. The priority chain awaits a check against the sources the entry names, which this entry does not yet have.
 
 === The insight
 <the-insight-40>
@@ -2981,7 +2981,7 @@ $A$ is the Euclidean area in units of one grid square. $I$ counts lattice points
 
 === The discovery
 <the-discovery-44>
-This historical section is #strong[unverified for publication] because the authorised pilot may not add the required bibliography records. The theorem was published by Georg Pick in 1899 and remained much less famous than many results of comparable power. The original publication details and the route by which the result entered modern textbooks must be checked against primary and reliable secondary sources before this account can be treated as final.
+This historical section is #strong[unverified for publication] because the works behind it have not yet been checked in detail. The theorem was published by Georg Pick in 1899 and remained much less famous than many results of comparable power. The original publication details and the route by which the result entered modern textbooks must be checked against primary and reliable secondary sources before this account can be treated as final.
 
 Its later setting is clearer than its origin story. Pick's theorem belongs to lattice geometry, where geometric questions are constrained by integer coordinates. In that setting, an area formula can become a statement about counting, divisibility and combinatorial structure.
 
@@ -3043,7 +3043,7 @@ $k_1$ to $k_4$ are signed curvatures, the sign recording orientation: the enclos
 
 === The discovery
 <the-discovery-45>
-The relation is usually attributed to René Descartes, in correspondence with Princess Elisabeth of Bohemia in 1643. The date and the wording need checking against the letters, and no bibliography record stands behind them here. It then left the record for a long stretch, and was rediscovered more than once before the chemist Frederick Soddy published a verse version in #emph[Nature] in 1936 and called the curvature a bend. The circles are still sometimes named after him. Which of the earlier restatements has priority is a question this entry does not settle.
+The relation is usually attributed to René Descartes, in correspondence with Princess Elisabeth of Bohemia in 1643. The date and the wording need checking against the letters, and the recorded works have not yet been checked against them. It then left the record for a long stretch, and was rediscovered more than once before the chemist Frederick Soddy published a verse version in #emph[Nature] in 1936 and called the curvature a bend. The circles are still sometimes named after him. Which of the earlier restatements has priority is a question this entry does not settle.
 
 === The insight
 <the-insight-45>
@@ -3109,7 +3109,7 @@ $O$ is the circumcentre, equidistant from the three vertices at distance $R$, th
 
 === The discovery
 <the-discovery-46>
-Euler published the collinearity in the 1760s; the exact paper, its date and its place of publication need checking against the collected works, and no bibliography record stands behind them here. What the record shows is the order of events. Euler's result was a line through three points. The nine-point circle is a nineteenth-century object --- Feuerbach's work of the 1820s is the usual reference --- and its centre was fitted onto a line that already existed.
+Euler published the collinearity in the 1760s; the exact paper, its date and its place of publication need checking against the collected works, and the recorded works have not yet been checked against them. What the record shows is the order of events. Euler's result was a line through three points. The nine-point circle is a nineteenth-century object --- Feuerbach's work of the 1820s is the usual reference --- and its centre was fitted onto a line that already existed.
 
 That order matters: the statement in this book names four points, but two were added to a result complete without them, and listing all four is a modern convenience.
 
@@ -4045,7 +4045,7 @@ $f_n$ and $f$ are measurable functions on a measure space, real- or complex-valu
 
 === The discovery
 <the-discovery-60>
-Measurable sets and the integral built on them come from Henri Lebesgue's thesis of 1902, and the dominated convergence theorem belongs to the same circle of ideas: once the integral is built from level sets, passing to the limit becomes bookkeeping about measures. Pierre Fatou stated his lemma in 1906, and the theorem follows from it in a few lines. The common attribution of the theorem to Lebesgue is not in dispute. The first textbook form, and the date at which the result acquired its present name, need bibliography records that this pilot cannot add.
+Measurable sets and the integral built on them come from Henri Lebesgue's thesis of 1902, and the dominated convergence theorem belongs to the same circle of ideas: once the integral is built from level sets, passing to the limit becomes bookkeeping about measures. Pierre Fatou stated his lemma in 1906, and the theorem follows from it in a few lines. The common attribution of the theorem to Lebesgue is not in dispute. The first textbook form, and the date at which the result acquired its present name, await a check against the recorded works .
 
 === The insight
 <the-insight-60>
@@ -4107,7 +4107,7 @@ $Gamma$ is the function being defined: capital gamma, and not the Euler--Mascher
 
 === The discovery
 <the-discovery-61>
-Euler found the interpolation in 1729, in letters to Goldbach, and his route was a product rather than an integral: he looked for a function agreeing with $n !$ at the integers and found one as an infinite product, which rearranges into the integral above. The letter $Gamma$ and the shift built into it are usually credited to Legendre, early in the nineteenth century. Gauss, working at the same time, used a function $Pi$ with $Pi\(n\)= n !$ and so avoided the shift, and Weierstrass later gave a product that makes the poles explicit. The chronology of the notation needs bibliography records that this pilot cannot add.
+Euler found the interpolation in 1729, in letters to Goldbach, and his route was a product rather than an integral: he looked for a function agreeing with $n !$ at the integers and found one as an infinite product, which rearranges into the integral above. The letter $Gamma$ and the shift built into it are usually credited to Legendre, early in the nineteenth century. Gauss, working at the same time, used a function $Pi$ with $Pi\(n\)= n !$ and so avoided the shift, and Weierstrass later gave a product that makes the poles explicit. The chronology of the notation awaits a check against the recorded works.
 
 === The insight
 <the-insight-61>
@@ -4177,7 +4177,7 @@ $n$ is a positive integer, and $n !$ is the product $1 dot.op 2 dots.h.c n$, wit
 <the-discovery-62>
 Abraham De Moivre got there first, in the 1730s, while approximating the middle binomial coefficient and looking for the constant that makes the normal approximation come out right; the $sqrt(2 pi)$ is his. James Stirling, in the Methodus Differentialis of 1730, proved the asymptotic form for $n !$, and the name attached itself to him. The priority is not in serious dispute, which is why the formula is sometimes called De Moivre--Stirling.
 
-The constant has a second life: it is the normalising constant of the normal density, and De Moivre met it in exactly that form, as the limit of a sum of binomial probabilities. The publication details of the two treatises need bibliography records that this pilot cannot add.
+The constant has a second life: it is the normalising constant of the normal density, and De Moivre met it in exactly that form, as the limit of a sum of binomial probabilities. The publication details of the two treatises await a check against the recorded works.
 
 === The insight
 <the-insight-62>
@@ -4321,7 +4321,7 @@ $i$ is the imaginary unit, the new symbol; it is not a real number and has no pl
 <the-discovery-64>
 Cardano printed the first published account of square roots of negative quantities in the #emph[Ars Magna] of 1545, and he treated them as useless. The rules for calculating with them, and the first serious use of them to extract a real root from an irreducible cubic, belong to Rafael Bombelli's #emph[L'Algebra], printed in 1572. Descartes gave them the name that stuck, imaginary, in 1637, and meant it as a dismissal. Euler was using the letter $i$ for the unit by the 1770s, and Gauss's work on biquadratic residues in the 1830s settled both the notation and the plane picture among working mathematicians. Hamilton replaced the mystery with the pair construction in 1837.
 
-The chronology above is conventional and not yet backed by bibliography records.
+The chronology above is conventional and not yet checked against the recorded works.
 
 === The insight
 <the-insight-64>
@@ -4773,7 +4773,7 @@ $z = x + i y$ is the complex input, with $x$ and $y$ real. $f\(z\)= u + i v$, wh
 <the-discovery-71>
 The pair is older than its double name. Jean le Rond d'Alembert met the conditions in the 1750s while studying the motion of fluids, and Cauchy used them in his work on complex integration in the following decades. Riemann made them foundational in his doctoral thesis of 1851, where the equations are derived as the coordinate form of differentiability. The hyphenated name records a settlement among national traditions rather than a single act of discovery.
 
-This account of the history is unverified pending bibliography records. The sequence is standard in the literature, but the dates and the extent of d'Alembert's priority need checking against primary sources.
+This account of the history is unverified pending a check against the recorded works. The sequence is standard in the literature, but the dates and the extent of d'Alembert's priority need checking against primary sources.
 
 === The insight
 <the-insight-71>
@@ -4831,7 +4831,7 @@ $f$ is the integrand, a complex-valued function of the complex variable $z$. The
 <the-discovery-72>
 Cauchy proved a first version in the 1820s, for integrals around rectangles, at a time when complex integration was still assembled from real techniques. The general contour form, and the weakening of the differentiability hypothesis, took decades. Goursat's proof removed the assumption that the derivative is continuous, which Cauchy had made, and the result stopped being a calculation trick and became the founding theorem of a subject.
 
-The name on a theorem usually marks the person who made it unavoidable rather than the only person who found it, and this case is no exception. The paragraph is unverified pending bibliography records.
+The name on a theorem usually marks the person who made it unavoidable rather than the only person who found it, and this case is no exception. The paragraph is unverified pending a check against the recorded works.
 
 === The insight
 <the-insight-72>
@@ -4895,7 +4895,7 @@ Cauchy obtained the formula in the early 1830s, a few years after the integral t
 
 The formula also made the subject computational. Once a value can be written as a contour integral, evaluating it becomes a matter of locating singularities, and that is the shape most of nineteenth-century complex analysis takes.
 
-The dates in this paragraph are unverified pending bibliography records.
+The dates in this paragraph are unverified pending a check against the recorded works.
 
 === The insight
 <the-insight-73>
@@ -4965,7 +4965,7 @@ $f$ is the entire function, $z$ its complex argument, $M$ the bound on its modul
 <the-discovery-74>
 The name is a historical accident of the useful kind. Joseph Liouville used the result in lectures in the 1840s to show that a doubly periodic function with no poles must be constant, and the association stuck. The proof, though, is a short step from Cauchy's integral formula, and the estimate at its heart was Cauchy's; some older texts call the statement Cauchy's theorem on entire functions.
 
-The content was available before the name; the name records the use that made it famous. This account is unverified pending bibliography records.
+The content was available before the name; the name records the use that made it famous. This account is unverified pending a check against the recorded works.
 
 === The insight
 <the-insight-74>
@@ -5031,7 +5031,7 @@ Cauchy built the calculus of residues in the 1820s and 1830s, and the word “re
 
 The technique spread because it solved problems that mattered. Definite integrals over the real line, sums of series and the inversion of transforms all reduced to the same short list of coefficients. By the end of the century the residue calculus was less a theorem to be cited than a habit of calculation.
 
-None of this is yet backed by a bibliography record, and the dates need checking.
+None of this has yet been checked against the recorded works, and the dates need checking.
 
 === The insight
 <the-insight-75>
@@ -5165,7 +5165,7 @@ $Omega$ is the domain, an open connected subset of $bb(C)$. $bb(D)$ is the open 
 
 === The discovery
 <the-discovery-77>
-Riemann stated the theorem in his 1851 dissertation for domains with piecewise smooth boundary, deriving it from a variational principle: the map should minimise a certain energy. Weierstrass objected in 1870 that the minimiser's existence had been assumed rather than proved, and the objection stood for a generation. Hilbert's 1904 paper on the Dirichlet principle restored the method. Arbitrary simply connected domains were treated by Osgood in 1900; the arguments that became standard belong to Carathéodory, in 1912, and to Koebe. Priority is genuinely contested, and this paragraph is #strong[unverified for publication] until bibliography records exist.
+Riemann stated the theorem in his 1851 dissertation for domains with piecewise smooth boundary, deriving it from a variational principle: the map should minimise a certain energy. Weierstrass objected in 1870 that the minimiser's existence had been assumed rather than proved, and the objection stood for a generation. Hilbert's 1904 paper on the Dirichlet principle restored the method. Arbitrary simply connected domains were treated by Osgood in 1900; the arguments that became standard belong to Carathéodory, in 1912, and to Koebe. Priority is genuinely contested, and this paragraph is #strong[unverified for publication] until those works have been checked.
 
 === The insight
 <the-insight-77>
@@ -5239,7 +5239,7 @@ $Omega$ is the domain on which the functions are first defined, an open connecte
 
 === The discovery
 <the-discovery-78>
-Practice came long before theory. Euler extended the factorial to non-integers in the late 1720s, and Riemann continued the zeta function in his 1859 paper, each by a device suited to the single function in hand. The general theory belongs to Weierstrass, whose Berlin lectures of the 1860s treated a function as a power series together with all its continuations; they circulated in students' notes and were published much later. Riemann's own approach, from 1851, was geometric, with the function living on a surface. The definite article in “the analytic continuation” is thus a nineteenth-century codification, and this paragraph is #strong[unverified for publication] until bibliography records exist.
+Practice came long before theory. Euler extended the factorial to non-integers in the late 1720s, and Riemann continued the zeta function in his 1859 paper, each by a device suited to the single function in hand. The general theory belongs to Weierstrass, whose Berlin lectures of the 1860s treated a function as a power series together with all its continuations; they circulated in students' notes and were published much later. Riemann's own approach, from 1851, was geometric, with the function living on a surface. The definite article in “the analytic continuation” is thus a nineteenth-century codification, and this paragraph is #strong[unverified for publication] until those works have been checked in detail.
 
 === The insight
 <the-insight-78>
@@ -5311,7 +5311,7 @@ $f$ is the holomorphic function and $z_0$ the isolated singularity. $epsilon.alt
 
 === The discovery
 <the-discovery-79>
-Picard was in his early twenties. His note “Sur une propriété des fonctions entières” appeared in the Comptes Rendus in 1879 and established the entire-function version; a second note the same year treated the neighbourhood of an essential singularity, and a memoir followed in the Annales de l'École Normale Supérieure in 1880. The proof went through the elliptic modular function, an apparatus remote from the statement; later proofs replaced it with theorems of Schottky and Bloch. The weaker density statement now named after Casorati and Weierstrass had come earlier, in the 1860s and 1870s. This paragraph is #strong[unverified for publication] until bibliography records exist.
+Picard was in his early twenties. His note “Sur une propriété des fonctions entières” appeared in the Comptes Rendus in 1879 and established the entire-function version; a second note the same year treated the neighbourhood of an essential singularity, and a memoir followed in the Annales de l'École Normale Supérieure in 1880. The proof went through the elliptic modular function, an apparatus remote from the statement; later proofs replaced it with theorems of Schottky and Bloch. The weaker density statement now named after Casorati and Weierstrass had come earlier, in the 1860s and 1870s. This paragraph is #strong[unverified for publication] until those works have been checked in detail.
 
 === The insight
 <the-insight-79>
@@ -6199,7 +6199,7 @@ $zeta\(s\)$ is the zeta function and $s$ is a complex input, often written as $s
 
 === The discovery
 <the-discovery-92>
-This historical paragraph is #strong[unverified for publication] because the approved pilot excludes the bibliography work needed to record its sources. Bernhard Riemann formulated the hypothesis in his 1859 paper on the number of primes. Later work proved the prime number theorem without proving the hypothesis, and modern number theory has established many conditional consequences from it. The exact history, including the wording of Riemann's original conjecture, needs primary-source checks before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Bernhard Riemann formulated the hypothesis in his 1859 paper on the number of primes. Later work proved the prime number theorem without proving the hypothesis, and modern number theory has established many conditional consequences from it. The exact history, including the wording of Riemann's original conjecture, needs primary-source checks before this entry can advance.
 
 The survival of the question is itself instructive. The statement is elementary to write once the zeta function is known, yet it lies beyond techniques that have settled many nearby questions about primes.
 
@@ -6710,7 +6710,7 @@ $sigma$ is a permutation of $1\,dots.h\,n$, and $S_n$ is the set of all $n !$ of
 <the-discovery-99>
 Determinants came before matrices. They began as expressions written out for eliminating unknowns from equations: in the late seventeenth century Gottfried Leibniz and, independently, Seki Takakazu in Japan studied such expressions and the sign patterns they produce. The matrix became an object in its own right only in the nineteenth century, with Arthur Cayley and James Joseph Sylvester; Cauchy had used the French word “déterminant” in a memoir of 1812.
 
-Once the array was the object and the determinant a function of it, questions about equations became questions about one scalar. These attributions are unverified for publication and need bibliography records.
+Once the array was the object and the determinant a function of it, questions about equations became questions about one scalar. These attributions are unverified for publication and have not been checked against the recorded works.
 
 === The insight
 <the-insight-99>
@@ -7164,7 +7164,7 @@ $A$ is the matrix, with $m$ rows and $n$ columns. $Q$ holds the orthonormal dire
 
 === The discovery
 <the-discovery-105>
-The computational content is older than the name. The orthogonalisation now called Gram--Schmidt carries the names of Jørgen Pedersen Gram, whose treatment appeared in 1883, and Erhard Schmidt, whose version appeared in 1907; Laplace and Cauchy had used the same construction earlier. This passage is #strong[unverified for publication]: no bibliography record supports those attributions, and the dates need checking against the original papers.
+The computational content is older than the name. The orthogonalisation now called Gram--Schmidt carries the names of Jørgen Pedersen Gram, whose treatment appeared in 1883, and Erhard Schmidt, whose version appeared in 1907; Laplace and Cauchy had used the same construction earlier. This passage is #strong[unverified for publication]: the sources the entry names have not yet been checked against those attributions, and the dates still need checking against the original papers.
 
 The identity, and the letters $Q$ and $R$, belong to twentieth-century numerical analysis. Householder's reflexions, published in the late 1950s, made the factorisation stable without pivoting. In 1961 the QR algorithm appeared, independently in the work of Vera Kublanovskaya and John Francis, and made the factorisation the standard route to eigenvalues.
 
@@ -7306,7 +7306,7 @@ $A$ is the original linear map. $U$ contains the left singular vectors, the orth
 
 === The discovery
 <the-discovery-107>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot excludes the bibliography records needed to support it. Work by Beltrami, Jordan and others in the nineteenth century anticipated the decomposition, while its modern matrix form became central to numerical analysis in the twentieth century. Exact priority, terminology and the history of low-rank approximation need checked sources before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Work by Beltrami, Jordan and others in the nineteenth century anticipated the decomposition, while its modern matrix form became central to numerical analysis in the twentieth century. Exact priority, terminology and the history of low-rank approximation need checked sources before this entry can advance.
 
 The mathematics does not depend on that history. Its decisive step is the spectral theorem for the self-adjoint matrix $A^(*) A$, which is why the decomposition belongs as much to the theory of eigenvalues as to matrix computation.
 
@@ -7374,7 +7374,7 @@ $X$ is the $n times p$ data matrix after centring, with one row per observation.
 
 === The discovery
 <the-discovery-108>
-Karl Pearson described the method in 1901, as the problem of finding the line or plane of closest fit to a system of points in many dimensions. Harold Hotelling gave it the form and the name used now in 1933, in a paper on analysing a complex of statistical variables. The same construction appears in probability as the Karhunen--Loève expansion, and in numerical analysis as the singular value decomposition of the data matrix, which is how it is computed. This passage is #strong[unverified for publication]: the attributions are standard, but no bibliography record yet supports the dates.
+Karl Pearson described the method in 1901, as the problem of finding the line or plane of closest fit to a system of points in many dimensions. Harold Hotelling gave it the form and the name used now in 1933, in a paper on analysing a complex of statistical variables. The same construction appears in probability as the Karhunen--Loève expansion, and in numerical analysis as the singular value decomposition of the data matrix, which is how it is computed. This passage is #strong[unverified for publication]: the attributions are standard, but the recorded works have not yet been checked against the dates.
 
 What changed after 1933 was not the mathematics but the cost. The method became routine when data sets with thousands of columns became routine.
 
@@ -7438,7 +7438,7 @@ $A$ is a fixed square matrix of order $n$, the generator of the flow. $t$ and $s
 
 === The discovery
 <the-discovery-109>
-The series is old: the exponential of a linear substitution appears in nineteenth-century work on differential equations and in Lie's theory of one-parameter groups, where $e^(A t)$ is the group element generated by the infinitesimal transformation $A$. This passage is #strong[unverified for publication]\; the attributions are standard, but no bibliography record yet supports the dates.
+The series is old: the exponential of a linear substitution appears in nineteenth-century work on differential equations and in Lie's theory of one-parameter groups, where $e^(A t)$ is the group element generated by the infinitesimal transformation $A$. This passage is #strong[unverified for publication]\; the attributions are standard, but the recorded works have not yet been checked against the dates.
 
 What is modern is the understanding of how badly the definition behaves in computation. A survey by Cleve Moler and Charles Van Loan, published in 1978 and revised in 2003, collected nineteen methods and found that most fail on some ordinary matrices. The series that defines the object is among the least reliable ways to evaluate it.
 
@@ -7510,7 +7510,7 @@ $A$ is a square matrix of order $n$ over a commutative ring. $p_A$ is its charac
 
 === The discovery
 <the-discovery-110>
-Arthur Cayley stated the result in 1858, in a memoir on the theory of matrices, after checking it for the $3 times 3$ case and remarking that the general case should follow. William Rowan Hamilton had proved the four-dimensional case in his work on quaternions a few years earlier, which is why the theorem carries both names. The general proof came from Ferdinand Georg Frobenius in 1878. This passage is #strong[unverified for publication]: the dates and attributions are standard, but no bibliography record yet supports them.
+Arthur Cayley stated the result in 1858, in a memoir on the theory of matrices, after checking it for the $3 times 3$ case and remarking that the general case should follow. William Rowan Hamilton had proved the four-dimensional case in his work on quaternions a few years earlier, which is why the theorem carries both names. The general proof came from Ferdinand Georg Frobenius in 1878. This passage is #strong[unverified for publication]: the dates and attributions are standard, but the recorded works have not yet been checked against them.
 
 The gap between statement and proof is instructive. For a diagonalisable matrix the result is immediate, since $p_A\(A\)= P p_A\(D\)P^(- 1)$ and $p_A$ vanishes at each diagonal entry. The difficulty is entirely in the non-diagonalisable case.
 
@@ -7580,7 +7580,7 @@ $A$ is the square matrix of order $n$, with entries $a_(i j)$. $rho$ is the Perr
 
 === The discovery
 <the-discovery-111>
-Oskar Perron proved the theorem for strictly positive matrices in 1907. Georg Frobenius extended it in 1912 to non-negative irreducible matrices and described the periodic case, which is why the result carries both names. This passage is #strong[unverified for publication]: the attributions are standard, but no bibliography record yet supports them.
+Oskar Perron proved the theorem for strictly positive matrices in 1907. Georg Frobenius extended it in 1912 to non-negative irreducible matrices and described the periodic case, which is why the result carries both names. This passage is #strong[unverified for publication]: the attributions are standard, but the recorded works have not yet been checked against them.
 
 The applications arrived from several directions. Demographic models use non-negative matrices whose entries are birth and survival rates, and the Perron root is the long-run growth rate of the population; input--output economics uses the same structure. The best-known recent use is ranking: the PageRank vector is the Perron vector of a link matrix made positive by a damping term.
 
@@ -8770,7 +8770,7 @@ $cal(C)$ is a category: a setting with objects and morphisms, where morphisms co
 
 === The discovery
 <the-discovery-127>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot does not extend the bibliography. Category theory was developed in the mid-twentieth century as a language for structural relationships, and Nobuo Yoneda published the lemma bearing his name in the 1950s. Exact dates, original wording and the relationship between Yoneda's work and the earlier development of category theory need source records before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Category theory was developed in the mid-twentieth century as a language for structural relationships, and Nobuo Yoneda published the lemma bearing his name in the 1950s. Exact dates, original wording and the relationship between Yoneda's work and the earlier development of category theory need source records before this entry can advance.
 
 The lesson does not depend on priority. Once categories treat maps as first-class mathematical objects, the lemma is a remarkably economical answer to the question of what those maps know.
 
@@ -8838,7 +8838,7 @@ $V$ counts the vertices of a decomposition, $E$ the edges and $F$ the faces; $ch
 <the-discovery-128>
 The polyhedron formula is Euler's. Its publication history is more tangled than the textbooks allow: the relation appeared in the middle of the eighteenth century, when “polyhedron” still carried assumptions nobody had written down. The general definition --- an alternating sum of Betti numbers --- belongs to the twentieth century, when homology gave the symbol a meaning independent of any particular decomposition.
 
-#strong[The dates, the priority order and the intermediate attributions need bibliography records] that this edition does not yet carry. What survives without them is the shape of the development: a combinatorial observation about solids became a computable invariant of spaces.
+#strong[The dates, the priority order and the intermediate attributions await a check against the recorded works]. What survives without them is the shape of the development: a combinatorial observation about solids became a computable invariant of spaces.
 
 === The insight
 <the-insight-128>
@@ -8916,7 +8916,7 @@ $K$ is the Gaussian curvature at a point, and $kappa_1$, $kappa_2$ are the princ
 
 === The discovery
 <the-discovery-129>
-Gauss published the theorem in 1827, in a Latin memoir on the general theory of curved surfaces, and the name he gave it is still in use. #strong[The date and title need a bibliography record]\; the attribution to Gauss is not in doubt.
+Gauss published the theorem in 1827, in a Latin memoir on the general theory of curved surfaces, and the name he gave it is still in use. #strong[The date and title await a check against the recorded works]\; the attribution to Gauss is not in doubt.
 
 What the theorem did to geometry is easier to describe than to date. Curvature had been a property of a surface within space; afterwards it was a property of a metric, which needs no surrounding space to be defined. Riemann extended the idea to spaces of any dimension, and general relativity made it physical: the curvature of spacetime is intrinsic, and no embedding space is needed.
 
@@ -8992,7 +8992,7 @@ $K$ is Gaussian curvature and $d A$ the area element of the surface. The symbol 
 <the-discovery-130>
 Gauss proved the local statement for geodesic triangles in the same memoir of 1827 that contains the Theorema Egregium: the excess of the angles over $pi$, times the square of the radius, is the area. That is already an integral of curvature, on a special region.
 
-Bonnet extended the account to a boundary curve that is not geodesic, which is where the geodesic curvature term enters. The global version, with $chi$ on the right, required the nineteenth century's slow clarification of what a surface is and when two count as the same. #strong[The attributions and dates in that sequence need bibliography records]\; the theorem's internal logic does not depend on them.
+Bonnet extended the account to a boundary curve that is not geodesic, which is where the geodesic curvature term enters. The global version, with $chi$ on the right, required the nineteenth century's slow clarification of what a surface is and when two count as the same. #strong[The attributions and dates in that sequence await a check against the recorded works]\; the theorem's internal logic does not depend on them.
 
 === The insight
 <the-insight-130>
@@ -9068,7 +9068,7 @@ $gamma$ is the curve, a continuous injective map from the circle $S^1$ into the 
 <the-discovery-131>
 Jordan stated the theorem in his lectures on analysis in the 1880s. The proof he offered was later judged to have a gap, and rigorous proofs came from several hands over the following decades. The episode is often cited as the moment topology discovered that its intuitions about the plane needed axioms: a curve, a region and a boundary all had to be defined before the sentence could be proved.
 
-A strengthening belongs to the same story: a homeomorphism of the plane carries the curve to a circle, so both sides can be straightened out. That fails one dimension up. Alexander's horned sphere separates three-dimensional space, yet its exterior is not a ball, so no homeomorphism of space untangles it. Separation survives in every dimension; straightening does not. #strong[The dates and the order of attribution need bibliography records.]
+A strengthening belongs to the same story: a homeomorphism of the plane carries the curve to a circle, so both sides can be straightened out. That fails one dimension up. Alexander's horned sphere separates three-dimensional space, yet its exterior is not a ball, so no homeomorphism of space untangles it. Separation survives in every dimension; straightening does not. #strong[The dates and the order of attribution await a check against the recorded works.]
 
 === The insight
 <the-insight-131>
@@ -9136,7 +9136,7 @@ $B^n$ is the closed unit ball in $n$-dimensional Euclidean space, the set of poi
 <the-discovery-132>
 Brouwer proved the general theorem in 1911, and the result carries his name because of that paper rather than because nothing was known before it: special cases had been obtained earlier by others. The no-retraction formulation came with the same circle of ideas and turned out to generalise better.
 
-#strong[The dates, the priority and the earlier special cases need bibliography records.] What is not in doubt is the reception: the theorem gave topology a clean example of an existence result no construction could supply, and became a test case for later methods.
+#strong[The dates, the priority and the earlier special cases await a check against the recorded works.] What is not in doubt is the reception: the theorem gave topology a clean example of an existence result no construction could supply, and became a test case for later methods.
 
 === The insight
 <the-insight-132>
@@ -9208,7 +9208,7 @@ $S^n$ is the unit sphere in $\(n + 1\)$-dimensional Euclidean space, and $bb(R)^
 <the-discovery-133>
 Borsuk proved the theorem in 1933, in a paper whose title announces three statements about the $n$-dimensional sphere; the antipodal result is one of them. The case $n = 1$ is older and simpler --- a continuous function on a circle takes the same value at some pair of opposite points --- and it follows from the intermediate value theorem alone, so the general theorem is a genuinely higher-dimensional fact rather than a sharpening of a one-dimensional one.
 
-#strong[The date and the paper need a bibliography record], and so does the later history: the ham sandwich theorem follows from it and the Lyusternik--Schnirelmann covering theorem is equivalent to it, and the order in which those connections were noticed needs checking.
+#strong[The date and the paper await a check against the recorded works], and so does the later history: the ham sandwich theorem follows from it and the Lyusternik--Schnirelmann covering theorem is equivalent to it, and the order in which those connections were noticed needs checking.
 
 === The insight
 <the-insight-133>
@@ -9278,7 +9278,7 @@ $S^n$ is the unit sphere in $bb(R)^(n + 1)$, so $S^2$ is the globe and $S^3$ its
 <the-discovery-134>
 The index of a singular point of a planar flow, and the sum of the indices, go back to Poincaré's work on differential equations in the 1880s. Hopf proved the general theorem for manifolds in 1926, and the criterion that a closed manifold admits a nowhere-zero field exactly when its Euler characteristic vanishes is named after him. The two-dimensional case, the one the nickname invokes, was within reach of Brouwer's degree theory a decade earlier.
 
-The name itself is a twentieth-century joke whose first appearance is unverified here, so the 1926 date should be treated as provisional until the bibliography record is added.
+The name itself is a twentieth-century joke whose first appearance is unverified here, so the 1926 date should be treated as provisional until those works are checked.
 
 === The insight
 <the-insight-134>
@@ -9346,7 +9346,7 @@ $U$ is an open subset of $bb(R)^n$ in the ordinary Euclidean topology: every poi
 <the-discovery-135>
 Brouwer proved the result in 1912, and the proof grew out of the fixed-point theorem he had established a few years earlier. The background includes a dispute with Lebesgue over an earlier argument for invariance of dimension that Brouwer judged incomplete, which is a reminder that the result was thought delicate by the people closest to it.
 
-The extension to manifolds, and the separation theorems for the plane that follow from it, took further work over the following decades. Dates, journal details and the exact sequence of the dispute are unverified here and need bibliography records.
+The extension to manifolds, and the separation theorems for the plane that follow from it, took further work over the following decades. Dates, journal details and the exact sequence of the dispute are unverified here and await a check against the recorded works.
 
 === The insight
 <the-insight-135>
@@ -9550,7 +9550,7 @@ $X$ is a topological space and $n$ a non-negative integer. $C^n\(X\)$ is the gro
 <the-discovery-138>
 Cohomology appeared in the 1930s from several directions at once. Čech constructed a theory for arbitrary spaces; de Rham proved that on a smooth manifold the closed forms modulo exact forms compute the same groups, which gave analysis a topological meaning; and the cup product was defined independently by Alexander and by Kolmogorov in the middle of the decade. Whitney's work on products and the later axiomatic treatment consolidated the subject.
 
-The chronology is crowded and the attributions are easy to garble, so the dates here are unverified and need bibliography records.
+The chronology is crowded and the attributions are easy to garble, so the dates here are unverified and await a check against the recorded works.
 
 === The insight
 <the-insight-138>
@@ -9748,7 +9748,7 @@ $K$ is a knot, an ambient isotopy class of embeddings $S^1 arrow.r S^3$, where $
 <the-discovery-141>
 Knot tabulation began as physics. Tait and Little, working in the 1870s and 1880s on Kelvin's vortex theory of atoms, in which atoms were knotted tubes of ether, drew up tables of knots by crossing number. The tables outlived the theory that prompted them.
 
-The first true invariant came from Alexander in 1928: a polynomial computable from any diagram. Jones found a second and quite different one in 1984, from a trace in operator algebras, and within a year several groups had generalised it, in a result known by the initials of six of the authors. Quantum groups reinterpreted both, and Khovanov's construction in 2000 made the Jones polynomial the shadow of a homology theory. These dates need bibliography records before they can stand.
+The first true invariant came from Alexander in 1928: a polynomial computable from any diagram. Jones found a second and quite different one in 1984, from a trace in operator algebras, and within a year several groups had generalised it, in a result known by the initials of six of the authors. Quantum groups reinterpreted both, and Khovanov's construction in 2000 made the Jones polynomial the shadow of a homology theory. These dates await a check against the recorded works before they can stand.
 
 === The insight
 <the-insight-141>
@@ -9820,7 +9820,7 @@ $S_g$ is the orientable surface of genus $g$, a sphere with $g$ handles. $N_k$ i
 <the-discovery-142>
 Listing surfaces is older than the word topology. Möbius described the one-sided band in 1858, and Listing did so independently in the same year; the object made it plain that orientability was a real distinction rather than a drawing convention. Möbius in 1861 and Jordan in 1866 gave proofs for the orientable case, and Klein's work in the 1870s supplied the non-orientable family.
 
-The rigorous version belongs to the next century. Dehn and Heegaard published an enumeration in 1907, and Radó proved in 1925 that every compact surface can be triangulated, which is what makes a combinatorial proof legitimate at all. These dates need bibliography records.
+The rigorous version belongs to the next century. Dehn and Heegaard published an enumeration in 1907, and Radó proved in 1925 that every compact surface can be triangulated, which is what makes a combinatorial proof legitimate at all. These dates await a check against the recorded works.
 
 === The insight
 <the-insight-142>
@@ -9890,7 +9890,7 @@ $M$ is a closed three-manifold. $pi_1\(M\)$ is its fundamental group, the group 
 <the-discovery-143>
 Poincaré posed the question in 1904, in the fifth of his complements to analysis situs, after constructing a three-manifold with the homology of a sphere but a different fundamental group. That example is why the hypothesis is stated in terms of loops rather than homology: he had already guessed that homology might suffice, and his own construction refuted the guess.
 
-The higher dimensions came first. Smale settled dimensions five and above in 1961 and Freedman dimension four in 1982, both receiving Fields medals. Dimension three resisted, because the available techniques either needed room to manoeuvre or could not control singularities. Hamilton introduced Ricci flow in 1982; Perelman's preprints of 2002 and 2003 supplied the missing control, and verification took several years through other mathematicians' expositions. Who proved what needs bibliography records.
+The higher dimensions came first. Smale settled dimensions five and above in 1961 and Freedman dimension four in 1982, both receiving Fields medals. Dimension three resisted, because the available techniques either needed room to manoeuvre or could not control singularities. Hamilton introduced Ricci flow in 1982; Perelman's preprints of 2002 and 2003 supplied the missing control, and verification took several years through other mathematicians' expositions. Who proved what awaits a check against the recorded works.
 
 === The insight
 <the-insight-143>
@@ -10026,7 +10026,7 @@ $A$ denotes a hypothesis or event, and $B$ denotes observed evidence. $P$ is a p
 
 === The discovery
 <the-discovery-145>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot excludes the bibliography records it requires. Thomas Bayes's posthumous essay was communicated to the Royal Society by Richard Price in 1763. The modern formula and the broad practice now called Bayesian inference developed through later work, not from one finished eighteenth-century package. The role of Price and the precise relation between the essay and contemporary notation need source records before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Thomas Bayes's posthumous essay was communicated to the Royal Society by Richard Price in 1763. The modern formula and the broad practice now called Bayesian inference developed through later work, not from one finished eighteenth-century package. The role of Price and the precise relation between the essay and contemporary notation need source records before this entry can advance.
 
 The historical caution matters because “Bayes' theorem” names a simple identity, while “Bayesianism” names several philosophical and practical approaches to using that identity. They should not be treated as interchangeable.
 
@@ -10092,7 +10092,7 @@ B is the event whose probability is wanted. The Aᵢ are the cases of a partitio
 
 === The discovery
 <the-discovery-146>
-The rule has no single discoverer whose name it carries. Decomposing an event into cases is older than the notation, appearing wherever compound chances were computed: in the seventeenth-century correspondence on games of chance, and in eighteenth-century inverse-probability calculations where an unknown chance was integrated out against a prior. Laplace used the decomposition routinely. The label “law of total probability” is a textbook convenience of the twentieth century, not a priority claim, and the dates in this paragraph need bibliography records before the account is final.
+The rule has no single discoverer whose name it carries. Decomposing an event into cases is older than the notation, appearing wherever compound chances were computed: in the seventeenth-century correspondence on games of chance, and in eighteenth-century inverse-probability calculations where an unknown chance was integrated out against a prior. Laplace used the decomposition routinely. The label “law of total probability” is a textbook convenience of the twentieth century, not a priority claim, and the dates in this paragraph await a check against the sources the entry names before the account is final.
 
 === The insight
 <the-insight-146>
@@ -10220,7 +10220,7 @@ X is the number of successes, a random variable taking values 0 to n.~k is one s
 <the-discovery-148>
 The coefficients are far older than the probability. They appear in Chinese and Islamic mathematics centuries before there was a calculus of chance, and Pascal's treatise on the triangle gave them their modern study. The probability arrives with Jakob Bernoulli's Ars Conjectandi, published in 1713, which proved that the observed proportion of successes converges to p as n grows. That was the first law of large numbers, and it was established for this distribution.
 
-De Moivre went further in the 1730s, showing that the binomial's shape approaches a smooth curve as n grows, which is the normal approximation before the normal distribution had a name. The label “binomial distribution” is later still. These dates need bibliography records before they can be treated as settled.
+De Moivre went further in the 1730s, showing that the binomial's shape approaches a smooth curve as n grows, which is the normal approximation before the normal distribution had a name. The label “binomial distribution” is later still. These dates await a check against the recorded works before they can be treated as settled.
 
 === The insight
 <the-insight-148>
@@ -10356,7 +10356,7 @@ f is the density; x is its real argument. μ is the mean, and for this distribut
 <the-discovery-150>
 De Moivre found the curve in 1733 as an approximation to the binomial, in work on games of chance, and folded it into a later edition of his book rather than announcing a new law of error. Laplace generalised it in the 1810s into a limit theorem for sums of small errors, which is the central limit theorem in its first form. Gauss gave it lasting use in 1809, in the least-squares estimation of astronomical orbits.
 
-The name “normal” is a nineteenth-century label, and the curve was in use before Gauss, whose name attached to it through the method rather than the discovery. Nineteenth-century writers then applied it to human measurements, which is an empirical claim about particular data and not a theorem. These attributions need bibliography records before the paragraph can stand as history.
+The name “normal” is a nineteenth-century label, and the curve was in use before Gauss, whose name attached to it through the method rather than the discovery. Nineteenth-century writers then applied it to human measurements, which is an empirical claim about particular data and not a theorem. These attributions await a check against the recorded works before the paragraph can stand as history.
 
 === The insight
 <the-insight-150>
@@ -10948,7 +10948,7 @@ The variables $X_i$ are independent and real, $S_n$ is their sum, $n$ the number
 <the-discovery-158>
 Herman Chernoff published the bound in 1952, in a paper on the efficiency of tests built from sums of observations. The argument was not new. Exponential moments had already served in actuarial risk theory, in Lundberg's work of the 1920s, and in Cramér's large-deviation theorem of the late 1930s.
 
-What 1952 supplied was a clean statement for the binomial and an argument that the exponent is asymptotically exact, which is why the name attached itself to the family rather than to the device. Hoeffding's 1963 paper added the bounded-variable form now standard in algorithm analysis. The chronology needs bibliography records before it can be called settled.
+What 1952 supplied was a clean statement for the binomial and an argument that the exponent is asymptotically exact, which is why the name attached itself to the family rather than to the device. Hoeffding's 1963 paper added the bounded-variable form now standard in algorithm analysis. The chronology awaits a check against the recorded works before it can be called settled.
 
 === The insight
 <the-insight-158>
@@ -11180,7 +11180,7 @@ The vertical bar in $H\(Y divides X\)$ denotes conditional entropy, the average 
 <the-discovery-161>
 Shannon introduced the quantity in 1948 under the name rate of transmission, as the measure of how much information a channel carries. The entropy combination in the displayed identity is his. Reading it instead as a divergence from independence came later and is now the standard route to its properties.
 
-Shannon used it again in his 1949 paper on secrecy, where a system has perfect secrecy exactly when the mutual information between message and ciphertext is zero. The terminology has been unstable ever since: transinformation and information gain name the same quantity in different literatures. The publication details behind this paragraph still need bibliography records.
+Shannon used it again in his 1949 paper on secrecy, where a system has perfect secrecy exactly when the mutual information between message and ciphertext is zero. The terminology has been unstable ever since: transinformation and information gain name the same quantity in different literatures. The publication details behind this paragraph still await a check against the recorded works.
 
 === The insight
 <the-insight-161>
@@ -11256,7 +11256,7 @@ The table in the front matter records each symbol with the review status it curr
 <the-discovery-162>
 Kullback and Leibler published the general form in 1951, in a paper on information and sufficiency, and their names attached to it. The quantity had been used earlier without that name. Shannon's coding argument needs the comparison of a true distribution with a code built for another, and a similar expression appears in Jeffreys's work on invariant priors in the 1940s. The 1951 paper is the usual attribution for the asymmetric form and its properties.
 
-The vocabulary is unsettled. Relative entropy, discrimination information and information gain all name the same functional, and each name carries the habits of the field that adopted it. The historical detail in this paragraph needs bibliography records before it can be treated as final.
+The vocabulary is unsettled. Relative entropy, discrimination information and information gain all name the same functional, and each name carries the habits of the field that adopted it. The historical detail in this paragraph awaits a check against the recorded works before it can be treated as final.
 
 === The insight
 <the-insight-162>
@@ -11330,7 +11330,7 @@ $H$ is the entropy of the source in bits per symbol. $L$ is the expected length 
 <the-discovery-163>
 Shannon published both halves in 1948. The converse, that no code beats the entropy, is a counting argument; the achievability half is a construction that comes within a bit. Huffman published the optimal prefix code in 1952, having devised it as a term-paper alternative to the method Fano had taught him. Huffman coding is what most courses teach first, but it refines Shannon's existence proof rather than replacing the theorem.
 
-The one-bit gap was closed much later by arithmetic coding, which represents a whole message as an interval rather than symbol by symbol and so approaches the bound without blocking. The publication history here needs bibliography records.
+The one-bit gap was closed much later by arithmetic coding, which represents a whole message as an interval rather than symbol by symbol and so approaches the bound without blocking. The publication history here awaits a check against the recorded works.
 
 === The insight
 <the-insight-163>
@@ -11478,7 +11478,7 @@ The Nyquist rate is $2 f_(m a x)$. The Nyquist frequency, confusingly, is often 
 <the-discovery-165>
 Nyquist published the rate that bears his name in 1928, in an analysis of telegraph transmission: a channel of bandwidth $W$ can carry at most $2 W$ independent values per second. The interpolation formula appears earlier, in Whittaker's work of 1915, and Kotelnikov stated a sampling theorem in Russian in 1933. Shannon gave the information-theoretic form in 1949, which is why the result carries several names and no single discoverer.
 
-What Shannon added was not the interpolation but the interpretation: the samples are the channel symbols, and $2 W$ is the number of real numbers per second a band-limited channel can carry. Priority here is genuinely disputed, and the details above need bibliography records.
+What Shannon added was not the interpolation but the interpretation: the samples are the channel symbols, and $2 W$ is the number of real numbers per second a band-limited channel can carry. Priority here is genuinely disputed, and the details above await a check against the recorded works.
 
 === The insight
 <the-insight-165>
@@ -11554,7 +11554,7 @@ $t$ indexes the original description: seconds for a sound, metres along a row of
 <the-discovery-166>
 Fourier's problem was heat in a solid, not sound. In work presented to the Paris Academy in 1807 and developed in his 1822 book on heat conduction, he claimed that an arbitrary function on an interval could be expanded in sines and cosines. The claim met resistance, attributed in later accounts to Lagrange, who doubted that smooth oscillations could represent a function with a corner. Fourier was right that the expansion is general and wrong about how rough a function could be; sufficient conditions arrived later, with Dirichlet among those who supplied them.
 
-This historical paragraph is #strong[unverified for publication]: the dates are conventional, and the records that would let a reader check them are not in place.
+This historical paragraph is #strong[unverified for publication]: the dates are conventional, and the works that would let a reader check them have not yet been examined.
 
 The integral form is the limit of the series as the interval grows without bound, and that step belongs to later writers, as do the notation and the convergence theory.
 
@@ -11632,7 +11632,7 @@ $f$ and $g$ are the two functions being combined; either may be a signal and the
 <the-discovery-167>
 The operation is older than its name. Sums of independent random variables force it: if $X$ and $Y$ have densities $f$ and $g$, the density of $X + Y$ is their convolution. Optics meets it as the blurring of an image by a finite aperture, and differential equations meet it as the response to a distributed source.
 
-The theorem's attribution is genuinely unsettled. Versions appear in nineteenth-century work on the Laplace and Fourier transforms, and the result was rediscovered in probability, in optics and in electrical engineering under different names. This paragraph is #strong[unverified for publication]: the bibliography records needed to name a first publication are not in place, and the honest statement is that the result has several independent lineages.
+The theorem's attribution is genuinely unsettled. Versions appear in nineteenth-century work on the Laplace and Fourier transforms, and the result was rediscovered in probability, in optics and in electrical engineering under different names. This paragraph is #strong[unverified for publication]: the works that would name a first publication have not yet been examined, and the honest statement is that the result has several independent lineages.
 
 What is not in doubt is the twentieth-century consequence. Once the transform could be computed quickly, convolution by multiplication became routine, and the theorem moved out of analysis and into equipment.
 
@@ -11702,7 +11702,7 @@ $n$ is the input length, taken as a power of two for the radix-2 form; other fac
 <the-discovery-168>
 The recursion has several independent arrivals. Runge described a scheme for computing trigonometric sums by halving the interval in 1924, and Danielson and Lanczos published a radix-2 method in 1942. Gauss left an equivalent calculation in unpublished notes that are usually dated to around 1805. The version that changed practice is Cooley and Tukey's, published in 1965, which stated the decomposition for arbitrary composite lengths and appeared when computers made the saving decisive.
 
-This paragraph is #strong[unverified for publication]: those dates and priorities come from secondary summaries, and the bibliography records that would let a reader check them are not in place.
+This paragraph is #strong[unverified for publication]: those dates and priorities come from secondary summaries, and the works that would let a reader check them have not yet been examined.
 
 Why did a 1965 paper move an idea available for decades? Not because the earlier work was ignored, but because the cost of arithmetic had changed: a factor of a hundred was a convenience by hand and a necessity at a million transforms a second.
 
@@ -11772,7 +11772,7 @@ $Q$ is the finite state set and $Gamma$ the finite tape alphabet, which includes
 <the-discovery-169>
 Turing's 1936 paper was aimed at a problem in logic, Hilbert's decision problem for first-order validity, and the machine was a by-product. To show that no procedure decides validity, he needed a precise substitute for “procedure”. He obtained it by analysing what a person does with pencil and paper: write symbols in squares, look at one square, erase and rewrite, move attention. Strip that to its minimum and the machine remains.
 
-This paragraph is #strong[unverified for publication]: the framing of the 1936 paper comes from secondary accounts, and the bibliography records that would support it are not in place.
+This paragraph is #strong[unverified for publication]: the framing of the 1936 paper comes from secondary accounts, and the works that would support it have not yet been examined.
 
 The naming is later than the result: Turing wrote of a-machines, for automatic, and the eponymous term was fixed by later readers. Independently, Post described a closely similar model of symbol manipulation, and the two were soon seen to agree.
 
@@ -11838,7 +11838,7 @@ $f$ denotes a function whose values are sought. $M$ names an effective method. T
 
 === The discovery
 <the-discovery-170>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot excludes its bibliography work. Alonzo Church and Alan Turing independently published formal analyses of effective calculability in 1936. Church used lambda-definability and recursive functions; Turing analysed machines carrying out symbolic operations. The exact publication sequence, terminology and later naming of the combined thesis need source records before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Alonzo Church and Alan Turing independently published formal analyses of effective calculability in 1936. Church used lambda-definability and recursive functions; Turing analysed machines carrying out symbolic operations. The exact publication sequence, terminology and later naming of the combined thesis need source records before this entry can advance.
 
 The historical convergence matters. The two formalisms look unlike one another, yet each was shown to describe the same class of numerical functions. Later models, including register machines and combinatory systems, have repeatedly reached that same boundary.
 
@@ -11902,7 +11902,7 @@ $M$ is a machine, identified with its finite description, and $w$ is its input, 
 <the-discovery-171>
 Turing's 1936 paper proved the result as a step towards the Entscheidungsproblem, Hilbert's demand for a procedure deciding first-order validity. To show that no procedure decides validity he needed a precise model of procedure, and the machine supplied it. Undecidability of halting then gave him what he wanted.
 
-This paragraph is #strong[unverified for publication]: the order of Turing's arguments, his term for the diagonal machine and the later naming of the problem come from secondary accounts that the bibliography does not yet support.
+This paragraph is #strong[unverified for publication]: the order of Turing's arguments, his term for the diagonal machine and the later naming of the problem come from secondary accounts .
 
 The result was in the air. Gödel's incompleteness theorem already implied that no consistent formal system settles every arithmetic question, and halting is one of them. Church's lambda calculus reached an equivalent undecidability at the same time. What Turing added was a model close enough to mechanical procedure for the identification to be believed, which is why his formulation became standard.
 
@@ -11972,7 +11972,7 @@ $S$ is the formal system. $ceil.l phi ceil.r$ is the Gödel number of a formula,
 <the-discovery-172>
 Gödel published the result in 1931, in a paper whose title announces unprovable sentences in the systems of Principia Mathematica and related systems. The target was Hilbert's programme: a formal system for classical mathematics, a finitary proof of its consistency, and a demonstration that every well-formed statement is decidable within it.
 
-This paragraph is #strong[unverified for publication]: the 1931 publication details, the reception and the later strengthening come from secondary accounts, and the bibliography records that would support them are not in place.
+This paragraph is #strong[unverified for publication]: the 1931 publication details, the reception and the later strengthening come from secondary accounts, and the works that would support them have not yet been examined.
 
 Two refinements matter. Rosser showed in 1936 that the assumption of ω-consistency could be weakened to plain consistency, at the cost of a more complicated sentence. Gentzen showed in the same year that the consistency of arithmetic can be proved by transfinite induction, a method the system does not contain.
 
@@ -12054,7 +12054,7 @@ Gödel published the result in 1931, in the same paper as the first theorem, and
 
 Hilbert and Bernays isolated the conditions a provability predicate must satisfy, now called the derivability conditions. Martin Löb proved in 1955 the general form: if $S$ proves that provability of $phi.alt$ implies $phi.alt$, then $S$ proves $phi.alt$. The second theorem is the case $phi.alt = tack.t$.
 
-This paragraph is #strong[unverified for publication]: the 1931 paper, the Hilbert--Bernays conditions and Löb's note need bibliography records.
+This paragraph is #strong[unverified for publication]: the 1931 paper, the Hilbert--Bernays conditions and Löb's note have not yet been checked.
 
 === The insight
 <the-insight-173>
@@ -12140,7 +12140,7 @@ Ray Solomonoff, Andrei Kolmogorov and Gregory Chaitin reached the definition ind
 
 The idea has an older root: a sequence is random if it admits no shorter description than itself.
 
-This account of priority is #strong[unverified for publication]\; the 1960s papers need bibliography records.
+This account of priority is #strong[unverified for publication]\; the 1960s papers have not yet been checked.
 
 === The insight
 <the-insight-174>
@@ -12214,7 +12214,7 @@ Gödel wrote to John von Neumann in 1956 asking whether the difficulty of decidi
 
 It is one of the seven Millennium Prize problems, announced in 2000. The Poincaré conjecture, one of the seven, has since been settled; this one has not.
 
-This paragraph is #strong[unverified for publication]: the Gödel letter, the Cook and Levin papers and Karp's list need bibliography records.
+This paragraph is #strong[unverified for publication]: the Gödel letter, the Cook and Levin papers and Karp's list have not yet been checked.
 
 === The insight
 <the-insight-175>
@@ -12700,7 +12700,7 @@ $x$ is the field point and $x'$ the source point, both vectors in three dimensio
 <the-discovery-181>
 The history of the equation is the history of converting a statement about surfaces into a statement about points. Poisson wrote it in the 1810s, in work on electricity and on the attraction of spheroids, as the equation satisfied by the potential inside a body of given density. In that form it is a local rewrite of what later became Gauss's flux law, and the two are equivalent once the divergence theorem is available.
 
-The solution by a singular kernel came from Green in 1828; the distributional reading, in which a point-source potential is literally the inverse of the Laplacian, came in the twentieth century and made the older manipulations rigorous. Exact dates, and the relation between Poisson's and Gauss's formulations, need bibliography records.
+The solution by a singular kernel came from Green in 1828; the distributional reading, in which a point-source potential is literally the inverse of the Laplacian, came in the twentieth century and made the older manipulations rigorous. Exact dates, and the relation between Poisson's and Gauss's formulations, await a check against the recorded works.
 
 === The insight
 <the-insight-181>
@@ -13648,7 +13648,7 @@ Kepler published the first two laws in Astronomia Nova in 1609 and the harmonic 
 
 Newton supplied the cause in the Principia of 1687, deriving the period relation from an inverse-square force and using the Moon's period against its distance as a test of whether terrestrial gravity reaches that far.
 
-The dates are standard; the primary texts still need bibliography records.
+The dates are standard; the primary texts still await a check against the recorded works.
 
 === The insight
 <the-insight-194>
@@ -13726,7 +13726,7 @@ E is the total energy in joules; K is kinetic energy, ½mv², and U is potential
 <the-discovery-195>
 The history is an accretion, not an event. Leibniz argued in the 1680s that mv², not mv, was the quantity conserved in collisions, and the argument ran for half a century against the Cartesians, who counted mv. The resolution was that both are conserved, in different circumstances: mv is a vector and survives every collision, while mv² is a scalar and survives only elastic ones. The word energy is a nineteenth-century coinage. Joule's paddle-wheel measurements in the 1840s gave the exchange rate between work and heat a number, Helmholtz stated the general principle in 1847, and Noether's 1918 theorem explained why it holds.
 
-The dates are standard and not yet backed by bibliography records.
+The dates are standard and not yet checked against the recorded works.
 
 === The insight
 <the-insight-195>
@@ -14156,7 +14156,7 @@ $S$ is the action, and $L$ is its Lagrangian integrand. The coordinates $q_i$ ma
 
 === The discovery
 <the-discovery-201>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot does not permit the necessary bibliography additions. Emmy Noether published “Invariant Variation Problems” in 1918. The paper contains two theorems: the first connects finite-parameter continuous symmetries with conservation laws, while the second concerns symmetries depending on arbitrary functions and the identities they imply. Exact translation, terminology and the historical relation to general relativity need source records before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. Emmy Noether published “Invariant Variation Problems” in 1918. The paper contains two theorems: the first connects finite-parameter continuous symmetries with conservation laws, while the second concerns symmetries depending on arbitrary functions and the identities they imply. Exact translation, terminology and the historical relation to general relativity need source records before this entry can advance.
 
 The distinction between the two theorems matters. Popular accounts usually mean the first theorem when they say “Noether's theorem”, but the second is indispensable in gauge theories and in the modern treatment of constraints.
 
@@ -14680,7 +14680,7 @@ $gamma$ is never below 1: it is $1.25$ at $0.6 c$ and $7.09$ at $0.99 c$. Settin
 <the-discovery-208>
 The formula did not arrive as a correction to Newtonian kinematics. Woldemar Voigt wrote a similar pair in 1887 while studying the Doppler shift of elastic waves. Hendrik Lorentz derived it in the 1890s while trying to explain the Michelson--Morley experiment by motion through the ether, and the time he introduced was a bookkeeping device rather than the reading of a clock.
 
-Henri Poincaré recognised in 1905 that the transformations form a group and attached Lorentz's name to them. In the same year Albert Einstein derived the same equations from two postulates, relativity and the constancy of light speed, and discarded the ether. The historical record here is not yet backed by bibliography records, so dates and credit need checking.
+Henri Poincaré recognised in 1905 that the transformations form a group and attached Lorentz's name to them. In the same year Albert Einstein derived the same equations from two postulates, relativity and the constancy of light speed, and discarded the ether. The historical record here is not yet checked against the recorded works, so dates and credit need checking.
 
 === The insight
 <the-insight-208>
@@ -14754,7 +14754,7 @@ The sign of $s^2$, not of $s$, classifies the separation. $s$ is real only in th
 <the-discovery-209>
 The invariance was noticed before it was understood geometrically. Henri Poincaré observed that $x^2 - c^2 t^2$ is unchanged by Lorentz's transformations, and used it in his 1905 work on the electron. Hermann Minkowski went further in a 1908 lecture, treating $\(c t\,x\,y\,z\)$ as the coordinates of one four-dimensional space and the interval as its metric. The term world-line dates from that setting.
 
-The reorganisation changed what the theory was about. Special relativity became a geometry with a signature rather than a set of corrections to mechanics. These attributions are not yet backed by bibliography records in this repository, so the dates and the priority need checking.
+The reorganisation changed what the theory was about. Special relativity became a geometry with a signature rather than a set of corrections to mechanics. These attributions are not yet checked against the recorded works in this repository, so the dates and the priority need checking.
 
 === The insight
 <the-insight-209>
@@ -14822,7 +14822,7 @@ $L_0$ is the length in the rest frame, $L$ the length in a frame where the rod m
 <the-discovery-210>
 Length contraction came first, and for the wrong reason. George FitzGerald in 1889 and Hendrik Lorentz in 1892 proposed that bodies moving through the ether were shortened along the direction of motion, to explain the absence of a fringe shift in the Michelson--Morley experiment. The contraction was an effect of motion through the ether.
 
-Einstein derived both relations in 1905 from kinematics alone, with no ether. The transverse Doppler effect, measured by Ives and Stilwell in 1938, and the survival of fast muons in cosmic rays were early confirmations of time dilation; airborne caesium clocks in 1971 found differences of the predicted size once kinematic and gravitational contributions were both included. The historical details await bibliography records.
+Einstein derived both relations in 1905 from kinematics alone, with no ether. The transverse Doppler effect, measured by Ives and Stilwell in 1938, and the survival of fast muons in cosmic rays were early confirmations of time dilation; airborne caesium clocks in 1971 found differences of the predicted size once kinematic and gravitational contributions were both included. The historical details await a check against the recorded works.
 
 === The insight
 <the-insight-210>
@@ -14890,7 +14890,7 @@ The $m$ here is the invariant mass, not the obsolete “relativistic mass” $ga
 <the-discovery-211>
 The equation is a corollary, not a starting point. In June 1905 Einstein derived the Lorentz transformation from two postulates. In September he asked a narrower question: does the inertia of a body depend on its energy content? The argument considered a body emitting two equal pulses in opposite directions, and concluded that its mass falls by the emitted energy divided by $c^2$.
 
-Einstein wrote the conclusion in words, as a body losing energy $L$ losing mass $L\/c^2$. The compact form $E = m c^2$ belongs to later exposition. Nuclear experiments in the 1930s confirmed that reaction products fall short of the starting masses by the amount the released energy requires. The details of the 1905 paper need a bibliography record.
+Einstein wrote the conclusion in words, as a body losing energy $L$ losing mass $L\/c^2$. The compact form $E = m c^2$ belongs to later exposition. Nuclear experiments in the 1930s confirmed that reaction products fall short of the starting masses by the amount the released energy requires. The details of the 1905 paper await a check against the recorded works.
 
 === The insight
 <the-insight-211>
@@ -14962,7 +14962,7 @@ Particle physicists measure $E$ in MeV and $p$ in MeV/$c$, which sets $c = 1$ an
 <the-discovery-212>
 The relation is implicit in Einstein's 1905 dynamics. If energy and momentum transform as components of one four-vector, then the combination $E^2 - p^2 c^2$ is invariant, and in the rest frame it must equal $m^2 c^4$. Minkowski's 1908 formulation made the four-vector structure explicit.
 
-The equation acquired a second life in 1928. Paul Dirac looked for a wave equation linear in energy and momentum whose square would reproduce this relation, and the matrix square root he found carried negative-energy solutions. Those solutions became the prediction of antimatter. The details of that construction, and the priority questions around it, need bibliography records.
+The equation acquired a second life in 1928. Paul Dirac looked for a wave equation linear in energy and momentum whose square would reproduce this relation, and the matrix square root he found carried negative-energy solutions. Those solutions became the prediction of antimatter. The details of that construction, and the priority questions around it, await a check against the recorded works.
 
 === The insight
 <the-insight-212>
@@ -15036,7 +15036,7 @@ For a statement entry the symbols belong to the arguments, not to one formula. $
 <the-discovery-213>
 The story that Galileo dropped weights from the Leaning Tower has thin documentation, and the claim it illustrates is better supported by later experiment. Loránd Eötvös and his collaborators used a torsion balance in the early twentieth century to compare gravitational and inertial mass for different materials, and found no difference at the precision available.
 
-Einstein reported that the thought of a freely falling observer came to him in 1907. He used the principle in 1911 to argue that light must fall and that clocks at different heights must run at different rates, and the full theory followed in 1915. These attributions need bibliography records before the section can be trusted.
+Einstein reported that the thought of a freely falling observer came to him in 1907. He used the principle in 1911 to argue that light must fall and that clocks at different heights must run at different rates, and the full theory followed in 1915. These attributions await a check against the recorded works before the section can be trusted.
 
 === The insight
 <the-insight-213>
@@ -15526,7 +15526,7 @@ $v$ is recession speed in kilometres per second, the rate of change of proper di
 <the-discovery-220>
 The velocities came first. Vesto Slipher had measured redshifts of spiral nebulae in the 1910s, before their nature was settled. Georges Lemaître, working from the expanding solutions of the field equations, derived the proportional relation in 1927 and estimated the coefficient from published data. Edwin Hubble published a linear velocity--distance relation in 1929 with a larger sample and Milton Humason's redshifts. His coefficient, about $500$ kilometres per second per megaparsec, was roughly seven times the modern value because the distance calibration was wrong.
 
-The naming has its own history. For decades the relation carried Hubble's name alone; in 2018 the International Astronomical Union recommended the compound name used here. An English translation of Lemaître's paper, printed in 1931, is reported to have omitted the paragraph containing his estimate. These historical claims are #strong[unverified for publication]: the bibliography records that would settle them are not yet in place, and the translation story rests on secondary accounts.
+The naming has its own history. For decades the relation carried Hubble's name alone; in 2018 the International Astronomical Union recommended the compound name used here. An English translation of Lemaître's paper, printed in 1931, is reported to have omitted the paragraph containing his estimate. These historical claims are #strong[unverified for publication]: the works that would settle them have not yet been examined, and the translation story rests on secondary accounts.
 
 === The insight
 <the-insight-220>
@@ -15746,7 +15746,7 @@ $T_H$ is the temperature at infinity, in kelvin. $ℏ = 1.055 times 10^(- 34)$ j
 <the-discovery-223>
 Stephen Hawking published the result in 1974, in a short paper asking whether black holes explode, and developed the calculation in 1975. The method was quantum field theory on a fixed curved background: modes that fall toward the horizon are traced back to the distant past, and the Bogoliubov transformation between the early and late vacuum states turns out to contain a thermal spectrum.
 
-The result was not welcome at first, and the objections were technical as well as conceptual. It made the analogy between black hole mechanics and thermodynamics into an identity, which meant a black hole must have entropy, which Bekenstein had already argued. A Euclidean argument by Gibbons and Hawking later reproduced the temperature from the periodicity of imaginary time, with no mode counting at all. The historical detail in this section is #strong[unverified for publication] and needs primary sources.
+The result was not welcome at first, and the objections were technical as well as conceptual. It made the analogy between black hole mechanics and thermodynamics into an identity, which meant a black hole must have entropy, which Bekenstein had already argued. A Euclidean argument by Gibbons and Hawking later reproduced the temperature from the periodicity of imaginary time, with no mode counting at all. The historical detail in this section is #strong[unverified for publication] and has not yet been checked against primary sources.
 
 === The insight
 <the-insight-223>
@@ -15824,7 +15824,7 @@ $E$ is the energy of one quantum in joules. $h$ is the Planck constant, exactly 
 <the-discovery-224>
 The constant entered physics in 1900, when Max Planck fitted the measured spectrum of cavity radiation and found that each oscillator in the cavity wall had to carry a whole-number multiple of $h nu$. How far he took the step, and whether he attributed the counting to matter or to the field, is disputed; the defensible statement is that the constant and the counting rule appeared in his derivation.
 
-Albert Einstein proposed in 1905 that light itself consists of quanta of energy $h nu$, and used them to explain the photoelectric effect: the stopping potential should depend on frequency, not on intensity. Robert Millikan's measurements, published between 1914 and 1916, gave a straight line between stopping potential and frequency with slope $h$. Arthur Compton's X-ray scattering of 1923 showed the quanta carrying momentum as well as energy. These attributions still need bibliography records.
+Albert Einstein proposed in 1905 that light itself consists of quanta of energy $h nu$, and used them to explain the photoelectric effect: the stopping potential should depend on frequency, not on intensity. Robert Millikan's measurements, published between 1914 and 1916, gave a straight line between stopping potential and frequency with slope $h$. Arthur Compton's X-ray scattering of 1923 showed the quanta carrying momentum as well as energy. These attributions still await a check against the recorded works.
 
 === The insight
 <the-insight-224>
@@ -16184,7 +16184,7 @@ The relation belongs to the first months of quantum mechanics. Heisenberg's 1925
 
 The Stone--von Neumann theorem, proved around 1930, later showed that in exponentiated form an irreducible representation of the relation for finitely many degrees of freedom is unique up to unitary equivalence. That is a theorem: the kinematics of a finite collection of particles has essentially one representation.
 
-Because the pilot may not add bibliography records, the dates above are #strong[unverified for publication].
+The dates above are #strong[unverified for publication].
 
 === The insight
 <the-insight-230>
@@ -16260,7 +16260,7 @@ Pauli proposed the rule in 1925, trying to explain why atomic shells close at pa
 
 The phrasing in terms of wavefunction symmetry came with the new mechanics. Heisenberg's treatment of helium in 1926 and Dirac's paper of the same year on many-electron systems imposed antisymmetry on the wavefunction, and the determinant form, now named after Slater, made the bookkeeping mechanical. Edmund Stoner had proposed in 1924 that a subshell with orbital quantum number $ell$ holds $2\(2 ell + 1\)$ electrons; Pauli's rule supplied the reason.
 
-Why fermions obey the rule had to wait for relativistic theory: the spin--statistics theorem of 1940, the subject of entry 233. #strong[Unverified for publication]: the attributions above rest on secondary accounts that this pilot cannot record.
+Why fermions obey the rule had to wait for relativistic theory: the spin--statistics theorem of 1940, the subject of entry 233. #strong[Unverified for publication]: the attributions above rest on secondary accounts that have not yet been checked.
 
 === The insight
 <the-insight-231>
@@ -16330,7 +16330,7 @@ The connection was suspected before it was proved. Ehrenfest and Oppenheimer arg
 
 Pauli proved the theorem in 1940. His argument used the requirement that the energy be bounded below and that the theory be Lorentz invariant. Fierz had reached related conclusions in 1939, and later proofs derived the result from the CPT theorem together with Lorentz invariance.
 
-The exceptions came later. In two spatial dimensions the exchange loop cannot always be contracted, and particles with fractional statistics, called anyons, are possible; they are realised in fractional quantum Hall systems. The dates above are #strong[unverified for publication]\; the pilot cannot add bibliography records that would settle them.
+The exceptions came later. In two spatial dimensions the exchange loop cannot always be contracted, and particles with fractional statistics, called anyons, are possible; they are realised in fractional quantum Hall systems. The dates above are #strong[unverified for publication]\; those works have not yet been checked in detail.
 
 === The insight
 <the-insight-232>
@@ -16402,7 +16402,7 @@ $gamma^mu$ are the four Dirac matrices, obeying ${ gamma^mu\,gamma^nu } = 2 eta^
 <the-discovery-233>
 Dirac published the equation in 1928, in two papers in the Proceedings of the Royal Society; he was twenty-five when the first appeared. The equation gave the electron a spin of one-half and a magnetic moment with $g = 2$, neither put in by hand, and it gave the hydrogen spectrum its fine structure.
 
-The negative-energy solutions appeared at once and were not welcome. Dirac spent two years on them, proposing in 1930 that the filled negative-energy states form a sea and that a hole in the sea is a positive particle. Identifying the hole with the proton failed on mass grounds, and by 1931 he had predicted a particle with the electron's mass and the opposite charge. The positron was found in 1932. The publication details above are #strong[unverified for publication], since the pilot may not add bibliography records.
+The negative-energy solutions appeared at once and were not welcome. Dirac spent two years on them, proposing in 1930 that the filled negative-energy states form a sea and that a hole in the sea is a positive particle. Identifying the hole with the proton failed on mass grounds, and by 1931 he had predicted a particle with the electron's mass and the opposite charge. The positron was found in 1932. The publication details above are #strong[unverified for publication], since those works have not yet been checked in detail.
 
 === The insight
 <the-insight-233>
@@ -16476,7 +16476,7 @@ The negative-energy solutions were in Dirac's 1928 paper, and he did not know wh
 
 By 1931 Dirac had changed the identification to a particle of the electron's mass and positive charge. Carl Anderson, studying cosmic rays in a cloud chamber at the California Institute of Technology, found tracks in 1932 that could only be produced by a positively charged particle with the electron's mass. Blackett and Occhialini confirmed the result in 1933, in showers of positive and negative electrons consistent with pair production. Dirac shared the 1933 Nobel Prize in Physics with Schrödinger.
 
-The chronology above is #strong[unverified for publication] for want of bibliography records in this pilot.
+The chronology above is #strong[unverified for publication] because the recorded works have not yet been checked in detail.
 
 === The insight
 <the-insight-234>
@@ -16550,7 +16550,7 @@ Dirac had the essential formula in 1933, in a paper on the Lagrangian in quantum
 
 Feynman developed it. His 1942 thesis treated the principle of least action in quantum mechanics, and his 1948 paper set out the space-time approach in full, with the sum over paths, the time-slicing construction and the perturbation expansion that became Feynman diagrams. The formulation was extended to quantum electrodynamics, and the 1965 Nobel Prize in Physics recognised Feynman, Schwinger and Tomonaga for that work.
 
-The priority and the dates above are #strong[unverified for publication], as the pilot may not add bibliography records.
+The priority and the dates above are #strong[unverified for publication], as those works have not yet been checked in detail.
 
 === The insight
 <the-insight-235>
@@ -16628,7 +16628,7 @@ $lambda$ denotes a putative hidden variable. The settings $a\,a'$ and $b\,b'$ ar
 
 === The discovery
 <the-discovery-236>
-This historical paragraph is #strong[unverified for publication] because the authorised pilot may not add the required bibliography. John Bell derived his original inequality in 1964, turning an argument about quantum completeness into a proposed experimental distinction. The later CHSH form made a particularly practical inequality for laboratory tests. Experiments by several groups progressively closed important loopholes, and the 2022 Nobel Prize in Physics recognised work on entangled photons, Bell-inequality violations and quantum information. The exact history and experimental claims need primary source records before this entry can advance.
+This historical paragraph is #strong[unverified for publication] because the works behind it have not yet been checked in detail. John Bell derived his original inequality in 1964, turning an argument about quantum completeness into a proposed experimental distinction. The later CHSH form made a particularly practical inequality for laboratory tests. Experiments by several groups progressively closed important loopholes, and the 2022 Nobel Prize in Physics recognised work on entangled photons, Bell-inequality violations and quantum information. The exact history and experimental claims need primary source records before this entry can advance.
 
 === The insight
 <the-insight-236>
@@ -16856,7 +16856,7 @@ $P$ is absolute pressure in pascals, not the gauge pressure a tyre shop quotes. 
 <the-discovery-240>
 The empirical pieces arrived separately. Robert Boyle reported in 1662 that the product of pressure and volume is constant at fixed temperature; Edme Mariotte published a similar finding in France in the 1670s. Jacques Charles studied volume and temperature in the 1780s but left the work unpublished, and Joseph Gay-Lussac published the linear relation in 1802. Amedeo Avogadro proposed in 1811 that equal volumes hold equal numbers of molecules. Émile Clapeyron combined the pieces in 1834.
 
-The mechanical explanation came later, from August Krönig in 1856, Rudolf Clausius in 1857, then Maxwell and Boltzmann. Those attributions are the standard textbook account. This paragraph is #strong[unverified for publication] until the bibliography work is done.
+The mechanical explanation came later, from August Krönig in 1856, Rudolf Clausius in 1857, then Maxwell and Boltzmann. Those attributions are the standard textbook account. This paragraph is #strong[unverified for publication] until those works have been checked in detail.
 
 === The insight
 <the-insight-240>
@@ -17282,7 +17282,7 @@ The demonstration uses $h$, Planck's constant; $k_B$, Boltzmann's constant; $c$,
 <the-discovery-246>
 Josef Stefan inferred the fourth-power law in 1879 from measurements of cooling, including older data due to Dulong and Petit. Ludwig Boltzmann derived it in 1884 by treating radiation as a working fluid with pressure one third of its energy density and running a reversible cycle on it. That argument fixes the exponent and the structure but not the constant, since thermodynamics can only relate one thermal quantity to another.
 
-The constant became computable in 1900, when Planck's spectral distribution made the radiation field a countable set of oscillators. Dates and priority details need bibliography records before this account can be treated as final.
+The constant became computable in 1900, when Planck's spectral distribution made the radiation field a countable set of oscillators. Dates and priority details await a check against the recorded works before this account can be treated as final.
 
 === The insight
 <the-insight-246>
@@ -17356,7 +17356,7 @@ $Z$ is the partition function with a steady force $F$ included in the energy, an
 <the-discovery-247>
 Einstein's 1905 paper on Brownian motion contains the zero-frequency case: the diffusion coefficient of a suspended particle equals its mobility times $k_B T$. Harry Nyquist in 1928 explained the electrical version, the voltage noise of a resistor expressed through its resistance, shortly after Johnson had measured it. The general quantum statement is due to Callen and Welton in 1951, and the linear-response formula that turned the theorem into a working tool is due to Kubo in 1957.
 
-Einstein had one relation for one system, Nyquist another for a different one, and the mid-century work showed both to be instances of a single identity. Dates and the division of credit between Nyquist and Johnson need bibliography records.
+Einstein had one relation for one system, Nyquist another for a different one, and the mid-century work showed both to be instances of a single identity. Dates and the division of credit between Nyquist and Johnson await a check against the recorded works.
 
 === The insight
 <the-insight-247>
@@ -17504,7 +17504,7 @@ $E$ is the dissipated energy per erased bit, sometimes written as the work $W$ d
 <the-discovery-249>
 Rolf Landauer argued the principle in 1961, at IBM, against a prevailing view that every logical operation carried an irreducible thermodynamic cost. Landauer separated the logical from the physical: an operation that can be undone in principle need not dissipate, and erasure is the one that cannot.
 
-Charles Bennett supplied the constructive half of the argument in 1982, showing that computation can be arranged so that every step except discarding information is reversible. The details need bibliography records. So does a live dispute among philosophers of physics over whether the principle follows from the second law or is smuggled in alongside it.
+Charles Bennett supplied the constructive half of the argument in 1982, showing that computation can be arranged so that every step except discarding information is reversible. The details await a check against the recorded works. So does a live dispute among philosophers of physics over whether the principle follows from the second law or is smuggled in alongside it.
 
 === The insight
 <the-insight-249>
@@ -17646,7 +17646,7 @@ $z$ is the trait value and $macron(z)$ its population mean; a bar means a mean t
 <the-discovery-251>
 George Price published the equation in 1970 while working on the evolution of altruism. He was not a trained biologist, having come to the subject from engineering and chemistry, and the equation was devised to separate the effect of helping relatives from the effect of being helped. Its generality was recognised afterwards: restricted versions had appeared in quantitative genetics, where the same covariance term is the secondary theorem of natural selection.
 
-The equation's later reputation rests on that generality rather than on its origin. It is now used wherever a population changes and the change can be attributed to parents. Details and priority need bibliography records.
+The equation's later reputation rests on that generality rather than on its origin. It is now used wherever a population changes and the change can be attributed to parents. Details and priority await a check against the recorded works.
 
 === The insight
 <the-insight-251>
@@ -18025,20 +18025,347 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 = Sources
 <sources>
 - 't Hooft, Gerard, #emph[A planar diagram theory for strong interactions], 1974.
+- 't Hooft, Gerard, #emph[Dimensional reduction in quantum gravity], 1993.
+- 't Hooft, Gerard, #emph[Renormalization of massless Yang-Mills fields], 1971.
+- Abel, Niels Henrik, #emph[Mémoire sur les équations algébriques, où l'on démontre l'impossibilité de la résolution de l'équation générale du cinquième degré], 1824.
+- Abel, Niels Henrik, #emph[Untersuchungen über die Reihe $1 + f r a c m 1 x + f r a c m\(m - 1\)1 c d o t 2 x^2 + c d o t s$], 1826.
+- al-Karaji, #emph[al-Fakhri].
+- al-Khwarizmi, #emph[Kitab al-mukhtasar fi hisab al-jabr wa-al-muqabala].
+- al-Tusi, Nasir al-Din, #emph[Kitab al-Shakl al-Qatta'], 1260.
+- Alexander, James Waddell, #emph[Topological invariants of knots and links], 1928.
+- Anderson, Carl, #emph[The apparent existence of easily deflectable positives], 1932.
+- Anonymous, #emph[Nine Chapters on the Mathematical Art (Jiuzhang suanshu)].
+- Appel, Kenneth; Haken, Wolfgang, #emph[Every planar map is four colorable], 1976.
+- Archimedes, #emph[Quadrature of the Parabola].
+- Archimedes, #emph[The Works of Archimedes], 1897.
+- Argand, Jean-Robert, #emph[Essai sur une manière de représenter les quantités imaginaires dans les constructions géométriques], 1806.
+- Arnold, Vladimir I., #emph[Proof of a Theorem of A. N. Kolmogorov on the Preservation of Conditionally Periodic Motions under a Small Perturbation of the Hamiltonian], 1963.
+- Atkin, A. O. L.; Swinnerton-Dyer, Peter, #emph[Some properties of partitions], 1954.
+- Banach, Stefan, #emph[Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales], 1922.
+- Barrow, Isaac, #emph[Lectiones geometricae], 1670.
+- Bayes, Thomas, #emph[An essay towards solving a problem in the doctrine of chances], 1763.
+- Bekenstein, Jacob D., #emph[Black holes and entropy], 1973.
+- Bell, John, #emph[On the Einstein Podolsky Rosen paradox], 1964.
+- Beltrami, Eugenio, #emph[Sulle funzioni bilineari], 1873.
+- Bennett, Charles, #emph[The thermodynamics of computation---a review], 1982.
+- Bernoulli, Daniel, #emph[Hydrodynamica, sive de viribus et motibus fluidorum commentarii], 1738.
+- Bernoulli, Jakob, #emph[Ars conjectandi], 1713.
+- Bhaskara II, #emph[Bijaganita], 1150.
+- Bienaymé, Irénée-Jules, #emph[Considérations à l'appui de la découverte de Laplace sur la loi de probabilité dans la méthode des moindres carrés], 1853.
+- Binet, Jacques, #emph[Mémoire sur l'intégration des équations linéaires aux différences finies, d'un ordre quelconque à coefficients variables], 1843.
+- Black, Fischer; Scholes, Myron, #emph[The pricing of options and corporate liabilities], 1973.
+- Boltzmann, Ludwig, #emph[Ableitung des Stefan'schen Gesetzes, betreffend die Abhängigkeit der Wärmestrahlung von der Temperatur aus der electromagnetischen Lichttheorie], 1884.
+- Boltzmann, Ludwig, #emph[Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung resp. den Sätzen über das Wärmegleichgewicht], 1877.
+- Bolyai, János, #emph[Appendix: Scientiam spatii absolute veram exhibens], 1832.
+- Bolzano, Bernard, #emph[Rein analytischer Beweis des Lehrsatzes, dass zwischen je zwei Werthen, die ein entgegengesetztes Resultat gewähren, wenigstens eine reelle Wurzel der Gleichung liege], 1817.
+- Bombelli, Rafael, #emph[L'Algebra], 1572.
+- Bonnet, Pierre Ossian, #emph[Mémoire sur la théorie générale des surfaces], 1848.
+- Borel, Émile, #emph[Les probabilités dénombrables et leurs applications arithmétiques], 1909.
+- Born, Max, #emph[Zur Quantenmechanik der Stoßvorgänge], 1926.
+- Born, Max; Jordan, Pascual, #emph[Zur Quantenmechanik], 1925.
+- Borsuk, Karol, #emph[Drei Sätze über die n-dimensionale euklidische Sphäre], 1933.
+- Bortkiewicz, Ladislaus von, #emph[Das Gesetz der kleinen Zahlen], 1898.
+- Boyle, Robert, #emph[New Experiments Physico-Mechanical, Touching the Spring of the Air, and its Effects], 1662.
+- Brahmagupta, #emph[Brahmasphutasiddhanta].
+- Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, #emph[On the modularity of elliptic curves over $m a t h b b Q$: wild 3-adic exercises], 2001.
+- Brout, Robert; Englert, Franc cois, #emph[Broken symmetry and the mass of gauge vector mesons], 1964.
+- Brouwer, Luitzen Egbertus Jan, #emph[Beweis der Invarianz des n-dimensionalen Gebiets], 1912.
+- Brouwer, Luitzen Egbertus Jan, #emph[Beweis des Jordanschen Kurvensatzes], 1910.
+- Brouwer, Luitzen Egbertus Jan, #emph[Über Abbildung von Mannigfaltigkeiten], 1911.
+- Brown, Robert, #emph[A brief account of microscopical observations made in the months of June, July and August 1827, on the particles contained in the pollen of plants; and on the general existence of active molecules in organic and inorganic bodies], 1828.
+- Burnside, William, #emph[On groups of order $p^a l p h a q^b e t a$], 1904.
+- Burnside, William, #emph[The Theory of Groups of Finite Order], 1897.
+- Callen, Herbert; Welton, Theodore, #emph[Irreversibility and generalized noise], 1951.
+- Carathéodory, Constantin, #emph[Untersuchungen über die konformen Abbildungen von festen und veränderlichen Gebieten], 1912.
+- Cardano, Gerolamo, #emph[Artis magnae, sive de regulis algebraicis liber unus], 1545.
+- Carnot, Sadi, #emph[Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance], 1824.
+- Cartan, Élie, #emph[Sur certaines expressions différentielles et le problème de Pfaff], 1899.
+- Cartan, Élie, #emph[Sur la structure des groupes de transformations finis et continus], 1894.
+- Casorati, Felice, #emph[Teorica delle funzioni di variabili complesse], 1868.
+- Catalan, Eugène Charles, #emph[Note sur une Équation aux différences finies], 1838.
+- Cauchy, Augustin-Louis, #emph[Cours d'analyse de l'École royale polytechnique], 1821.
+- Cauchy, Augustin-Louis, #emph[Mémoire sur les fonctions qui ne peuvent obtenir que deux valeurs égales et de signes contraires par suite des transpositions opérées entre les variables qu'elles renferment], 1812.
+- Cauchy, Augustin-Louis, #emph[Mémoire sur les intégrales définies, prises entre des limites imaginaires], 1825.
+- Cauchy, Augustin-Louis, #emph[Résumé d'un mémoire sur la mécanique céleste et sur un nouveau calcul appelé calcul des limites], 1831.
+- Cauchy, Augustin-Louis, #emph[Résumé des lec cons données à l'École royale polytechnique sur le calcul infinitésimal], 1823.
+- Cauchy, Augustin-Louis, #emph[Sur l'équation à l'aide de laquelle on détermine les inégalités séculaires des mouvements des planètes], 1829.
+- Cauchy, Augustin-Louis, #emph[Sur un nouveau genre de calcul analogue au calcul infinitésimal], 1826.
+- Cavendish, Henry, #emph[Experiments to determine the density of the earth], 1798.
+- Cayley, Arthur, #emph[A memoir on the theory of matrices], 1858.
+- Cayley, Arthur, #emph[On the theory of groups, as depending on the symbolic equation $t h e t a^n = 1$], 1854.
+- Ceva, Giovanni, #emph[De lineis rectis se invicem secantibus statica constructio], 1678.
+- Chebyshev, Pafnuty, #emph[Des valeurs moyennes], 1867.
+- Chernoff, Herman, #emph[A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations], 1952.
+- Cholesky, André-Louis, #emph[Note sur une méthode de résolution des équations normales provenant de l'application de la méthode des moindres carrés à un système d'équations linéaires en nombre inférieur à celui des inconnues], 1924.
+- Church, Alonzo, #emph[An Unsolvable Problem of Elementary Number Theory], 1936.
+- Clapeyron, Émile, #emph[Mémoire sur la puissance motrice de la chaleur], 1834.
+- Clausius, Rudolf, #emph[Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie], 1865.
+- Cook, Stephen A., #emph[The Complexity of Theorem-Proving Procedures], 1971.
+- Cooley, James W.; Tukey, John W., #emph[An Algorithm for the Machine Calculation of Complex Fourier Series], 1965.
 - Cotes, Roger, #emph[Logometria], 1714.
+- Cramer, Gabriel, #emph[Introduction à l'analyse des lignes courbes algébriques], 1750.
+- Crooks, Gavin, #emph[Entropy production fluctuation theorem and the nonequilibrium work relation for free energy differences], 1999.
+- Crout, Prescott D., #emph[A short method for evaluating determinants and solving systems of linear equations with real or complex coefficients], 1941.
+- d'Alembert, Jean le Rond, #emph[Essai d'une nouvelle théorie de la résistance des fluides], 1752.
+- d'Alembert, Jean le Rond, #emph[Recherches sur la courbe que forme une corde tendue mise en vibration], 1747.
+- Darboux, Gaston, #emph[Mémoire sur les fonctions discontinues], 1875.
+- Davisson, Clinton; Germer, Lester, #emph[Diffraction of Electrons by a Crystal of Nickel], 1927.
+- de Broglie, Louis, #emph[Recherches sur la théorie des quanta], 1924.
+- de la Vallée Poussin, Charles-Jean, #emph[Recherches analytiques sur la théorie des nombres premiers], 1896.
+- De Moivre, Abraham, #emph[Aequationum quarundam potestatis tertiae, quintae, septimae, nonae, et superiorum, ad infinitum usque pergendo, in terminis finitis, ad instar regularum pro cubicis quae vocantur Cardani, resolutio analytica], 1707.
+- de Moivre, Abraham, #emph[Approximatio ad summam terminorum binomii $\(a + b\)^n$ in seriem expansi], 1733.
+- de Moivre, Abraham, #emph[Miscellanea analytica de seriebus et quadraturis], 1730.
+- de Moivre, Abraham, #emph[The Doctrine of Chances], 1718.
+- de Rham, Georges, #emph[Sur l'analysis situs des variétés à n dimensions], 1931.
+- Dedekind, Richard, #emph[Stetigkeit und irrationale Zahlen], 1872.
 - Dedekind, Richard, #emph[Was sind und was sollen die Zahlen?], 1888.
+- Dedekind, Richard, #emph[Über die Theorie der algebraischen Zahlen], 1871.
+- Descartes, René, #emph[Letter to Elisabeth of Bohemia], 1643.
+- Dirac, Paul, #emph[Quantised singularities in the electromagnetic field], 1931.
+- Dirac, Paul, #emph[The Lagrangian in quantum mechanics], 1933.
+- Dirac, Paul, #emph[The fundamental equations of quantum mechanics], 1925.
+- Dirac, Paul, #emph[The physical interpretation of the quantum dynamics], 1927.
+- Dirac, Paul, #emph[The quantum theory of the electron], 1928.
+- Dirac, Paul, #emph[The quantum theory of the electron. Part II], 1928.
+- Dirichlet, Peter Gustav Lejeune, #emph[Beweis des Satzes, dass jede unbegrenzte arithmetische Progression, deren erstes Glied und Differenz ganze Zahlen ohne gemeinschaftlichen Factor sind, unendlich viele Primzahlen enthält], 1837.
+- Dirichlet, Peter Gustav Lejeune, #emph[Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données], 1829.
+- Doob, Joseph L., #emph[Stochastic Processes], 1953.
+- Douady, Adrien; Hubbard, John H., #emph[Itération des polynômes quadratiques complexes], 1982.
+- Eilenberg, Samuel; Steenrod, Norman, #emph[Axiomatic approach to homology theory], 1945.
+- Einstein, Albert, #emph[Die Feldgleichungen der Gravitation], 1915.
+- Einstein, Albert, #emph[Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?], 1905.
+- Einstein, Albert, #emph[Kosmologische Betrachtungen zur allgemeinen Relativitätstheorie], 1917.
+- Einstein, Albert, #emph[Näherungsweise Integration der Feldgleichungen der Gravitation], 1916.
+- Einstein, Albert, #emph[Zur Elektrodynamik bewegter Körper], 1905.
+- Einstein, Albert, #emph[Über das Relativitätsprinzip und die aus demselben gezogenen Folgerungen], 1907.
+- Einstein, Albert, #emph[Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen], 1905.
+- Einstein, Albert, #emph[Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen], 1905.
+- Einstein, Albert, #emph[Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt], 1905.
+- Einstein, Albert; Grossmann, Marcel, #emph[Entwurf einer verallgemeinerten Relativitätstheorie und einer Theorie der Gravitation], 1913.
+- ErdHos, Paul, #emph[Some remarks on the theory of graphs], 1947.
+- ErdHos, Paul; Szekeres, George, #emph[A combinatorial problem in geometry], 1935.
+- Euclid, #emph[Elements].
+- Euclid, #emph[The Thirteen Books of Euclid's Elements], 1908.
+- Euler, Leonhard, #emph[De fractionibus continuis dissertatio], 1744.
+- Euler, Leonhard, #emph[De la controverse entre Mrs.~Leibniz et Bernoulli sur les logarithmes des nombres negatifs et imaginaires], 1749.
+- Euler, Leonhard, #emph[De summis serierum reciprocarum], 1740.
+- Euler, Leonhard, #emph[Elementa doctrinae solidorum], 1758.
 - Euler, Leonhard, #emph[Introductio in analysin infinitorum], 1748.
+- Euler, Leonhard, #emph[Letter to Christian Goldbach], 1729.
+- Euler, Leonhard, #emph[Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes], 1744.
+- Euler, Leonhard, #emph[Solutio facilis problematum quorundam geometricorum difficillimorum], 1767.
+- Euler, Leonhard, #emph[Theoremata arithmetica nova methodo demonstrata], 1763.
+- Euler, Leonhard, #emph[Theorematum quorundam ad numeros primos spectantium demonstratio], 1736.
+- Euler, Leonhard, #emph[Variae observationes circa series infinitas], 1737.
+- Faraday, Michael, #emph[Experimental researches in electricity], 1832.
+- Fatou, Pierre, #emph[Séries trigonométriques et séries de Taylor], 1906.
+- Feigenbaum, Mitchell J., #emph[Quantitative Universality for a Class of Nonlinear Transformations], 1978.
+- Fermat, Pierre de, #emph[Letter to Frénicle de Bessy], 1640.
+- Fermat, Pierre de, #emph[Marginal note in his copy of Diophantus's Arithmetica], 1637.
+- Feuerbach, Karl Wilhelm, #emph[Eigenschaften einiger merkwürdigen Punkte des geradlinigen Dreiecks], 1822.
+- Feynman, Richard, #emph[Space-time approach to non-relativistic quantum mechanics], 1948.
+- Fibonacci, #emph[Liber Abaci], 1202.
+- Fierz, Markus, #emph[Über die relativistische Theorie kräftefreier Teilchen mit beliebigem Spin], 1939.
+- Fisher, Ronald A., #emph[The Wave of Advance of Advantageous Genes], 1937.
+- Fisher, Ronald Aylmer, #emph[On the mathematical foundations of theoretical statistics], 1922.
+- Fourier, Joseph, #emph[Théorie analytique de la chaleur], 1822.
+- Friedmann, Alexander, #emph[Über die Krümmung des Raumes], 1922.
+- Frobenius, Georg, #emph[Über Gruppencharaktere], 1896.
+- Frobenius, Georg, #emph[Über Matrizen aus nicht negativen Elementen], 1912.
+- Frobenius, Georg, #emph[Über die Congruenz nach einem aus zwei endlichen Gruppen gebildeten Doppelmodul], 1887.
+- Frobenius, Georg, #emph[Über lineare Substitutionen und bilineare Formen], 1878.
+- Frobenius, Georg; Stickelberger, Ludwig, #emph[Über Gruppen von vertauschbaren Elementen], 1878.
+- Galois, Évariste, #emph[Mémoire sur les conditions de résolubilité des équations par radicaux], 1846.
+- Galois, Évariste, #emph[Sur la théorie des nombres], 1830.
+- Gauss, Carl Friedrich, #emph[Allgemeine Lehrsätze in Beziehung auf die im verkehrten Verhältnisse des Quadrats der Entfernung wirkenden Anziehungs- und Abstossungskräfte], 1839.
+- Gauss, Carl Friedrich, #emph[Allgemeine Lehrsätze in Beziehung auf die im verkehrten Verhältnisse des Quadrats der Entfernung wirkenden Anziehungs- und Abstossungskräfte], 1840.
+- Gauss, Carl Friedrich, #emph[Demonstratio nova theorematis omnem functionem algebraicam rationalem integram unius variabilis in factores reales primi vel secundi gradus resolvi posse], 1799.
+- Gauss, Carl Friedrich, #emph[Disquisitiones arithmeticae], 1801.
+- Gauss, Carl Friedrich, #emph[Disquisitiones generales circa seriem infinitam], 1812.
+- Gauss, Carl Friedrich, #emph[Disquisitiones generales circa superficies curvas], 1828.
+- Gauss, Carl Friedrich, #emph[Theoria motus corporum coelestium in sectionibus conicis solem ambientium], 1809.
+- Gibbs, Josiah Willard, #emph[Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics], 1902.
+- Gibbs, Josiah Willard, #emph[On the equilibrium of heterogeneous substances], 1876.
+- Girard, Albert, #emph[Invention nouvelle en l'algèbre], 1629.
+- Glashow, Sheldon, #emph[Partial-symmetries of weak interactions], 1961.
+- Goursat, Édouard, #emph[Sur la définition générale des fonctions analytiques, d'après Cauchy], 1900.
+- Gram, Jørgen Pedersen, #emph[Über die Entwickelung reeller Functionen in Reihen mittelst der Methode der kleinsten Quadrate], 1883.
+- Grassmann, Hermann, #emph[Die lineale Ausdehnungslehre, ein neuer Zweig der Mathematik], 1844.
+- Green, George, #emph[An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism], 1828.
 - Gubser, Steven; Klebanov, Igor; Polyakov, Alexander, #emph[Gauge theory correlators from non-critical string theory], 1998.
+- Gödel, Kurt, #emph[Letter to John von Neumann, 20 March 1956], 1956.
 - Gödel, Kurt, #emph[Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I], 1931.
+- Hadamard, Jacques, #emph[Sur la distribution des zéros de la fonction $z e t a\(s\)$ et ses conséquences arithmétiques], 1896.
+- Hall, Philip, #emph[On representatives of subsets], 1935.
+- Hamilton, William Rowan, #emph[On a general method in dynamics], 1834.
+- Hartley, R. V. L., #emph[Transmission of Information], 1928.
+- Hawking, Stephen W., #emph[Black hole explosions?], 1974.
+- Heaviside, Oliver, #emph[Electromagnetic Theory], 1893.
+- Heisenberg, Werner, #emph[Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik], 1927.
+- Heisenberg, Werner, #emph[Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen], 1925.
+- Helmholtz, Hermann von, #emph[Über die Erhaltung der Kraft], 1847.
+- Hermite, Charles, #emph[Remarque sur un théorème de M. Cauchy], 1855.
+- Heron of Alexandria, #emph[Metrica], 1903.
+- Higgs, Peter, #emph[Broken symmetries and the masses of gauge bosons], 1964.
+- Hilbert, David, #emph[Die Grundlagen der Physik], 1915.
+- Hilbert, David, #emph[Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen], 1904.
+- Hoeffding, Wassily, #emph[Probability inequalities for sums of bounded random variables], 1963.
+- Hopf, Heinz, #emph[Vektorfelder in n-dimensionalen Mannigfaltigkeiten], 1927.
+- Hotelling, Harold, #emph[Analysis of a complex of statistical variables into principal components], 1933.
+- Hubble, Edwin, #emph[A relation between distance and radial velocity among extra-galactic nebulae], 1929.
+- Huffman, David A., #emph[A Method for the Construction of Minimum-Redundancy Codes], 1952.
+- Hölder, Otto, #emph[Zurückführung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen], 1889.
+- Jacobi, Carl Gustav Jacob, #emph[De determinantibus functionalibus], 1841.
+- Jarzynski, Christopher, #emph[Nonequilibrium equality for free energy differences], 1997.
+- Jeffreys, Harold, #emph[An Invariant Form for the Prior Probability in Estimation Problems], 1946.
+- Jensen, Johan, #emph[Sur les fonctions convexes et les inégalités entre les valeurs moyennes], 1906.
+- Jones, Vaughan F. R., #emph[A polynomial invariant for knots via von Neumann algebras], 1985.
+- Jordan, Camille, #emph[Cours d'analyse de l'École polytechnique], 1887.
 - Kasner, Edward; Newman, James, #emph[Mathematics and the Imagination], 1940.
+- Kennard, Earle, #emph[Zur Quantenmechanik einfacher Bewegungstypen], 1927.
+- Kepler, Johannes, #emph[Harmonices mundi libri V], 1619.
+- Kolmogorov, Andrei N., #emph[On the Conservation of Conditionally Periodic Motions for a Small Change in Hamilton's Function], 1954.
+- Kolmogorov, Andrei N., #emph[Three Approaches to the Quantitative Definition of Information], 1965.
+- Kolmogorov, Andrey, #emph[Grundbegriffe der Wahrscheinlichkeitsrechnung], 1933.
 - Kovtun, Pavel; Son, Dam Thanh; Starinets, Andrei, #emph[Viscosity in strongly interacting quantum field theories from black hole physics], 2005.
+- Kullback, Solomon; Leibler, Richard A., #emph[On Information and Sufficiency], 1951.
+- l'Hôpital, Guillaume de, #emph[Analyse des infiniment petits, pour l'intelligence des lignes courbes], 1696.
+- Lagrange, Joseph-Louis, #emph[Démonstration d'un théorème nouveau concernant les nombres premiers], 1771.
+- Lagrange, Joseph-Louis, #emph[Lec cons élémentaires sur les mathématiques], 1795.
+- Lagrange, Joseph-Louis, #emph[Réflexions sur la résolution algébrique des équations], 1770.
+- Lagrange, Joseph-Louis, #emph[Théorie des fonctions analytiques], 1797.
+- Lamé, Gabriel, #emph[Note sur la limite du nombre des divisions dans la recherche du plus grand commun diviseur entre deux nombres entiers], 1844.
+- Landauer, Rolf, #emph[Irreversibility and heat generation in the computing process], 1961.
+- Lanford, Oscar E., #emph[A Computer-Assisted Proof of the Feigenbaum Conjectures], 1982.
+- Laplace, Pierre-Simon, #emph[Théorie analytique des probabilités], 1812.
+- Lebesgue, Henri, #emph[Intégrale, longueur, aire], 1902.
+- Lefschetz, Solomon, #emph[Intersections and transformations of complexes and manifolds], 1926.
+- Legendre, Adrien-Marie, #emph[Essai sur la théorie des nombres], 1798.
+- Legendre, Adrien-Marie, #emph[Recherches d'analyse indéterminée], 1785.
+- Leibniz, Gottfried Wilhelm, #emph[Letters to the Marquis de l'Hôpital on the elimination of unknowns], 1693.
+- Leibniz, Gottfried Wilhelm, #emph[Nova methodus pro maximis et minimis, itemque tangentibus, quae nec fractas nec irrationales quantitates moratur, et singulare pro illis calculi genus], 1684.
+- Lema^itre, Georges, #emph[Un univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques], 1927.
+- Lewis, Gilbert N.; Randall, Merle, #emph[Thermodynamics and the Free Energy of Chemical Substances], 1923.
+- Lie, Sophus, #emph[Theorie der Transformationsgruppen. Erster Abschnitt], 1888.
+- Lindemann, Ferdinand, #emph[Über die Zahl $p i$], 1882.
+- Liouville, Joseph, #emph[Lec cons sur les fonctions doublement périodiques], 1847.
+- Liouville, Joseph, #emph[Sur le développement des fonctions ou parties de fonctions en séries dont les divers termes sont assujettis à satisfaire à une même équation différentielle du second ordre contenant un paramètre variable], 1836.
+- Lobachevsky, Nikolai, #emph[O nachalakh geometrii], 1829.
+- Lorentz, Hendrik Antoon, #emph[La théorie électromagnétique de Maxwell et son application aux corps mouvants], 1892.
+- Lorentz, Hendrik Antoon, #emph[Versuch einer Theorie der electrischen und optischen Erscheinungen in bewegten Körpern], 1895.
+- Lorenz, Edward N., #emph[Deterministic Nonperiodic Flow], 1963.
+- Lotka, Alfred, #emph[Elements of Physical Biology], 1925.
+- Lyapunov, Aleksandr, #emph[Nouvelle forme du théorème sur la limite de probabilité], 1901.
+- Lyapunov, Aleksandr M., #emph[The General Problem of the Stability of Motion], 1892.
+- Löb, Martin H., #emph[Solution of a Problem of Leon Henkin], 1955.
+- Maclaurin, Colin, #emph[A Treatise of Algebra, in Three Parts], 1748.
+- Maclaurin, Colin, #emph[A Treatise of Fluxions], 1742.
 - Maldacena, Juan, #emph[The large N limit of superconformal field theories and supergravity], 1998.
+- Malthus, Thomas Robert, #emph[An Essay on the Principle of Population], 1798.
+- Mandelbrot, Benoit B., #emph[Fractal Aspects of the Iteration of $z m a p s t o l a m b d a z\(1 - z\)$ for Complex $l a m b d a$ and $z$], 1980.
+- Markov, Andrey, #emph[Extension of the law of large numbers to dependent quantities], 1906.
+- Maupertuis, Pierre Louis Moreau de, #emph[Accord de différentes lois de la nature qui avaient jusqu'ici paru incompatibles], 1744.
+- Maxwell, James Clerk, #emph[A dynamical theory of the electromagnetic field], 1865.
+- May, Robert M., #emph[Simple Mathematical Models with Very Complicated Dynamics], 1976.
+- Mayer, Julius Robert, #emph[Bemerkungen über die Kräfte der unbelebten Natur], 1842.
+- Menelaus of Alexandria, #emph[Sphaericorum libri tres], 1758.
+- Merton, Robert, #emph[Theory of rational option pricing], 1973.
+- Metropolis, Nicholas; Rosenbluth, Arianna W.; Rosenbluth, Marshall N.; Teller, Augusta H.; Teller, Edward, #emph[Equation of state calculations by fast computing machines], 1953.
+- Minkowski, Hermann, #emph[Raum und Zeit], 1909.
+- Moler, Cleve; Van Loan, Charles, #emph[Nineteen dubious ways to compute the exponential of a matrix], 1978.
+- Möbius, August Ferdinand, #emph[Zur Theorie der Polyeder und der Elementarverwandtschaft], 1861.
+- Möbius, August Ferdinand, #emph[Über eine besondere Art von Umkehrung der Reihen], 1832.
+- Napier, John, #emph[Mirifici logarithmorum canonis descriptio], 1614.
+- Nash, John, #emph[Equilibrium points in n-person games], 1950.
+- Nash, John, #emph[Non-cooperative games], 1951.
+- Navier, Claude-Louis, #emph[Mémoire sur les lois du mouvement des fluides], 1822.
+- Neugebauer, Otto; Sachs, Abraham, #emph[Mathematical Cuneiform Texts], 1945.
+- Newton, Isaac, #emph[Analysis per quantitatum series, fluxiones, ac differentias], 1711.
+- Newton, Isaac, #emph[De analysi per aequationes numero terminorum infinitas], 1669.
+- Newton, Isaac, #emph[Philosophiae naturalis principia mathematica], 1687.
+- Noether, Emmy, #emph[Abstrakter Aufbau der Idealtheorie in algebraischen Zahl- und Funktionenkörpern], 1927.
+- Noether, Emmy, #emph[Invariante Variationsprobleme], 1918.
+- Nyquist, Harry, #emph[Certain Topics in Telegraph Transmission Theory], 1928.
+- Oresme, Nicole, #emph[Questiones super geometriam Euclidis].
+- Oseledets, Valery I., #emph[A Multiplicative Ergodic Theorem: Lyapunov Characteristic Numbers for Dynamical Systems], 1968.
+- Pacioli, Luca, #emph[De divina proportione], 1509.
+- Pascal, Blaise, #emph[Traité du triangle arithmétique], 1665.
+- Pauli, Wolfgang, #emph[The connection between spin and statistics], 1940.
+- Pauli, Wolfgang, #emph[Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren], 1925.
 - Peano, Giuseppe, #emph[Arithmetices principia, nova methodo exposita], 1889.
+- Peano, Giuseppe, #emph[Calcolo geometrico secondo l'Ausdehnungslehre di H. Grassmann], 1888.
+- Pearson, Karl, #emph[On lines and planes of closest fit to systems of points in space], 1901.
+- Perelman, Grigori, #emph[The entropy formula for the Ricci flow and its geometric applications], 2002.
+- Perron, Oskar, #emph[Zur Theorie der Matrices], 1907.
+- Picard, Émile, #emph[Mémoire sur la théorie des équations aux dérivées partielles et la méthode des approximations successives], 1890.
+- Picard, Émile, #emph[Sur une propriété des fonctions entières], 1879.
+- Pick, Georg, #emph[Geometrisches zur Zahlenlehre], 1899.
+- Planck, Max, #emph[Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum], 1900.
+- Poincaré, Henri, #emph[Analysis situs], 1895.
+- Poincaré, Henri, #emph[Cinquième complément à l'analysis situs], 1904.
+- Poincaré, Henri, #emph[Sur les courbes définies par une équation différentielle], 1881.
+- Poisson, Siméon Denis, #emph[Recherches sur la probabilité des jugements en matière criminelle et en matière civile, précédées des règles générales du calcul des probabilités], 1837.
+- Poisson, Siméon Denis, #emph[Remarques sur une équation qui se présente dans la théorie des attractions des sphéro”ides], 1813.
+- Post, Emil L., #emph[Finite Combinatory Processes---Formulation 1], 1936.
+- Price, George, #emph[Selection and covariance], 1970.
+- Ptolemy, Claudius, #emph[Ptolemy's Almagest], 1984.
+- Pólya, Georg, #emph[Kombinatorische Anzahlbestimmungen für Gruppen, Graphen und chemische Verbindungen], 1937.
+- Qin, Jiushao, #emph[Shushu jiuzhang (Mathematical Treatise in Nine Sections)], 1247.
+- Radó, Tibor, #emph[Über den Begriff der Riemannschen Fläche], 1925.
+- Ramanujan, Srinivasa, #emph[Some properties of $p\(n\)$, the number of partitions of $n$], 1919.
+- Ramsey, Frank Plumpton, #emph[On a problem of formal logic], 1930.
+- Rao, Calyampudi Radhakrishna, #emph[Information and accuracy attainable in the estimation of statistical parameters], 1945.
+- Raphson, Joseph, #emph[Analysis aequationum universalis], 1690.
+- Redfield, J. Howard, #emph[The theory of group-reduced distributions], 1927.
+- Regiomontanus, Johannes, #emph[De triangulis omnimodis libri quinque], 1533.
+- Reynolds, Osborne, #emph[An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous, and of the law of resistance in parallel channels], 1883.
+- Riemann, Bernhard, #emph[Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse], 1851.
+- Riemann, Bernhard, #emph[Theorie der Abel'schen Functionen], 1857.
+- Riemann, Bernhard, #emph[Über die Anzahl der Primzahlen unter einer gegebenen Grösse], 1859.
+- Riemann, Bernhard, #emph[Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe], 1867.
+- Rolle, Michel, #emph[Démonstration d'une méthode pour résoudre les égalités de tous les degrés], 1691.
+- Rosser, J. Barkley, #emph[Extensions of Some Theorems of Gödel and Church], 1936.
+- Ruffini, Paolo, #emph[Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebrica delle equazioni generali di grado superiore al quarto], 1799.
 - Ryu, Shinsei; Takayanagi, Tadashi, #emph[Holographic derivation of entanglement entropy from AdS/CFT], 2006.
+- Schmidt, Erhard, #emph[Zur Theorie der linearen und nichtlinearen Integralgleichungen], 1907.
+- Schrödinger, Erwin, #emph[Quantisierung als Eigenwertproblem], 1926.
+- Schwarzschild, Karl, #emph[Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie], 1916.
+- Segner, Johann Andreas, #emph[Enumeratio modorum quibus figurae planae rectilineae per diagonales dividuntur in triangula], 1758.
+- Shannon, Claude E., #emph[Communication Theory of Secrecy Systems], 1949.
+- Shannon, Claude E., #emph[Communication in the Presence of Noise], 1949.
+- Shannon, Claude Elwood, #emph[A mathematical theory of communication], 1948.
 - Skolem, Thoralf, #emph[Über die Nicht-Charakterisierbarkeit der Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit ausschliesslich Zahlenvariablen], 1934.
+- Soddy, Frederick, #emph[The Kiss Precise], 1936.
+- Solomonoff, Ray J., #emph[A Formal Theory of Inductive Inference. Part I], 1964.
+- Stefan, Josef, #emph[Über die Beziehung zwischen der Wärmestrahlung und der Temperatur], 1879.
+- Stirling, James, #emph[Methodus differentialis: sive tractatus de summatione et interpolatione serierum infinitarum], 1730.
+- Stokes, George Gabriel, #emph[On the Theories of the Internal Friction of Fluids in Motion, and of the Equilibrium and Motion of Elastic Solids], 1845.
+- Stoner, Edmund, #emph[The distribution of electrons among atomic levels], 1924.
+- Sturm, Jacques Charles Franc cois, #emph[Sur les équations différentielles linéaires du second ordre], 1836.
 - Susskind, Leonard, #emph[The world as a hologram], 1995.
+- Sylow, Ludwig, #emph[Théorèmes sur les groupes de substitutions], 1872.
+- Taylor, Brook, #emph[Methodus incrementorum directa et inversa], 1715.
+- Turing, Alan M., #emph[On Computable Numbers, with an Application to the Entscheidungsproblem], 1936.
+- Turing, Alan M., #emph[Rounding-off errors in matrix processes], 1948.
+- Turing, Alan M., #emph[The Chemical Basis of Morphogenesis], 1952.
+- v Cech, Eduard, #emph[Théorie générale de l'homologie dans un espace quelconque], 1932.
+- van der Waerden, Bartel Leendert, #emph[Moderne Algebra], 1930.
+- Verhulst, Pierre Franc cois, #emph[Notice sur la loi que la population suit dans son accroissement], 1838.
+- Viète, Franc cois, #emph[In artem analyticem isagoge], 1591.
+- Volterra, Vito, #emph[Variazioni e fluttuazioni del numero d'individui in specie animali conviventi], 1926.
+- von Dyck, Walther, #emph[Gruppentheoretische Studien], 1882.
+- Wantzel, Pierre Laurent, #emph[Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la règle et le compas], 1837.
+- Waring, Edward, #emph[Meditationes algebraicae], 1770.
+- Waring, Edward, #emph[Problems concerning interpolations], 1779.
+- Weinberg, Steven, #emph[A model of leptons], 1967.
 - Wells, David, #emph[Which is the most beautiful?], 1988.
+- Wessel, Caspar, #emph[Om Directionens analytiske Betegning, et Forsøg, anvendt fornemmelig til plane og sphæriske Polygoners Opløsning], 1799.
+- Wielandt, Helmut, #emph[Ein Beweis für den Satz von Sylow], 1959.
+- Wiles, Andrew, #emph[Modular elliptic curves and Fermat's last theorem], 1995.
 - Witten, Edward, #emph[Anti de Sitter space and holography], 1998.
+- Yang, Chen-Ning; Mills, Robert, #emph[Conservation of isotopic spin and isotopic gauge invariance], 1954.
+- Yoneda, Nobuo, #emph[On the homology theory of modules], 1954.
+- Zhu, Shijie, #emph[Siyuan yujian], 1303.
 
 ],
 )

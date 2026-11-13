@@ -67,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claims about Gauss, Runge and Danielson–Lanczos rest on secondary summaries and need bibliography records
+    - the claims about Gauss, Runge and Danielson–Lanczos rest on secondary summaries and have not been checked against the recorded works
     - the operation counts follow one stated convention and need checking against a standard reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,8 +149,7 @@ stated the decomposition for arbitrary composite lengths and appeared when
 computers made the saving decisive.
 
 This paragraph is **unverified for publication**: those dates and priorities
-come from secondary summaries, and the bibliography records that would let a
-reader check them are not in place.
+come from secondary summaries, and the works that would let a reader check them have not yet been examined.
 
 Why did a 1965 paper move an idea available for decades? Not because the
 earlier work was ignored, but because the cost of arithmetic had changed: a

@@ -67,9 +67,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the terms of the 1694 arrangement between l’Hôpital and Johann Bernoulli, and the date of Cauchy’s proof, need bibliography records
+  - the terms of the 1694 arrangement between l’Hôpital and Johann Bernoulli, and the date of Cauchy’s proof, await a check against the recorded works
   - the oscillation example in the demonstration needs independent mathematical review
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

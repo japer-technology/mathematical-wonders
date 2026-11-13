@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Dirac equation",
+  "identifier": "234",
+  "description": "Schrödinger’s equation is first order in time and second order in space. Relativity treats time and space as coordinates of one object, and an equation that distinguishes them cannot be Lorentz invariant in any transparent way.",
+  "url": "https://ericmourant.xyz/mw/wonders/234-dirac-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "(iγ^μ∂_μ-m)ψ=0",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

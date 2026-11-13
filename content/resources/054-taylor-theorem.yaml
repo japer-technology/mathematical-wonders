@@ -10,8 +10,8 @@ chronology:
   last: 1715
   precision: year
   display: '1715'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: taylor1715
   region: null
   also: []
 
@@ -19,12 +19,12 @@ people:
   - name: Taylor
     role: author
     work: Methodus incrementorum directa et inversa
-    basis: unverified
+    basis: taylor1715
     note: published the expansion as a tool for finite differences rather than for approximation
   - name: Maclaurin
     role: populariser
     work: Treatise of Fluxions
-    basis: unverified
+    basis: maclaurin1742
     note: the series that carries his name appeared in 1742, though the cases were known earlier to Newton and to Gregory
   - name: Lagrange
     role: author

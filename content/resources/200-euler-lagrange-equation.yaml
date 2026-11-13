@@ -10,8 +10,8 @@ chronology:
   last: 1744
   precision: year
   display: '1744'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: euler1744b
   region: null
   also:
     - first: 1750
@@ -24,7 +24,7 @@ people:
   - name: Leonhard Euler
     role: author
     work: the treatise on the calculus of variations, 1744
-    basis: unverified
+    basis: euler1744b
   - name: Joseph-Louis Lagrange
     role: author
     work: the analytical mechanics of 1788

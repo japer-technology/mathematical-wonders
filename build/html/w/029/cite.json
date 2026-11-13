@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Hall’s marriage theorem",
+  "identifier": "029",
+  "description": "Three applicants, three posts, and each applicant is qualified for two of them. Nothing in those numbers rules out a complete assignment, and nothing guarantees one: the outcome turns on which pairs of qualifications overlap.",
+  "url": "https://ericmourant.xyz/mw/wonders/029-hall-marriage-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "|N(S)| ≥ |S| for every S",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

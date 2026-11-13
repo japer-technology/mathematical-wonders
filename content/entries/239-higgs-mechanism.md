@@ -81,7 +81,7 @@ editorial:
     - the numerical values in the demonstration are a reconstruction from measured masses, not a prediction, and scheme dependence of the couplings is not treated
     - the metastability estimate depends on the top quark mass and on higher-order corrections not reviewed here
     - attribution of the 1964 papers and the naming convention rests on secondary accounts
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

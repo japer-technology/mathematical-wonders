@@ -10,8 +10,8 @@ chronology:
   last: 1687
   precision: year
   display: '1687'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: newton1687
   region: null
   also:
     - first: 1736
@@ -24,7 +24,7 @@ people:
   - name: Isaac Newton
     role: author
     work: the Principia
-    basis: unverified
+    basis: newton1687
   - name: Leonhard Euler
     role: author
     work: Mechanica, 1736

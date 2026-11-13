@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Gaussian elimination",
+  "identifier": "097",
+  "description": "Three equations in three unknowns can be solved by adding one equation to another until a variable disappears. That is a schoolroom trick, and it is easy to miss what it guarantees.",
+  "url": "https://ericmourant.xyz/mw/wonders/097-gaussian-elimination/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "row operations ⇒ echelon form",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

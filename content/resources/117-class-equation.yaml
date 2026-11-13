@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1897'
   status: attributed
-  basis: unverified
+  basis: burnside1897
   region: null
   also: []
 
@@ -20,7 +20,7 @@ people:
     role: author
     work: the 1897 textbook
     note: states the class equation, and used it in 1904 for the theorem now called the p to the a q to the b theorem
-    basis: unverified
+    basis: burnside1897
 
 places: []
 

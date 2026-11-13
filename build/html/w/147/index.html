@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>147 · Law of total probability — 256 Mathematical Wonders</title>
+<meta name="description" content="Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a…">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/147-law-of-total-probability/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 147 · Part X · Probability &amp; Statistics</p>
+  <h1>Law of total probability</h1>
+  
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo>∑</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="prefix">|</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(B)=\sum P(B|A_{i})P(A_{i})</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a higher proportion of patients overall. Nothing is wrong with the arithmetic and nothing is concealed. The groups are different mixtures: B was given mostly to mild cases, A mostly to severe ones, and an overall rate is a weighted average whose weights differ between the two. The law of total probability is the identity that makes the reversal visible, and the reason an aggregate rate can contradict the ordering of every case inside it.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The law applies to a partition: events A₁, A₂, … that are pairwise disjoint and whose union is the whole sample space, each of positive probability. Under those conditions, for any event B,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo minsize="180%" maxsize="180%" stretchy="true" form="prefix">(</mo><munder><mo>⋃</mo><mi>i</mi></munder><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∩</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo minsize="180%" maxsize="180%" stretchy="true" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mi>i</mi></munder><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo>∩</mo><msub><mi>A</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">P(B)=P\Bigl(\bigcup_i (B\cap A_i)\Bigr)=\sum_i P(B\cap A_i).</annotation></semantics></math></p>
+<p>The right-hand side splits B into the parts that fall in each case. Each part is a joint probability, and the definition of conditional probability rewrites it as P(B|Aᵢ)P(Aᵢ). The displayed identity is therefore the arithmetic of cutting an event into disjoint pieces, not a separate principle.</p>
+<p>The index set may be finite or countably infinite. When the conditioning variable is continuous, the sum becomes an integral against a density, and the conditional probability has to be defined for almost every value of the conditioning variable.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The law says that a probability can be computed case by case: calculate within each case, then average the results with the case probabilities as weights. The weights come from the model, not from the data, which is why two studies with identical stratum rates can report different overall rates. The overall rate inherits the mixture.</p>
+<p>The same identity governs tables. When two variables have a joint distribution, the marginal probability of an outcome is the sum of the joint probabilities in its column. Marginalisation is this law written in tabular form.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>B is the event whose probability is wanted. The Aᵢ are the cases of a partition: pairwise disjoint, with union Ω, so exactly one of them occurs. P is the probability measure, and P(B|Aᵢ) is a conditional probability, defined as P(B∩Aᵢ)/P(Aᵢ), which is why each P(Aᵢ) must be positive. Σ means summation over the index set. In the continuous version the index is a value x of a variable X, and the sum becomes an integral of P(B|X=x) against the density of X.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>The rule has no single discoverer whose name it carries. Decomposing an event into cases is older than the notation, appearing wherever compound chances were computed: in the seventeenth-century correspondence on games of chance, and in eighteenth-century inverse-probability calculations where an unknown chance was integrated out against a prior. Laplace used the decomposition routinely. The label “law of total probability” is a textbook convenience of the twentieth century, not a priority claim, and the dates in this paragraph await a check against the sources the entry names before the account is final.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Two ingredients do the work: disjointness, so that probabilities add, and exhaustiveness, so that nothing is left out. The law is the third axiom applied to a well-chosen partition, with the definition of conditional probability read backwards.</p>
+<p>Seen that way, conditioning is not a restriction of the sample space but a reweighting of it. Reweighting by each case and then averaging with the case probabilities returns the original measure. Written with an indicator function, the same statement says that the expected value of P(B|Y) over the distribution of Y is P(B). That is the tower property of conditional expectation in its simplest form, and it is why the two entries share an argument rather than merely a resemblance.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Since the Aᵢ partition the space, B is the disjoint union of the pieces B∩Aᵢ. Additivity gives the first equality above, and the definition of conditional probability turns each joint probability into a product, so the law follows in one line.</p>
+<p>Now the hospital. Of 1,000 patients given treatment A, 100 were mild and 90 of those recovered, while 900 were severe and 400 recovered. Of 1,000 given B, 900 were mild and 800 recovered, while 100 were severe and 40 recovered. Applying the law inside each treatment group, with severity as the partition,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>∣</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.90</mn><mo>×</mo><mn>0.10</mn><mo>+</mo><mfrac><mn>4</mn><mn>9</mn></mfrac><mo>×</mo><mn>0.90</mn><mo>=</mo><mn>0.49</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>8</mn><mn>9</mn></mfrac><mo>×</mo><mn>0.90</mn><mo>+</mo><mn>0.40</mn><mo>×</mo><mn>0.10</mn><mo>=</mo><mn>0.84</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">P(R\mid A)=0.90\times0.10+\frac{4}{9}\times0.90=0.49,\qquad
+P(R\mid B)=\frac{8}{9}\times0.90+0.40\times0.10=0.84.</annotation></semantics></math></p>
+<p>Each result is a weighted average of that treatment’s own stratum rates, 0.90 and 0.444 for A, 0.889 and 0.40 for B, so each lies between its own extremes. The comparison reverses because the weights do: A treats a group that is 90 per cent severe, B one that is 90 per cent mild. Treatment A is better for a mild patient and better for a severe patient, and worse for a patient whose severity is not known and is drawn from the trial’s own mixture.</p>
+<p>The reversal is often called Simpson’s paradox. It is not a contradiction. It is the law of total probability doing exactly what it states, with two different sets of weights.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The law is why a marginal distribution can be read off a joint one, which is what makes contingency tables and mixture models work. It is the denominator of Bayes’ theorem whenever several hypotheses compete, and therefore the step that forces a prior to be stated rather than assumed. In experimental design it explains how an aggregate comparison can disagree with every subgroup comparison, so that randomisation or stratification is needed before a causal reading is possible. It also licenses computation by conditioning: work within cases, then average with the case probabilities.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/145/">145</a></strong> supplies the axiom that makes the sum legitimate, since additivity over disjoint events is what allows the pieces to be added at all. <strong><a href="/mw/w/146/">146</a></strong> uses this law for the denominator that turns a likelihood into a posterior. <strong><a href="/mw/w/148/">148</a></strong> generalises the same idea from indicators to random variables, where averaging conditional expectations over the conditioning variable returns the unconditional expectation.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The law does not remove uncertainty. It relocates it into two explicit choices, the cases and their weights, where it can be inspected. A rate quoted without its mixture is not wrong, only incomplete, and the law supplies the missing half.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>B</code></td><td>the event whose unconditional probability is being computed</td></tr>
+      <tr><td><code>Aᵢ</code></td><td>the events of a partition, pairwise disjoint with union the whole sample space</td></tr>
+      <tr><td><code>P</code></td><td>the probability measure</td></tr>
+      <tr><td><code>P(B|Aᵢ)</code></td><td>the conditional probability of B given that the case Aᵢ has occurred</td></tr>
+      <tr><td><code>P(Aᵢ)</code></td><td>the probability of the case Aᵢ, used as the weight of its conditional probability</td></tr>
+      <tr><td><code>Σ</code></td><td>summation over the index set of the partition, finite or countably infinite</td></tr>
+      <tr><td><code>B∩Aᵢ</code></td><td>the part of B that falls inside the case Aᵢ</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Laplace, Pierre-Simon, <em>Th{\&#x27;e}orie analytique des probabilit{\&#x27;e}s</em>, 1812.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/145/">145</a> · Kolmogorov probability axioms</li>
+      <li><a href="/mw/w/146/">146</a> · Bayes’ theorem</li>
+      <li><a href="/mw/w/148/">148</a> · Tower property of expectation</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/147-law-of-total-probability/">https://ericmourant.xyz/mw/wonders/147-law-of-total-probability/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/146/">← 146 Bayes’ theorem</a><a rel="next" href="/mw/w/148/">148 Tower property of expectation →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

@@ -78,7 +78,7 @@ editorial:
     - the age integral is evaluated numerically from the stated parameters, not from a closed-form solution
     - the 1922 and 1927 attributions and the history of the cosmological constant need primary sources
     - the curvature bound quoted from cosmic microwave background data needs a current survey reference
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

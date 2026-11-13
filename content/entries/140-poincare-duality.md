@@ -66,9 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and the sequence of Poincaré’s papers, the error Heegaard found and the later repair need bibliography records
+    - the dates and the sequence of Poincaré’s papers, the error Heegaard found and the later repair await a check against the recorded works
     - the attribution of the cap product formulation to Lefschetz is stated without a source and needs checking
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -10,8 +10,8 @@ chronology:
   last: 1936
   precision: year
   display: '1936'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: church1936
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Alonzo Church
     role: author
     work: the analysis through lambda-definability and recursive functions, 1936
-    basis: unverified
+    basis: church1936
   - name: Alan Turing
     role: author
     work: the analysis through machines carrying out symbolic operations, 1936
-    basis: unverified
+    basis: turing1936
 
 places: []
 

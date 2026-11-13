@@ -11,7 +11,7 @@ chronology:
   precision: decade
   display: '1960s'
   status: attributed
-  basis: unverified
+  basis: kolmogorov1965
   region: null
   also:
     - first: null
@@ -34,11 +34,11 @@ people:
   - name: Ray Solomonoff
     role: independent
     work: the definition reached independently in the 1960s, from inductive inference
-    basis: unverified
+    basis: solomonoff1964
   - name: Andrei Kolmogorov
     role: independent
     work: the definition as the information content of an individual object
-    basis: unverified
+    basis: kolmogorov1965
   - name: Gregory Chaitin
     role: independent
     work: the definition reached independently, and its use against formal arithmetic

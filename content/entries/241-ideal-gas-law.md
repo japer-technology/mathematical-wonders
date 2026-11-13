@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -76,9 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and attribution for the empirical gas laws need bibliography records and a primary-source check
+    - the dates and attribution for the empirical gas laws have not yet been checked and a primary-source check
     - the kinetic derivation assumes a cubical box and neglects molecular collisions, and needs a reviewer’s note on that simplification
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,7 +160,7 @@ Clapeyron combined the pieces in 1834.
 The mechanical explanation came later, from August Krönig in 1856, Rudolf
 Clausius in 1857, then Maxwell and Boltzmann. Those attributions are the
 standard textbook account. This paragraph is **unverified for publication**
-until the bibliography work is done.
+until those works have been checked in detail.
 
 ### The insight
 

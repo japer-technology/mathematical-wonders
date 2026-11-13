@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Euclid’s parallel postulate",
+  "identifier": "034",
+  "description": "For two thousand years, geometers treated one of Euclid’s five postulates as a debt. The other four are short and evident; the fifth is long, awkward, and looks like something that ought to follow from them.",
+  "url": "https://ericmourant.xyz/mw/wonders/034-euclid-parallel-postulate/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Through a point off a line, exactly one parallel line passes",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

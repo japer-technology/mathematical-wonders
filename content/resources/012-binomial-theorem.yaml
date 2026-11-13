@@ -11,14 +11,14 @@ chronology:
   precision: century
   display: 'early 11th century'
   status: attributed
-  basis: unverified
+  basis: alkaraji1010
   region: 'Baghdad'
   also: []
 
 people:
   - name: Al-Karaji
     role: author
-    basis: unverified
+    basis: alkaraji1010
     note: working in Baghdad, described the numbers and their addition rule
   - name: Pascal
     role: author
@@ -26,7 +26,7 @@ people:
     basis: unverified
   - name: Newton
     role: author
-    basis: unverified
+    basis: newton1669
     note: in the 1660s extended the expansion to fractional and negative exponents, turning a finite identity into an infinite series
 
 places:

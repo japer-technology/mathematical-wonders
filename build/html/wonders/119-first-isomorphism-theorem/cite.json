@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "First isomorphism theorem",
+  "identifier": "119",
+  "description": "A homomorphism can destroy information, and it does so in a disciplined way. Everything the map cannot see is gathered into one subgroup; everything it can see is its image.",
+  "url": "https://ericmourant.xyz/mw/wonders/119-first-isomorphism-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "G/ker φ ≅ im φ",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

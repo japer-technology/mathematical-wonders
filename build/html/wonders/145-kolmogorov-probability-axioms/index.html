@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>145 · Kolmogorov probability axioms — 256 Mathematical Wonders</title>
+<meta name="description" content="Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/145-kolmogorov-probability-axioms/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 145 · Part X · Probability &amp; Statistics</p>
+  <h1>Kolmogorov probability axioms</h1>
+  <p class="entry-date"><time>1933</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>≥</mo><mn>0</mn><mo>,</mo><mtext mathvariant="normal">countable additivity</mtext></mrow><annotation encoding="application/x-tex">P(\Omega)=1, P(A)\ge 0, \text{countable additivity}</annotation></semantics></math></p></div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third. Choose the midpoint uniformly on a radius and it is one half. Choose the midpoint uniformly over the disc and it is one quarter. Bertrand published the example in 1889 to show how much “at random” leaves unsaid, and the usual lesson is that probability is ambiguous. The measure-theoretic lesson is sharper: these are three measures on three spaces of chords, each perfectly definite once the space and the measure are named. Kolmogorov’s axioms of 1933 supply those two nouns.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The display is a list of three conditions on one object, not an equation. Let Ω be a set, the sample space, and let F be a family of subsets of Ω that contains Ω and is closed under complement and countable union. A probability is a function P from F to the reals such that the whole space has probability one, no event has negative probability, and for pairwise disjoint events the probability of the union is the sum of the probabilities.</p>
+<p>The first condition fixes the total mass, the second forbids negative mass, and the third carries the content: it is not implied by the other two. The restriction to a σ-algebra matters as well, since with the axiom of choice one can build a subset of the unit interval that no translation-invariant countably additive length can measure.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Probability is a mass spread over a space, and an event is a region that holds some of it. Additivity says disjoint regions add; normalisation says the total is one.</p>
+<p>The three conditions never mention equally likely outcomes, long-run frequencies or degrees of belief. That silence is the point. A frequency theorist, a Bayesian and a physicist assuming a decay is equally likely in every direction can use the same calculus, because they differ about where the mass comes from, not about how masses combine. Conditional probability is what remains after cutting the space down and rescaling. Expectation is an integral.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>Ω is the sample space, the set of everything that could happen. F is the σ-algebra of events: it contains Ω and is closed under complement and countable union, so that “not A” and “A or B or both” remain events. P is the measure on F. A and B are events, Aᵢ a countable family of them, Aᶜ the complement of A, and ∅ the empty event. The symbols ∪ and ∩ denote union and intersection. Conditional probability is defined rather than axiomatised: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∣</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A\mid B)=P(A\cap B)/P(B)</annotation></semantics></math> when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(B)&gt;0</annotation></semantics></math>.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Probability was computed for three centuries before it had a definition that survived a limit. Laplace could write a density and Poisson could count rare events, but neither could say precisely which objects the word applied to.</p>
+<p>Kolmogorov’s monograph of 1933 supplied the definition, as an act of axiomatisation rather than the proof of a theorem. Hilbert’s sixth problem of 1900 had asked for an axiomatic treatment of physics that included probability, and Lebesgue’s integral supplied the machinery. Von Mises had proposed a foundation in limiting frequencies some years earlier; the measure-theoretic account displaced it as the standard framework without settling the dispute that prompted it. Which axioms Kolmogorov considered borrowed and which his own needs source records.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The axioms do not say what probability is. They say which operations are available, and the decisive one is countable additivity, because it makes probability continuous under limits.</p>
+<p>If events increase to a limiting event, their probabilities increase to its probability; the same holds for decreasing sequences. That continuity is not a convenience. A sequence of events creeping up to Ω must have probabilities creeping up to one, or every approximation argument collapses. The law of large numbers and the central limit theorem are statements about a limit, and neither can be stated for a merely finitely additive set function. The gain is that probability borrows the whole of integration theory, convergence theorems included.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Three familiar rules are consequences, not extra assumptions. Because Ω and ∅ are disjoint with union Ω, additivity gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>∅</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1=P(\Omega)=P(\Omega)+P(\emptyset)</annotation></semantics></math>, hence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>∅</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(\emptyset)=0</annotation></semantics></math>. Because A and its complement are disjoint with union Ω, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>A</mi><mi>c</mi></msup><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(A^{c})=1-P(A)</annotation></semantics></math>. Splitting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>∪</mo><mi>B</mi></mrow><annotation encoding="application/x-tex">A\cup B</annotation></semantics></math> into the disjoint pieces A and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>∩</mo><msup><mi>A</mi><mi>c</mi></msup></mrow><annotation encoding="application/x-tex">B\cap A^{c}</annotation></semantics></math> gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∪</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">P(A\cup B)=P(A)+P(B)-P(A\cap B).</annotation></semantics></math></p>
+<p>On a fair die, take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">A=\{2,4,6\}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">B=\{1,2\}</annotation></semantics></math>. Then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">P(A)=1/2</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">P(B)=1/3</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>∩</mo><mi>B</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">P(A\cap B)=1/6</annotation></semantics></math>, so the rule gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>2</mn><mo>+</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo>−</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">1/2+1/3-1/6=2/3</annotation></semantics></math>, which agrees with the direct count <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>4</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">P(\{1,2,4,6\})=4/6</annotation></semantics></math>. No separate axiom about unions was needed.</p>
+<p>Countable additivity does its work in the infinite case. Suppose a probability on the positive integers gave every singleton the same value <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c&gt;0</annotation></semantics></math> then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>n</mi><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>n</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">P(\{1,\dots,n\})=nc</annotation></semantics></math> exceeds one for large n. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">c=0</annotation></semantics></math> then countable additivity gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="double-struck">ℕ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo>∑</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P(\mathbb{N})=\sum 0=0</annotation></semantics></math>, contradicting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="double-struck">ℕ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">P(\mathbb{N})=1</annotation></semantics></math>. So no uniform distribution exists on a countably infinite set. Finite additivity does not impose that restriction: a finitely additive measure giving every singleton probability zero and the whole set probability one can be built with the axiom of choice.</p>
+<p>Distributions on the integers therefore exist only by being uneven. Setting <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">{</mo><mi>n</mi><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msup><mn>2</mn><mrow><mi>−</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">P(\{n\})=2^{-n}</annotation></semantics></math> gives</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><munder><mo>∑</mo><mrow><mi>n</mi><mo>≥</mo><mn>1</mn></mrow></munder><msup><mn>2</mn><mrow><mi>−</mi><mi>n</mi></mrow></msup><mo>=</mo><mn>1</mn><mo>,</mo></mrow><annotation encoding="application/x-tex">\sum_{n\ge1}2^{-n}=1,</annotation></semantics></math></p>
+<p>and countable additivity extends P to every subset of the positive integers, since every subset is a countable union of singletons. That contrast, impossible when uniform and immediate when summable, is what the axiom is doing.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Once a probability is a measure, a conditional expectation is a Radon–Nikodym derivative and a stochastic process is a single measure on a space of paths. Brownian motion, martingales and Markov chains became objects of one kind rather than separate calculi. In statistics a model is a family of measures indexed by a parameter, which is what allows Fisher information to be defined as a derivative and the Cramér–Rao bound to be read as a statement about a metric.</p>
+<p>The phrase “with probability one” then names a set whose complement has measure zero, not a figure of speech.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/146/">146</a></strong> defines conditional probability as a ratio of two quantities the axioms supply, then rearranges that ratio into Bayes’ theorem. <strong><a href="/mw/w/147/">147</a></strong> is countable additivity applied to a partition, summing conditional probabilities weighted by the probabilities of the cases. <strong><a href="/mw/w/152/">152</a></strong> is the first theorem that needs the countable axiom, since it asserts that a sequence of averages converges, and convergence is a statement about limits of events.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The axioms do not make probability objective. They make it well defined, and they put the modelling assumptions where a reader can find them. Anyone who says “at random” now owes two answers, which space and which measure, and Bertrand’s three answers show that the debt is not a formality.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>Ω</code></td><td>the sample space, the set of all outcomes under consideration</td></tr>
+      <tr><td><code>F</code></td><td>the σ-algebra of events, a family of subsets of Ω closed under complement and countable union</td></tr>
+      <tr><td><code>P</code></td><td>the probability measure, a function from events to real numbers</td></tr>
+      <tr><td><code>A, B</code></td><td>events, that is members of F</td></tr>
+      <tr><td><code>Aᵢ</code></td><td>a countable family of events, required to be pairwise disjoint when additivity is applied</td></tr>
+      <tr><td><code>Aᶜ</code></td><td>the complement of A in Ω, the event that A does not occur</td></tr>
+      <tr><td><code>∅</code></td><td>the empty event, the subset of Ω containing no outcome</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Kolmogorov, Andrey, <em>Grundbegriffe der Wahrscheinlichkeitsrechnung</em>, 1933.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/146/">146</a> · Bayes’ theorem</li>
+      <li><a href="/mw/w/147/">147</a> · Law of total probability</li>
+      <li><a href="/mw/w/152/">152</a> · Law of large numbers</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/145-kolmogorov-probability-axioms/">https://ericmourant.xyz/mw/wonders/145-kolmogorov-probability-axioms/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/144/">← 144 Poincaré conjecture and Ricci flow</a><a rel="next" href="/mw/w/146/">146 Bayes’ theorem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

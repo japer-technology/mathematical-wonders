@@ -19,7 +19,7 @@ people:
   - name: Isaac Newton
     role: author
     work: the Principia
-    basis: unverified
+    basis: newton1687
     note: proved the equal-area proposition as the first proposition of Book I
   - name: Johannes Kepler
     role: independent
@@ -27,7 +27,7 @@ people:
     note: the equal-area law, which the entry calls this proposition in astronomical form
   - name: Emmy Noether
     role: author
-    basis: unverified
+    basis: noether1918
     note: the 1918 theorem showed that rotational invariance yields a conserved angular momentum
 
 places: []

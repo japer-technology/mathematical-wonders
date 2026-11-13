@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the 1807 memoir and the 1822 book needs bibliography records and a check against Fourier’s own text
+    - the attribution of the 1807 memoir and the 1822 book awaits a check against the recorded works and a check against Fourier’s own text
     - the decay times assume a constant diffusivity for copper, which holds only over a limited temperature range
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

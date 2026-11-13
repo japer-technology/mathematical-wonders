@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Ramsey’s theorem",
+  "identifier": "030",
+  "description": "Six people meet. Colour each pair red if the two already know each other and blue if they do not. However the colouring falls, three of the six are mutual acquaintances or three are mutual strangers — not probably, but necessarily.",
+  "url": "https://ericmourant.xyz/mw/wonders/030-ramsey-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Large enough structure ⇒ unavoidable ordered substructure",
+  "keywords": [
+    "algebra",
+    "combinatorics",
+    "discrete-mathematics"
+  ]
+}

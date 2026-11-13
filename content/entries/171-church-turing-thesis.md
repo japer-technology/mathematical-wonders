@@ -43,7 +43,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 949
+  word_count: 953
   sections:
     - the-wonder
     - the-expression
@@ -56,9 +56,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - source records for Church, Turing and the historical scope of the thesis need bibliography entries outside this content-only pilot
+    - the sources for Church, Turing and the historical scope of the thesis have not yet been checked
     - an independent computability-theory review is required for the distinction between the thesis and physical-computation claims
     - the spoken description needs review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -122,8 +123,7 @@ common class with informal effectiveness is the thesis.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the authorised
-pilot excludes its bibliography work. Alonzo Church and Alan Turing independently
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Alonzo Church and Alan Turing independently
 published formal analyses of effective calculability in 1936. Church used
 lambda-definability and recursive functions; Turing analysed machines carrying out
 symbolic operations. The exact publication sequence, terminology and later naming

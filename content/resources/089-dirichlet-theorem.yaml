@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1837'
   status: attested
-  basis: unverified
+  basis: dirichlet1837
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Peter Gustav Lejeune Dirichlet
     role: author
     work: the proof of 1837, with characters and their series
-    basis: unverified
+    basis: dirichlet1837
     note: the entry credits him with inventing the instrument that still carries his name
 
 places: []

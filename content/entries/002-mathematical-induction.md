@@ -75,6 +75,7 @@ editorial:
     - an independent mathematical review of the proof wording is still required
     - the historical account needs a claim-by-claim check against the cited editions
     - the spoken descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

@@ -49,7 +49,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1142
   sections:
     - the-wonder
     - the-expression
@@ -64,7 +64,7 @@ editorial:
   gaps:
     - the account of Turing’s 1936 proof, including his term circular machine, needs primary-source checking
     - the claim that no proof decides the general case is a theorem about Turing machines and its transfer to informal algorithms rests on a thesis that needs review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,8 +139,7 @@ him what he wanted.
 
 This paragraph is **unverified for publication**: the order of Turing’s
 arguments, his term for the diagonal machine and the later naming of the
-problem come from secondary accounts that the bibliography does not yet
-support.
+problem come from secondary accounts .
 
 The result was in the air. Gödel’s incompleteness theorem already implied that
 no consistent formal system settles every arithmetic question, and halting is

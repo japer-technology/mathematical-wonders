@@ -10,15 +10,15 @@ chronology:
   last: 1912
   precision: year
   display: '1912'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: brouwer1912
   region: null
   also: []
 
 people:
   - name: Luitzen Egbertus Jan Brouwer
     role: author
-    basis: unverified
+    basis: brouwer1912
     note: proved the result in 1912, after the fixed-point theorem he had established a few years earlier
   - name: Henri Lebesgue
     role: critic

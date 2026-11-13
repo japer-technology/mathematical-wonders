@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1865–1873'
   status: attributed
-  basis: unverified
+  basis: maxwell1865
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: James Clerk Maxwell
     role: author
     work: the 1865 paper and the 1873 treatise
-    basis: unverified
+    basis: maxwell1865
     note: introduced the displacement current in the early 1860s and argued that light is an electromagnetic vibration
   - name: Michael Faraday
     role: independent

@@ -63,8 +63,8 @@ editorial:
     - the-reflection
   gaps:
     - the sharpness argument is stated for two-point laws only and needs a general tightness statement reviewed
-    - the Markov, Chebyshev, Bienaymé and Erdős attributions rest on secondary accounts that are not yet recorded as bibliography entries
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Markov, Chebyshev, Bienaymé and Erdős attributions rest on secondary accounts that have not yet been checked
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1905–1908'
   status: attributed
-  basis: unverified
+  basis: einstein1905c
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Albert Einstein
     role: author
     work: the 1905 dynamics in which the relation is implicit
-    basis: unverified
+    basis: einstein1905c
   - name: Hermann Minkowski
     role: author
     work: the 1908 formulation that made the four-vector structure explicit
-    basis: unverified
+    basis: minkowski1909
   - name: Paul Dirac
     role: author
     work: the 1928 wave equation whose square reproduces the relation

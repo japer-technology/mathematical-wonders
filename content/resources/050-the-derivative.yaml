@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1669'
   status: attributed
-  basis: unverified
+  basis: newton1711
   region: null
   also:
     - first: 1684
       who: Leibniz
-      basis: unverified
+      basis: leibniz1684
       status: attributed
       note: an independent calculus of differentials, in the Acta Eruditorum, with the notation that lasted
 
@@ -24,12 +24,12 @@ people:
   - name: Newton
     role: author
     work: De Analysi, circulated from 1669 and printed in 1711
-    basis: unverified
+    basis: newton1711
     note: fluxions treated quantities as flowing and their rates as velocities
   - name: Leibniz
     role: independent
     work: Nova methodus pro maximis et minimis
-    basis: unverified
+    basis: leibniz1684
   - name: Lagrange
     role: populariser
     work: the prime notation

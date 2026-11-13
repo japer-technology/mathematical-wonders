@@ -66,7 +66,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1153
   sections:
   - the-wonder
   - the-expression
@@ -79,10 +79,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the geodesic-triangle case to Gauss and of the boundary extension to Bonnet need bibliography records
+  - the attribution of the geodesic-triangle case to Gauss and of the boundary extension to Bonnet await a check against the recorded works
   - the derivation of the defect identity from a triangulation is a sketch and needs a reviewer to check the cancellation
   - the curvature formula for the standard torus is quoted without deriving it from the metric
-  - historical claims are not yet backed by bibliography records in research/references.bib
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -157,7 +157,7 @@ Bonnet extended the account to a boundary curve that is not geodesic, which is
 where the geodesic curvature term enters. The global version, with $\chi$ on
 the right, required the nineteenth century’s slow clarification of what a
 surface is and when two count as the same. **The attributions and dates in
-that sequence need bibliography records**; the theorem’s internal logic does
+that sequence await a check against the recorded works**; the theorem’s internal logic does
 not depend on them.
 
 ### The insight

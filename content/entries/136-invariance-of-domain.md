@@ -59,7 +59,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1132
+  word_count: 1136
   sections:
     - the-wonder
     - the-expression
@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date, journal and exact argument of Brouwer’s 1912 paper need bibliography records before the historical claims can stand
+    - the date, journal and exact argument of Brouwer’s 1912 paper await a check against the recorded works before the historical claims can stand
     - the dispute with Lebesgue over invariance of dimension is summarised from memory and needs a primary or reliable secondary source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,8 +149,7 @@ delicate by the people closest to it.
 
 The extension to manifolds, and the separation theorems for the plane that
 follow from it, took further work over the following decades. Dates, journal
-details and the exact sequence of the dispute are unverified here and need
-bibliography records.
+details and the exact sequence of the dispute are unverified here and await a check against the recorded works.
 
 ### The insight
 

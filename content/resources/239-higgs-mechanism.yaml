@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1963–2013'
   status: attributed
-  basis: unverified
+  basis: higgs1964
   region: null
   also:
     - first: 1964
       who: Robert Brout and François Englert
-      basis: unverified
+      basis: brout1964
       status: attributed
       note: one of three papers on the mechanism in the same year
     - first: 1964
@@ -29,15 +29,15 @@ people:
   - name: Peter Higgs
     role: author
     work: the 1964 paper that also noted the surviving scalar
-    basis: unverified
+    basis: higgs1964
   - name: François Englert
     role: author
     work: the 1964 paper with Brout
-    basis: unverified
+    basis: brout1964
   - name: Robert Brout
     role: author
     work: the 1964 paper with Englert
-    basis: unverified
+    basis: brout1964
   - name: Gerald Guralnik
     role: author
     work: the 1964 paper with Hagen and Kibble

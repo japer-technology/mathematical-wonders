@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1907–1912'
   status: attributed
-  basis: unverified
+  basis: perron1907
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Oskar Perron
     role: author
     work: the theorem for strictly positive matrices
-    basis: unverified
+    basis: perron1907
   - name: Georg Frobenius
     role: author
     work: the extension to non-negative irreducible matrices, including the periodic case
-    basis: unverified
+    basis: frobenius1912
 
 places: []
 

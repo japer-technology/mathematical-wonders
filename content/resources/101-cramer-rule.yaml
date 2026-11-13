@@ -11,12 +11,12 @@ chronology:
   precision: year
   display: '1750'
   status: attributed
-  basis: unverified
+  basis: cramer1750
   region: null
   also:
     - first: 1748
       who: Colin Maclaurin
-      basis: unverified
+      basis: maclaurin1748
       status: attributed
       note: the rule for two and three unknowns, in A Treatise of Algebra
 
@@ -24,11 +24,11 @@ people:
   - name: Gabriel Cramer
     role: author
     work: the 1750 treatise on algebraic curves
-    basis: unverified
+    basis: cramer1750
   - name: Colin Maclaurin
     role: independent
     work: A Treatise of Algebra
-    basis: unverified
+    basis: maclaurin1748
     note: the entry says priority is not clean
 
 places: []

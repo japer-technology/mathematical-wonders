@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "First law of thermodynamics",
+  "identifier": "242",
+  "description": "A steam engine does work and a kettle does not, yet both receive heat. Something must distinguish them, and the first law says what: work is energy leaving in an ordered way, heat is energy leaving in a disorganised one, and both are…",
+  "url": "https://ericmourant.xyz/mw/wonders/242-first-law-thermodynamics/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "ΔU=Q-W",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

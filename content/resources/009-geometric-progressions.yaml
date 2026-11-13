@@ -19,12 +19,12 @@ people:
   - name: Napier
     role: author
     work: logarithms, published in 1614
-    basis: unverified
+    basis: napier1614
     note: designed to convert multiplication into addition, which is the conversion of a geometric progression into an arithmetic one
   - name: Malthus
     role: author
     work: Essay on Population of 1798
-    basis: unverified
+    basis: malthus1798
     note: used the contrast between geometric and arithmetic increase to argue that population outruns subsistence
 
 places: []

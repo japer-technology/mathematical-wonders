@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Conservation of angular momentum",
+  "identifier": "198",
+  "description": "A skater draws her arms in and spins faster. Nothing pushed her and nothing touched her, yet her rotation rate rose from two radians per second to five. What changed was the arrangement of her mass around the axis.",
+  "url": "https://ericmourant.xyz/mw/wonders/198-conservation-of-angular-momentum/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "L = constant",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

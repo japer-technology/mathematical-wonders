@@ -66,8 +66,8 @@ editorial:
     - the-reflection
   gaps:
     - the transition-matrix algebra and the stationary equations need review by a probabilist, and the Perron–Frobenius argument is only named, not proved
-    - the Markov, Metropolis, Hastings and PageRank attributions rest on secondary accounts that are not yet recorded as bibliography entries
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the Markov, Metropolis, Hastings and PageRank attributions rest on secondary accounts that have not yet been checked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

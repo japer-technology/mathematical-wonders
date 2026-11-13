@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>196 · Conservation of energy — 256 Mathematical Wonders</title>
+<meta name="description" content="A pendulum set swinging in a closed room slows and stops. Nothing has left the room.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/196-conservation-of-energy/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 196 · Part XIII · Mechanics, Fields &amp; Classical Physics</p>
+  <h1>Conservation of energy</h1>
+  <p class="entry-date"><time>1847</time></p>
+  <div class="entry-expression proposition">total energy = constant in an isolated system</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A pendulum set swinging in a closed room slows and stops. Nothing has left the room. The motion has not been destroyed so much as dispersed, into the air, the pivot and the floor, and if those small warmings could be added up the sum would equal the energy the bob started with.</p>
+<p>That is the claim: not that motion persists, but that a quantity computed from motion, height, heat and field can be added up and found unchanged. You cannot point at energy. You can point at a moving mass or a hot wire, compute a number for each, and convert between them at fixed rates.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The canonical line is a proposition, not an equation. It quantifies over systems and over times: for an isolated system the total energy at one moment equals the total at any later moment, whatever rearrangements occur between them. Written as E(t₁) = E(t₂) it would look like an equation, but the definitions are the content.</p>
+<p>Three qualifications belong to it. The system must be isolated, with no work done on it and no heat crossing its boundary. The accounting must include every form the energy can take, and the list has grown: heat, chemical binding, fields, rest mass. And the statement is exact only where the physics does not single out a moment. In a general curved spacetime there is no global conserved energy, only a local law; a total needs a timelike symmetry.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The model is a ledger with several columns and fixed exchange rates. Raising one kilogram by one metre costs 9.81 joules. Heating one kilogram of water by one kelvin costs about 4,184 joules, and those two rates are what make the columns commensurable.</p>
+<p>The practical use is that the ledger turns a question about mechanism into a question about endpoints. A bead on a wire, a steam engine, a discharging capacitor: for each, the total is fixed, so the difference between two states can be computed without following the path between them. Energy is a scalar and depends on where a system is, not how it got there.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p>E is the total energy in joules; K is kinetic energy, ½mv², and U is potential energy, a function of position whose gradient gives the force. m is mass in kilograms, v speed in metres per second, g the field strength at the Earth’s surface, about 9.81 m s⁻², and h a height in metres. W is work, the integral of force along a path, and Q is heat. A subscript 0 marks an initial value. A joule is a kg m² s⁻², and every term in the sum must carry it.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>The history is an accretion, not an event. Leibniz argued in the 1680s that mv², not mv, was the quantity conserved in collisions, and the argument ran for half a century against the Cartesians, who counted mv. The resolution was that both are conserved, in different circumstances: mv is a vector and survives every collision, while mv² is a scalar and survives only elastic ones. The word energy is a nineteenth-century coinage. Joule’s paddle-wheel measurements in the 1840s gave the exchange rate between work and heat a number, Helmholtz stated the general principle in 1847, and Noether’s 1918 theorem explained why it holds.</p>
+<p>The dates are standard and not yet checked against the recorded works.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The mechanism is a multiplication. Take Newton’s second law for one particle in one dimension, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mover><mi>x</mi><mo accent="true">̈</mo></mover><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">m\ddot x = F(x)</annotation></semantics></math>, and multiply both sides by the velocity:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mover><mi>x</mi><mo accent="true">̇</mo></mover><mover><mi>x</mi><mo accent="true">̈</mo></mover><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mover><mi>x</mi><mo accent="true">̇</mo></mover><mi>.</mi></mrow><annotation encoding="application/x-tex">m\dot x\ddot x = F(x)\dot x.</annotation></semantics></math></p>
+<p>The left side is a total derivative, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>m</mi><msup><mover><mi>x</mi><mo accent="true">̇</mo></mover><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">d(\tfrac12 m\dot x^{2})/dt</annotation></semantics></math>. That is where kinetic energy comes from: the derivative of ½v² is v times the acceleration. Integrate in time:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>m</mi><msup><mover><mi>x</mi><mo accent="true">̇</mo></mover><mn>2</mn></msup><mo>−</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>m</mi><msubsup><mover><mi>x</mi><mo accent="true">̇</mo></mover><mn>0</mn><mn>2</mn></msubsup><mo>=</mo><msubsup><mo>∫</mo><msub><mi>x</mi><mn>0</mn></msub><mi>x</mi></msubsup><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>d</mi><mi>s</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\tfrac12 m\dot x^{2} - \tfrac12 m\dot x_0^{2} = \int_{x_0}^{x} F(s)\,ds.</annotation></semantics></math></p>
+<p>If F is minus the gradient of a potential U, the integral is U(x₀) − U(x), and ½mẋ² + U(x) takes the same value at both ends. Two ideas do the work: the inertial term integrates to a function of speed, the force to a function of position. Where no such function exists — friction, say — the derivation stops: the energy has gone into microscopic motion the one-particle description left out.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>A block of mass 2.0 kg is released from rest and slides 1.5 m down a plane inclined at 30°, with coefficient of kinetic friction 0.25. Gravity contributes the weight times the drop in height, and the block falls 1.5 sin 30° = 0.75 m, so ΔU = −mgh = −(2.0)(9.81)(0.75) = −14.7 J.</p>
+<p>Friction opposes the motion with magnitude μmg cos 30° = 0.25 × 2.0 × 9.81 × 0.866 = 4.25 N over 1.5 m, removing 6.37 J. The kinetic energy at the bottom should be 14.7 − 6.37 = 8.34 J, and the speed √(2 × 8.34/2.0) = 2.89 m/s. The units close: newtons times metres are joules, and joules per kilogram are m² s⁻², whose square root is m s⁻¹.</p>
+<p>The bookkeeping closes too: 8.34 J of motion plus 6.37 J of heat equals the 14.7 J of height that was spent. Without friction the same calculation gives 14.7 J and 3.83 m/s, and the 6.37 J gap between the two kinetic energies is the friction work. Bring the block to rest against a stop and the 8.34 J reappears as heat and deformation there; the sum is still 14.7 J.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Once heat was included, energy conservation became the first law of thermodynamics, and with it came a prohibition: no device can deliver work without drawing on an equivalent store. Its second use is as a constraint on theory. When beta decay appeared to lose energy around 1930, Pauli proposed an unseen particle rather than a failure of the law, and the neutrino was detected in 1956. The choice was reasonable, since a law that has survived every other test is a strong prior, but it shows that the law can always be defended by enlarging the list of forms.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/195/">195</a></strong> derives the orbital relation whose energy integral gives the vis-viva formula; <strong><a href="/mw/w/197/">197</a></strong> is the companion statement for momentum, which holds under a different symmetry and survives collisions in which kinetic energy does not. <strong><a href="/mw/w/202/">202</a></strong> gives the reason: energy is the quantity associated with invariance under shifts of time, so the constancy proved here is an instance of a general theorem.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The statement is exact and nearly empty at once. It says a sum is constant, and nothing about which processes occur: a swinging pendulum and a stopped one both conserve energy, and no total will tell you which comes next. What it does is narrow the possible transitions to those that balance — a constraint rather than a prediction.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>E</code></td><td>the total energy of the system in joules</td></tr>
+      <tr><td><code>K</code></td><td>the kinetic energy, one half m v squared, in joules</td></tr>
+      <tr><td><code>U</code></td><td>the potential energy, a function of position whose gradient gives the force</td></tr>
+      <tr><td><code>W</code></td><td>the work done by a force along a path, the integral of force with respect to displacement</td></tr>
+      <tr><td><code>Q</code></td><td>the heat transferred into or out of the system</td></tr>
+      <tr><td><code>m</code></td><td>the mass in kilograms</td></tr>
+      <tr><td><code>v</code></td><td>the speed in metres per second</td></tr>
+      <tr><td><code>x</code></td><td>the displacement along the line of motion, in metres</td></tr>
+      <tr><td><code>s</code></td><td>the integration variable along the path, a dummy name for position</td></tr>
+      <tr><td><code>ẋ, ẍ</code></td><td>the first and second time derivatives of x, that is velocity and acceleration</td></tr>
+      <tr><td><code>F</code></td><td>the force in newtons</td></tr>
+      <tr><td><code>g</code></td><td>the gravitational field strength at the Earth’s surface, about 9.81 metres per second squared</td></tr>
+      <tr><td><code>h</code></td><td>a height in metres</td></tr>
+      <tr><td><code>t</code></td><td>the time in seconds</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Helmholtz, Hermann von, <em>{\&quot;U}ber die Erhaltung der Kraft</em>, 1847.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/195/">195</a> · Kepler’s third law</li>
+      <li><a href="/mw/w/197/">197</a> · Conservation of momentum</li>
+      <li><a href="/mw/w/202/">202</a> · Noether’s theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/196-conservation-of-energy/">https://ericmourant.xyz/mw/wonders/196-conservation-of-energy/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/195/">← 195 Kepler’s third law</a><a rel="next" href="/mw/w/197/">197 Conservation of momentum →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

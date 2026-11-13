@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1801–1837'
   status: attributed
-  basis: unverified
+  basis: gauss1801
   region: null
   also: []
 
@@ -19,11 +19,11 @@ people:
   - name: Carl Friedrich Gauss
     role: author
     work: Disquisitiones Arithmeticae
-    basis: unverified
+    basis: gauss1801
     note: analysed the cyclotomic equation in 1801, showed the regular seventeen-sided polygon is constructible, and stated the general condition
   - name: Pierre Wantzel
     role: author
-    basis: unverified
+    basis: wantzel1837
     note: supplied the converse in 1837, that no other n works
 
 places: []

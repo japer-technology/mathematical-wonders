@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Newton’s universal gravitation",
+  "identifier": "194",
+  "description": "The Moon falls towards the Earth at every instant and never arrives. That sentence was arithmetic before it was poetry.",
+  "url": "https://ericmourant.xyz/mw/wonders/194-newton-universal-gravitation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "F=Gm₁m₂/r²",
+  "keywords": [
+    "physics",
+    "mechanics",
+    "fields"
+  ]
+}

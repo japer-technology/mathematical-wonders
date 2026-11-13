@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Spin–statistics theorem",
+  "identifier": "233",
+  "description": "Spin is angular momentum, measured in units of $\\hbar$ and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state.",
+  "url": "https://ericmourant.xyz/mw/wonders/233-spin-statistics-theorem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
+  "keywords": [
+    "quantum-mechanics",
+    "particle-physics"
+  ]
+}

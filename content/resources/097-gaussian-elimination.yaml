@@ -11,12 +11,12 @@ chronology:
   precision: century
   display: '1st century'
   status: disputed
-  basis: unverified
+  basis: ninechapters100
   region: China
   also:
     - first: 1809
       who: Carl Friedrich Gauss
-      basis: unverified
+      basis: gauss1809
       status: attributed
       note: the same reduction used to fit orbits by least squares, in the 1809 treatise on celestial motion
 
@@ -24,7 +24,7 @@ people:
   - name: Carl Friedrich Gauss
     role: author
     work: the 1809 treatise on celestial motion
-    basis: unverified
+    basis: gauss1809
     note: the entry says the label records a famous user rather than an inventor
   - name: J. H. Wilkinson
     role: author

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Halting problem",
+  "identifier": "172",
+  "description": "Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them.",
+  "url": "https://ericmourant.xyz/mw/wonders/172-halting-problem/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "No algorithm decides for every program whether it halts",
+  "keywords": [
+    "information",
+    "computation",
+    "complexity"
+  ]
+}

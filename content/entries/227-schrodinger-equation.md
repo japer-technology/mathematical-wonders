@@ -81,7 +81,7 @@ editorial:
   gaps:
     - the sequence and numbering of Schrödinger’s 1926 papers need checking against the originals
     - the Hamilton–Jacobi motivation is taken from secondary accounts and needs a primary-source record
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

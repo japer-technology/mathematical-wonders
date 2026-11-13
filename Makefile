@@ -22,7 +22,7 @@ FORMATS ?= pdf,svg,png
 
 .PHONY: help setup reference status validate catalogue migrate build \
         book preview epub word web text pdf proof watch posters posters-all clean all \
-        records record-check
+        records record-check views views-check
 
 help:
 	@sed -n 's/^#   //p' Makefile | head -20
@@ -49,6 +49,13 @@ records:
 
 record-check:
 	@$(WONDERS) record-check
+
+views:
+	@$(WONDERS) build web
+	@$(WONDERS) views
+
+views-check:
+	@$(WONDERS) views --check
 
 catalogue:
 	@$(WONDERS) catalogue
@@ -84,6 +91,7 @@ text:
 
 web:
 	@$(WONDERS) build web
+	@$(WONDERS) views
 
 posters:
 	@$(WONDERS) posters --ids $(ID) --sizes $(SIZES) --formats $(FORMATS)
@@ -93,6 +101,7 @@ posters-all:
 
 all:
 	@$(WONDERS) build all
+	@$(WONDERS) views
 
 clean:
 	@rm -rf build/pdf build/docx build/epub build/html build/text build/posters \

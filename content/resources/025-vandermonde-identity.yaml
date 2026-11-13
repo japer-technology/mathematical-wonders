@@ -16,7 +16,7 @@ chronology:
   also:
     - first: 1303
       who: Zhu Shijie
-      basis: unverified
+      basis: zhu1303
       status: attributed
       note: the corresponding array in the Siyuan yujian
 
@@ -29,7 +29,7 @@ people:
   - name: Zhu Shijie
     role: independent
     work: the Siyuan yujian
-    basis: unverified
+    basis: zhu1303
     note: the corresponding array, 1303; the identity is also called Chu–Vandermonde
 
 places: []

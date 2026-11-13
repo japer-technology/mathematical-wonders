@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1129
+  word_count: 1131
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
   gaps:
     - the attribution of the definition to Solomonoff, Kolmogorov and Chaitin, and the relation between their formulations, need primary-source checking
     - the statement of Chaitin’s incompleteness result needs a precise formulation and a proof-theory review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -156,7 +156,7 @@ The idea has an older root: a sequence is random if it admits no shorter
 description than itself.
 
 This account of priority is **unverified for publication**; the 1960s papers
-need bibliography records.
+have not yet been checked.
 
 ### The insight
 

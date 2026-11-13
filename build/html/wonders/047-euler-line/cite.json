@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Euler line",
+  "identifier": "047",
+  "description": "Draw the perpendicular bisectors of a triangle’s sides, join each vertex to the opposite midpoint, and drop the three altitudes. The three constructions give three points, and nothing in their definitions suggests a relation. Add a fourth.",
+  "url": "https://ericmourant.xyz/mw/wonders/047-euler-line/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "O, G, N, H are collinear",
+  "keywords": [
+    "geometry",
+    "trigonometry"
+  ]
+}

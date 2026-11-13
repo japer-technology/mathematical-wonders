@@ -19,12 +19,12 @@ people:
   - name: Jørgen Pedersen Gram
     role: author
     work: the orthogonalisation the factorisation rests on
-    basis: unverified
+    basis: gram1883
     note: the entry dates this to 1883
   - name: Erhard Schmidt
     role: author
     work: the version of the orthogonalisation for integral equations
-    basis: unverified
+    basis: schmidt1907
     note: the entry dates this to 1907
   - name: Alston Householder
     role: author

@@ -75,9 +75,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the vector formulation to eighteenth-century rigid-body mechanics needs bibliography records and a check of the primary texts
+    - the attribution of the vector formulation to eighteenth-century rigid-body mechanics awaits a check against the sources the entry names and a check of the primary texts
     - the claim that internal torques cancel needs a careful statement of the strong form of Newton’s third law, which the entry currently assumes
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

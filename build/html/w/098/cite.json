@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Vector spaces and bases",
+  "identifier": "098",
+  "description": "A polynomial of degree at most five and an arrow in the plane have nothing in common except the way they add and scale. Add two polynomials and the result is a polynomial; multiply one by a number and it stays one.",
+  "url": "https://ericmourant.xyz/mw/wonders/098-vector-spaces-bases/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "v = Σ cᵢeᵢ",
+  "keywords": [
+    "linear-algebra",
+    "matrices",
+    "eigenvalues"
+  ]
+}

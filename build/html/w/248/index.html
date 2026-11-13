@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>248 · Fluctuation–dissipation theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="A glass bead held in a laser trap, sitting in water left alone for an hour, wanders by about two nanometres. Nothing is driving it.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/248-fluctuation-dissipation-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 248 · Part XVI · Entropy, Emergence, Life &amp; Frontiers</p>
+  <h1>Fluctuation–dissipation theorem</h1>
+  <p class="entry-date"><time>1905–1957</time></p>
+  <div class="entry-expression proposition">equilibrium fluctuations ↔ linear response</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A glass bead held in a laser trap, sitting in water left alone for an hour, wanders by about two nanometres. Nothing is driving it. The wandering looks like a defect of the apparatus, something to be averaged away before the real measurement begins. It is the measurement.</p>
+<p>The bead is struck by water molecules, and the same collisions that make it wander resist any attempt to push it through the water. The theorem says the size of the wandering fixes the size of the resistance, with temperature as the only other ingredient. Watching a probe tremble therefore measures the viscosity of what surrounds it.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The source line is a proposition rather than an equation. It relates the correlation of spontaneous fluctuations at equilibrium, meaning how far a quantity deviates and how long a deviation persists, to the linear response, meaning how far its average moves when a small force is applied.</p>
+<p>Three conditions travel with the word equilibrium. The system must be in thermal equilibrium at a well-defined temperature, the perturbation must be weak enough that the response is linear in it, and the observable must have a steady unperturbed mean. Under those conditions the statement is a theorem of statistical mechanics, proved by several routes. It is not a conjecture, nor a heuristic.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>Noise and friction are two descriptions of one exchange with a bath. A system that can lose energy to the bath must also receive energy from it; otherwise it would cool towards absolute zero, which is not what a bath at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> does. Detailed balance fixes the ratio of the two rates, and the ratio depends on the temperature alone.</p>
+<p>The coupling cancels from that ratio. Both the pushing and the leaking are second order in the strength of the interaction, so what survives is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">k_BT</annotation></semantics></math>, a number that belongs to the bath rather than to the probe.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> is the fluctuating quantity, taken here as the displacement of a trapped bead. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>χ</mi><annotation encoding="application/x-tex">\chi</annotation></semantics></math> is the susceptibility, the derivative of the mean displacement with respect to an applied force, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>x</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_x(\omega)</annotation></semantics></math> is the power spectral density of the fluctuations at angular frequency <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ω</mi><annotation encoding="application/x-tex">\omega</annotation></semantics></math>. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>B</mi></msub><annotation encoding="application/x-tex">k_B</annotation></semantics></math> is Boltzmann’s constant, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> the bath temperature, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi><mo>=</mo><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\beta=1/(k_BT)</annotation></semantics></math> the inverse thermal energy.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math> is the partition function with a steady force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> included in the energy, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>γ</mi><annotation encoding="application/x-tex">\gamma</annotation></semantics></math> is the drag coefficient of the bead.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Einstein’s 1905 paper on Brownian motion contains the zero-frequency case: the diffusion coefficient of a suspended particle equals its mobility times <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">k_BT</annotation></semantics></math>. Harry Nyquist in 1928 explained the electrical version, the voltage noise of a resistor expressed through its resistance, shortly after Johnson had measured it. The general quantum statement is due to Callen and Welton in 1951, and the linear-response formula that turned the theorem into a working tool is due to Kubo in 1957.</p>
+<p>Einstein had one relation for one system, Nyquist another for a different one, and the mid-century work showed both to be instances of a single identity. Dates and the division of credit between Nyquist and Johnson await a check against the recorded works.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Both sides of the theorem are the same derivative. Put the system in a bath at temperature <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math> and add a steady force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> coupled to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>. The partition function becomes a function of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>, and its derivatives give the mean and the variance:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mfrac><mn>1</mn><mi>β</mi></mfrac><mfrac><mrow><mi>∂</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Z</mi></mrow><mrow><mi>∂</mi><mi>F</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">⟨</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">⟩</mo><mo>−</mo><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">⟩</mo><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><msup><mi>β</mi><mn>2</mn></msup></mfrac><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Z</mi></mrow><mrow><mi>∂</mi><msup><mi>F</mi><mn>2</mn></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\langle x\rangle=\frac{1}{\beta}\frac{\partial\ln Z}{\partial F},
+\qquad
+\langle x^{2}\rangle-\langle x\rangle^{2}
+=\frac{1}{\beta^{2}}\frac{\partial^{2}\ln Z}{\partial F^{2}} .</annotation></semantics></math></p>
+<p>Differentiate the first relation once more and the second derivative appears in both places:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mo>=</mo><mfrac><mrow><mi>∂</mi><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><mrow><mi>∂</mi><mi>F</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><mi>β</mi></mfrac><mfrac><mrow><msup><mi>∂</mi><mn>2</mn></msup><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mi>Z</mi></mrow><mrow><mi>∂</mi><msup><mi>F</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mi>β</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo stretchy="false" form="prefix">⟨</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">⟩</mo><mo>−</mo><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">⟩</mo><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">\chi=\frac{\partial\langle x\rangle}{\partial F}
+=\frac{1}{\beta}\frac{\partial^{2}\ln Z}{\partial F^{2}}
+=\beta\left(\langle x^{2}\rangle-\langle x\rangle^{2}\right).</annotation></semantics></math></p>
+<p>That is the static theorem in one line. The fluctuation is a second derivative of a generating function and the response is the same second derivative, so the two cannot be independent. Nothing in the argument refers to water, photons or electrons, which is why one identity covers traps and resistors alike.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Take a bead in a harmonic trap of stiffness <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>, so the energy is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mi>k</mi><msup><mi>x</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\frac12kx^{2}</annotation></semantics></math>. The Boltzmann distribution gives a Gaussian with variance</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mfrac><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><mi>k</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\langle x^{2}\rangle=\frac{k_BT}{k}.</annotation></semantics></math></p>
+<p>A steady force <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math> shifts the trap minimum by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">F/k</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo stretchy="false" form="postfix">⟩</mo><mo>=</mo><mi>F</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\langle x\rangle=F/k</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">\chi=1/k</annotation></semantics></math>. Multiplying, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mi>χ</mi><mo>=</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">k_BT\chi=k_BT/k</annotation></semantics></math>, which is the variance. The identity holds exactly here because the energy is quadratic and the response is linear for every force, not merely small ones.</p>
+<p>Put in numbers for an optical trap with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math> pN µm⁻¹, that is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">10^{-3}</annotation></semantics></math> N m⁻¹, at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">T=300</annotation></semantics></math> K. Then <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mo>=</mo><mn>4.142</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>21</mn></mrow></msup></mrow><annotation encoding="application/x-tex">k_BT=4.142\times10^{-21}</annotation></semantics></math> J, the variance is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.14</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>18</mn></mrow></msup></mrow><annotation encoding="application/x-tex">4.14\times10^{-18}</annotation></semantics></math> m², and the root mean square displacement is 2.04 nm. That is the size of the jitter in a real trap, fixed before any measurement is made.</p>
+<p>The frequency-dependent form extends the bookkeeping to dynamics:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>x</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><mi>ω</mi></mfrac><mrow><mi mathvariant="normal">Im</mi><mo>&#8289;</mo></mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">S_x(\omega)=\frac{2k_BT}{\omega}\operatorname{Im}\chi(\omega).</annotation></semantics></math></p>
+<p>For an overdamped bead the susceptibility falls away above a corner frequency set by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mi>/</mi><mi>γ</mi></mrow><annotation encoding="application/x-tex">k/\gamma</annotation></semantics></math>, and integrating <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>x</mi></msub><annotation encoding="application/x-tex">S_x</annotation></semantics></math> over all frequencies returns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">k_BT/k</annotation></semantics></math>, the same variance. The dynamics redistributes the noise across frequencies but cannot change its total.</p>
+<p>The electrical case is the same identity in another costume. A resistor of resistance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> produces a mean square voltage <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mi>R</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">4k_BTR\,\Delta f</annotation></semantics></math> across a bandwidth <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">\Delta f</annotation></semantics></math>. For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> kΩ at 300 K over 1 MHz that is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.66</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>11</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.66\times10^{-11}</annotation></semantics></math> V², or 4.07 µV rms, which is why a sensitive amplifier has a noise floor it cannot argue with. The Stokes–Einstein relation gives a 0.5 µm bead in water a diffusion coefficient of 0.44 µm² s⁻¹, the same balance of drag and wandering read at zero frequency.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The theorem turned noise into an instrument. Microrheology infers the viscoelastic response of a fluid from the thermal motion of probes suspended in it, with no applied force and no mechanical contact. Optical tweezers are calibrated by watching a trapped bead rather than by dragging it. Thermal noise budgets in gravitational-wave detectors are built from the same relation, because the fluctuations of mirror coatings are tied to the damping those coatings provide.</p>
+<p>It also explains why a damped oscillator coupled to a bath does not run down. It settles at an energy of order <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">k_BT</annotation></semantics></math>, because the damping and the driving are one interaction. And it supplies the linear-response language in which the nonequilibrium work relations are stated.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/155/">155</a></strong> develops Brownian motion, and the Einstein relation between diffusion and mobility is this theorem read at zero frequency. <strong><a href="/mw/w/244/">244</a></strong> gives the Boltzmann entropy and the equilibrium distribution whose variance is measured here. <strong><a href="/mw/w/245/">245</a></strong> gives the partition function, and the demonstration above is nothing but two derivatives of its logarithm.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>There is no passive probe at equilibrium. Anything free to be pushed is also being pushed, and the strength of both is set by the temperature rather than by the material. A measurement of stillness would therefore be a measurement of the wrong quantity: the trembling is the calibration.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>x</code></td><td>displacement of a probe from the centre of its trap, or another observable of the system</td></tr>
+      <tr><td><code>χ</code></td><td>susceptibility, the derivative of the mean value of x with respect to an applied force</td></tr>
+      <tr><td><code>S_x(ω)</code></td><td>power spectral density of the equilibrium fluctuations of x at angular frequency omega</td></tr>
+      <tr><td><code>k_B</code></td><td>Boltzmann’s constant</td></tr>
+      <tr><td><code>T</code></td><td>temperature of the heat bath, in kelvin</td></tr>
+      <tr><td><code>β</code></td><td>the inverse thermal energy, one divided by k_B times T</td></tr>
+      <tr><td><code>Z</code></td><td>the partition function evaluated with a steady force included</td></tr>
+      <tr><td><code>F</code></td><td>a small external force applied to the probe</td></tr>
+      <tr><td><code>ω</code></td><td>angular frequency, in radians per second</td></tr>
+      <tr><td><code>γ</code></td><td>viscous drag coefficient of the probe in its surroundings</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Einstein, Albert, <em>{\&quot;U}ber die von der molekularkinetischen Theorie der W{\&quot;a}rme geforderte Bewegung von in ruhenden Fl{\&quot;u}ssigkeiten suspendierten Teilchen</em>, 1905.</li>
+      <li>Callen, Herbert; Welton, Theodore, <em>Irreversibility and generalized noise</em>, 1951.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/155/">155</a> · Brownian motion</li>
+      <li><a href="/mw/w/244/">244</a> · Boltzmann entropy</li>
+      <li><a href="/mw/w/245/">245</a> · Partition function</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/248-fluctuation-dissipation-theorem/">https://ericmourant.xyz/mw/wonders/248-fluctuation-dissipation-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/247/">← 247 Stefan–Boltzmann law</a><a rel="next" href="/mw/w/249/">249 Jarzynski equality →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Einstein field equations",
+  "identifier": "216",
+  "description": "The constant in front of these equations is $2.1\\times10^{-43}$. Spacetime is stiff beyond any laboratory material: the entire Earth bends it by less than one part in a billion, and the Sun by two parts in a million.",
+  "url": "https://ericmourant.xyz/mw/wonders/216-einstein-field-equations/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "G_{μν}+Λg_{μν}=(8πG/c⁴)T_{μν}",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

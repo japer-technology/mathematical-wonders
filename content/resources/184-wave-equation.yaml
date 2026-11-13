@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1747'
   status: attributed
-  basis: unverified
+  basis: dalembert1747
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Jean le Rond d’Alembert
     role: author
     work: the memoir on the vibrating string, 1747
-    basis: unverified
+    basis: dalembert1747
   - name: Leonhard Euler
     role: critic
     work: the broader class of admissible initial curves

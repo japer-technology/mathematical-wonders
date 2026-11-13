@@ -49,7 +49,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1097
+  word_count: 1103
   sections:
     - the-wonder
     - the-expression
@@ -62,9 +62,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Dirichlet and the dating of his approximation argument need bibliography records
+    - the attribution to Dirichlet and the dating of his approximation argument await a check against the sources the entry names
     - the ceiling form and the Ramsey example need independent mathematical review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -129,7 +129,7 @@ argument that counts residues, intervals or remainders uses it implicitly.
 What Dirichlet supplied was a conspicuous application, showing that every
 irrational number has infinitely many rational approximations $p/q$ with
 $|\alpha-p/q|<1/q^{2}$. That application made the principle a named tool. The
-exact publication and the priority of earlier uses need bibliography records
+exact publication and the priority of earlier uses await a check against the sources the entry names
 before this paragraph can be treated as final.
 
 ### The insight

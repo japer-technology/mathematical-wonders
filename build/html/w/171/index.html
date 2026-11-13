@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>171 · Church–Turing thesis — 256 Mathematical Wonders</title>
+<meta name="description" content="Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/171-church-turing-thesis/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 171 · Part XI · Information &amp; Computation</p>
+  <h1>Church–Turing thesis</h1>
+  <p class="entry-date"><time>1936</time></p>
+  <div class="entry-expression proposition">effectively calculable ≈ Turing-computable</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt? May it call on insight, randomness, an oracle, an analogue measurement or unlimited precision? The Church–Turing thesis gives classical logic a disciplined answer for the ordinary notion of effective calculation.</p>
+<p>It proposes that anything a human could calculate by a finite, exact, mechanical procedure can be calculated by a Turing machine. That claim turns an informal boundary into a formal one. Once accepted, the impossibility theorems of computability describe the limits of algorithms, not merely the limits of one particular machine diagram.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The approximation sign in “effectively calculable <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>≈</mo><annotation encoding="application/x-tex">\approx</annotation></semantics></math> Turing-computable” is intentional. “Turing-computable” is a formal predicate with a precise definition. “Effectively calculable” is an informal idea about procedures that can be followed without ingenuity. A theorem can prove that two formal models compute the same class of functions; it cannot, by algebra alone, prove that either formal model has captured every meaning of the informal phrase.</p>
+<p>The thesis is therefore a mathematical identification supported by analysis and converging evidence, not a theorem with axioms and a proof. This is a strength, not a defect concealed by terminology.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>An effective procedure has a finite description, exact instructions and a finite number of steps for every input on which it is meant to produce an answer. It may be unbearably slow. A truth-table method can be effective even when a large example cannot realistically be completed before the universe ends. Effectiveness concerns rule-following in principle, not usefulness in practice.</p>
+<p>A Turing machine idealises that rule-following: a finite control reads and writes symbols on a tape, changes state, and moves one position at a time. The tape is not a claim about hardware. It is a spare description of finite instructions, finite local memory operations and indefinitely extensible storage.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> denotes a function whose values are sought. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> names an effective method. The letter <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> belongs to lambda calculus, Church’s formalism for defining functions. “Turing-computable” means that some Turing machine computes the function according to the standard model. The formal equivalence of lambda calculus, recursive functions and Turing machines is a theorem; identifying that common class with informal effectiveness is the thesis.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>This historical paragraph is <strong>unverified for publication</strong> because the works behind it have not yet been checked in detail. Alonzo Church and Alan Turing independently published formal analyses of effective calculability in 1936. Church used lambda-definability and recursive functions; Turing analysed machines carrying out symbolic operations. The exact publication sequence, terminology and later naming of the combined thesis need source records before this entry can advance.</p>
+<p>The historical convergence matters. The two formalisms look unlike one another, yet each was shown to describe the same class of numerical functions. Later models, including register machines and combinatory systems, have repeatedly reached that same boundary.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The thesis has two directions with different status. A Turing-machine program is evidently an effective procedure: a person could follow its finite transition rules with paper and patience. The other direction is the substantive one: every effective procedure can be represented by such a machine.</p>
+<p>Evidence for that direction comes from independent analyses. Lambda calculus, recursive functions, Turing machines and many later models can simulate one another. No ordinary step-by-step method has produced a reliably broader class. That evidence is compelling enough for mathematics to use the thesis, while still leaving its status honestly different from a formal equivalence theorem.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Euclid’s algorithm for the greatest common divisor is an effective procedure. Given positive integers <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>, repeatedly replace the pair by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> and the remainder when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> is divided by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. If the remainder is zero, stop; the current nonzero number is the greatest common divisor.</p>
+<p>Every step has an exact instruction. Every nonzero remainder is smaller than the previous positive divisor, so the sequence of positive remainders cannot continue forever. A Turing machine can encode the integers, division routine and loop, so it can perform the same calculation. The example does not prove the thesis for every conceivable method. It shows the kind of mechanical procedure the thesis is intended to capture.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Once effectiveness is tied to a formal model, negative results gain their intended force. The halting problem is not merely a failure to invent a clever enough program; subject to the thesis, it shows that no effective general decision method exists. The same bridge underlies undecidability results in logic. Complexity theory adds resource bounds to formal models. Its usual model-independence claims are supported by further simulation theorems and are often summarised by the extended Church–Turing thesis; they do not follow from the original thesis alone.</p>
+<p>The thesis does not say that all physical processes are Turing machines. Claims about quantum systems, analogue devices, infinite precision or hypothetical hypercomputation need additional physical assumptions. Calling each such claim “the Church–Turing thesis” obscures the narrower and historically grounded idea.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/170/">170</a></strong> describes the Turing machine that supplies one side of the thesis. <strong><a href="/mw/w/172/">172</a></strong> uses that model to show that a universal halting decider cannot exist. <strong><a href="/mw/w/173/">173</a></strong> reaches a related limit inside formal arithmetic: some truth cannot be captured by proof in one sufficiently strong consistent system.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The Church–Turing thesis is often invoked as a slogan about computers. Its real work is quieter. It tells us when an everyday demand for a method has become a mathematical claim about algorithms, and therefore when a proof of impossibility can answer it.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>f</code></td><td>a function whose values are to be computed by a procedure</td></tr>
+      <tr><td><code>M</code></td><td>an effective method or mechanical procedure</td></tr>
+      <tr><td><code>λ</code></td><td>the notation used in lambda calculus, one formal model of computation</td></tr>
+      <tr><td><code>Turing-computable</code></td><td>computable by a Turing machine under the standard mathematical model</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Church, Alonzo, <em>An Unsolvable Problem of Elementary Number Theory</em>, 1936.</li>
+      <li>Turing, Alan M., <em>On Computable Numbers, with an Application to the Entscheidungsproblem</em>, 1936.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/170/">170</a> · Turing machine</li>
+      <li><a href="/mw/w/172/">172</a> · Halting problem</li>
+      <li><a href="/mw/w/173/">173</a> · Gödel’s first incompleteness theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/171-church-turing-thesis/">https://ericmourant.xyz/mw/wonders/171-church-turing-thesis/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/170/">← 170 Turing machine</a><a rel="next" href="/mw/w/172/">172 Halting problem →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

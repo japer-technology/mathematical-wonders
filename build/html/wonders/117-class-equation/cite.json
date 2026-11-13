@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Class equation",
+  "identifier": "117",
+  "description": "A group with 343 elements has a centre of size at least 7. That is a claim about multiplication in a group nobody has written out, and it follows from counting.",
+  "url": "https://ericmourant.xyz/mw/wonders/117-class-equation/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "|G|=|Z(G)|+Σ [G:C_G(xᵢ)]",
+  "keywords": [
+    "groups",
+    "symmetry",
+    "abstract-algebra"
+  ]
+}

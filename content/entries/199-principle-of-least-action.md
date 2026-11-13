@@ -78,9 +78,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the historical relation between Maupertuis’s quantity and the modern Lagrangian needs bibliography records, since the two actions are different objects
+    - the historical relation between Maupertuis’s quantity and the modern Lagrangian awaits a check against the recorded works, since the two actions are different objects
     - the theological framing of Maupertuis’s principle is asserted in general terms and needs a citable source
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1976'
   status: attributed
-  basis: unverified
+  basis: may1976
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Pierre François Verhulst
     role: author
     work: the continuous logistic equation of 1838, from which the shape and the name come
-    basis: unverified
+    basis: verhulst1838
   - name: Stanisław Ulam
     role: independent
     work: the map used as a source of pseudo-random numbers in the 1940s
@@ -31,11 +31,11 @@ people:
   - name: Robert May
     role: author
     work: the short paper in Nature, 1976
-    basis: unverified
+    basis: may1976
   - name: Mitchell Feigenbaum
     role: independent
     work: the universality result of 1978
-    basis: unverified
+    basis: feigenbaum1978
 
 places: []
 

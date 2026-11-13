@@ -10,8 +10,8 @@ chronology:
   last: 1916
   precision: year
   display: '1916'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: schwarzschild1916
   region: null
   also:
     - first: null
@@ -24,7 +24,7 @@ people:
   - name: Karl Schwarzschild
     role: author
     work: the solution found in early 1916 while serving in the German army
-    basis: unverified
+    basis: schwarzschild1916
   - name: Droste
     role: independent
     work: the same metric, reached independently at about the same time

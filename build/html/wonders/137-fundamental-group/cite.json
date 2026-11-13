@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fundamental group",
+  "identifier": "137",
+  "description": "Put two loops on a figure-eight, one around each lobe, and traverse them in turn. Going round the left lobe and then the right is not the same as going round the right and then the left: no continuous sliding of the string turns one into…",
+  "url": "https://ericmourant.xyz/mw/wonders/137-fundamental-group/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "π₁(X)",
+  "keywords": [
+    "topology",
+    "geometry",
+    "invariants"
+  ]
+}

@@ -66,9 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the delta values and the comparison between the logistic and sine cascades were computed here, but the claims about convecting helium need a bibliography record
+    - the delta values and the comparison between the logistic and sine cascades were computed here, but the claims about convecting helium await a check against the recorded works
     - the status of Lanford’s proof and the exact scope of Feigenbaum’s 1978 result need primary checks
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

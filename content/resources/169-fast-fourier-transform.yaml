@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1965'
   status: attributed
-  basis: unverified
+  basis: cooley1965
   region: null
   also:
     - first: 1805
@@ -34,11 +34,11 @@ people:
   - name: James Cooley
     role: author
     work: the decomposition for arbitrary composite lengths, 1965
-    basis: unverified
+    basis: cooley1965
   - name: John Tukey
     role: author
     work: the same 1965 paper, which changed practice
-    basis: unverified
+    basis: cooley1965
   - name: Carl Friedrich Gauss
     role: independent
     work: an equivalent calculation in unpublished notes, usually dated to around 1805

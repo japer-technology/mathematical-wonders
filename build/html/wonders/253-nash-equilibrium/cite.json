@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Nash equilibrium",
+  "identifier": "253",
+  "description": "Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move.",
+  "url": "https://ericmourant.xyz/mw/wonders/253-nash-equilibrium/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "no player can improve by unilateral deviation",
+  "keywords": [
+    "entropy",
+    "emergence",
+    "information"
+  ]
+}

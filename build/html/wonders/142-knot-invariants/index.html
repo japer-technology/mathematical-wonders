@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>142 · Knot invariants — 256 Mathematical Wonders</title>
+<meta name="description" content="A knot has no marked point and no preferred direction, so nothing about it can be measured directly. Pull here, slacken there, and the tangle rearranges itself. The question is whether it can be rearranged into a plain circle.">
+<meta name="author" content="Eric Mourant">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/142-knot-invariants/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 142 · Part IX · Topology &amp; Deep Geometry</p>
+  <h1>Knot invariants</h1>
+  <p class="entry-date"><time>1928</time></p>
+  <div class="entry-expression proposition">knot → algebraic or polynomial data</div>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A knot has no marked point and no preferred direction, so nothing about it can be measured directly. Pull here, slacken there, and the tangle rearranges itself. The question is whether it can be rearranged into a plain circle. For the trefoil it cannot, and no amount of pulling will show that.</p>
+<p>What shows it is a polynomial that comes out the same from every diagram of the knot and different for the unknot. Invariants of this kind are the only general proof technique knot theory has.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The source line is a schema, not an equation: it says that to a knot one assigns algebraic or polynomial data. Two things must be in place before it becomes a proposition. The domain is the set of knots, meaning ambient isotopy classes of tame embeddings of a circle into three-space. Tame excludes curves infinitely tangled at a point; isotopy allows continuous deformation that never passes the curve through itself. The codomain is an algebraic object: a Laurent polynomial, a group, an integer, a graded vector space.</p>
+<p>Each concrete invariant is a separate theorem: a function defined on classes, so that two diagrams of one knot receive the same value. None is usually claimed to be injective.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>An invariant is a fingerprint that a deformation cannot smudge. The trade is deliberate: the equivalence problem is geometric and infinite, while the codomain is finite data a machine can handle. Two knots with different fingerprints are certainly different. Two with the same fingerprint may still differ, so an invariant proves inequality and never equality, unless it is complete — and almost none are.</p>
+<p>A second design constraint is computability. One wants to read the invariant off a diagram, a finite drawing with over- and under-crossings marked. A rule stated at the level of diagrams is usable; a definition that refers only to the embedding often is not.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> is a knot, an ambient isotopy class of embeddings <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>S</mi><mn>1</mn></msup><mo>→</mo><msup><mi>S</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">S^1\to S^3</annotation></semantics></math>, where <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mn>1</mn></msup><annotation encoding="application/x-tex">S^1</annotation></semantics></math> is the circle and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>S</mi><mn>3</mn></msup><annotation encoding="application/x-tex">S^3</annotation></semantics></math> is the three-sphere. A diagram is a projection of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math> with crossing data, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>1</mn></msub><annotation encoding="application/x-tex">R_1</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>2</mn></msub><annotation encoding="application/x-tex">R_2</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mn>3</mn></msub><annotation encoding="application/x-tex">R_3</annotation></semantics></math> are the three Reidemeister moves. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta(t)</annotation></semantics></math> is the Alexander polynomial and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">V(t)</annotation></semantics></math> the Jones polynomial, both Laurent polynomials in one variable. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> is the writhe, the signed count of crossings in an oriented diagram.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Knot tabulation began as physics. Tait and Little, working in the 1870s and 1880s on Kelvin’s vortex theory of atoms, in which atoms were knotted tubes of ether, drew up tables of knots by crossing number. The tables outlived the theory that prompted them.</p>
+<p>The first true invariant came from Alexander in 1928: a polynomial computable from any diagram. Jones found a second and quite different one in 1984, from a trace in operator algebras, and within a year several groups had generalised it, in a result known by the initials of six of the authors. Quantum groups reinterpreted both, and Khovanov’s construction in 2000 made the Jones polynomial the shadow of a homology theory. These dates await a check against the recorded works before they can stand.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Reidemeister’s lemma is what makes diagram-level invariants possible. Two diagrams represent the same knot exactly when one can be turned into the other by a sequence of three local moves together with deformations of the plane. A move alters the picture only inside a small disc. So a quantity computed from a diagram is an invariant precisely when the three moves leave it unchanged, and that is a finite check on three small patterns.</p>
+<p>The second idea is the skein relation. One relates three diagrams that differ inside a single disc: a positive crossing, a negative crossing, and the smoothing that removes it. A linear relation among the three, with a normalisation on the unknot, determines the invariant by recursion on the number of crossings. The polynomial is pinned down by local data, and computing it becomes algebra.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Compute the Alexander polynomial of the trefoil from the skein relation</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>L</mi><mo>+</mo></msub><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>L</mi><mo>−</mo></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>L</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo></mrow><annotation encoding="application/x-tex">\Delta(L_+)-\Delta(L_-)=\bigl(t^{1/2}-t^{-1/2}\bigr)\Delta(L_0),</annotation></semantics></math></p>
+<p>normalised by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\Delta=1</annotation></semantics></math> on the unknot, with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta=0</annotation></semantics></math> on a two-component split link.</p>
+<p>Change one crossing of the trefoil and the result is the unknot; smooth that crossing instead and the result is the Hopf link. Hence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">trefoil</mtext><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mn>1</mn><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">Hopf</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta(\text{trefoil})-1=(t^{1/2}-t^{-1/2})\Delta(\text{Hopf})</annotation></semantics></math>. For the Hopf link, changing a crossing gives the two-component unlink and smoothing gives the unknot, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">Hopf</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Delta(\text{Hopf})=(t^{1/2}-t^{-1/2})</annotation></semantics></math>. Substituting,</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo stretchy="false" form="prefix">(</mo><mtext mathvariant="normal">trefoil</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>+</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>−</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msup><msup><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mn>2</mn></msup><mo>=</mo><mi>t</mi><mo>−</mo><mn>1</mn><mo>+</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex">\Delta(\text{trefoil})=1+\bigl(t^{1/2}-t^{-1/2}\bigr)^2=t-1+t^{-1}.</annotation></semantics></math></p>
+<p>The unknot has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\Delta=1</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn><mo>+</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">t-1+t^{-1}</annotation></semantics></math> is not <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> nor any unit multiple <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>±</mi><msup><mi>t</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">\pm t^k</annotation></semantics></math> of it. So the two knots differ, and the trefoil cannot be untied. That is a proof, not an illustration.</p>
+<p>Two checks on the arithmetic. At <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">t=1</annotation></semantics></math> the value is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1-1+1=1</annotation></semantics></math>, as it must be for any knot, and at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">t=-1</annotation></semantics></math> it is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">-3</annotation></semantics></math>, whose absolute value is the trefoil’s determinant, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>.</p>
+<p>Now the limitation. Replacing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">t^{-1}</annotation></semantics></math> leaves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>−</mo><mn>1</mn><mo>+</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">t-1+t^{-1}</annotation></semantics></math> unchanged, and that substitution is exactly what mirror imaging does to the polynomial. The Alexander polynomial therefore cannot separate the trefoil from its mirror image. The Jones polynomial can: in one common normalisation the trefoil gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>t</mi><mrow><mi>−</mi><mn>4</mn></mrow></msup><mo>+</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>3</mn></mrow></msup><mo>+</mo><msup><mi>t</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">-t^{-4}+t^{-3}+t^{-1}</annotation></semantics></math> and its mirror gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><msup><mi>t</mi><mn>4</mn></msup><mo>+</mo><msup><mi>t</mi><mn>3</mn></msup><mo>+</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">-t^{4}+t^{3}+t</annotation></semantics></math>. Two invariants, two different resolutions of the same knot.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The immediate use is tabulation. The list of knots up to sixteen crossings, 1,701,936 of them, was compiled in the 1990s with polynomial invariants doing the work of spotting duplicates. In physics the Jones polynomial turned out to be a partition function of a statistical model and, in Witten’s 1989 account, an expectation value in a three-dimensional gauge theory, which made it the model case of a topological quantum field theory.</p>
+<p>In biology the same algebra measures knotted circular DNA. A topoisomerase changes the knot type of a closed loop, and the change is detected by a polynomial, not by looking. One question remains open: whether the Jones polynomial detects the unknot. No proof is known, and a failure would be as informative as a proof.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/mw/w/137/">137</a></strong> constructs the fundamental group, and its knot-theoretic form, the knot group, predates both polynomials: the trefoil’s group has the presentation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">⟨</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>∣</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><msup><mi>y</mi><mn>3</mn></msup><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">\langle x,y\mid x^2=y^3\rangle</annotation></semantics></math>, which the unknot’s does not. <strong><a href="/mw/w/138/">138</a></strong> develops homology, which supplies the Alexander polynomial through the infinite cyclic cover and, in Khovanov’s version, refines the Jones polynomial into graded groups rather than a single polynomial. <strong><a href="/mw/w/140/">140</a></strong>, Poincaré duality, is at work in the Seifert surface, whose linking form on the first homology gives the matrix from which the Alexander polynomial is read.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>An invariant is a decision procedure that answers only one way. Equal values prove nothing; unequal values settle the matter. Knot theory is built on that asymmetry. The trefoil is proved knotted by an accident of a Laurent polynomial, and a polynomial’s failure to separate two knots becomes a question in its own right rather than a defect of the method.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>K</code></td><td>a knot, taken as an ambient isotopy class of embeddings of the circle in three-space</td></tr>
+      <tr><td><code>S^1</code></td><td>the circle that is embedded to form the knot</td></tr>
+      <tr><td><code>S^3</code></td><td>the three-sphere, the compact space containing the knot, equivalently three-space with one point at infinity added</td></tr>
+      <tr><td><code>Δ(t)</code></td><td>the Alexander polynomial, the invariant computed in the demonstration</td></tr>
+      <tr><td><code>V(t)</code></td><td>the Jones polynomial, the invariant that separates a knot from its mirror image</td></tr>
+      <tr><td><code>w</code></td><td>the writhe, the signed count of crossings of an oriented diagram</td></tr>
+      <tr><td><code>R_1, R_2, R_3</code></td><td>the three Reidemeister moves, the local diagram changes that generate knot equivalence</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Alexander, James Waddell, <em>Topological invariants of knots and links</em>, 1928.</li>
+      <li>Jones, Vaughan F. R., <em>A polynomial invariant for knots via von Neumann algebras</em>, 1985.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/mw/w/137/">137</a> · Fundamental group</li>
+      <li><a href="/mw/w/138/">138</a> · Homology</li>
+      <li><a href="/mw/w/140/">140</a> · Poincaré duality</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/142-knot-invariants/">https://ericmourant.xyz/mw/wonders/142-knot-invariants/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/141/">← 141 Generalised Stokes theorem</a><a rel="next" href="/mw/w/143/">143 Classification of surfaces →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.</p>
+</footer>
+</body>
+</html>

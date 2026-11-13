@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 968
+  word_count: 967
   sections:
     - the-wonder
     - the-expression
@@ -76,9 +76,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and authoritative secondary sources on Riemann’s paper and modern consequences need bibliography records outside this content-only pilot
+    - primary and authoritative secondary sources on Riemann’s paper and modern consequences have not yet been checked
     - an independent number-theory review is required for the explicit-formula discussion
     - the spoken descriptions need review by a screen-reader user
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -152,8 +153,7 @@ it does not mean that the remaining zeros are easy or unimportant.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the approved
-pilot excludes the bibliography work needed to record its sources. Bernhard Riemann
+This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Bernhard Riemann
 formulated the hypothesis in his 1859 paper on the number of primes. Later work
 proved the prime number theorem without proving the hypothesis, and modern number
 theory has established many conditional consequences from it. The exact history,

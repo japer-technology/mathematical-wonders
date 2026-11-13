@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1151
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
     - the dating of Weierstrass’s lecture course and the publication history of his notes need primary sources
     - the natural-boundary argument in the demonstration is a sketch and needs independent review
     - the claim about analyticity in the S-matrix programme is a heuristic, not a theorem, and needs a source before it is stated more strongly
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -142,8 +142,7 @@ as a power series together with all its continuations; they circulated in
 students’ notes and were published much later. Riemann’s own approach, from
 1851, was geometric, with the function living on a surface. The definite
 article in “the analytic continuation” is thus a nineteenth-century
-codification, and this paragraph is **unverified for publication** until
-bibliography records exist.
+codification, and this paragraph is **unverified for publication** until those works have been checked in detail.
 
 ### The insight
 

@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Schwarzschild solution",
+  "identifier": "217",
+  "description": "Compress the Sun to a ball 5.9 kilometres across and light can no longer leave its surface. The formula that says so is four symbols long, and it was found within weeks of the field equations themselves.",
+  "url": "https://ericmourant.xyz/mw/wonders/217-schwarzschild-solution/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "r_s=2GM/c²",
+  "keywords": [
+    "relativity",
+    "gravity",
+    "cosmology"
+  ]
+}

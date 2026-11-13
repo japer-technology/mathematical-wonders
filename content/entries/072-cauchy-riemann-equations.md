@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1149
   sections:
     - the-wonder
     - the-expression
@@ -66,7 +66,7 @@ editorial:
     - the converse direction is stated with its standard continuity hypothesis and is not proved in full here
     - the relative priority of d’Alembert, Euler, Cauchy and Riemann needs checking against primary sources
     - the harmonic-conjugate claim in the significance section needs an independent analysis review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -145,7 +145,7 @@ derived as the coordinate form of differentiability. The hyphenated
 name records a settlement among national traditions rather than a single act of
 discovery.
 
-This account of the history is unverified pending bibliography records. The
+This account of the history is unverified pending a check against the recorded works. The
 sequence is standard in the literature, but the dates and the extent of
 d’Alembert’s priority need checking against primary sources.
 

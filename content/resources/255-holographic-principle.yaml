@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1993–1995'
   status: attributed
-  basis: unverified
+  basis: thooft1993
   region: null
   also: []
 
@@ -27,7 +27,7 @@ people:
   - name: Gerard 't Hooft
     role: author
     work: the conference contribution of 1993 that put the general statement forward
-    basis: unverified
+    basis: thooft1993
   - name: Leonard Susskind
     role: author
     work: the paper of 1995 that gave the principle its name and the black-hole argument

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1807–1822'
   status: attributed
-  basis: unverified
+  basis: fourier1822
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Joseph Fourier
     role: author
     work: the memoir presented to the Paris Academy in 1807 and the book on heat conduction of 1822
-    basis: unverified
+    basis: fourier1822
   - name: Joseph-Louis Lagrange
     role: critic
     work: the objection, attributed in later accounts, that smooth oscillations could not represent a function with a corner
@@ -27,7 +27,7 @@ people:
   - name: Peter Gustav Lejeune Dirichlet
     role: independent
     work: sufficient conditions for the convergence of the expansion, supplied later
-    basis: unverified
+    basis: dirichlet1829
 
 places: []
 

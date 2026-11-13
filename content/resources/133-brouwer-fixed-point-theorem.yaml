@@ -10,16 +10,16 @@ chronology:
   last: 1911
   precision: year
   display: '1911'
-  status: attributed
-  basis: unverified
+  status: attested
+  basis: brouwer1911
   region: null
   also: []
 
 people:
   - name: Luitzen Egbertus Jan Brouwer
     role: author
-    basis: unverified
-    note: proved the general theorem in 1911; the entry says the dates, the priority and the earlier special cases need bibliography records
+    basis: brouwer1911
+    note: proved the general theorem in 1911; the priority and the earlier special cases remain unsettled
 
 places: []
 

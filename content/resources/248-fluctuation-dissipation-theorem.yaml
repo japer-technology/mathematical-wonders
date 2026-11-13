@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1905–1957'
   status: attributed
-  basis: unverified
+  basis: einstein1905b
   region: null
   also:
     - first: 1928
@@ -24,7 +24,7 @@ people:
   - name: Albert Einstein
     role: author
     work: the zero-frequency case in the 1905 paper on Brownian motion, with diffusion equal to mobility times k T
-    basis: unverified
+    basis: einstein1905b
   - name: Harry Nyquist
     role: author
     work: the electrical version of 1928, explained shortly after Johnson had measured it
@@ -32,11 +32,11 @@ people:
   - name: Herbert Callen
     role: author
     work: the general quantum statement of 1951, with Welton
-    basis: unverified
+    basis: callen1951
   - name: Theodore Welton
     role: author
     work: the same general quantum statement of 1951
-    basis: unverified
+    basis: callen1951
   - name: Ryogo Kubo
     role: author
     work: the linear-response formula of 1957 that turned the theorem into a working tool

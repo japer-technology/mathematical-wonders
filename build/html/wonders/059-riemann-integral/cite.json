@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Riemann integral",
+  "identifier": "059",
+  "description": "A rectangle needs no theory; a region under a curve does. The Riemann integral answers with exhaustion: cover the region by thin rectangles, refine until the slivers disappear, and define the area as the limit.",
+  "url": "https://ericmourant.xyz/mw/wonders/059-riemann-integral/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "∫ₐᵇ f(x)dx = lim Σ f(xᵢ*)Δxᵢ",
+  "keywords": [
+    "calculus",
+    "analysis",
+    "limits"
+  ]
+}

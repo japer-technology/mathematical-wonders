@@ -67,10 +67,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority between Shannon’s random-coding argument and Erdős’s 1947 application needs bibliography records before it can be stated as settled
+    - the priority between Shannon’s random-coding argument and Erdős’s 1947 application awaits a check against the recorded works before it can be stated as settled
     - the asymptotic bound is derived in outline and needs a proof check by a combinatorialist
     - the date and attribution of the local lemma need verification against the published record
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

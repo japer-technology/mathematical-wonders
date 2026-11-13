@@ -67,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date and content of Poincaré’s 1895 memoir, and the prior role of monodromy, need bibliography records
+    - the date and content of Poincaré’s 1895 memoir, and the prior role of monodromy, await a check against the recorded works
     - the attribution of the undecidability of the word problem is stated without a source and needs checking
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

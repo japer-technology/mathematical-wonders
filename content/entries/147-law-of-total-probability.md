@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1059
+  word_count: 1065
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
     - the seventeenth- and eighteenth-century use of case decomposition needs primary sources before any attribution is stated
     - the claim that the label “law of total probability” is a twentieth-century textbook convenience is unchecked
     - a probability review should confirm the treatment of the continuous conditioning case
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ and in eighteenth-century inverse-probability calculations where an unknown
 chance was integrated out against a prior. Laplace used the decomposition
 routinely. The label “law of total probability” is a textbook convenience of
 the twentieth century, not a priority claim, and the dates in this paragraph
-need bibliography records before the account is final.
+await a check against the sources the entry names before the account is final.
 
 ### The insight
 

@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1858–1878'
   status: attributed
-  basis: unverified
+  basis: cayley1858
   region: null
   also: []
 
@@ -19,7 +19,7 @@ people:
   - name: Arthur Cayley
     role: author
     work: the memoir on the theory of matrices that stated the result
-    basis: unverified
+    basis: cayley1858
     note: the entry says he checked the three by three case and expected the general case to follow
   - name: William Rowan Hamilton
     role: author
@@ -29,7 +29,7 @@ people:
   - name: Ferdinand Georg Frobenius
     role: author
     work: the general proof
-    basis: unverified
+    basis: frobenius1878
 
 places: []
 

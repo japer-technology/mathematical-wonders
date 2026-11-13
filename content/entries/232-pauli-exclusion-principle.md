@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1150
   sections:
     - the-wonder
     - the-expression
@@ -72,7 +72,7 @@ editorial:
   gaps:
     - the reproduction of the periodic table ignores the Madelung ordering rule, which needs its own treatment
     - the stability-of-matter and white-dwarf claims need a mathematical-physics and astrophysics review
-    - historical claims are not yet backed by bibliography records in research/references.bib
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ holds $2(2\ell+1)$ electrons; Pauli’s rule supplied the reason.
 
 Why fermions obey the rule had to wait for relativistic theory: the spin–statistics
 theorem of 1940, the subject of entry 233. **Unverified for publication**: the
-attributions above rest on secondary accounts that this pilot cannot record.
+attributions above rest on secondary accounts that have not yet been checked.
 
 ### The insight
 
