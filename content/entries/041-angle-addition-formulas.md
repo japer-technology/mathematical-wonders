@@ -65,7 +65,7 @@ editorial:
     - the route from chord tables to the modern function form needs a historian's check before the discovery section leaves draft
     - the attribution of the first published sine and cosine addition rules is deliberately left vague and awaits a check against the sources the entry names
     - the claim about amplitude-modulation sidebands should be confirmed against a radio-engineering source
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

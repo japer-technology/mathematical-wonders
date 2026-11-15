@@ -6,13 +6,13 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
-  region: null
+  first: 1614
+  last: 1614
+  precision: year
+  display: '1614'
+  status: attested
+  basis: napier1614
+  region: 'Edinburgh'
   also: []
 
 people:

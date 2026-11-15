@@ -77,7 +77,7 @@ editorial:
   gaps:
     - the attribution of the vector formulation to eighteenth-century rigid-body mechanics awaits a check against the sources the entry names and a check of the primary texts
     - the claim that internal torques cancel needs a careful statement of the strong form of Newton’s third law, which the entry currently assumes
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - "no single date is recorded here: conservation of angular momentum appears geometrically in Newton's Principia and as Noether's 1918 theorem, and the entry claims neither as the first statement"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

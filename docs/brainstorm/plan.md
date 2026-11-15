@@ -294,7 +294,7 @@ writes something once, then it is compiled).
 | 17 | `audio` | entry | MP3 + feed | claims, accessibility | generated + review | listening test |
 | 18 | `notebook` | entry | .ipynb | expression, worked example | authored | executes in CI |
 | 19 | `quiz` | entry | HTML, JSON | claims | authored seed, generated form | every answer cites a claim |
-| 20 | `offline-bundle` | entry | single HTML + assets | entry page | generated | opens from `file://` |
+| 20 | `offline-edition` ✅ | corpus | single HTML, everything inline | the whole book | generated | opens from `file://`, no requests |
 | 21 | `dataset` | corpus | CSV, JSON, schema, DOI | all facts | generated | schema-valid; versioned |
 | 22 | `date-line` | entry | print | chronology | generated | only where `authored` |
 | 23 | `chronology-appendix` | corpus | print | chronology | generated | 4–6 pages |

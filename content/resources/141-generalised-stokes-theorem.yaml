@@ -11,7 +11,7 @@ chronology:
   precision: year
   display: '1854'
   status: attributed
-  basis: unverified
+  basis: boyer2011
   region: null
   also:
     - first: 1890

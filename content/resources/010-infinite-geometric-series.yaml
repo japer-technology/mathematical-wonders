@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '19th century'
   status: attested
-  basis: unverified
+  basis: cauchy1821
   region: null
   also: []
 

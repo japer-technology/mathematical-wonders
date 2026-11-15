@@ -66,7 +66,7 @@ editorial:
   gaps:
   - the absence of a single originating paper is stated but not documented
   - the body-diagonal stabiliser is described in words and checked by computation, not proved geometrically
-  - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+  - "no paper is recorded for this theorem: the entry says it is the meeting point of coset decomposition and group actions, so a first statement cannot be attributed to one date"
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

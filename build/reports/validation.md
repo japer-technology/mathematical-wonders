@@ -1,6 +1,6 @@
 # Validation report
 
-Checks run: 1295 · errors: 0 · warnings: 0 · notes: 580
+Checks run: 1293 · errors: 0 · warnings: 0 · notes: 578
 
 Entries: 256 · words: 284,286
 
@@ -19,7 +19,6 @@ None.
 - **artefact.epub**: 31 files, 15872 MathML expressions
 - **artefact.html**: 256 anchors, 15872 MathML expressions
 - **artefact.pdf**: 830 pages, title '256 Mathematical Wonders'
-- **chronology.bibliography** (2): date is documented but no bibliography record exists yet — entries 010, 095
 - **fonts**: 84 fonts available
 - **notation.review** (61): notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix — entries 003, 012, 020, 022, 025, 026, 027, 036, 043, 051, 052, 054, 056, 057
 - **people.empty** (3): no person is named in the entry — entries 008, 099, 168

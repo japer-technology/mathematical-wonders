@@ -11,9 +11,14 @@ chronology:
   precision: decade
   display: '1830s'
   status: attributed
-  basis: unverified
+  basis: rittaud2014
   region: null
-  also: []
+  also:
+    - first: 1622
+      who: Jean Leurechon
+      basis: rittaud2014
+      status: attested
+      note: Selectae Propositiones states the principle two centuries before Dirichlet's treatment
 
 people:
   - name: Dirichlet

@@ -6,13 +6,13 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
-  region: null
+  first: -299
+  last: -299
+  precision: century
+  display: 'c. 300 BCE'
+  status: attributed
+  basis: euclid1908
+  region: 'Alexandria'
   also: []
 
 people:

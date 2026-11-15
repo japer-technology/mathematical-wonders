@@ -71,7 +71,7 @@ editorial:
   gaps:
     - the attribution of the group formulation to Noether and the dates of Poincaré’s supplements await a check against the sources the entry names
     - the claim that simplicial, singular and cellular homology agree is stated from the axiomatic literature and needs a citation
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

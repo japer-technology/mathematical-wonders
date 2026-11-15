@@ -64,7 +64,7 @@ editorial:
   gaps:
   - the Zhu Shijie attribution and the 1772 Vandermonde memoir need primary-source checking
   - the extension to complex parameters is asserted and not proved
-  - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

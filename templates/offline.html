@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$ — offline edition</title>
+<meta name="author" content="$author$">
+<meta name="description" content="$description$">
+<meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$">
+<meta name="generator" content="pandoc">
+<!--OFFLINE-CSS-->
+</head>
+<body class="offline">
+<main id="main" class="book">
+
+<header class="offline-title">
+  <p class="offline-eyebrow">$edition$ · $year$</p>
+  <h1 class="offline-book-title">$title$</h1>
+  <p class="offline-subtitle">$subtitle$</p>
+  <!--OFFLINE-COVER-->
+  <p class="offline-author">$author$</p>
+  <p class="offline-note">Offline edition. Everything in this file is self-contained:
+  no network, no scripts, no fonts or images to fetch. Mathematics is MathML.</p>
+</header>
+
+<nav class="offline-toc" aria-label="Contents">
+  <details>
+    <summary>Contents</summary>
+    $toc$
+  </details>
+</nav>
+
+<section class="offline-body">
+$body$
+</section>
+
+<footer class="offline-colophon">
+  <p>$title$ · $edition$, $year$ · © $year$ $author$</p>
+  <p>Set in Libertinus Serif where available, and in the system serif otherwise.
+  Mathematics rendered as MathML: no scripts required.</p>
+</footer>
+
+</main>
+</body>
+</html>

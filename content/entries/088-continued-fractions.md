@@ -73,7 +73,7 @@ editorial:
     - the claims about sixteenth-century root extraction and Huygens’s gear train rest on secondary sources not yet recorded in research/references.bib
     - the attribution of the periodicity theorem to Lagrange needs checking against the original memoir
     - the numerical values for the convergents of π and of √2 should be recomputed independently of the script used here
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

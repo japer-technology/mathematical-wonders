@@ -66,7 +66,7 @@ editorial:
   gaps:
     - the historical paragraph identifies no specific source for the summation formula and awaits a check against the sources the entry names before it can advance
     - the claim that second differences vanish is stated for the discrete case and should be checked by a reviewer against the finite-difference convention used elsewhere in the book
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - "no date is recorded here by design: an arithmetic progression is a definition, and the closed form appears in Egyptian, Babylonian, Indian and Chinese problem texts, so no single earliest statement can be dated without a source-by-source comparison"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

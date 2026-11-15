@@ -71,7 +71,7 @@ editorial:
   gaps:
     - the Babylonian and al-Khwārizmī material awaits a check against the sources the entry names, especially the tablet dates
     - the numerical-conditioning paragraph should be reviewed against a standard floating-point reference
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

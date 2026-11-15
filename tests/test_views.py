@@ -23,7 +23,7 @@ from wonders.loader import load_book  # noqa: E402
 from wonders.views import graph, paths, people_index, timeline  # noqa: E402
 
 FAST = {"timeline", "people-index", "connection-graph", "reading-paths",
-        "sitemap", "dataset", "citation", "part-page"}
+        "sitemap", "dataset", "citation", "part-page", "offline-edition"}
 
 
 def _write(book, out):
@@ -372,6 +372,29 @@ class TestBuiltSite(unittest.TestCase):
             text = self._read(page)
             bad = re.findall(r"&(?!#\d+;|#x[0-9a-fA-F]+;|[a-zA-Z]+;)", text)
             self.assertFalse(bad, f"{page}: {len(bad)} bare ampersands")
+
+    # ---- the offline edition -------------------------------------------
+
+    def _offline(self) -> str:
+        path = self.out / "html" / "offline" / "256-mathematical-wonders.html"
+        self.assertTrue(path.exists(), "offline edition was not written")
+        return path.read_text(encoding="utf-8")
+
+    def test_offline_is_self_contained(self):
+        text = self._offline()
+        for forbidden in ("<script", "<link", 'src="http', "url(http", "@import"):
+            self.assertNotIn(forbidden, text, f"offline edition makes a request: {forbidden}")
+        self.assertIn("<style>", text)
+
+    def test_offline_contains_every_wonder(self):
+        text = self._offline()
+        ids = set(re.findall(r'<h2 id="(w\d{3})"', text))
+        self.assertEqual(len(ids), 256, f"offline edition has {len(ids)} wonders")
+
+    def test_offline_carries_the_mathematics(self):
+        text = self._offline()
+        self.assertGreater(text.count("<math"), 15000)
+        self.assertIn('xmlns="http://www.w3.org/1998/Math/MathML"', text)
 
 
 if __name__ == "__main__":

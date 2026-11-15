@@ -18065,6 +18065,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Born, Max; Jordan, Pascual, #emph[Zur Quantenmechanik], 1925.
 - Borsuk, Karol, #emph[Drei Sätze über die n-dimensionale euklidische Sphäre], 1933.
 - Bortkiewicz, Ladislaus von, #emph[Das Gesetz der kleinen Zahlen], 1898.
+- Bottazzini, Umberto; Gray, Jeremy, #emph[Hidden Harmony---Geometric Fantasies: The Rise of Complex Function Theory], 2013.
+- Boyer, Carl B.; Merzbach, Uta C., #emph[A History of Mathematics], 2011.
 - Boyle, Robert, #emph[New Experiments Physico-Mechanical, Touching the Spring of the Air, and its Effects], 1662.
 - Brahmagupta, #emph[Brahmasphutasiddhanta].
 - Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, #emph[On the modularity of elliptic curves over $m a t h b b Q$: wild 3-adic exercises], 2001.
@@ -18075,6 +18077,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Brown, Robert, #emph[A brief account of microscopical observations made in the months of June, July and August 1827, on the particles contained in the pollen of plants; and on the general existence of active molecules in organic and inorganic bodies], 1828.
 - Burnside, William, #emph[On groups of order $p^a l p h a q^b e t a$], 1904.
 - Burnside, William, #emph[The Theory of Groups of Finite Order], 1897.
+- Cajori, Florian, #emph[A History of Mathematical Notations], 1928.
 - Callen, Herbert; Welton, Theodore, #emph[Irreversibility and generalized noise], 1951.
 - Carathéodory, Constantin, #emph[Untersuchungen über die konformen Abbildungen von festen und veränderlichen Gebieten], 1912.
 - Cardano, Gerolamo, #emph[Artis magnae, sive de regulis algebraicis liber unus], 1545.
@@ -18187,6 +18190,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Gibbs, Josiah Willard, #emph[Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics], 1902.
 - Gibbs, Josiah Willard, #emph[On the equilibrium of heterogeneous substances], 1876.
 - Girard, Albert, #emph[Invention nouvelle en l'algèbre], 1629.
+- Givens, Wallace, #emph[Computation of plane unitary rotations transforming a general matrix to triangular form], 1958.
 - Glashow, Sheldon, #emph[Partial-symmetries of weak interactions], 1961.
 - Goursat, Édouard, #emph[Sur la définition générale des fonctions analytiques, d'après Cauchy], 1900.
 - Gram, Jørgen Pedersen, #emph[Über die Entwickelung reeller Functionen in Reihen mittelst der Methode der kleinsten Quadrate], 1883.
@@ -18200,6 +18204,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Hamilton, William Rowan, #emph[On a general method in dynamics], 1834.
 - Hartley, R. V. L., #emph[Transmission of Information], 1928.
 - Hawking, Stephen W., #emph[Black hole explosions?], 1974.
+- Heath, Thomas Little, #emph[A History of Greek Mathematics], 1921.
 - Heaviside, Oliver, #emph[Electromagnetic Theory], 1893.
 - Heisenberg, Werner, #emph[Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik], 1927.
 - Heisenberg, Werner, #emph[Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen], 1925.
@@ -18264,6 +18269,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Malthus, Thomas Robert, #emph[An Essay on the Principle of Population], 1798.
 - Mandelbrot, Benoit B., #emph[Fractal Aspects of the Iteration of $z m a p s t o l a m b d a z\(1 - z\)$ for Complex $l a m b d a$ and $z$], 1980.
 - Markov, Andrey, #emph[Extension of the law of large numbers to dependent quantities], 1906.
+- Martzloff, Jean-Claude, #emph[A History of Chinese Mathematics], 1997.
 - Maupertuis, Pierre Louis Moreau de, #emph[Accord de différentes lois de la nature qui avaient jusqu'ici paru incompatibles], 1744.
 - Maxwell, James Clerk, #emph[A dynamical theory of the electromagnetic field], 1865.
 - May, Robert M., #emph[Simple Mathematical Models with Very Complicated Dynamics], 1976.
@@ -18323,6 +18329,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Riemann, Bernhard, #emph[Theorie der Abel'schen Functionen], 1857.
 - Riemann, Bernhard, #emph[Über die Anzahl der Primzahlen unter einer gegebenen Grösse], 1859.
 - Riemann, Bernhard, #emph[Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe], 1867.
+- Rittaud, Benoît; Heeffer, Albrecht, #emph[The pigeonhole principle, two centuries before Dirichlet], 2014.
 - Rolle, Michel, #emph[Démonstration d'une méthode pour résoudre les égalités de tous les degrés], 1691.
 - Rosser, J. Barkley, #emph[Extensions of Some Theorems of Gödel and Church], 1936.
 - Ruffini, Paolo, #emph[Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebrica delle equazioni generali di grado superiore al quarto], 1799.
@@ -18334,6 +18341,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Shannon, Claude E., #emph[Communication Theory of Secrecy Systems], 1949.
 - Shannon, Claude E., #emph[Communication in the Presence of Noise], 1949.
 - Shannon, Claude Elwood, #emph[A mathematical theory of communication], 1948.
+- Shimura, Goro, #emph[Yutaka Taniyama and his time: Very personal recollections], 1989.
 - Skolem, Thoralf, #emph[Über die Nicht-Charakterisierbarkeit der Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit ausschliesslich Zahlenvariablen], 1934.
 - Soddy, Frederick, #emph[The Kiss Precise], 1936.
 - Solomonoff, Ray J., #emph[A Formal Theory of Inductive Inference. Part I], 1964.
@@ -18341,6 +18349,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Stirling, James, #emph[Methodus differentialis: sive tractatus de summatione et interpolatione serierum infinitarum], 1730.
 - Stokes, George Gabriel, #emph[On the Theories of the Internal Friction of Fluids in Motion, and of the Equilibrium and Motion of Elastic Solids], 1845.
 - Stoner, Edmund, #emph[The distribution of electrons among atomic levels], 1924.
+- struik1969, #emph[A Source Book in Mathematics, 1200--1800], 1969.
 - Sturm, Jacques Charles Franc cois, #emph[Sur les équations différentielles linéaires du second ordre], 1836.
 - Susskind, Leonard, #emph[The world as a hologram], 1995.
 - Sylow, Ludwig, #emph[Théorèmes sur les groupes de substitutions], 1872.
@@ -18349,6 +18358,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Turing, Alan M., #emph[Rounding-off errors in matrix processes], 1948.
 - Turing, Alan M., #emph[The Chemical Basis of Morphogenesis], 1952.
 - v Cech, Eduard, #emph[Théorie générale de l'homologie dans un espace quelconque], 1932.
+- Van Brummelen, Glen, #emph[The Mathematics of the Heavens and the Earth: The Early History of Trigonometry], 2009.
 - van der Waerden, Bartel Leendert, #emph[Moderne Algebra], 1930.
 - Verhulst, Pierre Franc cois, #emph[Notice sur la loi que la population suit dans son accroissement], 1838.
 - Viète, Franc cois, #emph[In artem analyticem isagoge], 1591.
@@ -18357,6 +18367,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Wantzel, Pierre Laurent, #emph[Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la règle et le compas], 1837.
 - Waring, Edward, #emph[Meditationes algebraicae], 1770.
 - Waring, Edward, #emph[Problems concerning interpolations], 1779.
+- Weibel, Charles A., #emph[History of homological algebra], 1999.
 - Weinberg, Steven, #emph[A model of leptons], 1967.
 - Wells, David, #emph[Which is the most beautiful?], 1988.
 - Wessel, Caspar, #emph[Om Directionens analytiske Betegning, et Forsøg, anvendt fornemmelig til plane og sphæriske Polygoners Opløsning], 1799.

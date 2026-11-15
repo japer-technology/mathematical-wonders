@@ -39049,6 +39049,11 @@ SOURCES
 
 - Bortkiewicz, Ladislaus von, Das Gesetz der kleinen Zahlen, 1898.
 
+- Bottazzini, Umberto; Gray, Jeremy, Hidden Harmony---Geometric Fantasies:
+    The Rise of Complex Function Theory, 2013.
+
+- Boyer, Carl B.; Merzbach, Uta C., A History of Mathematics, 2011.
+
 - Boyle, Robert, New Experiments Physico-Mechanical, Touching the Spring of
     the Air, and its Effects, 1662.
 
@@ -39077,6 +39082,8 @@ SOURCES
 - Burnside, William, On groups of order $p^alpha q^beta$, 1904.
 
 - Burnside, William, The Theory of Groups of Finite Order, 1897.
+
+- Cajori, Florian, A History of Mathematical Notations, 1928.
 
 - Callen, Herbert; Welton, Theodore, Irreversibility and generalized noise,
     1951.
@@ -39379,6 +39386,9 @@ SOURCES
 
 - Girard, Albert, Invention nouvelle en l'algèbre, 1629.
 
+- Givens, Wallace, Computation of plane unitary rotations transforming a
+    general matrix to triangular form, 1958.
+
 - Glashow, Sheldon, Partial-symmetries of weak interactions, 1961.
 
 - Goursat, Édouard, Sur la définition générale des fonctions analytiques,
@@ -39411,6 +39421,8 @@ SOURCES
 - Hartley, R. V. L., Transmission of Information, 1928.
 
 - Hawking, Stephen W., Black hole explosions?, 1974.
+
+- Heath, Thomas Little, A History of Greek Mathematics, 1921.
 
 - Heaviside, Oliver, Electromagnetic Theory, 1893.
 
@@ -39581,6 +39593,8 @@ SOURCES
 - Markov, Andrey, Extension of the law of large numbers to dependent
     quantities, 1906.
 
+- Martzloff, Jean-Claude, A History of Chinese Mathematics, 1997.
+
 - Maupertuis, Pierre Louis Moreau de, Accord de différentes lois de la
     nature qui avaient jusqu'ici paru incompatibles, 1744.
 
@@ -39731,6 +39745,9 @@ SOURCES
 - Riemann, Bernhard, Über die Darstellbarkeit einer Function durch eine
     trigonometrische Reihe, 1867.
 
+- Rittaud, Benoît; Heeffer, Albrecht, The pigeonhole principle, two
+    centuries before Dirichlet, 2014.
+
 - Rolle, Michel, Démonstration d'une méthode pour résoudre les égalités de
     tous les degrés, 1691.
 
@@ -39760,6 +39777,9 @@ SOURCES
 
 - Shannon, Claude Elwood, A mathematical theory of communication, 1948.
 
+- Shimura, Goro, Yutaka Taniyama and his time: Very personal recollections,
+    1989.
+
 - Skolem, Thoralf, Über die Nicht-Charakterisierbarkeit der Zahlenreihe
     mittels endlich oder abzählbar unendlich vieler Aussagen mit
     ausschliesslich Zahlenvariablen, 1934.
@@ -39778,6 +39798,8 @@ SOURCES
     in Motion, and of the Equilibrium and Motion of Elastic Solids, 1845.
 
 - Stoner, Edmund, The distribution of electrons among atomic levels, 1924.
+
+- struik1969, A Source Book in Mathematics, 1200--1800, 1969.
 
 - Sturm, Jacques Charles Franc cois, Sur les équations différentielles
     linéaires du second ordre, 1836.
@@ -39798,6 +39820,9 @@ SOURCES
 - v Cech, Eduard, Théorie générale de l'homologie dans un espace quelconque,
     1932.
 
+- Van Brummelen, Glen, The Mathematics of the Heavens and the Earth: The
+    Early History of Trigonometry, 2009.
+
 - van der Waerden, Bartel Leendert, Moderne Algebra, 1930.
 
 - Verhulst, Pierre Franc cois, Notice sur la loi que la population suit dans
@@ -39816,6 +39841,8 @@ SOURCES
 - Waring, Edward, Meditationes algebraicae, 1770.
 
 - Waring, Edward, Problems concerning interpolations, 1779.
+
+- Weibel, Charles A., History of homological algebra, 1999.
 
 - Weinberg, Steven, A model of leptons, 1967.
 

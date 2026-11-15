@@ -71,10 +71,10 @@ def make_context(book: Book, out: Path | None = None) -> Context:
 
 def _modules():
     """Imported here to keep the registry explicit and the graph acyclic."""
-    from . import (citation, dataset, entry_page, graph, part_page, paths,
-                   people_index, search_index, sitemap, timeline)
+    from . import (citation, dataset, entry_page, graph, offline, part_page,
+                   paths, people_index, search_index, sitemap, timeline)
     return [entry_page, part_page, sitemap, citation, search_index, dataset,
-            timeline, people_index, graph, paths]
+            timeline, people_index, graph, paths, offline]
 
 
 def build(book: Book, out: Path | None = None, only: set[str] | None = None) -> list[Path]:

@@ -11,9 +11,14 @@ chronology:
   precision: year
   display: '1955–2001'
   status: attested
-  basis: unverified
+  basis: shimura1989
   region: null
-  also: []
+  also:
+    - first: 2001
+      who: Breuil, Conrad, Diamond and Taylor
+      basis: breuil2001
+      status: attested
+      note: removed the semistable condition and proved the full theorem
 
 people:
   - name: Yutaka Taniyama

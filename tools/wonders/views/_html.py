@@ -103,7 +103,8 @@ def page(ctx, *, title: str, description: str, canonical: str, depth: int,
 </main>
 <footer class="colophon">
   <p>{escape(ctx.book.title)} · {escape(str(ctx.book.config.get('edition', '')))}, {escape(str(ctx.book.config.get('year', '')))} · © {escape(str(ctx.book.config.get('year', '')))} {escape(str(ctx.book.config.get('author', '')))}</p>
-  <p>Generated from the manuscript at <a href="{escape(ctx.base_url)}/">{escape(ctx.base_url)}</a>. Mathematics is MathML: no scripts are required to read it.</p>
+  <p>Generated from the manuscript at <a href="{escape(ctx.base_url)}/">{escape(ctx.base_url)}</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="{escape(ctx.base_url)}/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

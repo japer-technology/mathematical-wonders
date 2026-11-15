@@ -72,7 +72,7 @@ editorial:
     - the argument is treated as a continuous function along the contour without a formal construction
     - Rouché’s theorem is stated as a corollary and not proved in full
     - the Nyquist application is described in outline and needs an engineering review before publication
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - "no single date is recorded here: the principle is Cauchy's geometric reading of the residue calculus, and the entry dates Rouché’s test to the 1860s without claiming a first statement of the principle itself"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

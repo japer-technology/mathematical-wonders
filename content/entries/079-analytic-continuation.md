@@ -72,7 +72,7 @@ editorial:
     - the dating of Weierstrass’s lecture course and the publication history of his notes need primary sources
     - the natural-boundary argument in the demonstration is a sketch and needs independent review
     - the claim about analyticity in the S-matrix programme is a heuristic, not a theorem, and needs a source before it is stated more strongly
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -7,11 +7,11 @@ reviewed: '2026-11-12'
 
 chronology:
   first: -500
-  last: -500
+  last: -400
   precision: century
   display: '5th century BCE'
   status: attributed
-  basis: unverified
+  basis: heath1921
   region: null
   also: []
 

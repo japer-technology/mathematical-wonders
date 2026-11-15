@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '18th–19th centuries'
   status: attributed
-  basis: unverified
+  basis: boyer2011
   region: null
   also:
     - first: 100

@@ -6,13 +6,13 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
-  region: null
+  first: -249
+  last: -249
+  precision: century
+  display: 'c. 250 BCE'
+  status: attributed
+  basis: archimedes1897
+  region: 'Syracuse'
   also: []
 
 people:

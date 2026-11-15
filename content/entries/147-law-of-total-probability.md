@@ -72,7 +72,7 @@ editorial:
     - the seventeenth- and eighteenth-century use of case decomposition needs primary sources before any attribution is stated
     - the claim that the label “law of total probability” is a twentieth-century textbook convenience is unchecked
     - a probability review should confirm the treatment of the continuous conditioning case
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - "no single date is recorded here: the rule predates its name, and the entry traces it through seventeenth- and eighteenth-century probability rather than to one publication"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

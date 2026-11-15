@@ -35,10 +35,11 @@ The rule the layer enforces:
 | `citation` | entry | `cite.bib`, `cite.json`, `build/citations/wonders.bib` | BibTeX and schema.org JSON-LD |
 | `search-index` | corpus | `build/html/search.json` | 256 entries, no server, under 400 KB |
 | `dataset` | corpus | `build/dataset/wonders.{csv,json}`, `schema.json` | One row per wonder plus a data dictionary |
-| `timeline` | corpus | `build/html/timeline/` | 245 dated wonders in two panels, with status and basis |
+| `timeline` | corpus | `build/html/timeline/` | 251 dated wonders in two panels, with status and basis |
 | `people-index` | person | `build/html/people/` | 402 people, every wonder that names them, letter anchors |
 | `connection-graph` | entry | `build/html/graph/` | 551 links; part across, date down; hubs table |
 | `reading-paths` | corpus | `build/html/paths/` | 54 entrances, five chains, four difficulty bands |
+| `offline-edition` | corpus | `build/html/offline/256-mathematical-wonders.html` | The whole book in one file: 5.7 MB, no requests of any kind |
 
 Routes follow the QR specification: `/mw/w/<id>/` is what a code carries,
 `/mw/wonders/<id>-<slug>/` is the canonical URL declared by
@@ -130,6 +131,23 @@ band entry its requirements and its dependents.
 
 All four read without JavaScript and without images: the SVG is a convenience,
 and every fact it encodes appears in a table or a list beneath it.
+
+### The offline edition
+
+One file, 5.7 MB, carrying all 256 wonders, their mathematics and the stylesheet
+inside itself. It opens from a USB stick, a phone with no signal, or a reader
+fifty years from now with nothing but a browser.
+
+Its guarantee is a property that can be tested, and is: the file contains no
+`<script>`, no `<link>`, no `src` pointing outside itself, no `@import` and no
+web font. Mathematics is MathML — 15,872 expressions — so it needs no
+typesetting script either. The cover is embedded as a data URI; nothing else is
+an image, because nothing else in the book is.
+
+Pandoc renders it from the same assembled manuscript as every other format, so
+it cannot drift from the printed book. The temporary builds used by
+`views --check` read the cover from the real build root, which makes the file
+that is checked byte-identical to the file that ships.
 
 ## 6. Deliberately absent
 

@@ -527,7 +527,7 @@
           "the Babylonian, Chinese and Mayan accounts of place value need primary-source records and dates before the discovery section can be treated as final",
           "the transmission route through al-Khwarizmi and the Latin translations awaits a check against the sources the entry names, not against summaries",
           "the floating-point example needs a check against a specific binary64 implementation",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -641,7 +641,7 @@
           "the attribution of the linear combination to Bézout and the date of Lamé’s bound await a check against the sources the entry names before the discovery section can be treated as final",
           "the claim that Book X uses a division form of the procedure needs checking against a specific edition of the Elements",
           "the continued-fraction consequence is stated without a worked convergent and needs a reviewer to confirm the indexing",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -849,7 +849,7 @@
         "gaps": [
           "the claim that Euclid’s version uses the least common multiple rather than the product needs checking against a translation of the Elements",
           "the account of this argument as the ancestor of diagonal proofs is an editorial judgement and needs mathematical review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -953,7 +953,7 @@
         "gaps": [
           "the Hippasus story is recorded only in late sources and is presented here as legend, not evidence",
           "the claim that Book V of the Elements answers the problem of incommensurables needs checking against a translation and a commentary",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1057,7 +1057,7 @@
         "gaps": [
           "the historical paragraph identifies no specific source for the summation formula and awaits a check against the sources the entry names before it can advance",
           "the claim that second differences vanish is stated for the discrete case and should be checked by a reviewer against the finite-difference convention used elsewhere in the book",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "no date is recorded here by design: an arithmetic progression is a definition, and the closed form appears in Egyptian, Babylonian, Indian and Chinese problem texts, so no single earliest statement can be dated without a source-by-source comparison",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1161,7 +1161,7 @@
         "gaps": [
           "the pre-history of compounding in commercial arithmetic is summarised without a source and awaits a check against the sources the entry names",
           "the summary of Malthus needs checking against the 1798 text before the entry advances",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1264,7 +1264,7 @@
         "gaps": [
           "the account of Archimedes’ quadrature is a summary and needs checking against a translation before the entry advances",
           "the attribution of the limit definition to nineteenth-century analysis awaits a check against the sources the entry names",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1576,7 +1576,7 @@
         "gaps": [
           "the priority relations among the Chinese, Persian and Arabic sources await a check against the sources the entry names",
           "the induction step and the row-sum argument need independent mathematical review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1782,7 +1782,7 @@
         "gaps": [
           "the attribution of the name and the details of Pacioli’s text await a check against the sources the entry names",
           "the fixed-point convergence argument needs independent mathematical review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1882,7 +1882,7 @@
         "gaps": [
           "the attribution to Dirichlet and the dating of his approximation argument await a check against the sources the entry names",
           "the ceiling form and the Ramsey example need independent mathematical review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1995,7 +1995,7 @@
         "gaps": [
           "the Babylonian and al-Khwārizmī material awaits a check against the sources the entry names, especially the tablet dates",
           "the numerical-conditioning paragraph should be reviewed against a standard floating-point reference",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -2842,7 +2842,7 @@
         "gaps": [
           "the Zhu Shijie attribution and the 1772 Vandermonde memoir need primary-source checking",
           "the extension to complex parameters is asserted and not proved",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -3987,7 +3987,7 @@
         "gaps": [
           "the correspondence between Euclid II.12 and II.13 and the modern algebraic form needs primary-source checking",
           "the numerical examples are quoted to four decimal places and need independent verification",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -4178,7 +4178,7 @@
         "gaps": [
           "the dates for Lambert, Lindemann and the adoption of the symbol π need primary-source checking",
           "the polygon bounds and the difference quotient are computed here and need independent verification",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -4394,7 +4394,7 @@
           "the claim that the identity appears in substance in Ptolemy's chord constructions needs a checked source",
           "the role of the identity in the history of function notation is asserted in outline and needs a reviewer with a history-of-mathematics background",
           "the hyperbolic comparison should be confirmed by a geometer before the entry leaves draft",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -4497,7 +4497,7 @@
           "the route from chord tables to the modern function form needs a historian's check before the discovery section leaves draft",
           "the attribution of the first published sine and cosine addition rules is deliberately left vague and awaits a check against the sources the entry names",
           "the claim about amplitude-modulation sidebands should be confirmed against a radio-engineering source",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -4595,7 +4595,7 @@
           "the attribution of the first statement of the spherical law of cosines is contested and needs primary sources",
           "the haversine rearrangement is described from memory and needs a navigation reference",
           "the numerical examples should be recomputed independently by a reviewer",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -5326,7 +5326,7 @@
           "the attribution of the epsilon-delta definition to Weierstrass, and its route into print, awaits a check against the sources the entry names",
           "the claim that Bolzano's 1817 pamphlet went unread needs a source",
           "the numerical illustration uses a linear function, so a second example with a non-constant delta would strengthen the demonstration",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -8418,7 +8418,7 @@
           "the argument is treated as a continuous function along the contour without a formal construction",
           "Rouché’s theorem is stated as a corollary and not proved in full",
           "the Nyquist application is described in outline and needs an engineering review before publication",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "no single date is recorded here: the principle is Cauchy's geometric reading of the residue calculus, and the entry dates Rouché’s test to the 1860s without claiming a first statement of the principle itself",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -8648,7 +8648,7 @@
           "the dating of Weierstrass’s lecture course and the publication history of his notes need primary sources",
           "the natural-boundary argument in the demonstration is a sketch and needs independent review",
           "the claim about analyticity in the S-matrix programme is a heuristic, not a theorem, and needs a source before it is stated more strongly",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -9192,7 +9192,7 @@
         "gaps": [
           "the date of the Sunzi Suanjing and the attribution of the general algorithm to Qin Jiushao need sinological sources",
           "the estimate that recombination is about four times faster for RSA decryption needs a measured reference",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -9626,7 +9626,7 @@
           "the claims about sixteenth-century root extraction and Huygens’s gear train rest on secondary sources not yet recorded in research/references.bib",
           "the attribution of the periodicity theorem to Lagrange needs checking against the original memoir",
           "the numerical values for the convergents of π and of √2 should be recomputed independently of the script used here",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -10487,7 +10487,7 @@
         "gaps": [
           "the point counts and eta-product coefficients in the demonstration were computed during this edit and need independent re-derivation",
           "the conductor and discriminant of the example curve need checking against a curated elliptic-curve database",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -10949,7 +10949,7 @@
         "gaps": [
           "a precise first attribution of the theorem needs checking against nineteenth- and twentieth-century sources",
           "the proof sketch needs independent mathematical review before the entry advances",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -11820,7 +11820,7 @@
         "gaps": [
           "the attribution of the orthogonalisation to Gram, Schmidt, Laplace and Cauchy needs primary-source checking",
           "the claims about Householder reflexions, the 1961 QR algorithm and floating-point behaviour need independent numerical review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -12941,7 +12941,7 @@
         "gaps": [
           "the absence of a single originating paper is stated but not documented",
           "the body-diagonal stabiliser is described in words and checked by computation, not proved geometrically",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "no paper is recorded for this theorem: the entry says it is the meeting point of coset decomposition and group actions, so a first statement cannot be attributed to one date",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -15532,7 +15532,7 @@
         "gaps": [
           "the attribution of the group formulation to Noether and the dates of Poincaré’s supplements await a check against the sources the entry names",
           "the claim that simplicial, singular and cellular homology agree is stated from the axiomatic literature and needs a citation",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -15862,7 +15862,7 @@
           "the transmission of the classical theorem through Thomson, Stokes and the 1854 examination needs nineteenth-century journal records before the account is final",
           "the attribution of the general form to Cartan compresses several partial statements and needs a history review",
           "the partition-of-unity step in the proof sketch is asserted rather than carried out",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -16553,7 +16553,7 @@
           "the seventeenth- and eighteenth-century use of case decomposition needs primary sources before any attribution is stated",
           "the claim that the label “law of total probability” is a twentieth-century textbook convenience is unchecked",
           "a probability review should confirm the treatment of the continuous conditioning case",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "no single date is recorded here: the rule predates its name, and the entry traces it through seventeenth- and eighteenth-century probability rather than to one publication",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -17657,7 +17657,7 @@
         "gaps": [
           "the sharpness argument is stated for two-point laws only and needs a general tightness statement reviewed",
           "the Markov, Chebyshev, Bienaymé and Erdős attributions rest on secondary accounts that have not yet been checked",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -18925,7 +18925,7 @@
         "gaps": [
           "the attribution of the theorem is left deliberately unnamed and needs bibliography work to fix a first publication",
           "the variance-addition check in the demonstration needs an independent probability review for its framing",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -20408,7 +20408,7 @@
         "gaps": [
           "the eighteenth-century origin of the equation and the attribution of the mean value property to Gauss need primary-source checks",
           "the convergence of the averaging iteration is asserted without a proof and needs review",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -22480,7 +22480,7 @@
         "gaps": [
           "the attribution of the vector formulation to eighteenth-century rigid-body mechanics awaits a check against the sources the entry names and a check of the primary texts",
           "the claim that internal torques cancel needs a careful statement of the strong form of Newton’s third law, which the entry currently assumes",
-          "no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked",
+          "no single date is recorded here: conservation of angular momentum appears geometrically in Newton's Principia and as Noether's 1918 theorem, and the entry claims neither as the first statement",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [

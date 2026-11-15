@@ -71,7 +71,7 @@ editorial:
   gaps:
     - the attribution of the theorem is left deliberately unnamed and needs bibliography work to fix a first publication
     - the variance-addition check in the demonstration needs an independent probability review for its framing
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

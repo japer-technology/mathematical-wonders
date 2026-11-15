@@ -62,7 +62,7 @@ editorial:
   gaps:
     - the dates for Lambert, Lindemann and the adoption of the symbol π need primary-source checking
     - the polygon bounds and the difference quotient are computed here and need independent verification
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

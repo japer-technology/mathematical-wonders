@@ -1,9 +1,9 @@
 {
-  "checks": 1295,
+  "checks": 1293,
   "counts": {
     "error": 0,
     "warning": 0,
-    "note": 580
+    "note": 578
   },
   "findings": [
     {
@@ -3431,18 +3431,6 @@
       "rule": "people.empty",
       "message": "no person is named in the entry",
       "where": "008"
-    },
-    {
-      "level": "note",
-      "rule": "chronology.bibliography",
-      "message": "date is documented but no bibliography record exists yet",
-      "where": "010"
-    },
-    {
-      "level": "note",
-      "rule": "chronology.bibliography",
-      "message": "date is documented but no bibliography record exists yet",
-      "where": "095"
     },
     {
       "level": "note",

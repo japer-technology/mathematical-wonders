@@ -72,7 +72,7 @@ editorial:
     - the Babylonian, Chinese and Mayan accounts of place value need primary-source records and dates before the discovery section can be treated as final
     - the transmission route through al-Khwarizmi and the Latin translations awaits a check against the sources the entry names, not against summaries
     - the floating-point example needs a check against a specific binary64 implementation
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

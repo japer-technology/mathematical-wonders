@@ -66,7 +66,7 @@ editorial:
   gaps:
     - the Hippasus story is recorded only in late sources and is presented here as legend, not evidence
     - the claim that Book V of the Elements answers the problem of incommensurables needs checking against a translation and a commentary
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

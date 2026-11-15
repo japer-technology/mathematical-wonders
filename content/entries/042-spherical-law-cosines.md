@@ -62,7 +62,7 @@ editorial:
     - the attribution of the first statement of the spherical law of cosines is contested and needs primary sources
     - the haversine rearrangement is described from memory and needs a navigation reference
     - the numerical examples should be recomputed independently by a reviewer
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -72,7 +72,7 @@ editorial:
     - the attribution of the linear combination to Bézout and the date of Lamé’s bound await a check against the sources the entry names before the discovery section can be treated as final
     - the claim that Book X uses a division form of the procedure needs checking against a specific edition of the Elements
     - the continued-fraction consequence is stated without a worked convergent and needs a reviewer to confirm the indexing
-    - no source has yet been recorded for the dating in this entry, and its historical claims remain unchecked
+    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -38742,6 +38742,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Born, Max; Jordan, Pascual, *Zur Quantenmechanik*, 1925.
 - Borsuk, Karol, *Drei Sätze über die n-dimensionale euklidische Sphäre*, 1933.
 - Bortkiewicz, Ladislaus von, *Das Gesetz der kleinen Zahlen*, 1898.
+- Bottazzini, Umberto; Gray, Jeremy, *Hidden Harmony---Geometric Fantasies: The Rise of Complex Function Theory*, 2013.
+- Boyer, Carl B.; Merzbach, Uta C., *A History of Mathematics*, 2011.
 - Boyle, Robert, *New Experiments Physico-Mechanical, Touching the Spring of the Air, and its Effects*, 1662.
 - Brahmagupta, *Brahmasphutasiddhanta*.
 - Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, *On the modularity of elliptic curves over $mathbbQ$: wild 3-adic exercises*, 2001.
@@ -38752,6 +38754,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Brown, Robert, *A brief account of microscopical observations made in the months of June, July and August 1827, on the particles contained in the pollen of plants; and on the general existence of active molecules in organic and inorganic bodies*, 1828.
 - Burnside, William, *On groups of order $p^alpha q^beta$*, 1904.
 - Burnside, William, *The Theory of Groups of Finite Order*, 1897.
+- Cajori, Florian, *A History of Mathematical Notations*, 1928.
 - Callen, Herbert; Welton, Theodore, *Irreversibility and generalized noise*, 1951.
 - Carathéodory, Constantin, *Untersuchungen über die konformen Abbildungen von festen und veränderlichen Gebieten*, 1912.
 - Cardano, Gerolamo, *Artis magnae, sive de regulis algebraicis liber unus*, 1545.
@@ -38864,6 +38867,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Gibbs, Josiah Willard, *Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*, 1902.
 - Gibbs, Josiah Willard, *On the equilibrium of heterogeneous substances*, 1876.
 - Girard, Albert, *Invention nouvelle en l'algèbre*, 1629.
+- Givens, Wallace, *Computation of plane unitary rotations transforming a general matrix to triangular form*, 1958.
 - Glashow, Sheldon, *Partial-symmetries of weak interactions*, 1961.
 - Goursat, Édouard, *Sur la définition générale des fonctions analytiques, d'après Cauchy*, 1900.
 - Gram, Jørgen Pedersen, *Über die Entwickelung reeller Functionen in Reihen mittelst der Methode der kleinsten Quadrate*, 1883.
@@ -38877,6 +38881,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Hamilton, William Rowan, *On a general method in dynamics*, 1834.
 - Hartley, R. V. L., *Transmission of Information*, 1928.
 - Hawking, Stephen W., *Black hole explosions?*, 1974.
+- Heath, Thomas Little, *A History of Greek Mathematics*, 1921.
 - Heaviside, Oliver, *Electromagnetic Theory*, 1893.
 - Heisenberg, Werner, *Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik*, 1927.
 - Heisenberg, Werner, *Über quantentheoretische Umdeutung kinematischer und mechanischer Beziehungen*, 1925.
@@ -38941,6 +38946,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Malthus, Thomas Robert, *An Essay on the Principle of Population*, 1798.
 - Mandelbrot, Benoit B., *Fractal Aspects of the Iteration of $z mapsto lambda z(1-z)$ for Complex $lambda$ and $z$*, 1980.
 - Markov, Andrey, *Extension of the law of large numbers to dependent quantities*, 1906.
+- Martzloff, Jean-Claude, *A History of Chinese Mathematics*, 1997.
 - Maupertuis, Pierre Louis Moreau de, *Accord de différentes lois de la nature qui avaient jusqu'ici paru incompatibles*, 1744.
 - Maxwell, James Clerk, *A dynamical theory of the electromagnetic field*, 1865.
 - May, Robert M., *Simple Mathematical Models with Very Complicated Dynamics*, 1976.
@@ -39000,6 +39006,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Riemann, Bernhard, *Theorie der Abel'schen Functionen*, 1857.
 - Riemann, Bernhard, *Über die Anzahl der Primzahlen unter einer gegebenen Grösse*, 1859.
 - Riemann, Bernhard, *Über die Darstellbarkeit einer Function durch eine trigonometrische Reihe*, 1867.
+- Rittaud, Benoît; Heeffer, Albrecht, *The pigeonhole principle, two centuries before Dirichlet*, 2014.
 - Rolle, Michel, *Démonstration d'une méthode pour résoudre les égalités de tous les degrés*, 1691.
 - Rosser, J. Barkley, *Extensions of Some Theorems of Gödel and Church*, 1936.
 - Ruffini, Paolo, *Teoria generale delle equazioni, in cui si dimostra impossibile la soluzione algebrica delle equazioni generali di grado superiore al quarto*, 1799.
@@ -39011,6 +39018,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Shannon, Claude E., *Communication Theory of Secrecy Systems*, 1949.
 - Shannon, Claude E., *Communication in the Presence of Noise*, 1949.
 - Shannon, Claude Elwood, *A mathematical theory of communication*, 1948.
+- Shimura, Goro, *Yutaka Taniyama and his time: Very personal recollections*, 1989.
 - Skolem, Thoralf, *Über die Nicht-Charakterisierbarkeit der Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit ausschliesslich Zahlenvariablen*, 1934.
 - Soddy, Frederick, *The Kiss Precise*, 1936.
 - Solomonoff, Ray J., *A Formal Theory of Inductive Inference. Part I*, 1964.
@@ -39018,6 +39026,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Stirling, James, *Methodus differentialis: sive tractatus de summatione et interpolatione serierum infinitarum*, 1730.
 - Stokes, George Gabriel, *On the Theories of the Internal Friction of Fluids in Motion, and of the Equilibrium and Motion of Elastic Solids*, 1845.
 - Stoner, Edmund, *The distribution of electrons among atomic levels*, 1924.
+- struik1969, *A Source Book in Mathematics, 1200--1800*, 1969.
 - Sturm, Jacques Charles Franc cois, *Sur les équations différentielles linéaires du second ordre*, 1836.
 - Susskind, Leonard, *The world as a hologram*, 1995.
 - Sylow, Ludwig, *Théorèmes sur les groupes de substitutions*, 1872.
@@ -39026,6 +39035,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Turing, Alan M., *Rounding-off errors in matrix processes*, 1948.
 - Turing, Alan M., *The Chemical Basis of Morphogenesis*, 1952.
 - v Cech, Eduard, *Théorie générale de l'homologie dans un espace quelconque*, 1932.
+- Van Brummelen, Glen, *The Mathematics of the Heavens and the Earth: The Early History of Trigonometry*, 2009.
 - van der Waerden, Bartel Leendert, *Moderne Algebra*, 1930.
 - Verhulst, Pierre Franc cois, *Notice sur la loi que la population suit dans son accroissement*, 1838.
 - Viète, Franc cois, *In artem analyticem isagoge*, 1591.
@@ -39034,6 +39044,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Wantzel, Pierre Laurent, *Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la règle et le compas*, 1837.
 - Waring, Edward, *Meditationes algebraicae*, 1770.
 - Waring, Edward, *Problems concerning interpolations*, 1779.
+- Weibel, Charles A., *History of homological algebra*, 1999.
 - Weinberg, Steven, *A model of leptons*, 1967.
 - Wells, David, *Which is the most beautiful?*, 1988.
 - Wessel, Caspar, *Om Directionens analytiske Betegning, et Forsøg, anvendt fornemmelig til plane og sphæriske Polygoners Opløsning*, 1799.
