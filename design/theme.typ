@@ -6,6 +6,8 @@
 
 #let version = "1.0.0"
 
+#import "qr.typ": qr-code
+
 // ---------------------------------------------------------------------------
 // Palette: warm ink on paper, one accent, no gradients.
 // ---------------------------------------------------------------------------
@@ -157,20 +159,48 @@
   // Every wonder begins a new page.  The break is weak, so an entry that
   // already sits at the top of a page (the first after a part opener) does not
   // leave a blank page behind it.
+  // A wonder opens with its number, its title and, beside them on the outer
+  // edge, its code. The grid is what keeps a long title from colliding with the
+  // mark: the words wrap in their own column, and every entry carries the code
+  // in the same optical position. On a verso page the mark comes first and the
+  // words follow, so the code stays on the outside of the spread.
   show heading.where(level: 2): it => {
     let body-text = plain(it.body)
     let split = body-text.split(". ")
     let number = if split.len() > 1 { split.first() } else { "" }
     let title = if split.len() > 1 { split.slice(1).join(". ") } else { body-text }
-    pagebreak(weak: true)
-    block(above: 0em, below: 0.6em, breakable: false, sticky: true)[
-      #if number != "" {
+    let words = {
+      if number != "" {
         block(smallcaps-label(number, size: 8pt, tracking: 0.14em))
         block(above: 0.22em)[
           #text(size: 15.5pt, weight: "regular", tracking: -0.005em)[#title]
         ]
       } else {
         block[#text(size: 15.5pt, weight: "regular")[#title]]
+      }
+    }
+    pagebreak(weak: true)
+    block(above: 0em, below: 0.6em, breakable: false, sticky: true)[
+      #context {
+        if number != "" and calc.odd(here().page()) {
+          grid(
+            columns: (1fr, auto),
+            column-gutter: 5mm,
+            align: (left + horizon, right + top),
+            words,
+            qr-code(number),
+          )
+        } else if number != "" {
+          grid(
+            columns: (auto, 1fr),
+            column-gutter: 5mm,
+            align: (left + top, left + horizon),
+            qr-code(number),
+            words,
+          )
+        } else {
+          words
+        }
       }
       #block(above: 0.55em)[#hairline(width: 100%, weight: 0.4pt)]
     ]

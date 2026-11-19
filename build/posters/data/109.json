@@ -7,8 +7,64 @@
  "display": "principal directions = eigenvectors of covariance",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Data spread across many dimensions can often be re-expressed using a small number of directions that capture most of its variation.",
- "connection": "high-dimensional data ↔ dominant geometric axes.",
+ "summary": "A cloud of points in twenty dimensions cannot be seen, and a table of twenty columns cannot be read.",
+ "summaryParts": [
+  {
+   "t": "A cloud of points in twenty dimensions cannot be seen, and a table of twenty columns cannot be read."
+  }
+ ],
+ "connection": "a cloud of data points ↔ the eigenvectors of its covariance matrix",
+ "connectionParts": [
+  {
+   "t": "a cloud of data points ↔ the eigenvectors of its covariance matrix"
+  }
+ ],
+ "connections": [
+  {
+   "id": "103",
+   "title": "Spectral theorem"
+  },
+  {
+   "id": "108",
+   "title": "Singular value decomposition"
+  },
+  {
+   "id": "107",
+   "title": "Cholesky decomposition"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X",
+   "m": "X",
+   "d": "the n by p data matrix after each column has been centred by subtracting its mean"
+  },
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the p by p sample covariance matrix, equal to X transpose X divided by n minus one"
+  },
+  {
+   "s": "v_k",
+   "m": "v_k",
+   "d": "the k-th eigenvector of S, a unit vector giving the k-th principal direction"
+  },
+  {
+   "s": "λ_k",
+   "m": "λ_k",
+   "d": "the eigenvalue belonging to v_k, equal to the sample variance of the data along that direction"
+  },
+  {
+   "s": "n, p",
+   "m": "n, p",
+   "d": "the number of observations and the number of variables"
+  },
+  {
+   "s": "t_k",
+   "m": "t_k",
+   "d": "the score vector X v_k, holding the coordinates of the observations along the k-th direction"
+  }
+ ],
  "discipline": "linear algebra",
  "book": "256 Mathematical Wonders"
 }

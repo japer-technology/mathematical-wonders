@@ -7,8 +7,74 @@
  "display": "Gaussian curvature is intrinsic",
  "math": "",
  "eq_scale": 0.78,
- "summary": "The curvature of a surface can be determined entirely from measurements made within the surface, without referring to the surrounding space.",
- "connection": "local distances ↔ intrinsic curvature.",
+ "summary": "A sheet of paper is flat, and it stays flat in the only sense a printer cares about: you can roll it into a cylinder or twist it into a cone without stretching it anywhere. You cannot wrap it smoothly round a ball.",
+ "summaryParts": [
+  {
+   "t": "A sheet of paper is flat, and it stays flat in the only sense a printer cares about: you can roll it into a cylinder or twist it into a cone without stretching it anywhere. You cannot wrap it smoothly round a ball."
+  }
+ ],
+ "connection": "how a surface bends in space ↔ what a ruler laid on the surface can measure",
+ "connectionParts": [
+  {
+   "t": "how a surface bends in space ↔ what a ruler laid on the surface can measure"
+  }
+ ],
+ "connections": [
+  {
+   "id": "131",
+   "title": "Gauss–Bonnet theorem"
+  },
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "144",
+   "title": "Poincaré conjecture and Ricci flow"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the Gaussian curvature at a point of a surface, the product of the two principal curvatures"
+  },
+  {
+   "s": "κ₁, κ₂",
+   "m": "κ ₁, κ ₂",
+   "d": "the principal curvatures at a point, the largest and smallest bending of curves through it"
+  },
+  {
+   "s": "E, F, G",
+   "m": "E, F, G",
+   "d": "the coefficients of the first fundamental form, the inner products of the coordinate tangent vectors"
+  },
+  {
+   "s": "L, M, N",
+   "m": "L, M, N",
+   "d": "the coefficients of the second fundamental form, built from the unit normal"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the geodesic radius of a small disc drawn on a surface"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "arc length along a meridian of a surface of revolution"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "the angle around the axis of a surface of revolution"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the radius of a sphere or of the generating circle of a torus"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

@@ -80,6 +80,10 @@ what is not. This is the engineering log; the writing backlog lives in
 
 ## Measured state
 
+**Early snapshot.** These figures date from the first complete build, before the
+writing programme; they are kept as a record, not as current fact. Run
+`make status` for today's sizes.
+
 | | Value |
 |:--|--:|
 | Entries | 256 (16 parts × 16) |

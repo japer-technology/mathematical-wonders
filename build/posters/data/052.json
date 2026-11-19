@@ -7,8 +7,104 @@
  "display": "∫ₐᵇ f′(x)dx = f(b)-f(a)",
  "math": "integral_a^b f'\\(x\\)d x = f\\(b\\)- f\\(a\\)",
  "eq_scale": 1.0,
- "summary": "Differentiation measures local change while integration accumulates it. The fundamental theorem proves that these apparently opposite operations are inverse aspects of one idea.",
- "connection": "instantaneous change ↔ accumulated change.",
+ "summary": "Sweep a vertical line under the parabola $y=x^{2}$ from $0$ to $x$ and track the area it has passed. The area is $x^{3}/3$. Differentiate that and the height of the curve returns, $x^{2}$.",
+ "summaryParts": [
+  {
+   "t": "Sweep a vertical line under the parabola "
+  },
+  {
+   "m": "y=x^(2)",
+   "raw": "y=x^{2}"
+  },
+  {
+   "t": " from "
+  },
+  {
+   "m": "0",
+   "raw": "0"
+  },
+  {
+   "t": " to "
+  },
+  {
+   "m": "x",
+   "raw": "x"
+  },
+  {
+   "t": " and track the area it has passed. The area is "
+  },
+  {
+   "m": "x^(3)/3",
+   "raw": "x^{3}/3"
+  },
+  {
+   "t": ". Differentiate that and the height of the curve returns, "
+  },
+  {
+   "m": "x^(2)",
+   "raw": "x^{2}"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "an accumulated rate ↔ the net change between two endpoints",
+ "connectionParts": [
+  {
+   "t": "an accumulated rate ↔ the net change between two endpoints"
+  }
+ ],
+ "connections": [
+  {
+   "id": "053",
+   "title": "Mean value theorem"
+  },
+  {
+   "id": "056",
+   "title": "Integration by parts"
+  },
+  {
+   "id": "059",
+   "title": "Riemann integral"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "the endpoints of the interval, with a less than b by convention"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the variable of integration, and the upper limit in the accumulation function"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "a dummy variable used for the integration variable when x is the upper limit"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a function differentiable on the interval, whose derivative is being integrated"
+  },
+  {
+   "s": "f'",
+   "m": "f'",
+   "d": "the derivative of f, the integrand on the left-hand side"
+  },
+  {
+   "s": "dx",
+   "m": "d x",
+   "d": "the differential recording the variable of integration and the limiting width of the pieces"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the accumulation function, the integral of f from a to x"
+  }
+ ],
  "discipline": "analysis",
  "book": "256 Mathematical Wonders"
 }

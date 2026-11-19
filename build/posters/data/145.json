@@ -7,8 +7,69 @@
  "display": "P(Ω)=1, P(A)≥0, countable additivity",
  "math": "P\\(Omega\\)= 1\\,P\\(A\\)gt.eq 0\\,upright(\"countable additivity\")",
  "eq_scale": 0.78,
- "summary": "Probability can be built rigorously as a measure on events rather than as vague intuition about chance.",
- "connection": "uncertainty ↔ measure theory.",
+ "summary": "Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third.",
+ "summaryParts": [
+  {
+   "t": "Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third."
+  }
+ ],
+ "connection": "an intuitive notion of chance ↔ a normalised countably additive measure",
+ "connectionParts": [
+  {
+   "t": "an intuitive notion of chance ↔ a normalised countably additive measure"
+  }
+ ],
+ "connections": [
+  {
+   "id": "146",
+   "title": "Bayes’ theorem"
+  },
+  {
+   "id": "147",
+   "title": "Law of total probability"
+  },
+  {
+   "id": "152",
+   "title": "Law of large numbers"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Ω",
+   "m": "Ω",
+   "d": "the sample space, the set of all outcomes under consideration"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the σ-algebra of events, a family of subsets of Ω closed under complement and countable union"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the probability measure, a function from events to real numbers"
+  },
+  {
+   "s": "A, B",
+   "m": "A, B",
+   "d": "events, that is members of F"
+  },
+  {
+   "s": "Aᵢ",
+   "m": "A ᵢ",
+   "d": "a countable family of events, required to be pairwise disjoint when additivity is applied"
+  },
+  {
+   "s": "Aᶜ",
+   "m": "A ᶜ",
+   "d": "the complement of A in Ω, the event that A does not occur"
+  },
+  {
+   "s": "∅",
+   "m": "∅",
+   "d": "the empty event, the subset of Ω containing no outcome"
+  }
+ ],
  "discipline": "probability and statistics",
  "book": "256 Mathematical Wonders"
 }

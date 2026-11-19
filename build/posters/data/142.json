@@ -7,8 +7,69 @@
  "display": "knot → algebraic or polynomial data",
  "math": "",
  "eq_scale": 0.78,
- "summary": "A loop knotted in three-dimensional space can be assigned quantities that remain unchanged under continuous deformation.",
- "connection": "tangled geometry ↔ algebraic fingerprints.",
+ "summary": "A knot has no marked point and no preferred direction, so nothing about it can be measured directly. Pull here, slacken there, and the tangle rearranges itself. The question is whether it can be rearranged into a plain circle.",
+ "summaryParts": [
+  {
+   "t": "A knot has no marked point and no preferred direction, so nothing about it can be measured directly. Pull here, slacken there, and the tangle rearranges itself. The question is whether it can be rearranged into a plain circle."
+  }
+ ],
+ "connection": "a tangled loop ↔ a polynomial that no deformation can alter",
+ "connectionParts": [
+  {
+   "t": "a tangled loop ↔ a polynomial that no deformation can alter"
+  }
+ ],
+ "connections": [
+  {
+   "id": "137",
+   "title": "Fundamental group"
+  },
+  {
+   "id": "138",
+   "title": "Homology"
+  },
+  {
+   "id": "140",
+   "title": "Poincaré duality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "K",
+   "m": "K",
+   "d": "a knot, taken as an ambient isotopy class of embeddings of the circle in three-space"
+  },
+  {
+   "s": "S^1",
+   "m": "S^1",
+   "d": "the circle that is embedded to form the knot"
+  },
+  {
+   "s": "S^3",
+   "m": "S^3",
+   "d": "the three-sphere, the compact space containing the knot, equivalently three-space with one point at infinity added"
+  },
+  {
+   "s": "Δ(t)",
+   "m": "Δ(t)",
+   "d": "the Alexander polynomial, the invariant computed in the demonstration"
+  },
+  {
+   "s": "V(t)",
+   "m": "V(t)",
+   "d": "the Jones polynomial, the invariant that separates a knot from its mirror image"
+  },
+  {
+   "s": "w",
+   "m": "w",
+   "d": "the writhe, the signed count of crossings of an oriented diagram"
+  },
+  {
+   "s": "R_1, R_2, R_3",
+   "m": "R_1, R_2, R_3",
+   "d": "the three Reidemeister moves, the local diagram changes that generate knot equivalence"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

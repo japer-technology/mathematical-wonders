@@ -7,8 +7,64 @@
  "display": "d²x^μ/dτ² + Γ^μ_{αβ}(dx^α/dτ)(dx^β/dτ)=0",
  "math": "d^2 x^mu\\/d tau^2 + Gamma_(alpha beta)^mu\\(d x^alpha\\/d tau\\)\\(d x^beta\\/d tau\\)= 0",
  "eq_scale": 0.78,
- "summary": "A freely moving object follows the straightest possible path through curved spacetime.",
- "connection": "free fall ↔ geometry.",
+ "summary": "The geodesic equation has the shape of Newton’s second law with a term bolted on. That term is built from the Christoffel symbols, and it is not a force.",
+ "summaryParts": [
+  {
+   "t": "The geodesic equation has the shape of Newton’s second law with a term bolted on. That term is built from the Christoffel symbols, and it is not a force."
+  }
+ ],
+ "connection": "free fall ↔ the straightest available path in a curved geometry",
+ "connectionParts": [
+  {
+   "t": "free fall ↔ the straightest available path in a curved geometry"
+  }
+ ],
+ "connections": [
+  {
+   "id": "210",
+   "title": "Spacetime interval"
+  },
+  {
+   "id": "214",
+   "title": "Equivalence principle"
+  },
+  {
+   "id": "216",
+   "title": "Einstein field equations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "xᵘ",
+   "m": "x ᵘ",
+   "d": "the coordinates of an event, with the index mu running from 0 to 3"
+  },
+  {
+   "s": "τ",
+   "m": "τ",
+   "d": "proper time along a timelike worldline, the reading of a clock carried on it"
+  },
+  {
+   "s": "Γᵘ_αβ",
+   "m": "Γ ᵘ_α β",
+   "d": "the Christoffel symbols of the metric, forty independent components in four dimensions"
+  },
+  {
+   "s": "g_μν",
+   "m": "g_μ ν",
+   "d": "the metric tensor, from whose first derivatives the Christoffel symbols are built"
+  },
+  {
+   "s": "α, β",
+   "m": "α, β",
+   "d": "coordinate indices summed from 0 to 3 by the Einstein convention"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "an affine parameter used in place of proper time along a null path"
+  }
+ ],
  "discipline": "relativity and gravitation",
  "book": "256 Mathematical Wonders"
 }

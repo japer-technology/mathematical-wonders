@@ -7,8 +7,64 @@
  "display": "H_k(M) ↔ H^{n-k}(M)",
  "math": "H_k\\(M\\)arrow.l.r H^(n - k)\\(M\\)",
  "eq_scale": 1.0,
- "summary": "On an oriented closed n-dimensional manifold, holes of complementary dimensions are paired in a deep algebraic symmetry.",
- "connection": "different-dimensional topology ↔ duality.",
+ "summary": "On a closed oriented surface, holes come in pairs of complementary dimension. A torus has two independent loops and one cavity; a sphere has no loops and one cavity; a surface of genus two has four loops and one cavity.",
+ "summaryParts": [
+  {
+   "t": "On a closed oriented surface, holes come in pairs of complementary dimension. A torus has two independent loops and one cavity; a sphere has no loops and one cavity; a surface of genus two has four loops and one cavity."
+  }
+ ],
+ "connection": "holes of dimension k ↔ holes of dimension n minus k",
+ "connectionParts": [
+  {
+   "t": "holes of dimension k ↔ holes of dimension n minus k"
+  }
+ ],
+ "connections": [
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "139",
+   "title": "Cohomology"
+  },
+  {
+   "id": "141",
+   "title": "Generalised Stokes theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "M",
+   "m": "M",
+   "d": "a closed connected oriented manifold, the space on which the duality holds"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the dimension of the manifold, a non-negative integer"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "an integer between zero and n, the dimension of the homology group on the left"
+  },
+  {
+   "s": "[M]",
+   "m": "[M]",
+   "d": "the fundamental class, the top-dimensional homology class determined by the orientation"
+  },
+  {
+   "s": "∩",
+   "m": "∩",
+   "d": "the cap product, pairing a cohomology class with a homology class and lowering degree"
+  },
+  {
+   "s": "b_{k}",
+   "m": "b_(k)",
+   "d": "the k-th Betti number, the rank of the free part of the k-th homology group"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

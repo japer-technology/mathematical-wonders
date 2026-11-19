@@ -7,8 +7,84 @@
  "display": "iħ ∂ψ/∂t = Ĥψ",
  "math": "i ℏ partial psi\\/partial t = hat(H) psi",
  "eq_scale": 1.0,
- "summary": "A quantum state evolves according to a linear wave equation whose complex phase is essential to interference.",
- "connection": "complex amplitudes ↔ physical evolution.",
+ "summary": "Newton’s second law answers where a particle will be. The Schrödinger equation answers a different question: how a complex number attached to every point of space changes with time.",
+ "summaryParts": [
+  {
+   "t": "Newton’s second law answers where a particle will be. The Schrödinger equation answers a different question: how a complex number attached to every point of space changes with time."
+  }
+ ],
+ "connection": "the rate of change of a quantum state ↔ its energy operator",
+ "connectionParts": [
+  {
+   "t": "the rate of change of a quantum state ↔ its energy operator"
+  }
+ ],
+ "connections": [
+  {
+   "id": "225",
+   "title": "Planck relation"
+  },
+  {
+   "id": "102",
+   "title": "Eigenvalue equation"
+  },
+  {
+   "id": "236",
+   "title": "Feynman path integral"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the wave function, a complex-valued function of position and time"
+  },
+  {
+   "s": "Ĥ",
+   "m": "Ĥ",
+   "d": "the Hamiltonian operator, which represents the total energy of the system"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, 1.054571817 times ten to the minus 34 joule seconds"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, whose square is minus one"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time"
+  },
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the sum of second partial derivatives in the three spatial directions"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the potential energy as a function of position"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass of the particle"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "an energy eigenvalue of the Hamiltonian"
+  },
+  {
+   "s": "U(t)",
+   "m": "U(t)",
+   "d": "the operator that carries the state from time zero to time t"
+  }
+ ],
  "discipline": "quantum theory",
  "book": "256 Mathematical Wonders"
 }

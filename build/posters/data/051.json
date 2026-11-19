@@ -7,8 +7,83 @@
  "display": "d/dx f(g(x)) = f′(g(x))g′(x)",
  "math": "d\\/d x f\\(g\\(x\\)\\)= f'\\(g\\(x\\)\\)g'\\(x\\)",
  "eq_scale": 0.78,
- "summary": "When one changing quantity depends on another changing quantity, their rates multiply. The effect of a change propagates through layers of dependence.",
- "connection": "nested dependence ↔ multiplied rates.",
+ "summary": "A bicycle transmission is a chain of two multiplications. One turn of the pedals turns the rear wheel three times; one turn of the wheel carries the machine about $2.1$ metres; so one turn of the pedals carries it $6.3$ metres.",
+ "summaryParts": [
+  {
+   "t": "A bicycle transmission is a chain of two multiplications. One turn of the pedals turns the rear wheel three times; one turn of the wheel carries the machine about "
+  },
+  {
+   "m": "2.1",
+   "raw": "2.1"
+  },
+  {
+   "t": " metres; so one turn of the pedals carries it "
+  },
+  {
+   "m": "6.3",
+   "raw": "6.3"
+  },
+  {
+   "t": " metres."
+  }
+ ],
+ "connection": "a chain of dependent rates ↔ one multiplied rate",
+ "connectionParts": [
+  {
+   "t": "a chain of dependent rates ↔ one multiplied rate"
+  }
+ ],
+ "connections": [
+  {
+   "id": "050",
+   "title": "The derivative"
+  },
+  {
+   "id": "054",
+   "title": "Taylor’s theorem"
+  },
+  {
+   "id": "057",
+   "title": "Change of variables and Jacobians"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the outer function, differentiable at the inner value g(x)"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the inner function, differentiable at x"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the variable with respect to which the composite is differentiated"
+  },
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the intermediate value g(x), used when the composite is split into two steps"
+  },
+  {
+   "s": "f'",
+   "m": "f'",
+   "d": "the derivative of the outer function, evaluated at g(x) and not at x"
+  },
+  {
+   "s": "g'",
+   "m": "g'",
+   "d": "the derivative of the inner function, evaluated at x"
+  },
+  {
+   "s": "d/dx",
+   "m": "d/d x",
+   "d": "the operator that differentiates the expression following it with respect to x"
+  }
+ ],
  "discipline": "analysis",
  "book": "256 Mathematical Wonders"
 }

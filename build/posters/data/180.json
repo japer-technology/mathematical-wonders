@@ -7,8 +7,79 @@
  "display": "L G(x,x′)=δ(x-x′)",
  "math": "L G\\(x\\,x'\\)= delta\\(x - x'\\)",
  "eq_scale": 1.0,
- "summary": "If one knows a system’s response to a point source, responses to arbitrary sources can be built by superposition.",
- "connection": "point response ↔ general solution.",
+ "summary": "A point source is an impossibility taken seriously. Put a finite charge into a space of no width and the density is infinite; no function has that graph.",
+ "summaryParts": [
+  {
+   "t": "A point source is an impossibility taken seriously. Put a finite charge into a space of no width and the density is infinite; no function has that graph."
+  }
+ ],
+ "connection": "one point source ↔ the solution for every source",
+ "connectionParts": [
+  {
+   "t": "one point source ↔ the solution for every source"
+  }
+ ],
+ "connections": [
+  {
+   "id": "178",
+   "title": "Laplace transform"
+  },
+  {
+   "id": "181",
+   "title": "Laplace equation"
+  },
+  {
+   "id": "182",
+   "title": "Poisson equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the observation point, where the solution is evaluated"
+  },
+  {
+   "s": "x'",
+   "m": "x'",
+   "d": "the source point, where the delta is concentrated"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "a linear differential operator acting in the observation variable"
+  },
+  {
+   "s": "L^{*}",
+   "m": "L^(*)",
+   "d": "the formal adjoint of L, used in the defining identity for the delta"
+  },
+  {
+   "s": "δ",
+   "m": "δ",
+   "d": "the Dirac delta, a distribution rather than a function, defined by its action on test functions"
+  },
+  {
+   "s": "G(x,x')",
+   "m": "G(x,x')",
+   "d": "the Green's function, the response at x to a unit point source at x prime"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the source density in the equation being solved"
+  },
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the solution of the equation with source f"
+  },
+  {
+   "s": "ξ",
+   "m": "ξ",
+   "d": "the source point in the one-dimensional demonstration"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

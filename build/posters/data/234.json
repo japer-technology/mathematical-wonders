@@ -7,8 +7,79 @@
  "display": "(iγ^μ∂_μ-m)ψ=0",
  "math": "\\(i gamma^mu partial_mu - m\\)psi = 0",
  "eq_scale": 1.0,
- "summary": "Dirac found a relativistic wave equation for electrons that naturally incorporated spin.",
- "connection": "quantum mechanics ↔ special relativity.",
+ "summary": "Schrödinger’s equation is first order in time and second order in space. Relativity treats time and space as coordinates of one object, and an equation that distinguishes them cannot be Lorentz invariant in any transparent way.",
+ "summaryParts": [
+  {
+   "t": "Schrödinger’s equation is first order in time and second order in space. Relativity treats time and space as coordinates of one object, and an equation that distinguishes them cannot be Lorentz invariant in any transparent way."
+  }
+ ],
+ "connection": "a first-order wave equation ↔ spin and antimatter",
+ "connectionParts": [
+  {
+   "t": "a first-order wave equation ↔ spin and antimatter"
+  }
+ ],
+ "connections": [
+  {
+   "id": "235",
+   "title": "Antimatter prediction"
+  },
+  {
+   "id": "233",
+   "title": "Spin–statistics theorem"
+  },
+  {
+   "id": "213",
+   "title": "Relativistic energy–momentum relation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "γ^μ",
+   "m": "γ^μ",
+   "d": "the four Dirac matrices, which anticommute according to the Minkowski metric"
+  },
+  {
+   "s": "∂_μ",
+   "m": "∂_μ",
+   "d": "the four-gradient, the derivative with respect to the spacetime coordinate x to the mu"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the four-component Dirac spinor"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass of the particle described by the field"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, whose square is minus one"
+  },
+  {
+   "s": "x^μ",
+   "m": "x^μ",
+   "d": "the spacetime coordinate, with time as the zeroth component"
+  },
+  {
+   "s": "η^{μν}",
+   "m": "η^(μ ν)",
+   "d": "the Minkowski metric, with signature plus minus minus minus"
+  },
+  {
+   "s": "α, β",
+   "m": "α, β",
+   "d": "the matrices of Dirac’s original form, related to the gamma matrices by gamma zero equals beta and gamma i equals beta alpha i"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the gyromagnetic ratio, equal to two for the Dirac equation at lowest order"
+  }
+ ],
  "discipline": "quantum theory",
  "book": "256 Mathematical Wonders"
 }

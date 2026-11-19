@@ -7,8 +7,79 @@
  "display": "self-adjoint operator ⇒ orthogonal eigenbasis",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A symmetric or self-adjoint linear operator can be decomposed into mutually perpendicular eigen-directions.",
- "connection": "operator ↔ independent modes.",
+ "summary": "Set a rigid body spinning. It turns steadily about some axes and wobbles about others, and the steady axes are perpendicular to one another.",
+ "summaryParts": [
+  {
+   "t": "Set a rigid body spinning. It turns steadily about some axes and wobbles about others, and the steady axes are perpendicular to one another."
+  }
+ ],
+ "connection": "symmetry of an operator ↔ perpendicular directions it cannot mix",
+ "connectionParts": [
+  {
+   "t": "symmetry of an operator ↔ perpendicular directions it cannot mix"
+  }
+ ],
+ "connections": [
+  {
+   "id": "102",
+   "title": "Eigenvalue equation"
+  },
+  {
+   "id": "108",
+   "title": "Singular value decomposition"
+  },
+  {
+   "id": "109",
+   "title": "Principal component analysis"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the finite-dimensional inner-product space on which the operator acts"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "a self-adjoint linear operator on V"
+  },
+  {
+   "s": "T^{*}",
+   "m": "T^(*)",
+   "d": "the adjoint of T, defined by the inner product"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "a real symmetric matrix representing T in an orthonormal basis"
+  },
+  {
+   "s": "λ_i",
+   "m": "λ_i",
+   "d": "the i-th eigenvalue of T, all of them real"
+  },
+  {
+   "s": "v_i",
+   "m": "v_i",
+   "d": "the i-th eigenvector, with Tv_i equal to λ_i v_i"
+  },
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "the orthogonal matrix whose columns are the orthonormal eigenvectors"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "the diagonal matrix of eigenvalues"
+  },
+  {
+   "s": "δ_{ij}",
+   "m": "δ_(i j)",
+   "d": "the Kronecker delta, one when i equals j and zero otherwise"
+  }
+ ],
  "discipline": "linear algebra",
  "book": "256 Mathematical Wonders"
 }

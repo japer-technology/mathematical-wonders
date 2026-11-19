@@ -7,8 +7,84 @@
  "display": "∇²φ=f",
  "math": "nabla^2 phi = f",
  "eq_scale": 1.0,
- "summary": "When sources are present, they appear as the Laplacian of a potential. The geometry of a field is therefore tied directly to the distribution creating it.",
- "connection": "sources ↔ fields.",
+ "summary": "Laplace’s equation forbids interior peaks. Its solutions are averages of their surroundings, so a maximum in the middle of a region is impossible unless the function is constant.",
+ "summaryParts": [
+  {
+   "t": "Laplace’s equation forbids interior peaks. Its solutions are averages of their surroundings, so a maximum in the middle of a region is impossible unless the function is constant."
+  }
+ ],
+ "connection": "a distribution of source ↔ the curvature of a potential",
+ "connectionParts": [
+  {
+   "t": "a distribution of source ↔ the curvature of a potential"
+  }
+ ],
+ "connections": [
+  {
+   "id": "180",
+   "title": "Green’s functions"
+  },
+  {
+   "id": "181",
+   "title": "Laplace equation"
+  },
+  {
+   "id": "204",
+   "title": "Gauss’s law"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "the potential, a scalar field whose curvature encodes the source"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the source density, given in advance and measured per unit volume"
+  },
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the divergence of the gradient"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "charge density in electrostatics, or mass density in gravitation"
+  },
+  {
+   "s": "ε₀",
+   "m": "ε ₀",
+   "d": "the permittivity of free space in the electrostatic convention"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "Newton’s constant of gravitation"
+  },
+  {
+   "s": "q",
+   "m": "q",
+   "d": "a point charge, the source of the Coulomb potential"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "distance from a point source"
+  },
+  {
+   "s": "x, x'",
+   "m": "x, x'",
+   "d": "the field point and the source point, vectors in three dimensions"
+  },
+  {
+   "s": "δ",
+   "m": "δ",
+   "d": "the Dirac delta, a distribution describing a source concentrated at a point"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

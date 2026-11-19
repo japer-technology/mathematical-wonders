@@ -7,8 +7,54 @@
  "display": "a²+b²=c²",
  "math": "a^2 + b^2 = c^2",
  "eq_scale": 1.0,
- "summary": "For a right triangle, the square on the hypotenuse equals the sum of the squares on the other two sides. Distance in flat Euclidean space is therefore encoded algebraically.",
- "connection": "geometry ↔ algebra.",
+ "summary": "Three rods of length 3, 4 and 5 close into a triangle with a square corner. Draw the square on each edge and the two smaller ones together hold exactly as much area as the largest. The right angle was the only input;",
+ "summaryParts": [
+  {
+   "t": "Three rods of length 3, 4 and 5 close into a triangle with a square corner. Draw the square on each edge and the two smaller ones together hold exactly as much area as the largest. The right angle was the only input;"
+  }
+ ],
+ "connection": "a square corner ↔ an equation between three areas",
+ "connectionParts": [
+  {
+   "t": "a square corner ↔ an equation between three areas"
+  }
+ ],
+ "connections": [
+  {
+   "id": "034",
+   "title": "Euclid’s parallel postulate"
+  },
+  {
+   "id": "036",
+   "title": "Law of cosines"
+  },
+  {
+   "id": "042",
+   "title": "Spherical law of cosines"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "the lengths of the two legs, the sides meeting at the right angle"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the length of the hypotenuse, the side opposite the right angle"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the length of the altitude dropped from the right angle to the hypotenuse"
+  },
+  {
+   "s": "p, q",
+   "m": "p, q",
+   "d": "the lengths of the two segments into which that altitude divides the hypotenuse"
+  }
+ ],
  "discipline": "geometry",
  "book": "256 Mathematical Wonders"
 }

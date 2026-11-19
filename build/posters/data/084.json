@@ -7,8 +7,106 @@
  "display": "x mod coprime moduli ↔ unique x mod their product",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A collection of compatible remainder conditions can be assembled into a single solution modulo the product of the moduli.",
- "connection": "local modular data ↔ one global integer.",
+ "summary": "A single integer modulo $105$ has $105$ possible values. Three remainders — modulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations.",
+ "summaryParts": [
+  {
+   "t": "A single integer modulo "
+  },
+  {
+   "m": "105",
+   "raw": "105"
+  },
+  {
+   "t": " has "
+  },
+  {
+   "m": "105",
+   "raw": "105"
+  },
+  {
+   "t": " possible values. Three remainders — modulo "
+  },
+  {
+   "m": "3",
+   "raw": "3"
+  },
+  {
+   "t": ", "
+  },
+  {
+   "m": "5",
+   "raw": "5"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "7",
+   "raw": "7"
+  },
+  {
+   "t": " — have "
+  },
+  {
+   "m": "3 dot 5 dot 7=105",
+   "raw": "3\\cdot5\\cdot7=105"
+  },
+  {
+   "t": " possible combinations."
+  }
+ ],
+ "connection": "several remainders ↔ one integer modulo the product",
+ "connectionParts": [
+  {
+   "t": "several remainders ↔ one integer modulo the product"
+  }
+ ],
+ "connections": [
+  {
+   "id": "081",
+   "title": "Modular arithmetic"
+  },
+  {
+   "id": "083",
+   "title": "Euler’s theorem"
+  },
+  {
+   "id": "020",
+   "title": "Lagrange interpolation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the unknown integer, determined modulo M rather than as an integer"
+  },
+  {
+   "s": "m_i",
+   "m": "m_i",
+   "d": "the i-th modulus, a positive integer; the moduli are pairwise coprime"
+  },
+  {
+   "s": "a_i",
+   "m": "a_i",
+   "d": "the prescribed remainder modulo the modulus m_i"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the product of all the moduli"
+  },
+  {
+   "s": "M_i",
+   "m": "M_i",
+   "d": "the cofactor M divided by m_i"
+  },
+  {
+   "s": "Φ",
+   "m": "Φ",
+   "d": "the map from a residue modulo M to the tuple of its residues modulo each m_i"
+  }
+ ],
  "discipline": "number theory",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,54 @@
  "display": "A=√[s(s-a)(s-b)(s-c)]",
  "math": "A = sqrt(s\\(s - a\\)\\(s - b\\)\\(s - c\\))",
  "eq_scale": 1.0,
- "summary": "The area of a triangle can be calculated from its three side lengths alone, without first knowing an altitude or any angle.",
- "connection": "boundary lengths ↔ enclosed area.",
+ "summary": "A triangle built from three rigid rods cannot change its shape. Push a corner and the whole figure turns; nothing else moves, because the three lengths leave no freedom.",
+ "summaryParts": [
+  {
+   "t": "A triangle built from three rigid rods cannot change its shape. Push a corner and the whole figure turns; nothing else moves, because the three lengths leave no freedom."
+  }
+ ],
+ "connection": "three edge lengths ↔ the enclosed area",
+ "connectionParts": [
+  {
+   "t": "three edge lengths ↔ the enclosed area"
+  }
+ ],
+ "connections": [
+  {
+   "id": "033",
+   "title": "Pythagorean theorem"
+  },
+  {
+   "id": "036",
+   "title": "Law of cosines"
+  },
+  {
+   "id": "035",
+   "title": "Law of sines"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the area of the triangle in square units"
+  },
+  {
+   "s": "a, b, c",
+   "m": "a, b, c",
+   "d": "the side lengths, with a opposite the vertex A by convention"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "the semiperimeter, half the sum of the three sides, so 2s equals a plus b plus c"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the inradius, the radius of the circle inscribed in the triangle"
+  }
+ ],
  "discipline": "geometry",
  "book": "256 Mathematical Wonders"
 }

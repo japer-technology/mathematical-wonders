@@ -7,8 +7,80 @@
  "display": "(x+y)ⁿ = Σ C(n,k)x^{n-k}yᵏ",
  "math": "\\(x + y\\)^n = sum C\\(n\\,k\\)x^(n - k) y^k",
  "eq_scale": 1.0,
- "summary": "The coefficients in an algebraic expansion are exactly the numbers that count ways of choosing objects. Algebra and combinatorics therefore meet inside a familiar power.",
- "connection": "polynomial expansion ↔ counting.",
+ "summary": "Multiply five copies of $(x+y)$ together and collect the terms. The coefficient of $x^{3}y^{2}$ comes out as $10$, and the multiplication itself gives no hint of where that number came from.",
+ "summaryParts": [
+  {
+   "t": "Multiply five copies of "
+  },
+  {
+   "m": "(x+y)",
+   "raw": "(x+y)"
+  },
+  {
+   "t": " together and collect the terms. The coefficient of "
+  },
+  {
+   "m": "x^(3)y^(2)",
+   "raw": "x^{3}y^{2}"
+  },
+  {
+   "t": " comes out as "
+  },
+  {
+   "m": "10",
+   "raw": "10"
+  },
+  {
+   "t": ", and the multiplication itself gives no hint of where that number came from."
+  }
+ ],
+ "connection": "a power of a sum ↔ a count of subsets",
+ "connectionParts": [
+  {
+   "t": "a power of a sum ↔ a count of subsets"
+  }
+ ],
+ "connections": [
+  {
+   "id": "013",
+   "title": "Pascal’s triangle"
+  },
+  {
+   "id": "025",
+   "title": "Vandermonde’s identity"
+  },
+  {
+   "id": "022",
+   "title": "Generating functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x, y",
+   "m": "x, y",
+   "d": "the two terms of the binomial, treated as commuting numbers, indeterminates or ring elements"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the exponent, a non-negative integer equal to the number of factors"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the index of summation, equal to the exponent of y in each term"
+  },
+  {
+   "s": "C(n,k)",
+   "m": "C(n,k)",
+   "d": "the binomial coefficient, the number of k-element subsets of an n-element set"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "summation over the integer index k from 0 to n"
+  }
+ ],
  "discipline": "foundations of mathematics",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,69 @@
  "display": "Hₙ(X)",
  "math": "H_n\\(X\\)",
  "eq_scale": 1.0,
- "summary": "Homology assigns algebraic groups to a space that count and classify holes in different dimensions.",
- "connection": "geometric holes ↔ algebra.",
+ "summary": "Take the surface of a tetrahedron: four triangles, six edges, four corners. Ask how many holes it has, and the question sounds as though it needs a picture and a judgement. It does not.",
+ "summaryParts": [
+  {
+   "t": "Take the surface of a tetrahedron: four triangles, six edges, four corners. Ask how many holes it has, and the question sounds as though it needs a picture and a judgement. It does not."
+  }
+ ],
+ "connection": "closed loops that do not bound ↔ integer linear algebra",
+ "connectionParts": [
+  {
+   "t": "closed loops that do not bound ↔ integer linear algebra"
+  }
+ ],
+ "connections": [
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "137",
+   "title": "Fundamental group"
+  },
+  {
+   "id": "140",
+   "title": "Poincaré duality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a topological space, described by a chosen decomposition into cells or simplices"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a non-negative integer, the dimension of the chains being considered"
+  },
+  {
+   "s": "C_{n}",
+   "m": "C_(n)",
+   "d": "the abelian group of n-chains, formal sums of n-dimensional pieces with integer coefficients"
+  },
+  {
+   "s": "∂",
+   "m": "∂",
+   "d": "the boundary homomorphism, lowering dimension by one and satisfying partial composed with partial equals zero"
+  },
+  {
+   "s": "Z_{n}",
+   "m": "Z_(n)",
+   "d": "the group of n-cycles, the kernel of the boundary map"
+  },
+  {
+   "s": "B_{n}",
+   "m": "B_(n)",
+   "d": "the group of n-boundaries, the image of the boundary map from one dimension higher"
+  },
+  {
+   "s": "b_{n}",
+   "m": "b_(n)",
+   "d": "the n-th Betti number, the rank of the free part of the n-th homology group"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

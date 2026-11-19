@@ -1,7 +1,7 @@
 # Start here
 
-This repository is the book and the workshop that produces it. The mission brief
-is `README.md`; this page is the map.
+This repository is the book and the workshop that produces it. This page is the
+map; the original brief is [`brief.md`](brief.md).
 
 ## Read in this order
 
@@ -11,11 +11,11 @@ is `README.md`; this page is the map.
 | [`01-architecture.md`](01-architecture.md) | How the system works and why these tools were chosen |
 | [`02-style-guide.md`](02-style-guide.md) | The editorial standard: voice, structure, accuracy, citation |
 | [`03-publishing.md`](03-publishing.md) | What each output is, which standards are actually met, printer profiles |
-| [`04-editorial-status.md`](04-editorial-status.md) | The 1,529 recorded gaps, priorities, and what needs the author |
+| [`04-editorial-status.md`](04-editorial-status.md) | The gap register as it stood before the writing programme (snapshot, 29 October 2026) |
 | [`05-progress.md`](05-progress.md) | What was built, phase by phase, and what is deliberately unfinished |
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
 | [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |
-| [`08-corpus-enhancement-plan.md`](08-corpus-enhancement-plan.md) | Proposed research, writing and review programme for bringing every entry to exemplar depth |
+| [`08-corpus-enhancement-plan.md`](08-corpus-enhancement-plan.md) | The proposal that produced the current entries — superseded, kept as a record |
 | [`10-web-and-views.md`](10-web-and-views.md) | The view layer: entry and part pages, citations, sitemap, search index, dataset — and how to add a view |
 | [`brainstorm/00-overview.md`](brainstorm/00-overview.md) | What the programme is: digital resources first, with the few print-form changes priced separately |
 | [`brainstorm/plan.md`](brainstorm/plan.md) | **The programme that sequences all of it**: augment the record, compile the views, with gates and costs |
@@ -26,9 +26,9 @@ is `README.md`; this page is the map.
 
 ```bash
 make setup      # once: Python environment, pinned dependencies, Word styles
-make proof ID=067   # one wonder, real page design, ~1.5 s
+make proof ID=067   # one wonder, real page design, ~3 s
 make status     # what exists, and how big it is
-make validate   # 1,295 checks: structure, notation, references, records, artefacts
+make validate   # 1,293 checks: structure, notation, references, records, artefacts
 make all        # every publication format
 ```
 
@@ -45,6 +45,7 @@ an exact equivalent if you would rather not install it:
 | `make web` | `python wonders.py build web` |
 | `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,square --formats pdf,svg,png` |
 | `make status` | `python wonders.py status` |
+| `make app-check` | `python tools/check_app.py` (needs Chrome, Chromium or Edge) |
 
 Typst and Pandoc must be on `PATH` (both install with `winget`: `Typst.Typst`,
 `JohnMacFarlane.Pandoc`).
@@ -69,7 +70,7 @@ build/reports/   validation report
 2. **`archive/original-import/` is the author's manuscripts, byte-identical.**
    A validator check proves the migrated text still matches it paragraph by
    paragraph, and fails the build if it stops.
-3. **Every wonder is now at the intended standard** — 256 entries, 283,994 words,
+3. **Every wonder is now at the intended standard** — 256 entries, 284,286 words,
    ten sections each, all `draft` pending independent review. What comes next is
    the record layer described in `brainstorm/plan.md`, which turns those facts
    into pages, timelines, plates and a dataset without re-authoring them.

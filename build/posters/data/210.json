@@ -7,8 +7,81 @@
  "display": "s²=c²t²-x²-y²-z²",
  "math": "s^2 = c^2 t^2 - x^2 - y^2 - z^2",
  "eq_scale": 1.0,
- "summary": "Observers can disagree about distances and elapsed times yet agree on a combined spacetime interval.",
- "connection": "relative space/time measurements ↔ invariant geometry.",
+ "summary": "A flash of light expands as a sphere. Every inertial observer sees a sphere, centred on the emission point, growing at $c$. That is already odd.",
+ "summaryParts": [
+  {
+   "t": "A flash of light expands as a sphere. Every inertial observer sees a sphere, centred on the emission point, growing at "
+  },
+  {
+   "m": "c",
+   "raw": "c"
+  },
+  {
+   "t": ". That is already odd."
+  }
+ ],
+ "connection": "disagreement about space and time ↔ one agreed number",
+ "connectionParts": [
+  {
+   "t": "disagreement about space and time ↔ one agreed number"
+  }
+ ],
+ "connections": [
+  {
+   "id": "209",
+   "title": "Lorentz transformation"
+  },
+  {
+   "id": "211",
+   "title": "Time dilation and length contraction"
+  },
+  {
+   "id": "218",
+   "title": "Gravitational time dilation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "s²",
+   "m": "s ²",
+   "d": "the squared interval between two events, in square metres"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum, which converts a time difference into a length"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the time coordinate in seconds, measured from the first event"
+  },
+  {
+   "s": "x, y, z",
+   "m": "x, y, z",
+   "d": "Cartesian spatial coordinates in metres, measured from the first event"
+  },
+  {
+   "s": "τ",
+   "m": "τ",
+   "d": "proper time, the reading of a clock carried between the two events"
+  },
+  {
+   "s": "Δ",
+   "m": "Δ",
+   "d": "the difference of a coordinate between two general events, as in Δt or Δx"
+  },
+  {
+   "s": "γ, β",
+   "m": "γ, β",
+   "d": "the Lorentz factor and the ratio v/c, used in the boost that tests invariance"
+  },
+  {
+   "s": "gμν",
+   "m": "g μ ν",
+   "d": "the metric tensor, which replaces the constant coefficients when spacetime is curved"
+  }
+ ],
  "discipline": "relativity and gravitation",
  "book": "256 Mathematical Wonders"
 }

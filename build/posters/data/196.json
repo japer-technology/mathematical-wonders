@@ -7,8 +7,104 @@
  "display": "total energy = constant in an isolated system",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Energy changes form—motion, heat, chemical, field energy—but the total remains constant in an isolated system.",
- "connection": "many physical forms ↔ one conserved quantity.",
+ "summary": "A pendulum set swinging in a closed room slows and stops. Nothing has left the room.",
+ "summaryParts": [
+  {
+   "t": "A pendulum set swinging in a closed room slows and stops. Nothing has left the room."
+  }
+ ],
+ "connection": "motion, heat and field energy ↔ one conserved total",
+ "connectionParts": [
+  {
+   "t": "motion, heat and field energy ↔ one conserved total"
+  }
+ ],
+ "connections": [
+  {
+   "id": "195",
+   "title": "Kepler’s third law"
+  },
+  {
+   "id": "197",
+   "title": "Conservation of momentum"
+  },
+  {
+   "id": "202",
+   "title": "Noether’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the total energy of the system in joules"
+  },
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the kinetic energy, one half m v squared, in joules"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "the potential energy, a function of position whose gradient gives the force"
+  },
+  {
+   "s": "W",
+   "m": "W",
+   "d": "the work done by a force along a path, the integral of force with respect to displacement"
+  },
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "the heat transferred into or out of the system"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass in kilograms"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the speed in metres per second"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the displacement along the line of motion, in metres"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "the integration variable along the path, a dummy name for position"
+  },
+  {
+   "s": "ẋ, ẍ",
+   "m": "ẋ, ẍ",
+   "d": "the first and second time derivatives of x, that is velocity and acceleration"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the force in newtons"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the gravitational field strength at the Earth’s surface, about 9.81 metres per second squared"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "a height in metres"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the time in seconds"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

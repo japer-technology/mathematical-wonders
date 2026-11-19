@@ -7,8 +7,69 @@
  "display": "finite control + tape + read/write head",
  "math": "",
  "eq_scale": 0.78,
- "summary": "A remarkably simple abstract machine can model any ordinary algorithmic computation. Complexity arises not from elaborate machinery but from symbolic rules and memory.",
- "connection": "mechanical procedure ↔ universal computation.",
+ "summary": "The machine has no arithmetic. It reads the symbol under its head, replaces it, moves one square, and changes state. That is the whole repertoire. It cannot add, compare, index an array or store a variable.",
+ "summaryParts": [
+  {
+   "t": "The machine has no arithmetic. It reads the symbol under its head, replaces it, moves one square, and changes state. That is the whole repertoire. It cannot add, compare, index an array or store a variable."
+  }
+ ],
+ "connection": "a finite rule table ↔ any effective computation",
+ "connectionParts": [
+  {
+   "t": "a finite rule table ↔ any effective computation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "171",
+   "title": "Church–Turing thesis"
+  },
+  {
+   "id": "172",
+   "title": "Halting problem"
+  },
+  {
+   "id": "175",
+   "title": "Kolmogorov complexity"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "the finite set of states of the control unit"
+  },
+  {
+   "s": "Γ",
+   "m": "Γ",
+   "d": "the finite tape alphabet, which includes a blank symbol for unwritten cells"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "the input alphabet, the symbols allowed in the initial written string"
+  },
+  {
+   "s": "δ",
+   "m": "δ",
+   "d": "the transition rule that maps a state and a read symbol to a new state, a written symbol and a direction"
+  },
+  {
+   "s": "L, R",
+   "m": "L, R",
+   "d": "the two directions in which the head may move, one square per step"
+  },
+  {
+   "s": "q₀",
+   "m": "q ₀",
+   "d": "the designated start state"
+  },
+  {
+   "s": "configuration",
+   "m": "c o n f i g u r a t i o n",
+   "d": "the complete instantaneous description of the machine, namely its state, its tape contents and the head position"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

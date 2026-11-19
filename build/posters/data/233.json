@@ -7,8 +7,81 @@
  "display": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A particle’s intrinsic spin determines whether many identical particles may share a state or must obey exclusion.",
- "connection": "relativistic quantum symmetry ↔ collective particle behaviour.",
+ "summary": "Spin is angular momentum, measured in units of $\\hbar$ and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state.",
+ "summaryParts": [
+  {
+   "t": "Spin is angular momentum, measured in units of "
+  },
+  {
+   "m": "planck",
+   "raw": "\\hbar"
+  },
+  {
+   "t": " and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state."
+  }
+ ],
+ "connection": "a particle’s spin ↔ whether it may share a quantum state",
+ "connectionParts": [
+  {
+   "t": "a particle’s spin ↔ whether it may share a quantum state"
+  }
+ ],
+ "connections": [
+  {
+   "id": "232",
+   "title": "Pauli exclusion principle"
+  },
+  {
+   "id": "234",
+   "title": "Dirac equation"
+  },
+  {
+   "id": "245",
+   "title": "Partition function"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "s",
+   "m": "s",
+   "d": "the spin quantum number, so that the spin angular momentum has magnitude square root of s times s plus one, times h bar"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the exchange operator that swaps the labels of two identical particles"
+  },
+  {
+   "s": "η",
+   "m": "η",
+   "d": "the eigenvalue of the exchange operator, plus one for bosons and minus one for fermions"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the quantum field, evaluated at spacetime points in the locality condition"
+  },
+  {
+   "s": "x, y",
+   "m": "x, y",
+   "d": "spacetime points at which the field or its commutator is evaluated"
+  },
+  {
+   "s": "[ , ]",
+   "m": "[ , ]",
+   "d": "the commutator of two field operators, used for integer-spin fields"
+  },
+  {
+   "s": "{ , }",
+   "m": "",
+   "d": "the anticommutator of two field operators, used for half-integer-spin fields"
+  },
+  {
+   "s": "J",
+   "m": "J",
+   "d": "the rotational quantum number of the hydrogen molecule, restricted to odd or even values by the nuclear spin state"
+  }
+ ],
  "discipline": "quantum theory",
  "book": "256 Mathematical Wonders"
 }

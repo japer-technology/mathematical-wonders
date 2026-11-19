@@ -7,8 +7,86 @@
  "display": "polynomial roots ↔ symmetry group",
  "math": "",
  "eq_scale": 0.78,
- "summary": "A polynomial’s solvability by radicals is governed not by clever manipulation of coefficients but by the symmetry group of its roots.",
- "connection": "equations ↔ symmetry.",
+ "summary": "The polynomial $x^{3}-2$ has three roots and only one is real. No equation with rational coefficients can single out the real root from the other two: any statement true of one is true of all three.",
+ "summaryParts": [
+  {
+   "t": "The polynomial "
+  },
+  {
+   "m": "x^(3)-2",
+   "raw": "x^{3}-2"
+  },
+  {
+   "t": " has three roots and only one is real. No equation with rational coefficients can single out the real root from the other two: any statement true of one is true of all three."
+  }
+ ],
+ "connection": "the roots of a polynomial ↔ the group of their admissible permutations",
+ "connectionParts": [
+  {
+   "t": "the roots of a polynomial ↔ the group of their admissible permutations"
+  }
+ ],
+ "connections": [
+  {
+   "id": "116",
+   "title": "Orbit–stabiliser theorem"
+  },
+  {
+   "id": "122",
+   "title": "Finite fields"
+  },
+  {
+   "id": "125",
+   "title": "Abel–Ruffini theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the base field, whose elements are treated as known"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the larger field containing all the roots being studied"
+  },
+  {
+   "s": "L/K",
+   "m": "L/K",
+   "d": "the extension, read L over K, with L containing K"
+  },
+  {
+   "s": "Gal(L/K)",
+   "m": "G a l(L/K)",
+   "d": "the Galois group, the field automorphisms of L that fix every element of K"
+  },
+  {
+   "s": "[L:K]",
+   "m": "[L:K]",
+   "d": "the degree of the extension, the dimension of L as a vector space over K"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "an intermediate field with K contained in M contained in L"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "a subgroup of the Galois group"
+  },
+  {
+   "s": "L^{H}",
+   "m": "L^(H)",
+   "d": "the fixed field of H, the elements of L that every automorphism in H leaves alone"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "a primitive cube root of unity, satisfying omega squared plus omega plus one equals zero"
+  }
+ ],
  "discipline": "abstract algebra",
  "book": "256 Mathematical Wonders"
 }

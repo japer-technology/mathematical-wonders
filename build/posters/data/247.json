@@ -7,8 +7,89 @@
  "display": "P/A=σT⁴",
  "math": "P\\/A = sigma T^4",
  "eq_scale": 1.0,
- "summary": "The total thermal radiation emitted by an ideal black body rises as the fourth power of absolute temperature.",
- "connection": "temperature ↔ radiated power.",
+ "summary": "Iron pulled from a forge glows dull red at 900 K and white at 2800 K. The light shifts colour, and the total power leaving each square metre rises by two orders of magnitude as the temperature triples.",
+ "summaryParts": [
+  {
+   "t": "Iron pulled from a forge glows dull red at 900 K and white at 2800 K. The light shifts colour, and the total power leaving each square metre rises by two orders of magnitude as the temperature triples."
+  }
+ ],
+ "connection": "surface temperature ↔ the power a surface radiates",
+ "connectionParts": [
+  {
+   "t": "surface temperature ↔ the power a surface radiates"
+  }
+ ],
+ "connections": [
+  {
+   "id": "245",
+   "title": "Partition function"
+  },
+  {
+   "id": "225",
+   "title": "Planck relation"
+  },
+  {
+   "id": "223",
+   "title": "Bekenstein–Hawking entropy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "P",
+   "m": "P",
+   "d": "total power radiated by the body, in watts"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "emitting surface area, in square metres, so that P/A is a flux"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "thermodynamic temperature of the body in kelvin"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the Stefan–Boltzmann constant, 5.670374419 times ten to the minus eight in SI units"
+  },
+  {
+   "s": "ε",
+   "m": "ε",
+   "d": "emissivity of a real surface, between zero and one, replacing one for a black body"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "Planck’s constant, appearing in the spectral distribution that is integrated"
+  },
+  {
+   "s": "k_B",
+   "m": "k_B",
+   "d": "Boltzmann’s constant, which sets the thermal energy scale"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "speed of light in vacuum"
+  },
+  {
+   "s": "ν",
+   "m": "ν",
+   "d": "frequency of the radiation, in hertz"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the dimensionless ratio h times nu divided by k_B times T"
+  },
+  {
+   "s": "u",
+   "m": "u",
+   "d": "energy density of the radiation field inside a cavity at temperature T"
+  }
+ ],
  "discipline": "statistical mechanics and complexity",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,74 @@
  "display": "Δx Δp ≥ ħ/2",
  "math": "Delta x Delta p gt.eq ℏ\\/2",
  "eq_scale": 1.0,
- "summary": "Position and momentum cannot simultaneously possess arbitrarily sharp distributions in a quantum state.",
- "connection": "precision in one observable ↔ uncertainty in another.",
+ "summary": "An electron confined to a region the size of an atom cannot be at rest. Narrow the region and its momentum must spread more widely; there is a floor on the product of the two spreads, fixed at half the reduced Planck constant.",
+ "summaryParts": [
+  {
+   "t": "An electron confined to a region the size of an atom cannot be at rest. Narrow the region and its momentum must spread more widely; there is a floor on the product of the two spreads, fixed at half the reduced Planck constant."
+  }
+ ],
+ "connection": "sharpness in position ↔ spread in momentum",
+ "connectionParts": [
+  {
+   "t": "sharpness in position ↔ spread in momentum"
+  }
+ ],
+ "connections": [
+  {
+   "id": "231",
+   "title": "Canonical commutation relation"
+  },
+  {
+   "id": "167",
+   "title": "Fourier transform"
+  },
+  {
+   "id": "226",
+   "title": "de Broglie wavelength"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Δx",
+   "m": "Δ x",
+   "d": "the standard deviation of position in the state being described"
+  },
+  {
+   "s": "Δp",
+   "m": "Δ p",
+   "d": "the standard deviation of momentum in the same state"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, 1.054571817 times ten to the minus 34 joule seconds"
+  },
+  {
+   "s": "[x̂, p̂]",
+   "m": "[x̂, p̂]",
+   "d": "the commutator of the position and momentum operators, equal to i h bar"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the width parameter of a Gaussian wave packet, equal to its position spread"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the wave function of the state"
+  },
+  {
+   "s": "ΔE",
+   "m": "Δ E",
+   "d": "the standard deviation of energy in a state"
+  },
+  {
+   "s": "Δt",
+   "m": "Δ t",
+   "d": "a time scale for change, not an operator standard deviation"
+  }
+ ],
  "discipline": "quantum theory",
  "book": "256 Mathematical Wonders"
 }

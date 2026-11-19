@@ -7,8 +7,69 @@
  "display": "closed surfaces = sphere with handles or nonorientable analogues",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Every compact connected surface can be reduced to a remarkably short list determined by orientability and a number of handles or cross-caps.",
- "connection": "all possible surfaces ↔ simple classification.",
+ "summary": "A teacup and a doughnut are the same object to a topologist. Less often said is that the doughnut exhausts its category: every closed surface with one hole is a torus.",
+ "summaryParts": [
+  {
+   "t": "A teacup and a doughnut are the same object to a topologist. Less often said is that the doughnut exhausts its category: every closed surface with one hole is a torus."
+  }
+ ],
+ "connection": "every closed surface ↔ one point on a two-entry list",
+ "connectionParts": [
+  {
+   "t": "every closed surface ↔ one point on a two-entry list"
+  }
+ ],
+ "connections": [
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "131",
+   "title": "Gauss–Bonnet theorem"
+  },
+  {
+   "id": "144",
+   "title": "Poincaré conjecture and Ricci flow"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S_g",
+   "m": "S_g",
+   "d": "the orientable closed surface of genus g, a sphere with g handles attached"
+  },
+  {
+   "s": "N_k",
+   "m": "N_k",
+   "d": "the non-orientable closed surface formed from a sphere by attaching k cross-caps"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the genus, the number of handles, a non-negative integer"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the cross-cap number, a positive integer counting the Möbius bands glued in"
+  },
+  {
+   "s": "χ",
+   "m": "χ",
+   "d": "the Euler characteristic, vertices minus edges plus faces of any triangulation"
+  },
+  {
+   "s": "#",
+   "m": "",
+   "d": "connected sum, the operation of removing a disc from each surface and gluing along the two new boundary circles"
+  },
+  {
+   "s": "∂",
+   "m": "∂",
+   "d": "the boundary of a surface, a union of circles for a compact surface"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

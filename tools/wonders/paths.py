@@ -30,6 +30,7 @@ OUT = {
     "machine": BUILD / "machine",
     "typst": BUILD / "typst",
     "proof": BUILD / "proof",
+    "qr": BUILD / "qr",
 }
 
 ARCHIVE = ROOT / "archive" / "original-import"

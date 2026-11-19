@@ -7,8 +7,69 @@
  "display": "∂u/∂t=α∇²u",
  "math": "partial u\\/partial t = alpha nabla^2 u",
  "eq_scale": 1.0,
- "summary": "Temperature changes according to how much a point differs from its surroundings. Local imbalance is smoothed away over time.",
- "connection": "local diffusion ↔ global smoothing.",
+ "summary": "Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome.",
+ "summaryParts": [
+  {
+   "t": "Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome."
+  }
+ ],
+ "connection": "local imbalance ↔ smoothing at a rate fixed by wavelength",
+ "connectionParts": [
+  {
+   "t": "local imbalance ↔ smoothing at a rate fixed by wavelength"
+  }
+ ],
+ "connections": [
+  {
+   "id": "181",
+   "title": "Laplace equation"
+  },
+  {
+   "id": "184",
+   "title": "Wave equation"
+  },
+  {
+   "id": "180",
+   "title": "Green’s functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the temperature, or another diffusing quantity, at position x and time t"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time, the single independent variable that the equation is first order in"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "position in space, a vector in two or three dimensions and a single coordinate on a rod"
+  },
+  {
+   "s": "α",
+   "m": "α",
+   "d": "the thermal diffusivity of the material, in square metres per second, assumed constant"
+  },
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the sum of the second partial derivatives in the spatial variables"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the wavenumber of a sinusoidal temperature profile, in radians per metre"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the length of the insulated rod in the worked example"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

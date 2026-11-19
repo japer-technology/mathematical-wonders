@@ -7,8 +7,94 @@
  "display": "Σp = constant",
  "math": "sum p = upright(\"constant\")",
  "eq_scale": 1.0,
- "summary": "In an isolated system, the vector sum of momentum does not change even while objects collide and exchange motion.",
- "connection": "interaction ↔ invariant total motion.",
+ "summary": "Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound.",
+ "summaryParts": [
+  {
+   "t": "Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound."
+  }
+ ],
+ "connection": "internal forces ↔ an unchanging total motion",
+ "connectionParts": [
+  {
+   "t": "internal forces ↔ an unchanging total motion"
+  }
+ ],
+ "connections": [
+  {
+   "id": "196",
+   "title": "Conservation of energy"
+  },
+  {
+   "id": "198",
+   "title": "Conservation of angular momentum"
+  },
+  {
+   "id": "202",
+   "title": "Noether’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the momentum of one body, mass times velocity, in kilogram metres per second"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass of a body in kilograms"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the velocity of a body in metres per second"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "the sum over every body in the system"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the index labelling a body in the sum"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the total momentum of the system"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the total mass of the system in kilograms"
+  },
+  {
+   "s": "V_cm",
+   "m": "V_c m",
+   "d": "the velocity of the centre of mass"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the velocity of a second inertial frame relative to the first"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "a force in newtons"
+  },
+  {
+   "s": "F₂₁, F₁₂",
+   "m": "F ₂ ₁, F ₁ ₂",
+   "d": "the force exerted by body 2 on body 1, and the force exerted by body 1 on body 2"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the time in seconds"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

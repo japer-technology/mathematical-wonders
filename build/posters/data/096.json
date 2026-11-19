@@ -7,8 +7,76 @@
  "display": "p(5n+4) ≡ 0 (mod 5), etc.",
  "math": "",
  "eq_scale": 1.0,
- "summary": "The number of ways to partition integers obeys striking modular patterns that are far from obvious from the definition of a partition.",
- "connection": "combinatorial counting ↔ modular arithmetic.",
+ "summary": "The partitions of four are 4, 3 + 1, 2 + 2, 2 + 1 + 1 and 1 + 1 + 1 + 1, so $p(4)=5$. At nine the count is 30, at fourteen 135, at nineteen 490, at twenty-four 1575: every count at those indices is divisible by 5.",
+ "summaryParts": [
+  {
+   "t": "The partitions of four are 4, 3 + 1, 2 + 2, 2 + 1 + 1 and 1 + 1 + 1 + 1, so "
+  },
+  {
+   "m": "p(4)=5",
+   "raw": "p(4)=5"
+  },
+  {
+   "t": ". At nine the count is 30, at fourteen 135, at nineteen 490, at twenty-four 1575: every count at those indices is divisible by 5."
+  }
+ ],
+ "connection": "partition counts ↔ vanishing residues modulo 5, 7 and 11",
+ "connectionParts": [
+  {
+   "t": "partition counts ↔ vanishing residues modulo 5, 7 and 11"
+  }
+ ],
+ "connections": [
+  {
+   "id": "022",
+   "title": "Generating functions"
+  },
+  {
+   "id": "081",
+   "title": "Modular arithmetic"
+  },
+  {
+   "id": "095",
+   "title": "Modularity theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p(n)",
+   "m": "p(n)",
+   "d": "the number of partitions of the non-negative integer n, with p(0) taken as 1"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a non-negative integer, indexing both the partition and the arithmetic progression"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "a prime modulus, in particular 5, 7 or 11"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the index of a factor in the infinite products"
+  },
+  {
+   "s": "q",
+   "m": "q",
+   "d": "the formal variable of a power series, equal to e to the power two pi i tau"
+  },
+  {
+   "s": "η(τ)",
+   "m": "η(τ)",
+   "d": "the Dedekind eta function, q to the one twenty-fourth times the product of one minus q to the k"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the rank of a partition, its largest part minus its number of parts"
+  }
+ ],
  "discipline": "number theory",
  "book": "256 Mathematical Wonders"
 }

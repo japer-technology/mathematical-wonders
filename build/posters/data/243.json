@@ -7,8 +7,69 @@
  "display": "ΔS ≥ 0 for an isolated system",
  "math": "",
  "eq_scale": 0.78,
- "summary": "Macroscopic processes possess a preferred direction: isolated systems overwhelmingly evolve toward states with greater entropy.",
- "connection": "microscopic reversibility ↔ macroscopic arrow of time.",
+ "summary": "Newton’s laws run equally well backwards. A film of two billiard balls colliding looks plausible played in reverse, and so does a film of planets orbiting. Nothing in the microscopic equations distinguishes past from future.",
+ "summaryParts": [
+  {
+   "t": "Newton’s laws run equally well backwards. A film of two billiard balls colliding looks plausible played in reverse, and so does a film of planets orbiting. Nothing in the microscopic equations distinguishes past from future."
+  }
+ ],
+ "connection": "a count of microscopic arrangements ↔ the direction of spontaneous change",
+ "connectionParts": [
+  {
+   "t": "a count of microscopic arrangements ↔ the direction of spontaneous change"
+  }
+ ],
+ "connections": [
+  {
+   "id": "244",
+   "title": "Boltzmann entropy"
+  },
+  {
+   "id": "246",
+   "title": "Gibbs free energy"
+  },
+  {
+   "id": "250",
+   "title": "Landauer’s principle"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ΔS",
+   "m": "Δ S",
+   "d": "the change in entropy of the system between two equilibrium states, in joules per kelvin"
+  },
+  {
+   "s": "S",
+   "m": "S",
+   "d": "entropy, a state function of the system"
+  },
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "heat crossing the boundary, so that Q divided by T has the units of entropy"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "absolute temperature in kelvin"
+  },
+  {
+   "s": "Ω",
+   "m": "Ω",
+   "d": "the number of microstates compatible with a macrostate"
+  },
+  {
+   "s": "k_B",
+   "m": "k_B",
+   "d": "Boltzmann’s constant, which converts a count of arrangements into joules per kelvin"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "the number of particles, or of independent two-state units, in a counting argument"
+  }
+ ],
  "discipline": "statistical mechanics and complexity",
  "book": "256 Mathematical Wonders"
 }

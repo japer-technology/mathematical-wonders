@@ -7,8 +7,84 @@
  "display": "S = k_B A/(4ℓ_P²)",
  "math": "S = k_B A\\/\\(4 ell_P^2\\)",
  "eq_scale": 1.0,
- "summary": "A black hole’s entropy is proportional to the area of its horizon rather than the volume inside.",
- "connection": "information ↔ surface area.",
+ "summary": "Entropy counts arrangements. A black hole, as far as classical general relativity is concerned, has none: its mass, charge and spin fix it completely, and two holes with the same three numbers are the same hole.",
+ "summaryParts": [
+  {
+   "t": "Entropy counts arrangements. A black hole, as far as classical general relativity is concerned, has none: its mass, charge and spin fix it completely, and two holes with the same three numbers are the same hole."
+  }
+ ],
+ "connection": "information content ↔ horizon area",
+ "connectionParts": [
+  {
+   "t": "information content ↔ horizon area"
+  }
+ ],
+ "connections": [
+  {
+   "id": "224",
+   "title": "Hawking temperature"
+  },
+  {
+   "id": "255",
+   "title": "Holographic principle"
+  },
+  {
+   "id": "217",
+   "title": "Schwarzschild solution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the entropy of the black hole, in joules per kelvin"
+  },
+  {
+   "s": "k_{B}",
+   "m": "k_(B)",
+   "d": "Boltzmann’s constant, 1.381 times ten to the minus twenty-third joules per kelvin"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the area of the event horizon, in square metres"
+  },
+  {
+   "s": "ℓ_P",
+   "m": "ℓ_P",
+   "d": "the Planck length, the square root of h bar G divided by c cubed, about 1.616 times ten to the minus thirty-fifth metres"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "Newton’s constant of gravitation"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the mass of the black hole"
+  },
+  {
+   "s": "r_{s}",
+   "m": "r_(s)",
+   "d": "the Schwarzschild radius, twice G M divided by c squared"
+  },
+  {
+   "s": "W",
+   "m": "W",
+   "d": "the number of microscopic states compatible with the macroscopic description"
+  }
+ ],
  "discipline": "relativity and gravitation",
  "book": "256 Mathematical Wonders"
 }

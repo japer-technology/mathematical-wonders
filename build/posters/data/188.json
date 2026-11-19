@@ -7,8 +7,74 @@
  "display": "ẋ=σ(y-x), ẏ=x(ρ-z)-y, ż=xy-βz",
  "math": "dot(x) = sigma\\(y - x\\)\\,dot(y) = x\\(rho - z\\)- y\\,dot(z) = x y - beta z",
  "eq_scale": 0.78,
- "summary": "Three coupled differential equations designed as a simplified atmospheric model generate a strange attractor and extreme sensitivity to initial conditions.",
- "connection": "determinism ↔ practical unpredictability.",
+ "summary": "In 1963 a meteorologist at MIT reran a forecast from a printed list of numbers rather than from the values stored inside the machine. The printout carried three decimal places where the machine held six.",
+ "summaryParts": [
+  {
+   "t": "In 1963 a meteorologist at MIT reran a forecast from a printed list of numbers rather than from the values stored inside the machine. The printout carried three decimal places where the machine held six."
+  }
+ ],
+ "connection": "three deterministic equations ↔ error growth that destroys prediction",
+ "connectionParts": [
+  {
+   "t": "three deterministic equations ↔ error growth that destroys prediction"
+  }
+ ],
+ "connections": [
+  {
+   "id": "185",
+   "title": "Navier–Stokes equations"
+  },
+  {
+   "id": "187",
+   "title": "Logistic map"
+  },
+  {
+   "id": "189",
+   "title": "Lyapunov exponent"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the amplitude of the convective motion, positive or negative according to the direction of rotation"
+  },
+  {
+   "s": "y",
+   "m": "y",
+   "d": "the difference in temperature between the rising and descending parts of the fluid"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the departure of the vertical temperature profile from a straight line"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time, measured in units set by the thermal relaxation of the layer"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the Prandtl number, the ratio of viscous to thermal diffusion"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "the Rayleigh number divided by its critical value, so that convection begins above one"
+  },
+  {
+   "s": "β",
+   "m": "β",
+   "d": "a geometric parameter of the convection cell"
+  },
+  {
+   "s": "C±",
+   "m": "C±",
+   "d": "the pair of nonzero fixed points, which exist only when rho exceeds one"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

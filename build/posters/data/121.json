@@ -7,8 +7,102 @@
  "display": "(R,+,×)",
  "math": "\\(R\\,+\\,times\\)",
  "eq_scale": 1.0,
- "summary": "Rings abstract the arithmetic of addition and multiplication, while ideals identify the subsets compatible with quotienting.",
- "connection": "integer arithmetic ↔ general algebraic systems.",
+ "summary": "In the integers, $6$ factors as $2\\cdot3$, and no other factorisation into irreducibles exists. Adjoin $\\sqrt{-5}$ to the integers and the same number acquires a second: $6=(1+\\sqrt{-5})(1-\\sqrt{-5})$, with all four factors irreducible.",
+ "summaryParts": [
+  {
+   "t": "In the integers, "
+  },
+  {
+   "m": "6",
+   "raw": "6"
+  },
+  {
+   "t": " factors as "
+  },
+  {
+   "m": "2 dot 3",
+   "raw": "2\\cdot3"
+  },
+  {
+   "t": ", and no other factorisation into irreducibles exists. Adjoin "
+  },
+  {
+   "m": "sqrt(-5)",
+   "raw": "\\sqrt{-5}"
+  },
+  {
+   "t": " to the integers and the same number acquires a second: "
+  },
+  {
+   "m": "6=(1+sqrt(-5))(1-sqrt(-5))",
+   "raw": "6=(1+\\sqrt{-5})(1-\\sqrt{-5})"
+  },
+  {
+   "t": ", with all four factors irreducible."
+  }
+ ],
+ "connection": "setting a subset to zero ↔ a new ring with the same operations",
+ "connectionParts": [
+  {
+   "t": "setting a subset to zero ↔ a new ring with the same operations"
+  }
+ ],
+ "connections": [
+  {
+   "id": "119",
+   "title": "First isomorphism theorem"
+  },
+  {
+   "id": "122",
+   "title": "Finite fields"
+  },
+  {
+   "id": "120",
+   "title": "Quotient groups"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the underlying set of the ring, whose elements are added and multiplied"
+  },
+  {
+   "s": "+",
+   "m": "+",
+   "d": "the addition, which makes R an abelian group with identity 0 and inverses written minus a"
+  },
+  {
+   "s": "×",
+   "m": "×",
+   "d": "the multiplication, which is associative and distributes over addition on both sides"
+  },
+  {
+   "s": "0",
+   "m": "0",
+   "d": "the additive identity, the element that leaves every element unchanged under addition"
+  },
+  {
+   "s": "1",
+   "m": "1",
+   "d": "the multiplicative identity, assumed present in this entry"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "an ideal, an additive subgroup closed under multiplication by every element of R"
+  },
+  {
+   "s": "rI",
+   "m": "r I",
+   "d": "the set of products r times i with i in I, required to lie inside I"
+  },
+  {
+   "s": "R/I",
+   "m": "R/I",
+   "d": "the quotient ring whose elements are the cosets a plus I"
+  }
+ ],
  "discipline": "abstract algebra",
  "book": "256 Mathematical Wonders"
 }

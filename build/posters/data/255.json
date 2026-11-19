@@ -7,8 +7,74 @@
  "display": "information in a volume may scale with boundary area",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Black-hole entropy suggests that the fundamental information content of a region may be encoded on a lower-dimensional boundary rather than throughout its volume.",
- "connection": "volume physics ↔ boundary information.",
+ "summary": "Fill a room with matter and ask how much information it can hold. Volume suggests the answer grows with the room: twice the space, twice the bits. The holographic principle says the answer grows with the wallpaper.",
+ "summaryParts": [
+  {
+   "t": "Fill a room with matter and ask how much information it can hold. Volume suggests the answer grows with the room: twice the space, twice the bits. The holographic principle says the answer grows with the wallpaper."
+  }
+ ],
+ "connection": "the information inside a region ↔ the area of its boundary",
+ "connectionParts": [
+  {
+   "t": "the information inside a region ↔ the area of its boundary"
+  }
+ ],
+ "connections": [
+  {
+   "id": "223",
+   "title": "Bekenstein–Hawking entropy"
+  },
+  {
+   "id": "256",
+   "title": "AdS/CFT correspondence"
+  },
+  {
+   "id": "244",
+   "title": "Boltzmann entropy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the entropy of the state of a region, the logarithm of its number of distinct states"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the area of the region’s boundary, or of a black hole horizon"
+  },
+  {
+   "s": "ℓ_P",
+   "m": "ℓ_P",
+   "d": "the Planck length, the square root of h bar G over c cubed, about 1.6 times ten to the minus 35 metres"
+  },
+  {
+   "s": "k_B",
+   "m": "k_B",
+   "d": "Boltzmann’s constant, present so that entropy carries thermodynamic units"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "Newton’s gravitational constant"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "a count of independent binary degrees of freedom in a region"
+  }
+ ],
  "discipline": "statistical mechanics and complexity",
  "book": "256 Mathematical Wonders"
 }

@@ -182,5 +182,10 @@
  "251:\\dot{x}=\\alpha x-\\beta xy, \\dot{y}=\\delta xy-\\gamma y": "dot(x) = alpha x - beta x y\\,dot(y) = delta x y - gamma y",
  "252:\\Delta \\bar{z} = \\operatorname{Cov} (w,z)/\\bar{w} + E[w\\Delta z]/\\bar{w}": "Delta macron(z) = \"Cov\"\\(w\\,z\\)\\/macron(w) + E\\[w Delta z\\]\\/macron(w)",
  "254:\\partial V/\\partial t + \\tfrac{1}{2} \\sigma ^{2}S^{2}V_{SS}+rSV_{S}-rV=0": "partial V\\/partial t + 1 / 2 sigma^2 S^2 V_(S S) + r S V_S - r V = 0",
- "256:\\langle\\exp(\\int J \\mathcal{O})\\rangle_{\\text{CFT}} = Z_{\\text{AdS}}[ \\phi\\to J ]": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]"
+ "256:\\langle\\exp(\\int J \\mathcal{O})\\rangle_{\\text{CFT}} = Z_{\\text{AdS}}[ \\phi\\to J ]": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]",
+ "002:(P(0)\\wedge\\forall n (P(n)\\Rightarrow P(n+1)))\\Rightarrow\\forall n P(n)": "\\(P\\(0\\)and forall n\\(P\\(n\\)arrow.r.double P\\(n + 1\\)\\)\\)arrow.r.double forall n P\\(n\\)",
+ "045:A=I+\\frac{B}{2}-1": "A = I + B / 2 - 1",
+ "093:\\text{Every nontrivial zero of }\\zeta(s)\\text{ has }\\operatorname{Re}(s)=\\frac{1}{2}": "upright(\"Every nontrivial zero of \") zeta\\(s\\)upright(\" has \") \"Re\"\\(s\\)= 1 / 2",
+ "108:A=U\\Sigma V^{*}": "A = U Sigma V^(*)",
+ "146:P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)}": "P\\(A divides B\\)= frac(P\\(B divides A\\)P\\(A\\), P\\(B\\))"
 }

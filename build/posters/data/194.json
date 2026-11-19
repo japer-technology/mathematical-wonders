@@ -7,8 +7,74 @@
  "display": "F=Gm₁m₂/r²",
  "math": "F = G m_1 m_2\\/r^2",
  "eq_scale": 1.0,
- "summary": "The same inverse-square force explains a falling apple and the orbit of the Moon. Earthly and celestial motion become one phenomenon.",
- "connection": "falling bodies ↔ planetary motion.",
+ "summary": "The Moon falls towards the Earth at every instant and never arrives. That sentence was arithmetic before it was poetry.",
+ "summaryParts": [
+  {
+   "t": "The Moon falls towards the Earth at every instant and never arrives. That sentence was arithmetic before it was poetry."
+  }
+ ],
+ "connection": "a falling apple ↔ the orbit of the Moon",
+ "connectionParts": [
+  {
+   "t": "a falling apple ↔ the orbit of the Moon"
+  }
+ ],
+ "connections": [
+  {
+   "id": "195",
+   "title": "Kepler’s third law"
+  },
+  {
+   "id": "193",
+   "title": "Newton’s second law"
+  },
+  {
+   "id": "196",
+   "title": "Conservation of energy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the magnitude of the gravitational force between the two bodies, in newtons, directed along the line joining their centres"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the gravitational constant, about 6.674 × 10⁻¹¹ cubic metres per kilogram per second squared"
+  },
+  {
+   "s": "m₁, m₂",
+   "m": "m ₁, m ₂",
+   "d": "the masses of the two attracting bodies, in kilograms"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the distance between the centres of the two bodies, in metres, not the distance between their surfaces"
+  },
+  {
+   "s": "M, R",
+   "m": "M, R",
+   "d": "the mass and radius of the central body when one mass dominates, as for the Earth and the Moon"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the gravitational field strength, the force per unit mass, in metres per second squared"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "the gravitational potential energy of the pair, negative and zero at infinite separation"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the angular momentum of an orbiting body, constant because gravity is a central force"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

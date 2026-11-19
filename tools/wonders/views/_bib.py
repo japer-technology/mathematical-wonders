@@ -43,18 +43,6 @@ def load() -> dict[str, dict]:
     return out
 
 
-def format_entry(record: dict) -> str:
-    """`Author, *Title*, Year` — the same order the printed bibliography uses."""
-    parts = []
-    if record.get("author"):
-        parts.append(record["author"].replace(" and ", "; "))
-    if record.get("title"):
-        parts.append(f"*{record['title']}*")
-    if record.get("year"):
-        parts.append(record["year"])
-    return ", ".join(parts) + "." if parts else record.get("key", "")
-
-
 def format_html(record: dict) -> str:
     """The same citation as safe HTML, with the title in italics."""
     from html import escape

@@ -7,8 +7,69 @@
  "display": "normalised sums ⇒ Gaussian distribution",
  "math": "",
  "eq_scale": 0.78,
- "summary": "Under broad conditions, sums of many independent random contributions become approximately normal regardless of the detailed distribution of each contribution.",
- "connection": "diverse randomness ↔ one universal form.",
+ "summary": "Roll one die and the histogram of its faces is flat. Roll ten dice and the histogram of the total has a hump.",
+ "summaryParts": [
+  {
+   "t": "Roll one die and the histogram of its faces is flat. Roll ten dice and the histogram of the total has a hump."
+  }
+ ],
+ "connection": "many small independent contributions ↔ one bell-shaped limit",
+ "connectionParts": [
+  {
+   "t": "many small independent contributions ↔ one bell-shaped limit"
+  }
+ ],
+ "connections": [
+  {
+   "id": "151",
+   "title": "Normal distribution"
+  },
+  {
+   "id": "152",
+   "title": "Law of large numbers"
+  },
+  {
+   "id": "149",
+   "title": "Binomial distribution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X_i",
+   "m": "X_i",
+   "d": "the i-th independent observation, drawn from a common distribution"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the common expectation of one observation"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the common standard deviation of one observation, assumed finite and positive"
+  },
+  {
+   "s": "S_n",
+   "m": "S_n",
+   "d": "the sum of the first n observations"
+  },
+  {
+   "s": "Z_n",
+   "m": "Z_n",
+   "d": "the centred and scaled sum, the quantity whose distribution converges"
+  },
+  {
+   "s": "Φ",
+   "m": "Φ",
+   "d": "the cumulative distribution function of the standard normal law"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of observations in the sum"
+  }
+ ],
  "discipline": "probability and statistics",
  "book": "256 Mathematical Wonders"
 }

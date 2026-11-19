@@ -7,8 +7,74 @@
  "display": "Every nonconstant complex polynomial has a complex root",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Once the complex numbers are admitted, polynomial equations become algebraically complete: a degree-n polynomial has exactly n roots when multiplicity is counted.",
- "connection": "complex numbers ↔ polynomial completeness.",
+ "summary": "Add the square root of minus one to the real numbers, and something unexpected happens: every polynomial equation becomes solvable.",
+ "summaryParts": [
+  {
+   "t": "Add the square root of minus one to the real numbers, and something unexpected happens: every polynomial equation becomes solvable."
+  }
+ ],
+ "connection": "one imaginary unit ↔ every polynomial equation solved at once",
+ "connectionParts": [
+  {
+   "t": "one imaginary unit ↔ every polynomial equation solved at once"
+  }
+ ],
+ "connections": [
+  {
+   "id": "018",
+   "title": "Viète’s formulas"
+  },
+  {
+   "id": "075",
+   "title": "Liouville’s theorem"
+  },
+  {
+   "id": "125",
+   "title": "Abel–Ruffini theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a polynomial with complex coefficients"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the complex variable in which p is evaluated"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the degree of the polynomial, at least one"
+  },
+  {
+   "s": "a_k",
+   "m": "a_k",
+   "d": "the coefficient of z to the power k"
+  },
+  {
+   "s": "ℂ",
+   "m": "ℂ",
+   "d": "the field of complex numbers, in which the root is required to lie"
+  },
+  {
+   "s": "ℝ",
+   "m": "ℝ",
+   "d": "the field of real numbers, used for contrast because the theorem fails there"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "a root of the polynomial, a complex number at which it vanishes"
+  },
+  {
+   "s": "ζ",
+   "m": "ζ",
+   "d": "the eighth root of unity used to write the four roots of z to the fourth plus one"
+  }
+ ],
  "discipline": "algebra and combinatorics",
  "book": "256 Mathematical Wonders"
 }

@@ -7,7 +7,7 @@ lost. Written before anything was moved; the numbers are measured, not estimated
 
 | File | Size | What it is |
 |:--|--:|:--|
-| `README.md` | 21,909 B | The mission brief. Preserved verbatim; it is the specification, not the book. |
+| `README.md` | 21,909 B | The mission brief, now preserved verbatim in `docs/brief.md`; `README.md` is the front door. |
 | `256_Mathematical_Wonders.md` | 125,436 B | The manuscript: 256 entries in 16 parts, plus preface, reading guide and epilogue. |
 | `256_Mathematical_Wonders.docx` | 84,553 B | A Word export of the same text. No embedded images (`word/media` count: 0). |
 | `20_beautiful_equations_and_hidden_connections.md` | 9,457 B | An earlier sampler: twenty equations, with LaTeX delimiters. |

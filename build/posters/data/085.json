@@ -7,8 +7,108 @@
  "display": "(p-1)! ≡ -1 (mod p) iff p is prime",
  "math": "",
  "eq_scale": 0.78,
- "summary": "Primality can be characterised exactly by a factorial congruence. A property of one integer is encoded in the product of all smaller nonzero residues.",
- "connection": "prime status ↔ global modular product.",
+ "summary": "Seven is prime, and $6!=720$ leaves remainder $6$ modulo $7$ — that is, $-1$. Six is composite, and $5!=120$ leaves remainder $0$ modulo $6$.",
+ "summaryParts": [
+  {
+   "t": "Seven is prime, and "
+  },
+  {
+   "m": "6!=720",
+   "raw": "6!=720"
+  },
+  {
+   "t": " leaves remainder "
+  },
+  {
+   "m": "6",
+   "raw": "6"
+  },
+  {
+   "t": " modulo "
+  },
+  {
+   "m": "7",
+   "raw": "7"
+  },
+  {
+   "t": " — that is, "
+  },
+  {
+   "m": "-1",
+   "raw": "-1"
+  },
+  {
+   "t": ". Six is composite, and "
+  },
+  {
+   "m": "5!=120",
+   "raw": "5!=120"
+  },
+  {
+   "t": " leaves remainder "
+  },
+  {
+   "m": "0",
+   "raw": "0"
+  },
+  {
+   "t": " modulo "
+  },
+  {
+   "m": "6",
+   "raw": "6"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "a factorial modulo p ↔ the definition of primality",
+ "connectionParts": [
+  {
+   "t": "a factorial modulo p ↔ the definition of primality"
+  }
+ ],
+ "connections": [
+  {
+   "id": "082",
+   "title": "Fermat’s little theorem"
+  },
+  {
+   "id": "081",
+   "title": "Modular arithmetic"
+  },
+  {
+   "id": "086",
+   "title": "Quadratic reciprocity"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a prime; the interesting case is odd p"
+  },
+  {
+   "s": "(p−1)!",
+   "m": "(p−1)!",
+   "d": "the product of the integers from 1 to p minus 1, that is, of all nonzero residues"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "an integer greater than 1, tested in the converse direction"
+  },
+  {
+   "s": "a^{-1}",
+   "m": "a^(-1)",
+   "d": "the multiplicative inverse of a modulo the stated modulus"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a nonzero residue, in the pairing argument"
+  }
+ ],
  "discipline": "number theory",
  "book": "256 Mathematical Wonders"
 }

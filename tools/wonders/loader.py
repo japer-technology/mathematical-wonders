@@ -205,22 +205,6 @@ class Book:
     def title(self) -> str:
         return self.config["title"]
 
-    def neighbours(self, entry: Entry) -> tuple[Entry | None, Entry | None]:
-        index = self.entries.index(entry)
-        prev = self.entries[index - 1] if index > 0 else None
-        nxt = self.entries[index + 1] if index + 1 < len(self.entries) else None
-        return prev, nxt
-
-    def related(self, entry: Entry) -> list[Entry]:
-        """Explicit connections first, then structural siblings."""
-        declared = [self.by_id[c] for c in entry.meta.get("connections", [])
-                    if c in self.by_id]
-        if declared:
-            return declared
-        siblings = [e for e in self.entries_in(entry.part["numeral"])
-                    if e.id != entry.id]
-        return siblings
-
     def stats(self) -> dict:
         by_kind: dict[str, int] = {}
         by_status: dict[str, int] = {}

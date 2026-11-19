@@ -18,7 +18,7 @@ None.
 - **artefact.docx**: 17280 native equations, 256 level-2 headings
 - **artefact.epub**: 31 files, 15872 MathML expressions
 - **artefact.html**: 256 anchors, 15872 MathML expressions
-- **artefact.pdf**: 830 pages, title '256 Mathematical Wonders'
+- **artefact.pdf**: 848 pages, title '256 Mathematical Wonders'
 - **fonts**: 84 fonts available
 - **notation.review** (61): notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix — entries 003, 012, 020, 022, 025, 026, 027, 036, 043, 051, 052, 054, 056, 057
 - **people.empty** (3): no person is named in the entry — entries 008, 099, 168

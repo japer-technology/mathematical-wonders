@@ -7,8 +7,76 @@
  "display": "D_KL(P||Q)=Σ P log(P/Q)",
  "math": "D_(K L)\\(P\\|\\|Q\\)= sum P log\\(P\\/Q\\)",
  "eq_scale": 1.0,
- "summary": "KL divergence measures the informational penalty for using distribution Q when the true distribution is P.",
- "connection": "probability mismatch ↔ excess information.",
+ "summary": "A weather service says rain with probability $0.9$ and it rains; nobody complains.",
+ "summaryParts": [
+  {
+   "t": "A weather service says rain with probability "
+  },
+  {
+   "m": "0.9",
+   "raw": "0.9"
+  },
+  {
+   "t": " and it rains; nobody complains."
+  }
+ ],
+ "connection": "a wrong model ↔ the average excess cost in bits",
+ "connectionParts": [
+  {
+   "t": "a wrong model ↔ the average excess cost in bits"
+  }
+ ],
+ "connections": [
+  {
+   "id": "161",
+   "title": "Shannon entropy"
+  },
+  {
+   "id": "164",
+   "title": "Shannon source-coding theorem"
+  },
+  {
+   "id": "162",
+   "title": "Mutual information"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "P, Q",
+   "m": "P, Q",
+   "d": "two probability distributions on the same set of outcomes"
+  },
+  {
+   "s": "p(x)",
+   "m": "p(x)",
+   "d": "the probability that P assigns to the outcome x, with the values summing to one"
+  },
+  {
+   "s": "q(x)",
+   "m": "q(x)",
+   "d": "the probability that Q assigns to the same outcome"
+  },
+  {
+   "s": "D_KL(P||Q)",
+   "m": "D_K L(P||Q)",
+   "d": "a single non-negative number, measured in bits when the logarithm is base two, not symmetric in its arguments"
+  },
+  {
+   "s": "‖",
+   "m": "‖",
+   "d": "a separator between the two arguments of the divergence, not the notation of a norm or a distance"
+  },
+  {
+   "s": "log₂",
+   "m": "l o g ₂",
+   "d": "logarithm to base two, which makes the divergence a count of bits"
+  },
+  {
+   "s": "H(P)",
+   "m": "H(P)",
+   "d": "the Shannon entropy of P, the smallest average code length for a source distributed as P"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

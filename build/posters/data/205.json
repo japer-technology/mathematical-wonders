@@ -7,8 +7,79 @@
  "display": "∮ E·dl = -dΦ_B/dt",
  "math": "integral.cont E dot.op d l = - d Phi_B\\/d t",
  "eq_scale": 1.0,
- "summary": "A changing magnetic flux creates a circulating electric field. Magnetism in motion becomes electricity.",
- "connection": "changing magnetism ↔ induced electric field.",
+ "summary": "Push a magnet towards a coil and the galvanometer needle jumps. Hold the magnet still, with the same field threading the same coil, and the needle falls back to zero.",
+ "summaryParts": [
+  {
+   "t": "Push a magnet towards a coil and the galvanometer needle jumps. Hold the magnet still, with the same field threading the same coil, and the needle falls back to zero."
+  }
+ ],
+ "connection": "rate of change of magnetic flux ↔ circulation of an electric field",
+ "connectionParts": [
+  {
+   "t": "rate of change of magnetic flux ↔ circulation of an electric field"
+  }
+ ],
+ "connections": [
+  {
+   "id": "203",
+   "title": "Maxwell’s equations"
+  },
+  {
+   "id": "206",
+   "title": "Lorentz force"
+  },
+  {
+   "id": "141",
+   "title": "Generalised Stokes theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the electric field along the loop, in volts per metre"
+  },
+  {
+   "s": "dl",
+   "m": "d l",
+   "d": "the vector line element of the loop, pointing along the chosen direction of traversal"
+  },
+  {
+   "s": "Φ_B",
+   "m": "Φ_B",
+   "d": "the magnetic flux through a surface spanning the loop, in webers"
+  },
+  {
+   "s": "B",
+   "m": "B",
+   "d": "the magnetic field, in tesla"
+  },
+  {
+   "s": "dA",
+   "m": "d A",
+   "d": "the vector area element of the spanning surface, oriented by the right-hand rule from the loop"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time, in seconds"
+  },
+  {
+   "s": "ℰ",
+   "m": "ℰ",
+   "d": "the induced electromotive force, the line integral of E around the loop, in volts"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the speed of a conductor moving through the field, in metres per second"
+  },
+  {
+   "s": "ℓ",
+   "m": "ℓ",
+   "d": "the length of the moving conductor that cuts the field, in metres"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,71 @@
  "display": "i² = -1",
  "math": "i^2 = - 1",
  "eq_scale": 1.0,
- "summary": "Introducing a number whose square is negative resolves equations that have no real solution. The enlarged number system turns out not merely consistent but extraordinarily natural.",
- "connection": "impossible real equation ↔ expanded arithmetic.",
+ "summary": "Gerolamo Cardano’s formula for the cubic is a machine for producing real answers, and in one case it refuses to run unless square roots of negative numbers are allowed to appear on the way. Take $x^3 = 15x + 4$.",
+ "summaryParts": [
+  {
+   "t": "Gerolamo Cardano’s formula for the cubic is a machine for producing real answers, and in one case it refuses to run unless square roots of negative numbers are allowed to appear on the way. Take "
+  },
+  {
+   "m": "x^3 = 15x + 4",
+   "raw": "x^3 = 15x + 4"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "the square root of minus one ↔ a quarter turn in the plane",
+ "connectionParts": [
+  {
+   "t": "the square root of minus one ↔ a quarter turn in the plane"
+  }
+ ],
+ "connections": [
+  {
+   "id": "019",
+   "title": "Fundamental theorem of algebra"
+  },
+  {
+   "id": "066",
+   "title": "Euler’s formula"
+  },
+  {
+   "id": "068",
+   "title": "Polar representation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, a new symbol whose square is the real number minus one"
+  },
+  {
+   "s": "−1",
+   "m": "−1",
+   "d": "the real number negative one, the value forced for the square of i"
+  },
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "real numbers giving the horizontal and vertical coordinates of a complex number written a + bi"
+  },
+  {
+   "s": "ℝ",
+   "m": "ℝ",
+   "d": "the field of real numbers, the system being enlarged"
+  },
+  {
+   "s": "ℂ",
+   "m": "ℂ",
+   "d": "the field of complex numbers, the enlarged system in which the relation holds"
+  },
+  {
+   "s": "(a, b)",
+   "m": "(a, b)",
+   "d": "the ordered pair of reals that represents a + bi in the construction"
+  }
+ ],
  "discipline": "complex analysis",
  "book": "256 Mathematical Wonders"
 }

@@ -15,6 +15,7 @@ from the printed book: the same entries, the same order, the same formulae.
 from __future__ import annotations
 
 import base64
+import hashlib
 import subprocess
 import tempfile
 from pathlib import Path
@@ -92,27 +93,46 @@ body.offline .book {
 """
 
 
-def _cover_html() -> str:
-    """The cover, embedded, or nothing at all.
+def cover_data() -> str:
+    """The cover as a data URI, or an empty string when there is none.
 
     Read from the real build root rather than the temporary one a check uses,
     so the file that ships and the file that is checked are byte-identical.
     """
     for candidate in (BUILD / "epub" / "cover.png", BUILD / "covers" / "cover.png"):
         if candidate.exists():
-            data = base64.b64encode(candidate.read_bytes()).decode("ascii")
-            return (f'<img class="offline-cover" alt="Front cover of the book" '
-                    f'src="data:image/png;base64,{data}">')
+            return "data:image/png;base64," + base64.b64encode(
+                candidate.read_bytes()).decode("ascii")
     return ""
 
 
-def render(ctx) -> list[Path]:
-    source = build_mod.assemble(ctx.book)
-    pandoc = find_tool("pandoc")
-    out_dir = ctx.site / "offline"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    target = out_dir / "256-mathematical-wonders.html"
+def _cover_html() -> str:
+    """The cover, embedded, or nothing at all."""
+    data = cover_data()
+    if not data:
+        return ""
+    return ('<img class="offline-cover" alt="Front cover of the book" '
+            f'src="{data}">')
 
+
+_RENDERED: dict[str, str] = {}
+
+
+def book_html(ctx) -> str:
+    """The assembled book, rendered once per manuscript, as MathML HTML.
+
+    Two views need the whole book rendered (the offline edition and the
+    application), and ``views --check`` builds everything twice.  Keying the
+    result on the manuscript's own bytes makes the second render a lookup
+    without risking a stale copy: change one character of one entry and the
+    key changes with it.
+    """
+    source = build_mod.assemble(ctx.book)
+    key = hashlib.sha256(source.read_bytes()).hexdigest()
+    cached = _RENDERED.get(key)
+    if cached is not None:
+        return cached
+    pandoc = find_tool("pandoc")
     with tempfile.TemporaryDirectory() as tmp:
         raw = Path(tmp) / "offline.html"
         subprocess.run(
@@ -123,6 +143,16 @@ def render(ctx) -> list[Path]:
             check=True, capture_output=True, text=True, encoding="utf-8",
         )
         html = raw.read_text(encoding="utf-8")
+    _RENDERED[key] = html
+    return html
+
+
+def render(ctx) -> list[Path]:
+    out_dir = ctx.site / "offline"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    target = out_dir / "256-mathematical-wonders.html"
+
+    html = book_html(ctx)
 
     css = (TEMPLATES / "book.css").read_text(encoding="utf-8")
     html = html.replace("<!--OFFLINE-CSS-->", f"<style>\n{css}\n{OFFLINE_CSS}\n</style>")

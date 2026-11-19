@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import html
 import subprocess
-from pathlib import Path
 
 from ..build import find_tool
 
@@ -47,11 +46,6 @@ def markdown_to_html(text: str) -> str:
     return result.stdout.strip()
 
 
-def inline_math(latex: str) -> str:
-    """A one-line LaTeX expression, rendered as MathML."""
-    return markdown_to_html(f"${latex}$")
-
-
 def display_math(latex: str) -> str:
     return markdown_to_html(f"$${latex}$$")
 
@@ -64,13 +58,13 @@ def page(ctx, *, title: str, description: str, canonical: str, depth: int,
     asset and home links stay correct from ``/w/067/`` and ``/parts/V/`` alike.
     """
     up = "../" * depth
-    prefix = ctx.prefix
     home = f"{up}index.html"
     catalogue = f"{up}catalogue.html"
     timeline = f"{up}timeline/index.html"
     people = f"{up}people/index.html"
     graph = f"{up}graph/index.html"
     paths = f"{up}paths/index.html"
+    app = f"{up}mw.html"
     body_attr = f' class="{page_class}"' if page_class else ""
     return f"""<!DOCTYPE html>
 <html lang="en-AU">
@@ -95,6 +89,7 @@ def page(ctx, *, title: str, description: str, canonical: str, depth: int,
       <a href="{people}">People</a>
       <a href="{graph}">Graph</a>
       <a href="{paths}">Paths</a>
+      <a href="{app}">App</a>
     </nav>
   </div>
 </header>

@@ -7,8 +7,85 @@
  "display": "A(x)=Σ aₙxⁿ",
  "math": "A\\(x\\)= sum a_n x^n",
  "eq_scale": 1.0,
- "summary": "A sequence of numbers can be packaged into a formal power series. Operations on the series then translate into identities and recurrences for the original sequence.",
- "connection": "discrete sequence ↔ algebraic function.",
+ "summary": "Counting problems often produce sequences with no obvious formula. The number of ways to write $100$ as a sum of positive integers is $190{,}569{,}292$, and the number for $101$ is not obtained from it by any elementary step.",
+ "summaryParts": [
+  {
+   "t": "Counting problems often produce sequences with no obvious formula. The number of ways to write "
+  },
+  {
+   "m": "100",
+   "raw": "100"
+  },
+  {
+   "t": " as a sum of positive integers is "
+  },
+  {
+   "m": "190,569,292",
+   "raw": "190{,}569{,}292"
+  },
+  {
+   "t": ", and the number for "
+  },
+  {
+   "m": "101",
+   "raw": "101"
+  },
+  {
+   "t": " is not obtained from it by any elementary step."
+  }
+ ],
+ "connection": "a sequence of counts ↔ one algebraic object",
+ "connectionParts": [
+  {
+   "t": "a sequence of counts ↔ one algebraic object"
+  }
+ ],
+ "connections": [
+  {
+   "id": "012",
+   "title": "Binomial theorem"
+  },
+  {
+   "id": "021",
+   "title": "Recurrence relations"
+  },
+  {
+   "id": "024",
+   "title": "Catalan numbers"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A(x)",
+   "m": "A(x)",
+   "d": "the generating function of the sequence, a formal power series in x"
+  },
+  {
+   "s": "a_n",
+   "m": "a_n",
+   "d": "the nth term of the sequence, which is the coefficient of x to the power n"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "an indeterminate, or a complex variable when convergence is being discussed"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the index, a non-negative integer, and also the size being counted"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "a summation index, or the size of one part in a combinatorial product"
+  },
+  {
+   "s": "[x^n]",
+   "m": "[x^n]",
+   "d": "the coefficient extraction operator, applied to a series to return a sub n"
+  }
+ ],
  "discipline": "algebra and combinatorics",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,79 @@
  "display": "T_H = ħc³/(8πGMk_B)",
  "math": "T_H = ℏ c^3\\/\\(8 pi G M k_B\\)",
  "eq_scale": 1.0,
- "summary": "Quantum fields near a black-hole horizon imply that black holes radiate thermally and therefore possess a temperature.",
- "connection": "quantum theory ↔ gravity ↔ thermodynamics.",
+ "summary": "A horizon is defined by what cannot come out. Nothing escapes a black hole, by construction, and yet the object has a temperature and radiates. The temperature belongs to no material: it is fixed by the mass alone, and inversely.",
+ "summaryParts": [
+  {
+   "t": "A horizon is defined by what cannot come out. Nothing escapes a black hole, by construction, and yet the object has a temperature and radiates. The temperature belongs to no material: it is fixed by the mass alone, and inversely."
+  }
+ ],
+ "connection": "a horizon ↔ a temperature",
+ "connectionParts": [
+  {
+   "t": "a horizon ↔ a temperature"
+  }
+ ],
+ "connections": [
+  {
+   "id": "223",
+   "title": "Bekenstein–Hawking entropy"
+  },
+  {
+   "id": "218",
+   "title": "Gravitational time dilation"
+  },
+  {
+   "id": "214",
+   "title": "Equivalence principle"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "T_{H}",
+   "m": "T_(H)",
+   "d": "the Hawking temperature of the black hole, measured by a distant observer, in kelvin"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, 1.055 times ten to the minus thirty-fourth joule seconds"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "Newton’s constant of gravitation"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the mass of the black hole"
+  },
+  {
+   "s": "k_{B}",
+   "m": "k_(B)",
+   "d": "Boltzmann’s constant, which converts energy to temperature"
+  },
+  {
+   "s": "κ",
+   "m": "κ",
+   "d": "the surface gravity of the horizon, the acceleration a freely falling frame would need to hover there, as measured at infinity"
+  },
+  {
+   "s": "β",
+   "m": "β",
+   "d": "the inverse temperature in natural units, h bar divided by k B times T, which is a period of imaginary time"
+  },
+  {
+   "s": "r_{s}",
+   "m": "r_(s)",
+   "d": "the Schwarzschild radius, twice G M divided by c squared"
+  }
+ ],
  "discipline": "relativity and gravitation",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,69 @@
  "display": "∮ f(z)dz = 0",
  "math": "integral.cont f\\(z\\)d z = 0",
  "eq_scale": 1.0,
- "summary": "For an analytic function on a suitable region, every closed contour integral vanishes. Local differentiability controls global circulation.",
- "connection": "local analyticity ↔ global integral law.",
+ "summary": "Choose a polynomial and integrate it once around a closed loop in the plane. The answer is zero, exactly, whatever the polynomial and whatever the loop. This is not the cancellation of a lucky symmetry;",
+ "summaryParts": [
+  {
+   "t": "Choose a polynomial and integrate it once around a closed loop in the plane. The answer is zero, exactly, whatever the polynomial and whatever the loop. This is not the cancellation of a lucky symmetry;"
+  }
+ ],
+ "connection": "a closed loop in the plane ↔ a vanishing integral",
+ "connectionParts": [
+  {
+   "t": "a closed loop in the plane ↔ a vanishing integral"
+  }
+ ],
+ "connections": [
+  {
+   "id": "052",
+   "title": "Fundamental theorem of calculus"
+  },
+  {
+   "id": "074",
+   "title": "Cauchy integral formula"
+  },
+  {
+   "id": "141",
+   "title": "Generalised Stokes theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a complex-valued function, assumed analytic on and inside the contour"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the complex variable of integration"
+  },
+  {
+   "s": "dz",
+   "m": "d z",
+   "d": "the complex differential dx plus i dy, not an element of arc length"
+  },
+  {
+   "s": "γ",
+   "m": "γ",
+   "d": "a closed contour in the complex plane, traversed once"
+  },
+  {
+   "s": "∮",
+   "m": "∮",
+   "d": "integration once around a closed contour"
+  },
+  {
+   "s": "u, v",
+   "m": "u, v",
+   "d": "the real and imaginary parts of f, used in the proof"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, with i squared equal to minus one"
+  }
+ ],
  "discipline": "complex analysis",
  "book": "256 Mathematical Wonders"
 }

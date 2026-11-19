@@ -15,7 +15,7 @@ something has checked it.**
 | EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. Not run through epubcheck (no Java on the author's machine). |
 | HTML site | `build/html/index.html` + `catalogue.html` | Script-free mathematics, 256 stable anchors, client-side search. |
 | Plain text | `build/text/256-mathematical-wonders.txt` | Portable notation, no engine needed. |
-| Posters | `build/posters/NNN-size.{pdf,svg,png}` | A4/A3/A2 PDF + SVG, square PDF/SVG, 300 ppi PNG. |
+| Posters | `build/posters/NNN-size.{pdf,svg,png}` | A4/A3/A2 PDF + SVG, square PDF/SVG, 300 ppi PNG. Every poster carries the wonder's expression, summary, symbol glossary, declared connections and hidden connection. |
 | Covers | `build/epub/cover.png`, `build/pdf/cover-print.pdf` | Ebook artwork 1600 × 2560; print wrap computed from the real page count. |
 
 ## 2. PDF

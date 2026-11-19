@@ -7,8 +7,66 @@
  "display": "φ = (1+√5)/2, φ²=φ+1",
  "math": "phi =\\(1 + sqrt(5)\\)\\/2\\,phi^2 = phi + 1",
  "eq_scale": 1.0,
- "summary": "The golden ratio is self-similar under a simple algebraic transformation: adding one is the same as squaring it. It also governs the asymptotic growth of the Fibonacci sequence.",
- "connection": "geometry ↔ algebra ↔ recursion.",
+ "summary": "A number that equals its own reciprocal plus one is forced to be irrational, and forced to be approximately $1.618$.",
+ "summaryParts": [
+  {
+   "t": "A number that equals its own reciprocal plus one is forced to be irrational, and forced to be approximately "
+  },
+  {
+   "m": "1.618",
+   "raw": "1.618"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "self-similarity of a length ↔ the growth rate of a recurrence",
+ "connectionParts": [
+  {
+   "t": "self-similarity of a length ↔ the growth rate of a recurrence"
+  }
+ ],
+ "connections": [
+  {
+   "id": "014",
+   "title": "Fibonacci recurrence"
+  },
+  {
+   "id": "007",
+   "title": "Irrationality of √2"
+  },
+  {
+   "id": "088",
+   "title": "Continued fractions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "the golden ratio, the positive root of x squared equals x plus one"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the other root of the same quadratic, equal to one minus phi, approximately minus 0.618"
+  },
+  {
+   "s": "√5",
+   "m": "√5",
+   "d": "the positive square root of five, the discriminant of the quadratic"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a positive integer index in the series and in the continued fraction"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the variable of the map x maps to one plus one over x"
+  }
+ ],
  "discipline": "foundations of mathematics",
  "book": "256 Mathematical Wonders"
 }

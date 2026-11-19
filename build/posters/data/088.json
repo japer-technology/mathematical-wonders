@@ -7,8 +7,76 @@
  "display": "x=a₀+1/(a₁+1/(a₂+…))",
  "math": "x = a_0 + 1\\/\\(a_1 + 1\\/\\(a_2 + dots.h\\)\\)",
  "eq_scale": 1.0,
- "summary": "Every real number can be expressed through nested reciprocals, and the finite truncations give exceptionally good rational approximations.",
- "connection": "irrational number ↔ optimal fractions.",
+ "summary": "Divide 355 by 113 and the result is 3.14159292, which differs from $\\pi$ by less than three parts in ten million. No fraction with a smaller denominator comes close.",
+ "summaryParts": [
+  {
+   "t": "Divide 355 by 113 and the result is 3.14159292, which differs from "
+  },
+  {
+   "m": "pi",
+   "raw": "\\pi"
+  },
+  {
+   "t": " by less than three parts in ten million. No fraction with a smaller denominator comes close."
+  }
+ ],
+ "connection": "an irrational number ↔ its best rational approximations",
+ "connectionParts": [
+  {
+   "t": "an irrational number ↔ its best rational approximations"
+  }
+ ],
+ "connections": [
+  {
+   "id": "087",
+   "title": "Pell’s equation"
+  },
+  {
+   "id": "007",
+   "title": "Irrationality of √2"
+  },
+  {
+   "id": "015",
+   "title": "Golden ratio"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the real number being expanded"
+  },
+  {
+   "s": "a₀",
+   "m": "a ₀",
+   "d": "the integer part of x, which may be negative"
+  },
+  {
+   "s": "a_n",
+   "m": "a_n",
+   "d": "the nth partial quotient, a positive integer for every n at least one"
+  },
+  {
+   "s": "p_n/q_n",
+   "m": "p_n/q_n",
+   "d": "the nth convergent, a fraction in lowest terms whose value is the expansion truncated after a_n"
+  },
+  {
+   "s": "q_n",
+   "m": "q_n",
+   "d": "the denominator of the nth convergent, which grows at least as fast as the Fibonacci numbers"
+  },
+  {
+   "s": "r_n",
+   "m": "r_n",
+   "d": "the tail of the expansion from the nth step onward, a number greater than one"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "a positive integer that is not a perfect square, whose continued fraction supplies the solutions of Pell’s equation"
+  }
+ ],
  "discipline": "number theory",
  "book": "256 Mathematical Wonders"
 }

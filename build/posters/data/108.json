@@ -5,10 +5,86 @@
  "partTitle": "Linear Algebra",
  "kind": "math",
  "display": "A=UΣV*",
- "math": "A = U sum V *",
+ "math": "A = U Sigma V^(*)",
  "eq_scale": 1.0,
- "summary": "Every matrix, even rectangular or singular ones, can be understood as a rotation, followed by stretching along perpendicular directions, followed by another rotation.",
- "connection": "arbitrary linear map ↔ pure stretches and rotations.",
+ "summary": "A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special.",
+ "summaryParts": [
+  {
+   "t": "A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special."
+  }
+ ],
+ "connection": "an arbitrary linear map ↔ independent orthogonal stretches",
+ "connectionParts": [
+  {
+   "t": "an arbitrary linear map ↔ independent orthogonal stretches"
+  }
+ ],
+ "connections": [
+  {
+   "id": "102",
+   "title": "Eigenvalue equation"
+  },
+  {
+   "id": "103",
+   "title": "Spectral theorem"
+  },
+  {
+   "id": "109",
+   "title": "Principal component analysis"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "an arbitrary m by n real or complex matrix"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "an orthogonal or unitary matrix of left singular vectors"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "the rectangular diagonal matrix containing non-negative singular values"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "an orthogonal or unitary matrix of right singular vectors"
+  },
+  {
+   "s": "V*",
+   "m": "V*",
+   "d": "the transpose of V in the real case or its conjugate transpose in the complex case"
+  },
+  {
+   "s": "σᵢ",
+   "m": "σ ᵢ",
+   "d": "the i-th singular value, conventionally ordered from largest to smallest"
+  },
+  {
+   "s": "m, n",
+   "m": "m, n",
+   "d": "the row and column counts of the matrix A"
+  },
+  {
+   "s": "A*",
+   "m": "A*",
+   "d": "the transpose of A in the real case or its conjugate transpose in the complex case"
+  },
+  {
+   "s": "vᵢ, uᵢ",
+   "m": "v ᵢ, u ᵢ",
+   "d": "respectively matching right and left singular vectors"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "the identity matrix in the worked decomposition"
+  }
+ ],
  "discipline": "linear algebra",
  "book": "256 Mathematical Wonders"
 }

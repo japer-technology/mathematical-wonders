@@ -7,8 +7,64 @@
  "display": "√2 ∉ ℚ",
  "math": "sqrt(2) in.not bb(Q)",
  "eq_scale": 1.0,
- "summary": "The diagonal of a unit square cannot be expressed as a ratio of whole numbers. This discovery shattered the ancient expectation that every magnitude could be represented by a fraction.",
- "connection": "geometry ↔ limits of rational arithmetic.",
+ "summary": "A square with sides of length one has a diagonal, and the Pythagorean theorem gives the square of that diagonal as two. Its length is the positive number whose square is two. The diagonal can be drawn in one stroke.",
+ "summaryParts": [
+  {
+   "t": "A square with sides of length one has a diagonal, and the Pythagorean theorem gives the square of that diagonal as two. Its length is the positive number whose square is two. The diagonal can be drawn in one stroke."
+  }
+ ],
+ "connection": "the diagonal of a unit square ↔ no ratio of whole numbers",
+ "connectionParts": [
+  {
+   "t": "the diagonal of a unit square ↔ no ratio of whole numbers"
+  }
+ ],
+ "connections": [
+  {
+   "id": "033",
+   "title": "Pythagorean theorem"
+  },
+  {
+   "id": "088",
+   "title": "Continued fractions"
+  },
+  {
+   "id": "048",
+   "title": "Constructible numbers"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "√2",
+   "m": "√2",
+   "d": "the positive real number whose square is two, and the length of the diagonal of a unit square"
+  },
+  {
+   "s": "ℚ",
+   "m": "ℚ",
+   "d": "the set of rational numbers, every quotient of two integers with nonzero denominator"
+  },
+  {
+   "s": "p, q",
+   "m": "p, q",
+   "d": "integers with q nonzero, taken to have no common factor in the proof"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a natural number in the general statement that the square root of n is irrational unless n is a perfect square"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the integer half of p, written when p has been shown to be even"
+  },
+  {
+   "s": "v₂(x)",
+   "m": "v ₂(x)",
+   "d": "the exponent of two in the prime factorisation of a positive integer x"
+  }
+ ],
  "discipline": "foundations of mathematics",
  "book": "256 Mathematical Wonders"
 }

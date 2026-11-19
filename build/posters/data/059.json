@@ -7,8 +7,74 @@
  "display": "∫ₐᵇ f(x)dx = lim Σ f(xᵢ*)Δxᵢ",
  "math": "integral_a^b f\\(x\\)d x = lim sum f\\(x_i *\\)Delta x_i",
  "eq_scale": 0.78,
- "summary": "Area and accumulation are defined as limits of increasingly fine sums. A continuous quantity emerges from a sequence of finite arithmetic approximations.",
- "connection": "finite sums ↔ continuous accumulation.",
+ "summary": "A rectangle needs no theory; a region under a curve does. The Riemann integral answers with exhaustion: cover the region by thin rectangles, refine until the slivers disappear, and define the area as the limit.",
+ "summaryParts": [
+  {
+   "t": "A rectangle needs no theory; a region under a curve does. The Riemann integral answers with exhaustion: cover the region by thin rectangles, refine until the slivers disappear, and define the area as the limit."
+  }
+ ],
+ "connection": "finite rectangle sums ↔ the area under a curve",
+ "connectionParts": [
+  {
+   "t": "finite rectangle sums ↔ the area under a curve"
+  }
+ ],
+ "connections": [
+  {
+   "id": "052",
+   "title": "Fundamental theorem of calculus"
+  },
+  {
+   "id": "049",
+   "title": "The limit"
+  },
+  {
+   "id": "061",
+   "title": "Dominated convergence theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a bounded real function on the closed interval from a to b"
+  },
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "the endpoints of the interval of integration"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of subintervals in a partition"
+  },
+  {
+   "s": "Δx_i",
+   "m": "Δ x_i",
+   "d": "the width of the i-th subinterval"
+  },
+  {
+   "s": "x_i*",
+   "m": "x_i*",
+   "d": "a sample point chosen inside the i-th subinterval"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "a partition of the interval, with mesh the largest of its subinterval widths"
+  },
+  {
+   "s": "U(f,P), L(f,P)",
+   "m": "U(f,P), L(f,P)",
+   "d": "the upper and lower sums formed with suprema and infima over each subinterval"
+  },
+  {
+   "s": "dx",
+   "m": "d x",
+   "d": "the notation left behind by the widths as the mesh tends to zero"
+  }
+ ],
  "discipline": "analysis",
  "book": "256 Mathematical Wonders"
 }

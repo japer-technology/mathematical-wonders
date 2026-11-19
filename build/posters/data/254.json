@@ -7,8 +7,74 @@
  "display": "∂V/∂t + ½σ²S²V_{SS}+rSV_S-rV=0",
  "math": "partial V\\/partial t + 1 / 2 sigma^2 S^2 V_(S S) + r S V_S - r V = 0",
  "eq_scale": 0.78,
- "summary": "Under idealised assumptions, a derivative’s price can be determined by constructing a continuously rebalanced portfolio that removes local risk.",
- "connection": "random price motion ↔ deterministic PDE.",
+ "summary": "An option is a bet on the future, so its price ought to depend on what the buyer expects the shares to do. The Black–Scholes equation says it does not.",
+ "summaryParts": [
+  {
+   "t": "An option is a bet on the future, so its price ought to depend on what the buyer expects the shares to do. The Black–Scholes equation says it does not."
+  }
+ ],
+ "connection": "random price motion ↔ a deterministic price equation",
+ "connectionParts": [
+  {
+   "t": "random price motion ↔ a deterministic price equation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "155",
+   "title": "Brownian motion"
+  },
+  {
+   "id": "183",
+   "title": "Heat equation"
+  },
+  {
+   "id": "236",
+   "title": "Feynman path integral"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the value of the option, the unknown function of price and time"
+  },
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the price of the underlying asset"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "calendar time, measured so that the option expires at t = T"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "the expiry date of the option"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the volatility of the underlying, the annualised standard deviation of its log returns"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the continuously compounded risk-free interest rate"
+  },
+  {
+   "s": "V_S, V_SS",
+   "m": "V_S, V_S S",
+   "d": "the first and second partial derivatives of V with respect to S, called delta and gamma"
+  },
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the strike price at which the option may be exercised"
+  }
+ ],
  "discipline": "statistical mechanics and complexity",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,64 @@
  "display": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A sphere cannot be combed flat without creating at least one cowlick. Every continuous tangent vector field must vanish somewhere.",
- "connection": "topology ↔ unavoidable singularity.",
+ "summary": "Weather maps draw wind as a field of arrows lying flat against the Earth. Wherever you look, the arrow points along the ground and never into the sky.",
+ "summaryParts": [
+  {
+   "t": "Weather maps draw wind as a field of arrows lying flat against the Earth. Wherever you look, the arrow points along the ground and never into the sky."
+  }
+ ],
+ "connection": "a continuous field of arrows lying flat on a sphere ↔ a forced point where the arrows vanish",
+ "connectionParts": [
+  {
+   "t": "a continuous field of arrows lying flat on a sphere ↔ a forced point where the arrows vanish"
+  }
+ ],
+ "connections": [
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "134",
+   "title": "Borsuk–Ulam theorem"
+  },
+  {
+   "id": "140",
+   "title": "Poincaré duality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S^{n}",
+   "m": "S^(n)",
+   "d": "the unit n-sphere, the set of points at distance one from the origin in n plus one dimensional space"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "a non-negative integer, so that 2m is the even dimension named in the statement"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "a continuous tangent vector field on a sphere, assigning a tangent vector to each point"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a point of the sphere, and also one coordinate of a point in three-space"
+  },
+  {
+   "s": "χ",
+   "m": "χ",
+   "d": "the Euler characteristic of a closed surface, equal to 2 for every even-dimensional sphere"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a point of the three-sphere, written with four coordinates"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

@@ -7,8 +7,74 @@
  "display": "ρ(∂v/∂t+v·∇v)=-∇p+μ∇²v+f",
  "math": "rho\\(partial v\\/partial t + v dot.op nabla v\\)= - nabla p + mu nabla^2 v + f",
  "eq_scale": 1.0,
- "summary": "Fluid acceleration balances pressure, viscosity and external forces. The equations are compact, yet their nonlinear behaviour includes turbulence and unresolved mathematical questions.",
- "connection": "local force laws ↔ global fluid motion.",
+ "summary": "A tap opened a little way releases water in a smooth glassy column. Opened further, the column begins to waver, then to break into eddies, then into a churn that never repeats. The fluid has not changed. The speed has.",
+ "summaryParts": [
+  {
+   "t": "A tap opened a little way releases water in a smooth glassy column. Opened further, the column begins to waver, then to break into eddies, then into a churn that never repeats. The fluid has not changed. The speed has."
+  }
+ ],
+ "connection": "Newton’s law for a fluid parcel ↔ a nonlinearity that moves energy between scales",
+ "connectionParts": [
+  {
+   "t": "Newton’s law for a fluid parcel ↔ a nonlinearity that moves energy between scales"
+  }
+ ],
+ "connections": [
+  {
+   "id": "183",
+   "title": "Heat equation"
+  },
+  {
+   "id": "188",
+   "title": "Lorenz equations"
+  },
+  {
+   "id": "193",
+   "title": "Newton’s second law"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the fluid velocity, a vector with one component per spatial dimension"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "the fluid density, taken constant for an incompressible fluid"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the pressure, a scalar field that adjusts to keep the flow incompressible"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the dynamic viscosity in pascal seconds, measuring resistance to shear"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the body force per unit volume, such as gravity or a rotating-frame force"
+  },
+  {
+   "s": "∇",
+   "m": "∇",
+   "d": "the gradient operator, so that v dot nabla is the directional derivative along the flow"
+  },
+  {
+   "s": "ν",
+   "m": "ν",
+   "d": "the kinematic viscosity, equal to mu divided by rho"
+  },
+  {
+   "s": "Re",
+   "m": "Re",
+   "d": "the Reynolds number, the dimensionless ratio of inertial to viscous effects"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

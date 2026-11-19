@@ -6,8 +6,11 @@
 **Programme B status:** phase 1 delivered 12 November 2026 — six views, 528 pages,
 citations, sitemap, search index, dataset. Phase 2 delivered 13 November 2026 —
 four ordering views (timeline, people index, connection map, reading paths),
-532 pages, 1,564 files; `views --check` reports zero problems. See
-`docs/10-web-and-views.md`.
+532 pages, 1,564 files; `views --check` reports zero problems. Phase 3 opened
+13 November 2026 with the two single-file editions: the static offline book
+(5.7 MB, no requests, no script) and `mw.html` (6.2 MB), the application that
+answers the QR vocabulary — `w`, `pt`, `a`, `y`, `q`, `fc`, with `pl` and `wr`
+reserved. See `docs/10-web-and-views.md`.
 **Reads with:** [`README.md`](README.md) · [`00-overview.md`](00-overview.md) ·
 [`print-form.md`](print-form.md)
 **Supersedes nothing.** The track documents remain the detailed specifications.
@@ -18,8 +21,8 @@ says what to build, in what order, and what to decline.
 
 ## 1. The diagnosis in one page
 
-The corpus is finished. 256 entries, 16 parts, 283,994 words, 748 printed pages,
-1,290 automated checks, 15,858 MathML expressions, 256 stable ids. Nothing in
+The corpus is finished. 256 entries, 16 parts, 284,286 words, 830 printed pages,
+1,293 automated checks, 15,858 MathML expressions, 256 stable ids. Nothing in
 this plan rewrites a word of it.
 
 The brainstorm adds nine products: a code, a page, a menu of destinations, an

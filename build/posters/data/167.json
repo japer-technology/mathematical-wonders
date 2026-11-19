@@ -7,8 +7,64 @@
  "display": "f(t) ↔ F(ω)",
  "math": "f\\(t\\)arrow.l.r F\\(omega\\)",
  "eq_scale": 1.0,
- "summary": "A signal can be represented either by how it varies over time or space, or by the frequencies from which it is composed.",
- "connection": "time/space ↔ frequency.",
+ "summary": "A clarinet and a violin playing the same note at the same loudness produce recordings that look nothing alike. Plotted against time, the two pressure traces are different squiggles.",
+ "summaryParts": [
+  {
+   "t": "A clarinet and a violin playing the same note at the same loudness produce recordings that look nothing alike. Plotted against time, the two pressure traces are different squiggles."
+  }
+ ],
+ "connection": "a waveform ↔ the list of frequencies it contains",
+ "connectionParts": [
+  {
+   "t": "a waveform ↔ the list of frequencies it contains"
+  }
+ ],
+ "connections": [
+  {
+   "id": "166",
+   "title": "Nyquist–Shannon sampling theorem"
+  },
+  {
+   "id": "168",
+   "title": "Convolution theorem"
+  },
+  {
+   "id": "183",
+   "title": "Heat equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the variable of the original description, seconds for a sound and metres along a row of pixels for an image"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "angular frequency in radians per second, equal to 2π times the ordinary frequency in hertz"
+  },
+  {
+   "s": "f(t)",
+   "m": "f(t)",
+   "d": "the signal or function as it varies with t"
+  },
+  {
+   "s": "F(ω)",
+   "m": "F(ω)",
+   "d": "the complex amplitude at angular frequency ω, whose modulus gives that frequency’s strength and whose argument gives its phase"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, with i squared equal to minus one"
+  },
+  {
+   "s": "δ(ω)",
+   "m": "δ(ω)",
+   "d": "the Dirac delta, a distribution concentrated at zero rather than an ordinary function"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

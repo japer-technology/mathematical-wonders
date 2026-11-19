@@ -7,8 +7,84 @@
  "display": "A=LU",
  "math": "A = L U",
  "eq_scale": 1.0,
- "summary": "A matrix can often be factored into lower- and upper-triangular pieces, separating elimination into reusable stages.",
- "connection": "general linear system ↔ triangular systems.",
+ "summary": "Elimination throws information away. Each step computes a multiplier, uses it to clear an entry, then discards it; only the surviving triangular array is kept.",
+ "summaryParts": [
+  {
+   "t": "Elimination throws information away. Each step computes a multiplier, uses it to clear an entry, then discards it; only the surviving triangular array is kept."
+  }
+ ],
+ "connection": "elimination ↔ a reusable pair of triangular matrices",
+ "connectionParts": [
+  {
+   "t": "elimination ↔ a reusable pair of triangular matrices"
+  }
+ ],
+ "connections": [
+  {
+   "id": "097",
+   "title": "Gaussian elimination"
+  },
+  {
+   "id": "100",
+   "title": "Determinant"
+  },
+  {
+   "id": "107",
+   "title": "Cholesky decomposition"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the square matrix being factorised"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the unit lower triangular factor, with ones on its diagonal"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "the upper triangular factor produced by elimination"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the permutation matrix recording any row exchanges, when they are needed"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of rows and columns of A"
+  },
+  {
+   "s": "a_{ij}",
+   "m": "a_(i j)",
+   "d": "the entry in row i and column j of A"
+  },
+  {
+   "s": "m_{ij}",
+   "m": "m_(i j)",
+   "d": "the multiplier used to clear position i, j at the j-th pivot"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "the right-hand side vector"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the solution vector"
+  },
+  {
+   "s": "y",
+   "m": "y",
+   "d": "the intermediate vector in the forward solve, equal to U x"
+  }
+ ],
  "discipline": "linear algebra",
  "book": "256 Mathematical Wonders"
 }

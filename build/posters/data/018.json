@@ -7,8 +7,104 @@
  "display": "r₁+r₂ = -b/a, r₁r₂ = c/a",
  "math": "r_1 + r_2 = - b\\/a\\,r_1 r_2 = c\\/a",
  "eq_scale": 1.0,
- "summary": "A polynomial’s coefficients contain symmetric information about its roots. One need not solve the equation to know sums and products of those solutions.",
- "connection": "visible coefficients ↔ hidden roots.",
+ "summary": "A quadratic carries its roots’ collective behaviour in plain sight. For $x^2-7x+12$ the roots are $3$ and $4$, and the coefficients announce their sum and their product before anyone solves anything: the sum is $7$, the product $12$.",
+ "summaryParts": [
+  {
+   "t": "A quadratic carries its roots’ collective behaviour in plain sight. For "
+  },
+  {
+   "m": "x^2-7x+12",
+   "raw": "x^2-7x+12"
+  },
+  {
+   "t": " the roots are "
+  },
+  {
+   "m": "3",
+   "raw": "3"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "4",
+   "raw": "4"
+  },
+  {
+   "t": ", and the coefficients announce their sum and their product before anyone solves anything: the sum is "
+  },
+  {
+   "m": "7",
+   "raw": "7"
+  },
+  {
+   "t": ", the product "
+  },
+  {
+   "m": "12",
+   "raw": "12"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "visible coefficients ↔ the hidden roots, up to their order",
+ "connectionParts": [
+  {
+   "t": "visible coefficients ↔ the hidden roots, up to their order"
+  }
+ ],
+ "connections": [
+  {
+   "id": "017",
+   "title": "Quadratic formula"
+  },
+  {
+   "id": "019",
+   "title": "Fundamental theorem of algebra"
+  },
+  {
+   "id": "102",
+   "title": "Eigenvalue equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "r₁, r₂",
+   "m": "r ₁, r ₂",
+   "d": "the two roots of the quadratic, counted with multiplicity"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the leading coefficient of ax²+bx+c, required to be nonzero"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "the coefficient of the linear term"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the constant term"
+  },
+  {
+   "s": "e_k",
+   "m": "e_k",
+   "d": "the kth elementary symmetric function of the roots, the sum of all products of k distinct roots"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the degree of the general polynomial whose coefficients the formulas describe"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "an eigenvalue, used when the formulas are applied to a characteristic polynomial"
+  }
+ ],
  "discipline": "algebra and combinatorics",
  "book": "256 Mathematical Wonders"
 }

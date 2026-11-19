@@ -7,7 +7,7 @@ deleted; `git mv` carried each file's history into `archive/`.
 
 | Delivered file | Now | Treatment |
 |:--|:--|:--|
-| `README.md` | `README.md` (unchanged) | The mission brief. Left in place, untouched. |
+| `README.md` | `README.md` (front door), brief in `docs/brief.md` | The mission brief, preserved verbatim and moved off the front page. |
 | `256_Mathematical_Wonders.md` | `archive/original-import/256_Mathematical_Wonders.md` | Moved, byte-identical. SHA-256 `93aa0745…b8eb7af6` |
 | `256_Mathematical_Wonders.docx` | `archive/original-import/256_Mathematical_Wonders.docx` | Moved, byte-identical. SHA-256 `03b66fd8…9210370b66` |
 | `20_beautiful_equations_and_hidden_connections.md` | `archive/original-import/20_beautiful_equations_and_hidden_connections.md` | Moved, byte-identical. SHA-256 `394ef67e…ed861560a5a` |

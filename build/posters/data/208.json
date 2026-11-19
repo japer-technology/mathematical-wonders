@@ -7,8 +7,69 @@
  "display": "Re=ρvL/μ",
  "math": "\"Re\" = rho v L\\/mu",
  "eq_scale": 1.0,
- "summary": "A dimensionless ratio compares inertial effects with viscosity. Systems of very different size can behave similarly when their Reynolds numbers match.",
- "connection": "scale and speed ↔ flow regime.",
+ "summary": "A bacterium swims through water as if through treacle, stopping almost the instant it stops beating its flagellum. A whale, in the same water, coasts for its own length and more. The fluid has not changed;",
+ "summaryParts": [
+  {
+   "t": "A bacterium swims through water as if through treacle, stopping almost the instant it stops beating its flagellum. A whale, in the same water, coasts for its own length and more. The fluid has not changed;"
+  }
+ ],
+ "connection": "size and speed of a flow ↔ the relative weight of inertia and viscosity",
+ "connectionParts": [
+  {
+   "t": "size and speed of a flow ↔ the relative weight of inertia and viscosity"
+  }
+ ],
+ "connections": [
+  {
+   "id": "185",
+   "title": "Navier–Stokes equations"
+  },
+  {
+   "id": "197",
+   "title": "Conservation of momentum"
+  },
+  {
+   "id": "207",
+   "title": "Bernoulli equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Re",
+   "m": "Re",
+   "d": "the Reynolds number, a dimensionless ratio of inertial to viscous effects"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "the fluid density, in kilograms per cubic metre"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the characteristic flow speed, in metres per second"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the characteristic length of the flow, such as a pipe diameter or a body length, in metres"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the dynamic viscosity of the fluid, in pascal seconds"
+  },
+  {
+   "s": "ν",
+   "m": "ν",
+   "d": "the kinematic viscosity, equal to μ divided by ρ, in square metres per second"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "a representative speed used in the scaling argument, in metres per second"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

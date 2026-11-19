@@ -16,15 +16,18 @@ import os
 import re
 import shutil
 import subprocess
+import tempfile
 import textwrap
 import unicodedata
 import time
 from pathlib import Path
 
 from . import notation
-from .loader import (Book, EPILOGUE, HOW_TO_READ, PREFACE, catalogue,
+from .loader import (Book, EPILOGUE, HOW_TO_READ, PREFACE,
                      load_book, load_fragment, write_catalogue)
+from .poster_text import parts as text_parts, to_math
 from .paths import DESIGN, OUT, RESEARCH, ROOT, TEMPLATES
+from .qr import write_codes
 
 
 class BuildError(RuntimeError):
@@ -192,7 +195,7 @@ _TEX_SYMBOLS = {
 
 
 def tex_to_unicode(text: str) -> str:
-    """Turn BibTeX escapes into printable Unicode: {\"o} -> ö, {\ss} -> ß."""
+    r"""Turn BibTeX escapes into printable Unicode: {\"o} -> ö, {\ss} -> ß."""
     text = re.sub(r"\{\\([\"'`^~=.vucH])([A-Za-z])\}",
                   lambda m: m.group(2) + _TEX_ACCENTS[m.group(1)], text)
     text = re.sub(r"\{\\c\{([A-Za-z])\}\}", lambda m: m.group(1) + "\u0327", text)
@@ -591,6 +594,7 @@ def build_proof(book: Book, entry_id: str,
     entry = book.by_id[entry_id]
     folder = OUT["proof"]
     folder.mkdir(parents=True, exist_ok=True)
+    write_codes(book, OUT["qr"], [entry.id])
 
     stem = f"{entry.id}-{entry.slug}"
     source = folder / f"{stem}.md"
@@ -661,6 +665,9 @@ def build_pdf(book: Book, source: Path, profile: str = "print",
     typ_file.parent.mkdir(parents=True, exist_ok=True)
     target = OUT["pdf"] / f"{stem}.pdf"
     target.parent.mkdir(parents=True, exist_ok=True)
+
+    # The codes are derived, regenerated every build, and never committed.
+    write_codes(book, OUT["qr"])
 
     variables = [
         f"page_width={cfg['page_width']}",
@@ -780,10 +787,22 @@ def typst_math_map(book: Book) -> dict[str, str]:
     return result
 
 
-def poster_data(entry, math: str) -> dict:
+def poster_data(book: Book, entry, math: str) -> dict:
     # Long formulae need smaller type so a poster cannot overflow its margin.
     length = len(entry.source_form or math or "")
     eq_scale = 1.0 if length <= 26 else (0.78 if length <= 44 else 0.6)
+    connections = []
+    for other in entry.meta.get("connections") or []:
+        target = book.by_id.get(str(other))
+        if target is not None and target.id != entry.id:
+            connections.append({"id": target.id, "title": target.title})
+    symbols = []
+    for item in entry.meta.get("symbols") or []:
+        raw = str(item.get("symbol", "")).strip()
+        if not raw:
+            continue
+        symbols.append({"s": raw, "m": to_math(raw) or "",
+                        "d": str(item.get("meaning", "")).strip()})
     return {
         "id": entry.id,
         "title": entry.title,
@@ -794,36 +813,104 @@ def poster_data(entry, math: str) -> dict:
         "math": math,
         "eq_scale": eq_scale,
         "summary": entry.summary,
+        "summaryParts": text_parts(entry.summary or ""),
         "connection": entry.connection or "",
+        "connectionParts": text_parts(entry.connection or ""),
+        "connections": connections,
+        "symbols": symbols,
         "discipline": entry.meta.get("discipline", ""),
         "book": "256 Mathematical Wonders",
     }
 
 
+def _compilable(strings: list[str]) -> list[bool]:
+    """Which of these Typst maths strings does Typst accept?
+
+    Typst refuses an unknown symbol name (`hbar` before it was mapped) or a run
+    of letters it reads as one identifier (`dt`), and one bad gloss would stop
+    a whole poster.  All the strings are compiled in a single probe document;
+    when it fails, the failing line is dropped and the rest are recompiled, so
+    the loop runs once per bad gloss rather than once per string.
+    """
+    typst = find_tool("typst")
+    verdict = [False] * len(strings)
+    live = [i for i, text in enumerate(strings) if text]
+    with tempfile.TemporaryDirectory() as tmp:
+        probe = Path(tmp) / "_math_probe.typ"
+        target = Path(tmp) / "_math_probe.pdf"
+        while live:
+            probe.write_text(
+                "\n".join(f'#eval("$" + {json.dumps(strings[i], ensure_ascii=False)} + "$", mode: "markup")'
+                          for i in live),
+                encoding="utf-8", newline="\n")
+            proc = subprocess.run([typst, "compile", str(probe), str(target)],
+                                  cwd=str(ROOT), capture_output=True, text=True,
+                                  encoding="utf-8", errors="replace")
+            if proc.returncode == 0:
+                for i in live:
+                    verdict[i] = True
+                break
+            match = re.search(r"_math_probe\.typ:(\d+):", proc.stderr or "")
+            if not match:
+                break
+            line = int(match.group(1)) - 1
+            if not 0 <= line < len(live):
+                break
+            live.pop(line)
+    return verdict
+
+
 def build_posters(book: Book, ids: list[str], sizes: list[str],
                   formats: list[str]) -> list[Path]:
     typst = find_tool("typst")
+    write_codes(book, OUT["qr"], ids or None)
     math_map = typst_math_map(book)
-    produced: list[Path] = []
     data_dir = OUT["posters"] / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
+
+    figures = []
     for entry in book.entries:
         if ids and entry.id not in ids:
             continue
-        figure = poster_data(entry, math_map.get(entry.id, ""))
-        (data_dir / f"{entry.id}.json").write_text(
+        figures.append(poster_data(book, entry, math_map.get(entry.id, "")))
+
+    # Every converted maths string is checked against Typst before any poster
+    # is written; a string it will not accept falls back to the author's own
+    # notation, so a poster can never fail to build because of a gloss.
+    refs: list[tuple[dict, str, int, str]] = []
+    for figure in figures:
+        for index, symbol in enumerate(figure["symbols"]):
+            if symbol.get("m"):
+                refs.append((figure, "symbols", index, symbol["m"]))
+        for key in ("summaryParts", "connectionParts"):
+            for index, part in enumerate(figure[key]):
+                if part.get("m"):
+                    refs.append((figure, key, index, part["m"]))
+    if refs:
+        for (figure, key, index, _), good in zip(refs, _compilable([r[3] for r in refs]), strict=True):
+            if good:
+                continue
+            if key == "symbols":
+                figure["symbols"][index]["m"] = ""
+            else:
+                figure[key][index] = {"t": figure[key][index].get("raw", "")}
+
+    produced: list[Path] = []
+    for figure in figures:
+        entry_id = figure["id"]
+        (data_dir / f"{entry_id}.json").write_text(
             json.dumps(figure, ensure_ascii=False, indent=1), encoding="utf-8",
             newline="\n")
         for size in sizes:
             variant = "nocturne" if size == "square" else "paper"
-            wrapper = OUT["posters"] / f"_{entry.id}-{size}.typ"
+            wrapper = OUT["posters"] / f"_{entry_id}-{size}.typ"
             wrapper.write_text(
                 '#import "/design/poster.typ": poster\n'
-                f'#poster(json("/build/posters/data/{entry.id}.json"), '
+                f'#poster(json("/build/posters/data/{entry_id}.json"), '
                 f'size: "{size}", variant: "{variant}")\n',
                 encoding="utf-8", newline="\n")
             for fmt in formats:
-                target = OUT["posters"] / f"{entry.id}-{size}.{fmt}"
+                target = OUT["posters"] / f"{entry_id}-{size}.{fmt}"
                 cmd = [typst, "compile", str(wrapper), str(target), "--root", str(ROOT)]
                 if fmt == "png":
                     cmd += ["--ppi", "300"]

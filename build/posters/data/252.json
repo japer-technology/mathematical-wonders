@@ -7,8 +7,74 @@
  "display": "Δz̄ = Cov(w,z)/w̄ + E[wΔz]/w̄",
  "math": "Delta macron(z) = \"Cov\"\\(w\\,z\\)\\/macron(w) + E\\[w Delta z\\]\\/macron(w)",
  "eq_scale": 0.78,
- "summary": "Evolutionary change can be decomposed into a selection term and a transmission term. The equation is an accounting identity rather than a specific biological mechanism.",
- "connection": "selection ↔ statistical covariance.",
+ "summary": "Populations change, and the change can be described without knowing what the population is made of. Take any trait, any measure of reproductive success, any rule by which parents resemble their offspring.",
+ "summaryParts": [
+  {
+   "t": "Populations change, and the change can be described without knowing what the population is made of. Take any trait, any measure of reproductive success, any rule by which parents resemble their offspring."
+  }
+ ],
+ "connection": "the covariance between trait and fitness ↔ the change in the mean trait",
+ "connectionParts": [
+  {
+   "t": "the covariance between trait and fitness ↔ the change in the mean trait"
+  }
+ ],
+ "connections": [
+  {
+   "id": "148",
+   "title": "Tower property of expectation"
+  },
+  {
+   "id": "251",
+   "title": "Lotka–Volterra equations"
+  },
+  {
+   "id": "253",
+   "title": "Nash equilibrium"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the value of a trait measured on one individual"
+  },
+  {
+   "s": "z̄",
+   "m": "z̄",
+   "d": "the population mean of the trait, with a bar denoting the mean throughout"
+  },
+  {
+   "s": "w",
+   "m": "w",
+   "d": "the number of offspring of an individual, so that w divided by its mean is relative fitness"
+  },
+  {
+   "s": "w̄",
+   "m": "w̄",
+   "d": "mean offspring number in the parental population"
+  },
+  {
+   "s": "Cov",
+   "m": "C o v",
+   "d": "covariance taken over the parental population with equal weights"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "expectation, or population average, over the parental generation with equal weights"
+  },
+  {
+   "s": "Δz",
+   "m": "Δ z",
+   "d": "the difference between an individual’s offspring mean trait and its own trait"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mean trait of the offspring of one individual, used in the derivation"
+  }
+ ],
  "discipline": "statistical mechanics and complexity",
  "book": "256 Mathematical Wonders"
 }

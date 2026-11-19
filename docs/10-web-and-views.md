@@ -40,10 +40,13 @@ The rule the layer enforces:
 | `connection-graph` | entry | `build/html/graph/` | 551 links; part across, date down; hubs table |
 | `reading-paths` | corpus | `build/html/paths/` | 54 entrances, five chains, four difficulty bands |
 | `offline-edition` | corpus | `build/html/offline/256-mathematical-wonders.html` | The whole book in one file: 5.7 MB, no requests of any kind |
+| `app` | corpus | `build/html/mw.html` | The book as an application: 6.2 MB, every route answers offline |
 
-Routes follow the QR specification: `/mw/w/<id>/` is what a code carries,
-`/mw/wonders/<id>-<slug>/` is the canonical URL declared by
-`<link rel="canonical">`. Both are generated; neither redirects.
+Two route families exist and neither redirects. `/mw/w/<id>/` is the short route
+inside the site; `/mw/wonders/<id>-<slug>/` is the canonical URL declared by
+`<link rel="canonical">`. `mw.html` is a third way in — one file that answers the
+QR vocabulary directly — but no code has been printed yet, so which of the three
+a printed code will carry is still open.
 
 ## 3. The contract
 
@@ -149,6 +152,32 @@ it cannot drift from the printed book. The temporary builds used by
 `views --check` read the cover from the real build root, which makes the file
 that is checked byte-identical to the file that ships.
 
+### The application
+
+`mw.html` is the book as one application, and the address a QR code carries. It
+is deliberately larger than the static file and deliberately more capable: the
+shell paints first, a data island behind it holds all 256 entries, their
+rendered mathematics, their records and their people, and a router answers the
+query string.
+
+| Route | Answers with |
+|:--|:--|
+| `?w=067` | the wonder: number, part, title, date and basis, full text, people, neighbours |
+| `?pt=5` | a part: its sixteen wonders with dates and summaries |
+| `?a=leonhard-euler` | a person: every wonder that names them |
+| `?y=1748` | a year: the wonders carrying that date, and nearby years |
+| `?q=fourier` | a search over titles and summaries |
+| `?fc`, `?bc`, `?sp` | the front cover, back cover and spine |
+| `?pl=067`, `?wr=067` | reserved: answered honestly until plates and exits exist |
+
+Every link in the application is a real address, so a reader can bookmark a
+wonder, share a person, or paste `?y=1748` into a message. Back and forward work
+because navigation pushes history state rather than rewriting the document.
+
+This is the one artefact that requires a script. The static offline edition
+exists beside it for reading, printing and archiving, and the `<noscript>` block
+points at both it and the site.
+
 ## 6. Deliberately absent
 
 | Not built | Why | Where it belongs |
@@ -165,6 +194,7 @@ make views          # build the site and every view
 make views-check    # coverage, determinism, outputs, internal links
 python wonders.py views --only entry-page
 python wonders.py views --check
+make app-check      # drives mw.html in a real browser, every route
 ```
 
 A full build is `make all`, which now runs the views after the printed formats.

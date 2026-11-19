@@ -7,8 +7,54 @@
  "display": "a/sin A = b/sin B = c/sin C = 2R",
  "math": "a\\/sin A = b\\/sin B = c\\/sin C = 2 R",
  "eq_scale": 0.78,
- "summary": "Every side of a triangle is proportional to the sine of its opposite angle. A triangle’s linear dimensions and angular structure are therefore locked together.",
- "connection": "length ↔ angle.",
+ "summary": "A surveyor on a river bank needs the distance to a tree on the far side and cannot cross. She lays a baseline along her own bank, measures its length, measures the angles at its two ends, and computes the distance.",
+ "summaryParts": [
+  {
+   "t": "A surveyor on a river bank needs the distance to a tree on the far side and cannot cross. She lays a baseline along her own bank, measures its length, measures the angles at its two ends, and computes the distance."
+  }
+ ],
+ "connection": "an angle ↔ the chord it cuts from a circle",
+ "connectionParts": [
+  {
+   "t": "an angle ↔ the chord it cuts from a circle"
+  }
+ ],
+ "connections": [
+  {
+   "id": "036",
+   "title": "Law of cosines"
+  },
+  {
+   "id": "039",
+   "title": "Circumference of a circle"
+  },
+  {
+   "id": "044",
+   "title": "Menelaus’ theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b, c",
+   "m": "a, b, c",
+   "d": "the side lengths, with a opposite angle A, b opposite B and c opposite C"
+  },
+  {
+   "s": "A, B, C",
+   "m": "A, B, C",
+   "d": "the interior angles at the three vertices, measured in degrees or radians"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the radius of the circumscribed circle, so 2R is its diameter"
+  },
+  {
+   "s": "sin",
+   "m": "sin",
+   "d": "the sine function, applied to an angle"
+  }
+ ],
  "discipline": "geometry",
  "book": "256 Mathematical Wonders"
 }

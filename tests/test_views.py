@@ -9,6 +9,7 @@ route, and the same records must produce the same bytes twice.
 Run with:  python -m unittest discover -s tests
 """
 import hashlib
+import json
 import re
 import sys
 import tempfile
@@ -23,7 +24,7 @@ from wonders.loader import load_book  # noqa: E402
 from wonders.views import graph, paths, people_index, timeline  # noqa: E402
 
 FAST = {"timeline", "people-index", "connection-graph", "reading-paths",
-        "sitemap", "dataset", "citation", "part-page", "offline-edition"}
+        "sitemap", "dataset", "citation", "part-page", "offline-edition", "app"}
 
 
 def _write(book, out):
@@ -395,6 +396,48 @@ class TestBuiltSite(unittest.TestCase):
         text = self._offline()
         self.assertGreater(text.count("<math"), 15000)
         self.assertIn('xmlns="http://www.w3.org/1998/Math/MathML"', text)
+
+    # ---- the application -----------------------------------------------
+
+    def _app(self) -> str:
+        path = self.out / "html" / "mw.html"
+        self.assertTrue(path.exists(), "the application was not written")
+        return path.read_text(encoding="utf-8")
+
+    def _island(self) -> dict:
+        text = self._app()
+        match = re.search(r'<script type="application/json" id="mw-data">(.*?)</script>',
+                          text, re.S)
+        assert match is not None, "no data island"
+        return json.loads(match.group(1).replace("<\\/", "</"))
+
+    def test_app_island_carries_every_wonder(self):
+        data = self._island()
+        self.assertEqual(len(data["entries"]), 256)
+        self.assertEqual(data["order"], [e["n"] for e in data["entries"]])
+        for entry in data["entries"]:
+            self.assertTrue(entry["h"].strip(), f"{entry['n']} has no body")
+            self.assertTrue(entry["t"].strip(), f"{entry['n']} has no title")
+
+    def test_app_island_has_parts_and_people(self):
+        data = self._island()
+        self.assertEqual(len(data["parts"]), 16)
+        self.assertGreater(len(data["people"]), 350)
+        # every person's wonders are real entries
+        ids = {e["n"] for e in data["entries"]}
+        for person in data["people"]:
+            self.assertTrue(set(person["w"]) <= ids, person["n"])
+
+    def test_app_makes_no_external_request(self):
+        text = self._app()
+        self.assertNotIn('src="http', text)
+        self.assertNotIn("<link", text)
+        self.assertNotIn("@import", text)
+
+    def test_app_routes_are_documented(self):
+        text = self._app()
+        for route in ("'w'", "'pt'", "'a'", "'y'", "'pl'", "'wr'", "'fc'"):
+            self.assertIn(route, text, f"router does not know {route}")
 
 
 if __name__ == "__main__":

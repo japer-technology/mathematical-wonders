@@ -7,8 +7,74 @@
  "display": "∇²u=0",
  "math": "nabla^2 u = 0",
  "eq_scale": 1.0,
- "summary": "A function with zero Laplacian represents a state of local balance: its value at a point equals an average of nearby values.",
- "connection": "local averaging ↔ equilibrium.",
+ "summary": "A soap film stretched across a bent wire has no choice about its shape. It settles, and the surface has a strange property: the height at each interior point is the average of the heights on any small circle round it.",
+ "summaryParts": [
+  {
+   "t": "A soap film stretched across a bent wire has no choice about its shape. It settles, and the surface has a strange property: the height at each interior point is the average of the heights on any small circle round it."
+  }
+ ],
+ "connection": "a fixed rim ↔ a surface with no interior peak",
+ "connectionParts": [
+  {
+   "t": "a fixed rim ↔ a surface with no interior peak"
+  }
+ ],
+ "connections": [
+  {
+   "id": "072",
+   "title": "Cauchy–Riemann equations"
+  },
+  {
+   "id": "182",
+   "title": "Poisson equation"
+  },
+  {
+   "id": "183",
+   "title": "Heat equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the sum of the second partial derivatives in each coordinate direction"
+  },
+  {
+   "s": "∇",
+   "m": "∇",
+   "d": "the gradient, so that the Laplacian is the divergence of the gradient"
+  },
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the unknown function, called harmonic when its Laplacian vanishes"
+  },
+  {
+   "s": "x, y, z",
+   "m": "x, y, z",
+   "d": "Cartesian coordinates on the domain"
+  },
+  {
+   "s": "r, θ",
+   "m": "r, θ",
+   "d": "polar coordinates in the plane, used for the disc example"
+  },
+  {
+   "s": "Ω",
+   "m": "Ω",
+   "d": "the domain on which the equation is posed"
+  },
+  {
+   "s": "∂Ω",
+   "m": "∂Ω",
+   "d": "the boundary of the domain, where the data is imposed"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the outward unit normal to a surface, used in flux statements"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

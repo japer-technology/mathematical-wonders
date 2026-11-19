@@ -7,8 +7,69 @@
  "display": "χ = V-E+F",
  "math": "chi = V - E + F",
  "eq_scale": 1.0,
- "summary": "For a convex polyhedron, vertices minus edges plus faces always equals two. The same idea extends far beyond polyhedra as a topological invariant.",
- "connection": "combinatorial counts ↔ shape.",
+ "summary": "A box has eight corners, twelve edges and six faces. Add the corners to the faces, subtract the edges, and the answer is two.",
+ "summaryParts": [
+  {
+   "t": "A box has eight corners, twelve edges and six faces. Add the corners to the faces, subtract the edges, and the answer is two."
+  }
+ ],
+ "connection": "a count of vertices, edges and faces ↔ a number that no deformation can change",
+ "connectionParts": [
+  {
+   "t": "a count of vertices, edges and faces ↔ a number that no deformation can change"
+  }
+ ],
+ "connections": [
+  {
+   "id": "131",
+   "title": "Gauss–Bonnet theorem"
+  },
+  {
+   "id": "138",
+   "title": "Homology"
+  },
+  {
+   "id": "143",
+   "title": "Classification of surfaces"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the number of vertices in a finite cell decomposition of the space"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the number of edges in that decomposition"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the number of faces in that decomposition"
+  },
+  {
+   "s": "χ",
+   "m": "χ",
+   "d": "the Euler characteristic, the alternating sum of the numbers of cells of each dimension"
+  },
+  {
+   "s": "b₀, b₁, b₂",
+   "m": "b ₀, b ₁, b ₂",
+   "d": "the Betti numbers counting components, independent loops and enclosed voids of a surface"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the genus, the number of handles of a closed orientable surface"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the connected sum, made by removing a disc from each surface and gluing the two boundary circles"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

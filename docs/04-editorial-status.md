@@ -1,5 +1,11 @@
 # 04 · Editorial status and gap register
 
+> **Snapshot, 29 October 2026.** These figures describe the catalogue before the
+> writing programme: 253 summaries of about 48 words each. Every entry has since
+> been written to the full ten-section standard (284,286 words, 1,117 recorded
+> gaps). For today's figures run `make status` and `python wonders.py records`;
+> for the current programme see `brainstorm/plan.md`.
+
 Every deficiency is recorded here rather than quietly repaired. Numbers are
 generated from the catalogue, not estimated.
 

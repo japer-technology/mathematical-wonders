@@ -7,8 +7,64 @@
  "display": "1 + 1/2 + 1/3 + ··· = ∞",
  "math": "1 + 1\\/2 + 1\\/3 + dot.op dot.op dot.op = oo",
  "eq_scale": 1.0,
- "summary": "The terms of the harmonic series approach zero, but the sum still grows without bound. Merely having smaller and smaller terms is not enough to guarantee convergence.",
- "connection": "vanishing terms ↔ unbounded accumulation.",
+ "summary": "Four terms take the sum past 2. Twenty-seven more take it past 4. Passing 20 takes roughly two hundred and seventy million terms.",
+ "summaryParts": [
+  {
+   "t": "Four terms take the sum past 2. Twenty-seven more take it past 4. Passing 20 takes roughly two hundred and seventy million terms."
+  }
+ ],
+ "connection": "terms that vanish ↔ a total without bound",
+ "connectionParts": [
+  {
+   "t": "terms that vanish ↔ a total without bound"
+  }
+ ],
+ "connections": [
+  {
+   "id": "010",
+   "title": "Infinite geometric series"
+  },
+  {
+   "id": "006",
+   "title": "Euclid’s proof of infinitely many primes"
+  },
+  {
+   "id": "064",
+   "title": "Basel problem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Hₙ",
+   "m": "H ₙ",
+   "d": "the nth partial sum, one plus one half up to one over n"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of terms in a partial sum"
+  },
+  {
+   "s": "∞",
+   "m": "∞",
+   "d": "shorthand for the statement that the partial sums exceed every bound, not a number attained"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the label of a doubling block in the grouping argument"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "an arbitrary positive bound in the formal statement of divergence"
+  },
+  {
+   "s": "γ",
+   "m": "γ",
+   "d": "the Euler–Mascheroni constant, about 0.5772, in the asymptotic estimate for the partial sums"
+  }
+ ],
  "discipline": "foundations of mathematics",
  "book": "256 Mathematical Wonders"
 }

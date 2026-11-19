@@ -7,8 +7,74 @@
  "display": "δS=0",
  "math": "delta S = 0",
  "eq_scale": 1.0,
- "summary": "Physical trajectories are those for which the action is stationary relative to nearby possible trajectories. Instead of pushing a system moment by moment, physics can be formulated globally as an optimisation principle.",
- "connection": "motion ↔ variational optimisation.",
+ "summary": "A ray of light crossing from air into water bends. Nothing in the ray measures angles; the bend is what you get if the light takes the quickest route between two points, which is not the straightest.",
+ "summaryParts": [
+  {
+   "t": "A ray of light crossing from air into water bends. Nothing in the ray measures angles; the bend is what you get if the light takes the quickest route between two points, which is not the straightest."
+  }
+ ],
+ "connection": "a light ray’s quickest route ↔ a planet’s orbit",
+ "connectionParts": [
+  {
+   "t": "a light ray’s quickest route ↔ a planet’s orbit"
+  }
+ ],
+ "connections": [
+  {
+   "id": "200",
+   "title": "Euler–Lagrange equation"
+  },
+  {
+   "id": "193",
+   "title": "Newton’s second law"
+  },
+  {
+   "id": "202",
+   "title": "Noether’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the action, a number assigned to each whole path by integrating the Lagrangian along it, in joule seconds"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the Lagrangian, the integrand of the action, usually kinetic minus potential energy for a mechanical system"
+  },
+  {
+   "s": "q",
+   "m": "q",
+   "d": "a generalised coordinate describing the configuration of the system"
+  },
+  {
+   "s": "q̇",
+   "m": "q̇",
+   "d": "the time derivative of the generalised coordinate, a generalised velocity"
+  },
+  {
+   "s": "t, t₁, t₂",
+   "m": "t, t ₁, t ₂",
+   "d": "time, and the fixed initial and final times between which the action is integrated"
+  },
+  {
+   "s": "δ",
+   "m": "δ",
+   "d": "the first variation, an infinitesimal change of the path that keeps both endpoints fixed"
+  },
+  {
+   "s": "ε",
+   "m": "ε",
+   "d": "the amplitude of a trial perturbation used in the worked examples, in metres"
+  },
+  {
+   "s": "m, k",
+   "m": "m, k",
+   "d": "the mass and spring stiffness of the harmonic oscillator used to test stationarity"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

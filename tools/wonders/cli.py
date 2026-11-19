@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import build, loader, migrate, notation, records, validate, views
+from . import build, loader, migrate, notation, qr, records, validate, views
 from .paths import OUT, ROOT
 
 
@@ -102,12 +102,16 @@ def cmd_build(args: argparse.Namespace) -> int:
                                                 pdf_standard=args.pdf_standard)
         results["cover_print"] = build.build_cover_print(
             book, build.count_pages(results["pdf"]))
-    if "posters" in targets:
-        ids = [i.strip() for i in (args.ids or "067").split(",") if i.strip()]
+    if "posters" in targets or (args.posters and "all" in targets):
+        ids = [i.strip() for i in (args.ids or "").split(",") if i.strip()]
+        if "posters" in targets and not ids:
+            ids = ["067"]
         sizes = [s.strip() for s in (args.sizes or "A4").split(",")]
         formats = [f.strip() for f in (args.formats or "pdf").split(",")]
         for path in build.build_posters(book, ids, sizes, formats):
             results[f"poster:{path.name}"] = path
+    elif "all" in targets:
+        print("posters: skipped — `make posters-all`, or `make all POSTERS=1` to include them")
 
     for name, path in results.items():
         print(f"{name:22s} {path.relative_to(ROOT).as_posix():58s} {path.stat().st_size:>10,}")
@@ -250,6 +254,22 @@ def cmd_views(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_qr(args: argparse.Namespace) -> int:
+    """Generate the mark each wonder page carries.
+
+    The address is a parameter on the single-file edition, so a code is a
+    function of the entry id and one value in book.yaml: nothing per entry is
+    authored, stored in the manuscript or committed.
+    """
+    book = _book()
+    ids = [i.strip() for i in (args.ids or "").split(",") if i.strip()]
+    written = build.write_codes(book, OUT["qr"], ids or None)
+    total = sum(path.stat().st_size for path in written.values())
+    print(f"{len(written)} code(s) for {qr.base_address(book)}?w=NNN "
+          f"in build/qr/ ({total:,} bytes)")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wonders",
@@ -276,6 +296,8 @@ def main(argv: list[str] | None = None) -> int:
     p_build.add_argument("--ids", help="comma-separated wonder ids for posters")
     p_build.add_argument("--sizes", help="comma-separated A4,A3,A2,square")
     p_build.add_argument("--formats", help="comma-separated pdf,svg,png")
+    p_build.add_argument("--posters", action="store_true",
+                         help="with `build all`, also build all 256 posters (slow)")
     p_build.add_argument("--pdf-standard", default="a-2b",
                          help="PDF standard for the archival copy (default a-2b; ua-1 is not achievable while inline mathematics has no alt text)")
     p_build.set_defaults(func=cmd_build)
@@ -320,8 +342,19 @@ def main(argv: list[str] | None = None) -> int:
     p_views.add_argument("--limit", type=int, default=40)
     p_views.set_defaults(func=cmd_views)
 
+    p_qr = sub.add_parser("qr", help="generate the QR codes the printed pages carry")
+    p_qr.add_argument("--ids", help="comma-separated ids, e.g. 067,129")
+    p_qr.set_defaults(func=cmd_qr)
+
     args = parser.parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except build.BuildError as error:
+        print(f"wonders: error: {error}", file=sys.stderr)
+        return 2
+    except FileNotFoundError as error:
+        print(f"wonders: error: {error}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

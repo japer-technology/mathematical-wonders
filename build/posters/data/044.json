@@ -7,8 +7,59 @@
  "display": "product of directed side ratios = -1",
  "math": "",
  "eq_scale": 0.78,
- "summary": "Three points on the sides of a triangle lie on one straight line exactly when their directed ratios satisfy a product condition.",
- "connection": "collinearity ↔ algebraic ratio.",
+ "summary": "Draw a line across a triangle. It can meet two sides from the inside, but it cannot meet all three. To reach the third side it has to pass beyond a vertex, and the meeting point falls on the extension.",
+ "summaryParts": [
+  {
+   "t": "Draw a line across a triangle. It can meet two sides from the inside, but it cannot meet all three. To reach the third side it has to pass beyond a vertex, and the meeting point falls on the extension."
+  }
+ ],
+ "connection": "three points on one line ↔ a product of directed side ratios",
+ "connectionParts": [
+  {
+   "t": "three points on one line ↔ a product of directed side ratios"
+  }
+ ],
+ "connections": [
+  {
+   "id": "043",
+   "title": "Ceva’s theorem"
+  },
+  {
+   "id": "042",
+   "title": "Spherical law of cosines"
+  },
+  {
+   "id": "035",
+   "title": "Law of sines"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A, B, C",
+   "m": "A, B, C",
+   "d": "the vertices of the triangle"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "the point where the transversal meets the line BC"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the point where the transversal meets the line CA"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the point where the transversal meets the line AB"
+  },
+  {
+   "s": "h_A, h_B, h_C",
+   "m": "h_A, h_B, h_C",
+   "d": "the perpendicular distances from the three vertices to the transversal"
+  }
+ ],
  "discipline": "geometry",
  "book": "256 Mathematical Wonders"
 }

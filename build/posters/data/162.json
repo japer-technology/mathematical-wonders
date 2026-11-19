@@ -7,8 +7,64 @@
  "display": "I(X;Y)=H(X)+H(Y)-H(X,Y)",
  "math": "I\\(X\\;Y\\)= H\\(X\\)+ H\\(Y\\)- H\\(X\\,Y\\)",
  "eq_scale": 1.0,
- "summary": "Mutual information measures how much knowing one variable reduces uncertainty about another.",
- "connection": "statistical dependence ↔ shared bits.",
+ "summary": "Two instruments watch the same event through different noise. Neither reading determines the other, but a reading of one shifts the odds you should attach to the other.",
+ "summaryParts": [
+  {
+   "t": "Two instruments watch the same event through different noise. Neither reading determines the other, but a reading of one shifts the odds you should attach to the other."
+  }
+ ],
+ "connection": "how much one variable says about another ↔ a count of shared bits",
+ "connectionParts": [
+  {
+   "t": "how much one variable says about another ↔ a count of shared bits"
+  }
+ ],
+ "connections": [
+  {
+   "id": "161",
+   "title": "Shannon entropy"
+  },
+  {
+   "id": "163",
+   "title": "Kullback–Leibler divergence"
+  },
+  {
+   "id": "165",
+   "title": "Shannon channel-capacity theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X, Y",
+   "m": "X, Y",
+   "d": "two random variables, possibly with different sets of outcomes"
+  },
+  {
+   "s": "p(x,y)",
+   "m": "p(x,y)",
+   "d": "the joint probability of the pair, whose marginals p(x) and p(y) are found by summing over the other variable"
+  },
+  {
+   "s": "H(X)",
+   "m": "H(X)",
+   "d": "the Shannon entropy of X in bits, and likewise H(Y) and H(X,Y) for the pair"
+  },
+  {
+   "s": "I(X;Y)",
+   "m": "I(X;Y)",
+   "d": "the mutual information between X and Y, a single non-negative number attached to the pair"
+  },
+  {
+   "s": "H(Y|X)",
+   "m": "H(Y|X)",
+   "d": "the conditional entropy, the average uncertainty about Y that remains once X is revealed"
+  },
+  {
+   "s": "h(ε)",
+   "m": "h(ε)",
+   "d": "the entropy in bits of a two-outcome distribution with probabilities ε and 1 minus ε"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

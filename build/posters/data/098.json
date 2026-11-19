@@ -7,8 +7,69 @@
  "display": "v = Σ cᵢeᵢ",
  "math": "v = sum c_i e_i",
  "eq_scale": 1.0,
- "summary": "Objects as different as arrows, polynomials, signals and matrices can all obey the same linear rules. A basis provides coordinates for any such object.",
- "connection": "different mathematical objects ↔ common linear structure.",
+ "summary": "A polynomial of degree at most five and an arrow in the plane have nothing in common except the way they add and scale. Add two polynomials and the result is a polynomial; multiply one by a number and it stays one.",
+ "summaryParts": [
+  {
+   "t": "A polynomial of degree at most five and an arrow in the plane have nothing in common except the way they add and scale. Add two polynomials and the result is a polynomial; multiply one by a number and it stays one."
+  }
+ ],
+ "connection": "arrows, polynomials and signals ↔ one list of coordinates",
+ "connectionParts": [
+  {
+   "t": "arrows, polynomials and signals ↔ one list of coordinates"
+  }
+ ],
+ "connections": [
+  {
+   "id": "097",
+   "title": "Gaussian elimination"
+  },
+  {
+   "id": "099",
+   "title": "Rank–nullity theorem"
+  },
+  {
+   "id": "104",
+   "title": "Gram–Schmidt process"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "v",
+   "m": "v",
+   "d": "a vector of the space, the object being described"
+  },
+  {
+   "s": "e_i",
+   "m": "e_i",
+   "d": "the i-th vector of the chosen ordered basis"
+  },
+  {
+   "s": "c_i",
+   "m": "c_i",
+   "d": "the coefficient of e_i, that is, the i-th coordinate of v"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the dimension of the space, hence the number of basis vectors"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the field of scalars, usually the real or complex numbers"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "summation over the index i from 1 to n"
+  },
+  {
+   "s": "[v]_B",
+   "m": "[v]_B",
+   "d": "the tuple of coordinates of v relative to the ordered basis B"
+  }
+ ],
  "discipline": "linear algebra",
  "book": "256 Mathematical Wonders"
 }

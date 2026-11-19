@@ -125,7 +125,7 @@ def parse_manuscript(path: Path) -> dict:
 
     def part_for(line_no: int) -> dict:
         current = None
-        for p_i, numeral, title in part_idx:
+        for p_i, numeral, _title in part_idx:
             if p_i < line_no:
                 current = numeral
         return next(p for p in parts if p["numeral"] == current)

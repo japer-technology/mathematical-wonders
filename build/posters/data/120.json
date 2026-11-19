@@ -7,8 +7,88 @@
  "display": "G/N",
  "math": "G\\/N",
  "eq_scale": 1.0,
- "summary": "By treating elements that differ by a normal subgroup as equivalent, one can collapse a group into a simpler new group.",
- "connection": "symmetry identification ↔ new algebra.",
+ "summary": "Five o’clock plus nine hours is two o’clock. The arithmetic is correct, yet none of the numbers behaves like an ordinary integer: the sum is $14$, read as $2$ on a twelve-hour dial. The clock does not compute with hours.",
+ "summaryParts": [
+  {
+   "t": "Five o’clock plus nine hours is two o’clock. The arithmetic is correct, yet none of the numbers behaves like an ordinary integer: the sum is "
+  },
+  {
+   "m": "14",
+   "raw": "14"
+  },
+  {
+   "t": ", read as "
+  },
+  {
+   "m": "2",
+   "raw": "2"
+  },
+  {
+   "t": " on a twelve-hour dial. The clock does not compute with hours."
+  }
+ ],
+ "connection": "ignoring a subgroup ↔ a smaller group with the same operation",
+ "connectionParts": [
+  {
+   "t": "ignoring a subgroup ↔ a smaller group with the same operation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "119",
+   "title": "First isomorphism theorem"
+  },
+  {
+   "id": "081",
+   "title": "Modular arithmetic"
+  },
+  {
+   "id": "114",
+   "title": "Lagrange’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the original group, whose elements are being lumped into blocks"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "a normal subgroup of G, the set of elements declared equivalent to the identity"
+  },
+  {
+   "s": "gN",
+   "m": "g N",
+   "d": "the left coset of N formed by multiplying every element of N by g on the left"
+  },
+  {
+   "s": "G/N",
+   "m": "G/N",
+   "d": "the quotient group whose elements are the cosets of N, read G modulo N"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the identity element of G, which belongs to N and labels the identity coset"
+  },
+  {
+   "s": "[G:N]",
+   "m": "[G:N]",
+   "d": "the index of N in G, the number of distinct cosets, which is the order of the quotient"
+  },
+  {
+   "s": "π",
+   "m": "π",
+   "d": "the quotient map sending each element g to its coset gN"
+  },
+  {
+   "s": "gNg^{-1}=N",
+   "m": "g N g^(-1)=N",
+   "d": "the normality condition, holding for every g in G exactly when N is normal"
+  }
+ ],
  "discipline": "abstract algebra",
  "book": "256 Mathematical Wonders"
 }

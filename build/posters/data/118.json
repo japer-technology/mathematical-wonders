@@ -7,8 +7,64 @@
  "display": "prime-power divisors ⇒ constrained subgroups",
  "math": "",
  "eq_scale": 0.78,
- "summary": "The prime factorisation of a finite group’s size forces the existence and number of certain prime-power subgroups.",
- "connection": "arithmetic of |G| ↔ group structure.",
+ "summary": "The converse of Lagrange’s theorem is false, and the smallest witness has order 12. The alternating group on four letters has no subgroup of order 6, although 6 divides 12. Divisibility is a filter that lets too much through.",
+ "summaryParts": [
+  {
+   "t": "The converse of Lagrange’s theorem is false, and the smallest witness has order 12. The alternating group on four letters has no subgroup of order 6, although 6 divides 12. Divisibility is a filter that lets too much through."
+  }
+ ],
+ "connection": "the prime factorisation of a group order ↔ guaranteed subgroups and their count",
+ "connectionParts": [
+  {
+   "t": "the prime factorisation of a group order ↔ guaranteed subgroups and their count"
+  }
+ ],
+ "connections": [
+  {
+   "id": "114",
+   "title": "Lagrange’s theorem"
+  },
+  {
+   "id": "117",
+   "title": "Class equation"
+  },
+  {
+   "id": "123",
+   "title": "Fundamental theorem of finite abelian groups"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a prime number dividing the order of the group"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the exponent of p in the factorisation of the group order"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the part of the group order coprime to p, so that the order is p to the a times m"
+  },
+  {
+   "s": "n_{p}",
+   "m": "n_(p)",
+   "d": "the number of Sylow p-subgroups of the group"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "a Sylow p-subgroup, a subgroup of order p to the a"
+  },
+  {
+   "s": "N_{G}(P)",
+   "m": "N_(G)(P)",
+   "d": "the normaliser of P in G, the elements that conjugate P to itself"
+  }
+ ],
  "discipline": "abstract algebra",
  "book": "256 Mathematical Wonders"
 }

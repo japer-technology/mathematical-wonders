@@ -1,3 +1,3 @@
 $$
-\langle\exp(\int J \mathcal{O})\rangle_{\text{CFT}} = Z_{\text{AdS}}[ \phi\to J ]
+P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}
 $$

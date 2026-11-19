@@ -5,7 +5,9 @@
 // poster is generated from the canonical catalogue, so no poster can drift from
 // the book.
 //
-// Version: 1.1.0 — see design/DESIGN.md.
+// Version: 1.2.0 — see design/DESIGN.md.
+
+#import "qr.typ": qr-code
 
 #let sizes = (
   A4: (width: 210mm, height: 297mm),
@@ -113,32 +115,96 @@
     #v(9mm * k)
 
     #block(width: 88%)[
-      #text(size: 11pt * k, fill: t.ink)[#data.summary]
+      #text(size: 11pt * k, fill: t.ink)[
+        #for part in data.summaryParts [
+          #if part.at("m", default: "") != "" [
+            #eval("$" + part.m + "$", mode: "markup")
+          ] else [
+            #part.t
+          ]
+        ]
+      ]
+    ]
+
+    // Symbols.  A poster is a reference card as well as a statement, so every
+    // symbol the entry defines is glossed here; the type shrinks as the list
+    // grows so a fourteen-symbol entry still fits.
+    #if data.symbols.len() > 0 [
+      #v(7mm * k)
+      #let count = data.symbols.len()
+      #let size = if count >= 11 { 5.3 } else if count >= 8 { 5.8 } else { 6.4 }
+      #text(size: 6.2pt * k, tracking: 0.2em, fill: t.muted)[SYMBOLS]
+      #v(1.8mm * k)
+      #grid(
+        columns: (1fr, 1fr),
+        column-gutter: 7mm * k,
+        row-gutter: 1.6mm * k,
+        ..data.symbols.map(item => [
+          #text(size: size * 1pt * k)[
+            #if item.at("m", default: "") != "" [
+              #eval("$" + item.m + "$", mode: "markup")
+            ] else [
+              #text(weight: "bold")[#item.s]
+            ]
+            #h(0.45em)
+            #text(fill: t.muted)[#item.d]
+          ]
+        ])
+      )
+    ]
+
+    // Connections.  Named, not numbered alone, so the poster can be read
+    // without the book beside it.
+    #if data.connections.len() > 0 [
+      #v(6mm * k)
+      #text(size: 6.2pt * k, tracking: 0.2em, fill: t.muted)[CONNECTS TO]
+      #v(1.8mm * k)
+      #block(width: 92%)[
+        #text(size: 7.4pt * k)[
+          #{
+            let parts = data.connections.map(link => [
+              #link.id#h(0.35em)#link.title
+            ])
+            for (i, part) in parts.enumerate() {
+              if i > 0 { [ · ] }
+              part
+            }
+          }
+        ]
+      ]
     ]
 
     #v(1fr)
 
-    #if data.connection != "" [
-      #block(
-        inset: (left: 4mm * k, top: 1mm * k, bottom: 1mm * k),
-        stroke: (left: 1.1pt + t.accent),
-      )[
-        #text(size: 6.8pt * k, tracking: 0.2em, fill: t.muted)[HIDDEN CONNECTION]
-        #v(1.6mm * k)
-        #text(size: 11pt * k, style: "italic")[#data.connection]
-      ]
-    ]
-
-    #v(6mm * k)
-    #line(length: 100%, stroke: 0.4pt + t.hair)
-    #v(3mm * k)
+    // The foot: the hidden connection on the left, the code in the outer
+    // corner. A grid rather than an overlay, so a dense poster pushes the code
+    // down instead of printing type through it.
     #grid(
       columns: (1fr, auto),
-      align: (left, right),
-      text(size: 6.5pt * k, tracking: 0.16em, fill: t.muted)[
-        #upper(data.discipline)#h(0.6em)·#h(0.6em)#upper[part #data.part]
-      ],
-      text(size: 6.5pt * k, tracking: 0.16em, fill: t.accent)[#data.id],
+      column-gutter: 8mm * k,
+      align: (left + bottom, right + bottom),
+      {
+        if data.connection != "" [
+          #block(
+            inset: (left: 4mm * k, top: 1mm * k, bottom: 1mm * k),
+            stroke: (left: 1.1pt + t.accent),
+          )[
+            #text(size: 6.8pt * k, tracking: 0.2em, fill: t.muted)[HIDDEN CONNECTION]
+            #v(1.6mm * k)
+            #text(size: 11pt * k, style: "italic")[
+              #for part in data.connectionParts [
+                #if part.at("m", default: "") != "" [
+                  #eval("$" + part.m + "$", mode: "markup")
+                ] else [
+                  #part.t
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      // Twice the book's mark: a poster is read at a metre.
+      qr-code(data.id, size: 48mm * k),
     )
   ]
 }

@@ -7,8 +7,69 @@
  "display": "simply connected closed 3-manifold ⇒ 3-sphere",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Perelman proved that a three-dimensional space with the topology expected of a sphere really is a 3-sphere, using a geometric evolution equation called Ricci flow.",
- "connection": "topology ↔ evolving curvature.",
+ "summary": "In two dimensions the question is easy and old: a closed surface on which every loop shrinks to a point is a sphere.",
+ "summaryParts": [
+  {
+   "t": "In two dimensions the question is easy and old: a closed surface on which every loop shrinks to a point is a sphere."
+  }
+ ],
+ "connection": "a loop-shrinking condition ↔ the whole shape of a three-dimensional space",
+ "connectionParts": [
+  {
+   "t": "a loop-shrinking condition ↔ the whole shape of a three-dimensional space"
+  }
+ ],
+ "connections": [
+  {
+   "id": "137",
+   "title": "Fundamental group"
+  },
+  {
+   "id": "138",
+   "title": "Homology"
+  },
+  {
+   "id": "140",
+   "title": "Poincaré duality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "M",
+   "m": "M",
+   "d": "a closed three-manifold, the space under discussion"
+  },
+  {
+   "s": "π_1(M)",
+   "m": "π_1(M)",
+   "d": "the fundamental group of M, the group of loops based at a point counted up to contraction"
+  },
+  {
+   "s": "S^3",
+   "m": "S^3",
+   "d": "the three-sphere, the set of unit vectors in four-dimensional space"
+  },
+  {
+   "s": "g(t)",
+   "m": "g(t)",
+   "d": "a one-parameter family of Riemannian metrics on M, evolving under Ricci flow"
+  },
+  {
+   "s": "Ric",
+   "m": "R i c",
+   "d": "the Ricci curvature tensor of the metric, the trace of the Riemann curvature"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the scalar curvature, the trace of the Ricci tensor"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the flow parameter, not a spatial coordinate"
+  }
+ ],
  "discipline": "topology",
  "book": "256 Mathematical Wonders"
 }

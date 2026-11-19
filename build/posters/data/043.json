@@ -7,8 +7,64 @@
  "display": "(AF/FB)(BD/DC)(CE/EA)=1",
  "math": "\\(A F\\/F B\\)\\(B D\\/D C\\)\\(C E\\/E A\\)= 1",
  "eq_scale": 1.0,
- "summary": "Three lines drawn from a triangle’s vertices meet at one point exactly when a simple product of side ratios equals one.",
- "connection": "concurrency ↔ multiplicative ratio.",
+ "summary": "Choose a point on each side of a triangle and join each to the opposite vertex. The three lines usually miss one another and enclose a small triangle in the middle; concurrency looks like a coincidence that ought to be rare.",
+ "summaryParts": [
+  {
+   "t": "Choose a point on each side of a triangle and join each to the opposite vertex. The three lines usually miss one another and enclose a small triangle in the middle; concurrency looks like a coincidence that ought to be rare."
+  }
+ ],
+ "connection": "three lines through a point ↔ one product of side ratios",
+ "connectionParts": [
+  {
+   "t": "three lines through a point ↔ one product of side ratios"
+  }
+ ],
+ "connections": [
+  {
+   "id": "044",
+   "title": "Menelaus’ theorem"
+  },
+  {
+   "id": "047",
+   "title": "Euler line"
+  },
+  {
+   "id": "035",
+   "title": "Law of sines"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A, B, C",
+   "m": "A, B, C",
+   "d": "the vertices of the triangle"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "the point where the cevian from A meets the line BC"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the point where the cevian from B meets the line CA"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the point where the cevian from C meets the line AB"
+  },
+  {
+   "s": "AF, FB",
+   "m": "A F, F B",
+   "d": "directed lengths along the side AB, from A to F and from F to B"
+  },
+  {
+   "s": "α, β, γ",
+   "m": "α, β, γ",
+   "d": "masses placed at A, B and C whose balance points give the three ratios"
+  }
+ ],
  "discipline": "geometry",
  "book": "256 Mathematical Wonders"
 }

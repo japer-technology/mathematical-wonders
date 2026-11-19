@@ -22,7 +22,7 @@ FORMATS ?= pdf,svg,png
 
 .PHONY: help setup reference status validate catalogue migrate build \
         book preview epub word web text pdf proof watch posters posters-all clean all \
-        records record-check views views-check
+        records record-check views views-check app-check qr
 
 help:
 	@sed -n 's/^#   //p' Makefile | head -20
@@ -99,8 +99,14 @@ posters:
 posters-all:
 	@$(WONDERS) posters --all --sizes A4,square --formats pdf,svg
 
+qr:
+	@$(WONDERS) qr $(if $(filter command line,$(origin ID)),--ids $(ID),)
+
+app-check:
+	@$(PY) tools/check_app.py
+
 all:
-	@$(WONDERS) build all
+	@$(WONDERS) build all $(if $(POSTERS),--posters,)
 	@$(WONDERS) views
 
 clean:

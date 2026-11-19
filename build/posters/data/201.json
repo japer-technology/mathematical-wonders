@@ -7,8 +7,74 @@
  "display": "q̇=∂H/∂p, ṗ=-∂H/∂q",
  "math": "dot(q) = partial H\\/partial p\\,dot(p) = - partial H\\/partial q",
  "eq_scale": 1.0,
- "summary": "Classical mechanics can be rewritten as paired first-order equations on a geometric phase space of positions and momenta.",
- "connection": "mechanics ↔ symplectic geometry.",
+ "summary": "Mechanics usually describes a system by where it is and how fast it is going. Hamilton’s equations describe it by where it is and what momentum it carries, and then treat those two as independent coordinates of one space.",
+ "summaryParts": [
+  {
+   "t": "Mechanics usually describes a system by where it is and how fast it is going. Hamilton’s equations describe it by where it is and what momentum it carries, and then treat those two as independent coordinates of one space."
+  }
+ ],
+ "connection": "a mechanical state ↔ a point moving in phase space",
+ "connectionParts": [
+  {
+   "t": "a mechanical state ↔ a point moving in phase space"
+  }
+ ],
+ "connections": [
+  {
+   "id": "200",
+   "title": "Euler–Lagrange equation"
+  },
+  {
+   "id": "199",
+   "title": "Principle of least action"
+  },
+  {
+   "id": "192",
+   "title": "KAM theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "q",
+   "m": "q",
+   "d": "a generalised coordinate, or the list of them, giving the configuration"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the momentum conjugate to q, defined as the partial derivative of the Lagrangian with respect to velocity"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the Hamiltonian, a function on phase space, equal to the sum of p times q-dot minus L"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time in seconds, along which the phase-space point moves"
+  },
+  {
+   "s": "∂H/∂p, ∂H/∂q",
+   "m": "∂H/∂p, ∂H/∂q",
+   "d": "partial derivatives of the Hamiltonian with respect to momentum and position"
+  },
+  {
+   "s": "m, k",
+   "m": "m, k",
+   "d": "the mass and spring stiffness in the oscillator example"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "the angular frequency of the oscillator, the square root of k over m"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the numerical value of the Hamiltonian for a particular orbit, the energy of that orbit"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

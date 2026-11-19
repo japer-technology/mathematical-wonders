@@ -7,8 +7,69 @@
  "display": "such a system cannot generally prove its own consistency",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A sufficiently strong consistent formal system cannot use only its own resources to establish that it will never derive a contradiction.",
- "connection": "self-reference ↔ limits of self-certification.",
+ "summary": "Hilbert’s programme asked for a proof that mathematics will never contradict itself, using only methods no one could doubt: finite strings, finite checks, no completed infinity. Gödel’s second theorem closes the most natural route.",
+ "summaryParts": [
+  {
+   "t": "Hilbert’s programme asked for a proof that mathematics will never contradict itself, using only methods no one could doubt: finite strings, finite checks, no completed infinity. Gödel’s second theorem closes the most natural route."
+  }
+ ],
+ "connection": "a system’s own axioms ↔ the one sentence they cannot certify",
+ "connectionParts": [
+  {
+   "t": "a system’s own axioms ↔ the one sentence they cannot certify"
+  }
+ ],
+ "connections": [
+  {
+   "id": "173",
+   "title": "Gödel’s first incompleteness theorem"
+  },
+  {
+   "id": "172",
+   "title": "Halting problem"
+  },
+  {
+   "id": "001",
+   "title": "Peano axioms"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the formal theory under discussion, taken to be recursively axiomatised, consistent and strong enough to represent primitive recursive arithmetic"
+  },
+  {
+   "s": "⊥",
+   "m": "⊥",
+   "d": "a fixed contradiction, written as zero equals one when a concrete formula is wanted"
+  },
+  {
+   "s": "Prf(x, y)",
+   "m": "P r f(x, y)",
+   "d": "the arithmetic relation asserting that x codes a proof of the formula with code y, decidable by a finite check"
+  },
+  {
+   "s": "Prov(y)",
+   "m": "P r o v(y)",
+   "d": "the provability predicate, asserting that some x satisfies Prf(x, y)"
+  },
+  {
+   "s": "Con(S)",
+   "m": "C o n(S)",
+   "d": "the consistency sentence of S, the negation of Prov applied to the code of the contradiction"
+  },
+  {
+   "s": "⌜φ⌝",
+   "m": "⌜φ⌝",
+   "d": "the Gödel number of the formula φ, a natural number coding its syntax"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the Gödel sentence of the first theorem, constructed to assert its own unprovability"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

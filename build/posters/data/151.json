@@ -7,8 +7,81 @@
  "display": "f(x)=1/(σ√(2π)) e^{-(x-μ)²/(2σ²)}",
  "math": "f\\(x\\)= 1\\/\\(sigma sqrt(2 pi)\\)e^(-\\(x - mu\\)^2\\/\\(2 sigma^2\\))",
  "eq_scale": 0.78,
- "summary": "The bell curve arises in measurement and aggregated random effects with astonishing frequency.",
- "connection": "many small influences ↔ Gaussian shape.",
+ "summary": "The function $e^{-x^{2}}$ has no elementary antiderivative. Every integral of it between finite limits has to be computed numerically.",
+ "summaryParts": [
+  {
+   "t": "The function "
+  },
+  {
+   "m": "e^(-x^(2))",
+   "raw": "e^{-x^{2}}"
+  },
+  {
+   "t": " has no elementary antiderivative. Every integral of it between finite limits has to be computed numerically."
+  }
+ ],
+ "connection": "a sum of small independent effects ↔ a bell-shaped density",
+ "connectionParts": [
+  {
+   "t": "a sum of small independent effects ↔ a bell-shaped density"
+  }
+ ],
+ "connections": [
+  {
+   "id": "062",
+   "title": "Gamma function"
+  },
+  {
+   "id": "149",
+   "title": "Binomial distribution"
+  },
+  {
+   "id": "153",
+   "title": "Central limit theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the probability density function of the distribution"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a real argument of the density"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the mean, which is also the median and the mode"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "the standard deviation, a positive scale parameter"
+  },
+  {
+   "s": "σ²",
+   "m": "σ ²",
+   "d": "the variance of the distribution"
+  },
+  {
+   "s": "π",
+   "m": "π",
+   "d": "the ratio of a circle’s circumference to its diameter"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the base of natural logarithms"
+  },
+  {
+   "s": "Z",
+   "m": "Z",
+   "d": "the standardised variable, X minus μ divided by σ, which has mean zero and variance one"
+  }
+ ],
  "discipline": "probability and statistics",
  "book": "256 Mathematical Wonders"
 }

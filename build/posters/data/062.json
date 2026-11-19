@@ -7,8 +7,71 @@
  "display": "Γ(z)=∫₀∞ t^{z-1}e^{-t}dt",
  "math": "Gamma\\(z\\)= integral_0 oo t^(z - 1) e^(- t) d t",
  "eq_scale": 1.0,
- "summary": "The factorial, apparently defined only for whole numbers, extends naturally to a smooth function on much of the complex plane with Γ(n)=(n−1)!.",
- "connection": "discrete factorial ↔ continuous function.",
+ "summary": "Ask what $3.5!$ should mean and the question looks like a category error. A factorial counts arrangements of a whole number of objects, and there is no half of an arrangement.",
+ "summaryParts": [
+  {
+   "t": "Ask what "
+  },
+  {
+   "m": "3.5!",
+   "raw": "3.5!"
+  },
+  {
+   "t": " should mean and the question looks like a category error. A factorial counts arrangements of a whole number of objects, and there is no half of an arrangement."
+  }
+ ],
+ "connection": "a count of arrangements ↔ a smooth function of a continuous argument",
+ "connectionParts": [
+  {
+   "t": "a count of arrangements ↔ a smooth function of a continuous argument"
+  }
+ ],
+ "connections": [
+  {
+   "id": "056",
+   "title": "Integration by parts"
+  },
+  {
+   "id": "063",
+   "title": "Stirling’s approximation"
+  },
+  {
+   "id": "091",
+   "title": "Riemann zeta functional equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Γ",
+   "m": "Γ",
+   "d": "the gamma function, capital gamma, distinct from the Euler–Mascheroni constant"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the complex argument of the gamma function"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the positive real variable of integration in the defining integral"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the base of the natural logarithm, approximately 2.71828"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a positive integer, indexing the factorial values that the function reproduces"
+  },
+  {
+   "s": "Re(z)",
+   "m": "Re(z)",
+   "d": "the real part of the complex number z, which must exceed zero for the integral to converge"
+  }
+ ],
  "discipline": "analysis",
  "book": "256 Mathematical Wonders"
 }

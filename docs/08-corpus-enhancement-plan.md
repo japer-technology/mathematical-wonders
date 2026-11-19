@@ -1,6 +1,8 @@
 # 08 · Corpus enhancement proposal
 
-**Status:** awaiting author approval  
+**Status:** superseded — the programme was carried out in November 2026; all 256
+entries now stand at the proposed standard. Kept as the record of what was
+proposed and why. Current work is sequenced in [`brainstorm/plan.md`](brainstorm/plan.md).
 **Prepared:** 29 October 2026
 
 This proposal turns the 253 imported summaries into finished editorial entries

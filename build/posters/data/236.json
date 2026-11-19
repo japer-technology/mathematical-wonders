@@ -7,8 +7,79 @@
  "display": "amplitude = Σ_paths e^{iS[path]/ħ}",
  "math": "upright(\"amplitude\") = sum_(p a t h s) e^(i S\\[p a t h\\]\\/ℏ)",
  "eq_scale": 0.78,
- "summary": "Quantum evolution can be described as a sum of amplitudes associated with every possible path, weighted by the classical action.",
- "connection": "all possible histories ↔ observed quantum evolution.",
+ "summary": "Two slits produce fringes, and the standard explanation adds two amplitudes, one for each route. The electron does not go through one slit or the other, and the pattern is not the sum of the two single-slit patterns.",
+ "summaryParts": [
+  {
+   "t": "Two slits produce fringes, and the standard explanation adds two amplitudes, one for each route. The electron does not go through one slit or the other, and the pattern is not the sum of the two single-slit patterns."
+  }
+ ],
+ "connection": "a sum over all paths ↔ the classical path of least action",
+ "connectionParts": [
+  {
+   "t": "a sum over all paths ↔ the classical path of least action"
+  }
+ ],
+ "connections": [
+  {
+   "id": "199",
+   "title": "Principle of least action"
+  },
+  {
+   "id": "227",
+   "title": "Schrödinger equation"
+  },
+  {
+   "id": "229",
+   "title": "Superposition principle"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S[x]",
+   "m": "S[x]",
+   "d": "the action functional of a path x of t"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, h divided by two pi"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the Lagrangian along the path, taken here as one half m x-dot squared minus the potential"
+  },
+  {
+   "s": "t_0, t_1",
+   "m": "t_0, t_1",
+   "d": "the initial and final times of the propagation"
+  },
+  {
+   "s": "x_0, x_1",
+   "m": "x_0, x_1",
+   "d": "the initial and final positions of the path"
+  },
+  {
+   "s": "ε",
+   "m": "ε",
+   "d": "the width of one time slice in the discretised construction"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "the number of time slices, taken to infinity in the limit"
+  },
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the propagator, the amplitude for a particle to travel between two spacetime points"
+  },
+  {
+   "s": "Z",
+   "m": "Z",
+   "d": "the partition function, obtained from the path integral by continuing to imaginary time"
+  }
+ ],
  "discipline": "quantum theory",
  "book": "256 Mathematical Wonders"
 }

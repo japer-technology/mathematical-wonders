@@ -7,8 +7,111 @@
  "display": "lim_{x→a} f(x)=L",
  "math": "lim_(x arrow.r a) f\\(x\\)= L",
  "eq_scale": 1.0,
- "summary": "A limit captures what a quantity approaches even when the target point is never reached. It gives rigorous meaning to infinitesimal reasoning without requiring actual infinitesimals in the elementary theory.",
- "connection": "approach ↔ exact value.",
+ "summary": "Set $x=1$ in $(x^{2}-1)/(x-1)$ and the expression jams: the numerator and the denominator vanish together. Approach 1 without arriving and the difficulty dissolves. At $x=1.001$ the quotient is $2.001$; at $x=0.999$ it is $1.999$.",
+ "summaryParts": [
+  {
+   "t": "Set "
+  },
+  {
+   "m": "x=1",
+   "raw": "x=1"
+  },
+  {
+   "t": " in "
+  },
+  {
+   "m": "(x^(2)-1)/(x-1)",
+   "raw": "(x^{2}-1)/(x-1)"
+  },
+  {
+   "t": " and the expression jams: the numerator and the denominator vanish together. Approach 1 without arriving and the difficulty dissolves. At "
+  },
+  {
+   "m": "x=1.001",
+   "raw": "x=1.001"
+  },
+  {
+   "t": " the quotient is "
+  },
+  {
+   "m": "2.001",
+   "raw": "2.001"
+  },
+  {
+   "t": "; at "
+  },
+  {
+   "m": "x=0.999",
+   "raw": "x=0.999"
+  },
+  {
+   "t": " it is "
+  },
+  {
+   "m": "1.999",
+   "raw": "1.999"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "the values a function takes near a point ↔ the single number they are pinned to",
+ "connectionParts": [
+  {
+   "t": "the values a function takes near a point ↔ the single number they are pinned to"
+  }
+ ],
+ "connections": [
+  {
+   "id": "050",
+   "title": "The derivative"
+  },
+  {
+   "id": "055",
+   "title": "Newton’s method"
+  },
+  {
+   "id": "059",
+   "title": "Riemann integral"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the real-valued function of a real variable whose behaviour near a is being described"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the moving argument, restricted to a punctured neighbourhood of a"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the point the argument approaches, at which the function need not be defined"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the proposed limit, a real number"
+  },
+  {
+   "s": "ε",
+   "m": "ε",
+   "d": "the positive tolerance allowed on the output, named first in the definition"
+  },
+  {
+   "s": "δ",
+   "m": "δ",
+   "d": "the positive distance from a within which the tolerance on the output must hold"
+  },
+  {
+   "s": "|x − a|",
+   "m": "|x − a|",
+   "d": "the absolute distance between x and a on the real line"
+  }
+ ],
  "discipline": "analysis",
  "book": "256 Mathematical Wonders"
 }

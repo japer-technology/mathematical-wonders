@@ -5,10 +5,76 @@
  "partTitle": "Probability & Statistics",
  "kind": "math",
  "display": "P(A|B)=P(B|A)P(A)/P(B)",
- "math": "P\\(A\\|B\\)= P\\(B\\|A\\)P\\(A\\)\\/P\\(B\\)",
+ "math": "P\\(A divides B\\)= frac(P\\(B divides A\\)P\\(A\\), P\\(B\\))",
  "eq_scale": 1.0,
- "summary": "Bayes’ theorem reverses conditioning: evidence B changes the probability assigned to hypothesis A.",
- "connection": "evidence ↔ updated belief.",
+ "summary": "A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise.",
+ "summaryParts": [
+  {
+   "t": "A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise."
+  }
+ ],
+ "connection": "evidence ↔ a normalised update of prior probabilities",
+ "connectionParts": [
+  {
+   "t": "evidence ↔ a normalised update of prior probabilities"
+  }
+ ],
+ "connections": [
+  {
+   "id": "145",
+   "title": "Kolmogorov probability axioms"
+  },
+  {
+   "id": "147",
+   "title": "Law of total probability"
+  },
+  {
+   "id": "149",
+   "title": "Binomial distribution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the hypothesis or event whose probability is being updated"
+  },
+  {
+   "s": "B",
+   "m": "B",
+   "d": "the observed evidence or conditioning event"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "a probability measure"
+  },
+  {
+   "s": "P(A)",
+   "m": "P(A)",
+   "d": "the prior probability of A before the evidence B is observed"
+  },
+  {
+   "s": "P(A|B)",
+   "m": "P(A|B)",
+   "d": "the posterior probability of A conditional on B"
+  },
+  {
+   "s": "P(B)",
+   "m": "P(B)",
+   "d": "the probability that the evidence B is observed"
+  },
+  {
+   "s": "P(B|A)",
+   "m": "P(B|A)",
+   "d": "the likelihood, the probability that B is observed conditional on A"
+  },
+  {
+   "s": "A∩B",
+   "m": "A∩B",
+   "d": "the event that both A and B occur"
+  }
+ ],
  "discipline": "probability and statistics",
  "book": "256 Mathematical Wonders"
 }

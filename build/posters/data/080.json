@@ -7,8 +7,97 @@
  "display": "near an essential singularity, almost every complex value occurs infinitely often",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Essential singularities are not merely badly behaved: arbitrarily close to one, an analytic function takes nearly every possible complex value again and again.",
- "connection": "tiny neighbourhood ↔ near-total value range.",
+ "summary": "Put $z=1/(\\ln 2+2\\pi i k)$ for any integer $k$ and $e^{1/z}$ equals exactly $2$. The points crowd towards the origin, and each is a solution of the same equation. Nothing in the exponential has been arranged for this;",
+ "summaryParts": [
+  {
+   "t": "Put "
+  },
+  {
+   "m": "z=1/( ln 2+2 pi i k)",
+   "raw": "z=1/(\\ln 2+2\\pi i k)"
+  },
+  {
+   "t": " for any integer "
+  },
+  {
+   "m": "k",
+   "raw": "k"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "e^(1/z)",
+   "raw": "e^{1/z}"
+  },
+  {
+   "t": " equals exactly "
+  },
+  {
+   "m": "2",
+   "raw": "2"
+  },
+  {
+   "t": ". The points crowd towards the origin, and each is a solution of the same equation. Nothing in the exponential has been arranged for this;"
+  }
+ ],
+ "connection": "an arbitrarily small punctured disk ↔ almost the whole plane of values",
+ "connectionParts": [
+  {
+   "t": "an arbitrarily small punctured disk ↔ almost the whole plane of values"
+  }
+ ],
+ "connections": [
+  {
+   "id": "075",
+   "title": "Liouville’s theorem"
+  },
+  {
+   "id": "076",
+   "title": "Residue theorem"
+  },
+  {
+   "id": "019",
+   "title": "Fundamental theorem of algebra"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the holomorphic function whose behaviour near a singularity is at issue"
+  },
+  {
+   "s": "z_0",
+   "m": "z_0",
+   "d": "the isolated essential singularity, a point where f is not defined but is holomorphic nearby"
+  },
+  {
+   "s": "ε",
+   "m": "ε",
+   "d": "the radius of the punctured disk around the singularity"
+  },
+  {
+   "s": "w",
+   "m": "w",
+   "d": "a complex value whose preimages near the singularity are being counted"
+  },
+  {
+   "s": "a_n",
+   "m": "a_n",
+   "d": "the Laurent coefficients of f about the singularity, indexed by all integers"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "an integer indexing the infinitely many solutions in the worked example"
+  },
+  {
+   "s": "ℂ",
+   "m": "ℂ",
+   "d": "the complex plane, the set of values the theorem says is almost fully attained"
+  }
+ ],
  "discipline": "complex analysis",
  "book": "256 Mathematical Wonders"
 }

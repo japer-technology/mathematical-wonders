@@ -5,10 +5,71 @@
  "partTitle": "Numbers & Foundations",
  "kind": "mixed",
  "display": "P(0), P(n) ⇒ P(n+1) ⟹ P(n) for all n",
- "math": "P\\(0\\)\\,P\\(n\\)arrow.r.double P\\(n + 1\\)arrow.r.double P\\(n\\)upright(\"for all\") n",
+ "math": "\\(P\\(0\\)and forall n\\(P\\(n\\)arrow.r.double P\\(n + 1\\)\\)\\)arrow.r.double forall n P\\(n\\)",
  "eq_scale": 0.78,
- "summary": "Induction proves infinitely many statements by establishing a starting case and a rule that carries truth from one integer to the next. A finite proof can therefore control an infinite sequence of cases.",
- "connection": "local step ↔ infinite conclusion.",
+ "summary": "A proof about every natural number cannot inspect every natural number. There are too many of them. Induction escapes that impasse by asking a narrower question: can the claim begin, and can it survive one more step?",
+ "summaryParts": [
+  {
+   "t": "A proof about every natural number cannot inspect every natural number. There are too many of them. Induction escapes that impasse by asking a narrower question: can the claim begin, and can it survive one more step?"
+  }
+ ],
+ "connection": "a base case and a general successor step ↔ every natural-number case",
+ "connectionParts": [
+  {
+   "t": "a base case and a general successor step ↔ every natural-number case"
+  }
+ ],
+ "connections": [
+  {
+   "id": "001",
+   "title": "Peano axioms"
+  },
+  {
+   "id": "005",
+   "title": "Fundamental theorem of arithmetic"
+  },
+  {
+   "id": "173",
+   "title": "Gödel’s first incompleteness theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "P",
+   "m": "P",
+   "d": "an arbitrary property or statement indexed by a natural number"
+  },
+  {
+   "s": "0",
+   "m": "0",
+   "d": "the base natural number in the zero-based convention used here"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "an arbitrary natural number"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the summation index in the worked example"
+  },
+  {
+   "s": "∀",
+   "m": "∀",
+   "d": "for every"
+  },
+  {
+   "s": "∧",
+   "m": "∧",
+   "d": "and"
+  },
+  {
+   "s": "⇒",
+   "m": "⇒",
+   "d": "implies"
+  }
+ ],
  "discipline": "foundations of mathematics",
  "book": "256 Mathematical Wonders"
 }

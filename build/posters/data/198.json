@@ -7,8 +7,74 @@
  "display": "L = constant",
  "math": "",
  "eq_scale": 1.0,
- "summary": "Rotational motion can be redistributed but not created or destroyed in an isolated system.",
- "connection": "rotation ↔ conserved quantity.",
+ "summary": "A skater draws her arms in and spins faster. Nothing pushed her and nothing touched her, yet her rotation rate rose from two radians per second to five. What changed was the arrangement of her mass around the axis.",
+ "summaryParts": [
+  {
+   "t": "A skater draws her arms in and spins faster. Nothing pushed her and nothing touched her, yet her rotation rate rose from two radians per second to five. What changed was the arrangement of her mass around the axis."
+  }
+ ],
+ "connection": "a skater drawing in her arms ↔ a planet sweeping equal areas",
+ "connectionParts": [
+  {
+   "t": "a skater drawing in her arms ↔ a planet sweeping equal areas"
+  }
+ ],
+ "connections": [
+  {
+   "id": "197",
+   "title": "Conservation of momentum"
+  },
+  {
+   "id": "195",
+   "title": "Kepler’s third law"
+  },
+  {
+   "id": "202",
+   "title": "Noether’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the total angular momentum of the system about a chosen point, a vector in kilogram metre squared per second"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the position vector from the chosen reference point to the particle or body"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the linear momentum of the particle, mass times velocity"
+  },
+  {
+   "s": "τ",
+   "m": "τ",
+   "d": "the torque, the moment of the force about the chosen point"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "the moment of inertia about the axis of rotation, in kilogram metre squared"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "the angular velocity about that axis, in radians per second"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass of a particle or body, in kilograms"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the specific angular momentum, angular momentum per unit mass, equal to twice the area swept per unit time"
+  }
+ ],
  "discipline": "classical physics",
  "book": "256 Mathematical Wonders"
 }

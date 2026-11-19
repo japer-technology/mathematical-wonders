@@ -7,8 +7,64 @@
  "display": "No algorithm decides for every program whether it halts",
  "math": "",
  "eq_scale": 0.6,
- "summary": "Turing proved that there can be no universal procedure that examines arbitrary programs and always determines whether they eventually stop.",
- "connection": "computation ↔ inherent undecidability.",
+ "summary": "Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them.",
+ "summaryParts": [
+  {
+   "t": "Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them."
+  }
+ ],
+ "connection": "every program ↔ a question about programs that no program answers",
+ "connectionParts": [
+  {
+   "t": "every program ↔ a question about programs that no program answers"
+  }
+ ],
+ "connections": [
+  {
+   "id": "170",
+   "title": "Turing machine"
+  },
+  {
+   "id": "171",
+   "title": "Church–Turing thesis"
+  },
+  {
+   "id": "173",
+   "title": "Gödel’s first incompleteness theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "M",
+   "m": "M",
+   "d": "a Turing machine, or equivalently a program, identified by its finite description"
+  },
+  {
+   "s": "w",
+   "m": "w",
+   "d": "the finite input string on which the machine is run"
+  },
+  {
+   "s": "⟨M, w⟩",
+   "m": "⟨M, w⟩",
+   "d": "a single string encoding both the machine and its input, so that a machine can be given a machine as data"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the halting set, the set of encoded pairs whose machine halts on its input"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "the supposed decision procedure that always halts and answers yes or no for any pair"
+  },
+  {
+   "s": "C",
+   "m": "C",
+   "d": "the diagonal machine built from D, which halts exactly when D says it does not"
+  }
+ ],
  "discipline": "information and computation",
  "book": "256 Mathematical Wonders"
 }

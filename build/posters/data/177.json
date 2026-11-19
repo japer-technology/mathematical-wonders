@@ -7,8 +7,76 @@
  "display": "Lipschitz conditions ⇒ local existence and uniqueness",
  "math": "",
  "eq_scale": 0.6,
- "summary": "A differential equation does not automatically define one predictable future. Under suitable smoothness conditions, however, an initial state determines a unique local solution.",
- "connection": "local rule + initial state ↔ unique evolution.",
+ "summary": "Two curves leave the origin at the same instant and obey the same rule. One stays at zero for ever. The other stays at zero until that instant, then rises as $t^{2}/4$.",
+ "summaryParts": [
+  {
+   "t": "Two curves leave the origin at the same instant and obey the same rule. One stays at zero for ever. The other stays at zero until that instant, then rises as "
+  },
+  {
+   "m": "t^(2)/4",
+   "raw": "t^{2}/4"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "a bounded slope rule ↔ exactly one trajectory through a point",
+ "connectionParts": [
+  {
+   "t": "a bounded slope rule ↔ exactly one trajectory through a point"
+  }
+ ],
+ "connections": [
+  {
+   "id": "179",
+   "title": "Sturm–Liouville theory"
+  },
+  {
+   "id": "185",
+   "title": "Navier–Stokes equations"
+  },
+  {
+   "id": "188",
+   "title": "Lorenz equations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the independent variable, conventionally time, ranging over an interval about t zero"
+  },
+  {
+   "s": "y",
+   "m": "y",
+   "d": "the unknown function of t whose derivative is prescribed"
+  },
+  {
+   "s": "t₀, y₀",
+   "m": "t ₀, y ₀",
+   "d": "the initial time and the initial value, together a single point of the plane"
+  },
+  {
+   "s": "f(t,y)",
+   "m": "f(t,y)",
+   "d": "the right-hand side, a real-valued rule giving the slope at each point"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the Lipschitz constant, a bound on how fast f changes with y, not on the size of f"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the half-length of the interval on which the solution is guaranteed to exist"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "the Picard operator that integrates f and adds the initial value, whose fixed points are solutions"
+  }
+ ],
  "discipline": "differential equations",
  "book": "256 Mathematical Wonders"
 }

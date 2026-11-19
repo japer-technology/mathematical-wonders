@@ -26,11 +26,15 @@ wonder changed, each file carries its own metadata, and an assistant can be told
 ## 2. The editing loop
 
 ```bash
-make proof ID=067     # ~1.5 s: just that wonder, in the real page design
+make proof ID=067     # ~3 s: just that wonder, in the real page design
 make watch ID=067     # the same, rebuilt on every save until Ctrl+C
-make validate         # ~7 s: 1,543 structural checks
-make all              # ~6 s: every format
+make validate         # 1,293 structural checks, a few seconds
+make all              # ~1 min: every book format (posters are separate)
 ```
+
+`make all` deliberately leaves posters out: 256 posters at four sizes take far
+longer than the book itself. `make posters-all` builds them, and
+`make all POSTERS=1` includes them in a full run.
 
 `make proof` writes `build/proof/067-euler-identity.pdf` and `.html`. The page
 design is identical to the book's, so what you see there is what prints. One

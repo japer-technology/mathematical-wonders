@@ -11,6 +11,7 @@ covers without touching a sentence of mathematics.
 | 1.0.0 | Initial book theme: Libertinus Serif, oxblood accent, part openers, wonder headings |
 | 1.1.0 | Poster system: paper and nocturne registers, four sizes, equation scale by formula length |
 | 1.2.0 | Cover system; figure-wrapped equations with alt text; smarter heading text extraction |
+| 1.3.0 | Wonder codes: a 20 mm mark in the heading block, 24 mm at the poster foot; the address is derived, never authored |
 
 ## 1. Type
 
@@ -97,8 +98,13 @@ uses a spacing value outside this scale.
   wonder follows on the same page — the book has 256 of them, and 16 near-empty
   pages would be a waste of paper.
 - **Wonder heading**: the id in tracked oxblood small caps, the title at 15.5 pt,
-  a full-measure hairline beneath. The heading is kept with the equation that
-  follows it and is never split across pages.
+  a full-measure hairline beneath. Beside the words, on the outer edge of the
+  text block, sits the wonder's code at 20 mm — 33 modules at 0.49 mm each. The
+  heading is a two-column grid, so a long title wraps in its own column instead
+  of colliding with the mark; on a verso page the code comes first and the words
+  follow, keeping the mark on the outside of the spread. Nothing is set in type
+  beside the code: the mark is the whole element. The heading is kept with the
+  equation that follows it and is never split across pages.
 - **Equation**: centred, one-sixth larger than body type, with generous space
   above and below, kept with the paragraph that follows.
 - **Proposition** (verbal statements): italic, indented, marked with a 1.4 pt
@@ -134,8 +140,18 @@ One layout, four sizes (A4, A3, A2, 1080 pt square), two registers (paper,
 nocturne). Composition, top to bottom: book title and part; a ghost numeral at
 58 mm; the wonder title at 26 pt with an oxblood rule; the expression at 46 pt
 scaled down for long formulae (×0.78 above 26 characters, ×0.6 above 44); the
-summary; the hidden connection in an accent-ruled block; a footer of discipline,
-part and id.
+summary; the symbol glossary; the declared connections, named; the hidden
+connection in an accent-ruled block; a 48 mm code in the foot's outer corner.
+There is no footer: the mark is the last element on the page, and the hidden
+connection keeps clear of it.
+
+The symbol gloss is set in two columns at 6.4 pt, dropping to 5.8 pt above seven
+symbols and 5.3 pt above ten, so a fourteen-symbol entry still fits its page.
+Notation written linearly (`d_{k}`, `S^{n-1}`) is converted to real mathematics
+by `tools/wonders/poster_text.py`; anything that converter is not certain of is
+printed exactly as the author wrote it, never guessed. Every converted string is
+compiled once against Typst before any poster is written, and a string Typst
+rejects falls back to the literal form.
 
 Everything scales from a single factor `k = page width / 210 mm`, so an A2 poster
 is not a stretched A4 — it is the same design at twice the size.
