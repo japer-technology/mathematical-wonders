@@ -65,7 +65,6 @@ def svg_text(url: str) -> tuple[str, int, int]:
     svg = (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {modules} {modules}" '
         f'width="{modules}" height="{modules}" shape-rendering="crispEdges">'
-        f'<rect width="{modules}" height="{modules}" fill="#ffffff"/>'
         f'<path fill="#000000" d="{"".join(runs)}"/>'
         "</svg>\n"
     )

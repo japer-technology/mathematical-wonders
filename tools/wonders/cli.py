@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import build, loader, migrate, notation, qr, records, validate, views
+from . import build, edition, loader, migrate, notation, qr, records, validate, views
 from .paths import OUT, ROOT
 
 
@@ -270,6 +270,23 @@ def cmd_qr(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_edition(args: argparse.Namespace) -> int:
+    """Build the art editions: one engine, every trim in book.yaml."""
+    book = _book()
+    only = None
+    if args.sizes and args.sizes != "all":
+        only = [s.strip() for s in args.sizes.split(",") if s.strip()]
+    results = edition.build(book, only, per_part=args.per_part)
+    for r in results:
+        if "error" in r:
+            print(f"{r['name']:18} FAILED  {r['error']}")
+            continue
+        print(f"{r['name']:18} {r['label']:20} {r['w']:.0f} × {r['h']:.0f} mm  "
+              f"{r['pages_actual']:4d} pp  spine {r['spine_actual_mm']:5.1f} mm  "
+              f"{r['bytes'] / 1e6:6.1f} MB")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wonders",
@@ -345,6 +362,12 @@ def main(argv: list[str] | None = None) -> int:
     p_qr = sub.add_parser("qr", help="generate the QR codes the printed pages carry")
     p_qr.add_argument("--ids", help="comma-separated ids, e.g. 067,129")
     p_qr.set_defaults(func=cmd_qr)
+
+    p_edition = sub.add_parser("edition", help="build the art editions at every trim")
+    p_edition.add_argument("--sizes", help="comma-separated names, or 'all'")
+    p_edition.add_argument("--per-part", action="store_true",
+                           help="also issue one book per chapter")
+    p_edition.set_defaults(func=cmd_edition)
 
     args = parser.parse_args(argv)
     try:

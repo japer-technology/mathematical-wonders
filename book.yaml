@@ -58,6 +58,38 @@ posters:
     square: {page: "1080pt x 1080pt", orientation: "portrait"}
   raster_dpi: 300
 
+# The art editions. One engine, many trims: the page size decides how much of a
+# wonder fits, and the barcode shrinks with the information. Nothing here is a
+# second copy of a fact — the content is projected from the entries.
+editions:
+  - {name: miniature, label: "Miniature", width: 60, height: 90}
+  - {name: a7, label: "A7", width: 74, height: 105}
+  - {name: a6, label: "A6", width: 105, height: 148}
+  - {name: mass-market, label: "US mass-market", width: 108, height: 178}
+  - {name: a-format, label: "A-format", width: 111, height: 181}
+  - {name: b6, label: "B6", width: 125, height: 176}
+  - {name: b-format, label: "B-format", width: 129, height: 198}
+  - {name: us-5x8, label: "US 5 × 8", width: 127, height: 203}
+  - {name: b-format-plus, label: "B-format Plus", width: 135, height: 210}
+  - {name: a5, label: "A5", width: 148, height: 210}
+  - {name: demy, label: "Demy", width: 138, height: 216}
+  - {name: us-5.5x8.5, label: "US 5.5 × 8.5", width: 140, height: 216}
+  - {name: us-6x9, label: "US 6 × 9", width: 152, height: 229}
+  - {name: royal, label: "Royal / C-format", width: 156, height: 234}
+  - {name: b5, label: "B5", width: 176, height: 250}
+  - {name: crown-quarto, label: "Crown Quarto", width: 189, height: 246}
+  - {name: us-7x10, label: "US 7 × 10", width: 178, height: 254}
+  - {name: square, label: "Square", width: 210, height: 210}
+  - {name: us-8x10, label: "US 8 × 10", width: 203, height: 254}
+  - {name: a4, label: "A4", width: 210, height: 297}
+  - {name: large-square, label: "Large square", width: 250, height: 250}
+  - {name: large-portrait, label: "Large portrait", width: 230, height: 300}
+  - {name: coffee-table, label: "Coffee-table square", width: 300, height: 300}
+  - {name: a3, label: "A3", width: 297, height: 420}
+  - {name: large-folio, label: "Large folio", width: 350, height: 500}
+  - {name: exhibition-folio, label: "Exhibition folio", width: 450, height: 600}
+  - {name: giant, label: "Giant-format", width: 500, height: 700}
+
 # The status ladder an entry climbs before it is considered publishable.
 status_ladder:
   - draft

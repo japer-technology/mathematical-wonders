@@ -203,8 +203,19 @@
           ]
         ]
       },
-      // Twice the book's mark: a poster is read at a metre.
-      qr-code(data.id, size: 48mm * k),
+      // Twice the book's mark: a poster is read at a metre. The nocturne
+      // register paints a white field behind it, because a code's quiet zone
+      // must be light even when the page is not.
+      if variant == "nocturne" {
+        block(
+          width: 56mm * k,
+          height: 56mm * k,
+          fill: white,
+          align(center + horizon, qr-code(data.id, size: 48mm * k)),
+        )
+      } else {
+        qr-code(data.id, size: 48mm * k)
+      },
     )
   ]
 }
