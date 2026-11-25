@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Chain rule" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="24.00" y1="14.00" x2="24.00" y2="86.00"/>
+<line x1="50.00" y1="14.00" x2="50.00" y2="86.00"/>
+<line x1="76.00" y1="14.00" x2="76.00" y2="86.00"/>
+<line x1="24.00" y1="62.00" x2="50.00" y2="40.00"/>
+<polyline points="48.20,44.66 50.00,40.00 45.10,41.00" fill="none"/>
+<line x1="50.00" y1="54.00" x2="76.00" y2="78.00"/>
+<polyline points="71.15,76.79 76.00,78.00 74.40,73.26" fill="none"/>
+<circle cx="24.00" cy="62.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="40.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="54.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="76.00" cy="78.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

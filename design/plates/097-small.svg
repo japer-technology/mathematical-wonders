@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Gaussian elimination" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="17.00" y="17.00" width="66.00" height="66.00" fill="none"/>
+<circle cx="28.00" cy="50.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="28.00" cy="72.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="72.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

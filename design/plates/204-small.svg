@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Gauss’s law" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="40.00" fill="none"/>
+<line x1="22.00" y1="22.00" x2="13.51" y2="13.51"/>
+<polyline points="16.78,14.47 13.51,13.51 14.47,16.78" fill="none"/>
+<line x1="22.00" y1="50.00" x2="10.00" y2="50.00"/>
+<polyline points="12.98,48.37 10.00,50.00 12.98,51.63" fill="none"/>
+<line x1="50.00" y1="22.00" x2="50.00" y2="10.00"/>
+<polyline points="51.63,12.98 50.00,10.00 48.37,12.98" fill="none"/>
+<line x1="50.00" y1="50.00" x2="50.00" y2="50.00"/>
+<polyline points="47.02,51.63 50.00,50.00 47.02,48.37" fill="none"/>
+  </g>
+</svg>

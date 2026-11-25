@@ -16,7 +16,7 @@ chronology:
   also:
     - first: 1798
       who: Adrien-Marie Legendre
-      basis: unverified
+      basis: legendre1798
       status: attributed
       note: a conjectural formula, not a proof
     - first: 1949

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8.0 8.0 84.0 84.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Spherical law of cosines" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="42.00" fill="none"/>
+<path d="M 50.00 20.00 Q 23.29 35.19 24.56 65.90" fill="none"/>
+<path d="M 24.56 65.90 Q 50.00 81.90 75.44 65.90" fill="none"/>
+<path d="M 75.44 65.90 Q 76.71 35.19 50.00 20.00" fill="none"/>
+  </g>
+</svg>

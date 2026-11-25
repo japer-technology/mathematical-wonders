@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="25mm" height="25.00mm"
+     role="img" aria-label="Roots of unity" style="color:#111">
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="40.00" fill="none"/>
+<polygon points="50.00,10.00 78.28,21.72 90.00,50.00 78.28,78.28 50.00,90.00 21.72,78.28 10.00,50.00 21.72,21.72" fill="none"/>
+<line x1="50.00" y1="50.00" x2="50.00" y2="10.00"/>
+<circle cx="50.00" cy="10.00" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="78.28" cy="21.72" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="90.00" cy="50.00" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="78.28" cy="78.28" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="90.00" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="21.72" cy="78.28" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="10.00" cy="50.00" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="21.72" cy="21.72" r="3.07" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

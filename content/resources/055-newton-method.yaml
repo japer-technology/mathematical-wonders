@@ -12,6 +12,7 @@ chronology:
   display: '1669'
   status: attributed
   basis: newton1711
+  note: "1669 is the composition date; the basis is the 1711 publication"
   region: null
   also:
     - first: 1690

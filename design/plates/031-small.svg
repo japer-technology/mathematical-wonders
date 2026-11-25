@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Probabilistic method" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="16.00" x2="79.44" y2="33.00"/>
+<line x1="79.44" y1="33.00" x2="79.44" y2="67.00"/>
+<line x1="79.44" y1="67.00" x2="20.56" y2="67.00"/>
+<line x1="20.56" y1="67.00" x2="50.00" y2="16.00"/>
+<line x1="50.00" y1="84.00" x2="20.56" y2="33.00"/>
+<line x1="50.00" y1="16.00" x2="50.00" y2="84.00"/>
+<circle cx="50.00" cy="16.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="79.44" cy="33.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="79.44" cy="67.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="84.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.56" cy="67.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.56" cy="33.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

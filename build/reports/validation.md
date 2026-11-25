@@ -1,6 +1,6 @@
 # Validation report
 
-Checks run: 1293 · errors: 0 · warnings: 0 · notes: 578
+Checks run: 1293 · errors: 0 · warnings: 0 · notes: 581
 
 Entries: 256 · words: 284,286
 
@@ -14,7 +14,7 @@ None.
 
 ## Notes (informational)
 
-- **a11y.review** (253): spoken description is machine-generated and needs editorial review — entries 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014
+- **a11y.review** (256): spoken description is machine-generated and needs editorial review — entries 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014
 - **artefact.docx**: 17280 native equations, 256 level-2 headings
 - **artefact.epub**: 31 files, 15872 MathML expressions
 - **artefact.html**: 256 anchors, 15872 MathML expressions

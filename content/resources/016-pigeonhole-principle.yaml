@@ -12,6 +12,7 @@ chronology:
   display: '1830s'
   status: attributed
   basis: rittaud2014
+  note: "the basis is a secondary history; the primary source for the Dirichlet application is not yet in the bibliography"
   region: null
   also:
     - first: 1622

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="25mm" height="25.00mm"
+     role="img" aria-label="Chinese remainder theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="12.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="12.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="12.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<polyline points="20.00,35.00 35.00,50.00 50.00,65.00" fill="none"/>
+<polyline points="65.00,35.00 80.00,50.00" fill="none"/>
+<polyline points="35.00,35.00 50.00,50.00 65.00,65.00" fill="none"/>
+<polyline points="20.00,50.00 35.00,65.00" fill="none"/>
+<polyline points="50.00,35.00 65.00,50.00 80.00,65.00" fill="none"/>
+<circle cx="20.00" cy="35.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="50.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="65.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="35.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="50.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.00" cy="65.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="35.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="50.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="65.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="35.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.00" cy="50.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="65.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="35.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="50.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="65.00" r="2.30" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

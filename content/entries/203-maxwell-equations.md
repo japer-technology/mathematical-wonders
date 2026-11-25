@@ -57,7 +57,7 @@ connections:
 sources: []
 status: draft
 accessibility:
-  spoken: The divergence of the electric field equals the charge density divided by the vacuum permittivity; the divergence of the magnetic field is zero; the curl of the electric field equals minus the rate of change of the magnetic field; and the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.
+  spoken: First, the divergence of the electric field equals the charge density divided by the vacuum permittivity. Second, the divergence of the magnetic field is zero. Third, the curl of the electric field equals minus the rate of change of the magnetic field. Fourth, the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.
   equations:
   - alt: The rate of change of the electric field equals c squared times the curl of the magnetic field minus the current density divided by epsilon-zero, and the rate of change of the magnetic field equals minus the curl of the electric field.
     note: the two curl equations written as a first-order system

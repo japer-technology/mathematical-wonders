@@ -22,6 +22,11 @@ make all            # every publication format
 `make all` builds every book format and the views. Posters are separate —
 `make posters-all`, or `make all POSTERS=1` to include them.
 
+`make editions` renders the art editions: the same manuscript at every trim
+declared in `book.yaml` — 27 of them, from a 60 × 90 mm miniature to a
+500 × 700 mm giant — one PDF per trim under `build/editions/<trim>/`, with the
+typographic spec it solved and a manifest of page counts and spine widths.
+
 Typst and Pandoc must be on `PATH` (`winget install Typst.Typst`,
 `winget install JohnMacFarlane.Pandoc`). On Windows, `make` comes from
 `winget install ezwinports.make`; every target has a `python wonders.py ...`

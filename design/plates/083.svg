@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Euler’s theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="38.00" fill="none"/>
+<circle cx="50.00" cy="12.00" r="2.28" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.43" cy="20.89" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="87.42" cy="43.40" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="69.00" r="2.28" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="63.00" cy="85.71" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="37.00" cy="85.71" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="69.00" r="2.28" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="12.58" cy="43.40" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="25.57" cy="20.89" r="1.68" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

@@ -16,7 +16,7 @@ chronology:
   also:
     - first: null
       who: Ray Solomonoff
-      basis: unverified
+      basis: solomonoff1964
       status: unknown
       note: reached the definition from inductive inference
     - first: null

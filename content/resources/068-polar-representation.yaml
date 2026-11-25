@@ -12,6 +12,7 @@ chronology:
   display: '1797'
   status: disputed
   basis: wessel1799
+  note: "1797 is the year the memoir was presented; the basis is the 1799 publication"
   region: null
   also:
     - first: 1806

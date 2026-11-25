@@ -12,6 +12,7 @@ chronology:
   display: '1854'
   status: attributed
   basis: boyer2011
+  note: "the basis is a secondary history; the primary source is not yet in the bibliography"
   region: null
   also:
     - first: 1890

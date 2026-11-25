@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Viète’s formulas" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="30.00" x2="100.00" y2="30.00"/>
+<line x1="68.00" y1="24.00" x2="68.00" y2="36.00"/>
+<rect x="10.00" y="30.00" width="58.00" height="44.00" fill="none"/>
+<line x1="68.00" y1="74.00" x2="100.00" y2="74.00"/>
+  </g>
+</svg>

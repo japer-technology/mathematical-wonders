@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Yoneda lemma" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="40.00" fill="none"/>
+<polyline points="50.00,10.00 89.00,58.90 32.64,86.04 18.73,25.06 81.27,25.06 67.36,86.04 11.00,58.90 50.00,10.00" fill="none"/>
+  </g>
+</svg>

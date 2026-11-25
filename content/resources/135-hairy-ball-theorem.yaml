@@ -12,6 +12,7 @@ chronology:
   display: '1926'
   status: attributed
   basis: hopf1927
+  note: "1926 is the submission; the basis is the 1927 publication"
   region: null
   also:
     - first: 1880

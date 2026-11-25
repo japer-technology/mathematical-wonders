@@ -143,6 +143,25 @@ def bib_keys() -> set[str]:
     return set(re.findall(r"@\w+\{([^,]+),", text))
 
 
+def bib_year(key: str) -> int | None:
+    """The year a bibliography entry records, or None when absent.
+
+    Handles approximate years (``c. 1350``) and three-digit years (``628``).
+    """
+    if not REFERENCES.exists():
+        return None
+    text = REFERENCES.read_text(encoding="utf-8")
+    match = re.search(r"@\w+\s*\{" + re.escape(key) + r"\s*,", text)
+    if not match:
+        return None
+    body = text[match.end():]
+    end = body.find("\n@")
+    body = body[:end if end > 0 else None]
+    year = re.search(r"year\s*=\s*\{([^}]*)\}", body)
+    digits = re.search(r"(\d{3,4})", year.group(1) if year else "")
+    return int(digits.group(1)) if digits else None
+
+
 # -- loading -----------------------------------------------------------------
 
 def resource_path(entry: Entry) -> Path:
@@ -246,6 +265,13 @@ def audit(book: Book, only: set[str] | None = None) -> list[Finding]:
         if years and years[0] not in entry.body:
             add("warning", "chronology.traceable",
                 f"display year {years[0]} does not appear in the entry", where)
+        basis_year = bib_year(basis) if basis and basis != "unverified" else None
+        if (chron.get("precision") == "year" and len(years) == 1 and basis_year
+                and years[0] != str(basis_year) and not chron.get("note")):
+            add("error", "chronology.year",
+                f"display year {years[0]} differs from the year recorded in "
+                f"'{basis}' ({basis_year}); add a chronology note explaining "
+                f"the difference", where)
 
         # -- people
         if not record.people:

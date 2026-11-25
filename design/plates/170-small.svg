@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Turing machine" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="12.00" y="38.00" width="76.00" height="24.00" fill="none"/>
+<line x1="31.00" y1="38.00" x2="31.00" y2="62.00"/>
+<line x1="50.00" y1="38.00" x2="50.00" y2="62.00"/>
+<line x1="69.00" y1="38.00" x2="69.00" y2="62.00"/>
+<polyline points="40.50,34.00 59.50,34.00 59.50,28.00 59.50,34.00" fill="none"/>
+<circle cx="50.00" cy="50.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

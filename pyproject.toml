@@ -19,7 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Rasterising PDF pages for visual QA is not needed to publish.
-qa = ["pypdfium2==5.14.0"]
+qa = ["pypdfium2==5.14.0", "pillow==13.0.0"]
 
 [project.scripts]
 wonders = "wonders.cli:main"

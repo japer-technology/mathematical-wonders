@@ -6,14 +6,20 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
+  first: 1800
+  last: 1800
+  precision: century
+  display: '19th century'
+  status: attributed
+  basis: cauchy1831
   region: null
-  also: []
+  note: "the principle is read off the residue calculus of 1831; the memoir that states it explicitly (1855) is not yet in the bibliography"
+  also:
+    - first: 1862
+      who: Eugène Rouché
+      basis: unverified
+      status: attributed
+      note: the 1860s test for counting zeros on a contour
 
 people:
   - name: Augustin-Louis Cauchy

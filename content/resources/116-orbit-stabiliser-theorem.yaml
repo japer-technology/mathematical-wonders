@@ -6,14 +6,15 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
+  first: 1897
+  last: 1897
+  precision: year
+  display: '1897'
+  status: attributed
+  basis: burnside1897
   region: null
   also: []
+  note: "the body declines a discovery event; the Burnside textbook of 1897 presents the theorem in recognisable form"
 
 people:
   - name: Burnside

@@ -12,6 +12,7 @@ chronology:
   display: '1772'
   status: attributed
   basis: boyer2011
+  note: "the basis is a secondary history; the primary source for the 1772 memoir is not yet in the bibliography"
   region: null
   also:
     - first: 1303

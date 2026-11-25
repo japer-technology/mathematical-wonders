@@ -12,8 +12,14 @@ chronology:
   display: '1905–1908'
   status: attributed
   basis: minkowski1909
+  note: "the span runs from the observation of the invariance in 1905 to the geometric treatment of 1908; the basis is the 1909 publication of the lecture"
   region: null
-  also: []
+  also:
+    - first: 1905
+      who: Henri Poincaré
+      basis: unverified
+      status: attributed
+      note: observed the invariance in his work on the electron
 
 people:
   - name: Henri Poincaré

@@ -15,7 +15,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import build, edition, loader, migrate, notation, qr, records, validate, views
+from . import build, edition, editorial_audit, loader, migrate, notation, qr, records, validate, views
 from .paths import OUT, ROOT
 
 
@@ -63,6 +63,13 @@ def cmd_validate(args: argparse.Namespace) -> int:
           f"{counts['warning']} warnings · {counts['note']} notes")
     print(f"report: {path.relative_to(ROOT).as_posix()}")
     return 0 if report.ok else 1
+
+
+def cmd_audit(args: argparse.Namespace) -> int:
+    book = _book()
+    for path in editorial_audit.run(book):
+        print(f"report: {path.relative_to(ROOT).as_posix()}")
+    return 0
 
 
 def cmd_catalogue(args: argparse.Namespace) -> int:
@@ -277,13 +284,24 @@ def cmd_edition(args: argparse.Namespace) -> int:
     if args.sizes and args.sizes != "all":
         only = [s.strip() for s in args.sizes.split(",") if s.strip()]
     results = edition.build(book, only, per_part=args.per_part)
+    spilled = []
     for r in results:
         if "error" in r:
             print(f"{r['name']:18} FAILED  {r['error']}")
             continue
+        spill = r.get("spill", 0)
+        flag = "" if spill == 0 else f"  SPILL +{spill} pp ({r['pages']} planned)"
+        if spill:
+            spilled.append(r["name"])
         print(f"{r['name']:18} {r['label']:20} {r['w']:.0f} × {r['h']:.0f} mm  "
               f"{r['pages_actual']:4d} pp  spine {r['spine_actual_mm']:5.1f} mm  "
-              f"{r['bytes'] / 1e6:6.1f} MB")
+              f"{r['bytes'] / 1e6:6.1f} MB{flag}")
+    if spilled:
+        # The edition is still written — it is the artefact the author may want to
+        # look at — but the run is not a success, because a page that spills is a
+        # page whose plan did not survive the render.
+        print(f"\n{len(spilled)} of {len(results)} trims spilled: {', '.join(spilled)}")
+        return 1
     return 0
 
 
@@ -298,6 +316,10 @@ def main(argv: list[str] | None = None) -> int:
 
     p_validate = sub.add_parser("validate", help="run all quality checks")
     p_validate.set_defaults(func=cmd_validate)
+
+    p_audit = sub.add_parser("audit", help="editorial audit: dates, spoken "
+                                           "descriptions, ranked gaps")
+    p_audit.set_defaults(func=cmd_audit)
 
     p_catalogue = sub.add_parser("catalogue", help="export the machine-readable catalogue")
     p_catalogue.set_defaults(func=cmd_catalogue)

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Cholesky decomposition" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="18.00" y="18.00" width="64.00" height="64.00" fill="none"/>
+<line x1="26.00" y1="18.00" x2="26.00" y2="24.20"/>
+<circle cx="26.00" cy="30.20" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="40.00" y1="18.00" x2="40.00" y2="22.00"/>
+<circle cx="40.00" cy="28.00" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="54.00" y1="18.00" x2="54.00" y2="37.40"/>
+<circle cx="54.00" cy="43.40" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="18.00" y1="46.00" x2="82.00" y2="46.00"/>
+  </g>
+</svg>

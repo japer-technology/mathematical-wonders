@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Gram–Schmidt process" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="16.00" y1="84.00" x2="74.00" y2="84.00"/>
+<polyline points="69.61,86.40 74.00,84.00 69.61,81.60" fill="none"/>
+<line x1="16.00" y1="84.00" x2="30.00" y2="84.00"/>
+<polyline points="25.61,86.40 30.00,84.00 25.61,81.60" fill="none"/>
+<line x1="30.00" y1="84.00" x2="74.00" y2="20.00"/>
+<polyline points="73.49,24.97 74.00,20.00 69.54,22.26" fill="none"/>
+<line x1="16.00" y1="84.00" x2="74.00" y2="20.00"/>
+<polyline points="72.83,24.86 74.00,20.00 69.28,21.64" fill="none"/>
+<circle cx="16.00" cy="84.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="84.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="20.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="30.00" cy="84.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

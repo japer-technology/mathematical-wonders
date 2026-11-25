@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Poisson distribution" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="88.00" x2="90.00" y2="88.00"/>
+<rect x="12.00" y="85.90" width="14.88" height="2.10" fill="none"/>
+<rect x="36.00" y="81.00" width="14.88" height="7.00" fill="none"/>
+<rect x="60.00" y="74.00" width="14.88" height="14.00" fill="none"/>
+  </g>
+</svg>

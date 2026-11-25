@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Pascal’s triangle" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="16.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="44.10" cy="38.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="55.90" cy="38.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="39.40" cy="60.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="60.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="60.60" cy="60.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.90" cy="82.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="45.30" cy="82.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="54.70" cy="82.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="64.10" cy="82.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

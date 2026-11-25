@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="25mm" height="25.00mm"
+     role="img" aria-label="Mathematical induction" style="color:#111">
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="12.00,78.00 31.00,63.00 50.00,48.00 69.00,33.00 88.00,18.00" fill="none"/>
+<circle cx="12.00" cy="78.00" r="4.42" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="31.00" cy="63.00" r="4.42" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="48.00" r="4.42" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="69.00" cy="33.00" r="4.42" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.00" cy="18.00" r="4.42" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="88.00" y1="18.00" x2="96.00" y2="11.70"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Newton’s universal gravitation" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="30.00" cy="50.00" r="7.54" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="70.00" cy="50.00" r="7.54" fill="currentColor" stroke="none" opacity="1.0"/>
+<polyline points="30.00,24.00 50.00,17.50 70.00,24.00" fill="none"/>
+<polyline points="30.00,37.00 50.00,33.75 70.00,37.00" fill="none"/>
+<polyline points="30.00,63.00 50.00,66.25 70.00,63.00" fill="none"/>
+<polyline points="30.00,76.00 50.00,82.50 70.00,76.00" fill="none"/>
+  </g>
+</svg>

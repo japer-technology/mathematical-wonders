@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="25mm" height="25.00mm"
+     role="img" aria-label="Pythagorean theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polygon points="30.00,70.00 48.00,70.00 30.00,46.00" fill="none"/>
+<polygon points="30.00,70.00 48.00,70.00 48.00,88.00 30.00,88.00" fill="none"/>
+<polygon points="30.00,70.00 30.00,46.00 6.00,46.00 6.00,70.00" fill="none"/>
+<polygon points="30.00,46.00 48.00,70.00 72.00,52.00 54.00,28.00" fill="none"/>
+<polyline points="30.00,64.00 36.00,64.00 36.00,70.00" fill="none"/>
+  </g>
+</svg>

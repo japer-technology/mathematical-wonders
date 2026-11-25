@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Markov chains" style="color:#111">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="20.00" x2="75.98" y2="65.00"/>
+<polyline points="71.71,62.40 75.98,65.00 75.86,60.00" fill="none"/>
+<line x1="75.98" y1="65.00" x2="24.02" y2="65.00"/>
+<polyline points="28.41,62.60 24.02,65.00 28.41,67.40" fill="none"/>
+<line x1="24.02" y1="65.00" x2="50.00" y2="20.00"/>
+<polyline points="49.88,25.00 50.00,20.00 45.73,22.60" fill="none"/>
+<circle cx="50.00" cy="20.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="75.98" cy="65.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="24.02" cy="65.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<polyline points="55.00,12.00 63.00,8.00 62.00,18.00 55.00,18.00" fill="none"/>
+  </g>
+</svg>

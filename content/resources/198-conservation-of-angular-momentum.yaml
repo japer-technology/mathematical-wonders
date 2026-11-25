@@ -6,13 +6,20 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
-  also: []
+  first: 1600
+  last: 1600
+  precision: century
+  display: '17th century'
+  status: attributed
+  basis: newton1687
+  region: null
+  note: "the body dates the law to the Principia without naming the year; 1687 is the year of the basis"
+  also:
+    - first: 1918
+      who: Emmy Noether
+      basis: noether1918
+      status: attested
+      note: showed that rotational invariance of the action yields the conserved quantity
 
 people:
   - name: Isaac Newton

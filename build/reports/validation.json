@@ -3,7 +3,7 @@
   "counts": {
     "error": 0,
     "warning": 0,
-    "note": 578
+    "note": 581
   },
   "findings": [
     {
@@ -557,6 +557,12 @@
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
       "where": "031"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "032"
     },
     {
       "level": "note",
@@ -1576,6 +1582,12 @@
       "level": "note",
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
+      "where": "202"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
       "where": "203"
     },
     {
@@ -1775,6 +1787,12 @@
       "rule": "a11y.review",
       "message": "spoken description is machine-generated and needs editorial review",
       "where": "236"
+    },
+    {
+      "level": "note",
+      "rule": "a11y.review",
+      "message": "spoken description is machine-generated and needs editorial review",
+      "where": "237"
     },
     {
       "level": "note",

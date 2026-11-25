@@ -12,6 +12,7 @@ chronology:
   display: '1831'
   status: attributed
   basis: faraday1832
+  note: "1831 is the year of the experiments; the basis is the 1832 publication"
   region: 'United States'
   also:
     - first: null

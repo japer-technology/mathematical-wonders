@@ -16,7 +16,9 @@ map; the original brief is [`brief.md`](brief.md).
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
 | [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |
 | [`08-corpus-enhancement-plan.md`](08-corpus-enhancement-plan.md) | The proposal that produced the current entries — superseded, kept as a record |
+| [`09-image-system.md`](09-image-system.md) | **What an image may be, how big, and what each page size carries** — measured, with the fill order and the drawing brief |
 | [`10-web-and-views.md`](10-web-and-views.md) | The view layer: entry and part pages, citations, sitemap, search index, dataset — and how to add a view |
+| [`11-closing-the-two-worklists.md`](11-closing-the-two-worklists.md) | The proposal for closing the two standing worklists (sources-check, spoken review) — awaits decision |
 | [`brainstorm/00-overview.md`](brainstorm/00-overview.md) | What the programme is: digital resources first, with the few print-form changes priced separately |
 | [`brainstorm/plan.md`](brainstorm/plan.md) | **The programme that sequences all of it**: augment the record, compile the views, with gates and costs |
 | [`../design/DESIGN.md`](../design/DESIGN.md) | Typography, colour, grid, poster and cover specifications |
@@ -44,6 +46,8 @@ an exact equivalent if you would rather not install it:
 | `make book` | `python wonders.py build pdf` |
 | `make web` | `python wonders.py build web` |
 | `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,square --formats pdf,svg,png` |
+| `make editions` | `python wonders.py edition` — every trim in `book.yaml` (add `EDITIONS=a6,a4` for a subset) |
+| `make editions-sheet` | `python tools/make_edition_sheet.py` — `build/reports/editions-ladder.png`, one page from every trim |
 | `make status` | `python wonders.py status` |
 | `make app-check` | `python tools/check_app.py` (needs Chrome, Chromium or Edge) |
 
@@ -59,6 +63,8 @@ build/epub/      EPUB 3 and its cover artwork
 build/html/      the site and its searchable catalogue
 build/text/      portable plain-text edition
 build/posters/   per-wonder posters and their data
+build/editions/  the art editions — one PDF per trim, e.g. build/editions/a4/a4.pdf,
+                 specs/<trim>.json and a manifest.json recording every trim
 build/machine/   the assembled manuscript and catalogue exports
 build/reports/   validation report
 ```

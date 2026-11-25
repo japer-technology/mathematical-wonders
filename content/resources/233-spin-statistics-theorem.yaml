@@ -12,6 +12,7 @@ chronology:
   display: '1931–1940'
   status: attributed
   basis: pauli1940
+  note: "the span runs from the 1931 Ehrenfest–Oppenheimer argument to the 1940 proof; the basis is the proof"
   region: null
   also:
     - first: 1939
@@ -19,6 +20,11 @@ chronology:
       basis: fierz1939
       status: attributed
       note: related conclusions reached a year before the proof
+    - first: 1931
+      who: Ehrenfest and Oppenheimer
+      basis: unverified
+      status: attributed
+      note: argued that exchange symmetry of a molecular wavefunction is tied to nuclear spin
 
 people:
   - name: Wolfgang Pauli

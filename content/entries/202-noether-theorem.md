@@ -55,7 +55,9 @@ connections:
 sources: []
 status: draft
 accessibility:
-  spoken: null
+  spoken: >-
+    Every continuous symmetry of a physical system carries with it a conserved
+    quantity.
   equations:
     - alt: S of q equals the integral from t one to t two of L of q, q dot, and t with respect to t.
       note: action for a mechanical system
@@ -67,7 +69,7 @@ accessibility:
       note: energy of the ideal mass-and-spring system
     - alt: The derivative of the oscillator energy equals x dot times open parenthesis m x double dot plus k x close parenthesis, which is zero by the equation of motion.
       note: worked time-translation example
-  status: missing
+  status: auto
 editorial:
   imported: false
   word_count: 888

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Ramsey’s theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polygon points="50.00,10.00 88.04,37.64 73.51,82.36 26.49,82.36 11.96,37.64" fill="none"/>
+<circle cx="50.00" cy="10.00" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.04" cy="37.64" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="73.51" cy="82.36" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="26.49" cy="82.36" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="11.96" cy="37.64" r="5.14" fill="currentColor" stroke="none" opacity="1.0"/>
+<polyline points="50.00,10.00 73.51,82.36 11.96,37.64 88.04,37.64 26.49,82.36 50.00,10.00" fill="none"/>
+  </g>
+</svg>

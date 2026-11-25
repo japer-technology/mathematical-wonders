@@ -51,13 +51,15 @@ connections:
 sources: []
 status: draft
 accessibility:
-  spoken: null
+  spoken: >-
+    Every planar map can be coloured with four colours so that no two regions
+    sharing a boundary edge carry the same colour.
   equations:
     - alt: c maps the vertices of G to the set of colours one, two, three and four, with adjacent vertices receiving different values.
       note: graph-theoretic restatement of the theorem
     - alt: three times F equals two times E, and V minus E plus F equals two.
       note: the planar counting relations used in the proof outline
-  status: missing
+  status: auto
 editorial:
   imported: false
   word_count: 1057

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Poisson equation" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="24.00,61.38 21.00,63.71 18.00,66.40 15.00,72.71 12.00,79.38" fill="none"/>
+<polyline points="40.00,59.21 37.00,53.99 34.00,50.38 31.00,62.99 28.00,77.21" fill="none"/>
+<polyline points="56.00,57.40 53.00,45.88 50.00,37.00 47.00,54.88 44.00,75.40" fill="none"/>
+<polyline points="72.00,59.21 69.00,53.99 66.00,50.38 63.00,62.99 60.00,77.21" fill="none"/>
+<polyline points="88.00,61.38 85.00,63.71 82.00,66.40 79.00,72.71 76.00,79.38" fill="none"/>
+<polyline points="24.00,61.38 40.00,59.21 56.00,57.40 72.00,59.21 88.00,61.38" fill="none"/>
+<polyline points="21.00,63.71 37.00,53.99 53.00,45.88 69.00,53.99 85.00,63.71" fill="none"/>
+<polyline points="18.00,66.40 34.00,50.38 50.00,37.00 66.00,50.38 82.00,66.40" fill="none"/>
+<polyline points="15.00,72.71 31.00,62.99 47.00,54.88 63.00,62.99 79.00,72.71" fill="none"/>
+<polyline points="12.00,79.38 28.00,77.21 44.00,75.40 60.00,77.21 76.00,79.38" fill="none"/>
+  </g>
+</svg>

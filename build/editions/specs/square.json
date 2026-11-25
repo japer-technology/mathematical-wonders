@@ -17,6 +17,7 @@
  "ghost": 58.8,
  "rule": 21.8,
  "code_mm": 0.0,
+ "image_mm": 40.0,
  "show_date": true,
  "show_summary": false,
  "show_symbols": false,

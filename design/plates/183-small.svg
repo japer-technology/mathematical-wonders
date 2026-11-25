@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Heat equation" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="24.00,45.00 21.00,49.50 18.00,54.00 15.00,58.50 12.00,63.00" fill="none"/>
+<polyline points="40.00,31.43 37.00,48.54 34.00,67.43 31.00,61.36 28.00,49.97" fill="none"/>
+<polyline points="56.00,43.08 53.00,49.36 50.00,55.90 47.00,58.90 44.00,61.16" fill="none"/>
+<polyline points="72.00,58.29 69.00,50.44 66.00,40.84 63.00,55.70 60.00,75.76" fill="none"/>
+<polyline points="88.00,48.80 85.00,49.77 82.00,50.24 79.00,57.70 76.00,66.65" fill="none"/>
+<polyline points="24.00,45.00 40.00,31.43 56.00,43.08 72.00,58.29 88.00,48.80" fill="none"/>
+<polyline points="21.00,49.50 37.00,48.54 53.00,49.36 69.00,50.44 85.00,49.77" fill="none"/>
+<polyline points="18.00,54.00 34.00,67.43 50.00,55.90 66.00,40.84 82.00,50.24" fill="none"/>
+<polyline points="15.00,58.50 31.00,61.36 47.00,58.90 63.00,55.70 79.00,57.70" fill="none"/>
+<polyline points="12.00,63.00 28.00,49.97 44.00,61.16 60.00,75.76 76.00,66.65" fill="none"/>
+  </g>
+</svg>

@@ -16,7 +16,7 @@ chronology:
   also:
     - first: 1928
       who: Harry Nyquist
-      basis: unverified
+      basis: nyquist1928
       status: attributed
       note: the electrical version, the voltage noise of a resistor expressed through its resistance
 

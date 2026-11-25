@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Schwarzschild solution" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="24.00,86.04 21.00,85.51 18.00,88.00 15.00,94.51 12.00,104.04" fill="none"/>
+<polyline points="40.00,81.01 37.00,78.52 34.00,79.50 31.00,87.52 28.00,99.01" fill="none"/>
+<polyline points="56.00,79.00 53.00,75.00 50.00,71.00 47.00,84.00 44.00,97.00" fill="none"/>
+<polyline points="72.00,81.01 69.00,78.52 66.00,79.50 63.00,87.52 60.00,99.01" fill="none"/>
+<polyline points="88.00,86.04 85.00,85.51 82.00,88.00 79.00,94.51 76.00,104.04" fill="none"/>
+<polyline points="24.00,86.04 40.00,81.01 56.00,79.00 72.00,81.01 88.00,86.04" fill="none"/>
+<polyline points="21.00,85.51 37.00,78.52 53.00,75.00 69.00,78.52 85.00,85.51" fill="none"/>
+<polyline points="18.00,88.00 34.00,79.50 50.00,71.00 66.00,79.50 82.00,88.00" fill="none"/>
+<polyline points="15.00,94.51 31.00,87.52 47.00,84.00 63.00,87.52 79.00,94.51" fill="none"/>
+<polyline points="12.00,104.04 28.00,99.01 44.00,97.00 60.00,99.01 76.00,104.04" fill="none"/>
+  </g>
+</svg>

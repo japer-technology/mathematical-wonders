@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Binomial theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="50.00" x2="90.00" y2="50.00"/>
+<circle cx="12.00" cy="50.00" r="7.54" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="24.67" cy="50.00" r="7.54" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="37.33" cy="50.00" r="7.54" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="50.00" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="62.67" cy="50.00" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="75.33" cy="50.00" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.00" cy="50.00" r="4.46" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

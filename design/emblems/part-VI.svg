@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" width="520" height="520" role="img" style="color:#111">
+<circle cx="260.0" cy="260.0" r="200.0" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.25"/>
+<g transform="translate(260.00 60.00) scale(0.76) translate(-50 -50)" aria-label="Modular arithmetic"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="38.00" fill="none"/>
+<circle cx="50.00" cy="12.00" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="69.00" cy="17.09" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="31.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.00" cy="50.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="69.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="69.00" cy="82.91" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="88.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="31.00" cy="82.91" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="69.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="12.00" cy="50.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="31.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="31.00" cy="17.09" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(336.54 75.22) scale(0.76) translate(-50 -50)" aria-label="Fermat’s little theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="40.00" fill="none"/>
+<polyline points="50.00,10.00 67.36,86.04 18.73,25.06 89.00,58.90 11.00,58.90 81.27,25.06 32.64,86.04 50.00,10.00" fill="none"/>
+<circle cx="50.00" cy="10.00" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="81.27" cy="25.06" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="89.00" cy="58.90" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="67.36" cy="86.04" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="32.64" cy="86.04" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="11.00" cy="58.90" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="18.73" cy="25.06" r="5.44" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(401.42 118.58) scale(0.76) translate(-50 -50)" aria-label="Euler’s theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="38.00" fill="none"/>
+<circle cx="50.00" cy="12.00" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.43" cy="20.89" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="87.42" cy="43.40" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="69.00" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="63.00" cy="85.71" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="37.00" cy="85.71" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="69.00" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="12.58" cy="43.40" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="25.57" cy="20.89" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(444.78 183.46) scale(0.76) translate(-50 -50)" aria-label="Chinese remainder theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="12.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="27.50" width="15.0" height="15.0" fill="none"/>
+<rect x="12.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="42.50" width="15.0" height="15.0" fill="none"/>
+<rect x="12.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="27.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="42.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="57.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<rect x="72.50" y="57.50" width="15.0" height="15.0" fill="none"/>
+<polyline points="20.00,35.00 35.00,50.00 50.00,65.00" fill="none"/>
+<polyline points="65.00,35.00 80.00,50.00" fill="none"/>
+<polyline points="35.00,35.00 50.00,50.00 65.00,65.00" fill="none"/>
+<polyline points="20.00,50.00 35.00,65.00" fill="none"/>
+<polyline points="50.00,35.00 65.00,50.00 80.00,65.00" fill="none"/>
+<circle cx="20.00" cy="35.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="50.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="65.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="35.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="50.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.00" cy="65.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="35.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="50.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="65.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="35.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="20.00" cy="50.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.00" cy="65.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="35.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="65.00" cy="50.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="80.00" cy="65.00" r="3.84" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(460.00 260.00) scale(0.76) translate(-50 -50)" aria-label="Wilson’s theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="38.00" fill="none"/>
+<line x1="50.00" y1="12.00" x2="82.91" y2="31.00"/>
+<line x1="82.91" y1="31.00" x2="82.91" y2="69.00"/>
+<line x1="82.91" y1="69.00" x2="50.00" y2="88.00"/>
+<line x1="50.00" y1="88.00" x2="17.09" y2="69.00"/>
+<line x1="17.09" y1="69.00" x2="17.09" y2="31.00"/>
+<circle cx="50.00" cy="12.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="31.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.91" cy="69.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="88.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="69.00" r="4.48" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.09" cy="31.00" r="6.08" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(444.78 336.54) scale(0.76) translate(-50 -50)" aria-label="Quadratic reciprocity"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="26.00" y1="50.00" x2="74.00" y2="50.00"/>
+<polyline points="69.61,52.40 74.00,50.00 69.61,47.60" fill="none"/>
+<line x1="74.00" y1="50.00" x2="26.00" y2="50.00"/>
+<polyline points="30.39,47.60 26.00,50.00 30.39,52.40" fill="none"/>
+<circle cx="26.00" cy="50.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="50.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(401.42 401.42) scale(0.76) translate(-50 -50)" aria-label="Pell’s equation"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="100.98,85.20 100.17,84.61 99.36,84.03 98.55,83.44 97.75,82.85 96.94,82.27 96.13,81.68 95.33,81.09 94.52,80.51 93.72,79.92 92.92,79.33 92.12,78.75 91.32,78.16 90.52,77.57 89.72,76.99 88.92,76.40 88.13,75.81 87.33,75.23 86.54,74.64 85.75,74.05 84.96,73.47 84.18,72.88 83.39,72.29 82.61,71.71 81.83,71.12 81.05,70.53 80.28,69.95 79.51,69.36 78.74,68.77 77.97,68.19 77.21,67.60 76.46,67.01 75.70,66.43 74.96,65.84 74.21,65.25 73.48,64.67 72.75,64.08 72.03,63.49 71.31,62.91 70.60,62.32 69.91,61.73 69.22,61.15 68.55,60.56 67.89,59.97 67.24,59.39 66.61,58.80 66.00,58.21 65.41,57.63 64.84,57.04 64.29,56.45 63.78,55.87 63.29,55.28 62.85,54.69 62.44,54.11 62.07,53.52 61.76,52.93 61.49,52.35 61.28,51.76 61.12,51.17 61.03,50.59 61.00,50.00 61.03,49.41 61.12,48.83 61.28,48.24 61.49,47.65 61.76,47.07 62.07,46.48 62.44,45.89 62.85,45.31 63.29,44.72 63.78,44.13 64.29,43.55 64.84,42.96 65.41,42.37 66.00,41.79 66.61,41.20 67.24,40.61 67.89,40.03 68.55,39.44 69.22,38.85 69.91,38.27 70.60,37.68 71.31,37.09 72.03,36.51 72.75,35.92 73.48,35.33 74.21,34.75 74.96,34.16 75.70,33.57 76.46,32.99 77.21,32.40 77.97,31.81 78.74,31.23 79.51,30.64 80.28,30.05 81.05,29.47 81.83,28.88 82.61,28.29 83.39,27.71 84.18,27.12 84.96,26.53 85.75,25.95 86.54,25.36 87.33,24.77 88.13,24.19 88.92,23.60 89.72,23.01 90.52,22.43 91.32,21.84 92.12,21.25 92.92,20.67 93.72,20.08 94.52,19.49 95.33,18.91 96.13,18.32 96.94,17.73 97.75,17.15 98.55,16.56 99.36,15.97 100.17,15.39 100.98,14.80" fill="none"/>
+<line x1="50.00" y1="6.00" x2="50.00" y2="94.00"/>
+<circle cx="61.00" cy="50.00" r="5.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="83.00" cy="28.00" r="5.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="83.00" cy="72.00" r="5.76" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(336.54 444.78) scale(0.76) translate(-50 -50)" aria-label="Continued fractions"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="14.00" y1="20.00" x2="86.00" y2="20.00"/>
+<line x1="14.00" y1="36.50" x2="58.64" y2="36.50"/>
+<line x1="14.00" y1="53.00" x2="42.80" y2="53.00"/>
+<line x1="14.00" y1="69.50" x2="32.72" y2="69.50"/>
+<line x1="14.00" y1="86.00" x2="25.52" y2="86.00"/>
+  </g>
+</g>
+<g transform="translate(260.00 460.00) scale(0.76) translate(-50 -50)" aria-label="Dirichlet’s theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="50.00" x2="90.00" y2="50.00"/>
+<circle cx="12.00" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="21.50" cy="50.00" r="7.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="31.00" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="40.50" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="50.00" r="7.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="59.50" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="69.00" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="78.50" cy="50.00" r="7.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.00" cy="50.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(183.46 444.78) scale(0.76) translate(-50 -50)" aria-label="Euler product for the zeta function"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="88.00" x2="90.00" y2="88.00"/>
+<rect x="12.00" y="18.00" width="7.44" height="70.00" fill="none"/>
+<rect x="24.00" y="53.00" width="7.44" height="35.00" fill="none"/>
+<rect x="36.00" y="64.69" width="7.44" height="23.31" fill="none"/>
+<rect x="48.00" y="70.50" width="7.44" height="17.50" fill="none"/>
+<rect x="60.00" y="74.00" width="7.44" height="14.00" fill="none"/>
+<rect x="72.00" y="76.38" width="7.44" height="11.62" fill="none"/>
+  </g>
+</g>
+<g transform="translate(118.58 401.42) scale(0.76) translate(-50 -50)" aria-label="Riemann zeta functional equation"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="10.00,90.00 10.53,85.38 11.07,81.83 11.60,78.68 12.13,75.81 12.67,73.13 13.20,70.62 13.73,68.23 14.27,65.97 14.80,63.80 15.33,61.73 15.87,59.74 16.40,57.83 16.93,55.98 17.47,54.20 18.00,52.48 18.53,50.82 19.07,49.21 19.60,47.65 20.13,46.14 20.67,44.68 21.20,43.26 21.73,41.89 22.27,40.55 22.80,39.26 23.33,38.00 23.87,36.78 24.40,35.59 24.93,34.44 25.47,33.33 26.00,32.25 26.53,31.19 27.07,30.18 27.60,29.19 28.13,28.23 28.67,27.30 29.20,26.40 29.73,25.52 30.27,24.68 30.80,23.86 31.33,23.07 31.87,22.30 32.40,21.56 32.93,20.85 33.47,20.16 34.00,19.50 34.53,18.86 35.07,18.24 35.60,17.65 36.13,17.08 36.67,16.54 37.20,16.01 37.73,15.52 38.27,15.04 38.80,14.59 39.33,14.15 39.87,13.74 40.40,13.36 40.93,12.99 41.47,12.65 42.00,12.32 42.53,12.02 43.07,11.74 43.60,11.48 44.13,11.25 44.67,11.03 45.20,10.83 45.73,10.66 46.27,10.50 46.80,10.37 47.33,10.26 47.87,10.16 48.40,10.09 48.93,10.04 49.47,10.01 50.00,10.00 50.53,10.01 51.07,10.04 51.60,10.09 52.13,10.16 52.67,10.26 53.20,10.37 53.73,10.50 54.27,10.66 54.80,10.83 55.33,11.03 55.87,11.25 56.40,11.48 56.93,11.74 57.47,12.02 58.00,12.32 58.53,12.65 59.07,12.99 59.60,13.36 60.13,13.74 60.67,14.15 61.20,14.59 61.73,15.04 62.27,15.52 62.80,16.01 63.33,16.54 63.87,17.08 64.40,17.65 64.93,18.24 65.47,18.86 66.00,19.50 66.53,20.16 67.07,20.85 67.60,21.56 68.13,22.30 68.67,23.07 69.20,23.86 69.73,24.68 70.27,25.52 70.80,26.40 71.33,27.30 71.87,28.23 72.40,29.19 72.93,30.18 73.47,31.19 74.00,32.25 74.53,33.33 75.07,34.44 75.60,35.59 76.13,36.78 76.67,38.00 77.20,39.26 77.73,40.55 78.27,41.89 78.80,43.26 79.33,44.68 79.87,46.14 80.40,47.65 80.93,49.21 81.47,50.82 82.00,52.48 82.53,54.20 83.07,55.98 83.60,57.83 84.13,59.74 84.67,61.73 85.20,63.80 85.73,65.97 86.27,68.23 86.80,70.62 87.33,73.13 87.87,75.81 88.40,78.68 88.93,81.83 89.47,85.38 90.00,90.00" fill="none"/>
+<line x1="6.00" y1="90.00" x2="94.00" y2="90.00"/>
+  </g>
+</g>
+<g transform="translate(75.22 336.54) scale(0.76) translate(-50 -50)" aria-label="Prime number theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="88.00" x2="90.00" y2="88.00"/>
+<rect x="10.00" y="71.85" width="10.00" height="16.15" fill="none"/>
+<rect x="20.00" y="54.00" width="10.00" height="34.00" fill="none"/>
+<rect x="30.00" y="43.05" width="10.00" height="44.95" fill="none"/>
+<rect x="40.00" y="35.13" width="10.00" height="52.87" fill="none"/>
+<rect x="50.00" y="28.92" width="10.00" height="59.08" fill="none"/>
+<rect x="60.00" y="23.82" width="10.00" height="64.18" fill="none"/>
+<rect x="70.00" y="19.48" width="10.00" height="68.52" fill="none"/>
+<rect x="80.00" y="15.71" width="10.00" height="72.29" fill="none"/>
+<polyline points="10.00,88.00 10.57,85.63 11.14,83.44 11.71,81.40 12.29,79.49 12.86,77.71 13.43,76.03 14.00,74.44 14.57,72.93 15.14,71.50 15.71,70.14 16.29,68.84 16.86,67.59 17.43,66.40 18.00,65.25 18.57,64.15 19.14,63.09 19.71,62.06 20.29,61.07 20.86,60.12 21.43,59.19 22.00,58.29 22.57,57.43 23.14,56.58 23.71,55.76 24.29,54.96 24.86,54.19 25.43,53.43 26.00,52.69 26.57,51.98 27.14,51.27 27.71,50.59 28.29,49.92 28.86,49.27 29.43,48.63 30.00,48.00 30.57,47.39 31.14,46.79 31.71,46.21 32.29,45.63 32.86,45.07 33.43,44.52 34.00,43.97 34.57,43.44 35.14,42.92 35.71,42.40 36.29,41.90 36.86,41.40 37.43,40.91 38.00,40.44 38.57,39.96 39.14,39.50 39.71,39.04 40.29,38.59 40.86,38.15 41.43,37.71 42.00,37.28 42.57,36.86 43.14,36.44 43.71,36.03 44.29,35.63 44.86,35.23 45.43,34.83 46.00,34.44 46.57,34.06 47.14,33.68 47.71,33.31 48.29,32.94 48.86,32.57 49.43,32.22 50.00,31.86 50.57,31.51 51.14,31.16 51.71,30.82 52.29,30.48 52.86,30.15 53.43,29.81 54.00,29.49 54.57,29.16 55.14,28.84 55.71,28.53 56.29,28.21 56.86,27.90 57.43,27.60 58.00,27.29 58.57,26.99 59.14,26.70 59.71,26.40 60.29,26.11 60.86,25.82 61.43,25.54 62.00,25.26 62.57,24.98 63.14,24.70 63.71,24.43 64.29,24.15 64.86,23.89 65.43,23.62 66.00,23.35 66.57,23.09 67.14,22.83 67.71,22.58 68.29,22.32 68.86,22.07 69.43,21.82 70.00,21.57 70.57,21.32 71.14,21.08 71.71,20.84 72.29,20.60 72.86,20.36 73.43,20.12 74.00,19.89 74.57,19.66 75.14,19.43 75.71,19.20 76.29,18.97 76.86,18.74 77.43,18.52 78.00,18.30 78.57,18.08 79.14,17.86 79.71,17.64 80.29,17.43 80.86,17.22 81.43,17.00 82.00,16.79 82.57,16.59 83.14,16.38 83.71,16.17 84.29,15.97 84.86,15.76 85.43,15.56 86.00,15.36 86.57,15.16 87.14,14.97 87.71,14.77 88.29,14.58 88.86,14.38 89.43,14.19 90.00,14.00" fill="none"/>
+  </g>
+</g>
+<g transform="translate(60.00 260.00) scale(0.76) translate(-50 -50)" aria-label="Riemann hypothesis"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="16.00" x2="50.00" y2="34.00"/>
+<line x1="50.00" y1="34.00" x2="50.00" y2="52.00"/>
+<line x1="50.00" y1="52.00" x2="50.00" y2="70.00"/>
+<line x1="50.00" y1="70.00" x2="50.00" y2="88.00"/>
+<circle cx="50.00" cy="16.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="34.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="52.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="70.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="88.00" r="7.36" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</g>
+<g transform="translate(75.22 183.46) scale(0.76) translate(-50 -50)" aria-label="Fermat’s Last Theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="18.00" y="18.00" width="64.00" height="64.00" fill="none"/>
+<line x1="26.00" y1="18.00" x2="26.00" y2="41.80"/>
+<circle cx="26.00" cy="47.80" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="40.00" y1="18.00" x2="40.00" y2="30.80"/>
+<circle cx="40.00" cy="36.80" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="18.00" y1="46.00" x2="82.00" y2="46.00"/>
+  </g>
+</g>
+<g transform="translate(118.58 118.58) scale(0.76) translate(-50 -50)" aria-label="Modularity theorem"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="18.00" y="18.00" width="64.00" height="64.00" fill="none"/>
+<line x1="26.00" y1="18.00" x2="26.00" y2="41.80"/>
+<circle cx="26.00" cy="47.80" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="40.00" y1="18.00" x2="40.00" y2="33.00"/>
+<circle cx="40.00" cy="39.00" r="4.16" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="18.00" y1="46.00" x2="82.00" y2="46.00"/>
+  </g>
+</g>
+<g transform="translate(183.46 75.22) scale(0.76) translate(-50 -50)" aria-label="Ramanujan partition congruences"><g stroke="currentColor" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="14.00" y1="20.00" x2="86.00" y2="20.00"/>
+<line x1="14.00" y1="33.20" x2="70.16" y2="33.20"/>
+<line x1="14.00" y1="46.40" x2="54.32" y2="46.40"/>
+<line x1="14.00" y1="59.60" x2="42.80" y2="59.60"/>
+<line x1="14.00" y1="72.80" x2="34.16" y2="72.80"/>
+<line x1="14.00" y1="86.00" x2="25.52" y2="86.00"/>
+  </g>
+</g>
+</svg>

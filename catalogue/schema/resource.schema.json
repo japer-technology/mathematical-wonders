@@ -47,6 +47,10 @@
           "minLength": 3,
           "description": "A bibliography key from research/references.bib, a stable identifier, or the word 'unverified'."
         },
+        "note": {
+          "type": "string",
+          "description": "Optional: reconciles display and basis when they legitimately differ, e.g. composition year versus publication year."
+        },
         "region": { "type": ["string", "null"] },
         "also": {
           "type": "array",

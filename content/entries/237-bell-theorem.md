@@ -50,13 +50,15 @@ connections:
 sources: []
 status: draft
 accessibility:
-  spoken: null
+  spoken: >-
+    Quantum correlations can violate Bell inequalities: no local hidden-variable
+    model reproduces all the predictions of quantum mechanics.
   equations:
     - alt: The absolute value of S, equal to E of a b plus E of a b prime plus E of a prime b minus E of a prime b prime, is at most two for a local hidden-variable model.
       note: CHSH inequality
     - alt: For each hidden-variable value, little s equals A of a times open parenthesis B of b plus B of b prime close parenthesis, plus A of a prime times open parenthesis B of b minus B of b prime close parenthesis; it is either minus two or two.
       note: local bound used in the derivation
-  status: missing
+  status: auto
 editorial:
   imported: false
   word_count: 928

@@ -6,14 +6,20 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: null
-  last: null
-  precision: unknown
-  display: 'unknown'
-  status: unknown
-  basis: unverified
+  first: 1700
+  last: 1700
+  precision: century
+  display: '18th century'
+  status: attributed
+  basis: laplace1812
   region: null
-  also: []
+  note: "the body names no single date: seventeenth-century games of chance, eighteenth-century inverse probability, routine use by Laplace; the label is a twentieth-century textbook convenience"
+  also:
+    - first: 1654
+      who: Blaise Pascal and Pierre de Fermat
+      basis: unverified
+      status: attributed
+      note: the correspondence on games of chance the body dates to the seventeenth century
 
 people:
   - name: Pierre-Simon Laplace

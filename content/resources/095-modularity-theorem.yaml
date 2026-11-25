@@ -12,6 +12,7 @@ chronology:
   display: '1955–2001'
   status: attested
   basis: shimura1989
+  note: "the display year records the origin of the conjecture; the basis is a later memoir"
   region: null
   also:
     - first: 2001

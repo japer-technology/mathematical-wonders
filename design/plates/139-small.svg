@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Cohomology" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="18.00" x2="24.00" y2="62.00"/>
+<polyline points="24.17,57.00 24.00,62.00 28.30,59.44" fill="none"/>
+<line x1="24.00" y1="62.00" x2="76.00" y2="62.00"/>
+<polyline points="71.61,64.40 76.00,62.00 71.61,59.60" fill="none"/>
+<circle cx="50.00" cy="18.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="24.00" cy="62.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="76.00" cy="62.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

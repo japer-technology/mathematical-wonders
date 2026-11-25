@@ -64,7 +64,19 @@
 // One wonder to a page: a plate. The fields are the ladder — a small page gets
 // number, title, formula and connection; a large one adds the date, the
 // summary, the symbols, and a mark.
-#let plate(d, s) = {
+#let plate(d, s, plan: (:)) = {
+  // The plan, when there is one, decides what this wonder carries on this trim.
+  // Without it the plate falls back to the tier ladder below.
+  let planned = plan.len() > 0
+  let wants(k) = if planned {
+    plan.items.contains(k)
+  } else if k == "summary" {
+    s.show_summary
+  } else if k == "symbols" {
+    s.show_symbols
+  } else {
+    false
+  }
   place(top + right, dx: -(s.mout + 1) * 1mm, dy: 1mm,
     text(size: s.ghost * 1mm, weight: "bold", tracking: -0.045em, fill: ghost)[#d.id])
 
@@ -90,14 +102,15 @@
     #parts(d.connectionParts, s.body * 1.05 * 1pt)
   ]
 
-  if s.show_summary [
+  if wants("summary") [
     #v(4mm)
     #block(width: 92%)[
+      #set par(leading: 0.62 * s.body * 0.95 * 1pt)
       #parts(d.summaryParts, s.body * 0.95 * 1pt, fill: muted)
     ]
   ]
 
-  if s.show_symbols and d.symbols.len() > 0 [
+  if wants("symbols") and d.symbols.len() > 0 [
     #v(5mm)
     #text(size: s.kicker * 1pt, tracking: 0.2em, fill: muted)[SYMBOLS]
     #v(1.8mm)
@@ -124,6 +137,38 @@
     #v(4mm)
     #align(right)[#qr-code(d.id, size: s.code_mm * 1mm)]
   ]
+
+  if wants("connections") and d.connections.len() > 0 [
+    #v(4mm)
+    #text(size: s.kicker * 1pt, tracking: 0.2em, fill: muted)[CONNECTIONS]
+    #v(1.8mm)
+    #set par(leading: 0.62 * s.body * 0.85 * 1pt)
+    #grid(
+        columns: (auto, 1fr),
+        column-gutter: s.body * 0.9 * 1pt,
+        row-gutter: s.body * 0.4 * 1pt,
+        ..d.connections.map(link => (
+          text(size: s.body * 0.8 * 1pt)[#link.id],
+          text(size: s.body * 0.8 * 1pt)[#link.title],
+      )).flatten(),
+    )
+  ]
+
+  // The mark, at the size the plan measured for it, with the caption it cannot
+  // travel without.
+  if (wants("image")
+      and plan.at("image_mm", default: 0) > 0
+      and d.at("image", default: "") != "") [
+    #v(4mm)
+    #align(center)[#image(d.image, width: plan.image_mm * 1mm)]
+    #if wants("caption") and d.at("caption", default: "") != "" [
+      #v(2mm)
+      #block(width: 92%)[
+        #set par(leading: 0.62 * s.body * 0.95 * 1pt)
+        #text(size: s.body * 0.8 * 1pt, style: "italic", fill: muted)[#d.caption]
+      ]
+    ]
+  ]
 }
 
 // A chapter opens the part: numeral, title, rule and the part's own note.
@@ -142,6 +187,13 @@
     #block(width: 88%)[
       #text(size: b * 0.95, fill: muted)[#p.intro]
     ]
+  ]
+  // The part's wreath: its own sixteen marks, in the order the part prints them.
+  // A miniature has no room for it, and a square page has no height for it: the
+  // wreath needs a chapter opening — a portrait trim tall enough to carry one.
+  if p.at("emblem", default: "") != "" and s.h >= 190 and s.w / s.h <= 0.85 [
+    #v(b * 2.2)
+    #align(left)[#image(p.emblem, width: calc.min(s.maxw * 0.52, s.h * 0.26) * 1mm)]
   ]
 }
 
@@ -190,7 +242,9 @@
     if s.per == 1 {
       for d in group.entries {
         pagebreak()
-        plate(d, s)
+        plate(d, s, plan: data.at("plans", default: (:))
+          .at(s.name, default: (:))
+          .at(d.id, default: (:)))
       }
     } else {
       for i in range(0, group.entries.len(), step: 2) {

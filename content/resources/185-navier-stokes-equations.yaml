@@ -12,8 +12,19 @@ chronology:
   display: '1757–1845'
   status: attributed
   basis: navier1822
+  note: "the span runs from the inviscid form (Euler, 1757) to the modern form (Stokes, 1845); the basis is the Navier memoir of 1822"
   region: null
-  also: []
+  also:
+    - first: 1757
+      who: Leonhard Euler
+      basis: unverified
+      status: attributed
+      note: the inviscid momentum balance with pressure alone
+    - first: 1845
+      who: George Gabriel Stokes
+      basis: stokes1845
+      status: attested
+      note: the modern form from a continuum assumption about stress
 
 people:
   - name: Leonhard Euler

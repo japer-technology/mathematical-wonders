@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Vector spaces and bases" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="18.00" y1="82.00" x2="74.00" y2="82.00"/>
+<polyline points="69.61,84.40 74.00,82.00 69.61,79.60" fill="none"/>
+<line x1="18.00" y1="82.00" x2="18.00" y2="26.00"/>
+<polyline points="20.40,30.39 18.00,26.00 15.60,30.39" fill="none"/>
+<line x1="18.00" y1="82.00" x2="50.00" y2="54.00"/>
+<polyline points="48.28,58.69 50.00,54.00 45.12,55.09" fill="none"/>
+<circle cx="18.00" cy="82.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="82.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="18.00" cy="26.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="54.00" r="7.89" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

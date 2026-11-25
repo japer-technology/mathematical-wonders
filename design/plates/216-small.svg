@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Einstein field equations" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="24.00,45.00 21.00,55.88 18.00,62.50 15.00,64.88 12.00,63.00" fill="none"/>
+<polyline points="40.00,51.38 37.00,62.25 34.00,68.88 31.00,71.25 28.00,69.38" fill="none"/>
+<polyline points="56.00,53.50 53.00,64.38 50.00,71.00 47.00,73.38 44.00,71.50" fill="none"/>
+<polyline points="72.00,51.38 69.00,62.25 66.00,68.88 63.00,71.25 60.00,69.38" fill="none"/>
+<polyline points="88.00,45.00 85.00,55.88 82.00,62.50 79.00,64.88 76.00,63.00" fill="none"/>
+<polyline points="24.00,45.00 40.00,51.38 56.00,53.50 72.00,51.38 88.00,45.00" fill="none"/>
+<polyline points="21.00,55.88 37.00,62.25 53.00,64.38 69.00,62.25 85.00,55.88" fill="none"/>
+<polyline points="18.00,62.50 34.00,68.88 50.00,71.00 66.00,68.88 82.00,62.50" fill="none"/>
+<polyline points="15.00,64.88 31.00,71.25 47.00,73.38 63.00,71.25 79.00,64.88" fill="none"/>
+<polyline points="12.00,63.00 28.00,69.38 44.00,71.50 60.00,69.38 76.00,63.00" fill="none"/>
+<circle cx="50.00" cy="66.00" r="7.20" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

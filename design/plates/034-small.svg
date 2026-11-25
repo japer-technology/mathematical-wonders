@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.0 12.0 92.0 80.0" width="14mm" height="12.17mm"
+     role="img" aria-label="Euclid’s parallel postulate" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="4.00" y1="32.00" x2="96.00" y2="32.00"/>
+<line x1="4.00" y1="68.00" x2="96.00" y2="68.00"/>
+<line x1="24.00" y1="88.00" x2="76.00" y2="12.00"/>
+  </g>
+</svg>

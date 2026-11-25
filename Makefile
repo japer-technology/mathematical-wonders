@@ -11,6 +11,7 @@
 #   make all        every format
 #   make posters    posters for one wonder (ID=067)
 #   make posters-all  posters for all 256 wonders (slow)
+#   make editions   the art editions: one PDF per trim in book.yaml (build/editions/)
 
 PY := $(shell command -v python3 2>/dev/null || command -v python)
 VENV_PY := $(shell if [ -x .venv/Scripts/python.exe ]; then echo .venv/Scripts/python.exe; else echo .venv/bin/python; fi)
@@ -22,7 +23,7 @@ FORMATS ?= pdf,svg,png
 
 .PHONY: help setup reference status validate catalogue migrate build \
         book preview epub word web text pdf proof watch posters posters-all clean all \
-        records record-check views views-check app-check qr editions
+        records record-check views views-check app-check qr editions editions-sheet audit
 
 help:
 	@sed -n 's/^#   //p' Makefile | head -20
@@ -43,6 +44,9 @@ status:
 
 validate:
 	@$(WONDERS) validate
+
+audit:
+	@$(WONDERS) audit
 
 records:
 	@$(WONDERS) records
@@ -104,6 +108,9 @@ qr:
 
 editions:
 	@$(WONDERS) edition $(if $(EDITIONS),--sizes $(EDITIONS),) $(if $(PER_PART),--per-part,)
+
+editions-sheet:
+	@$(VENV_PY) tools/make_edition_sheet.py
 
 app-check:
 	@$(PY) tools/check_app.py

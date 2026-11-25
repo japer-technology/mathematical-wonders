@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.0 18.0 82.0 60.0" width="14mm" height="10.24mm"
+     role="img" aria-label="Polar representation" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="20.00" y1="76.00" x2="94.00" y2="76.00"/>
+<line x1="20.00" y1="76.00" x2="77.67" y2="39.97"/>
+<path d="M 38.00 76.00 A 18.04 18.04 0 0 0 35.26 66.46" fill="none"/>
+<circle cx="20.00" cy="76.00" r="5.83" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="77.67" cy="39.97" r="7.20" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

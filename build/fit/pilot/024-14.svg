@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10.0 10.0 80.0 80.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Catalan numbers" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="90.00" x2="90.00" y2="10.00"/>
+<polyline points="10.00,90.00 20.00,90.00 30.00,90.00 30.00,80.00 30.00,70.00 40.00,70.00 40.00,60.00 50.00,60.00 50.00,50.00" fill="none"/>
+  </g>
+</svg>

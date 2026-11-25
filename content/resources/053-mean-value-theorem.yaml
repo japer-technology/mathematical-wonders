@@ -21,7 +21,7 @@ chronology:
       note: a special case for polynomials, stated in algebraic language before the derivative was separated from the algebra of equations
     - first: 1823
       who: Cauchy
-      basis: unverified
+      basis: cauchy1823
       status: attributed
       note: the form displayed, with continuity and differentiability as explicit hypotheses
 

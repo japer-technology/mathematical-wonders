@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
+     role="img" aria-label="Ceva’s theorem" style="color:#111">
+  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polygon points="10.00,86.00 90.00,80.00 48.00,10.00" fill="none"/>
+<line x1="10.00" y1="86.00" x2="67.66" y2="42.76"/>
+<line x1="90.00" y1="80.00" x2="30.77" y2="44.46"/>
+<line x1="48.00" y1="10.00" x2="51.17" y2="82.91"/>
+  </g>
+</svg>

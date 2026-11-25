@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Vandermonde’s identity" style="color:#111">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="15.00" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="38.33" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="61.67" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="85.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
