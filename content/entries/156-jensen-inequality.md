@@ -11,12 +11,12 @@ themes:
 - probability
 - statistics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\varphi\ \text{convex}\ \Rightarrow\ \varphi(\mathbb{E}X)\le\mathbb{E}\varphi(X)'
   source: φ(E[X]) ≤ E[φ(X)] for convex φ
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: φ
     meaning: a convex real-valued function defined on an interval containing the values of X

@@ -11,12 +11,12 @@ themes:
 - complex-numbers
 - analysis
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\left|\mathbb{C}\setminus f\left(\mathbb{C}\setminus\{z_0\}\right)\right|\le 1'
   source: near an essential singularity, almost every complex value occurs infinitely often
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: f
     meaning: the holomorphic function whose behaviour near a singularity is at issue

@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '(ab)c=a(bc),\quad\exists\,e:ea=ae=a,\quad\exists\,a^{-1}:aa^{-1}=e'
   source: closure, associativity, identity, inverses
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: G
   meaning: the set of elements on which the operation is defined

@@ -12,12 +12,12 @@ themes:
   - gravity
   - cosmology
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Delta\tau=\sqrt{1-\frac{r_s}{r}}\ \Delta t'
   source: clocks deeper in gravity run slower relative to distant clocks
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: τ
     meaning: proper time, the interval recorded by a clock on its own worldline
@@ -105,8 +105,8 @@ clocks separated by a few centimetres can now resolve it.
 
 ### The expression
 
-The canonical expression is a verbal proposition, not a formula, and it needs a
-metric before it can be calculated. Stated carefully: for observers held at
+The imported source is a verbal proposition; the display above is the stationary-field
+form, and it needs a metric before it can be calculated. Stated carefully: for observers held at
 fixed position in a stationary field, the ratio of their proper times between
 two events is the square root of the ratio of the $g_{tt}$ components of the
 metric at their two locations. In the Schwarzschild geometry this becomes

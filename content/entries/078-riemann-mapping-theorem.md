@@ -11,12 +11,12 @@ themes:
 - complex-numbers
 - analysis
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Omega\subset\mathbb{C},\ \Omega\neq\mathbb{C}\ \text{simply connected}\Rightarrow\Omega\cong\mathbb{D}'
   source: simply connected proper planar domains ≅ unit disk conformally
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: Ω
     meaning: the domain being mapped, an open connected subset of the complex plane

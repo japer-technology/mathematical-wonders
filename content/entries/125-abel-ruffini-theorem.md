@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\text{no solution in radicals for } n\ge 5'
   source: no general radicals formula for degree ≥5
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: n
     meaning: the degree of the polynomial, and the index of the highest root extracted in a radical expression

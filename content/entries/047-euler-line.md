@@ -11,12 +11,12 @@ themes:
 - geometry
 - trigonometry
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'O,\ G,\ H\ \text{collinear}'
   source: O, G, N, H are collinear
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: O
     meaning: the circumcentre, the point equidistant from the three vertices

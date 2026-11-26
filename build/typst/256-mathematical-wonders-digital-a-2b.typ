@@ -1003,9 +1003,7 @@ The golden ratio is exact and its cultural reputation is not. What survives of t
 
 == 016. Pigeonhole principle
 <w016>
-#quote(block: true)[
-#emph[n+1 objects in n boxes ⇒ some box contains at least 2]
-]
+#figure($ \|A\|>\|B\|med arrow.r.double med exists thin b in B : med\|f^(- 1)\(b\)\|gt.eq 2 $, alt: "If n plus one objects are placed in n boxes, then at least one box contains at least two objects.", supplement: none)
 
 === The wonder
 <the-wonder-15>
@@ -1013,7 +1011,7 @@ Among any five points placed in a unit square, two are at most $0.7071$ apart. N
 
 === The expression
 <the-expression-15>
-The source is a verbal proposition, not an equation, and it quantifies over finite collections. In set form: if $A$ and $B$ are finite sets with $\|A\|>\|B\|$, then every function $f : A arrow.r B$ sends two distinct elements of $A$ to the same element of $B$. The general form replaces $\|A\|>\|B\|$ with $\|A\|> m\|B\|$ and concludes that some value is taken at least $m + 1$ times. No structure is assumed on $A$ or $B$\; the principle is a statement about cardinalities, and it is a theorem of finite set theory, provable in one line from the definition of an injection. The finite hypothesis does work: an infinite set can be put in bijection with a proper subset of itself, so counting arguments there need a different formulation.
+The imported source is a verbal proposition; the display above gives it as a formula. It quantifies over finite collections. In set form: if $A$ and $B$ are finite sets with $\|A\|>\|B\|$, then every function $f : A arrow.r B$ sends two distinct elements of $A$ to the same element of $B$. The general form replaces $\|A\|>\|B\|$ with $\|A\|> m\|B\|$ and concludes that some value is taken at least $m + 1$ times. No structure is assumed on $A$ or $B$\; the principle is a statement about cardinalities, and it is a theorem of finite set theory, provable in one line from the definition of an injection. The finite hypothesis does work: an infinite set can be put in bijection with a proper subset of itself, so counting arguments there need a different formulation.
 
 === The meaning
 <the-meaning-15>
@@ -1187,9 +1185,7 @@ The formulas are often taught as a shortcut for checking a solution. Their real 
 
 == 019. Fundamental theorem of algebra
 <w019>
-#quote(block: true)[
-#emph[Every nonconstant complex polynomial has a complex root]
-]
+#figure($ p\(z\)= sum_(k = 0)^n a_k z^k\,med a_n eq.not 0 med arrow.r.double med exists thin z_0 in bb(C) : med p\(z_0\)= 0 $, alt: "Every polynomial with complex coefficients whose degree is at least one has at least one root that is a complex number.", supplement: none)
 
 === The wonder
 <the-wonder-18>
@@ -1199,7 +1195,7 @@ That is stronger than analogous extensions usually are. Adjoining $sqrt(2)$ to t
 
 === The expression
 <the-expression-18>
-The entry's expression is a verbal proposition, to be read as a theorem, not a definition. It quantifies over every polynomial with complex coefficients whose degree is at least one, and asserts that each has at least one root that is itself a complex number. The quantifier carries the content: one example proves nothing, and no finite list would establish the claim.
+The imported source is a verbal proposition; the display above states it as a theorem, not a definition. It quantifies over every polynomial with complex coefficients whose degree is at least one, and asserts that each has at least one root that is itself a complex number. The quantifier carries the content: one example proves nothing, and no finite list would establish the claim.
 
 A consequence follows by division. If $p$ has a root $r$, then $p\(z\)=\(z - r\)q\(z\)$ with $q$ of degree one less, so a degree-$n$ polynomial factors into $n$ linear factors and has exactly $n$ roots counted with multiplicity. The existence of one root needs proof; the counting is bookkeeping.
 
@@ -1239,7 +1235,7 @@ The conclusion is existence, not location. The theorem guarantees a root of $z^3
 
 The factorisation the theorem licenses can be written exactly for a familiar polynomial. With $zeta = e^(i pi\/4)$, the four roots of $z^4 + 1$ are $zeta\,zeta^3\,zeta^5\,zeta^7$, and
 
-#figure($ z^4 + 1 =\(z - zeta\)\(z - zeta^3\)\(z - zeta^5\)\(z - zeta^7\). $, alt: "Every polynomial with complex coefficients whose degree is at least one has at least one root that is a complex number.", supplement: none)
+#figure($ z^4 + 1 =\(z - zeta\)\(z - zeta^3\)\(z - zeta^5\)\(z - zeta^7\). $, alt: "z to the fourth plus one equals the product of z minus zeta, z minus zeta cubed, z minus zeta to the fifth and z minus zeta to the seventh, where zeta is e to the power i pi over four.", supplement: none)
 
 The roots sum to $0$ and multiply to $1$, matching the coefficients of $z^4 + 1$: no $z^3$ term, constant term $1$. Four roots, counted with multiplicity, for a quartic.
 
@@ -1795,9 +1791,7 @@ The formula does not say that symmetry reduces a count by a fixed factor. It say
 
 == 028. Pólya enumeration theorem
 <w028>
-#quote(block: true)[
-#emph[cycle structure + generating functions ⇒ pattern counts]
-]
+#figure($ Z_G\(x_1\,dots.h\,x_n\)= frac(1, \|G\|) sum_(g in G) x_1^(c_1\(g\)) dots.h.c x_n^(c_n\(g\)) $, alt: "The cycle structure of each symmetry, combined with a generating function that records the palette, yields the number of patterns of each kind.", supplement: none)
 
 === The wonder
 <the-wonder-27>
@@ -1839,13 +1833,13 @@ That is why one computation serves many questions. The cycle index is a property
 <the-demonstration-27>
 The hexagon with two substituents makes the mechanism visible. The dihedral group of the hexagon has 12 elements: the identity; two rotations by 60 and 300 degrees, each a single 6-cycle; two rotations by 120 and 240 degrees, each two 3-cycles; one half-turn, which is three 2-cycles; three reflections through opposite vertices, each fixing two positions and swapping two pairs; and three reflections through opposite edges, each three 2-cycles. The cycle index is
 
-#figure($ Z\(D_6\)= 1 / 12 (a_1^6 + 3 a_1^2 a_2^2 + 4 a_2^3 + 2 a_3^2 + 2 a_6) . $, alt: "The cycle structure of each symmetry, combined with a generating function that records the palette, yields the number of patterns of each kind.", supplement: none)
+#figure($ Z\(D_6\)= 1 / 12 (a_1^6 + 3 a_1^2 a_2^2 + 4 a_2^3 + 2 a_3^2 + 2 a_6) . $, alt: "Z of D six equals one twelfth of the sum of a one to the sixth, plus three a one squared a two squared, plus four a two cubed, plus two a three squared, plus two a six.", supplement: none)
 
 The census checks: $1 + 3 + 4 + 2 + 2 = 12$ elements.
 
 To count patterns with two substituents, put $a_k = 1 + t^k$, where $t$ marks a chlorine. A cycle of length $k$ contributes 1 when it is empty and $t^k$ when it is filled. The average becomes
 
-#figure($ Z\(D_6\;1 + t\)= 1 + t + 3 t^2 + 3 t^3 + 3 t^4 + t^5 + t^6 . $, alt: "Z of D six equals one twelfth of the sum of a one to the sixth, plus three a one squared a two squared, plus four a two cubed, plus two a three squared, plus two a six.", supplement: none)
+#figure($ Z\(D_6\;1 + t\)= 1 + t + 3 t^2 + 3 t^3 + 3 t^4 + t^5 + t^6 . $, alt: "Z of D six with each a sub k replaced by one plus t to the k equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth.", supplement: none)
 
 The coefficient of $t^2$ is 3, the number of dichlorobenzenes. The constant term counts the unsubstituted ring, and the coefficients are symmetric because a pattern and its complement are exchanged by the same group.
 
@@ -1935,9 +1929,7 @@ The theorem does not construct an assignment. It turns an unbounded search over 
 
 == 030. Ramsey's theorem
 <w030>
-#quote(block: true)[
-#emph[Large enough structure ⇒ unavoidable ordered substructure]
-]
+#figure($ R\(s\,t\)lt.eq binom(s + t - 2, s - 1) $, alt: "For every pair of desired sizes s and t there is a least number of vertices such that every colouring of the edges in two colours gives a complete graph of size s in one colour or a complete graph of size t in the other.", supplement: none)
 
 === The wonder
 <the-wonder-29>
@@ -1969,7 +1961,7 @@ The mechanism is one vertex and a pigeonhole. Take a vertex $v$ of a coloured $K
 
 That argument gives the recurrence
 
-#figure($ R\(s\,t\)lt.eq R\(s - 1\,t\)+ R\(s\,t - 1\)\, $, alt: "For every pair of desired sizes s and t there is a least number of vertices such that every colouring of the edges in two colours gives a complete graph of size s in one colour or a complete graph of size t in the other.", supplement: none)
+#figure($ R\(s\,t\)lt.eq R\(s - 1\,t\)+ R\(s\,t - 1\)\, $, alt: "The Ramsey number of s and t is at most the Ramsey number of s minus one and t, added to the Ramsey number of s and t minus one.", supplement: none)
 
 with $R\(s\,1\)= R\(1\,t\)= 1$. One vertex at a time, the pattern either closes or retreats into a smaller instance, and the retreat cannot continue forever.
 
@@ -1985,7 +1977,7 @@ The recurrence gives the same answer with less work. From $R\(2\,3\)= 3$ and $R\
 
 Iterating the recurrence produces a binomial bound. If
 
-#figure($ R\(s\,t\)lt.eq binom(s + t - 2, s - 1) $, alt: "The Ramsey number of s and t is at most the Ramsey number of s minus one and t, added to the Ramsey number of s and t minus one.", supplement: none)
+#figure($ R\(s\,t\)lt.eq binom(s + t - 2, s - 1) $, alt: "The Ramsey number of s and t is at most the binomial coefficient of s plus t minus two choose s minus one, so the number of six vertices for the case of three and three is six.", supplement: none)
 
 holds one step down, the recurrence restores the same form, because $binom(s + t - 3, s - 2) + binom(s + t - 3, s - 1) = binom(s + t - 2, s - 1)$. So $R\(3\,3\)lt.eq binom(4, 2) = 6$ and $R\(4\,4\)lt.eq binom(6, 3) = 20$. The second bound is not sharp; the true value is $18$, the first sign that the recurrence buys existence at the price of accuracy.
 
@@ -2005,9 +1997,7 @@ The proof does not find the threshold. It manufactures one from a recurrence, an
 
 == 031. Probabilistic method
 <w031>
-#quote(block: true)[
-#emph[P(random object has desired property) \> 0 ⇒ such an object exists]
-]
+#figure($ P\(X\)> 0 med arrow.r.double med exists thin omega in Omega : med X\(omega\) $, alt: "If a randomly chosen object has a positive probability of possessing the required property, then at least one object with that property exists.", supplement: none)
 
 === The wonder
 <the-wonder-30>
@@ -2039,7 +2029,7 @@ The name and the systematic theory came later. Erdős's 1959 paper produced the 
 <the-insight-30>
 The engine is the union bound:
 
-#figure($ Pr [union.big_(i = 1)^m A_i] lt.eq sum_(i = 1)^m Pr\[A_i\]. $, alt: "If a randomly chosen object has a positive probability of possessing the required property, then at least one object with that property exists.", supplement: none)
+#figure($ Pr [union.big_(i = 1)^m A_i] lt.eq sum_(i = 1)^m Pr\[A_i\]. $, alt: "The probability that at least one of the bad events occurs is at most the sum of their separate probabilities.", supplement: none)
 
 If the sum on the right is below one, the union has probability below one, so some candidate lies outside every bad event. That is the whole mechanism, and its economy is the point: no independence is required, no structure is assumed, and the work is counting the bad events and bounding the probability of each.
 
@@ -2051,7 +2041,7 @@ Erdős's bound for Ramsey numbers runs on the union bound. Colour each edge of $
 
 There are $binom(n, k)$ sets of $k$ vertices, so the expected number of monochromatic $k$-sets is $binom(n, k) 2^(1 - binom(k, 2))$. Take $k = 4$ and $n = 6$. Then
 
-#figure($ binom(6, 4) thin 2^(1 - binom(4, 2)) = 15 dot.op 1 / 32 = 15 / 32 < 1 . $, alt: "The probability that at least one of the bad events occurs is at most the sum of their separate probabilities.", supplement: none)
+#figure($ binom(6, 4) thin 2^(1 - binom(4, 2)) = 15 dot.op 1 / 32 = 15 / 32 < 1 . $, alt: "Fifteen sets of four vertices, each monochromatic with probability one thirty-second, give an expected count of fifteen thirty-seconds, which is less than one.", supplement: none)
 
 A count with expectation below one must be zero for some colouring, so some two-colouring of $K_6$ has no monochromatic $K_4$, and $R\(4\,4\)gt.eq 7$. The true value is $18$, so the bound is weak. At $k = 5$ the largest size the estimate allows is $n = 11$, where $binom(11, 5) = 462$ and $462\/512 < 1$, so $R\(5\,5\)gt.eq 12$ against published bounds between 43 and 48. The method is not a calculator for small cases.
 
@@ -2073,9 +2063,7 @@ The method never names its object. It shows that the set of candidates with the 
 
 == 032. Four-colour theorem
 <w032>
-#quote(block: true)[
-#emph[Every planar map is 4-colourable]
-]
+#figure($ chi\(G\)lt.eq 4 quad\(G med upright("planar")\) $, alt: "Every planar map can be coloured with four colours so that no two regions sharing a boundary edge carry the same colour.", supplement: none)
 
 === The wonder
 <the-wonder-31>
@@ -2217,9 +2205,7 @@ The theorem is usually taught as a fact about triangles. It is better read as a 
 
 == 034. Euclid's parallel postulate
 <w034>
-#quote(block: true)[
-#emph[Through a point off a line, exactly one parallel line passes]
-]
+#figure($ P in.not ell med arrow.r.double med exists ! thin ell' : med P in ell'\,med ell' parallel ell $, alt: "Through any point not on a given straight line, exactly one straight line can be drawn that never meets it.", supplement: none)
 
 === The wonder
 <the-wonder-33>
@@ -2267,7 +2253,7 @@ On the unit sphere let $L$ be the equator and $P$ the north pole. Every great ci
 
 In the hyperbolic plane take the Poincaré disk of radius 1, let $L$ be the real diameter, and put $P$ at $\(0\,1 / 2\)$. A circle through $P$ orthogonal to the unit circle has its centre at $\(h\,5 / 4\)$ and radius $rho$ with $rho^2 = h^2 + 9 / 16$: orthogonality requires the squared distance from the origin, $h^2 + 25 / 16$, to equal $1 + rho^2$, and passing through $P$ requires the same equation. Such a circle meets the real axis where
 
-#figure($ \(x - h\)^2 + (y - 5 / 4)^2 = h^2 + 9 / 16 #h(2em) upright("reduces on ") y = 0 upright(" to ") x^2 - 2 h x + 1 = 0 . $, alt: "Through any point not on a given straight line, exactly one straight line can be drawn that never meets it.", supplement: none)
+#figure($ \(x - h\)^2 + (y - 5 / 4)^2 = h^2 + 9 / 16 #h(2em) upright("reduces on ") y = 0 upright(" to ") x^2 - 2 h x + 1 = 0 . $, alt: "A circle centred at h and five quarters, with radius squared equal to h squared plus nine sixteenths, meets the real axis where x squared minus two h x plus one equals zero.", supplement: none)
 
 The quadratic has real roots exactly when $\|h\|gt.eq 1$. So for every $h$ with $\|h\|< 1$ the geodesic through $P$ misses $L$: a continuum of parallels through one point. At $\|h\|= 1$ the circle is tangent to the boundary, giving the two limiting parallels that meet $L$ only at an ideal point.
 
@@ -2891,9 +2877,7 @@ Ceva's theorem is usually taught as a test for concurrence. It is better read as
 
 == 044. Menelaus' theorem
 <w044>
-#quote(block: true)[
-#emph[product of directed side ratios = -1]
-]
+#figure($ frac(A F, F B) dot.op frac(B D, D C) dot.op frac(C E, E A) = - 1 $, alt: "Three points on the three sidelines of a triangle are collinear exactly when the product of their directed side ratios equals minus one.", supplement: none)
 
 === The wonder
 <the-wonder-43>
@@ -2931,7 +2915,7 @@ The single idea, then, is that a ratio of lengths along a side is a ratio of dis
 <the-demonstration-43>
 The line $x + y = 3$ crosses all three sidelines of the triangle with corners $\(0\,0\)$, $\(5\,0\)$ and $\(0\,2\)$. On $A B$ it meets at $F =\(3\,0\)$, so $A F\/F B = 3\/2$. On $C A$ it meets at $E =\(0\,3\)$, beyond $C$, so $C E\/E A = - 1\/3$. On $B C$, parametrised as $\(5 - 5 s\,med 2 s\)$, the equation gives $5 - 3 s = 3$, so $s = 2\/3$ and $D =\(5\/3\,4\/3\)$, which lies between $B$ and $C$\; the directed ratio is $B D\/D C = s\/\(1 - s\)= 2$. The product is
 
-#figure($ 3 / 2 times 2 times (- 1 / 3) = - 1\, $, alt: "Three points on the three sidelines of a triangle are collinear exactly when the product of their directed side ratios equals minus one.", supplement: none)
+#figure($ 3 / 2 times 2 times (- 1 / 3) = - 1\, $, alt: "Three halves times two times minus one third equals minus one, so the three crossings of the transversal lie on one straight line.", supplement: none)
 
 which is the theorem's value.
 
@@ -3083,9 +3067,7 @@ The identity does not turn circles into numbers. It shows that four circles whic
 
 == 047. Euler line
 <w047>
-#quote(block: true)[
-#emph[O, G, N, H are collinear]
-]
+#figure($ O\,med G\,med H med upright("collinear") $, alt: "For any triangle that is not equilateral, the circumcentre, the centroid, the nine-point centre and the orthocentre all lie on a single straight line, with the centroid one third of the way from the circumcentre to the orthocentre.", supplement: none)
 
 === The wonder
 <the-wonder-46>
@@ -3117,7 +3099,7 @@ That order matters: the statement in this book names four points, but two were a
 <the-insight-46>
 The mechanism is a choice of origin. Put it at the circumcentre and write $a$, $b$, $c$ for the vertex vectors. Because the three vertices lie on the same circle, $\|a\|=\|b\|=\|c\|= R$, and that one fact does the work. Set $h = a + b + c$. Then
 
-#figure($ \(h - a\)dot.op\(b - c\)=\(b + c\)dot.op\(b - c\)=\|b\|^2 -\|c\|^2 = 0\, $, alt: "For any triangle that is not equilateral, the circumcentre, the centroid, the nine-point centre and the orthocentre all lie on a single straight line, with the centroid one third of the way from the circumcentre to the orthocentre.", supplement: none)
+#figure($ \(h - a\)dot.op\(b - c\)=\(b + c\)dot.op\(b - c\)=\|b\|^2 -\|c\|^2 = 0\, $, alt: "h equals a plus b plus c, and the dot product of h minus a with b minus c equals the square of the length of b minus the square of the length of c, which is zero.", supplement: none)
 
 so the line from $A$ to $h$ is perpendicular to $B C$: $h$ lies on the altitude from $A$. Cycling the letters puts it on the other two altitudes, so $h$ is the orthocentre. The centroid, meanwhile, is $g =\(a + b + c\)\/3$ by definition. Hence $h = 3 g$. Collinearity and the ratio $1 : 2$ are one equation, and the nine-point centre is $h\/2$.
 
@@ -3131,7 +3113,7 @@ The vector identity gives the same numbers. Measured from $O$, the vertices are 
 
 The nine-point centre is the midpoint of $O H$, so $N =\(3\/2\,1\)$, and the nine-point radius should be $R\/2 = sqrt(5)\/2$. The side midpoints are $\(2\,0\)$, $\(1\/2\,3\/2\)$ and $\(5\/2\,3\/2\)$, and
 
-#figure($ \(2 - 3\/2\)^2 +\(0 - 1\)^2 = 1\/4 + 1 = 5\/4\, $, alt: "h equals a plus b plus c, and the dot product of h minus a with b minus c equals the square of the length of b minus the square of the length of c, which is zero.", supplement: none)
+#figure($ \(2 - 3\/2\)^2 +\(0 - 1\)^2 = 1\/4 + 1 = 5\/4\, $, alt: "Two minus three halves squared plus zero minus one squared equals one quarter plus one, which equals five quarters.", supplement: none)
 
 with the same value for the other two. The circle of radius $sqrt(5)\/2$ about $N$ passes through all three, as required. The extended law of sines agrees: $B C = 3 sqrt(2)$ and $sin A = 3\/sqrt(10)$, so $B C\/sin A = 2 sqrt(5) = 2 R$.
 
@@ -3149,9 +3131,7 @@ The theorem's content is a ratio, not an alignment. Many points fall on a line b
 
 == 048. Constructible numbers
 <w048>
-#quote(block: true)[
-#emph[straightedge-and-compass ⇔ field operations + square roots]
-]
+#figure($ x med upright("constructible") arrow.l.r.double\[bb(Q)\(x\): bb(Q)\]= 2^k $, alt: "A length can be constructed with straightedge and compass exactly when it can be obtained from the rational numbers by addition, subtraction, multiplication, division and the taking of square roots.", supplement: none)
 
 === The wonder
 <the-wonder-47>
@@ -3179,7 +3159,7 @@ The algebraic criterion came from Pierre Wantzel in 1837. He proved that doublin
 <the-insight-47>
 One step of a construction adds at most a square root, and that is the whole mechanism. A new point is an intersection of two lines, a line and a circle, or two circles. Two lines give a linear system. A line and a circle give a quadratic, since substituting the line's equation into the circle's leaves a quadratic in one variable. Two circles look worse, since each equation is quadratic in both variables --- until the equations are subtracted, when the squared terms cancel and leave a line. Every step therefore takes coordinates in a field $F$ to coordinates in $F\(sqrt(a)\)$ for some $a in F$.
 
-#figure($ \[F_(j + 1) : F_j\]lt.eq 2 quad upright("for each step,") #h(2em) upright("so") #h(2em)\[F_m : bb(Q)\]lt.eq 2^m . $, alt: "A length can be constructed with straightedge and compass exactly when it can be obtained from the rational numbers by addition, subtraction, multiplication, division and the taking of square roots.", supplement: none)
+#figure($ \[F_(j + 1) : F_j\]lt.eq 2 quad upright("for each step,") #h(2em) upright("so") #h(2em)\[F_m : bb(Q)\]lt.eq 2^m . $, alt: "Each step of the tower at most doubles the degree, so after m steps the degree over the rationals is at most two to the power m.", supplement: none)
 
 After $m$ steps the coordinates lie in a field of degree at most $2^m$ over $bb(Q)$. The test is one-directional: a degree that is not a power of two rules construction out, while a degree that is a power of two does not by itself guarantee a route, since the intermediate fields must also form a tower of quadratics.
 
@@ -3191,7 +3171,7 @@ The first is the reduction the insight relies on. Take the circles $x^2 + y^2 = 
 
 The second is the trisection. To trisect an angle $theta$ is to construct $cos\(theta\/3\)$ from $cos theta$\; for $theta = 60^compose$ the target is $c = cos 20^compose$. The triple-angle identity gives $cos 3 phi.alt = 4 cos^3 phi.alt - 3 cos phi.alt$, so with $phi.alt = 20^compose$,
 
-#figure($ 4 c^3 - 3 c = 1 / 2\, $, alt: "Each step of the tower at most doubles the degree, so after m steps the degree over the rationals is at most two to the power m.", supplement: none)
+#figure($ 4 c^3 - 3 c = 1 / 2\, $, alt: "Four c cubed minus three c equals one half, which rearranges to eight c cubed minus six c minus one equals zero.", supplement: none)
 
 that is $8 c^3 - 6 c - 1 = 0$. A rational root would have to be one of $plus.minus 1$, $plus.minus 1\/2$, $plus.minus 1\/4$, $plus.minus 1\/8$\; the eight values give $1$, $- 3$, $- 3$, $1$, $- 19\/8$, $3\/8$, $- 111\/64$ and $- 17\/64$, and none is zero. So the cubic is irreducible over $bb(Q)$, and $\[bb(Q)\(c\): bb(Q)\]= 3$, which is not a power of two. The angle of $60^compose$ cannot be trisected. The same count settles the cube: $root(3, 2)$ satisfies $x^3 - 2 = 0$, irreducible by Eisenstein's criterion at the prime $2$, so its degree is $3$.
 
@@ -3953,9 +3933,7 @@ The Riemann integral is a definition with a proof obligation attached. Its value
 
 == 060. Lebesgue integral
 <w060>
-#quote(block: true)[
-#emph[integrate by values and measurable sets]
-]
+#figure($ integral f thin d mu = sup {integral s thin d mu : med 0 lt.eq s lt.eq f \, med s med upright("simple")} $, alt: "The integral is built by grouping the points where the function takes similar values, measuring the size of each group, and adding each height multiplied by the measure of its group.", supplement: none)
 
 === The wonder
 <the-wonder-59>
@@ -3963,7 +3941,7 @@ A loaf sliced vertically gives slices of equal thickness and unequal crust; slic
 
 === The expression
 <the-expression-59>
-The expression is a verbal proposition, not an equation: it names a construction, not a theorem. To integrate a nonnegative function, partition its range into bands between consecutive heights. For each band take the set of points where the function falls in it, measure that set, multiply by a height from the band, and add. The integral is the supremum over all finite bandings.
+The imported source is a verbal proposition: it names a construction, not a theorem, and the display above writes that construction as a supremum. To integrate a nonnegative function, partition its range into bands between consecutive heights. For each band take the set of points where the function falls in it, measure that set, multiply by a height from the band, and add. The integral is the supremum over all finite bandings.
 
 What the construction quantifies over is the function's values, not its domain. That is why the sets matter: the recipe needs each level set to have a measure, which is the requirement that the function be measurable. The proposition is a definition, so it cannot be false. What can be false, and is a theorem, is that the construction agrees with the Riemann integral whenever the latter exists, and that it behaves well under limits.
 
@@ -3995,7 +3973,7 @@ A step function shows the recipe plainly. Let $f = 1$ on the interval from $0$ t
 
 One way to state the construction, used constantly in proofs, is the layer-cake identity:
 
-#figure($ integral f thin d mu = integral_0^oo mu\({ x : f\(x\)> t }\)thin d t . $, alt: "The integral is built by grouping the points where the function takes similar values, measuring the size of each group, and adding each height multiplied by the measure of its group.", supplement: none)
+#figure($ integral f thin d mu = integral_0^oo mu\({ x : f\(x\)> t }\)thin d t . $, alt: "The integral of a nonnegative function equals the integral over height from zero to infinity of the measure of the set of points where the function exceeds that height.", supplement: none)
 
 For $f\(x\)= x$ on $\[0\,1\]$ the set where $f > t$ has measure $1 - t$ for $0 lt.eq t < 1$ and measure $0$ above, so the right side is $integral_0^1\(1 - t\)thin d t = 1\/2$, which is the value direct integration gives. The identity is an equivalent description, not a second definition.
 
@@ -4937,9 +4915,7 @@ The formula reverses the direction in which information usually flows. Instead o
 
 == 075. Liouville's theorem
 <w075>
-#quote(block: true)[
-#emph[bounded entire ⇒ constant]
-]
+#figure($ f med upright("entire and bounded") med arrow.r.double med f med upright("constant") $, alt: "A function that is differentiable at every point of the complex plane and whose modulus is bounded there by some fixed number must be constant.", supplement: none)
 
 === The wonder
 <the-wonder-74>
@@ -4977,7 +4953,7 @@ That is the single idea: freedom to choose the radius converts a finite bound in
 <the-demonstration-74>
 Start from the differentiation formula and estimate. On the circle $\|z - a\|= r$ the denominator has modulus $r^2$ and the numerator is bounded by $M$, so
 
-#figure($ \|f'\(a\)\|= lr(|frac(1, 2 pi i) integral.cont_(\|z - a\|= r) frac(f\(z\), \(z - a\)^2) thin d z|) lt.eq frac(1, 2 pi) dot.op M dot.op frac(2 pi r, r^2) = M / r . $, alt: "A function that is differentiable at every point of the complex plane and whose modulus is bounded there by some fixed number must be constant.", supplement: none)
+#figure($ \|f'\(a\)\|= lr(|frac(1, 2 pi i) integral.cont_(\|z - a\|= r) frac(f\(z\), \(z - a\)^2) thin d z|) lt.eq frac(1, 2 pi) dot.op M dot.op frac(2 pi r, r^2) = M / r . $, alt: "The modulus of the derivative of f at a is at most M divided by r, because the circle of radius r has length two pi r and the squared denominator has size r squared.", supplement: none)
 
 Let $r$ grow without bound. The right-hand side tends to zero while the left-hand side does not depend on $r$, so $f'\(a\)= 0$. Since $a$ was arbitrary and $bb(C)$ is connected, $f$ is constant.
 
@@ -5139,9 +5115,7 @@ The principle is an exact correspondence between a discrete count and a continuo
 
 == 078. Riemann mapping theorem
 <w078>
-#quote(block: true)[
-#emph[simply connected proper planar domains ≅ unit disk conformally]
-]
+#figure($ Omega subset bb(C)\,med Omega eq.not bb(C) med upright("simply connected") arrow.r.double Omega tilde.equiv bb(D) $, alt: "Every open connected simply connected region of the complex plane, other than the whole plane itself, can be mapped one-to-one and conformally onto the open unit disk.", supplement: none)
 
 === The wonder
 <the-wonder-77>
@@ -5183,13 +5157,13 @@ Explicit maps show what the proposition claims, and both can be checked by subst
 
 The Cayley transform carries the upper half-plane to the disk:
 
-#figure($ f\(z\)= frac(z - i, z + i) . $, alt: "Every open connected simply connected region of the complex plane, other than the whole plane itself, can be mapped one-to-one and conformally onto the open unit disk.", supplement: none)
+#figure($ f\(z\)= frac(z - i, z + i) . $, alt: "f of z equals z minus i, divided by z plus i, the Cayley transform carrying the upper half-plane to the unit disk.", supplement: none)
 
 Writing $z = x + i y$ and rationalising gives $\|f\(z\)\|^2 = #scale(x: 120%, y: 120%)[$\($] x^2 +\(y - 1\)^2 #scale(x: 120%, y: 120%)[$\)$]\/#scale(x: 120%, y: 120%)[$\($] x^2 +\(y + 1\)^2 #scale(x: 120%, y: 120%)[$\)$]$, which is below $1$ exactly when $y > 0$. Three points confirm the algebra: $f\(0\)= - 1$, $f\(1\)= - i$ and $f\(i\)= 0$. The derivative is $f'\(z\)= 2 i\/\(z + i\)^2$, so $f'\(i\)= - i\/2$. Near $i$ the map is a quarter-turn combined with a contraction by one half, so a short horizontal step becomes a short vertical one: angles are preserved, as the definition demands.
 
 The second example is the slit plane. The map $w = z + 1\/z$ carries the exterior of the unit disk bijectively onto the plane cut along the real segment from $- 2$ to $2$. For $z = r e^(i theta)$,
 
-#figure($ w = #scale(x: 180%, y: 180%)[$\($] r + 1 / r #scale(x: 180%, y: 180%)[$\)$] cos theta + i #scale(x: 180%, y: 180%)[$\($] r - 1 / r #scale(x: 180%, y: 180%)[$\)$] sin theta\, $, alt: "f of z equals z minus i, divided by z plus i, the Cayley transform carrying the upper half-plane to the unit disk.", supplement: none)
+#figure($ w = #scale(x: 180%, y: 180%)[$\($] r + 1 / r #scale(x: 180%, y: 180%)[$\)$] cos theta + i #scale(x: 180%, y: 180%)[$\($] r - 1 / r #scale(x: 180%, y: 180%)[$\)$] sin theta\, $, alt: "w equals r plus one over r, times cosine theta, plus i times r minus one over r, times sine theta, the image of a circle of radius r under the Joukowski map.", supplement: none)
 
 so the circle $\|z\|= r > 1$ becomes the ellipse with semi-axes $r + 1\/r$ and $r - 1\/r$, and the ellipses for $1 < r < oo$ fill the slit plane once each. At $r = 2$ and $theta = pi\/3$ the image is $1.25 + 0.75 sqrt(3) thin i$\; since $\(0.75 sqrt(3)\)^2 = 1.6875$, the two terms $1.25^2\/6.25 = 0.25$ and $1.6875\/2.25 = 0.75$ sum to $1$, as the ellipse requires. Composing this map with a disk map gives an explicit equivalence between a slit plane and the disk.
 
@@ -5213,9 +5187,7 @@ The theorem does not make ragged domains round. It says that the conformal struc
 
 == 079. Analytic continuation
 <w079>
-#quote(block: true)[
-#emph[local analytic definition ⇒ potentially larger unique function]
-]
+#figure($ f\|_U = g\|_U\,med U med upright("open") eq.not diameter med arrow.r.double med f = g $, alt: "A function defined by a power series on one region can sometimes be extended to a larger region, and wherever the extension exists it is unique.", supplement: none)
 
 === The wonder
 <the-wonder-78>
@@ -5253,13 +5225,13 @@ Every value below can be checked by hand.
 
 Take $f\(z\)= 1\/\(1 - z\)$ near the origin. Its $n$-th derivative is $n !\/\(1 - z\)^(n + 1)$, so at $z = 2$ the Taylor coefficients are $f^(\(n\))\(2\)\/n ! =\(- 1\)^(n + 1)$:
 
-#figure($ frac(1, 1 - z) = sum_(n gt.eq 0)\(- 1\)^(n + 1)\(z - 2\)^n\,#h(2em)\|z - 2\|< 1 . $, alt: "A function defined by a power series on one region can sometimes be extended to a larger region, and wherever the extension exists it is unique.", supplement: none)
+#figure($ frac(1, 1 - z) = sum_(n gt.eq 0)\(- 1\)^(n + 1)\(z - 2\)^n\,#h(2em)\|z - 2\|< 1 . $, alt: "One over one minus z equals the sum over n of minus one to the power n plus one, times z minus two to the power n, valid when z minus two has modulus less than one.", supplement: none)
 
 The new disk reaches $z = 5\/2$, where the original series diverges. At that point the new series is geometric with first term $- 1$ and ratio $- 1\/2$, so it sums to $- 1\/\(1 + 1\/2\)= - 2\/3$, and the closed form gives $1\/\(1 - 5\/2\)= - 2\/3$. The value outside the old disk was forced, and the re-expansion delivered it.
 
 The gamma function shows the same mechanism carrying a definition far from where it began. The integral $Gamma\(z\)= integral_0^oo t^(z - 1) e^(- t) d t$ converges only for $"Re" z > 0$. The identity
 
-#figure($ Gamma\(z + 1\)= z Gamma\(z\) $, alt: "One over one minus z equals the sum over n of minus one to the power n plus one, times z minus two to the power n, valid when z minus two has modulus less than one.", supplement: none)
+#figure($ Gamma\(z + 1\)= z Gamma\(z\) $, alt: "Gamma of z plus one equals z times gamma of z, the functional equation that carries the gamma function past the region where its integral converges.", supplement: none)
 
 rearranges to $Gamma\(z\)= Gamma\(z + 1\)\/z$, which defines the function on $"Re" z > - 1$ except at $z = 0$\; iterating extends it to the plane minus the non-positive integers. At $z = - 1\/2$ the equation gives $- 2 Gamma\(1\/2\)= - 2 sqrt(pi) approx - 3.545$, a value the integral cannot produce, since $integral_0^oo t^(- 3\/2) e^(- t) d t$ diverges at the lower limit.
 
@@ -5281,9 +5253,7 @@ The proposition is asymmetric. Uniqueness is unconditional; existence is not. So
 
 == 080. Picard's theorem
 <w080>
-#quote(block: true)[
-#emph[near an essential singularity, almost every complex value occurs infinitely often]
-]
+#figure($ lr(|bb(C) \\ f (bb(C) \\ { z_0 })|) lt.eq 1 $, alt: "Near an essential singularity, a holomorphic function takes every complex value except possibly one, and takes it infinitely often in every neighbourhood of the point.", supplement: none)
 
 === The wonder
 <the-wonder-79>
@@ -5293,7 +5263,7 @@ Put $z = 1\/\(ln 2 + 2 pi i k\)$ for any integer $k$ and $e^(1\/z)$ equals exact
 <the-expression-79>
 The statement has a hypothesis, a quantifier and an exception. Let $f$ be holomorphic on a punctured neighbourhood of $z_0$, and suppose $z_0$ is an essential singularity: in the Laurent expansion
 
-#figure($ f\(z\)= sum_(n = - oo)^oo a_n\(z - z_0\)^n\, $, alt: "Near an essential singularity, a holomorphic function takes every complex value except possibly one, and takes it infinitely often in every neighbourhood of the point.", supplement: none)
+#figure($ f\(z\)= sum_(n = - oo)^oo a_n\(z - z_0\)^n\, $, alt: "f of z equals the sum over all integers n of a sub n times z minus z sub zero to the power n, the Laurent expansion whose negative-power terms decide whether the singularity is essential.", supplement: none)
 
 infinitely many of the coefficients with $n < 0$ are non-zero. Then for every $epsilon.alt > 0$ and every complex $w$, with at most one exception depending on $f$, the equation $f\(z\)= w$ has infinitely many solutions with $0 <\|z - z_0\|< epsilon.alt$.
 
@@ -5323,7 +5293,7 @@ Schwarz--Pick now applies. A holomorphic map of the half-plane into itself canno
 <the-demonstration-79>
 The exponential gives an exact example. For $w eq.not 0$ the equation $e^(1\/z) = w$ solves as
 
-#figure($ e^(1\/z) = w quad arrow.l.r.double quad 1 / z = ln\|w\|+ i\(arg w + 2 pi k\)quad arrow.l.r.double quad z_k = frac(1, ln\|w\|+ i\(arg w + 2 pi k\)) . $, alt: "f of z equals the sum over all integers n of a sub n times z minus z sub zero to the power n, the Laurent expansion whose negative-power terms decide whether the singularity is essential.", supplement: none)
+#figure($ e^(1\/z) = w quad arrow.l.r.double quad 1 / z = ln\|w\|+ i\(arg w + 2 pi k\)quad arrow.l.r.double quad z_k = frac(1, ln\|w\|+ i\(arg w + 2 pi k\)) . $, alt: "z sub k equals one divided by the quantity log of the modulus of w plus i times the argument of w plus two pi k, the solutions of e to the power one over z equals w.", supplement: none)
 
 For $w = 1 + i$ we have $ln\|w\|= 1 / 2 ln 2 approx 0.3466$ and $arg w = pi\/4$, so $z_1 approx 0.0069 - 0.1411 i$, of modulus $0.141$, while $z_4$ has modulus $0.0386$\; substituting either back returns $1 + i$. The moduli fall like $1\/\(2 pi\|k\|\)$, so every punctured disk around the origin contains infinitely many of them. No $k$ produces $e^(1\/z) = 0$, since the exponential never vanishes, so the single exception is real and unavoidable for this function.
 
@@ -5571,9 +5541,7 @@ Euler's theorem is a statement about the size of a group wearing the clothes of 
 
 == 084. Chinese remainder theorem
 <w084>
-#quote(block: true)[
-#emph[x mod coprime moduli ↔ unique x mod their product]
-]
+#figure($ x equiv a_i med\(upright(m o d) med m_i\)\,med\(m_i\,m_j\)= 1 med arrow.r.double med exists ! thin x med\(upright(m o d) med product_i m_i\) $, alt: "If x satisfies several congruences whose moduli are pairwise coprime, then x is determined uniquely modulo the product of those moduli.", supplement: none)
 
 === The wonder
 <the-wonder-83>
@@ -5583,7 +5551,7 @@ The theorem is one of the oldest in the subject and one of the most reusable. It
 
 === The expression
 <the-expression-83>
-The displayed source is a verbal proposition, not an equation, and it should be read as one. It says: given a system $x equiv a_i med\(mod med m_i\)$ for $i = 1\,dots.h\,k$, with the moduli $m_i$ pairwise coprime, there is exactly one solution modulo the product $M = m_1 m_2 dots.h.c m_k$.
+The imported source is a verbal proposition; the display above states it as a congruence. It says: given a system $x equiv a_i med\(mod med m_i\)$ for $i = 1\,dots.h\,k$, with the moduli $m_i$ pairwise coprime, there is exactly one solution modulo the product $M = m_1 m_2 dots.h.c m_k$.
 
 Three conditions are packed into that sentence. The moduli must be pairwise coprime, which is stronger than having no factor common to all of them. The congruences must be simultaneous, one value of $x$ satisfying every one. And the conclusion has two halves, existence and uniqueness, neither of which is obvious in advance.
 
@@ -5611,7 +5579,7 @@ The modern statement, with the coprimality condition and the ring isomorphism, i
 <the-insight-83>
 The clean mechanism is counting rather than construction. Consider the map
 
-#figure($ Phi : bb(Z)\/M bb(Z) arrow.r bb(Z)\/m_1 bb(Z) times dots.h.c times bb(Z)\/m_k bb(Z)\,#h(2em) x mapsto\(x med mod med m_1\,dots.h\,x med mod med m_k\). $, alt: "If x satisfies several congruences whose moduli are pairwise coprime, then x is determined uniquely modulo the product of those moduli.", supplement: none)
+#figure($ Phi : bb(Z)\/M bb(Z) arrow.r bb(Z)\/m_1 bb(Z) times dots.h.c times bb(Z)\/m_k bb(Z)\,#h(2em) x mapsto\(x med mod med m_1\,dots.h\,x med mod med m_k\). $, alt: "The map Phi sends a residue modulo M to the tuple of its residues modulo m one through m k, and it preserves addition and multiplication.", supplement: none)
 
 It is a ring homomorphism, because reduction modulo each $m_i$ is one. If $Phi\(x\)= 0$ then every $m_i$ divides $x$\; pairwise coprimality gives $M divides x$, so the kernel is trivial and the map is injective. Both sides have $M$ elements, and an injective map between finite sets of the same size is bijective.
 
@@ -5623,7 +5591,7 @@ Solve $x equiv 2 med\(mod med 3\)$, $x equiv 3 med\(mod med 5\)$, $x equiv 2 med
 
 Take $M_1 = 35$, $M_2 = 21$, $M_3 = 15$. Their residues modulo the matching moduli are $35 equiv 2 med\(mod med 3\)$, $21 equiv 1 med\(mod med 5\)$ and $15 equiv 1 med\(mod med 7\)$, so the inverses are $2$, $1$ and $1$\; indeed $2 dot.op 2 = 4 equiv 1 med\(mod med 3\)$. Then
 
-#figure($ x = 2 dot.op 35 dot.op 2 + 3 dot.op 21 dot.op 1 + 2 dot.op 15 dot.op 1 = 140 + 63 + 30 = 233 . $, alt: "The map Phi sends a residue modulo M to the tuple of its residues modulo m one through m k, and it preserves addition and multiplication.", supplement: none)
+#figure($ x = 2 dot.op 35 dot.op 2 + 3 dot.op 21 dot.op 1 + 2 dot.op 15 dot.op 1 = 140 + 63 + 30 = 233 . $, alt: "x equals two times thirty-five times two, plus three times twenty-one times one, plus two times fifteen times one; the sum is one hundred and forty plus sixty-three plus thirty, which is two hundred and thirty-three.", supplement: none)
 
 Each term is divisible by the two moduli it does not address, so the sum carries the right residue modulo each $m_i$. Since $233 = 2 dot.op 105 + 23$, the solution is $23$ modulo $105$. Check: $23 = 7 dot.op 3 + 2$, $23 = 4 dot.op 5 + 3$ and $23 = 3 dot.op 7 + 2$.
 
@@ -5647,9 +5615,7 @@ The theorem is a statement about information as much as about numbers: $k$ remai
 
 == 085. Wilson's theorem
 <w085>
-#quote(block: true)[
-#emph[\(p-1)! ≡ -1 (mod p) iff p is prime]
-]
+#figure($ \(p - 1\)! equiv - 1 med\(upright(m o d) med p\)arrow.l.r.double p med upright("prime") $, alt: "The factorial of p minus one is congruent to minus one modulo p exactly when p is a prime number greater than one.", supplement: none)
 
 === The wonder
 <the-wonder-84>
@@ -5693,7 +5659,7 @@ Hence the product of all the residues is the product of the fixed points, which 
 <the-demonstration-84>
 For $p = 7$ the residues pair as $1 dot.op 6 equiv - 1$, $2 dot.op 4 = 8 equiv 1$ and $3 dot.op 5 = 15 equiv 1$. Multiplying the three results gives $- 1$. Directly,
 
-#figure($ 6 ! = 720 = 7 dot.op 102 + 6 equiv - 1 med\(mod med 7\)\, $, alt: "The factorial of p minus one is congruent to minus one modulo p exactly when p is a prime number greater than one.", supplement: none)
+#figure($ 6 ! = 720 = 7 dot.op 102 + 6 equiv - 1 med\(mod med 7\)\, $, alt: "Six factorial equals seven hundred and twenty, which equals seven times one hundred and two plus six, so the remainder modulo seven is six, the same as minus one.", supplement: none)
 
 so the remainder is $6$, which is $- 1$ modulo $7$.
 
@@ -6041,9 +6007,7 @@ The product shows that the primes determine $zeta$ completely, and the zeros sho
 
 == 091. Riemann zeta functional equation
 <w091>
-#quote(block: true)[
-#emph[ζ(s) relates symmetrically to ζ(1-s)]
-]
+#figure($ xi\(s\)= 1 / 2 thin s\(s - 1\)thin pi^(- s\/2) thin Gamma\(s\/2\)thin zeta\(s\)\,quad xi\(s\)= xi\(1 - s\) $, alt: "The zeta function at s is related symmetrically to its value at one minus s, once it is multiplied by the completing power and gamma factors that make the relation exact.", supplement: none)
 
 === The wonder
 <the-wonder-90>
@@ -6053,11 +6017,11 @@ The zeta function is defined by a series that converges only when the real part 
 <the-expression-90>
 The source states the proposition in words: $zeta\(s\)$ relates symmetrically to $zeta\(1 - s\)$. Precisely, the theorem is that the completed function
 
-#figure($ xi\(s\)= 1 / 2 thin s\(s - 1\)thin pi^(- s\/2) thin Gamma\(s\/2\)thin zeta\(s\) $, alt: "The zeta function at s is related symmetrically to its value at one minus s, once it is multiplied by the completing power and gamma factors that make the relation exact.", supplement: none)
+#figure($ xi\(s\)= 1 / 2 thin s\(s - 1\)thin pi^(- s\/2) thin Gamma\(s\/2\)thin zeta\(s\) $, alt: "xi of s equals one half times s times s minus one, times pi to the power minus s over two, times the gamma function of s over two, times zeta of s.", supplement: none)
 
 is entire and satisfies $xi\(s\)= xi\(1 - s\)$ for every complex $s$. This is a proved identity, not a conjecture. The factors in front are not decoration. The zeta function alone is not symmetric, since $zeta\(2\)= 1.6449$ while $zeta\(- 1\)= - 0.0833$. The power of $pi$ and the gamma factor are exactly the correction that makes the reflection exact.
 
-Because the source is verbal, this entry displays no canonical formula. The displays below give the standard formulation and the checks that test it.
+The source is verbal; the display above gives the standard formulation, and the displays below give the checks that test it.
 
 === The meaning
 <the-meaning-90>
@@ -6079,11 +6043,11 @@ The proof runs through Poisson summation applied to a theta function. For $t > 0
 <the-demonstration-90>
 Test the symmetry at the pair $s = 2$ and $s = - 1$. At $s = 2$,
 
-#figure($ xi\(2\)= 1 / 2 dot.op 2 dot.op 1 dot.op pi^(- 1) dot.op Gamma\(1\)dot.op zeta\(2\)= pi^(- 1) dot.op pi^2 / 6 = pi / 6 . $, alt: "xi of s equals one half times s times s minus one, times pi to the power minus s over two, times the gamma function of s over two, times zeta of s.", supplement: none)
+#figure($ xi\(2\)= 1 / 2 dot.op 2 dot.op 1 dot.op pi^(- 1) dot.op Gamma\(1\)dot.op zeta\(2\)= pi^(- 1) dot.op pi^2 / 6 = pi / 6 . $, alt: "xi of two equals one half times two times one, times pi to the power minus one, times gamma of one, times zeta of two, which is pi squared over six, and the result is pi over six.", supplement: none)
 
 At $s = - 1$, using $Gamma\(- 1\/2\)= - 2 sqrt(pi)$ and $zeta\(- 1\)= - 1\/12$,
 
-#figure($ xi\(- 1\)= 1 / 2 dot.op\(- 1\)\(- 2\)dot.op pi^(1\/2) dot.op\(- 2 sqrt(pi)\)dot.op (- 1 / 12) = sqrt(pi) dot.op\(- 2 sqrt(pi)\)dot.op (- 1 / 12) = pi / 6 . $, alt: "xi of two equals one half times two times one, times pi to the power minus one, times gamma of one, times zeta of two, which is pi squared over six, and the result is pi over six.", supplement: none)
+#figure($ xi\(- 1\)= 1 / 2 dot.op\(- 1\)\(- 2\)dot.op pi^(1\/2) dot.op\(- 2 sqrt(pi)\)dot.op (- 1 / 12) = sqrt(pi) dot.op\(- 2 sqrt(pi)\)dot.op (- 1 / 12) = pi / 6 . $, alt: "xi of minus one equals one half times minus one times minus two, times pi to the power one half, times gamma of minus one half, which is minus two root pi, times zeta of minus one, which is minus one twelfth, and the product is again pi over six.", supplement: none)
 
 Both values are $0.5235988$. This is an exact check, not an approximation: the factors cancel $pi$ and $sqrt(pi)$ completely.
 
@@ -6239,9 +6203,7 @@ The Riemann hypothesis asks for discipline rather than a formula for the next pr
 
 == 094. Fermat's Last Theorem
 <w094>
-#quote(block: true)[
-#emph[xⁿ+yⁿ=zⁿ has no positive integer solutions for n\>2]
-]
+#figure($ x^n + y^n = z^n\,med x y z eq.not 0 med arrow.r.double med n lt.eq 2 $, alt: "For every whole-number exponent greater than two, no two positive whole-number powers of that exponent can add up to a third power of the same exponent.", supplement: none)
 
 === The wonder
 <the-wonder-93>
@@ -6285,11 +6247,11 @@ Take a solution with $z$ minimal. Then $x$ and $y$ are coprime, since a common d
 
 Now $\(x^2\)^2 +\(y^2\)^2 = z^2$ is a primitive triple with even leg $x^2$, so for coprime $p > q > 0$ of opposite parity,
 
-#figure($ x^2 = 2 p q\,#h(2em) y^2 = p^2 - q^2\,#h(2em) z = p^2 + q^2 . $, alt: "For every whole-number exponent greater than two, no two positive whole-number powers of that exponent can add up to a third power of the same exponent.", supplement: none)
+#figure($ x^2 = 2 p q\,#h(2em) y^2 = p^2 - q^2\,#h(2em) z = p^2 + q^2 . $, alt: "x squared equals two p q; y squared equals p squared minus q squared; z equals p squared plus q squared.", supplement: none)
 
 Since $q^2 + y^2 = p^2$ is another primitive triple and $q$ is even, there are coprime $r > s > 0$ with $q = 2 r s$, $y = r^2 - s^2$ and $p = r^2 + s^2$. Then
 
-#figure($ (x / 2)^2 = r s (r^2 + s^2) . $, alt: "x squared equals two p q; y squared equals p squared minus q squared; z equals p squared plus q squared.", supplement: none)
+#figure($ (x / 2)^2 = r s (r^2 + s^2) . $, alt: "x over two, all squared, equals r s times the quantity r squared plus s squared.", supplement: none)
 
 The three factors are pairwise coprime, so each is a square: $r = u^2$, $s = v^2$ and $r^2 + s^2 = w^2$. Hence $u^4 + v^4 = w^2$ is a new solution, and $w^2 = p < z$. That contradicts the minimality of $z$, and the descent closes.
 
@@ -6309,9 +6271,7 @@ The margin was too small for a reason unrelated to the length of a proof. The st
 
 == 095. Modularity theorem
 <w095>
-#quote(block: true)[
-#emph[elliptic curves over ℚ ↔ modular forms]
-]
+#figure($ L\(E\,s\)= L\(f\,s\)quad\(E med upright("modular")\,med f med upright("a modular form")\) $, alt: "Every elliptic curve defined over the rational numbers has the same sequence of point counts as some modular form, prime by prime.", supplement: none)
 
 === The wonder
 <the-wonder-94>
@@ -6349,7 +6309,7 @@ What makes the matching possible is a shared functional equation. Both series sa
 <the-demonstration-94>
 For $E : y^2 + y = x^3 - x^2 - 10 x - 20$, counting is finite: for each $x$ in the field with $p$ elements the right side is a fixed element, and the quadratic in $y$ has 0, 1 or 2 solutions. Including the point at infinity,
 
-#figure($ a_p = p + 1 -\#E\(bb(F)_p\). $, alt: "Every elliptic curve defined over the rational numbers has the same sequence of point counts as some modular form, prime by prime.", supplement: none)
+#figure($ a_p = p + 1 -\#E\(bb(F)_p\). $, alt: "a p equals p plus one minus the number of points of the curve over the field with p elements.", supplement: none)
 
 At $p = 2$ the count is 5, so $a_2 = - 2$\; at $p = 3$ the count is 5, so $a_3 = - 1$\; at $p = 5$ the count is 5, so $a_5 = 1$\; at $p = 7$ the count is 10, so $a_7 = - 2$\; at $p = 13$ the count is 10, so $a_13 = 4$. Hasse's bound $\|a_p\|lt.eq 2 sqrt(p)$ allows 2.83, 3.46, 4.47, 5.29 and 7.21 at those primes, none near the limit.
 
@@ -6378,9 +6338,7 @@ The theorem does not say that curves are secretly analytic. It says the arithmet
 
 == 096. Ramanujan partition congruences
 <w096>
-#quote(block: true)[
-#emph[p(5n+4) ≡ 0 (mod 5), etc.]
-]
+#figure($ p\(5 n + 4\)equiv 0 med\(upright(m o d) med 5\) $, alt: "The number of partitions of five n plus four is always a multiple of five, and similar statements hold for seven and eleven with their own offsets.", supplement: none)
 
 === The wonder
 <the-wonder-95>
@@ -6418,11 +6376,11 @@ The exponent 24 enters here. The generating function is $q^(- 1\/24)\/eta\(tau\)
 <the-demonstration-95>
 Ramanujan's identity for the 5 case is
 
-#figure($ sum_(n gt.eq 0) p\(5 n + 4\)q^n = 5 thin frac(product_(k gt.eq 1)\(1 - q^(5 k)\)^5, product_(k gt.eq 1)\(1 - q^k\)^6) . $, alt: "The number of partitions of five n plus four is always a multiple of five, and similar statements hold for seven and eleven with their own offsets.", supplement: none)
+#figure($ sum_(n gt.eq 0) p\(5 n + 4\)q^n = 5 thin frac(product_(k gt.eq 1)\(1 - q^(5 k)\)^5, product_(k gt.eq 1)\(1 - q^k\)^6) . $, alt: "The sum over n of p of five n plus four times q to the n equals five times the product over k of one minus q to the five k, all to the fifth power, divided by the product of one minus q to the k, all to the sixth power.", supplement: none)
 
 The quotient on the right is a power series with integer coefficients, since it is a ratio of series with constant term 1. Expanding it gives
 
-#figure($ 5 (1 + 6 q + 27 q^2 + 98 q^3 + 315 q^4 + dots.h.c) = 5 + 30 q + 135 q^2 + 490 q^3 + 1575 q^4 + dots.h.c\, $, alt: "The sum over n of p of five n plus four times q to the n equals five times the product over k of one minus q to the five k, all to the fifth power, divided by the product of one minus q to the k, all to the sixth power.", supplement: none)
+#figure($ 5 (1 + 6 q + 27 q^2 + 98 q^3 + 315 q^4 + dots.h.c) = 5 + 30 q + 135 q^2 + 490 q^3 + 1575 q^4 + dots.h.c\, $, alt: "Five times the series one plus six q plus twenty-seven q squared plus ninety-eight q cubed plus three hundred and fifteen q to the fourth equals five plus thirty q plus one hundred and thirty-five q squared plus four hundred and ninety q cubed plus one thousand five hundred and seventy-five q to the fourth.", supplement: none)
 
 and the coefficients are $p\(4\)$, $p\(9\)$, $p\(14\)$, $p\(19\)$ and $p\(24\)$. The factor 5 is not cancelled by the quotient, so every coefficient on the left is a multiple of 5. That proves the first congruence, conditional on the identity, which is itself proved by manipulating eta products and is taken as a lemma here.
 
@@ -6448,9 +6406,7 @@ Linear algebra is the mathematics of vectors, transformations and dimensions. It
 
 == 097. Gaussian elimination
 <w097>
-#quote(block: true)[
-#emph[row operations ⇒ echelon form]
-]
+#figure($ U = E_k dots.h.c E_1 A quad\(U med upright("upper triangular")\) $, alt: "Any system of linear equations can be reduced, by adding multiples of one equation to another, to a staircase form that is then solved from the bottom upwards.", supplement: none)
 
 === The wonder
 <the-wonder-96>
@@ -6494,11 +6450,11 @@ When the advance stalls, the stall is information. A column with no nonzero entr
 <the-demonstration-96>
 Take the system $x + 2 y + z = 4$, $2 x + 5 y + 3 z = 10$ and $x + 4 y + 6 z = 11$, with
 
-#figure($ A = mat(delim: "(", 1, 2, 1; 2, 5, 3; 1, 4, 6)\,#h(2em) b = vec(4, 10, 11) . $, alt: "Any system of linear equations can be reduced, by adding multiples of one equation to another, to a staircase form that is then solved from the bottom upwards.", supplement: none)
+#figure($ A = mat(delim: "(", 1, 2, 1; 2, 5, 3; 1, 4, 6)\,#h(2em) b = vec(4, 10, 11) . $, alt: "The coefficient matrix has rows one, two, one; two, five, three; one, four, six, and the right-hand side is four, ten, eleven.", supplement: none)
 
 Subtracting twice the first row from the second turns the second row into $\(0\,1\,1\)$ and its right-hand side into $2$\; subtracting the first row from the third gives $\(0\,2\,5\)$ and $7$. Subtracting twice the new second row from the third leaves
 
-#figure($ U = mat(delim: "(", 1, 2, 1; 0, 1, 1; 0, 0, 3)\,#h(2em) c = vec(4, 2, 3) . $, alt: "The coefficient matrix has rows one, two, one; two, five, three; one, four, six, and the right-hand side is four, ten, eleven.", supplement: none)
+#figure($ U = mat(delim: "(", 1, 2, 1; 0, 1, 1; 0, 0, 3)\,#h(2em) c = vec(4, 2, 3) . $, alt: "After elimination the coefficient matrix is upper triangular with rows one, two, one; zero, one, one; zero, zero, three, and the transformed right-hand side is four, two, three.", supplement: none)
 
 The pivots are $1$, $1$ and $3$. From the bottom, $3 z = 3$ gives $z = 1$\; then $y + z = 2$ gives $y = 1$\; then $x + 2 y + z = 4$ gives $x = 1$. Substitution checks the answer: $1 + 2 + 1 = 4$, $2 + 5 + 3 = 10$, $1 + 4 + 6 = 11$.
 
@@ -6912,9 +6868,7 @@ The absence of a real eigenvector is not a defect in the matrix. Over the reals 
 
 == 103. Spectral theorem
 <w103>
-#quote(block: true)[
-#emph[self-adjoint operator ⇒ orthogonal eigenbasis]
-]
+#figure($ A = A^(*) med arrow.r.double med A = U D U^(*) $, alt: "Every self-adjoint operator on a finite-dimensional inner-product space has an orthonormal basis of eigenvectors, and every eigenvalue of such an operator is real.", supplement: none)
 
 === The wonder
 <the-wonder-102>
@@ -6958,15 +6912,15 @@ The variational step first. Let $A$ be real symmetric and let $f\(x\)= x^(sans(T
 
 Now a case with a repeated eigenvalue, where the theorem has real content. Let
 
-#figure($ A = mat(delim: "(", 1, 2, 0; 2, 1, 0; 0, 0, 3) . $, alt: "Every self-adjoint operator on a finite-dimensional inner-product space has an orthonormal basis of eigenvectors, and every eigenvalue of such an operator is real.", supplement: none)
+#figure($ A = mat(delim: "(", 1, 2, 0; 2, 1, 0; 0, 0, 3) . $, alt: "The symmetric matrix with rows one, two, zero; two, one, zero; zero, zero, three.", supplement: none)
 
 The vectors $w_1 =\(1\,1\,0\)$ and $w_2 =\(0\,0\,1\)$ satisfy $A w_1 = 3 w_1$ and $A w_2 = 3 w_2$, while $w_3 =\(1\,- 1\,0\)$ satisfies $A w_3 = - w_3$. The three are pairwise orthogonal, so normalising them gives an orthonormal eigenbasis and
 
-#figure($ A = Q D Q^(sans(T))\,#h(2em) Q = mat(delim: "(", 1\/sqrt(2), 0, 1\/sqrt(2); 1\/sqrt(2), 0, - 1\/sqrt(2); 0, 1, 0)\,quad D = mat(delim: "(", 3, 0, 0; 0, 3, 0; 0, 0, - 1) . $, alt: "The symmetric matrix with rows one, two, zero; two, one, zero; zero, zero, three.", supplement: none)
+#figure($ A = Q D Q^(sans(T))\,#h(2em) Q = mat(delim: "(", 1\/sqrt(2), 0, 1\/sqrt(2); 1\/sqrt(2), 0, - 1\/sqrt(2); 0, 1, 0)\,quad D = mat(delim: "(", 3, 0, 0; 0, 3, 0; 0, 0, - 1) . $, alt: "The symmetric matrix with rows one, two, zero; two, one, zero; zero, zero, three equals Q times the diagonal matrix with entries three, three, minus one times the transpose of Q, where Q has columns one over root two, zero, one over root two; one over root two, zero, minus one over root two; zero, one, zero.", supplement: none)
 
 Multiplying out returns $A$ exactly. The eigenvalue $3$ appears twice, and the two-dimensional eigenspace it describes still has an orthonormal basis because any basis of a subspace can be orthogonalised. The quadratic form follows the same splitting: with $y = Q^(sans(T)) x$,
 
-#figure($ x^(sans(T)) A x = x_1^2 + 4 x_1 x_2 + x_2^2 + 3 x_3^2 = 3 y_1^2 + 3 y_2^2 - y_3^2 . $, alt: "The symmetric matrix with rows one, two, zero; two, one, zero; zero, zero, three equals Q times the diagonal matrix with entries three, three, minus one times the transpose of Q, where Q has columns one over root two, zero, one over root two; one over root two, zero, minus one over root two; zero, one, zero.", supplement: none)
+#figure($ x^(sans(T)) A x = x_1^2 + 4 x_1 x_2 + x_2^2 + 3 x_3^2 = 3 y_1^2 + 3 y_2^2 - y_3^2 . $, alt: "The quadratic form x one squared plus four x one x two plus x two squared plus three x three squared equals three y one squared plus three y two squared minus y three squared, where y is Q transpose times x.", supplement: none)
 
 At $x =\(1\,2\,3\)$ both sides give $40$\; at $x =\(2\,- 1\,0\)$ both give $- 3$.
 
@@ -6990,9 +6944,7 @@ The theorem is a statement about what symmetry forbids. A self-adjoint operator 
 
 == 104. Gram--Schmidt process
 <w104>
-#quote(block: true)[
-#emph[independent vectors ⇒ orthonormal basis]
-]
+#figure($ { v_i } med upright("independent") med arrow.r.double med { q_i } med upright("orthonormal")\,med "span" { q_i } = "span" { v_i } $, alt: "Every linearly independent list of vectors can be converted into an orthonormal basis that spans the same nested subspaces at every step.", supplement: none)
 
 === The wonder
 <the-wonder-103>
@@ -7030,7 +6982,7 @@ The numerical history is separate and more recent. In exact arithmetic the class
 <the-insight-103>
 The engine is one identity. Suppose the earlier vectors are orthonormal and set $w_k = v_k - sum_(j < k) chevron.l v_k\,q_j chevron.r q_j$. Then for each $i < k$,
 
-#figure($ chevron.l w_k\,q_i chevron.r = chevron.l v_k\,q_i chevron.r - sum_(j < k) chevron.l v_k\,q_j chevron.r chevron.l q_j\,q_i chevron.r = chevron.l v_k\,q_i chevron.r - chevron.l v_k\,q_i chevron.r = 0 . $, alt: "Every linearly independent list of vectors can be converted into an orthonormal basis that spans the same nested subspaces at every step.", supplement: none)
+#figure($ chevron.l w_k\,q_i chevron.r = chevron.l v_k\,q_i chevron.r - sum_(j < k) chevron.l v_k\,q_j chevron.r chevron.l q_j\,q_i chevron.r = chevron.l v_k\,q_i chevron.r - chevron.l v_k\,q_i chevron.r = 0 . $, alt: "The inner product of w k with q i equals the inner product of v k with q i minus the sum over j below k of the inner product of v k with q j times the inner product of q j with q i, which equals the inner product of v k with q i minus itself, namely zero.", supplement: none)
 
 The sum collapses because $chevron.l q_j\,q_i chevron.r$ is zero unless $j = i$. The subtraction therefore removes exactly the components along the earlier directions and nothing else, and the coefficient $chevron.l v_k\,q_j chevron.r$ is the signed length of the shadow that $v_k$ casts on $q_j$. Independence then guarantees that $w_k$ is nonzero.
 
@@ -7038,7 +6990,7 @@ The sum collapses because $chevron.l q_j\,q_i chevron.r$ is zero unless $j = i$.
 <the-demonstration-103>
 Apply the process to $v_1 =\(1\,1\,0\)$, $v_2 =\(1\,0\,1\)$ and $v_3 =\(0\,1\,1\)$ in ordinary three-dimensional space. The first vector has length $sqrt(2)$, so $q_1 =\(1\,1\,0\)\/sqrt(2)$. Subtracting the component of $v_2$ along $q_1$ leaves $\(1\,0\,1\)- 1 / 2\(1\,1\,0\)=\(1 / 2\,- 1 / 2\,1\)$, of length $sqrt(3\/2)$, so $q_2 =\(1\,- 1\,2\)\/sqrt(6)$. Repeating for $v_3$ removes $1 / 2\(1\,1\,0\)$ and $1 / 6\(1\,- 1\,2\)$, leaving $\(- 2 / 3\,2 / 3\,2 / 3\)$, of length $2\/sqrt(3)$, so $q_3 =\(- 1\,1\,1\)\/sqrt(3)$.
 
-#figure($ q_1 = 1 / sqrt(2) vec(1, 1, 0)\,quad q_2 = 1 / sqrt(6) vec(1, - 1, 2)\,quad q_3 = 1 / sqrt(3) vec(- 1, 1, 1) . $, alt: "The inner product of w k with q i equals the inner product of v k with q i minus the sum over j below k of the inner product of v k with q j times the inner product of q j with q i, which equals the inner product of v k with q i minus itself, namely zero.", supplement: none)
+#figure($ q_1 = 1 / sqrt(2) vec(1, 1, 0)\,quad q_2 = 1 / sqrt(6) vec(1, - 1, 2)\,quad q_3 = 1 / sqrt(3) vec(- 1, 1, 1) . $, alt: "q one is one over root two times the column one, one, zero; q two is one over root six times the column one, minus one, two; q three is one over root three times the column minus one, one, one.", supplement: none)
 
 The pairwise inner products are $1 - 1 + 0 = 0$, $- 1 + 1 + 0 = 0$ and $- 1 - 1 + 2 = 0$, and each vector has length $1$. The spans are preserved: $v_2 = 1 / sqrt(2) q_1 + 3 / sqrt(6) q_2$, with no $q_3$ term, exactly as the triangular structure predicts. The plane spanned by $v_1$ and $v_2$ has equation $x - y - z = 0$, and $q_1$ and $q_2$ satisfy it while $q_3$ does not.
 
@@ -7348,9 +7300,7 @@ The singular value decomposition does not claim that a matrix is simple in its g
 
 == 109. Principal component analysis
 <w109>
-#quote(block: true)[
-#emph[principal directions = eigenvectors of covariance]
-]
+#figure($ v_1 = arg max_(lr(bar.v.double v bar.v.double) = 1) "Var"\(X v\) $, alt: "The principal directions of a data set are the eigenvectors of its covariance matrix, and the variance along each direction is the matching eigenvalue.", supplement: none)
 
 === The wonder
 <the-wonder-108>
@@ -7388,7 +7338,7 @@ The second direction solves the same problem on the subspace perpendicular to th
 <the-demonstration-108>
 Four observations of two variables: $\(1\,1\)$, $\(2\,3\)$, $\(3\,2\)$ and $\(4\,4\)$. Each column has mean $2.5$, so the centred rows are $\(- 1.5\,- 1.5\)$, $\(- 0.5\,0.5\)$, $\(0.5\,- 0.5\)$ and $\(1.5\,1.5\)$. Summing squares gives $5$, $5$ and $4$, so
 
-#figure($ S = 1 / 3 mat(delim: "(", 5, 4; 4, 5) . $, alt: "The principal directions of a data set are the eigenvectors of its covariance matrix, and the variance along each direction is the matching eigenvalue.", supplement: none)
+#figure($ S = 1 / 3 mat(delim: "(", 5, 4; 4, 5) . $, alt: "S is one third of the two by two matrix with both diagonal entries five and both off-diagonal entries four.", supplement: none)
 
 Its trace is $10\/3$ and its determinant is $25\/9 - 16\/9 = 1$, so the eigenvalues satisfy $lambda^2 -\(10\/3\)lambda + 1 = 0$, which factors as $\(lambda - 3\)\(lambda - 1\/3\)= 0$. The eigenvalues are $3$ and $1\/3$, with eigenvectors $\(1\,1\)\/sqrt(2)$ and $\(1\,- 1\)\/sqrt(2)$. Multiplying confirms the first pair: $S\(1\,1\)^top\/sqrt(2) =\(3\,3\)^top\/sqrt(2)$, which is $3$ times the vector, and the second eigenvalue follows from the trace, $10\/3 - 3 = 1\/3$.
 
@@ -7552,9 +7502,7 @@ Cayley--Hamilton is usually quoted as a curiosity, a matrix obeying its own char
 
 == 112. Perron--Frobenius theorem
 <w112>
-#quote(block: true)[
-#emph[positive matrix ⇒ dominant positive eigenvalue/eigenvector]
-]
+#figure($ A > 0 med arrow.r.double med exists ! thin lambda > 0\,med v > 0 : med A v = lambda v $, alt: "If every entry of a square matrix is positive, then it has one real positive eigenvalue larger in size than all the others, and its eigenvector has no negative entries.", supplement: none)
 
 === The wonder
 <the-wonder-111>
@@ -7594,7 +7542,7 @@ The geometric version is cleaner. Normalise positive vectors to have sum one: th
 <the-demonstration-111>
 A small positive example that is not symmetric:
 
-#figure($ A = mat(delim: "(", 1, 2; 3, 2)\,#h(2em) A vec(2, 3) = vec(8, 12) = 4 vec(2, 3) . $, alt: "If every entry of a square matrix is positive, then it has one real positive eigenvalue larger in size than all the others, and its eigenvector has no negative entries.", supplement: none)
+#figure($ A = mat(delim: "(", 1, 2; 3, 2)\,#h(2em) A vec(2, 3) = vec(8, 12) = 4 vec(2, 3) . $, alt: "A is the two by two matrix with rows one, two and three, two, and the vector with entries two and three is an eigenvector with eigenvalue four, since A times it equals the vector eight, twelve.", supplement: none)
 
 Its trace is $3$ and its determinant is $- 4$, so $p_A\(lambda\)= lambda^2 - 3 lambda - 4 =\(lambda - 4\)\(lambda + 1\)$, with eigenvalues $4$ and $- 1$. The Perron root is $rho = 4$, which exceeds $\|- 1\|= 1$, and $v =\(2\,3\)$ has positive entries. The other eigenvector is $\(1\,- 1\)$, with eigenvalue $- 1$, and it changes sign: the direction that grows is the only one positive everywhere.
 
@@ -7602,7 +7550,7 @@ The Collatz--Wielandt bounds are visible in the row sums. They are $3$ and $5$, 
 
 Iteration shows the convergence. $A^2$ has rows $\(7\,6\)$ and $\(9\,10\)$, $A^3$ has rows $\(25\,26\)$ and $\(39\,38\)$, and $A^4$ has rows $\(103\,102\)$ and $\(153\,154\)$. Dividing by $4^4 = 256$ gives $0.402\,0.398\,0.598\,0.602$, close to
 
-#figure($ frac(v w^top, w^top v) = mat(delim: "(", 2\/5, 2\/5; 3\/5, 3\/5)\, $, alt: "A is the two by two matrix with rows one, two and three, two, and the vector with entries two and three is an eigenvector with eigenvalue four, since A times it equals the vector eight, twelve.", supplement: none)
+#figure($ frac(v w^top, w^top v) = mat(delim: "(", 2\/5, 2\/5; 3\/5, 3\/5)\, $, alt: "The limit matrix is two by two, with both entries in the first row equal to two fifths and both entries in the second row equal to three fifths.", supplement: none)
 
 with $w =\(1\,1\)$ and $w^top v = 5$. The limit has rank one: every column is a multiple of $v$, so the starting vector has been forgotten. From $\(1\,0\)$ the fourth iterate is $\(103\,153\)$, whose component ratio $153\/103 approx 1.485$ is already near $3\/2$, the ratio of the entries of $v$\; one more step gives $615\/409 approx 1.504$.
 
@@ -7626,9 +7574,7 @@ Abstract algebra asks what remains when we forget the particular objects and kee
 
 == 113. Group axioms
 <w113>
-#quote(block: true)[
-#emph[closure, associativity, identity, inverses]
-]
+#figure($ \(a b\)c = a\(b c\)\,quad exists thin e : e a = a e = a\,quad exists thin a^(- 1) : a a^(- 1) = e $, alt: "A group is a set with a rule for combining two elements that always stays inside the set, is unaffected by regrouping, possesses a do-nothing element, and gives every element an undo.", supplement: none)
 
 === The wonder
 <the-wonder-112>
@@ -7674,7 +7620,7 @@ The check proves the axioms for one group, but it shows what prose hides. Multip
 
 The four clauses are also not independent as written. Suppose only that $e$ is a left identity, $e a = a$ for every $a$, and that every $a$ has a left inverse $b$ with $b a = e$. Choose such a $b$ and choose $c$ with $c b = e$. Then
 
-#figure($ a b = e\(a b\)=\(c b\)\(a b\)= c #scale(x: 120%, y: 120%)[$\($] b\(a b\)#scale(x: 120%, y: 120%)[$\)$] = c #scale(x: 120%, y: 120%)[$\($]\(b a\)b #scale(x: 120%, y: 120%)[$\)$] = c\(e b\)= c b = e\, $, alt: "A group is a set with a rule for combining two elements that always stays inside the set, is unaffected by regrouping, possesses a do-nothing element, and gives every element an undo.", supplement: none)
+#figure($ a b = e\(a b\)=\(c b\)\(a b\)= c #scale(x: 120%, y: 120%)[$\($] b\(a b\)#scale(x: 120%, y: 120%)[$\)$] = c #scale(x: 120%, y: 120%)[$\($]\(b a\)b #scale(x: 120%, y: 120%)[$\)$] = c\(e b\)= c b = e\, $, alt: "The product a b is rewritten as the product c b times a b, regrouped twice using associativity, reduced to c b using the one-sided inverse of b, and so equals e. A second line shows a e equals a, so e is also a right identity.", supplement: none)
 
 so $b$ is a right inverse of $a$ as well. Then $a e = a\(b a\)=\(a b\)a = e a = a$, so $e$ is a right identity too. Two one-sided clauses deliver the two-sided versions.
 
@@ -7760,9 +7706,7 @@ What the theorem leaves open is the converse. A divisor of $\|G\|$ need not be t
 
 == 115. Cayley's theorem
 <w115>
-#quote(block: true)[
-#emph[every group ≅ a permutation group]
-]
+#figure($ G arrow.r.hook S_(\|G\|) $, alt: "Every group is isomorphic to a group of permutations of some set, because each element can be read as the rearrangement that multiplies every element of the group on the left.", supplement: none)
 
 === The wonder
 <the-wonder-114>
@@ -7804,7 +7748,7 @@ That is the whole proof. The group acts on itself, and the action is faithful: t
 <the-demonstration-114>
 Written additively, $G = bb(Z)\/4$ has elements $0\,1\,2\,3$\; let $L_g\(x\)= g + x$ modulo $4$. The four translations are
 
-#figure($ L_0 = upright(i d)\,quad L_1 =\(0 thin 1 thin 2 thin 3\)\,quad L_2 =\(0 thin 2\)\(1 thin 3\)\,quad L_3 =\(0 thin 3 thin 2 thin 1\). $, alt: "Every group is isomorphic to a group of permutations of some set, because each element can be read as the rearrangement that multiplies every element of the group on the left.", supplement: none)
+#figure($ L_0 = upright(i d)\,quad L_1 =\(0 thin 1 thin 2 thin 3\)\,quad L_2 =\(0 thin 2\)\(1 thin 3\)\,quad L_3 =\(0 thin 3 thin 2 thin 1\). $, alt: "The four left translations of the integers modulo four are the identity, the four-cycle, the double transposition and the reversed four-cycle.", supplement: none)
 
 Composing them reproduces the addition table, $L_g compose L_h = L_(g + h)$, and the four permutations are distinct. The image is a cyclic subgroup of order 4 inside $S_4$, which has order 24, so the embedding is far from surjective. No smaller degree would work: $S_1$ and $S_2$ have fewer than four elements, and Lagrange's theorem rules out a subgroup of order 4 inside $S_3$ of order 6.
 
@@ -7964,9 +7908,7 @@ The equation is a partition, and its power comes from the fact that partitions c
 
 == 118. Sylow theorems
 <w118>
-#quote(block: true)[
-#emph[prime-power divisors ⇒ constrained subgroups]
-]
+#figure($ n_p equiv 1 med\(upright(m o d) med p\)\,quad n_p divides m $, alt: "If a prime power divides the order of a finite group exactly, the group contains a subgroup of that order, all such subgroups are conjugate, and their number is congruent to one modulo the prime and divides the remaining factor.", supplement: none)
 
 === The wonder
 <the-wonder-117>
@@ -7978,7 +7920,7 @@ Sylow's theorems repair the converse exactly where the arithmetic is strongest. 
 <the-expression-117>
 Three theorems, usually stated together. Let $\|G\|= p^a m$ with $p$ prime and $p$ not dividing $m$. Then $G$ has a subgroup of order $p^a$, called a Sylow $p$-subgroup; any two Sylow $p$-subgroups are conjugate; and their number $n_p$ satisfies
 
-#figure($ n_p equiv 1 med\(mod med p\) #h(2em) upright("and") #h(2em) n_p divides m . $, alt: "If a prime power divides the order of a finite group exactly, the group contains a subgroup of that order, all such subgroups are conjugate, and their number is congruent to one modulo the prime and divides the remaining factor.", supplement: none)
+#figure($ n_p equiv 1 med\(mod med p\) #h(2em) upright("and") #h(2em) n_p divides m . $, alt: "The number of Sylow p-subgroups is congruent to one modulo p and divides m, the part of the group order coprime to p.", supplement: none)
 
 These are theorems, proved for all finite groups. The first is an existence claim where Lagrange gives only a necessary condition. The second says the Sylow subgroups form a single conjugacy class. The third turns a count into arithmetic.
 
@@ -8352,9 +8294,7 @@ The finite case is more rigid than the infinite one. There is no choice of field
 
 == 123. Fundamental theorem of finite abelian groups
 <w123>
-#quote(block: true)[
-#emph[finite abelian groups decompose into cyclic prime-power pieces]
-]
+#figure($ G tilde.equiv C_(n_1) times dots.h.c times C_(n_k)\,quad n_i = p_i^(a_i) $, alt: "Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the collection of those prime powers is determined uniquely by the group.", supplement: none)
 
 === The wonder
 <the-wonder-122>
@@ -8366,7 +8306,7 @@ What makes the result a classification rather than a recipe is the word unique. 
 <the-expression-122>
 The statement is verbal and has two halves. Existence: every finite abelian group $G$ is isomorphic to a direct product
 
-#figure($ G tilde.equiv C_(n_1) times C_(n_2) times dots.h.c times C_(n_k)\, $, alt: "Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the collection of those prime powers is determined uniquely by the group.", supplement: none)
+#figure($ G tilde.equiv C_(n_1) times C_(n_2) times dots.h.c times C_(n_k)\, $, alt: "G is isomorphic to the direct product of cyclic groups of orders n one up to n k, where each n i is a power of a prime.", supplement: none)
 
 where each $n_i$ is a power of a prime. Uniqueness: the multiset of prime powers $n_i$ depends only on $G$, not on the decomposition chosen.
 
@@ -8404,7 +8344,7 @@ They are not isomorphic, and the proof is a count. In $C_12$ the only element of
 
 Now take order $360$:
 
-#figure($ 360 = 2^3 dot.op 3^2 dot.op 5 . $, alt: "G is isomorphic to the direct product of cyclic groups of orders n one up to n k, where each n i is a power of a prime.", supplement: none)
+#figure($ 360 = 2^3 dot.op 3^2 dot.op 5 . $, alt: "Three hundred and sixty equals two cubed times three squared times five.", supplement: none)
 
 The $2$-part can be $C_8$, $C_4 times C_2$ or $C_2 times C_2 times C_2$, three choices corresponding to the ways of writing $3$ as a sum. The $3$-part can be $C_9$ or $C_3 times C_3$, two choices, and the $5$-part is forced. So the number of abelian groups of order $360$ is $3 dot.op 2 dot.op 1 = 6$.
 
@@ -8430,9 +8370,7 @@ The theorem is a classification, and its content is the uniqueness clause. Exist
 
 == 124. Galois theory
 <w124>
-#quote(block: true)[
-#emph[polynomial roots ↔ symmetry group]
-]
+#figure($ \|"Gal"\(L\/K\)\|=\[L : K\] $, alt: "Galois theory assigns to a field extension the group of automorphisms fixing the base field, and for a finite Galois extension the intermediate fields correspond one to one with the subgroups of that group.", supplement: none)
 
 === The wonder
 <the-wonder-123>
@@ -8470,7 +8408,7 @@ Automorphisms are rigid. An automorphism of $L$ fixing $K$ is determined by what
 
 That gives the inequality $\|"Gal"\(L\/K\)\|lt.eq\[L : K\]$, since a degree $n$ extension has at most $n$ embeddings into an algebraic closure. Galois extensions are exactly those for which the bound is attained, and then
 
-#figure($ \|"Gal"\(L\/K\)\|=\[L : K\]. $, alt: "Galois theory assigns to a field extension the group of automorphisms fixing the base field, and for a finite Galois extension the intermediate fields correspond one to one with the subgroups of that group.", supplement: none)
+#figure($ \|"Gal"\(L\/K\)\|=\[L : K\]. $, alt: "The order of the Galois group of a finite Galois extension equals the degree of the extension.", supplement: none)
 
 The two constructions, subgroup to fixed field and field to group, are inverse on that class. The inverse direction is a counting argument: for a finite group $H$ of automorphisms, the degree of $L$ over $L^H$ is at least $\|H\|$, with equality in the Galois case. Degrees and orders match because both count the same thing.
 
@@ -8480,7 +8418,7 @@ Take $x^3 - 2$ over $bb(Q)$. It is Eisenstein at $2$, hence irreducible and $\[b
 
 The roots are
 
-#figure($ root(3, 2)\,#h(2em) omega root(3, 2)\,#h(2em) omega^2 root(3, 2)\, $, alt: "The order of the Galois group of a finite Galois extension equals the degree of the extension.", supplement: none)
+#figure($ root(3, 2)\,#h(2em) omega root(3, 2)\,#h(2em) omega^2 root(3, 2)\, $, alt: "x cubed minus two equals x minus the cube root of two, times x minus omega times the cube root of two, times x minus omega squared times the cube root of two.", supplement: none)
 
 and every permutation of the three occurs as an automorphism, so $"Gal"\(L\/bb(Q)\)$ is the symmetric group on three letters, of order six, matching the degree.
 
@@ -8508,9 +8446,7 @@ The theorem does not say which polynomials have solvable groups, or offer a form
 
 == 125. Abel--Ruffini theorem
 <w125>
-#quote(block: true)[
-#emph[no general radicals formula for degree ≥5]
-]
+#figure($ upright("no solution in radicals for ") n gt.eq 5 $, alt: "No expression built from the coefficients with arithmetic and root extraction can give all the roots of every polynomial of degree five or more, because the symmetry group of the general quintic cannot be broken down into abelian steps.", supplement: none)
 
 === The wonder
 <the-wonder-124>
@@ -8552,13 +8488,13 @@ Take the general quintic over $k = bb(Q)\(a_1\,dots.h\,a_5\)$. Its splitting fie
 
 Is $bb(S)_5$ solvable? Compute the derived series. The sign map $bb(S)_5 arrow.r { plus.minus 1 }$ is a homomorphism onto an abelian group, so every commutator is even and $\[bb(S)_5\,bb(S)_5\]subset.eq bb(A)_5$. For the other inclusion take the transpositions $\(12\)$ and $\(23\)$\; their commutator is
 
-#figure($ \(12\)\(23\)\(12\)^(- 1)\(23\)^(- 1) =\(132\)\, $, alt: "No expression built from the coefficients with arithmetic and root extraction can give all the roots of every polynomial of degree five or more, because the symmetry group of the general quintic cannot be broken down into abelian steps.", supplement: none)
+#figure($ \(12\)\(23\)\(12\)^(- 1)\(23\)^(- 1) =\(132\)\, $, alt: "The commutator of the transposition one two with the transposition two three is the three-cycle one three two, so the commutator subgroup of the symmetric group contains a three-cycle.", supplement: none)
 
 a three-cycle. The three-cycles generate $bb(A)_5$, so the commutator subgroup is exactly $bb(A)_5$, of order $60$ inside $120$.
 
 Iterate. The group $\[bb(A)_5\,bb(A)_5\]$ is normal in $bb(A)_5$, which is simple, so it is trivial or everything. It is not trivial: a group with trivial commutator subgroup is abelian, and $bb(A)_5$ is not. Hence
 
-#figure($ bb(S)_5 med gt.closed med bb(A)_5 med gt.closed med bb(A)_5 med gt.closed med dots.h.c $, alt: "The commutator of the transposition one two with the transposition two three is the three-cycle one three two, so the commutator subgroup of the symmetric group contains a three-cycle.", supplement: none)
+#figure($ bb(S)_5 med gt.closed med bb(A)_5 med gt.closed med bb(A)_5 med gt.closed med dots.h.c $, alt: "The symmetric group on five letters contains the alternating group, which contains itself again and again, so the chain of derived subgroups stops at the alternating group and never reaches the identity.", supplement: none)
 
 with orders $120\,60\,60\,dots.h$, a series that never reaches the identity. The general quintic has no radical solution.
 
@@ -8580,9 +8516,7 @@ The theorem converts a failure of method into a statement about structure. The r
 
 == 126. Representation theory
 <w126>
-#quote(block: true)[
-#emph[group elements ↦ matrices]
-]
+#figure($ rho : G arrow.r G L\(V\) $, alt: "A representation assigns to each element of a group an invertible matrix, so that multiplying two group elements corresponds exactly to multiplying their two matrices, and the identity element corresponds to the identity matrix.", supplement: none)
 
 === The wonder
 <the-wonder-125>
@@ -8616,7 +8550,7 @@ The vocabulary is later than the theorems. “Representation” renders the Germ
 <the-insight-125>
 The mechanism is an average. Start with any inner product on $V$\; nothing in the definition supplies one. Average it over the group:
 
-#figure($ chevron.l u\,v chevron.r_G = frac(1, \|G\|) sum_(g in G) chevron.l rho\(g\)u\,rho\(g\)v chevron.r . $, alt: "A representation assigns to each element of a group an invertible matrix, so that multiplying two group elements corresponds exactly to multiplying their two matrices, and the identity element corresponds to the identity matrix.", supplement: none)
+#figure($ chevron.l u\,v chevron.r_G = frac(1, \|G\|) sum_(g in G) chevron.l rho\(g\)u\,rho\(g\)v chevron.r . $, alt: "The averaged inner product of u and v is one over the order of the group, times the sum over all group elements of the inner product of rho of g applied to u with rho of g applied to v.", supplement: none)
 
 The average is unchanged when $u$ and $v$ are both moved by $rho\(h\)$, because multiplying every group element by $h$ only permutes the terms of the sum. The averaged product is invariant.
 
@@ -8626,17 +8560,17 @@ That alone does the work. If $W$ is invariant, its orthogonal complement with re
 <the-demonstration-125>
 Let $G$ be the six permutations of three letters acting on $V = {\(x_1\,x_2\,x_3\): x_1 + x_2 + x_3 = 0 }$ by permuting coordinates, with basis $u =\(1\,- 1\,0\)$ and $v =\(0\,1\,- 1\)$. The transposition $\(12\)$ and the three-cycle $\(123\)$ act by
 
-#figure($ rho\(12\)= mat(delim: "(", - 1, 1; 0, 1)\,#h(2em) rho\(123\)= mat(delim: "(", 0, - 1; 1, - 1) . $, alt: "The averaged inner product of u and v is one over the order of the group, times the sum over all group elements of the inner product of rho of g applied to u with rho of g applied to v.", supplement: none)
+#figure($ rho\(12\)= mat(delim: "(", - 1, 1; 0, 1)\,#h(2em) rho\(123\)= mat(delim: "(", 0, - 1; 1, - 1) . $, alt: "The matrix of the transposition one two has first row minus one and one, second row zero and one; the matrix of the three-cycle one two three has first row zero and minus one, second row one and minus one.", supplement: none)
 
 Their product is the matrix of $\(23\)$:
 
-#figure($ rho\(12\)rho\(123\)= mat(delim: "(", 1, 0; 1, - 1) = rho\(23\). $, alt: "The matrix of the transposition one two has first row minus one and one, second row zero and one; the matrix of the three-cycle one two three has first row zero and minus one, second row one and minus one.", supplement: none)
+#figure($ rho\(12\)rho\(123\)= mat(delim: "(", 1, 0; 1, - 1) = rho\(23\). $, alt: "The product of those two matrices is the matrix of the transposition two three, with first row one and zero, second row one and minus one.", supplement: none)
 
 That is the homomorphism condition tested on two generators; it holds for every pair.
 
 The character takes the value $2$ at the identity, $0$ at each of the three transpositions (trace $- 1 + 1$) and $- 1$ at each of the two three-cycles (trace $0 - 1$). Its inner product with itself is therefore
 
-#figure($ chevron.l chi\,chi chevron.r = 1 / 6 (1 dot.op 2^2 + 3 dot.op 0^2 + 2 dot.op \( - 1 \)^2) = 1\, $, alt: "The product of those two matrices is the matrix of the transposition two three, with first row one and zero, second row one and minus one.", supplement: none)
+#figure($ chevron.l chi\,chi chevron.r = 1 / 6 (1 dot.op 2^2 + 3 dot.op 0^2 + 2 dot.op \( - 1 \)^2) = 1\, $, alt: "One sixth of the sum of one times four, three times zero and two times one equals one, which shows that the character of the two-dimensional representation is irreducible.", supplement: none)
 
 and a character of norm $1$ is exactly an irreducible one. This plane is therefore irreducible, and the permutation representation on $bb(R)^3$ is that plane plus the trivial line spanned by $\(1\,1\,1\)$, since $3 = 1 + 2$. The other two irreducibles are the trivial character and the sign, both of degree $1$, and $1^2 + 1^2 + 2^2 = 6 =\|G\|$.
 
@@ -8658,9 +8592,7 @@ The translation is exact in a way that can be checked. Characters separate repre
 
 == 127. Lie groups and Lie algebras
 <w127>
-#quote(block: true)[
-#emph[continuous symmetries ↔ infinitesimal generators]
-]
+#figure($ \[X\,Y\]= X Y - Y X $, alt: "Every continuous group of symmetries is determined near its identity by a finite-dimensional vector space of infinitesimal generators, whose bracket records how two flows fail to commute, and the exponential map returns the group from those generators.", supplement: none)
 
 === The wonder
 <the-wonder-126>
@@ -8698,7 +8630,7 @@ Dates, and the division of credit between Killing and Cartan, need checking agai
 <the-insight-126>
 The mechanism is differentiation. Take two generators and form the group commutator of their flows:
 
-#figure($ exp\(t X\)exp\(t Y\)exp\(- t X\)exp\(- t Y\)= I + t^2\[X\,Y\]+ O\(t^3\). $, alt: "Every continuous group of symmetries is determined near its identity by a finite-dimensional vector space of infinitesimal generators, whose bracket records how two flows fail to commute, and the exponential map returns the group from those generators.", supplement: none)
+#figure($ exp\(t X\)exp\(t Y\)exp\(- t X\)exp\(- t Y\)= I + t^2\[X\,Y\]+ O\(t^3\). $, alt: "The product of the flow of X for time t, the flow of Y for time t, the reverse flow of X and the reverse flow of Y equals the identity plus t squared times the bracket of X and Y, plus terms of order t cubed.", supplement: none)
 
 The first-order terms cancel, because the four linear parts add to zero. What survives at second order is the bracket. So the bracket is forced by the group law, and the group law near the identity is likewise forced by the bracket, through the series that composes exponentials.
 
@@ -8708,17 +8640,17 @@ Differentiation is lossless only locally, and that is the exact content of the c
 <the-demonstration-126>
 Take the rotation group of three-dimensional space and its algebra, the $3 times 3$ skew-symmetric matrices. The three infinitesimal rotations about the coordinate axes form a basis:
 
-#figure($ J_1 = mat(delim: "(", 0, 0, 0; 0, 0, - 1; 0, 1, 0)\,quad J_2 = mat(delim: "(", 0, 0, 1; 0, 0, 0; - 1, 0, 0)\,quad J_3 = mat(delim: "(", 0, - 1, 0; 1, 0, 0; 0, 0, 0) . $, alt: "The product of the flow of X for time t, the flow of Y for time t, the reverse flow of X and the reverse flow of Y equals the identity plus t squared times the bracket of X and Y, plus terms of order t cubed.", supplement: none)
+#figure($ J_1 = mat(delim: "(", 0, 0, 0; 0, 0, - 1; 0, 1, 0)\,quad J_2 = mat(delim: "(", 0, 0, 1; 0, 0, 0; - 1, 0, 0)\,quad J_3 = mat(delim: "(", 0, - 1, 0; 1, 0, 0; 0, 0, 0) . $, alt: "J one is the three by three matrix with first row zero, zero, zero; second row zero, zero, minus one; third row zero, one, zero. J two has first row zero, zero, one; second row zero, zero, zero; third row minus one, zero, zero. J three has first row zero, minus one, zero; second row one, zero, zero; third row zero, zero, zero.", supplement: none)
 
 Their brackets are the cyclic relations
 
-#figure($ \[J_1\,J_2\]= J_3\,#h(2em)\[J_2\,J_3\]= J_1\,#h(2em)\[J_3\,J_1\]= J_2\,#h(2em)\[J_i\,J_i\]= 0 . $, alt: "J one is the three by three matrix with first row zero, zero, zero; second row zero, zero, minus one; third row zero, one, zero. J two has first row zero, zero, one; second row zero, zero, zero; third row minus one, zero, zero. J three has first row zero, minus one, zero; second row one, zero, zero; third row zero, zero, zero.", supplement: none)
+#figure($ \[J_1\,J_2\]= J_3\,#h(2em)\[J_2\,J_3\]= J_1\,#h(2em)\[J_3\,J_1\]= J_2\,#h(2em)\[J_i\,J_i\]= 0 . $, alt: "The bracket of J one with J two is J three, the bracket of J two with J three is J one, and the bracket of J three with J one is J two.", supplement: none)
 
 Direct multiplication confirms them: each product $J_i J_j$ has a single nonzero entry, cancelled by the opposite entry of $J_j J_i$.
 
 Now integrate one generator. Since $J_3^3 = - J_3$, the powers of $J_3$ repeat with period four, and the exponential series collapses to a closed form:
 
-#figure($ exp\(theta J_3\)= I + sin theta thin J_3 +\(1 - cos theta\)J_3^2 = mat(delim: "(", cos theta, - sin theta, 0; sin theta, cos theta, 0; 0, 0, 1) . $, alt: "The bracket of J one with J two is J three, the bracket of J two with J three is J one, and the bracket of J three with J one is J two.", supplement: none)
+#figure($ exp\(theta J_3\)= I + sin theta thin J_3 +\(1 - cos theta\)J_3^2 = mat(delim: "(", cos theta, - sin theta, 0; sin theta, cos theta, 0; 0, 0, 1) . $, alt: "The exponential of theta times J three equals the identity plus sine theta times J three plus one minus cosine theta times J three squared, which is the three by three matrix with first row cosine theta, minus sine theta, zero; second row sine theta, cosine theta, zero; third row zero, zero, one.", supplement: none)
 
 At $theta = pi\/2$ this is the matrix sending the first basis vector to the second, a quarter turn about the third axis, as it should be. Every one-parameter subgroup of rotations arises this way, and the three dimensions of the algebra match the three degrees of freedom of a rotation.
 
@@ -8742,9 +8674,7 @@ The algebra is the group linearised, and linearisation has one blind spot. It ca
 
 == 128. Yoneda lemma
 <w128>
-#quote(block: true)[
-#emph[an object is determined by its maps to or from all other objects]
-]
+#figure($ "Nat"\("Hom"\(A\,-\)\,F\)tilde.equiv F\(A\) $, alt: "The Yoneda lemma says that an object in a category is determined, up to isomorphism, by the natural pattern of maps between it and every other object.", supplement: none)
 
 === The wonder
 <the-wonder-127>
@@ -8754,7 +8684,7 @@ The answer is unexpectedly strong. The complete, coherent pattern of those maps 
 
 === The expression
 <the-expression-127>
-The imported statement is deliberately verbal. Its standard formal form mentions categories, set-valued functors and natural transformations, and it has both covariant and contravariant versions. Replacing this entry's proposition with one of those formulae would choose a notation-heavy orientation not present in the source. The mathematical content can be stated without that choice.
+The imported statement is deliberately verbal. Its standard formal form mentions categories, set-valued functors and natural transformations, and it has both covariant and contravariant versions. The display above adopts one of those formulae, in the covariant form; the prose that follows keeps the notation-free statement, which does not choose an orientation.
 
 Fix an object $A$. For every object $X$, collect the maps from $A$ to $X$. This collection varies systematically with $X$: whenever there is a map from $X$ to $Y$, composition turns each map from $A$ to $X$ into a map from $A$ to $Y$. The Yoneda lemma says that a natural way to transform this entire map-collecting machine is determined by one datum at $A$ itself.
 
@@ -8882,9 +8812,7 @@ The formula counts dimensions rather than shapes. A vertex, an edge and a face d
 
 == 130. Gauss's Theorema Egregium
 <w130>
-#quote(block: true)[
-#emph[Gaussian curvature is intrinsic]
-]
+#figure($ K med upright("determined by") med E\,med F\,med G $, alt: "The Gaussian curvature of a surface can be determined entirely from measurements of distance and angle made within the surface itself.", supplement: none)
 
 === The wonder
 <the-wonder-129>
@@ -8906,7 +8834,7 @@ Curvature becomes a local measurement of area. On a sphere both principal curvat
 
 The measurement that makes this operational is a disc. Draw a circle of geodesic radius $r$ and measure the area $A$ it encloses. To leading order
 
-#figure($ A = pi r^2 (1 - frac(K r^2, 12)) . $, alt: "The Gaussian curvature of a surface can be determined entirely from measurements of distance and angle made within the surface itself.", supplement: none)
+#figure($ A = pi r^2 (1 - frac(K r^2, 12)) . $, alt: "The area of a small geodesic disc equals pi times the square of its radius, multiplied by one minus the curvature times the square of the radius divided by twelve.", supplement: none)
 
 The shortfall or excess is proportional to curvature, so a two-dimensional surveyor with a tape measure can determine the curvature of its world and needs nothing outside it.
 
@@ -8930,11 +8858,11 @@ In geodesic normal coordinates the metric is Euclidean to first order at the cho
 <the-demonstration-129>
 Parametrise a surface of revolution by arc length $s$ along a meridian and angle $theta$ around the axis. If $r\(s\)$ is the radius of the circle of latitude at height $s$, the metric is
 
-#figure($ d s^2 + r\(s\)^2 thin d theta^2 . $, alt: "The area of a small geodesic disc equals pi times the square of its radius, multiplied by one minus the curvature times the square of the radius divided by twelve.", supplement: none)
+#figure($ d s^2 + r\(s\)^2 thin d theta^2 . $, alt: "The metric of a surface of revolution equals the square of the arc length element plus the square of the radius of the circle of latitude times the square of the angle element.", supplement: none)
 
 Nothing in it refers to the axis. For a metric of this shape the Gaussian curvature is
 
-#figure($ K = - 1 / r frac(d^2 r, d s^2) . $, alt: "The metric of a surface of revolution equals the square of the arc length element plus the square of the radius of the circle of latitude times the square of the angle element.", supplement: none)
+#figure($ K = - 1 / r frac(d^2 r, d s^2) . $, alt: "The Gaussian curvature equals minus one over the radius of latitude, multiplied by the second derivative of that radius with respect to arc length.", supplement: none)
 
 Three checks. A sphere of radius $R$ has $r\(s\)= R cos\(s\/R\)$, so $r'' = - r\/R^2$ and $K = 1\/R^2$. A cylinder has $r$ constant, so $K = 0$. A cone has $r$ falling linearly with $s$, so $r'' = 0$ and again $K = 0$, which is why a flat sheet becomes a cone without stretching.
 
@@ -9038,9 +8966,7 @@ Curvature cannot be ironed out of a sphere, only redistributed. A closed surface
 
 == 132. Jordan curve theorem
 <w132>
-#quote(block: true)[
-#emph[simple closed curve ⇒ inside + outside]
-]
+#figure($ gamma : S^1 arrow.r.hook bb(R)^2 med arrow.r.double med bb(R)^2\\gamma\(S^1\)med upright("has two components") $, alt: "Every simple closed curve in the plane divides the plane into exactly two regions, one bounded and one unbounded, with the curve as their shared boundary.", supplement: none)
 
 === The wonder
 <the-wonder-131>
@@ -9080,7 +9006,7 @@ That gives separation. The hard half is the upper bound: proving that any two po
 <the-demonstration-131>
 For a closed curve and a point $p$ not on it, the winding number is
 
-#figure($ n\(gamma\,p\)= frac(1, 2 pi) integral.cont_gamma d arg\(z - p\). $, alt: "Every simple closed curve in the plane divides the plane into exactly two regions, one bounded and one unbounded, with the curve as their shared boundary.", supplement: none)
+#figure($ n\(gamma\,p\)= frac(1, 2 pi) integral.cont_gamma d arg\(z - p\). $, alt: "The winding number of the curve about the point p equals one over two pi times the integral along the curve of the change in the argument of z minus p.", supplement: none)
 
 Take $gamma$ to be the unit circle traversed anticlockwise. At the centre the integral accumulates a full turn and returns 1. At $p =\(2\,0\)$, outside the curve, the argument rises and falls but returns to its starting value, so the integral returns 0. At $p =\(0.5\,0.5\)$ it returns 1; at $p =\(0\,1.4\)$ it returns 0. Numerically, with two hundred thousand sample points, the four values come out as 1.000000, 0.000000, 1.000000 and 0.000000.
 
@@ -9178,9 +9104,7 @@ The theorem guarantees a point without producing one, and that is its strength a
 
 == 134. Borsuk--Ulam theorem
 <w134>
-#quote(block: true)[
-#emph[continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value]
-]
+#figure($ f : S^n arrow.r bb(R)^n med upright("continuous") med arrow.r.double med exists thin x : med f\(x\)= f\(- x\) $, alt: "Every continuous map from a sphere to a space of one lower dimension takes the same value at some pair of opposite points.", supplement: none)
 
 === The wonder
 <the-wonder-133>
@@ -9220,7 +9144,7 @@ From there the argument is a computation in cohomology. A map with no coincidenc
 <the-demonstration-133>
 In one dimension the theorem is a proof, not a sketch. Let $f$ be continuous on the circle, write the angle as $theta$, and define
 
-#figure($ g\(theta\)= f\(theta\)- f\(theta + pi\)\,#h(2em) g\(theta + pi\)= - g\(theta\). $, alt: "Every continuous map from a sphere to a space of one lower dimension takes the same value at some pair of opposite points.", supplement: none)
+#figure($ g\(theta\)= f\(theta\)- f\(theta + pi\)\,#h(2em) g\(theta + pi\)= - g\(theta\). $, alt: "The auxiliary function g at an angle equals the value of f there minus the value of f half a turn away, and it changes sign when the angle is shifted by half a turn.", supplement: none)
 
 If $g$ vanishes anywhere, that angle gives the required pair. Otherwise $g$ takes one sign at $theta = 0$ and the opposite sign half a turn later, so by the intermediate value theorem it has a zero in between, contrary to the assumption. Hence a zero exists and $f\(theta\)= f\(theta + pi\)$.
 
@@ -9248,9 +9172,7 @@ The theorem is a statement about how much symmetry a sphere can carry into a spa
 
 == 135. Hairy-ball theorem
 <w135>
-#quote(block: true)[
-#emph[no nowhere-zero continuous tangent vector field on even-dimensional spheres]
-]
+#figure($ exists.not thin v : S^2 arrow.r T S^2 med upright("continuous, nowhere zero") $, alt: "No continuous field of arrows lying flat on an even-dimensional sphere can avoid vanishing somewhere, so at least one point must carry the zero arrow.", supplement: none)
 
 === The wonder
 <the-wonder-134>
@@ -9290,13 +9212,13 @@ That is the mechanism: the total index is conserved, and Poincaré--Hopf identif
 <the-demonstration-134>
 Take the sphere $S^2$ and the field that rotates each point about the vertical axis,
 
-#figure($ upright(bold(v))\(x\,y\,z\)=\(- y\,thin x\,thin 0\). $, alt: "No continuous field of arrows lying flat on an even-dimensional sphere can avoid vanishing somewhere, so at least one point must carry the zero arrow.", supplement: none)
+#figure($ upright(bold(v))\(x\,y\,z\)=\(- y\,thin x\,thin 0\). $, alt: "The field on the sphere assigns to the point with coordinates x, y and z the vector with components minus y, x and zero, which is tangent everywhere and vanishes only at the two poles.", supplement: none)
 
 The dot product with $\(x\,y\,z\)$ is $- x y + x y + 0 = 0$, so the field is tangent everywhere, and it vanishes only where $x = y = 0$, which on the sphere means the two poles. Near the north pole use the chart $\(u\,v\)mapsto\(u\,thin v\,thin sqrt(1 - u^2 - v^2)\)$\; the field reads $\(- v\,thin u\)$, a quarter-turn rotation, of winding number $+ 1$. Near the south pole the orientation-preserving chart $\(u\,v\)mapsto\(u\,thin - v\,thin - sqrt(1 - u^2 - v^2)\)$ makes the field read $\(v\,thin - u\)$, again a quarter turn and again index $+ 1$. The indices sum to 2, which is $chi\(S^2\)$.
 
 The odd case shows why parity matters. On $S^3$, embedded in $bb(R)^4$, put
 
-#figure($ upright(bold(v))\(p_1\,p_2\,p_3\,p_4\)=\(- p_2\,thin p_1\,thin - p_4\,thin p_3\). $, alt: "The field on the sphere assigns to the point with coordinates x, y and z the vector with components minus y, x and zero, which is tangent everywhere and vanishes only at the two poles.", supplement: none)
+#figure($ upright(bold(v))\(p_1\,p_2\,p_3\,p_4\)=\(- p_2\,thin p_1\,thin - p_4\,thin p_3\). $, alt: "The field on the three-sphere assigns to the point with coordinates p one to p four the vector with components minus p two, p one, minus p four and p three, which is tangent everywhere and never vanishes on the sphere.", supplement: none)
 
 The dot product with $p$ is $- p_1 p_2 + p_1 p_2 - p_3 p_4 + p_3 p_4 = 0$, so the field is tangent, and it vanishes only at the origin, which is not on the sphere. So $S^3$ combs perfectly, and the difference is arithmetic: $chi\(S^n\)$ is $2$ for even $n$ and $0$ for odd $n$.
 
@@ -9316,9 +9238,7 @@ The theorem does not say that combing a sphere is difficult. It says that the co
 
 == 136. Invariance of domain
 <w136>
-#quote(block: true)[
-#emph[continuous injective map U⊂ℝⁿ→ℝⁿ is open]
-]
+#figure($ U subset.eq bb(R)^n med upright("open")\,med f : U arrow.r.hook bb(R)^n med upright("continuous") med arrow.r.double med f\(U\)med upright("open") $, alt: "A continuous injective map from an open region of n-dimensional space into the same space sends open sets to open sets, so it cannot flatten a region into something thinner.", supplement: none)
 
 === The wonder
 <the-wonder-135>
@@ -9352,7 +9272,7 @@ The extension to manifolds, and the separation theorems for the plane that follo
 <the-insight-135>
 Suppose the image failed to be open at $f\(x\)$. Then points $y_k$ outside the image would converge to $f\(x\)$, and for each $k$ the map
 
-#figure($ z mapsto frac(f\(z\)- y_k, \|f\(z\)- y_k\|) $, alt: "A continuous injective map from an open region of n-dimensional space into the same space sends open sets to open sets, so it cannot flatten a region into something thinner.", supplement: none)
+#figure($ z mapsto frac(f\(z\)- y_k, \|f\(z\)- y_k\|) $, alt: "For each k, the point z is sent to f of z minus y sub k, divided by the length of f of z minus y sub k, a map from a ball to the unit sphere.", supplement: none)
 
 would send a small closed ball around $x$ to the unit sphere, because the denominator never vanishes. On the boundary sphere this map is injective, since $f$ is, and an injective continuous self-map of a sphere has degree $plus.minus 1$. But a map that extends over the ball has degree $0$, because it factors through a contractible space. The two degrees cannot agree.
 
@@ -9362,13 +9282,13 @@ That is the mechanism: an injective map cannot hide a hole, because a hole in th
 <the-demonstration-135>
 The cusp map shows why the dimension condition cannot be dropped:
 
-#figure($ t mapsto\(t^2\,thin t^3\). $, alt: "For each k, the point z is sent to f of z minus y sub k, divided by the length of f of z minus y sub k, a map from a ball to the unit sphere.", supplement: none)
+#figure($ t mapsto\(t^2\,thin t^3\). $, alt: "The point t is sent to the pair consisting of t squared and t cubed, a continuous injective map from the line into the plane whose image is a cusped curve with no interior.", supplement: none)
 
 It is continuous and injective: from $t^2 = s^2$ and $t^3 = s^3$ it follows that $s$ is $plus.minus t$ and then that the signs agree, so $s = t$. Its image is the cuspidal cubic $x^3 = y^2$, a curve with empty interior, so the image is not open. There is no contradiction, because the domain has dimension one and the codomain dimension two.
 
 Now use the theorem to show that dimension is a homeomorphism invariant. Suppose $h : bb(R)^2 arrow.r bb(R)$ were continuous and injective, and define
 
-#figure($ F\(p\)=\(h\(p\)\,thin 0\). $, alt: "The point t is sent to the pair consisting of t squared and t cubed, a continuous injective map from the line into the plane whose image is a cusped curve with no interior.", supplement: none)
+#figure($ F\(p\)=\(h\(p\)\,thin 0\). $, alt: "The map F sends a point p of the plane to the pair consisting of h of p and zero, which would be a continuous injection from the plane into a line inside the plane.", supplement: none)
 
 Then $F$ is a continuous injection from an open subset of $bb(R)^2$ into $bb(R)^2$, so its image must be open. But the image lies in a line, which contains no disc. Contradiction. The same argument with $bb(R)^m$ in place of $bb(R)^2$ shows that $bb(R)^m$ and $bb(R)^n$ are not homeomorphic when $m eq.not n$.
 
@@ -9718,9 +9638,7 @@ What the theorem rules out is more useful than what it computes. Any quantity th
 
 == 142. Knot invariants
 <w142>
-#quote(block: true)[
-#emph[knot → algebraic or polynomial data]
-]
+#figure($ K tilde.op K' med arrow.r.double med V_K\(t\)= V_(K')\(t\) $, alt: "A knot is assigned algebraic or polynomial data that stays the same under every continuous deformation of the knot.", supplement: none)
 
 === The wonder
 <the-wonder-141>
@@ -9760,13 +9678,13 @@ The second idea is the skein relation. One relates three diagrams that differ in
 <the-demonstration-141>
 Compute the Alexander polynomial of the trefoil from the skein relation
 
-#figure($ Delta\(L_(+)\)- Delta\(L_(-)\)= #scale(x: 120%, y: 120%)[$\($] t^(1\/2) - t^(- 1\/2) #scale(x: 120%, y: 120%)[$\)$] Delta\(L_0\)\, $, alt: "A knot is assigned algebraic or polynomial data that stays the same under every continuous deformation of the knot.", supplement: none)
+#figure($ Delta\(L_(+)\)- Delta\(L_(-)\)= #scale(x: 120%, y: 120%)[$\($] t^(1\/2) - t^(- 1\/2) #scale(x: 120%, y: 120%)[$\)$] Delta\(L_0\)\, $, alt: "The Alexander polynomial of a positive crossing minus that of a negative crossing equals t to the half minus t to the minus half, multiplied by the polynomial of the diagram with that crossing smoothed away.", supplement: none)
 
 normalised by $Delta = 1$ on the unknot, with $Delta = 0$ on a two-component split link.
 
 Change one crossing of the trefoil and the result is the unknot; smooth that crossing instead and the result is the Hopf link. Hence $Delta\(upright("trefoil")\)- 1 =\(t^(1\/2) - t^(- 1\/2)\)Delta\(upright("Hopf")\)$. For the Hopf link, changing a crossing gives the two-component unlink and smoothing gives the unknot, so $Delta\(upright("Hopf")\)=\(t^(1\/2) - t^(- 1\/2)\)$. Substituting,
 
-#figure($ Delta\(upright("trefoil")\)= 1 + #scale(x: 120%, y: 120%)[$\($] t^(1\/2) - t^(- 1\/2) #scale(x: 120%, y: 120%)[$\)$]^2 = t - 1 + t^(- 1) . $, alt: "The Alexander polynomial of a positive crossing minus that of a negative crossing equals t to the half minus t to the minus half, multiplied by the polynomial of the diagram with that crossing smoothed away.", supplement: none)
+#figure($ Delta\(upright("trefoil")\)= 1 + #scale(x: 120%, y: 120%)[$\($] t^(1\/2) - t^(- 1\/2) #scale(x: 120%, y: 120%)[$\)$]^2 = t - 1 + t^(- 1) . $, alt: "Delta of the trefoil equals one plus the square of t to the half minus t to the minus half, which works out as t minus one plus t to the minus one.", supplement: none)
 
 The unknot has $Delta = 1$, and $t - 1 + t^(- 1)$ is not $1$ nor any unit multiple $plus.minus t^k$ of it. So the two knots differ, and the trefoil cannot be untied. That is a proof, not an illustration.
 
@@ -9790,9 +9708,7 @@ An invariant is a decision procedure that answers only one way. Equal values pro
 
 == 143. Classification of surfaces
 <w143>
-#quote(block: true)[
-#emph[closed surfaces = sphere with handles or nonorientable analogues]
-]
+#figure($ Sigma tilde.equiv upright("sphere with ") g upright(" handles or ") k upright(" crosscaps") $, alt: "Every compact connected surface without boundary is a sphere with some number of handles, or a sphere with some number of cross-caps, and those are the only two families.", supplement: none)
 
 === The wonder
 <the-wonder-142>
@@ -9832,11 +9748,11 @@ Which number falls depends on the curve. If it is two-sided, capping lowers the 
 <the-demonstration-142>
 Count cells. A surface presented as a polygon with edges glued in pairs has one face, and in the standard models the gluings identify all vertices to a single point. For $S_g$ the polygon has $4 g$ sides, hence $2 g$ edges:
 
-#figure($ chi\(S_g\)= V - E + F = 1 - 2 g + 1 = 2 - 2 g . $, alt: "Every compact connected surface without boundary is a sphere with some number of handles, or a sphere with some number of cross-caps, and those are the only two families.", supplement: none)
+#figure($ chi\(S_g\)= V - E + F = 1 - 2 g + 1 = 2 - 2 g . $, alt: "The Euler characteristic of the orientable surface of genus g is one minus two g plus one, which is two minus two g.", supplement: none)
 
 For $N_k$ the polygon has $2 k$ sides, hence $k$ edges:
 
-#figure($ chi\(N_k\)= 1 - k + 1 = 2 - k . $, alt: "The Euler characteristic of the orientable surface of genus g is one minus two g plus one, which is two minus two g.", supplement: none)
+#figure($ chi\(N_k\)= 1 - k + 1 = 2 - k . $, alt: "The Euler characteristic of the non-orientable surface with k cross-caps is one minus k plus one, which is two minus k.", supplement: none)
 
 A tetrahedron confirms the convention from the other direction: $V - E + F = 4 - 6 + 4 = 2$, the sphere's value, and any triangulation of a given surface returns the same number.
 
@@ -9860,9 +9776,7 @@ The theorem does not say that surfaces are simple. It says the questions topolog
 
 == 144. Poincaré conjecture and Ricci flow
 <w144>
-#quote(block: true)[
-#emph[simply connected closed 3-manifold ⇒ 3-sphere]
-]
+#figure($ pi_1\(M\)= 1\,med M med upright("closed")\,med dim M = 3 med arrow.r.double med M tilde.equiv S^3 $, alt: "If a closed three-dimensional space has the property that every loop inside it can be shrunk to a point, then that space is the three-dimensional sphere.", supplement: none)
 
 === The wonder
 <the-wonder-143>
@@ -9902,7 +9816,7 @@ Two obstructions appear. Curvature can blow up in finite time, and a manifold ca
 <the-demonstration-143>
 Take $M$ to be the round three-sphere of radius $r$, with $g = r^2 g_0$ for the unit round metric $g_0$. Its Ricci tensor is $"Ric" =\(2\/r^2\)g$ and its scalar curvature $R = 6\/r^2$. Under Ricci flow,
 
-#figure($ frac(d, d t) r^2 = - 4\,#h(2em) r\(t\)^2 = r_0^2 - 4 t\, $, alt: "If a closed three-dimensional space has the property that every loop inside it can be shrunk to a point, then that space is the three-dimensional sphere.", supplement: none)
+#figure($ frac(d, d t) r^2 = - 4\,#h(2em) r\(t\)^2 = r_0^2 - 4 t\, $, alt: "The derivative of the square of the radius with respect to the flow parameter is minus four, so the square of the radius at time t is the initial square minus four t.", supplement: none)
 
 so the sphere shrinks and vanishes at $t = r_0^2\/4$. With $r_0 = 1$ the end comes at $t = 1\/4$\; the scalar curvature, $6\/r^2$, has doubled by $t = 1\/8$ and reached $60$ at $t = 0.225$.
 
@@ -10396,9 +10310,7 @@ The bell curve is neither a law of nature nor a default. It is the shape that su
 
 == 152. Law of large numbers
 <w152>
-#quote(block: true)[
-#emph[sample mean → expected value]
-]
+#figure($ P (lr(|macron(X)_n - mu|) > epsilon) arrow.r 0 $, alt: "As the number of independent observations grows, their average tends to the expected value of one observation.", supplement: none)
 
 === The wonder
 <the-wonder-151>
@@ -10432,7 +10344,7 @@ The binomial case was proved by Jacob Bernoulli and published in 1713, eight yea
 <the-insight-151>
 Independence makes variances add, and the average divides by $n$ twice, once inside the square:
 
-#figure($ "Var" (macron(X)_n) = sigma^2 / n\, $, alt: "As the number of independent observations grows, their average tends to the expected value of one observation.", supplement: none)
+#figure($ "Var" (macron(X)_n) = sigma^2 / n\, $, alt: "The variance of the sample mean equals the variance of one observation divided by the number of observations.", supplement: none)
 
 which tends to zero. That calculation is the mechanism. Nothing pushes an observation towards $mu$\; the scale of the average shrinks because random parts with independent signs cancel.
 
@@ -10442,7 +10354,7 @@ The strong law needs more. A bound at each $n$ does not control infinitely many 
 <the-demonstration-151>
 Independent tosses with $p = 1\/2$ give $mu = 1\/2$ and $sigma^2 = 1\/4$. Ask for the mean to be within $epsilon = 0.01$ of one half. Chebyshev's inequality converts the variance into a probability:
 
-#figure($ P (lr(|macron(X)_n - mu|) gt.eq epsilon) lt.eq frac(sigma^2, n epsilon^2) . $, alt: "The variance of the sample mean equals the variance of one observation divided by the number of observations.", supplement: none)
+#figure($ P (lr(|macron(X)_n - mu|) gt.eq epsilon) lt.eq frac(sigma^2, n epsilon^2) . $, alt: "The probability that the sample mean differs from the expected value by at least epsilon is at most sigma squared divided by n times epsilon squared.", supplement: none)
 
 At $n = 25000$ the right-hand side is $0.25\/\(25000 times 0.0001\)= 0.1$. The theorem guarantees only that the mean is more than $0.01$ away at most one time in ten; the true probability is about $0.0016$, because Chebyshev discards everything except the variance.
 
@@ -10468,9 +10380,7 @@ The theorem makes one functional of a random sequence constant while the sequenc
 
 == 153. Central limit theorem
 <w153>
-#quote(block: true)[
-#emph[normalised sums ⇒ Gaussian distribution]
-]
+#figure($ frac(S_n - n mu, sigma sqrt(n)) arrow.r.double N\(0\,1\) $, alt: "A sum of many independent observations, once centred and divided by its standard deviation, has approximately the standard normal distribution.", supplement: none)
 
 === The wonder
 <the-wonder-152>
@@ -10482,7 +10392,7 @@ The source string, “normalised sums ⇒ Gaussian distribution”, compresses a
 
 Write $S_n = X_1 + dots.h.c + X_n$ and centre and scale it:
 
-#figure($ Z_n = frac(S_n - n mu, sigma sqrt(n)) med arrow.r.double med N\(0\,1\). $, alt: "A sum of many independent observations, once centred and divided by its standard deviation, has approximately the standard normal distribution.", supplement: none)
+#figure($ Z_n = frac(S_n - n mu, sigma sqrt(n)) med arrow.r.double med N\(0\,1\). $, alt: "Z sub n equals S sub n minus n mu, all divided by sigma times the square root of n, and its distribution tends to the standard normal law.", supplement: none)
 
 The arrow means convergence in distribution: for every real $z$, the probability that $Z_n lt.eq z$ tends to $Phi\(z\)$. It does not say that the random variables $Z_n$ converge. Each keeps a continuous distribution of its own; only the shape settles.
 
@@ -10510,7 +10420,7 @@ The name is usually credited to Pólya, around 1920. “Central” describes the
 <the-insight-152>
 The characteristic function $phi\(t\)= E\[e^(i t X)\]$ always exists and multiplies when independent variables are added. Near zero its logarithm begins
 
-#figure($ log phi\(t\)= i mu t - frac(sigma^2 t^2, 2) + O\(t^3\). $, alt: "Z sub n equals S sub n minus n mu, all divided by sigma times the square root of n, and its distribution tends to the standard normal law.", supplement: none)
+#figure($ log phi\(t\)= i mu t - frac(sigma^2 t^2, 2) + O\(t^3\). $, alt: "The logarithm of the characteristic function of one observation begins with i mu t minus sigma squared t squared over two, plus terms of order t cubed.", supplement: none)
 
 For a sum of $n$ terms the logarithm is multiplied by $n$\; standardising removes the linear term and divides the quadratic term by $sigma^2 n$. Every higher term carries an extra power of $t$ and a further $sqrt(n)$ downstairs, so in the limit only $- t^2\/2$ survives. That is the logarithm of the characteristic function of $N\(0\,1\)$.
 
@@ -10690,9 +10600,7 @@ A continuous curve with no derivative is not a pathology but the ordinary path o
 
 == 156. Jensen's inequality
 <w156>
-#quote(block: true)[
-#emph[φ(E\[X\]) ≤ E\[φ(X)\] for convex φ]
-]
+#figure($ phi med upright("convex") med arrow.r.double med phi\(bb(E) X\)lt.eq bb(E) phi\(X\) $, alt: "For a convex function phi, phi applied to the expectation of X is at most the expectation of phi applied to X.", supplement: none)
 
 === The wonder
 <the-wonder-155>
@@ -10726,7 +10634,7 @@ The result moved from analysis into probability during the twentieth century, wh
 <the-insight-155>
 The single idea is the supporting line. Convexity means that at every interior point $mu$ there is an affine function $ell$ with $ell\(mu\)= phi\(mu\)$ and $ell\(x\)lt.eq phi\(x\)$ for every $x$ in the interval:
 
-#figure($ phi\(x\)gt.eq phi\(mu\)+ phi'\(mu\)\(x - mu\). $, alt: "For a convex function phi, phi applied to the expectation of X is at most the expectation of phi applied to X.", supplement: none)
+#figure($ phi\(x\)gt.eq phi\(mu\)+ phi'\(mu\)\(x - mu\). $, alt: "A convex function at any point lies above its tangent line at that point, so phi of x is at least phi of mu plus phi prime of mu times x minus mu.", supplement: none)
 
 Substitute $X$ for $x$, take expectations, and use monotonicity: the expectation of the right side is $phi\(mu\)$, since the linear term averages to zero. That is the whole proof, and its only inputs are the tangent inequality and the fact that expectation preserves order.
 
@@ -10738,7 +10646,7 @@ Let $X$ take the values $1$ and $3$ with probability one half each, and let $phi
 
 The gap has a formula. Expanding about the mean,
 
-#figure($ bb(E) #scale(x: 120%, y: 120%)[$\[$] phi\(X\)#scale(x: 120%, y: 120%)[$\]$] - phi #scale(x: 120%, y: 120%)[$\($] bb(E)\[X\]#scale(x: 120%, y: 120%)[$\)$] approx 1 / 2 phi''\(mu\)"Var"\(X\)\, $, alt: "A convex function at any point lies above its tangent line at that point, so phi of x is at least phi of mu plus phi prime of mu times x minus mu.", supplement: none)
+#figure($ bb(E) #scale(x: 120%, y: 120%)[$\[$] phi\(X\)#scale(x: 120%, y: 120%)[$\]$] - phi #scale(x: 120%, y: 120%)[$\($] bb(E)\[X\]#scale(x: 120%, y: 120%)[$\)$] approx 1 / 2 phi''\(mu\)"Var"\(X\)\, $, alt: "The gap between the expected value of phi of X and phi of the expected value of X is approximately one half of phi double prime at mu times the variance of X.", supplement: none)
 
 and here $phi'' = 2$ and $"Var"\(X\)= 1$, so the right side is $1$ exactly; a quadratic has no higher terms to neglect.
 
@@ -10746,7 +10654,7 @@ Reverse the curvature and the inequality reverses. With $phi = log$ and the same
 
 Jensen applied to $- log$ produces the Gibbs inequality. Take $p =\(0.5\,0.5\)$ and $q =\(0.75\,0.25\)$. Then
 
-#figure($ upright(K L)\(p bar.v.double q\)= sum_i p_i log p_i / q_i = 0.5 log 0.5 / 0.75 + 0.5 log 0.5 / 0.25 = 0.143841 gt.eq 0\, $, alt: "The gap between the expected value of phi of X and phi of the expected value of X is approximately one half of phi double prime at mu times the variance of X.", supplement: none)
+#figure($ upright(K L)\(p bar.v.double q\)= sum_i p_i log p_i / q_i = 0.5 log 0.5 / 0.75 + 0.5 log 0.5 / 0.25 = 0.143841 gt.eq 0\, $, alt: "The Kullback–Leibler divergence between p and q equals one half of log two thirds plus one half of log two, which is 0.143841 and is nonnegative.", supplement: none)
 
 which is Jensen's gap for the convex function $- log$ applied to the likelihood ratio $q\/p$. The two terms have opposite signs, $- 0.202733$ and $+ 0.346574$\; their sum is the information gained.
 
@@ -10916,9 +10824,7 @@ Calling the inequality weak misses what it is for. It states the constraint that
 
 == 159. Chernoff bounds
 <w159>
-#quote(block: true)[
-#emph[tail probabilities ≤ exponentially small bounds]
-]
+#figure($ P\(S_n gt.eq a\)lt.eq exp (- sup_(t > 0) (t a - log bb(E) e^(t S_n))) $, alt: "The probability that a sum of independent random variables exceeds a threshold by a fixed fraction of its mean is at most a quantity that falls exponentially in the number of terms, with an exponent that can be computed from the moment generating function.", supplement: none)
 
 === The wonder
 <the-wonder-158>
@@ -10930,7 +10836,7 @@ What closes it is a change of function. Replace the sum by its exponential and t
 <the-expression-158>
 The source statement is verbal, and that is accurate: there is no single Chernoff inequality, only a family, one for each distribution or class of distributions. What the family shares is a shape. For a sum $S_n$ and a threshold $a$ above its mean,
 
-#figure($ P\(S_n gt.eq a\)lt.eq exp #scale(x: 180%, y: 180%)[$\($] - sup_(t > 0) #scale(x: 120%, y: 120%)[$\($] t a - log M_n\(t\)#scale(x: 120%, y: 120%)[$\)$] #scale(x: 180%, y: 180%)[$\)$]\,#h(2em) M_n\(t\)= E #scale(x: 120%, y: 120%)[$\[$] e^(t S_n) #scale(x: 120%, y: 120%)[$\]$] . $, alt: "The probability that a sum of independent random variables exceeds a threshold by a fixed fraction of its mean is at most a quantity that falls exponentially in the number of terms, with an exponent that can be computed from the moment generating function.", supplement: none)
+#figure($ P\(S_n gt.eq a\)lt.eq exp #scale(x: 180%, y: 180%)[$\($] - sup_(t > 0) #scale(x: 120%, y: 120%)[$\($] t a - log M_n\(t\)#scale(x: 120%, y: 120%)[$\)$] #scale(x: 180%, y: 180%)[$\)$]\,#h(2em) M_n\(t\)= E #scale(x: 120%, y: 120%)[$\[$] e^(t S_n) #scale(x: 120%, y: 120%)[$\]$] . $, alt: "The probability that the sum is at least a is at most exp of minus the supremum over positive t of t times a minus the logarithm of the moment generating function of the sum at t, where that moment generating function is the expected value of e to the power t times the sum.", supplement: none)
 
 The condition is that $M_n\(t\)$ be finite for $t$ in an interval around zero, which fails for distributions whose tails make every exponential moment infinite. The parameter $t$ belongs to the proof, not to the problem: the inequality holds at every $t > 0$, so the best bound takes the largest exponent. A lower tail repeats the argument with $t < 0$.
 
@@ -10962,11 +10868,11 @@ The last piece is the freedom to choose $t$. Each value is a different tilt, and
 <the-demonstration-158>
 For $t > 0$ and a threshold above the mean, one line gives the bound:
 
-#figure($ P\(S_n gt.eq a\)= P #scale(x: 120%, y: 120%)[$\($] e^(t S_n) gt.eq e^(t a) #scale(x: 120%, y: 120%)[$\)$] lt.eq e^(- t a) E #scale(x: 120%, y: 120%)[$\[$] e^(t S_n) #scale(x: 120%, y: 120%)[$\]$] . $, alt: "The probability that the sum is at least a is at most exp of minus the supremum over positive t of t times a minus the logarithm of the moment generating function of the sum at t, where that moment generating function is the expected value of e to the power t times the sum.", supplement: none)
+#figure($ P\(S_n gt.eq a\)= P #scale(x: 120%, y: 120%)[$\($] e^(t S_n) gt.eq e^(t a) #scale(x: 120%, y: 120%)[$\)$] lt.eq e^(- t a) E #scale(x: 120%, y: 120%)[$\[$] e^(t S_n) #scale(x: 120%, y: 120%)[$\]$] . $, alt: "The probability that the sum is at least a equals the probability that e to the power t times the sum is at least e to the power t times a, which by Markov’s inequality is at most e to the minus t times a multiplied by the expectation of e to the power t times the sum.", supplement: none)
 
 Let the summands be Bernoulli with success probability $p$, so $S_n$ is binomial and $M_n\(t\)=\(1 - p + p e^t\)^n$. The exponent is $phi\(t\)= - t a + n log\(1 - p + p e^t\)$, whose derivative vanishes at $p e^t\/\(1 - p + p e^t\)= x$, with $x = a\/n$. Solving,
 
-#figure($ e^t = frac(x\(1 - p\), p\(1 - x\))\, $, alt: "The probability that the sum is at least a equals the probability that e to the power t times the sum is at least e to the power t times a, which by Markov’s inequality is at most e to the minus t times a multiplied by the expectation of e to the power t times the sum.", supplement: none)
+#figure($ e^t = frac(x\(1 - p\), p\(1 - x\))\, $, alt: "e to the t equals x times one minus p, divided by p times one minus x, where x is a divided by n.", supplement: none)
 
 and substituting back gives $phi\(t\)= - n D\(x thin parallel thin p\)$.
 
@@ -11298,9 +11204,7 @@ The divergence is a cost, and costs have a direction. Asking what it costs to be
 
 == 164. Shannon source-coding theorem
 <w164>
-#quote(block: true)[
-#emph[best average code length ≈ entropy]
-]
+#figure($ H\(X\)lt.eq bb(E) thin ell\(X\)< H\(X\)+ 1 $, alt: "No lossless code has an average length below the entropy of its source, and codes exist whose average length is less than the entropy plus one bit.", supplement: none)
 
 === The wonder
 <the-wonder-163>
@@ -11342,21 +11246,21 @@ The solution is immediate once written that way. Set $ell\(x\)$ near $- log_2 p\
 <the-demonstration-163>
 A source emits five symbols with probabilities $0.4$, $0.2$, $0.2$, $0.1$ and $0.1$. Its entropy is
 
-#figure($ H = 0.4 log_2 2.5 + 2\(0.2\)log_2 5 + 2\(0.1\)log_2 10 = 2.122 upright(" bits")\, $, alt: "No lossless code has an average length below the entropy of its source, and codes exist whose average length is less than the entropy plus one bit.", supplement: none)
+#figure($ H = 0.4 log_2 2.5 + 2\(0.2\)log_2 5 + 2\(0.1\)log_2 10 = 2.122 upright(" bits")\, $, alt: "Four tenths times the base-two logarithm of two point five, plus two lots of two tenths times the base-two logarithm of five, plus two lots of one tenth times the base-two logarithm of ten, equals two point one two two bits.", supplement: none)
 
 and a Huffman code for it assigns lengths $2\,2\,2\,3\,3$. The expected length is $0.4\(2\)+ 0.2\(2\)+ 0.2\(2\)+ 0.1\(3\)+ 0.1\(3\)= 2.2$ bits, and the Kraft sum is $1 / 4 + 1 / 4 + 1 / 4 + 1 / 8 + 1 / 8 = 1$ exactly, so the code is complete and no codeword can be shortened without lengthening another. The theorem's window is obeyed:
 
-#figure($ H lt.eq L < H + 1\,#h(2em) 2.122 lt.eq 2.2 < 3.122 . $, alt: "Four tenths times the base-two logarithm of two point five, plus two lots of two tenths times the base-two logarithm of five, plus two lots of one tenth times the base-two logarithm of ten, equals two point one two two bits.", supplement: none)
+#figure($ H lt.eq L < H + 1\,#h(2em) 2.122 lt.eq 2.2 < 3.122 . $, alt: "The entropy is at most the average length, which is less than the entropy plus one: two point one two two is at most two point two, which is less than three point one two two.", supplement: none)
 
 The allowance is loose here, and blocking tightens it. Code pairs of symbols as single objects: there are twenty-five pairs, their entropy is twice the symbol entropy, $4.244$ bits per pair, and a Huffman code for the pairs averages $4.32$ bits, or $2.16$ per symbol. The redundancy per symbol falls from $0.078$ to $0.039$, roughly halved, as the block length doubles.
 
 The converse is short. For any uniquely decodable code the lengths satisfy the Kraft inequality,
 
-#figure($ sum_x 2^(- ell\(x\)) lt.eq 1 . $, alt: "The entropy is at most the average length, which is less than the entropy plus one: two point one two two is at most two point two, which is less than three point one two two.", supplement: none)
+#figure($ sum_x 2^(- ell\(x\)) lt.eq 1 . $, alt: "The sum over symbols of two to the power minus the length of that symbol’s codeword is at most one.", supplement: none)
 
 Then, with the logarithm base two and Jensen's inequality for its concavity,
 
-#figure($ H - L = sum_x p\(x\)log_2 frac(2^(- ell\(x\)), p\(x\)) lt.eq log_2 sum_x 2^(- ell\(x\)) lt.eq 0\, $, alt: "The sum over symbols of two to the power minus the length of that symbol’s codeword is at most one.", supplement: none)
+#figure($ H - L = sum_x p\(x\)log_2 frac(2^(- ell\(x\)), p\(x\)) lt.eq log_2 sum_x 2^(- ell\(x\)) lt.eq 0\, $, alt: "H minus L equals the sum of p of x times the base-two logarithm of two to the power minus the codeword length divided by p of x, which is at most the base-two logarithm of the sum of two to the power minus those lengths, and that is at most zero.", supplement: none)
 
 so $L gt.eq H$. Equality would force $2^(- ell\(x\)) = p\(x\)$ for every symbol, which is possible only when each probability is a negative power of two. That is why the four-symbol source of the entropy entry can be coded at exactly $1.75$ bits, while the five-symbol source here cannot reach $2.122$.
 
@@ -11668,9 +11572,7 @@ The theorem says where a problem is simple, and it says so exactly. Convolution 
 
 == 169. Fast Fourier transform
 <w169>
-#quote(block: true)[
-#emph[DFT in O(n log n) rather than O(n²)]
-]
+#figure($ X_k = sum_(j = 0)^(n - 1) x_j thin omega^(j k)\,quad omega = e^(- 2 pi i\/n) $, alt: "The discrete Fourier transform of n numbers can be computed in a number of steps growing like n times the logarithm of n, rather than like n squared.", supplement: none)
 
 === The wonder
 <the-wonder-168>
@@ -11684,7 +11586,7 @@ The displayed line is a proposition about an algorithm, not a formula for a numb
 
 What the transform is needs stating, since the cost is a cost of computing it. For complex inputs $x_0\,dots.h\,x_(n - 1)$,
 
-#figure($ X_k = sum_(j = 0)^(n - 1) x_j thin omega^(j k)\,#h(2em) omega = e^(- 2 pi i\/n)\, $, alt: "The discrete Fourier transform of n numbers can be computed in a number of steps growing like n times the logarithm of n, rather than like n squared.", supplement: none)
+#figure($ X_k = sum_(j = 0)^(n - 1) x_j thin omega^(j k)\,#h(2em) omega = e^(- 2 pi i\/n)\, $, alt: "X sub k equals the sum from j equals zero to n minus one of x sub j times omega to the power j k, where omega is e to the power minus two pi i over n.", supplement: none)
 
 for each $k$ from $0$ to $n - 1$. The proposition makes two claims. The bound $O\(n log n\)$ is a theorem, proved by exhibiting the algorithm and counting its work. The comparison with $n^2$ describes the straightforward method; it is not a lower bound on all methods. No proof is known that $n log n$ is necessary, and the statement does not assert one.
 
@@ -11710,7 +11612,7 @@ Why did a 1965 paper move an idea available for decades? Not because the earlier
 <the-insight-168>
 Halving. Squaring the root halves the angle: $omega^2$ is a primitive $\(n\/2\)$-th root of unity. Split the sum into even and odd indices and each half is a transform of length $n\/2$ in its own right, evaluated at $omega^2$. Nothing is approximated; the same $n$ numbers are being reorganised.
 
-#figure($ X_k = E_k + omega^k O_k\,#h(2em) E_k = sum_(j med upright("even")) x_j thin omega^(j k)\,quad O_k = sum_(j med upright("odd")) x_j thin omega^(j k) . $, alt: "X sub k equals the sum from j equals zero to n minus one of x sub j times omega to the power j k, where omega is e to the power minus two pi i over n.", supplement: none)
+#figure($ X_k = E_k + omega^k O_k\,#h(2em) E_k = sum_(j med upright("even")) x_j thin omega^(j k)\,quad O_k = sum_(j med upright("odd")) x_j thin omega^(j k) . $, alt: "The transform of size n splits into two transforms of size n over two, one on the even-indexed samples and one on the odd, combined with twiddle factors omega to the power k.", supplement: none)
 
 The two half-size transforms are computed once and used twice, because $omega^(k + n\/2) = - omega^k$. That single sign change is the economy: the same sub-result serves the low and high halves of the output. Recursing gives $T\(n\)= 2 T\(n\/2\)+ O\(n\)$, whose solution is $O\(n log n\)$.
 
@@ -11738,9 +11640,7 @@ The output of the fast transform is identical to the output of the slow one. Wha
 
 == 170. Turing machine
 <w170>
-#quote(block: true)[
-#emph[finite control + tape + read/write head]
-]
+#figure($ delta : Q times Gamma arrow.r Q times Gamma times { L\,R } $, alt: "A Turing machine is a finite control, an unbounded tape and a read-write head, a small set of rules acting on a writeable memory.", supplement: none)
 
 === The wonder
 <the-wonder-169>
@@ -11752,7 +11652,7 @@ Yet this is the model against which computation itself is defined. Every languag
 <the-expression-169>
 The phrase names a specification, not a proposition with a truth value. A Turing machine is fixed by a finite set of states, a finite tape alphabet containing a blank, a start state, and a rule that says what to do next. In symbols, the rule is a function
 
-#figure($ delta : Q times Gamma arrow.r Q times Gamma times { L\,R }\, $, alt: "A Turing machine is a finite control, an unbounded tape and a read-write head, a small set of rules acting on a writeable memory.", supplement: none)
+#figure($ delta : Q times Gamma arrow.r Q times Gamma times { L\,R }\, $, alt: "The transition rule delta maps a state and a tape symbol to a new state, a symbol to write and a direction to move, either left or right.", supplement: none)
 
 allowed to be undefined on some pairs. Where it is undefined, the machine stops. Everything else --- the unbounded tape, the head that scans one cell at a time --- follows from applying that rule repeatedly.
 
@@ -11810,9 +11710,7 @@ The poverty of the machine is what makes general theorems possible. Because its 
 
 == 171. Church--Turing thesis
 <w171>
-#quote(block: true)[
-#emph[effectively calculable ≈ Turing-computable]
-]
+#figure($ upright("effectively calculable") med approx med upright("Turing computable") $, alt: "The Church–Turing thesis identifies effectively calculable functions with Turing-computable functions; it is a thesis about an informal notion, not a theorem equating two formal definitions.", supplement: none)
 
 === The wonder
 <the-wonder-170>
@@ -11870,9 +11768,7 @@ The Church--Turing thesis is often invoked as a slogan about computers. Its real
 
 == 172. Halting problem
 <w172>
-#quote(block: true)[
-#emph[No algorithm decides for every program whether it halts]
-]
+#figure($ exists.not thin H med upright("deciding") med P\(x\)arrow.b med upright("for all") med P\,med x $, alt: "No algorithm decides, for every program and input, whether that program eventually halts.", supplement: none)
 
 === The wonder
 <the-wonder-171>
@@ -11942,9 +11838,7 @@ The theorem limits prediction, not computation. Each program either halts or doe
 
 == 173. Gödel's first incompleteness theorem
 <w173>
-#quote(block: true)[
-#emph[sufficiently strong consistent formal system ⇒ true statements unprovable within it]
-]
+#figure($ T med upright("consistent, recursive") med arrow.r.double med exists thin phi : med T tack.r.not phi\,med T tack.r.not not phi $, alt: "Any formal system strong enough to express arithmetic, if it is consistent, leaves some true statements that cannot be proved within it.", supplement: none)
 
 === The wonder
 <the-wonder-172>
@@ -11980,7 +11874,7 @@ Two refinements matter. Rosser showed in 1936 that the assumption of ω-consiste
 <the-insight-172>
 Self-reference is manufactured, not quoted. For any formula $A\(x\)$ with one free variable, the diagonal lemma supplies a sentence $G$ with
 
-#figure($ S tack.r G arrow.l.r A\(ceil.l G ceil.r\). $, alt: "Any formal system strong enough to express arithmetic, if it is consistent, leaves some true statements that cannot be proved within it.", supplement: none)
+#figure($ S tack.r G arrow.l.r A\(ceil.l G ceil.r\). $, alt: "G is provable in S if and only if it is not provable in S, the fixed point that makes the Gödel sentence assert its own unprovability.", supplement: none)
 
 The construction works because substitution is arithmetical: a computable function takes the code of a formula and the code of a numeral and returns the code of the result. Because that function is primitive recursive, the system can represent it, and feeding the substitution function its own code twice produces the fixed point.
 
@@ -12018,9 +11912,7 @@ A recursively axiomatised system can have any two of completeness, consistency a
 
 == 174. Gödel's second incompleteness theorem
 <w174>
-#quote(block: true)[
-#emph[such a system cannot generally prove its own consistency]
-]
+#figure($ T med upright("consistent") med arrow.r.double med T tack.r.not "Con"\(T\) $, alt: "A formal system that is consistent and strong enough for arithmetic cannot prove, using only its own axioms, that it is consistent.", supplement: none)
 
 === The wonder
 <the-wonder-173>
@@ -12068,11 +11960,11 @@ The shape is then fixed: the fixed point gives $G$ exactly when $G$ is unprovabl
 <the-demonstration-173>
 Write $H$ for $not upright(P r o v)\(ceil.l G ceil.r\)$, so the fixed point reads
 
-#figure($ S tack.r G arrow.l.r H . $, alt: "A formal system that is consistent and strong enough for arithmetic cannot prove, using only its own axioms, that it is consistent.", supplement: none)
+#figure($ S tack.r G arrow.l.r H . $, alt: "S proves that the Gödel sentence G is equivalent to the statement that G is not provable in S.", supplement: none)
 
 Step one. By $D_1$ and $D_3$, $S$ proves that a proof of $G$ yields a proof of $H$. By $D_2$, it also proves that a proof of $G$ yields a proof of $upright(P r o v)\(ceil.l G ceil.r\)$. But $H$ denies that a proof of $G$ exists, so applying $D_3$ to the tautology $H arrow.r\(not H arrow.r tack.t\)$ turns the pair into a proof of $tack.t$:
 
-#figure($ S tack.r upright(P r o v)\(ceil.l G ceil.r\)arrow.r upright(P r o v)\(ceil.l tack.t ceil.r\). $, alt: "S proves that the Gödel sentence G is equivalent to the statement that G is not provable in S.", supplement: none)
+#figure($ S tack.r upright(P r o v)\(ceil.l G ceil.r\)arrow.r upright(P r o v)\(ceil.l tack.t ceil.r\). $, alt: "S proves that if G is provable, then a contradiction is provable.", supplement: none)
 
 Step two. Contraposition gives $S tack.r upright(C o n)\(S\)arrow.r not upright(P r o v)\(ceil.l G ceil.r\)$, and the fixed point turns the consequent into $G$. So $S tack.r upright(C o n)\(S\)arrow.r G$.
 
@@ -12100,9 +11992,7 @@ What the theorem rules out is one kind of argument: one that uses the axioms of 
 
 == 175. Kolmogorov complexity
 <w175>
-#quote(block: true)[
-#emph[K(x)=length of shortest program producing x]
-]
+#figure($ K\(x\)= min { ell\(p\): U\(p\)= x } $, alt: "The Kolmogorov complexity of a string is the length, in bits, of the shortest program that prints the string and then halts.", supplement: none)
 
 === The wonder
 <the-wonder-174>
@@ -12116,7 +12006,7 @@ The source line is a definition, not a theorem, and its wording hides two commit
 
 The definition is not absolute. Changing the machine changes $K$ by at most an additive constant, and the constant depends on the two machines rather than on $x$:
 
-#figure($ lr(|K_U \( x \) - K_V \( x \)|) lt.eq c_(U\,V) . $, alt: "The Kolmogorov complexity of a string is the length, in bits, of the shortest program that prints the string and then halts.", supplement: none)
+#figure($ lr(|K_U \( x \) - K_V \( x \)|) lt.eq c_(U\,V) . $, alt: "For any two universal machines, there is a constant depending only on the machines such that the complexity values they assign to the same string differ by at most that constant.", supplement: none)
 
 That is the invariance theorem, and it is a theorem. It licenses statements such as “$K\(x\)$ is about $n$”: the claim holds up to a fixed constant, a rounding error for long strings.
 
@@ -12152,7 +12042,7 @@ The same counting, read backwards, gives uncomputability. If $K$ were computable
 <the-demonstration-174>
 Take $n = 10$ and $c = 3$. The programs of length below seven bits number $1 + 2 + 4 + dots.h.c + 64 = 127$. There are $2^10 = 1024$ strings of length ten, so at most $127$ of them have $K lt.eq 6$. The remaining $897$ have $K gt.eq 7$. The bound is general:
 
-#figure($ lr(|{ x in { 0 \, 1 }^n : K \( x \) < n - c }|) lt.eq 2^(n - c) - 1 . $, alt: "For any two universal machines, there is a constant depending only on the machines such that the complexity values they assign to the same string differ by at most that constant.", supplement: none)
+#figure($ lr(|{ x in { 0 \, 1 }^n : K \( x \) < n - c }|) lt.eq 2^(n - c) - 1 . $, alt: "Fewer than two to the power n minus c strings of length n have complexity below n minus c; every other string of that length has complexity at least n minus c.", supplement: none)
 
 Concrete descriptions give the other side. The thousand-bit string of zeros is printed by a fifteen-character program that prints a thousand zeros, or $120$ bits, plus a fixed cost for the interpreter. So $K lt.eq 120 + c$, far below $1000$. No such description is available for a coin-toss string; the counting argument gives $K gt.eq 990$ for $1023$ of every $1024$ strings of length $1000$.
 
@@ -12256,9 +12146,7 @@ Differential equations describe how systems change. Their nonlinear forms reveal
 
 == 177. Picard--Lindelöf theorem
 <w177>
-#quote(block: true)[
-#emph[Lipschitz conditions ⇒ local existence and uniqueness]
-]
+#figure($ dot(x) = f\(t\,x\)\,med f med upright("Lipschitz") med arrow.r.double med exists ! thin x\(t\)\,med x\(t_0\)= x_0 $, alt: "If the rule for the slope varies continuously in time and does not change too quickly with the unknown, then one starting point yields exactly one solution, at least for a short while.", supplement: none)
 
 === The wonder
 <the-wonder-176>
@@ -12298,13 +12186,13 @@ Those dates need primary-source checks; the entry records the gap. What is not i
 <the-insight-176>
 The mechanism is a change of unknown. A continuous $y$ solves the initial value problem exactly when it satisfies the integral equation
 
-#figure($ T y\(t\)= y_0 + integral_(t_0)^t f #scale(x: 120%, y: 120%)[$\($] s\,y\(s\)#scale(x: 120%, y: 120%)[$\)$] thin d s . $, alt: "If the rule for the slope varies continuously in time and does not change too quickly with the unknown, then one starting point yields exactly one solution, at least for a short while.", supplement: none)
+#figure($ T y\(t\)= y_0 + integral_(t_0)^t f #scale(x: 120%, y: 120%)[$\($] s\,y\(s\)#scale(x: 120%, y: 120%)[$\)$] thin d s . $, alt: "T of y at t equals y zero plus the integral from t zero to t of f of s and y of s, with respect to s.", supplement: none)
 
 This is the fundamental theorem of calculus read backwards: differentiating returns $f$, evaluating at $t_0$ returns $y_0$. Solutions are fixed points of $T$.
 
 Compare two functions. For $t$ within $h$ of $t_0$,
 
-#figure($ \|T y\(t\)- T z\(t\)\|lt.eq integral_(t_0)^t #scale(x: 120%, y: 120%)[$\|$] f\(s\,y\(s\)\)- f\(s\,z\(s\)\)#scale(x: 120%, y: 120%)[$\|$] thin d s lt.eq L thin h thin parallel y - z parallel . $, alt: "T of y at t equals y zero plus the integral from t zero to t of f of s and y of s, with respect to s.", supplement: none)
+#figure($ \|T y\(t\)- T z\(t\)\|lt.eq integral_(t_0)^t #scale(x: 120%, y: 120%)[$\|$] f\(s\,y\(s\)\)- f\(s\,z\(s\)\)#scale(x: 120%, y: 120%)[$\|$] thin d s lt.eq L thin h thin parallel y - z parallel . $, alt: "The difference between T of y and T of z is at most L times h times the difference between y and z, in the uniform norm.", supplement: none)
 
 If $h < 1\/L$ the map shrinks uniform distances by a factor below one. Continuous functions on a closed interval form a complete metric space under the supremum norm, so Banach's principle gives exactly one fixed point. Existence and uniqueness arrive together, and the proof says how to find it: iterate.
 
@@ -13404,9 +13292,7 @@ The set is fixed by one inequality and one iteration. What remains open is not i
 
 == 192. KAM theorem
 <w192>
-#quote(block: true)[
-#emph[many invariant tori survive small perturbations]
-]
+#figure($ H = H_0 + epsilon.alt H_1 med arrow.r.double med upright("most invariant tori survive") $, alt: "A Hamiltonian system that is only slightly perturbed keeps most of its invariant tori, provided their frequencies avoid rational relations, so most of the regular motion survives.", supplement: none)
 
 === The wonder
 <the-wonder-191>
@@ -13440,13 +13326,13 @@ Moser's version required a high degree of smoothness, and reducing that requirem
 <the-insight-191>
 The obstruction is a division. To conjugate the perturbed flow to a linear flow on a torus, one solves a linear equation for the correction, mode by mode:
 
-#figure($ i\(k dot.op omega\)thin hat(u)_k = hat(f)_k\, $, alt: "A Hamiltonian system that is only slightly perturbed keeps most of its invariant tori, provided their frequencies avoid rational relations, so most of the regular motion survives.", supplement: none)
+#figure($ i\(k dot.op omega\)thin hat(u)_k = hat(f)_k\, $, alt: "The Hamiltonian of the perturbed system equals a function of the actions alone, plus the small parameter times a periodic function of the actions and angles.", supplement: none)
 
 so the correction has coefficient $hat(f)_k\/\(k dot.op omega\)$. When $k dot.op omega$ is small the division amplifies the error, and no bound on $f$ alone controls the result. This is the small-divisor problem, and it is why the naive expansion diverges.
 
 The Diophantine condition is exactly a lower bound on how small a denominator can get. It says the frequency vector is badly approximable by rational vectors:
 
-#figure($ \|k dot.op omega\|gt.eq frac(gamma, \|k\|^tau) #h(2em) upright("for every ") k eq.not 0 . $, alt: "The Hamiltonian of the perturbed system equals a function of the actions alone, plus the small parameter times a periodic function of the actions and angles.", supplement: none)
+#figure($ \|k dot.op omega\|gt.eq frac(gamma, \|k\|^tau) #h(2em) upright("for every ") k eq.not 0 . $, alt: "The absolute value of k dot omega is at least gamma divided by the norm of k to the power tau, for every nonzero integer vector k.", supplement: none)
 
 With that bound the correction grows at a controlled rate in $\|k\|$, and Newton's method can run: each step squares the error while shrinking the domain of analyticity slightly, and the loss is absorbed by taking $epsilon$ small enough. The frequencies satisfying the bound have full measure, which is where the positive-measure conclusion comes from.
 
@@ -13696,9 +13582,7 @@ The harmonic law is usually taught as a pattern that Newton explained. It is bet
 
 == 196. Conservation of energy
 <w196>
-#quote(block: true)[
-#emph[total energy = constant in an isolated system]
-]
+#figure($ frac(d E, d t) = 0 $, alt: "In an isolated system the total energy stays constant, though it may pass between motion, heat, chemical binding and field energy.", supplement: none)
 
 === The wonder
 <the-wonder-195>
@@ -13732,11 +13616,11 @@ The dates are standard and not yet checked against the recorded works.
 <the-insight-195>
 The mechanism is a multiplication. Take Newton's second law for one particle in one dimension, $m dot.double(x) = F\(x\)$, and multiply both sides by the velocity:
 
-#figure($ m dot(x) dot.double(x) = F\(x\)dot(x) . $, alt: "In an isolated system the total energy stays constant, though it may pass between motion, heat, chemical binding and field energy.", supplement: none)
+#figure($ m dot(x) dot.double(x) = F\(x\)dot(x) . $, alt: "The mass times the velocity times the acceleration equals the force at that position times the velocity.", supplement: none)
 
 The left side is a total derivative, $d\(1 / 2 m dot(x)^2\)\/d t$. That is where kinetic energy comes from: the derivative of ½v² is v times the acceleration. Integrate in time:
 
-#figure($ 1 / 2 m dot(x)^2 - 1 / 2 m dot(x)_0^2 = integral_(x_0)^x F\(s\)thin d s . $, alt: "The mass times the velocity times the acceleration equals the force at that position times the velocity.", supplement: none)
+#figure($ 1 / 2 m dot(x)^2 - 1 / 2 m dot(x)_0^2 = integral_(x_0)^x F\(s\)thin d s . $, alt: "One half m x-dot squared minus one half m x-dot-nought squared equals the integral of the force from x-nought to x.", supplement: none)
 
 If F is minus the gradient of a potential U, the integral is U(x₀) − U(x), and ½mẋ² + U(x) takes the same value at both ends. Two ideas do the work: the inertial term integrates to a function of speed, the force to a function of position. Where no such function exists --- friction, say --- the derivation stops: the energy has gone into microscopic motion the one-particle description left out.
 
@@ -13830,9 +13714,7 @@ Momentum conservation does not say that motion is indestructible. Two pucks can 
 
 == 198. Conservation of angular momentum
 <w198>
-#quote(block: true)[
-#emph[L = constant]
-]
+#figure($ frac(d L, d t) = 0 $, alt: "The total angular momentum of an isolated system, measured about a fixed point, does not change with time.", supplement: none)
 
 === The wonder
 <the-wonder-197>
@@ -13872,17 +13754,17 @@ The same fact appears in the Lagrangian language as a cyclic coordinate. If the 
 <the-demonstration-197>
 With no external torque, $I omega$ is fixed. Take the skater's moment of inertia about the vertical axis as $4.0$ kg m$""^2$ at an angular velocity of $2.0$ rad s$""^(- 1)$:
 
-#figure($ L = I_1 omega_1 = 4.0 times 2.0 = 8.0 med upright("kg m")^2 med upright("s")^(- 1) . $, alt: "The total angular momentum of an isolated system, measured about a fixed point, does not change with time.", supplement: none)
+#figure($ L = I_1 omega_1 = 4.0 times 2.0 = 8.0 med upright("kg m")^2 med upright("s")^(- 1) . $, alt: "L equals I one times omega one, which is four point zero times two point zero, which is eight point zero kilogram metre squared per second.", supplement: none)
 
 Drawing her arms in reduces the moment of inertia to $1.6$ kg m$""^2$, so
 
-#figure($ I_2 omega_2 = 1.6 thin omega_2 = 8.0 quad arrow.r.double quad omega_2 = 5.0 med upright("rad s")^(- 1) . $, alt: "L equals I one times omega one, which is four point zero times two point zero, which is eight point zero kilogram metre squared per second.", supplement: none)
+#figure($ I_2 omega_2 = 1.6 thin omega_2 = 8.0 quad arrow.r.double quad omega_2 = 5.0 med upright("rad s")^(- 1) . $, alt: "I two times omega two equals one point six times omega two, which equals eight point zero, so omega two is five point zero radians per second.", supplement: none)
 
 The rotation rate rises by the factor by which the moment of inertia fell. Angular momentum is conserved; kinetic energy is not. Rotational energy $1 / 2 I omega^2$ goes from $8.0$ J to $20.0$ J, an increase of $12$ J, supplied by the muscles as they pull the arms inward against the outward tendency of the rotating mass. The conservation law constrains the redistribution, not the energy budget.
 
 The orbital version is the same arithmetic. For a body of mass $m$ in a central field, the area swept per unit time is $1 / 2\|upright(bold(r)) times upright(bold(v))\|$, that is $\|upright(bold(L))\|\/\(2 m\)$. For the Earth, $r = 1.496 times 10^11$ m and $v = 2.978 times 10^4$ m s$""^(- 1)$ give $h = 4.455 times 10^15$ m$""^2$ s$""^(- 1)$ and
 
-#figure($ frac(d A, d t) = h / 2 = 2.23 times 10^15 med upright("m")^2 med upright("s")^(- 1)\, $, alt: "I two times omega two equals one point six times omega two, which equals eight point zero, so omega two is five point zero radians per second.", supplement: none)
+#figure($ frac(d A, d t) = h / 2 = 2.23 times 10^15 med upright("m")^2 med upright("s")^(- 1)\, $, alt: "The area swept per unit time equals h over two, which is two point two three times ten to the fifteenth square metres per second.", supplement: none)
 
 which over a sidereal year accumulates to $7.03 times 10^22$ m$""^2$, equal to $pi r^2$ to the accuracy of the figures used.
 
@@ -14124,9 +14006,7 @@ The equations do not add a force law or a conservation principle. They change wh
 
 == 202. Noether's theorem
 <w202>
-#quote(block: true)[
-#emph[continuous symmetry ⇒ conserved quantity]
-]
+#figure($ delta S = 0 med upright("under a continuous symmetry") med arrow.r.double med exists thin J : med frac(d J, d t) = 0 $, alt: "Every continuous symmetry of a physical system carries with it a conserved quantity.", supplement: none)
 
 === The wonder
 <the-wonder-201>
@@ -14202,7 +14082,7 @@ Noether's theorem changes the question from “what stays the same?” to “wha
 
 == 203. Maxwell's equations
 <w203>
-#figure($ nabla dot.op E = rho\/epsilon_0\,nabla dot.op B = 0\,nabla times E = - partial B\/partial t\,nabla times B = mu_0 J + mu_0 epsilon_0 partial E\/partial t $, alt: "The divergence of the electric field equals the charge density divided by the vacuum permittivity; the divergence of the magnetic field is zero; the curl of the electric field equals minus the rate of change of the magnetic field; and the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.", supplement: none)
+#figure($ nabla dot.op E = rho\/epsilon_0\,nabla dot.op B = 0\,nabla times E = - partial B\/partial t\,nabla times B = mu_0 J + mu_0 epsilon_0 partial E\/partial t $, alt: "First, the divergence of the electric field equals the charge density divided by the vacuum permittivity. Second, the divergence of the magnetic field is zero. Third, the curl of the electric field equals minus the rate of change of the magnetic field. Fourth, the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.", supplement: none)
 
 === The wonder
 <the-wonder-202>
@@ -15004,9 +14884,7 @@ Mass is the invariant length of the energy--momentum four-vector; energy and mom
 
 == 214. Equivalence principle
 <w214>
-#quote(block: true)[
-#emph[locally, uniform acceleration ≈ uniform gravity]
-]
+#figure($ m_i = m_g $, alt: "Locally, a uniform acceleration is indistinguishable from a uniform gravitational field, so no experiment confined to a small laboratory can tell the two apart.", supplement: none)
 
 === The wonder
 <the-wonder-213>
@@ -15048,13 +14926,13 @@ The second half of the insight is that the geometry must be curved. A single fre
 <the-demonstration-213>
 Take the lift seriously. A photon of frequency $nu$ is emitted at the floor and received at height $h$. In the freely falling frame the photon travels in a straight line at $c$ while the receiver accelerates upward at $g$. The flight takes $t approx h\/c$, so at reception the receiver moves at $v = g t = g h\/c$ away from the point of emission. The Doppler shift for a receding receiver is $Delta nu\/nu = - v\/c$, hence
 
-#figure($ frac(Delta nu, nu) = - frac(g h, c^2) = - frac(Delta Phi, c^2) . $, alt: "Locally, a uniform acceleration is indistinguishable from a uniform gravitational field, so no experiment confined to a small laboratory can tell the two apart.", supplement: none)
+#figure($ frac(Delta nu, nu) = - frac(g h, c^2) = - frac(Delta Phi, c^2) . $, alt: "The fractional change in frequency equals minus gravity times height divided by the speed of light squared, which equals minus the change in gravitational potential divided by the speed of light squared.", supplement: none)
 
 For the $22.5 med upright(m)$ tower used in the Pound--Rebka experiment, $g = 9.81 med upright(m thin s^(- 2))$ gives $Delta nu\/nu = 2.46 times 10^(- 15)$. At the $14.4 med upright(k e V)$ gamma-ray line of iron-57 that is a shift of $3.5 times 10^(- 11) med upright(e V)$, or $8.5 med upright(k H z)$: small, and measured.
 
 The same principle predicts the bending of light by the Sun, but only half of it. A photon passing at distance $R$ falls for a time of order $R\/c$ and acquires a transverse velocity of order $\(G M\/R^2\)\(R\/c\)= G M\/\(R c\)$\; the deflection is twice that,
 
-#figure($ Delta theta = frac(2 G M, R c^2) = 0.88 med upright("arcseconds")\, $, alt: "The fractional change in frequency equals minus gravity times height divided by the speed of light squared, which equals minus the change in gravitational potential divided by the speed of light squared.", supplement: none)
+#figure($ Delta theta = frac(2 G M, R c^2) = 0.88 med upright("arcseconds")\, $, alt: "The deflection predicted by the equivalence principle alone is twice the gravitational constant times the solar mass divided by the solar radius times the speed of light squared, which is zero point eight eight arcseconds; the full theory gives one point seven five arcseconds.", supplement: none)
 
 whereas the full theory gives $4 G M\/\(R c^2\)= 1.75$ arcseconds, because spatial curvature contributes as much as the time effect. The eclipse measurements of 1919 were consistent with the larger value. The principle fixes the form of the effect, not its size: a metric theory can satisfy it and still differ by a factor of two.
 
@@ -15286,9 +15164,7 @@ The formula equates a mass with a length, and the length is the scale at which t
 
 == 218. Gravitational time dilation
 <w218>
-#quote(block: true)[
-#emph[clocks deeper in gravity run slower relative to distant clocks]
-]
+#figure($ Delta tau = sqrt(1 - r_s / r) med Delta t $, alt: "A clock held deeper in a gravitational field records fewer seconds than a clock held farther out, by a factor equal to the square root of one minus the Schwarzschild radius divided by its radial coordinate.", supplement: none)
 
 === The wonder
 <the-wonder-217>
@@ -15298,9 +15174,9 @@ That a table is enough to change that rate is the content of the statement. The 
 
 === The expression
 <the-expression-217>
-The canonical expression is a verbal proposition, not a formula, and it needs a metric before it can be calculated. Stated carefully: for observers held at fixed position in a stationary field, the ratio of their proper times between two events is the square root of the ratio of the $g_(t t)$ components of the metric at their two locations. In the Schwarzschild geometry this becomes
+The imported source is a verbal proposition; the display above is the stationary-field form, and it needs a metric before it can be calculated. Stated carefully: for observers held at fixed position in a stationary field, the ratio of their proper times between two events is the square root of the ratio of the $g_(t t)$ components of the metric at their two locations. In the Schwarzschild geometry this becomes
 
-#figure($ Delta tau = sqrt(1 - r_s / r) thick Delta t\, $, alt: "A clock held deeper in a gravitational field records fewer seconds than a clock held farther out, by a factor equal to the square root of one minus the Schwarzschild radius divided by its radial coordinate.", supplement: none)
+#figure($ Delta tau = sqrt(1 - r_s / r) thick Delta t\, $, alt: "The proper time interval equals the coordinate time interval times the square root of one minus r sub s over r.", supplement: none)
 
 with $t$ the time of a distant observer. The proposition quantifies over pairs of observers. It assigns no rate to a place on its own, because a rate must be relative to something.
 
@@ -15332,7 +15208,7 @@ The global statement is the integral of that local one. The metric's $g_(t t)$ c
 <the-demonstration-217>
 Take the laboratory first. Over a height $h$ the fractional frequency shift is
 
-#figure($ frac(Delta nu, nu) = frac(g h, c^2) = frac(9.80665 times 22.5, 8.98755 times 10^16) = 2.455 times 10^(- 15)\, $, alt: "The proper time interval equals the coordinate time interval times the square root of one minus r sub s over r.", supplement: none)
+#figure($ frac(Delta nu, nu) = frac(g h, c^2) = frac(9.80665 times 22.5, 8.98755 times 10^16) = 2.455 times 10^(- 15)\, $, alt: "The fractional frequency shift equals g h divided by c squared, which for a height of twenty-two point five metres is two point four five five times ten to the minus fifteen.", supplement: none)
 
 which is the quantity Pound and Rebka set out to measure; their result agreed with it to about ten per cent. For a height of one metre the shift is $1.09 times 10^(- 16)$, and integrated over a year that is $3.4$ nanoseconds. This is why optical clocks can now detect a change of height of a few centimetres in a few hours.
 
@@ -15356,9 +15232,7 @@ The statement is not that time slows down. It is that two clocks compared across
 
 == 219. Gravitational waves
 <w219>
-#quote(block: true)[
-#emph[ripples in spacetime curvature propagate at c]
-]
+#figure($ square.stroked thin macron(h)_(mu nu) = - frac(16 pi G, c^4) T_(mu nu) $, alt: "Disturbances in the curvature of spacetime travel outward from an accelerating asymmetric mass at the speed of light, and stretch and squeeze free bodies as they pass.", supplement: none)
 
 === The wonder
 <the-wonder-218>
@@ -15370,7 +15244,7 @@ That is the scale at which gravity became audible. The waves are not vibrations 
 <the-expression-218>
 The canonical expression is a proposition about a speed, and its content is that the propagation speed is exactly the constant $c$ already present in the metric. It is not an independent postulate. Linearise the field equations about flat spacetime, write $g_(mu nu) = eta_(mu nu) + h_(mu nu)$ with $\|h\|$ small, and impose the Lorenz condition $partial^mu macron(h)_(mu nu) = 0$. What remains is a wave equation,
 
-#figure($ square.stroked thin macron(h)_(mu nu) = - frac(16 pi G, c^4) T_(mu nu)\, $, alt: "Disturbances in the curvature of spacetime travel outward from an accelerating asymmetric mass at the speed of light, and stretch and squeeze free bodies as they pass.", supplement: none)
+#figure($ square.stroked thin macron(h)_(mu nu) = - frac(16 pi G, c^4) T_(mu nu)\, $, alt: "The d’Alembertian of the trace-reversed metric perturbation equals minus sixteen pi G over the fourth power of c, times the stress-energy tensor.", supplement: none)
 
 where $square.stroked = - partial^2\/c^2 partial t^2 + nabla^2$.
 
@@ -15404,7 +15278,7 @@ Substitute a plane wave, $macron(h)_(mu nu) = A_(mu nu) e^(i\(k z - omega t\))$,
 
 For a circular binary the quadrupole formula gives a sweep rate
 
-#figure($ frac(d f, d t) = 96 / 5 pi^(8\/3) (frac(G M_c, c^3))^(5\/3) f^(11\/3)\, $, alt: "The d’Alembertian of the trace-reversed metric perturbation equals minus sixteen pi G over the fourth power of c, times the stress-energy tensor.", supplement: none)
+#figure($ frac(d f, d t) = 96 / 5 pi^(8\/3) (frac(G M_c, c^3))^(5\/3) f^(11\/3)\, $, alt: "The time derivative of the frequency equals ninety-six fifths times pi to the eight thirds, times G times the chirp mass over c cubed to the five thirds, times the frequency to the eleven thirds.", supplement: none)
 
 which is steep. Take the masses reported for the 2015 event, 36 and 29 solar masses, which give $M_c = 28.1$ solar masses. At $35$ Hz the formula gives $69$ Hz per second; at $250$ Hz it gives $9.3 times 10^4$ Hz per second. The time from 35 Hz to merger is $0.19$ s, and the observed signal swept that band in about $0.2$ s. The agreement is the check: the sweep rate measures the chirp mass, not the individual masses.
 
@@ -15412,7 +15286,7 @@ Integrating the quadrupole power over the same band gives $2.3$ solar masses of 
 
 The strain follows from the same calculation,
 
-#figure($ h approx 4 / r (frac(G M_c, c^2))^(5\/3) (frac(pi f, c))^(2\/3)\, $, alt: "The time derivative of the frequency equals ninety-six fifths times pi to the eight thirds, times G times the chirp mass over c cubed to the five thirds, times the frequency to the eleven thirds.", supplement: none)
+#figure($ h approx 4 / r (frac(G M_c, c^2))^(5\/3) (frac(pi f, c))^(2\/3)\, $, alt: "The strain amplitude is approximately four over the distance, times G times the chirp mass over c squared to the five thirds, times pi times the frequency over c to the two thirds.", supplement: none)
 
 which gives $3 times 10^(- 21)$ at $250$ Hz for a distance of $410$ Mpc. The amplitude recovered from the data was about $1 times 10^(- 21)$. The factor of three is orientation and convention, not disagreement.
 
@@ -16226,9 +16100,7 @@ The relation does not say that measurement disturbs a particle. It says that the
 
 == 232. Pauli exclusion principle
 <w232>
-#quote(block: true)[
-#emph[no two identical fermions share the same complete quantum state]
-]
+#figure($ Psi\(dots.h\,x_i\,dots.h\,x_j\,dots.h\)= - Psi\(dots.h\,x_j\,dots.h\,x_i\,dots.h\) $, alt: "No two identical fermions may occupy the same complete quantum state, where a complete state specifies every quantum number of the particle, including its spin projection.", supplement: none)
 
 === The wonder
 <the-wonder-231>
@@ -16272,7 +16144,7 @@ The determinant also explains correlations that appear without interaction. Expa
 <the-demonstration-231>
 Start with two particles in one-particle states $phi.alt_a$ and $phi.alt_b$, and antisymmetrise:
 
-#figure($ psi\(x_1\,x_2\)= 1 / sqrt(2) #scale(x: 120%, y: 120%)[$\($] phi.alt_a\(x_1\)phi.alt_b\(x_2\)- phi.alt_b\(x_1\)phi.alt_a\(x_2\)#scale(x: 120%, y: 120%)[$\)$] . $, alt: "No two identical fermions may occupy the same complete quantum state, where a complete state specifies every quantum number of the particle, including its spin projection.", supplement: none)
+#figure($ psi\(x_1\,x_2\)= 1 / sqrt(2) #scale(x: 120%, y: 120%)[$\($] phi.alt_a\(x_1\)phi.alt_b\(x_2\)- phi.alt_b\(x_1\)phi.alt_a\(x_2\)#scale(x: 120%, y: 120%)[$\)$] . $, alt: "The two-particle wavefunction equals one over the square root of two, times the product of phi a at x one and phi b at x two, minus the product of phi b at x one and phi a at x two.", supplement: none)
 
 If $a = b$ the two terms are equal and $psi = 0$ everywhere: a state with both particles in the same one-particle state does not exist. If $a eq.not b$ the state is normalised, and exchanging $x_1$ with $x_2$ multiplies it by $- 1$.
 
@@ -16298,9 +16170,7 @@ The rule is a sign. Nothing in it pushes or pulls, and no force appears in its s
 
 == 233. Spin--statistics theorem
 <w233>
-#quote(block: true)[
-#emph[integer spin ⇒ bosons; half-integer spin ⇒ fermions]
-]
+#figure($ upright("exchange phase") =\(- 1\)^(2 s) $, alt: "Particles with integer spin are bosons, and particles with half-integer spin are fermions, so the spin of a particle fixes whether it obeys the exclusion principle.", supplement: none)
 
 === The wonder
 <the-wonder-232>
@@ -16310,7 +16180,7 @@ Relativity ties them together. In a Lorentz-invariant theory with positive energ
 
 === The expression
 <the-expression-232>
-The expression is a verbal proposition with two implications: integer spin implies bosonic statistics, and half-integer spin implies fermionic statistics. It is a theorem of relativistic quantum field theory, not a definition, although every known particle conforms to it.
+The imported source is a verbal proposition with two implications: integer spin implies bosonic statistics, and half-integer spin implies fermionic statistics. The display above writes both as a single exchange phase. It is a theorem of relativistic quantum field theory, not a definition, although every known particle conforms to it.
 
 The assumptions belong in the statement. Spacetime is four-dimensional Minkowski space. The theory is Lorentz invariant, its energy is bounded below, and fields commute or anticommute at spacelike separation, the condition that makes causal propagation possible. The particle is described by a field of definite spin, and the vacuum is invariant under the Lorentz group. Remove any assumption and the conclusion can fail: in two spatial dimensions, particles of intermediate statistics exist.
 
@@ -16344,7 +16214,7 @@ Begin with the exchange operator. Exchanging two identical particles twice is th
 
 Spin supplies the sign in a worked case. Two spin-½ particles have four spin states. The triplet
 
-#figure($ \|arrow.t arrow.t chevron.r\,#h(2em) 1 / sqrt(2) #scale(x: 120%, y: 120%)[$\($]\|arrow.t arrow.b chevron.r +\|arrow.b arrow.t chevron.r #scale(x: 120%, y: 120%)[$\)$]\,#h(2em)\|arrow.b arrow.b chevron.r $, alt: "Particles with integer spin are bosons, and particles with half-integer spin are fermions, so the spin of a particle fixes whether it obeys the exclusion principle.", supplement: none)
+#figure($ \|arrow.t arrow.t chevron.r\,#h(2em) 1 / sqrt(2) #scale(x: 120%, y: 120%)[$\($]\|arrow.t arrow.b chevron.r +\|arrow.b arrow.t chevron.r #scale(x: 120%, y: 120%)[$\)$]\,#h(2em)\|arrow.b arrow.b chevron.r $, alt: "The three triplet spin states are up up, the symmetric combination of up down and down up, and down down; each is unchanged by exchange.", supplement: none)
 
 is symmetric under exchange, and the singlet $1 / sqrt(2)\(\|arrow.t arrow.b chevron.r -\|arrow.b arrow.t chevron.r\)$ is antisymmetric. The count is $3 + 1 = 4$, and exactly one state changes sign.
 
@@ -16352,7 +16222,7 @@ The hydrogen molecule makes the sign visible in a spectrum. The two protons are 
 
 The rotational spacing follows from the moment of inertia. For H$""_2$ the internuclear distance is about $0.74$ ångström and the reduced mass is half the proton mass, $8.36 times 10^(- 28)$ kilogram. Then $I = mu r^2 = 4.58 times 10^(- 48)$ kilogram metre squared, and
 
-#figure($ E_1 - E_0 = ℏ^2 / I = 2.43 times 10^(- 21) med upright("joule") = 15.2 med upright("millielectronvolts")\, $, alt: "The three triplet spin states are up up, the symmetric combination of up down and down up, and down down; each is unchanged by exchange.", supplement: none)
+#figure($ E_1 - E_0 = ℏ^2 / I = 2.43 times 10^(- 21) med upright("joule") = 15.2 med upright("millielectronvolts")\, $, alt: "The first rotational excitation energy of the hydrogen molecule equals h bar squared divided by the moment of inertia, which is 2.43 times ten to the minus twenty-one joule, or 15.2 millielectronvolts.", supplement: none)
 
 about $176$ kelvin when divided by Boltzmann's constant. The gap is small enough to be thermally populated at room temperature, which is why the two species interconvert slowly and why the conversion releases heat when liquid hydrogen is prepared.
 
@@ -16444,9 +16314,7 @@ The equation is often presented as a triumph of ingenuity. It is better read as 
 
 == 235. Antimatter prediction
 <w235>
-#quote(block: true)[
-#emph[negative-energy solutions ⇒ antiparticles]
-]
+#figure($ E = plus.minus sqrt(p^2 c^2 + m^2 c^4) $, alt: "Every solution of the Dirac equation with negative energy corresponds to an antiparticle with the same mass as the original particle and the opposite electric charge.", supplement: none)
 
 === The wonder
 <the-wonder-234>
@@ -16494,7 +16362,7 @@ The gap has a physical consequence. A photon with energy at least $2 m c^2$ can 
 
 The charge follows from a symmetry of the equation. If $psi$ satisfies the Dirac equation in a potential $A_mu$, then
 
-#figure($ psi_c = i gamma^2 psi^(*) $, alt: "Every solution of the Dirac equation with negative energy corresponds to an antiparticle with the same mass as the original particle and the opposite electric charge.", supplement: none)
+#figure($ psi_c = i gamma^2 psi^(*) $, alt: "The charge-conjugate spinor equals i times gamma two times the complex conjugate of psi, and it solves the Dirac equation with the sign of the electromagnetic potential reversed.", supplement: none)
 
 satisfies the same equation with $A_mu$ replaced by $- A_mu$. The key identity is $gamma^2 gamma^(mu *) = - gamma^mu gamma^2$. The conjugate spinor therefore has the same mass and the opposite coupling to the electromagnetic field: an antiparticle.
 
@@ -16598,9 +16466,7 @@ The sum over paths is sometimes described as a particle taking every route at on
 
 == 237. Bell's theorem
 <w237>
-#quote(block: true)[
-#emph[quantum correlations can violate Bell inequalities]
-]
+#figure($ lr(|E \( a \, b \) + E \( a \, b' \) + E \( a' \, b \) - E \( a' \, b' \)|) lt.eq 2 $, alt: "Quantum correlations can violate Bell inequalities: no local hidden-variable model reproduces all the predictions of quantum mechanics.", supplement: none)
 
 === The wonder
 <the-wonder-236>
@@ -16712,9 +16578,7 @@ The extra term changes what a field is. In electrodynamics a field propagates th
 
 == 239. Higgs mechanism
 <w239>
-#quote(block: true)[
-#emph[spontaneous symmetry breaking + Higgs field ⇒ masses]
-]
+#figure($ M = g thin chevron.l phi.alt chevron.r $, alt: "Spontaneous symmetry breaking in a gauge theory with a scalar field gives the gauge bosons mass, because the vacuum chooses a direction and the would-be Goldstone modes become their longitudinal polarisations.", supplement: none)
 
 === The wonder
 <the-wonder-238>
@@ -16744,11 +16608,11 @@ Goldstone's theorem says that a spontaneously broken continuous global symmetry 
 <the-demonstration-238>
 In the abelian model a complex scalar of charge one couples to a $U\(1\)$ field. Its potential is
 
-#figure($ V\(phi.alt\)= mu^2\|phi.alt\|^2 + lambda\|phi.alt\|^4\,#h(2em)\|phi.alt\|_min = v / sqrt(2)\,#h(2em) v = sqrt(- mu^2 / lambda) . $, alt: "Spontaneous symmetry breaking in a gauge theory with a scalar field gives the gauge bosons mass, because the vacuum chooses a direction and the would-be Goldstone modes become their longitudinal polarisations.", supplement: none)
+#figure($ V\(phi.alt\)= mu^2\|phi.alt\|^2 + lambda\|phi.alt\|^4\,#h(2em)\|phi.alt\|_min = v / sqrt(2)\,#h(2em) v = sqrt(- mu^2 / lambda) . $, alt: "The potential is mu squared times the modulus of phi squared, plus lambda times the modulus of phi to the fourth. Its minimum sits at the modulus of phi equal to v over root two, with v equal to the square root of minus mu squared over lambda.", supplement: none)
 
 Write $phi.alt =\(v + rho\)e^(i xi)\/sqrt(2)$. The kinetic term $\|D_mu phi.alt\|^2$ contains $1 / 2\(g v\)^2 A_mu A^mu$, so the gauge boson acquires mass $g v$\; the phase $xi$ drops out of the potential and supplies the longitudinal polarisation; the radial field $rho$ has mass $sqrt(2 lambda) thin v$. The same algebra, with the doublet normalisation of the electroweak theory, produces the factor of two in $m_W = g v\/2$. The numbers then follow from measured masses, in a reconstruction rather than a prediction. The Fermi constant gives $v = 246.22$ GeV. The measured $W$ mass, 80.377 GeV, gives $g = 2 m_W\/v = 0.6529$. The measured $Z$ mass, 91.188 GeV, fixes $g' = 0.3498$ through the neutral mass matrix
 
-#figure($ cal(M)^2 = v^2 / 4 mat(delim: "(", g^2, - g g'; - g g', g^(' 2))\, $, alt: "The potential is mu squared times the modulus of phi squared, plus lambda times the modulus of phi to the fourth. Its minimum sits at the modulus of phi equal to v over root two, with v equal to the square root of minus mu squared over lambda.", supplement: none)
+#figure($ cal(M)^2 = v^2 / 4 mat(delim: "(", g^2, - g g'; - g g', g^(' 2))\, $, alt: "The mass-squared matrix is v squared over four times the two-by-two matrix with entries g squared, minus g g prime, minus g g prime and g prime squared. Its eigenvalues are the Z mass squared and zero.", supplement: none)
 
 whose eigenvalues are $8315.178$ and $0$ GeV²: the $Z$ at 91.188 GeV and a photon that stays massless because the determinant vanishes. The measured Higgs mass, 125.25 GeV, gives $lambda = m_h^2\/\(2 v^2\)= 0.1294$ and $mu^2 = - lambda v^2 = -\(88.57 med upright("GeV")\)^2$, so the potential at its minimum is $- 1.189 times 10^8$ GeV⁴. The second derivative of the potential at that minimum is $2 lambda v^2$, which is exactly $m_h^2$: the measured scalar mass and the measured $v$ leave no freedom in $lambda$. The count of degrees of freedom is four before and four after: two polarisations plus two scalar components become three plus one.
 
@@ -16966,9 +16830,7 @@ The first law settles the arithmetic of energy and refuses to say which way a pr
 
 == 243. Second law of thermodynamics
 <w243>
-#quote(block: true)[
-#emph[ΔS ≥ 0 for an isolated system]
-]
+#figure($ Delta S gt.eq 0 $, alt: "For an isolated system the change in entropy is greater than or equal to zero, and it is zero only for a reversible process.", supplement: none)
 
 === The wonder
 <the-wonder-242>
@@ -16978,7 +16840,7 @@ The appearance is the point. The law is not a microscopic rule but a statement a
 
 === The expression
 <the-expression-242>
-The expression is a verbal proposition: an inequality quantifying over systems, processes and times. For any isolated system, the entropy of its final equilibrium state is never less than the entropy of its initial state. “Isolated” means that no heat, no work and no matter cross the boundary. Equality holds for a reversible process, the inequality is strict for an irreversible one, and a decrease is excluded.
+The imported source is a verbal proposition: an inequality quantifying over systems, processes and times. The display above states it in symbols. For any isolated system, the entropy of its final equilibrium state is never less than the entropy of its initial state. “Isolated” means that no heat, no work and no matter cross the boundary. Equality holds for a reversible process, the inequality is strict for an irreversible one, and a decrease is excluded.
 
 It is not a theorem of mechanics, and it is not an identity. It is an empirical law, derivable from statistical assumptions about initial conditions and about the size of the system, but not from Newton's equations alone. It is also a statement about isolated systems. A refrigerator, a growing crystal and a living organism all lower their own entropy while raising the entropy of everything else.
 
@@ -17010,13 +16872,13 @@ Then counting does the rest. Ask for the fraction of a gas's microstates in whic
 <the-demonstration-242>
 Mix one kilogram of water at $373$ K with one kilogram at $273$ K in an insulated vessel. Equal masses and equal specific heats give a final temperature of $323$ K. With $c = 4184$ joules per kilogram per kelvin,
 
-#figure($ Delta S = m c ln T_f / T_h + m c ln T_f / T_c = 4184 (ln 323 / 373 + ln 323 / 273) = + 101 med upright("J K")^(- 1) . $, alt: "For an isolated system the change in entropy is greater than or equal to zero, and it is zero only for a reversible process.", supplement: none)
+#figure($ Delta S = m c ln T_f / T_h + m c ln T_f / T_c = 4184 (ln 323 / 373 + ln 323 / 273) = + 101 med upright("J K")^(- 1) . $, alt: "The entropy change of the mixed water equals two terms, one for each kilogram, each the mass times the specific heat times the logarithm of the final temperature over its starting temperature, giving plus 101 joules per kelvin.", supplement: none)
 
 Positive, as required. The reverse change --- $101$ joules per kelvin vanishing from an insulated vessel --- is not forbidden by mechanics, only by counting. The number also has a price: at an ambient $293$ K, separating the two kilograms again costs at least $T Delta S = 293 times 101 = 29.7$ kilojoules of work. That is the second law presented as an industrial bill.
 
 Now the counting. Take $N = 1000$ two-state units with no energy difference, so that every microstate is equally likely. Arrangements with 500 units in the first state outnumber those with 600 by a factor of about five hundred million:
 
-#figure($ frac(Omega\(500\), Omega\(600\)) = e^20.1 approx 5.4 times 10^8 . $, alt: "The entropy change of the mixed water equals two terms, one for each kilogram, each the mass times the specific heat times the logarithm of the final temperature over its starting temperature, giving plus 101 joules per kelvin.", supplement: none)
+#figure($ frac(Omega\(500\), Omega\(600\)) = e^20.1 approx 5.4 times 10^8 . $, alt: "The ratio of arrangements with 500 of 1000 units in the first state to those with 600 is e to the power 20.1, about 5.4 times 10 to the eighth.", supplement: none)
 
 The entropy difference is $- 20.1 thin k_B$, small per unit and decisive in total. At $N = 10^24$ the same imbalance carries a factor of order $e^(- 2 times 10^22)$, which is why a gas does not gather in one corner of its box and stay there.
 
@@ -17324,9 +17186,7 @@ A poker and a star obey the same four symbols, and the constant between them can
 
 == 248. Fluctuation--dissipation theorem
 <w248>
-#quote(block: true)[
-#emph[equilibrium fluctuations ↔ linear response]
-]
+#figure($ S\(omega\)= 2 k_B T thin "Re" chi\(omega\) $, alt: "The spontaneous fluctuations of a system in thermal equilibrium determine how strongly it responds to a small external force, both being fixed by the temperature of the bath.", supplement: none)
 
 === The wonder
 <the-wonder-247>
@@ -17362,11 +17222,11 @@ Einstein had one relation for one system, Nyquist another for a different one, a
 <the-insight-247>
 Both sides of the theorem are the same derivative. Put the system in a bath at temperature $T$ and add a steady force $F$ coupled to $x$. The partition function becomes a function of $F$, and its derivatives give the mean and the variance:
 
-#figure($ chevron.l x chevron.r = 1 / beta frac(partial ln Z, partial F)\,#h(2em) chevron.l x^2 chevron.r - chevron.l x chevron.r^2 = 1 / beta^2 frac(partial^2 ln Z, partial F^2) . $, alt: "The spontaneous fluctuations of a system in thermal equilibrium determine how strongly it responds to a small external force, both being fixed by the temperature of the bath.", supplement: none)
+#figure($ chevron.l x chevron.r = 1 / beta frac(partial ln Z, partial F)\,#h(2em) chevron.l x^2 chevron.r - chevron.l x chevron.r^2 = 1 / beta^2 frac(partial^2 ln Z, partial F^2) . $, alt: "The mean of x equals one over beta times the derivative of the logarithm of Z with respect to F, and the variance of x equals one over beta squared times the second derivative of that logarithm.", supplement: none)
 
 Differentiate the first relation once more and the second derivative appears in both places:
 
-#figure($ chi = frac(partial chevron.l x chevron.r, partial F) = 1 / beta frac(partial^2 ln Z, partial F^2) = beta (chevron.l x^2 chevron.r - chevron.l x chevron.r^2) . $, alt: "The mean of x equals one over beta times the derivative of the logarithm of Z with respect to F, and the variance of x equals one over beta squared times the second derivative of that logarithm.", supplement: none)
+#figure($ chi = frac(partial chevron.l x chevron.r, partial F) = 1 / beta frac(partial^2 ln Z, partial F^2) = beta (chevron.l x^2 chevron.r - chevron.l x chevron.r^2) . $, alt: "The susceptibility equals the derivative of the mean of x with respect to F, which equals one over beta times the second derivative of the logarithm of Z, which equals beta times the variance of x.", supplement: none)
 
 That is the static theorem in one line. The fluctuation is a second derivative of a generating function and the response is the same second derivative, so the two cannot be independent. Nothing in the argument refers to water, photons or electrons, which is why one identity covers traps and resistors alike.
 
@@ -17374,7 +17234,7 @@ That is the static theorem in one line. The fluctuation is a second derivative o
 <the-demonstration-247>
 Take a bead in a harmonic trap of stiffness $k$, so the energy is $1 / 2 k x^2$. The Boltzmann distribution gives a Gaussian with variance
 
-#figure($ chevron.l x^2 chevron.r = frac(k_B T, k) . $, alt: "The susceptibility equals the derivative of the mean of x with respect to F, which equals one over beta times the second derivative of the logarithm of Z, which equals beta times the variance of x.", supplement: none)
+#figure($ chevron.l x^2 chevron.r = frac(k_B T, k) . $, alt: "The variance of x in a harmonic trap equals k T divided by the trap stiffness k.", supplement: none)
 
 A steady force $F$ shifts the trap minimum by $F\/k$, so $chevron.l x chevron.r = F\/k$ and $chi = 1\/k$. Multiplying, $k_B T chi = k_B T\/k$, which is the variance. The identity holds exactly here because the energy is quadratic and the response is linear for every force, not merely small ones.
 
@@ -17382,7 +17242,7 @@ Put in numbers for an optical trap with $k = 1$ pN µm⁻¹, that is $10^(- 3)$ 
 
 The frequency-dependent form extends the bookkeeping to dynamics:
 
-#figure($ S_x\(omega\)= frac(2 k_B T, omega) "Im" chi\(omega\). $, alt: "The variance of x in a harmonic trap equals k T divided by the trap stiffness k.", supplement: none)
+#figure($ S_x\(omega\)= frac(2 k_B T, omega) "Im" chi\(omega\). $, alt: "The power spectrum of x at angular frequency omega equals two k T over omega, times the imaginary part of the susceptibility at that frequency.", supplement: none)
 
 For an overdamped bead the susceptibility falls away above a corner frequency set by $k\/gamma$, and integrating $S_x$ over all frequencies returns $k_B T\/k$, the same variance. The dynamics redistributes the noise across frequencies but cannot change its total.
 
@@ -17686,9 +17546,7 @@ An identity is not an explanation. The Price equation says exactly where to look
 
 == 253. Nash equilibrium
 <w253>
-#quote(block: true)[
-#emph[no player can improve by unilateral deviation]
-]
+#figure($ u_i\(s\)med gt.eq med u_i\(s_(- i)\,thin s'_i\)quad forall i\,med forall s'_i $, alt: "A profile of strategies is a Nash equilibrium when, for every player, no alternative strategy available to that player yields a higher payoff once the choices of all the other players are held fixed.", supplement: none)
 
 === The wonder
 <the-wonder-252>
@@ -17700,7 +17558,7 @@ Weakness of that kind usually kills a definition. Here it is the source of the i
 <the-expression-252>
 The source string names a property rather than a quantity. Fix a game, a player $i$, and a profile $s$ assigning one choice to each player. The profile is an equilibrium when, for every $i$ and every alternative $s'_i$ available to that player,
 
-#figure($ u_i\(s\)thick gt.eq thick u_i\(s_(- i)\,thin s'_i\)\, $, alt: "A profile of strategies is a Nash equilibrium when, for every player, no alternative strategy available to that player yields a higher payoff once the choices of all the other players are held fixed.", supplement: none)
+#figure($ u_i\(s\)thick gt.eq thick u_i\(s_(- i)\,thin s'_i\)\, $, alt: "For every player i and every alternative strategy s i prime, the payoff to i from the profile s is at least the payoff from the profile in which i alone switches to s i prime, with everyone else unchanged.", supplement: none)
 
 with $s_(- i)$ the choices of everyone except $i$. The comparison is made one player at a time, and inside each comparison everyone else is held fixed; a coalition that would gain by moving together is not covered.
 
@@ -17732,7 +17590,7 @@ Two properties must hold, and both are easy once randomisation is in place. Best
 <the-demonstration-252>
 Two players choose Stag or Hare at once. Stag succeeds only if both choose it; Hare is worth something either way. The row player's payoffs are
 
-#figure($ mat(delim: "(", 4, 0; 3, 3)\, $, alt: "For every player i and every alternative strategy s i prime, the payoff to i from the profile s is at least the payoff from the profile in which i alone switches to s i prime, with everyone else unchanged.", supplement: none)
+#figure($ mat(delim: "(", 4, 0; 3, 3)\, $, alt: "A two by two payoff matrix with rows Stag and Hare and columns for the opponent’s Stag and Hare; the entries are four, zero, three, three.", supplement: none)
 
 rows for Stag and Hare, columns for the opponent's choice; symmetry lets one matrix serve both.
 
@@ -17826,9 +17684,7 @@ The equation does not forecast the stock; it prices the option as the cost of a 
 
 == 255. Holographic principle
 <w255>
-#quote(block: true)[
-#emph[information in a volume may scale with boundary area]
-]
+#figure($ S lt.eq frac(k_B A, 4 ell_P^2) $, alt: "The entropy of any region of space is at most Boltzmann’s constant times the area of its boundary divided by four times the square of the Planck length, so a region holds at most about one bit for every four Planck areas.", supplement: none)
 
 === The wonder
 <the-wonder-254>
@@ -17838,7 +17694,7 @@ Fill a room with matter and ask how much information it can hold. Volume suggest
 <the-expression-254>
 The source is a proposition with a modal verb in it: information #emph[may] scale with boundary area. That “may” carries real weight, and it should not be dropped quietly. It quantifies over regions of space and over the states inside them: for any region and any state, the entropy is bounded by a multiple of the boundary's area, not by the volume.
 
-#figure($ S thick lt.eq thick frac(k_B A, 4 ell_P^2) $, alt: "The entropy of any region of space is at most Boltzmann’s constant times the area of its boundary divided by four times the square of the Planck length, so a region holds at most about one bit for every four Planck areas.", supplement: none)
+#figure($ S thick lt.eq thick frac(k_B A, 4 ell_P^2) $, alt: "Entropy is at most Boltzmann’s constant times the boundary area divided by four times the Planck length squared.", supplement: none)
 
 Here $S$ is entropy, $A$ the boundary area, and the constant is fixed by the black-hole case, where equality holds. “Information” means entropy: the logarithm of the number of distinct states compatible with what is known about the region. The proposition says nothing about how the information is stored, only how much of it there can be. It is a conjecture, not a theorem. No general proof exists; it has been established in particular settings and argued for by consistency.
 
@@ -17872,7 +17728,7 @@ For a cubic metre, $A = 6$ m² and $S\/k_B = 6\/\(4 times 2.612 times 10^(- 70)\
 
 For a black hole the count is exact in the same units. Take one solar mass, $M = 1.989 times 10^30$ kg. The Schwarzschild radius is $r_s = 2 G M\/c^2 = 2954$ m, so $A = 4 pi r_s^2 = 1.097 times 10^8$ m² and $S\/k_B = A\/\(4 ell_P^2\)= 1.05 times 10^77$, or $1.51 times 10^77$ bits. Algebraic substitution shows why the answer grows with the square of the mass:
 
-#figure($ S / k_B = frac(A, 4 ell_P^2) = frac(4 pi r_s^2 c^3, 4 ℏ G) = frac(4 pi G M^2, ℏ c) . $, alt: "Entropy is at most Boltzmann’s constant times the boundary area divided by four times the Planck length squared.", supplement: none)
+#figure($ S / k_B = frac(A, 4 ell_P^2) = frac(4 pi r_s^2 c^3, 4 ℏ G) = frac(4 pi G M^2, ℏ c) . $, alt: "Entropy over Boltzmann’s constant equals the area over four Planck areas, which also equals four pi times Newton’s constant times the mass squared, divided by h bar times the speed of light.", supplement: none)
 
 The same mass of ordinary matter holds far less. It contains about $1.19 times 10^57$ nucleons, and even at ten times $k_B$ per nucleon the entropy would be near $10^58 k_B$: nineteen orders of magnitude below the black hole.
 
@@ -17961,65 +17817,69 @@ The notation below is collected from the manuscript itself: each symbol, how it 
     align: (center,left,right,),
     table.header([Symbol], [Read as], [Uses],),
     table.hline(),
+    [⇒], [implies], [31],
     [∂], [partial], [26],
-    [Σ], [the sum of], [21],
-    [·], [times], [18],
-    [π], [pi], [16],
-    [μ], [mu], [14],
-    [∫], [the integral of], [12],
+    [Σ], [the sum of], [24],
+    [·], [times], [20],
+    [μ], [mu], [20],
+    [π], [pi], [20],
+    [∫], [the integral of], [14],
+    [≤], [is less than or equal to], [14],
+    [Δ], [Delta], [13],
+    [≥], [is greater than or equal to], [13],
+    [φ], [phi], [13],
     [∇], [nabla], [12],
-    [Δ], [Delta], [10],
-    [≥], [is greater than or equal to], [8],
-    [⇒], [implies], [7],
+    [→], [tends to], [11],
+    [ℓ], [ell], [9],
+    [ω], [omega], [9],
+    [√], [the square root of], [9],
+    [×], [times], [9],
+    [δ], [delta], [8],
+    [γ], [gamma], [8],
+    [λ], [lambda], [8],
+    [ρ], [rho], [8],
     [β], [beta], [7],
+    [≡], [is congruent to], [7],
     [ψ], [psi], [7],
-    [ρ], [rho], [7],
+    [σ], [sigma], [7],
     [θ], [theta], [7],
-    [φ], [phi], [7],
-    [δ], [delta], [6],
-    [γ], [gamma], [6],
-    [λ], [lambda], [6],
-    [σ], [sigma], [6],
-    [√], [the square root of], [6],
-    [→], [tends to], [6],
+    [Ω], [Omega], [6],
+    [ν], [nu], [6],
+    [Γ], [Gamma], [5],
     [ℏ], [h bar], [5],
+    [∈], [is an element of], [5],
     [∮], [the contour integral of], [5],
+    [τ], [tau], [5],
     [α], [alpha], [4],
     [mod], [modulo], [4],
-    [ν], [nu], [4],
-    [τ], [tau], [4],
-    [×], [times], [4],
+    [χ], [chi], [4],
+    [ε], [epsilon], [4],
     [Λ], [Lambda], [3],
+    [≈], [is approximately], [3],
     […], [and so on], [3],
-    [≡], [is congruent to], [3],
+    [⇔], [if and only if], [3],
     [∞], [infinity], [3],
-    [≤], [is less than or equal to], [3],
-    [ω], [omega], [3],
-    [ε], [epsilon], [3],
-    [Γ], [Gamma], [2],
-    [Ω], [Omega], [2],
-    [≈], [is approximately], [2],
-    [χ], [chi], [2],
+    [Re], [the real part], [3],
+    [ξ], [xi], [3],
+    [ζ], [zeta], [3],
+    [Ψ], [Psi], [2],
+    [Sigma], [Sigma], [2],
     [↔], [corresponds to], [2],
-    [Re], [the real part], [2],
-    [ζ], [zeta], [2],
+    [∉], [is not an element of], [2],
+    [Var], [variance], [2],
+    [±], [plus or minus], [2],
+    [∏], [the product of], [2],
     [Φ], [Phi], [1],
-    [Sigma], [Sigma], [1],
     [∩], [intersection], [1],
     [∪], [union], [1],
-    [ℓ], [ell], [1],
-    [⇔], [if and only if], [1],
-    [∉], [is not an element of], [1],
     [Cov], [covariance], [1],
     [Fix], [fixed points], [1],
     [Orb], [orbit], [1],
     [Res], [residue], [1],
     [Stab], [stabiliser], [1],
-    [Var], [variance], [1],
     [nullity], [nullity], [1],
     [rank], [rank], [1],
-    [±], [plus or minus], [1],
-    [∏], [the product of], [1],
+    [⊂], [is a subset of], [1],
   )
 
 = Sources

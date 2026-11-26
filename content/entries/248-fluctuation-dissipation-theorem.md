@@ -12,12 +12,12 @@ themes:
   - emergence
   - information
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)'
   source: equilibrium fluctuations ↔ linear response
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: x
     meaning: displacement of a probe from the centre of its trap, or another observable of the system

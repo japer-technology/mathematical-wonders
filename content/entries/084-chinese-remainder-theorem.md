@@ -11,12 +11,12 @@ themes:
 - number-theory
 - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'x\equiv a_i\ (\mathrm{mod}\ m_i),\ (m_i,m_j)=1\ \Rightarrow\ \exists!\,x\ (\mathrm{mod}\ \textstyle\prod_i m_i)'
   source: x mod coprime moduli ↔ unique x mod their product
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: x
     meaning: the unknown integer, determined modulo M rather than as an integer
@@ -95,8 +95,7 @@ of rings, and that version travels to polynomials, to modules and to codes.
 
 ### The expression
 
-The displayed source is a verbal proposition, not an equation, and it should
-be read as one. It says: given a system $x\equiv a_i\pmod{m_i}$ for
+The imported source is a verbal proposition; the display above states it as a congruence. It says: given a system $x\equiv a_i\pmod{m_i}$ for
 $i=1,\ldots,k$, with the moduli $m_i$ pairwise coprime, there is exactly one
 solution modulo the product $M=m_1m_2\cdots m_k$.
 

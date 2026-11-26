@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'G\hookrightarrow S_{|G|}'
   source: every group ≅ a permutation group
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: G
   meaning: an arbitrary group, written multiplicatively

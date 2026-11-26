@@ -11,12 +11,12 @@ themes:
   - number-theory
   - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'p(5n+4)\equiv 0\ (\mathrm{mod}\ 5)'
   source: p(5n+4) ≡ 0 (mod 5), etc.
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: p(n)
     meaning: the number of partitions of the non-negative integer n, with p(0) taken as 1

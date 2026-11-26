@@ -11,12 +11,12 @@ themes:
 - geometry
 - trigonometry
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'x\ \text{constructible}\iff[\mathbb{Q}(x):\mathbb{Q}]=2^{k}'
   source: straightedge-and-compass ⇔ field operations + square roots
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: ℚ
     meaning: the field of rational numbers, the starting point once a unit length is fixed

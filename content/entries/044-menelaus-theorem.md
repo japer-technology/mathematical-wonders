@@ -11,12 +11,12 @@ themes:
   - geometry
   - trigonometry
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=-1'
   source: product of directed side ratios = -1
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: A, B, C
     meaning: the vertices of the triangle

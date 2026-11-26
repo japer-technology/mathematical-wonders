@@ -2150,7 +2150,9 @@ depends on measurements of particular objects, and measurements can be wrong.
 
 ## 016. Pigeonhole principle {#w016}
 
-> *n+1 objects in n boxes ⇒ some box contains at least 2*
+$$
+|A|>|B|\ \Rightarrow\ \exists\,b\in B:\ |f^{-1}(b)|\ge 2
+$$
 
 ### The wonder
 
@@ -2163,8 +2165,8 @@ difficulty lies in choosing the boxes so that a collision means something.
 
 ### The expression
 
-The source is a verbal proposition, not an equation, and it quantifies over
-finite collections. In set form: if $A$ and $B$ are finite sets with
+The imported source is a verbal proposition; the display above gives it as a formula.
+It quantifies over finite collections. In set form: if $A$ and $B$ are finite sets with
 $|A|>|B|$, then every function $f:A\to B$ sends two distinct elements of $A$ to
 the same element of $B$. The general form replaces $|A|>|B|$ with $|A|>m|B|$
 and concludes that some value is taken at least $m+1$ times. No structure is
@@ -2566,7 +2568,9 @@ said in that language; everything else requires leaving the coefficients behind.
 
 ## 019. Fundamental theorem of algebra {#w019}
 
-> *Every nonconstant complex polynomial has a complex root*
+$$
+p(z)=\sum_{k=0}^{n}a_k z^{k},\ a_n\neq 0\ \Rightarrow\ \exists\,z_0\in\mathbb{C}:\ p(z_0)=0
+$$
 
 ### The wonder
 
@@ -2582,7 +2586,7 @@ in which no polynomial of positive degree can fail to have a root.
 
 ### The expression
 
-The entry’s expression is a verbal proposition, to be read as a theorem, not a definition.
+The imported source is a verbal proposition; the display above states it as a theorem, not a definition.
 It quantifies over every polynomial with complex coefficients whose degree is at least one,
 and asserts that each has at least one root that is itself a complex number.
 The quantifier carries the content: one example proves nothing, and no finite list would
@@ -3880,7 +3884,9 @@ depend on the objects and not on the group alone.
 
 ## 028. Pólya enumeration theorem {#w028}
 
-> *cycle structure + generating functions ⇒ pattern counts*
+$$
+Z_G(x_1,\ldots,x_n)=\frac{1}{|G|}\sum_{g\in G}x_1^{c_1(g)}\cdots x_n^{c_n(g)}
+$$
 
 ### The wonder
 
@@ -4179,7 +4185,9 @@ failure is a set, small enough to write down.
 
 ## 030. Ramsey’s theorem {#w030}
 
-> *Large enough structure ⇒ unavoidable ordered substructure*
+$$
+R(s,t)\le\binom{s+t-2}{s-1}
+$$
 
 ### The wonder
 
@@ -4325,7 +4333,9 @@ the value at which it stops.
 
 ## 031. Probabilistic method {#w031}
 
-> *P(random object has desired property) > 0 ⇒ such an object exists*
+$$
+P(X)>0\ \Rightarrow\ \exists\,\omega\in\Omega:\ X(\omega)
+$$
 
 ### The wonder
 
@@ -4466,7 +4476,9 @@ proves existence long before it proves size.
 
 ## 032. Four-colour theorem {#w032}
 
-> *Every planar map is 4-colourable*
+$$
+\chi(G)\le 4\quad(G\ \text{planar})
+$$
 
 ### The wonder
 
@@ -4754,7 +4766,9 @@ subject.
 
 ## 034. Euclid’s parallel postulate {#w034}
 
-> *Through a point off a line, exactly one parallel line passes*
+$$
+P\notin\ell\ \Rightarrow\ \exists!\,\ell':\ P\in\ell',\ \ell'\parallel\ell
+$$
 
 ### The wonder
 
@@ -6219,7 +6233,9 @@ theorem is the bookkeeping of that shortage.
 
 ## 044. Menelaus’ theorem {#w044}
 
-> *product of directed side ratios = -1*
+$$
+\frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=-1
+$$
 
 ### The wonder
 
@@ -6633,7 +6649,9 @@ root of an equation.
 
 ## 047. Euler line {#w047}
 
-> *O, G, N, H are collinear*
+$$
+O,\ G,\ H\ \text{collinear}
+$$
 
 ### The wonder
 
@@ -6774,7 +6792,9 @@ triangle can disturb the proportions.
 
 ## 048. Constructible numbers {#w048}
 
-> *straightedge-and-compass ⇔ field operations + square roots*
+$$
+x\ \text{constructible}\iff[\mathbb{Q}(x):\mathbb{Q}]=2^{k}
+$$
 
 ### The wonder
 
@@ -8599,7 +8619,9 @@ number serve all partitions at once.
 
 ## 060. Lebesgue integral {#w060}
 
-> *integrate by values and measurable sets*
+$$
+\int f\,d\mu=\sup\left\{\int s\,d\mu:\ 0\le s\le f,\ s\ \text{simple}\right\}
+$$
 
 ### The wonder
 
@@ -8614,8 +8636,8 @@ functions is integrable.
 
 ### The expression
 
-The expression is a verbal proposition, not an equation: it names a
-construction, not a theorem. To integrate a nonnegative function, partition
+The imported source is a verbal proposition: it names a construction, not a theorem,
+and the display above writes that construction as a supremum. To integrate a nonnegative function, partition
 its range into bands between consecutive heights. For each band take the set
 of points where the function falls in it, measure that set, multiply by a
 height from the band, and add. The integral is the supremum over all finite
@@ -10802,7 +10824,9 @@ boundary does not limit the interior, it fixes it.
 
 ## 075. Liouville’s theorem {#w075}
 
-> *bounded entire ⇒ constant*
+$$
+f\ \text{entire and bounded}\ \Rightarrow\ f\ \text{constant}
+$$
 
 ### The wonder
 
@@ -11230,7 +11254,9 @@ contains the algebra of the zeros.
 
 ## 078. Riemann mapping theorem {#w078}
 
-> *simply connected proper planar domains ≅ unit disk conformally*
+$$
+\Omega\subset\mathbb{C},\ \Omega\neq\mathbb{C}\ \text{simply connected}\Rightarrow\Omega\cong\mathbb{D}
+$$
 
 ### The wonder
 
@@ -11393,7 +11419,9 @@ behaviour, which the statement never mentions.
 
 ## 079. Analytic continuation {#w079}
 
-> *local analytic definition ⇒ potentially larger unique function*
+$$
+f|_{U}=g|_{U},\ U\ \text{open}\neq\varnothing\ \Rightarrow\ f=g
+$$
 
 ### The wonder
 
@@ -11546,7 +11574,9 @@ boundary rather than a gap in technique.
 
 ## 080. Picard’s theorem {#w080}
 
-> *near an essential singularity, almost every complex value occurs infinitely often*
+$$
+\left|\mathbb{C}\setminus f\left(\mathbb{C}\setminus\{z_0\}\right)\right|\le 1
+$$
 
 ### The wonder
 
@@ -12163,7 +12193,9 @@ is what turns a trick into a method.
 
 ## 084. Chinese remainder theorem {#w084}
 
-> *x mod coprime moduli ↔ unique x mod their product*
+$$
+x\equiv a_i\ (\mathrm{mod}\ m_i),\ (m_i,m_j)=1\ \Rightarrow\ \exists!\,x\ (\mathrm{mod}\ \textstyle\prod_i m_i)
+$$
 
 ### The wonder
 
@@ -12180,8 +12212,7 @@ of rings, and that version travels to polynomials, to modules and to codes.
 
 ### The expression
 
-The displayed source is a verbal proposition, not an equation, and it should
-be read as one. It says: given a system $x\equiv a_i\pmod{m_i}$ for
+The imported source is a verbal proposition; the display above states it as a congruence. It says: given a system $x\equiv a_i\pmod{m_i}$ for
 $i=1,\ldots,k$, with the moduli $m_i$ pairwise coprime, there is exactly one
 solution modulo the product $M=m_1m_2\cdots m_k$.
 
@@ -12315,7 +12346,9 @@ compatibility condition for other moduli measures precisely what survives.
 
 ## 085. Wilson’s theorem {#w085}
 
-> *(p-1)! ≡ -1 (mod p) iff p is prime*
+$$
+(p-1)!\equiv-1\ (\mathrm{mod}\ p)\iff p\ \text{prime}
+$$
 
 ### The wonder
 
@@ -13203,7 +13236,9 @@ is not finished.
 
 ## 091. Riemann zeta functional equation {#w091}
 
-> *ζ(s) relates symmetrically to ζ(1-s)*
+$$
+\xi(s)=\tfrac12\,s(s-1)\,\pi^{-s/2}\,\Gamma(s/2)\,\zeta(s),\quad\xi(s)=\xi(1-s)
+$$
 
 ### The wonder
 
@@ -13229,8 +13264,8 @@ function alone is not symmetric, since $\zeta(2)=1.6449$ while
 $\zeta(-1)=-0.0833$. The power of $\pi$ and the gamma factor are exactly the
 correction that makes the reflection exact.
 
-Because the source is verbal, this entry displays no canonical formula. The
-displays below give the standard formulation and the checks that test it.
+The source is verbal; the display above gives the standard formulation, and the
+displays below give the checks that test it.
 
 ### The meaning
 
@@ -13609,7 +13644,9 @@ hypothesis proposes a precise limit on how wild their collective deviation can b
 
 ## 094. Fermat’s Last Theorem {#w094}
 
-> *xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2*
+$$
+x^{n}+y^{n}=z^{n},\ xyz\neq 0\ \Rightarrow\ n\le 2
+$$
 
 ### The wonder
 
@@ -13757,7 +13794,9 @@ the right object was a curve whose existence the equation forbids.
 
 ## 095. Modularity theorem {#w095}
 
-> *elliptic curves over ℚ ↔ modular forms*
+$$
+L(E,s)=L(f,s)\quad(E\ \text{modular},\ f\ \text{a modular form})
+$$
 
 ### The wonder
 
@@ -13904,7 +13943,9 @@ agreement never ruled it out; the proof did.
 
 ## 096. Ramanujan partition congruences {#w096}
 
-> *p(5n+4) ≡ 0 (mod 5), etc.*
+$$
+p(5n+4)\equiv 0\ (\mathrm{mod}\ 5)
+$$
 
 ### The wonder
 
@@ -14056,7 +14097,9 @@ Linear algebra is the mathematics of vectors, transformations and dimensions. It
 
 ## 097. Gaussian elimination {#w097}
 
-> *row operations ⇒ echelon form*
+$$
+U=E_k\cdots E_1 A\quad(U\ \text{upper triangular})
+$$
 
 ### The wonder
 
@@ -15012,7 +15055,9 @@ preserves, and the field decides whether an answer exists.
 
 ## 103. Spectral theorem {#w103}
 
-> *self-adjoint operator ⇒ orthogonal eigenbasis*
+$$
+A=A^{*}\ \Rightarrow\ A=U D U^{*}
+$$
 
 ### The wonder
 
@@ -15174,7 +15219,9 @@ already has.
 
 ## 104. Gram–Schmidt process {#w104}
 
-> *independent vectors ⇒ orthonormal basis*
+$$
+\{v_i\}\ \text{independent}\ \Rightarrow\ \{q_i\}\ \text{orthonormal},\ \operatorname{span}\{q_i\}=\operatorname{span}\{v_i\}
+$$
 
 ### The wonder
 
@@ -15938,7 +15985,9 @@ coordinate changes is a short list of stretches.
 
 ## 109. Principal component analysis {#w109}
 
-> *principal directions = eigenvectors of covariance*
+$$
+v_1=\arg\max_{\lVert v\rVert=1}\operatorname{Var}(Xv)
+$$
 
 ### The wonder
 
@@ -16391,7 +16440,9 @@ without computing more than $n$ matrices.
 
 ## 112. Perron–Frobenius theorem {#w112}
 
-> *positive matrix ⇒ dominant positive eigenvalue/eigenvector*
+$$
+A>0\ \Rightarrow\ \exists!\,\lambda>0,\ v>0:\ Av=\lambda v
+$$
 
 ### The wonder
 
@@ -16551,7 +16602,9 @@ Abstract algebra asks what remains when we forget the particular objects and kee
 
 ## 113. Group axioms {#w113}
 
-> *closure, associativity, identity, inverses*
+$$
+(ab)c=a(bc),\quad\exists\,e:ea=ae=a,\quad\exists\,a^{-1}:aa^{-1}=e
+$$
 
 ### The wonder
 
@@ -16836,7 +16889,9 @@ tile, and a group is tiled by any of its subgroups.
 
 ## 115. Cayley’s theorem {#w115}
 
-> *every group ≅ a permutation group*
+$$
+G\hookrightarrow S_{|G|}
+$$
 
 ### The wonder
 
@@ -17250,7 +17305,9 @@ sizes of the pieces and the fact that each divides the whole.
 
 ## 118. Sylow theorems {#w118}
 
-> *prime-power divisors ⇒ constrained subgroups*
+$$
+n_p\equiv 1\ (\mathrm{mod}\ p),\quad n_p\mid m
+$$
 
 ### The wonder
 
@@ -18057,7 +18114,9 @@ objects indexed by a polynomial is a single object indexed by a prime power.
 
 ## 123. Fundamental theorem of finite abelian groups {#w123}
 
-> *finite abelian groups decompose into cyclic prime-power pieces*
+$$
+G\cong C_{n_1}\times\cdots\times C_{n_k},\quad n_i=p_i^{a_i}
+$$
 
 ### The wonder
 
@@ -18214,7 +18273,9 @@ general theory has no comparable list.
 
 ## 124. Galois theory {#w124}
 
-> *polynomial roots ↔ symmetry group*
+$$
+|\operatorname{Gal}(L/K)|=[L:K]
+$$
 
 ### The wonder
 
@@ -18380,7 +18441,9 @@ theorem rather than a suspicion.
 
 ## 125. Abel–Ruffini theorem {#w125}
 
-> *no general radicals formula for degree ≥5*
+$$
+\text{no solution in radicals for } n\ge 5
+$$
 
 ### The wonder
 
@@ -18536,7 +18599,9 @@ belongs to a group of order 120, not to a limit of patience.
 
 ## 126. Representation theory {#w126}
 
-> *group elements ↦ matrices*
+$$
+\rho:G\to GL(V)
+$$
 
 ### The wonder
 
@@ -18703,7 +18768,9 @@ the record is what makes symmetry computable.
 
 ## 127. Lie groups and Lie algebras {#w127}
 
-> *continuous symmetries ↔ infinitesimal generators*
+$$
+[X,Y]=XY-YX
+$$
 
 ### The wonder
 
@@ -18874,7 +18941,9 @@ topology is what remains.
 
 ## 128. Yoneda lemma {#w128}
 
-> *an object is determined by its maps to or from all other objects*
+$$
+\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)
+$$
 
 ### The wonder
 
@@ -18892,9 +18961,9 @@ same natural way to every possible probe are isomorphic.
 
 The imported statement is deliberately verbal. Its standard formal form mentions
 categories, set-valued functors and natural transformations, and it has both
-covariant and contravariant versions. Replacing this entry’s proposition with one
-of those formulae would choose a notation-heavy orientation not present in the
-source. The mathematical content can be stated without that choice.
+covariant and contravariant versions. The display above adopts one of those
+formulae, in the covariant form; the prose that follows keeps the notation-free
+statement, which does not choose an orientation.
 
 Fix an object $A$. For every object $X$, collect the maps from $A$ to $X$. This
 collection varies systematically with $X$: whenever there is a map from $X$ to
@@ -19152,7 +19221,9 @@ subtraction reappears inside the curvature theorem.
 
 ## 130. Gauss’s Theorema Egregium {#w130}
 
-> *Gaussian curvature is intrinsic*
+$$
+K\ \text{determined by}\ E,\ F,\ G
+$$
 
 ### The wonder
 
@@ -19475,7 +19546,9 @@ census.
 
 ## 132. Jordan curve theorem {#w132}
 
-> *simple closed curve ⇒ inside + outside*
+$$
+\gamma:S^{1}\hookrightarrow\mathbb{R}^{2}\ \Rightarrow\ \mathbb{R}^{2}\setminus\gamma(S^{1})\ \text{has two components}
+$$
 
 ### The wonder
 
@@ -19764,7 +19837,9 @@ the cleanest places to see the difference.
 
 ## 134. Borsuk–Ulam theorem {#w134}
 
-> *continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value*
+$$
+f:S^{n}\to\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ \exists\,x:\ f(x)=f(-x)
+$$
 
 ### The wonder
 
@@ -19913,7 +19988,9 @@ for every continuous self-map of a ball.
 
 ## 135. Hairy-ball theorem {#w135}
 
-> *no nowhere-zero continuous tangent vector field on even-dimensional spheres*
+$$
+\nexists\,v:S^{2}\to TS^{2}\ \text{continuous, nowhere zero}
+$$
 
 ### The wonder
 
@@ -20054,7 +20131,9 @@ of technique; it is the sphere reporting its own Euler characteristic.
 
 ## 136. Invariance of domain {#w136}
 
-> *continuous injective map U⊂ℝⁿ→ℝⁿ is open*
+$$
+U\subseteq\mathbb{R}^{n}\ \text{open},\ f:U\hookrightarrow\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ f(U)\ \text{open}
+$$
 
 ### The wonder
 
@@ -20953,7 +21032,9 @@ integral of a gradient vanishes.
 
 ## 142. Knot invariants {#w142}
 
-> *knot → algebraic or polynomial data*
+$$
+K\sim K'\ \Rightarrow\ V_K(t)=V_{K'}(t)
+$$
 
 ### The wonder
 
@@ -21106,7 +21187,9 @@ question in its own right rather than a defect of the method.
 
 ## 143. Classification of surfaces {#w143}
 
-> *closed surfaces = sphere with handles or nonorientable analogues*
+$$
+\Sigma\cong\text{sphere with } g \text{ handles or } k \text{ crosscaps}
+$$
 
 ### The wonder
 
@@ -21256,7 +21339,9 @@ and the disguise is invisible to any continuous map.
 
 ## 144. Poincaré conjecture and Ricci flow {#w144}
 
-> *simply connected closed 3-manifold ⇒ 3-sphere*
+$$
+\pi_1(M)=1,\ M\ \text{closed},\ \dim M=3\ \Rightarrow\ M\cong S^{3}
+$$
 
 ### The wonder
 
@@ -22445,7 +22530,9 @@ the theorem’s hypotheses stop.
 
 ## 152. Law of large numbers {#w152}
 
-> *sample mean → expected value*
+$$
+P\left(\left|\bar X_n-\mu\right|>\varepsilon\right)\to 0
+$$
 
 ### The wonder
 
@@ -22597,7 +22684,9 @@ Both follow from the same calculation.
 
 ## 153. Central limit theorem {#w153}
 
-> *normalised sums ⇒ Gaussian distribution*
+$$
+\frac{S_n-n\mu}{\sigma\sqrt{n}}\Rightarrow N(0,1)
+$$
 
 ### The wonder
 
@@ -23069,7 +23158,9 @@ does not exist here and the square of the increment does.
 
 ## 156. Jensen’s inequality {#w156}
 
-> *φ(E[X]) ≤ E[φ(X)] for convex φ*
+$$
+\varphi\ \text{convex}\ \Rightarrow\ \varphi(\mathbb{E}X)\le\mathbb{E}\varphi(X)
+$$
 
 ### The wonder
 
@@ -23543,7 +23634,9 @@ argument will improve the guarantee.
 
 ## 159. Chernoff bounds {#w159}
 
-> *tail probabilities ≤ exponentially small bounds*
+$$
+P(S_n\ge a)\le\exp\left(-\sup_{t>0}\left(ta-\log\mathbb{E}e^{tS_n}\right)\right)
+$$
 
 ### The wonder
 
@@ -24339,7 +24432,9 @@ made.
 
 ## 164. Shannon source-coding theorem {#w164}
 
-> *best average code length ≈ entropy*
+$$
+H(X)\le\mathbb{E}\,\ell(X)<H(X)+1
+$$
 
 ### The wonder
 
@@ -25127,7 +25222,9 @@ inverse transform can restore what the room never recorded.
 
 ## 169. Fast Fourier transform {#w169}
 
-> *DFT in O(n log n) rather than O(n²)*
+$$
+X_k=\sum_{j=0}^{n-1}x_j\,\omega^{jk},\quad\omega=e^{-2\pi i/n}
+$$
 
 ### The wonder
 
@@ -25280,7 +25377,9 @@ matrix into many sparse ones is what the insight consists of.
 
 ## 170. Turing machine {#w170}
 
-> *finite control + tape + read/write head*
+$$
+\delta:Q\times\Gamma\to Q\times\Gamma\times\{L,R\}
+$$
 
 ### The wonder
 
@@ -25423,7 +25522,9 @@ which the model can carry a proof about computation in general.
 
 ## 171. Church–Turing thesis {#w171}
 
-> *effectively calculable ≈ Turing-computable*
+$$
+\text{effectively calculable}\ \approx\ \text{Turing computable}
+$$
 
 ### The wonder
 
@@ -25546,7 +25647,9 @@ answer it.
 
 ## 172. Halting problem {#w172}
 
-> *No algorithm decides for every program whether it halts*
+$$
+\nexists\,H\ \text{deciding}\ P(x)\downarrow\ \text{for all}\ P,\ x
+$$
 
 ### The wonder
 
@@ -25694,7 +25797,9 @@ general question, which has none.
 
 ## 173. Gödel’s first incompleteness theorem {#w173}
 
-> *sufficiently strong consistent formal system ⇒ true statements unprovable within it*
+$$
+T\ \text{consistent, recursive}\ \Rightarrow\ \exists\,\varphi:\ T\nvdash\varphi,\ T\nvdash\neg\varphi
+$$
 
 ### The wonder
 
@@ -25850,7 +25955,9 @@ arithmetic.
 
 ## 174. Gödel’s second incompleteness theorem {#w174}
 
-> *such a system cannot generally prove its own consistency*
+$$
+T\ \text{consistent}\ \Rightarrow\ T\nvdash\operatorname{Con}(T)
+$$
 
 ### The wonder
 
@@ -26014,7 +26121,9 @@ integers.
 
 ## 175. Kolmogorov complexity {#w175}
 
-> *K(x)=length of shortest program producing x*
+$$
+K(x)=\min\{\ell(p):U(p)=x\}
+$$
 
 ### The wonder
 
@@ -26333,7 +26442,9 @@ Differential equations describe how systems change. Their nonlinear forms reveal
 
 ## 177. Picard–Lindelöf theorem {#w177}
 
-> *Lipschitz conditions ⇒ local existence and uniqueness*
+$$
+\dot x=f(t,x),\ f\ \text{Lipschitz}\ \Rightarrow\ \exists!\,x(t),\ x(t_0)=x_0
+$$
 
 ### The wonder
 
@@ -28738,7 +28849,9 @@ settled whether it does so at every scale in the manner a curve would.
 
 ## 192. KAM theorem {#w192}
 
-> *many invariant tori survive small perturbations*
+$$
+H=H_0+\epsilon H_1\ \Rightarrow\ \text{most invariant tori survive}
+$$
 
 ### The wonder
 
@@ -29354,7 +29467,9 @@ numbers carry the shape of the interaction that produced them.
 
 ## 196. Conservation of energy {#w196}
 
-> *total energy = constant in an isolated system*
+$$
+\frac{dE}{dt}=0
+$$
 
 ### The wonder
 
@@ -29636,7 +29751,9 @@ where the system is.
 
 ## 198. Conservation of angular momentum {#w198}
 
-> *L = constant*
+$$
+\frac{dL}{dt}=0
+$$
 
 ### The wonder
 
@@ -30276,7 +30393,9 @@ sets of a single function.
 
 ## 202. Noether’s theorem {#w202}
 
-> *continuous symmetry ⇒ conserved quantity*
+$$
+\delta S=0\ \text{under a continuous symmetry}\ \Rightarrow\ \exists\,J:\ \frac{dJ}{dt}=0
+$$
 
 ### The wonder
 
@@ -32145,7 +32264,9 @@ particle is made of.
 
 ## 214. Equivalence principle {#w214}
 
-> *locally, uniform acceleration ≈ uniform gravity*
+$$
+m_i=m_g
+$$
 
 ### The wonder
 
@@ -32774,7 +32895,9 @@ no longer be patched up, which is a different and more useful statement.
 
 ## 218. Gravitational time dilation {#w218}
 
-> *clocks deeper in gravity run slower relative to distant clocks*
+$$
+\Delta\tau=\sqrt{1-\frac{r_s}{r}}\ \Delta t
+$$
 
 ### The wonder
 
@@ -32789,8 +32912,8 @@ clocks separated by a few centimetres can now resolve it.
 
 ### The expression
 
-The canonical expression is a verbal proposition, not a formula, and it needs a
-metric before it can be calculated. Stated carefully: for observers held at
+The imported source is a verbal proposition; the display above is the stationary-field
+form, and it needs a metric before it can be calculated. Stated carefully: for observers held at
 fixed position in a stationary field, the ratio of their proper times between
 two events is the square root of the ratio of the $g_{tt}$ components of the
 metric at their two locations. In the Schwarzschild geometry this becomes
@@ -32925,7 +33048,9 @@ the readings are brought back together.
 
 ## 219. Gravitational waves {#w219}
 
-> *ripples in spacetime curvature propagate at c*
+$$
+\Box\,\bar h_{\mu\nu}=-\frac{16\pi G}{c^{4}}T_{\mu\nu}
+$$
 
 ### The wonder
 
@@ -34892,7 +35017,9 @@ are replaced by better experiments.
 
 ## 232. Pauli exclusion principle {#w232}
 
-> *no two identical fermions share the same complete quantum state*
+$$
+\Psi(\ldots,x_i,\ldots,x_j,\ldots)=-\Psi(\ldots,x_j,\ldots,x_i,\ldots)
+$$
 
 ### The wonder
 
@@ -35042,7 +35169,9 @@ elements in rows and to hold up a star.
 
 ## 233. Spin–statistics theorem {#w233}
 
-> *integer spin ⇒ bosons; half-integer spin ⇒ fermions*
+$$
+\text{exchange phase}=(-1)^{2s}
+$$
 
 ### The wonder
 
@@ -35059,8 +35188,9 @@ assumption; it is a consistency condition.
 
 ### The expression
 
-The expression is a verbal proposition with two implications: integer spin implies
-bosonic statistics, and half-integer spin implies fermionic statistics. It is a
+The imported source is a verbal proposition with two implications: integer spin implies
+bosonic statistics, and half-integer spin implies fermionic statistics. The display above
+writes both as a single exchange phase. It is a
 theorem of relativistic quantum field theory, not a definition, although every
 known particle conforms to it.
 
@@ -35349,7 +35479,9 @@ components, the sign of the energy — is where the new physics lives.
 
 ## 235. Antimatter prediction {#w235}
 
-> *negative-energy solutions ⇒ antiparticles*
+$$
+E=\pm\sqrt{p^{2}c^{2}+m^{2}c^{4}}
+$$
 
 ### The wonder
 
@@ -35660,7 +35792,9 @@ classical path is not privileged by nature; it is selected by interference.
 
 ## 237. Bell’s theorem {#w237}
 
-> *quantum correlations can violate Bell inequalities*
+$$
+\left|E(a,b)+E(a,b')+E(a',b)-E(a',b')\right|\le 2
+$$
 
 ### The wonder
 
@@ -35939,7 +36073,9 @@ outrun its own proof.
 
 ## 239. Higgs mechanism {#w239}
 
-> *spontaneous symmetry breaking + Higgs field ⇒ masses*
+$$
+M=g\,\langle\phi\rangle
+$$
 
 ### The wonder
 
@@ -36529,7 +36665,9 @@ indifference is exactly what the second law breaks.
 
 ## 243. Second law of thermodynamics {#w243}
 
-> *ΔS ≥ 0 for an isolated system*
+$$
+\Delta S\ge 0
+$$
 
 ### The wonder
 
@@ -36547,8 +36685,8 @@ thermodynamics is the whole argument.
 
 ### The expression
 
-The expression is a verbal proposition: an inequality quantifying over
-systems, processes and times. For any isolated system, the entropy of its
+The imported source is a verbal proposition: an inequality quantifying over systems,
+processes and times. The display above states it in symbols. For any isolated system, the entropy of its
 final equilibrium state is never less than the entropy of its initial state.
 “Isolated” means that no heat, no work and no matter cross the boundary.
 Equality holds for a reversible process, the inequality is strict for an
@@ -37296,7 +37434,9 @@ already been at work in the object measured.
 
 ## 248. Fluctuation–dissipation theorem {#w248}
 
-> *equilibrium fluctuations ↔ linear response*
+$$
+S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)
+$$
 
 ### The wonder
 
@@ -38034,7 +38174,9 @@ survives in fields that share nothing but the shape of their data.
 
 ## 253. Nash equilibrium {#w253}
 
-> *no player can improve by unilateral deviation*
+$$
+u_i(s)\ \ge\ u_i(s_{-i},\,s_i')\quad\forall i,\ \forall s_i'
+$$
 
 ### The wonder
 
@@ -38339,7 +38481,9 @@ delivers is a hedge.
 
 ## 255. Holographic principle {#w255}
 
-> *information in a volume may scale with boundary area*
+$$
+S\le\frac{k_B A}{4\ell_P^{2}}
+$$
 
 ### The wonder
 
@@ -38638,65 +38782,69 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 
 | Symbol | Read as | Uses |
 |:------:|:--------|-----:|
+| ⇒ | implies | 31 |
 | ∂ | partial | 26 |
-| Σ | the sum of | 21 |
-| · | times | 18 |
-| π | pi | 16 |
-| μ | mu | 14 |
-| ∫ | the integral of | 12 |
+| Σ | the sum of | 24 |
+| · | times | 20 |
+| μ | mu | 20 |
+| π | pi | 20 |
+| ∫ | the integral of | 14 |
+| ≤ | is less than or equal to | 14 |
+| Δ | Delta | 13 |
+| ≥ | is greater than or equal to | 13 |
+| φ | phi | 13 |
 | ∇ | nabla | 12 |
-| Δ | Delta | 10 |
-| ≥ | is greater than or equal to | 8 |
-| ⇒ | implies | 7 |
+| → | tends to | 11 |
+| ℓ | ell | 9 |
+| ω | omega | 9 |
+| √ | the square root of | 9 |
+| × | times | 9 |
+| δ | delta | 8 |
+| γ | gamma | 8 |
+| λ | lambda | 8 |
+| ρ | rho | 8 |
 | β | beta | 7 |
+| ≡ | is congruent to | 7 |
 | ψ | psi | 7 |
-| ρ | rho | 7 |
+| σ | sigma | 7 |
 | θ | theta | 7 |
-| φ | phi | 7 |
-| δ | delta | 6 |
-| γ | gamma | 6 |
-| λ | lambda | 6 |
-| σ | sigma | 6 |
-| √ | the square root of | 6 |
-| → | tends to | 6 |
+| Ω | Omega | 6 |
+| ν | nu | 6 |
+| Γ | Gamma | 5 |
 | ℏ | h bar | 5 |
+| ∈ | is an element of | 5 |
 | ∮ | the contour integral of | 5 |
+| τ | tau | 5 |
 | α | alpha | 4 |
 | mod | modulo | 4 |
-| ν | nu | 4 |
-| τ | tau | 4 |
-| × | times | 4 |
+| χ | chi | 4 |
+| ε | epsilon | 4 |
 | Λ | Lambda | 3 |
+| ≈ | is approximately | 3 |
 | … | and so on | 3 |
-| ≡ | is congruent to | 3 |
+| ⇔ | if and only if | 3 |
 | ∞ | infinity | 3 |
-| ≤ | is less than or equal to | 3 |
-| ω | omega | 3 |
-| ε | epsilon | 3 |
-| Γ | Gamma | 2 |
-| Ω | Omega | 2 |
-| ≈ | is approximately | 2 |
-| χ | chi | 2 |
+| Re | the real part | 3 |
+| ξ | xi | 3 |
+| ζ | zeta | 3 |
+| Ψ | Psi | 2 |
+| Sigma | Sigma | 2 |
 | ↔ | corresponds to | 2 |
-| Re | the real part | 2 |
-| ζ | zeta | 2 |
+| ∉ | is not an element of | 2 |
+| Var | variance | 2 |
+| ± | plus or minus | 2 |
+| ∏ | the product of | 2 |
 | Φ | Phi | 1 |
-| Sigma | Sigma | 1 |
 | ∩ | intersection | 1 |
 | ∪ | union | 1 |
-| ℓ | ell | 1 |
-| ⇔ | if and only if | 1 |
-| ∉ | is not an element of | 1 |
 | Cov | covariance | 1 |
 | Fix | fixed points | 1 |
 | Orb | orbit | 1 |
 | Res | residue | 1 |
 | Stab | stabiliser | 1 |
-| Var | variance | 1 |
 | nullity | nullity | 1 |
 | rank | rank | 1 |
-| ± | plus or minus | 1 |
-| ∏ | the product of | 1 |
+| ⊂ | is a subset of | 1 |
 
 
 # Sources

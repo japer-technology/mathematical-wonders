@@ -12,12 +12,12 @@ themes:
   - dynamics
   - chaos
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'H=H_0+\epsilon H_1\ \Rightarrow\ \text{most invariant tori survive}'
   source: many invariant tori survive small perturbations
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: I
     meaning: the action vector, n numbers labelling which torus of the unperturbed system an orbit lies on

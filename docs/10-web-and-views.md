@@ -103,8 +103,15 @@ to the record, not to parse the prose a second time.
 
 Each entry page carries: the wonder number and part, the title, the date from
 the record (omitted when the date is unknown), the canonical expression as
-MathML, the full body exactly as the book prints it, the symbol table, the
-declared connections, the citation links and the neighbouring wonders.
+MathML, the wonder's mark and its caption, the full body exactly as the book
+prints it, the symbol table, the declared connections, the citation links and
+the neighbouring wonders.
+
+The mark is the same drawing the editions print, inlined as SVG rather than
+linked: it is drawn in `currentColor`, so it follows the page ink in either
+theme, and it costs no second request. The caption is both the visible note and
+the drawing's accessible name. Each part page carries the part emblem the same
+way — a ring of that part's sixteen marks.
 
 It reads with JavaScript disabled, uses the same stylesheet as the site, and
 sets `lang="en-AU"`. The full body is deliberate: the HTML edition already
@@ -183,7 +190,7 @@ points at both it and the site.
 | Not built | Why | Where it belongs |
 |:--|:--|:--|
 | Place map | Only eleven places carry a name, and none carries coordinates that could be defended | After the place audit |
-| Applications, plates, audio, quizzes | They need authored assets and a review | Programme B, phase 3 |
+| Applications, audio, quizzes | They need authored assets and a review | Programme B, phase 3 |
 | QR codes in print | They need a live destination and a scan test | Print gate |
 | Client-side search UI | `search.json` exists; wiring it into the catalogue is a design decision | After the catalogue review |
 

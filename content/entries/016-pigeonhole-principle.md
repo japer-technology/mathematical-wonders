@@ -12,12 +12,12 @@ themes:
   - proof
   - infinity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '|A|>|B|\ \Rightarrow\ \exists\,b\in B:\ |f^{-1}(b)|\ge 2'
   source: n+1 objects in n boxes ⇒ some box contains at least 2
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: n
     meaning: the number of boxes, a positive integer
@@ -88,8 +88,8 @@ difficulty lies in choosing the boxes so that a collision means something.
 
 ### The expression
 
-The source is a verbal proposition, not an equation, and it quantifies over
-finite collections. In set form: if $A$ and $B$ are finite sets with
+The imported source is a verbal proposition; the display above gives it as a formula.
+It quantifies over finite collections. In set form: if $A$ and $B$ are finite sets with
 $|A|>|B|$, then every function $f:A\to B$ sends two distinct elements of $A$ to
 the same element of $B$. The general form replaces $|A|>|B|$ with $|A|>m|B|$
 and concludes that some value is taken at least $m+1$ times. No structure is

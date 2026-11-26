@@ -12,12 +12,12 @@ themes:
   - matrices
   - eigenvalues
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'v_1=\arg\max_{\lVert v\rVert=1}\operatorname{Var}(Xv)'
   source: principal directions = eigenvectors of covariance
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: X
     meaning: the n by p data matrix after each column has been centred by subtracting its mean

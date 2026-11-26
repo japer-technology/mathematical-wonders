@@ -11,12 +11,12 @@ themes:
   - quantum-mechanics
   - particle-physics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\text{exchange phase}=(-1)^{2s}'
   source: integer spin ⇒ bosons; half-integer spin ⇒ fermions
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: s
     meaning: the spin quantum number, so that the spin angular momentum has magnitude square root of s times s plus one, times h bar
@@ -102,8 +102,9 @@ assumption; it is a consistency condition.
 
 ### The expression
 
-The expression is a verbal proposition with two implications: integer spin implies
-bosonic statistics, and half-integer spin implies fermionic statistics. It is a
+The imported source is a verbal proposition with two implications: integer spin implies
+bosonic statistics, and half-integer spin implies fermionic statistics. The display above
+writes both as a single exchange phase. It is a
 theorem of relativistic quantum field theory, not a definition, although every
 known particle conforms to it.
 

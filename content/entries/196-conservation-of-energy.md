@@ -12,12 +12,12 @@ themes:
 - mechanics
 - fields
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\frac{dE}{dt}=0'
   source: total energy = constant in an isolated system
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: E
   meaning: the total energy of the system in joules

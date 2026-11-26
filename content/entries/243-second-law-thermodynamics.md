@@ -12,12 +12,12 @@ themes:
   - emergence
   - information
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Delta S\ge 0'
   source: ΔS ≥ 0 for an isolated system
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: ΔS
     meaning: the change in entropy of the system between two equilibrium states, in joules per kelvin
@@ -101,8 +101,8 @@ thermodynamics is the whole argument.
 
 ### The expression
 
-The expression is a verbal proposition: an inequality quantifying over
-systems, processes and times. For any isolated system, the entropy of its
+The imported source is a verbal proposition: an inequality quantifying over systems,
+processes and times. The display above states it in symbols. For any isolated system, the entropy of its
 final equilibrium state is never less than the entropy of its initial state.
 “Isolated” means that no heat, no work and no matter cross the boundary.
 Equality holds for a reversible process, the inequality is strict for an

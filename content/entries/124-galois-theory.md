@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '|\operatorname{Gal}(L/K)|=[L:K]'
   source: polynomial roots ↔ symmetry group
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: K
   meaning: the base field, whose elements are treated as known

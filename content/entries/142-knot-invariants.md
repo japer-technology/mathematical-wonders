@@ -12,12 +12,12 @@ themes:
   - geometry
   - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'K\sim K''\ \Rightarrow\ V_K(t)=V_{K''}(t)'
   source: knot → algebraic or polynomial data
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: K
     meaning: a knot, taken as an ambient isotopy class of embeddings of the circle in three-space

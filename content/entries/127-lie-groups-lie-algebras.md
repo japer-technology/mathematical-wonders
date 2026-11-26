@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '[X,Y]=XY-YX'
   source: continuous symmetries ↔ infinitesimal generators
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: G
     meaning: the Lie group, a group that is also a smooth manifold

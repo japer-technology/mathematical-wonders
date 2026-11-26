@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'K(x)=\min\{\ell(p):U(p)=x\}'
   source: K(x)=length of shortest program producing x
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: K(x)
     meaning: the Kolmogorov complexity of the binary string x, the length in bits of the shortest program that prints x and halts

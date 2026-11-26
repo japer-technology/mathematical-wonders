@@ -11,12 +11,12 @@ themes:
   - quantum-mechanics
   - particle-physics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'E=\pm\sqrt{p^{2}c^{2}+m^{2}c^{4}}'
   source: negative-energy solutions ⇒ antiparticles
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: E
     meaning: the energy of a solution of the Dirac equation

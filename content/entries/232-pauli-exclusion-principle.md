@@ -11,12 +11,12 @@ themes:
   - quantum-mechanics
   - particle-physics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Psi(\ldots,x_i,\ldots,x_j,\ldots)=-\Psi(\ldots,x_j,\ldots,x_i,\ldots)'
   source: no two identical fermions share the same complete quantum state
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: ψ
     meaning: the two-particle wavefunction, a function of the coordinates of both particles

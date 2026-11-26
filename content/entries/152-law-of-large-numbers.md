@@ -11,12 +11,12 @@ themes:
 - probability
 - statistics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'P\left(\left|\bar X_n-\mu\right|>\varepsilon\right)\to 0'
   source: sample mean → expected value
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: μ
     meaning: the expected value of one observation, written E[X] and fixed by the distribution

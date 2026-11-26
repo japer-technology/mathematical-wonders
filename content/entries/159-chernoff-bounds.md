@@ -11,12 +11,12 @@ themes:
   - probability
   - statistics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'P(S_n\ge a)\le\exp\left(-\sup_{t>0}\left(ta-\log\mathbb{E}e^{tS_n}\right)\right)'
   source: tail probabilities ≤ exponentially small bounds
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: X_i
     meaning: the i-th of n independent real-valued random variables being summed

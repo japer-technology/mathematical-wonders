@@ -30,7 +30,27 @@
   <p class="entry-number">Wonder 104 · Part VII · Linear Algebra</p>
   <h1>Gram–Schmidt process</h1>
   <p class="entry-date"><time>1883</time></p>
-  <div class="entry-expression proposition">independent vectors ⇒ orthonormal basis</div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">independent</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">{</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">orthonormal</mtext><mo>,</mo><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">span</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mo>=</mo><mrow><mi mathvariant="normal">span</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{v_i\}\ \text{independent}\ \Rightarrow\ \{q_i\}\ \text{orthonormal},\ \operatorname{span}\{q_i\}=\operatorname{span}\{v_i\}</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="A vector, its projection, and the part perpendicular to it.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="16.00" y1="84.00" x2="74.00" y2="84.00"/>
+<polyline points="69.61,86.40 74.00,84.00 69.61,81.60" fill="none"/>
+<line x1="16.00" y1="84.00" x2="30.00" y2="84.00"/>
+<polyline points="25.61,86.40 30.00,84.00 25.61,81.60" fill="none"/>
+<line x1="30.00" y1="84.00" x2="74.00" y2="20.00"/>
+<polyline points="73.49,24.97 74.00,20.00 69.54,22.26" fill="none"/>
+<line x1="16.00" y1="84.00" x2="74.00" y2="20.00"/>
+<polyline points="72.83,24.86 74.00,20.00 69.28,21.64" fill="none"/>
+<circle cx="16.00" cy="84.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="84.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="20.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="30.00" cy="84.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>A vector, its projection, and the part perpendicular to it.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>Finding the coordinate of a vector in a basis means solving a linear system. In an orthonormal basis there is nothing to solve: each coefficient is a single inner product. The Gram–Schmidt process is the conversion that buys this convenience from any basis at all, and it does so without changing the subspaces spanned along the way.</p>

@@ -12,12 +12,12 @@ themes:
 - geometry
 - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\gamma:S^{1}\hookrightarrow\mathbb{R}^{2}\ \Rightarrow\ \mathbb{R}^{2}\setminus\gamma(S^{1})\ \text{has two components}'
   source: simple closed curve ⇒ inside + outside
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: γ
   meaning: the curve, a continuous injective map from the circle into the plane

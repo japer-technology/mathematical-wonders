@@ -30,7 +30,31 @@
   <p class="entry-number">Wonder 169 · Part XI · Information &amp; Computation</p>
   <h1>Fast Fourier transform</h1>
   <p class="entry-date"><time>1965</time></p>
-  <div class="entry-expression proposition">DFT in O(n log n) rather than O(n²)</div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>k</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><msub><mi>x</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><msup><mi>ω</mi><mrow><mi>j</mi><mi>k</mi></mrow></msup><mo>,</mo><mspace width="1.0em"></mspace><mi>ω</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>π</mi><mi>i</mi><mi>/</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">X_k=\sum_{j=0}^{n-1}x_j\,\omega^{jk},\quad\omega=e^{-2\pi i/n}</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Eight inputs, paired and re-paired.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="18.00" y1="24.00" x2="18.00" y2="76.00"/>
+<line x1="18.00" y1="24.00" x2="38.00" y2="76.00"/>
+<line x1="38.00" y1="24.00" x2="62.00" y2="76.00"/>
+<line x1="38.00" y1="24.00" x2="82.00" y2="76.00"/>
+<line x1="62.00" y1="24.00" x2="18.00" y2="76.00"/>
+<line x1="62.00" y1="24.00" x2="38.00" y2="76.00"/>
+<line x1="82.00" y1="24.00" x2="62.00" y2="76.00"/>
+<line x1="82.00" y1="24.00" x2="82.00" y2="76.00"/>
+<circle cx="18.00" cy="24.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.00" cy="24.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="62.00" cy="24.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.00" cy="24.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="18.00" cy="76.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.00" cy="76.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="62.00" cy="76.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="82.00" cy="76.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>Eight inputs, paired and re-paired.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>A million samples transformed by the definition cost a million million multiply-adds. The same job by the fast transform costs about ten million. Both produce identical output, digit for digit, and neither approximates the other.</p>

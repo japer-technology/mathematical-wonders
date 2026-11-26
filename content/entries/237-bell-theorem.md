@@ -11,12 +11,12 @@ themes:
   - quantum-mechanics
   - particle-physics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\left|E(a,b)+E(a,b'')+E(a'',b)-E(a'',b'')\right|\le 2'
   source: quantum correlations can violate Bell inequalities
-  confidence: high
+  confidence: medium
   notes:
-    - verbal proposition retained because the precise inequality depends on a specified experimental scenario and assumptions
+    - formalised here as the CHSH inequality; the precise bound still depends on the experimental assumptions
 symbols:
   - symbol: λ
     meaning: a hypothetical hidden variable specifying a common cause or underlying state

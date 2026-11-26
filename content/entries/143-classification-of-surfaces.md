@@ -12,12 +12,12 @@ themes:
   - geometry
   - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Sigma\cong\text{sphere with } g \text{ handles or } k \text{ crosscaps}'
   source: closed surfaces = sphere with handles or nonorientable analogues
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: S_g
     meaning: the orientable closed surface of genus g, a sphere with g handles attached

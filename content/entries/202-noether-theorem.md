@@ -12,13 +12,16 @@ themes:
   - mechanics
   - fields
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\delta S=0\ \text{under a continuous symmetry}\ \Rightarrow\ \exists\,J:\ \frac{dJ}{dt}=0'
   source: continuous symmetry ⇒ conserved quantity
-  confidence: high
+  confidence: medium
   notes:
-    - verbal proposition retained because its exact mathematical form depends on the variational system, the symmetry and boundary terms
+    - formalised here for a mechanical action; the exact conserved current still depends on the symmetry and the boundary terms
 symbols:
+  - symbol: J
+    meaning: the conserved quantity the symmetry supplies, a current in time
+    status: unverified
   - symbol: S
     meaning: the action, an integral whose stationary paths describe the system
     status: unverified

@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\text{effectively calculable}\ \approx\ \text{Turing computable}'
   source: effectively calculable ≈ Turing-computable
-  confidence: high
+  confidence: medium
   notes:
-    - verbal proposition retained because the approximation sign records a thesis about an informal concept, not a proved equality of formal definitions
+    - formalised here with an approximation sign because the thesis relates an informal concept to a formal one and is not a proved equality
 symbols:
   - symbol: f
     meaning: a function whose values are to be computed by a procedure

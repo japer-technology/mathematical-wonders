@@ -12,12 +12,12 @@ themes:
   - combinatorics
   - discrete-mathematics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'R(s,t)\le\binom{s+t-2}{s-1}'
   source: Large enough structure ⇒ unavoidable ordered substructure
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: R(s,t)
     meaning: the least number of vertices forcing a red complete graph of size s or a blue one of size t

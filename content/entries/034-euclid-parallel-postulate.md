@@ -11,12 +11,12 @@ themes:
 - geometry
 - trigonometry
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'P\notin\ell\ \Rightarrow\ \exists!\,\ell'':\ P\in\ell'',\ \ell''\parallel\ell'
   source: Through a point off a line, exactly one parallel line passes
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: P
     meaning: a point not lying on the line L

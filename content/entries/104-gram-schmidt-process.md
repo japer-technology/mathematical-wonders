@@ -12,12 +12,12 @@ themes:
   - matrices
   - eigenvalues
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\{v_i\}\ \text{independent}\ \Rightarrow\ \{q_i\}\ \text{orthonormal},\ \operatorname{span}\{q_i\}=\operatorname{span}\{v_i\}'
   source: independent vectors ⇒ orthonormal basis
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: v_k
     meaning: the k-th input vector of the list, assumed linearly independent

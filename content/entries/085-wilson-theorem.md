@@ -11,12 +11,12 @@ themes:
 - number-theory
 - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '(p-1)!\equiv-1\ (\mathrm{mod}\ p)\iff p\ \text{prime}'
   source: (p-1)! ≡ -1 (mod p) iff p is prime
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: p
     meaning: a prime; the interesting case is odd p

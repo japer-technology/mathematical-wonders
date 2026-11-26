@@ -11,12 +11,12 @@ themes:
 - probability
 - statistics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\frac{S_n-n\mu}{\sigma\sqrt{n}}\Rightarrow N(0,1)'
   source: normalised sums ⇒ Gaussian distribution
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: X_i
     meaning: the i-th independent observation, drawn from a common distribution

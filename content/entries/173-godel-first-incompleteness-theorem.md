@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'T\ \text{consistent, recursive}\ \Rightarrow\ \exists\,\varphi:\ T\nvdash\varphi,\ T\nvdash\neg\varphi'
   source: sufficiently strong consistent formal system ⇒ true statements unprovable within it
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: S
     meaning: a formal system, taken to be consistent, recursively axiomatised and strong enough to represent elementary arithmetic

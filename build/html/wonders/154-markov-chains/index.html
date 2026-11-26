@@ -31,6 +31,24 @@
   <h1>Markov chains</h1>
   <p class="entry-date"><time>c. 1906</time></p>
   <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">|</mo><mtext mathvariant="normal">past</mtext><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>X</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false" form="prefix">|</mo><msub><mi>X</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(X_{n+1}|\text{past})=P(X_{n+1}|X_{n})</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Three states, with arrows between them.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="20.00" x2="75.98" y2="65.00"/>
+<polyline points="71.71,62.40 75.98,65.00 75.86,60.00" fill="none"/>
+<line x1="75.98" y1="65.00" x2="24.02" y2="65.00"/>
+<polyline points="28.41,62.60 24.02,65.00 28.41,67.40" fill="none"/>
+<line x1="24.02" y1="65.00" x2="50.00" y2="20.00"/>
+<polyline points="49.88,25.00 50.00,20.00 45.73,22.60" fill="none"/>
+<circle cx="50.00" cy="20.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="75.98" cy="65.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="24.02" cy="65.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<polyline points="55.00,12.00 63.00,8.00 62.00,18.00 55.00,18.00" fill="none"/>
+  </g>
+</svg>
+    <figcaption>Three states, with arrows between them.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>A game of snakes and ladders has no memory. Where the next throw takes you depends on the square you occupy and on the die, not on the route that brought you there. That is the Markov property in miniature, and in general it is a strong claim: many processes do depend on their history. A patient’s readmission risk depends on how many previous admissions there were, not only on the current one. The property is an assumption about which variables summarise the past, and the whole apparatus of transition matrices rests on it.</p>

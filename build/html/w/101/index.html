@@ -31,6 +31,20 @@
   <h1>Cramer’s rule</h1>
   <p class="entry-date"><time>1750</time></p>
   <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><msub><mi>A</mi><mi>i</mi></msub><mi>/</mi><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">x_{i} = \det A_{i} / \det A</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Two lines crossing at the solution.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="14.00" y1="20.00" x2="86.00" y2="80.00"/>
+<line x1="14.00" y1="80.00" x2="86.00" y2="20.00"/>
+<circle cx="14.00" cy="20.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="86.00" cy="80.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="14.00" cy="80.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="86.00" cy="20.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>Two lines crossing at the solution.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first. Each unknown is a quotient of two determinants, with no intermediate variables and no decisions about which row to use. The formula is a poor way to compute anything large, and a very good way to see what a solution is: a ratio of volumes, and a rational function of the data.</p>

@@ -31,6 +31,19 @@
   <h1>Fibonacci recurrence</h1>
   <p class="entry-date"><time>1202</time></p>
   <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>n</mi></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>F</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">F_{n} = F_{n-1} + F_{n-2}</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Squares growing by Fibonacci&#x27;s rule, each the sum of the two before it.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="26.00" y="66.00" width="-8.00" height="0.00" fill="none"/>
+<rect x="18.00" y="66.00" width="0.00" height="8.00" fill="none"/>
+<rect x="18.00" y="74.00" width="16.00" height="0.00" fill="none"/>
+<rect x="34.00" y="74.00" width="0.00" height="-24.00" fill="none"/>
+<rect x="34.00" y="50.00" width="-40.00" height="0.00" fill="none"/>
+  </g>
+</svg>
+    <figcaption>Squares growing by Fibonacci&#x27;s rule, each the sum of the two before it.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>A rule that looks at only the last two terms can still produce exponential growth. Start with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>, add, and the sequence runs <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">1,1,2,3,5,8,13</annotation></semantics></math>. Nothing in the instruction mentions a growth rate, yet the ratio of consecutive terms settles towards <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.618</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">1.618\ldots</annotation></semantics></math>, and that number is fixed by the rule rather than by the starting values. The Fibonacci recurrence is the simplest case of a general fact about linear recurrences: a finite memory plus linearity produces a characteristic equation, and the roots of that equation control the growth.</p>

@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'n_p\equiv 1\ (\mathrm{mod}\ p),\quad n_p\mid m'
   source: prime-power divisors ⇒ constrained subgroups
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: p
   meaning: a prime number dividing the order of the group

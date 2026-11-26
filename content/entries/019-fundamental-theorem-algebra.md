@@ -12,12 +12,12 @@ themes:
   - combinatorics
   - discrete-mathematics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'p(z)=\sum_{k=0}^{n}a_k z^{k},\ a_n\neq 0\ \Rightarrow\ \exists\,z_0\in\mathbb{C}:\ p(z_0)=0'
   source: Every nonconstant complex polynomial has a complex root
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: p
     meaning: a polynomial with complex coefficients
@@ -100,7 +100,7 @@ in which no polynomial of positive degree can fail to have a root.
 
 ### The expression
 
-The entry’s expression is a verbal proposition, to be read as a theorem, not a definition.
+The imported source is a verbal proposition; the display above states it as a theorem, not a definition.
 It quantifies over every polynomial with complex coefficients whose degree is at least one,
 and asserts that each has at least one root that is itself a complex number.
 The quantifier carries the content: one example proves nothing, and no finite list would

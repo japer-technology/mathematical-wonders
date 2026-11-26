@@ -12,12 +12,12 @@ themes:
 - analysis
 - limits
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\int f\,d\mu=\sup\left\{\int s\,d\mu:\ 0\le s\le f,\ s\ \text{simple}\right\}'
   source: integrate by values and measurable sets
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: f
     meaning: a nonnegative measurable function on a measure space
@@ -93,8 +93,8 @@ functions is integrable.
 
 ### The expression
 
-The expression is a verbal proposition, not an equation: it names a
-construction, not a theorem. To integrate a nonnegative function, partition
+The imported source is a verbal proposition: it names a construction, not a theorem,
+and the display above writes that construction as a supremum. To integrate a nonnegative function, partition
 its range into bands between consecutive heights. For each band take the set
 of points where the function falls in it, measure that set, multiply by a
 height from the band, and add. The integral is the supremum over all finite

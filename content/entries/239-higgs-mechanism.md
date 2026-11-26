@@ -11,12 +11,12 @@ themes:
 - quantum-mechanics
 - particle-physics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'M=g\,\langle\phi\rangle'
   source: spontaneous symmetry breaking + Higgs field ⇒ masses
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: φ
     meaning: the scalar field, a complex doublet with four real components in the electroweak theory

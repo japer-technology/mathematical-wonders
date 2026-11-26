@@ -3,8 +3,11 @@ from __future__ import annotations
 
 import html
 import subprocess
+from pathlib import Path
 
 from ..build import find_tool
+
+DESIGN = Path(__file__).resolve().parents[3] / "design"
 
 PANDOC = ("--from", "markdown+tex_math_dollars+smart",
           "--to", "html5", "--mathml", "--wrap=none",
@@ -48,6 +51,39 @@ def markdown_to_html(text: str) -> str:
 
 def display_math(latex: str) -> str:
     return markdown_to_html(f"$${latex}$$")
+
+
+def inline_svg(path, label: str) -> str:
+    """A drawing from design/, inlined, with the label as its accessible name.
+
+    Inline rather than an <img>: the marks are drawn in currentColor, so they
+    take the page's ink in either theme, and a single page needs no second
+    request. The drawing's own mm size and fixed colour are dropped; the
+    stylesheet decides the size and the page decides the colour. Only the
+    opening <svg> tag is rewritten — a drawing may carry aria-labels of its own
+    on inner groups, and those are none of this function's business.
+    """
+    import re
+    from pathlib import Path
+
+    path = Path(path)
+    if not path.exists():
+        return ""
+    svg = path.read_text(encoding="utf-8")
+    svg = re.sub(r"<\?xml[^>]*\?>\s*", "", svg)
+    open_tag = re.search(r"<svg\b[^>]*>", svg, re.S)
+    if not open_tag:
+        return ""
+    tag = open_tag.group(0)
+    tag = re.sub(r'\s(?:width|height)="[^"]*"', "", tag)
+    tag = re.sub(r'\sstyle="[^"]*"', "", tag)
+    if re.search(r'\saria-label="[^"]*"', tag):
+        tag = re.sub(r'\saria-label="[^"]*"', f' aria-label="{escape(label)}"', tag, count=1)
+    else:
+        tag = tag.replace("<svg", f'<svg aria-label="{escape(label)}"', 1)
+    if " role=" not in tag:
+        tag = tag.replace("<svg", '<svg role="img"', 1)
+    return (svg[:open_tag.start()] + tag + svg[open_tag.end():]).strip()
 
 
 def page(ctx, *, title: str, description: str, canonical: str, depth: int,

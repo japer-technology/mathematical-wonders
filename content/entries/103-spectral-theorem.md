@@ -12,12 +12,12 @@ themes:
   - matrices
   - eigenvalues
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'A=A^{*}\ \Rightarrow\ A=U D U^{*}'
   source: self-adjoint operator ⇒ orthogonal eigenbasis
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: V
     meaning: the finite-dimensional inner-product space on which the operator acts

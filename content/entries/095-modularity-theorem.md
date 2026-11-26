@@ -11,12 +11,12 @@ themes:
   - number-theory
   - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'L(E,s)=L(f,s)\quad(E\ \text{modular},\ f\ \text{a modular form})'
   source: elliptic curves over ℚ ↔ modular forms
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: E
     meaning: an elliptic curve over the rationals, written in Weierstrass form

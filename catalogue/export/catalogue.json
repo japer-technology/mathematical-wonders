@@ -1798,12 +1798,12 @@
         "infinity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "|A|>|B|\\ \\Rightarrow\\ \\exists\\,b\\in B:\\ |f^{-1}(b)|\\ge 2",
         "source": "n+1 objects in n boxes ⇒ some box contains at least 2",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -2111,12 +2111,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "p(z)=\\sum_{k=0}^{n}a_k z^{k},\\ a_n\\neq 0\\ \\Rightarrow\\ \\exists\\,z_0\\in\\mathbb{C}:\\ p(z_0)=0",
         "source": "Every nonconstant complex polynomial has a complex root",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3053,12 +3053,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "Z_G(x_1,\\ldots,x_n)=\\frac{1}{|G|}\\sum_{g\\in G}x_1^{c_1(g)}\\cdots x_n^{c_n(g)}",
         "source": "cycle structure + generating functions ⇒ pattern counts",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3275,12 +3275,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "R(s,t)\\le\\binom{s+t-2}{s-1}",
         "source": "Large enough structure ⇒ unavoidable ordered substructure",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3380,12 +3380,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P(X)>0\\ \\Rightarrow\\ \\exists\\,\\omega\\in\\Omega:\\ X(\\omega)",
         "source": "P(random object has desired property) > 0 ⇒ such an object exists",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3490,15 +3490,20 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\chi(G)\\le 4\\quad(G\\ \\text{planar})",
         "source": "Every planar map is 4-colourable",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because its graph-theoretic form is clearer in prose than as a stand-alone formula"
+          "formalised here as chi(G) <= 4 for planar G; the imported source stays verbal because its graph-theoretic form is clearer in prose"
         ]
       },
       "symbols": [
+        {
+          "symbol": "χ(G)",
+          "meaning": "the chromatic number of G, the fewest colours a proper colouring needs",
+          "status": "unverified"
+        },
         {
           "symbol": "G",
           "meaning": "a finite planar graph representing the adjacency of map regions",
@@ -3548,7 +3553,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Every planar map can be coloured with four colours so that no two regions sharing a boundary edge carry the same colour.",
         "equations": [
           {
             "alt": "c maps the vertices of G to the set of colours one, two, three and four, with adjacent vertices receiving different values.",
@@ -3559,7 +3564,7 @@
             "note": "the planar counting relations used in the proof outline"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -3700,12 +3705,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P\\notin\\ell\\ \\Rightarrow\\ \\exists!\\,\\ell':\\ P\\in\\ell',\\ \\ell'\\parallel\\ell",
         "source": "Through a point off a line, exactly one parallel line passes",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -4688,12 +4693,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{AF}{FB}\\cdot\\frac{BD}{DC}\\cdot\\frac{CE}{EA}=-1",
         "source": "product of directed side ratios = -1",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -4983,12 +4988,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "O,\\ G,\\ H\\ \\text{collinear}",
         "source": "O, G, N, H are collinear",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -5091,12 +5096,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x\\ \\text{constructible}\\iff[\\mathbb{Q}(x):\\mathbb{Q}]=2^{k}",
         "source": "straightedge-and-compass ⇔ field operations + square roots",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -6434,12 +6439,12 @@
         "limits"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\int f\\,d\\mu=\\sup\\left\\{\\int s\\,d\\mu:\\ 0\\le s\\le f,\\ s\\ \\text{simple}\\right\\}",
         "source": "integrate by values and measurable sets",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8023,12 +8028,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f\\ \\text{entire and bounded}\\ \\Rightarrow\\ f\\ \\text{constant}",
         "source": "bounded entire ⇒ constant",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8371,12 +8376,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Omega\\subset\\mathbb{C},\\ \\Omega\\neq\\mathbb{C}\\ \\text{simply connected}\\Rightarrow\\Omega\\cong\\mathbb{D}",
         "source": "simply connected proper planar domains ≅ unit disk conformally",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8485,12 +8490,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f|_{U}=g|_{U},\\ U\\ \\text{open}\\neq\\varnothing\\ \\Rightarrow\\ f=g",
         "source": "local analytic definition ⇒ potentially larger unique function",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8599,12 +8604,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\left|\\mathbb{C}\\setminus f\\left(\\mathbb{C}\\setminus\\{z_0\\}\\right)\\right|\\le 1",
         "source": "near an essential singularity, almost every complex value occurs infinitely often",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9030,12 +9035,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x\\equiv a_i\\ (\\mathrm{mod}\\ m_i),\\ (m_i,m_j)=1\\ \\Rightarrow\\ \\exists!\\,x\\ (\\mathrm{mod}\\ \\textstyle\\prod_i m_i)",
         "source": "x mod coprime moduli ↔ unique x mod their product",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9138,12 +9143,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "(p-1)!\\equiv-1\\ (\\mathrm{mod}\\ p)\\iff p\\ \\text{prime}",
         "source": "(p-1)! ≡ -1 (mod p) iff p is prime",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9806,12 +9811,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\xi(s)=\\tfrac12\\,s(s-1)\\,\\pi^{-s/2}\\,\\Gamma(s/2)\\,\\zeta(s),\\quad\\xi(s)=\\xi(1-s)",
         "source": "ζ(s) relates symmetrically to ζ(1-s)",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10191,12 +10196,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x^{n}+y^{n}=z^{n},\\ xyz\\neq 0\\ \\Rightarrow\\ n\\le 2",
         "source": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10299,12 +10304,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "L(E,s)=L(f,s)\\quad(E\\ \\text{modular},\\ f\\ \\text{a modular form})",
         "source": "elliptic curves over ℚ ↔ modular forms",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10422,12 +10427,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "p(5n+4)\\equiv 0\\ (\\mathrm{mod}\\ 5)",
         "source": "p(5n+4) ≡ 0 (mod 5), etc.",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10536,12 +10541,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "U=E_k\\cdots E_1 A\\quad(U\\ \\text{upper triangular})",
         "source": "row operations ⇒ echelon form",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -11240,12 +11245,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "A=A^{*}\\ \\Rightarrow\\ A=U D U^{*}",
         "source": "self-adjoint operator ⇒ orthogonal eigenbasis",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -11368,12 +11373,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\{v_i\\}\\ \\text{independent}\\ \\Rightarrow\\ \\{q_i\\}\\ \\text{orthonormal},\\ \\operatorname{span}\\{q_i\\}=\\operatorname{span}\\{v_i\\}",
         "source": "independent vectors ⇒ orthonormal basis",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -11993,12 +11998,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "v_1=\\arg\\max_{\\lVert v\\rVert=1}\\operatorname{Var}(Xv)",
         "source": "principal directions = eigenvectors of covariance",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12325,12 +12330,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "A>0\\ \\Rightarrow\\ \\exists!\\,\\lambda>0,\\ v>0:\\ Av=\\lambda v",
         "source": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12450,12 +12455,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "(ab)c=a(bc),\\quad\\exists\\,e:ea=ae=a,\\quad\\exists\\,a^{-1}:aa^{-1}=e",
         "source": "closure, associativity, identity, inverses",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12648,12 +12653,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "G\\hookrightarrow S_{|G|}",
         "source": "every group ≅ a permutation group",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12961,12 +12966,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "n_p\\equiv 1\\ (\\mathrm{mod}\\ p),\\quad n_p\\mid m",
         "source": "prime-power divisors ⇒ constrained subgroups",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13562,12 +13567,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "G\\cong C_{n_1}\\times\\cdots\\times C_{n_k},\\quad n_i=p_i^{a_i}",
         "source": "finite abelian groups decompose into cyclic prime-power pieces",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13681,12 +13686,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "|\\operatorname{Gal}(L/K)|=[L:K]",
         "source": "polynomial roots ↔ symmetry group",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13805,12 +13810,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{no solution in radicals for } n\\ge 5",
         "source": "no general radicals formula for degree ≥5",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13930,12 +13935,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\rho:G\\to GL(V)",
         "source": "group elements ↦ matrices",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14063,12 +14068,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "[X,Y]=XY-YX",
         "source": "continuous symmetries ↔ infinitesimal generators",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14186,12 +14191,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\operatorname{Nat}(\\operatorname{Hom}(A,-),F)\\cong F(A)",
         "source": "an object is determined by its maps to or from all other objects",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained; the formal natural-isomorphism statement is deliberately not promoted to a canonical formula in this pilot"
+          "formalised here as the natural isomorphism; the imported source stays verbal"
         ]
       },
       "symbols": [
@@ -14393,12 +14398,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K\\ \\text{determined by}\\ E,\\ F,\\ G",
         "source": "Gaussian curvature is intrinsic",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14642,12 +14647,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\gamma:S^{1}\\hookrightarrow\\mathbb{R}^{2}\\ \\Rightarrow\\ \\mathbb{R}^{2}\\setminus\\gamma(S^{1})\\ \\text{has two components}",
         "source": "simple closed curve ⇒ inside + outside",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14862,12 +14867,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f:S^{n}\\to\\mathbb{R}^{n}\\ \\text{continuous}\\ \\Rightarrow\\ \\exists\\,x:\\ f(x)=f(-x)",
         "source": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14978,12 +14983,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\nexists\\,v:S^{2}\\to TS^{2}\\ \\text{continuous, nowhere zero}",
         "source": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15087,12 +15092,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "U\\subseteq\\mathbb{R}^{n}\\ \\text{open},\\ f:U\\hookrightarrow\\mathbb{R}^{n}\\ \\text{continuous}\\ \\Rightarrow\\ f(U)\\ \\text{open}",
         "source": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15752,12 +15757,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K\\sim K'\\ \\Rightarrow\\ V_K(t)=V_{K'}(t)",
         "source": "knot → algebraic or polynomial data",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15867,12 +15872,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Sigma\\cong\\text{sphere with } g \\text{ handles or } k \\text{ crosscaps}",
         "source": "closed surfaces = sphere with handles or nonorientable analogues",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15982,12 +15987,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\pi_1(M)=1,\\ M\\ \\text{closed},\\ \\dim M=3\\ \\Rightarrow\\ M\\cong S^{3}",
         "source": "simply connected closed 3-manifold ⇒ 3-sphere",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -16879,12 +16884,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P\\left(\\left|\\bar X_n-\\mu\\right|>\\varepsilon\\right)\\to 0",
         "source": "sample mean → expected value",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -16992,12 +16997,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{S_n-n\\mu}{\\sigma\\sqrt{n}}\\Rightarrow N(0,1)",
         "source": "normalised sums ⇒ Gaussian distribution",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17317,12 +17322,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\varphi\\ \\text{convex}\\ \\Rightarrow\\ \\varphi(\\mathbb{E}X)\\le\\mathbb{E}\\varphi(X)",
         "source": "φ(E[X]) ≤ E[φ(X)] for convex φ",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17633,12 +17638,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P(S_n\\ge a)\\le\\exp\\left(-\\sup_{t>0}\\left(ta-\\log\\mathbb{E}e^{tS_n}\\right)\\right)",
         "source": "tail probabilities ≤ exponentially small bounds",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -18225,12 +18230,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "H(X)\\le\\mathbb{E}\\,\\ell(X)<H(X)+1",
         "source": "best average code length ≈ entropy",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -18788,12 +18793,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "X_k=\\sum_{j=0}^{n-1}x_j\\,\\omega^{jk},\\quad\\omega=e^{-2\\pi i/n}",
         "source": "DFT in O(n log n) rather than O(n²)",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -18897,12 +18902,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\delta:Q\\times\\Gamma\\to Q\\times\\Gamma\\times\\{L,R\\}",
         "source": "finite control + tape + read/write head",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19007,12 +19012,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{effectively calculable}\\ \\approx\\ \\text{Turing computable}",
         "source": "effectively calculable ≈ Turing-computable",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because the approximation sign records a thesis about an informal concept, not a proved equality of formal definitions"
+          "formalised here with an approximation sign because the thesis relates an informal concept to a formal one and is not a proved equality"
         ]
       },
       "symbols": [
@@ -19096,12 +19101,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\nexists\\,H\\ \\text{deciding}\\ P(x)\\downarrow\\ \\text{for all}\\ P,\\ x",
         "source": "No algorithm decides for every program whether it halts",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19195,12 +19200,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "T\\ \\text{consistent, recursive}\\ \\Rightarrow\\ \\exists\\,\\varphi:\\ T\\nvdash\\varphi,\\ T\\nvdash\\neg\\varphi",
         "source": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19300,12 +19305,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "T\\ \\text{consistent}\\ \\Rightarrow\\ T\\nvdash\\operatorname{Con}(T)",
         "source": "such a system cannot generally prove its own consistency",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19414,12 +19419,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K(x)=\\min\\{\\ell(p):U(p)=x\\}",
         "source": "K(x)=length of shortest program producing x",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19643,12 +19648,12 @@
         "chaos"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\dot x=f(t,x),\\ f\\ \\text{Lipschitz}\\ \\Rightarrow\\ \\exists!\\,x(t),\\ x(t_0)=x_0",
         "source": "Lipschitz conditions ⇒ local existence and uniqueness",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -21417,12 +21422,12 @@
         "chaos"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "H=H_0+\\epsilon H_1\\ \\Rightarrow\\ \\text{most invariant tori survive}",
         "source": "many invariant tori survive small perturbations",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -21902,12 +21907,12 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{dE}{dt}=0",
         "source": "total energy = constant in an isolated system",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -22190,12 +22195,12 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{dL}{dt}=0",
         "source": "L = constant",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -22695,15 +22700,20 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\delta S=0\\ \\text{under a continuous symmetry}\\ \\Rightarrow\\ \\exists\\,J:\\ \\frac{dJ}{dt}=0",
         "source": "continuous symmetry ⇒ conserved quantity",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because its exact mathematical form depends on the variational system, the symmetry and boundary terms"
+          "formalised here for a mechanical action; the exact conserved current still depends on the symmetry and the boundary terms"
         ]
       },
       "symbols": [
+        {
+          "symbol": "J",
+          "meaning": "the conserved quantity the symmetry supplies, a current in time",
+          "status": "unverified"
+        },
         {
           "symbol": "S",
           "meaning": "the action, an integral whose stationary paths describe the system",
@@ -22759,7 +22769,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Every continuous symmetry of a physical system carries with it a conserved quantity.",
         "equations": [
           {
             "alt": "S of q equals the integral from t one to t two of L of q, q dot, and t with respect to t.",
@@ -22782,7 +22792,7 @@
             "note": "worked time-translation example"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -22900,7 +22910,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": "The divergence of the electric field equals the charge density divided by the vacuum permittivity; the divergence of the magnetic field is zero; the curl of the electric field equals minus the rate of change of the magnetic field; and the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.",
+        "spoken": "First, the divergence of the electric field equals the charge density divided by the vacuum permittivity. Second, the divergence of the magnetic field is zero. Third, the curl of the electric field equals minus the rate of change of the magnetic field. Fourth, the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.",
         "equations": [
           {
             "alt": "The rate of change of the electric field equals c squared times the curl of the magnetic field minus the current density divided by epsilon-zero, and the rate of change of the magnetic field equals minus the curl of the electric field.",
@@ -24171,12 +24181,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "m_i=m_g",
         "source": "locally, uniform acceleration ≈ uniform gravity",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -24652,12 +24662,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Delta\\tau=\\sqrt{1-\\frac{r_s}{r}}\\ \\Delta t",
         "source": "clocks deeper in gravity run slower relative to distant clocks",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -24777,12 +24787,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Box\\,\\bar h_{\\mu\\nu}=-\\frac{16\\pi G}{c^{4}}T_{\\mu\\nu}",
         "source": "ripples in spacetime curvature propagate at c",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26356,12 +26366,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Psi(\\ldots,x_i,\\ldots,x_j,\\ldots)=-\\Psi(\\ldots,x_j,\\ldots,x_i,\\ldots)",
         "source": "no two identical fermions share the same complete quantum state",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26470,12 +26480,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{exchange phase}=(-1)^{2s}",
         "source": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26709,12 +26719,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "E=\\pm\\sqrt{p^{2}c^{2}+m^{2}c^{4}}",
         "source": "negative-energy solutions ⇒ antiparticles",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26963,12 +26973,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\left|E(a,b)+E(a,b')+E(a',b)-E(a',b')\\right|\\le 2",
         "source": "quantum correlations can violate Bell inequalities",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because the precise inequality depends on a specified experimental scenario and assumptions"
+          "formalised here as the CHSH inequality; the precise bound still depends on the experimental assumptions"
         ]
       },
       "symbols": [
@@ -27021,7 +27031,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Quantum correlations can violate Bell inequalities: no local hidden-variable model reproduces all the predictions of quantum mechanics.",
         "equations": [
           {
             "alt": "The absolute value of S, equal to E of a b plus E of a b prime plus E of a prime b minus E of a prime b prime, is at most two for a local hidden-variable model.",
@@ -27032,7 +27042,7 @@
             "note": "local bound used in the derivation"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -27196,12 +27206,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "M=g\\,\\langle\\phi\\rangle",
         "source": "spontaneous symmetry breaking + Higgs field ⇒ masses",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -27693,12 +27703,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Delta S\\ge 0",
         "source": "ΔS ≥ 0 for an isolated system",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -28301,12 +28311,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "S(\\omega)=2k_BT\\,\\operatorname{Re}\\chi(\\omega)",
         "source": "equilibrium fluctuations ↔ linear response",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -28917,12 +28927,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "u_i(s)\\ \\ge\\ u_i(s_{-i},\\,s_i')\\quad\\forall i,\\ \\forall s_i'",
         "source": "no player can improve by unilateral deviation",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -29147,12 +29157,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "S\\le\\frac{k_B A}{4\\ell_P^{2}}",
         "source": "information in a volume may scale with boundary area",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -29372,9 +29382,8 @@
     "parts": 16,
     "words": 284286,
     "by_kind": {
-      "math": 166,
-      "mixed": 18,
-      "statement": 72
+      "math": 238,
+      "mixed": 18
     },
     "by_status": {
       "editorial-review": 3,

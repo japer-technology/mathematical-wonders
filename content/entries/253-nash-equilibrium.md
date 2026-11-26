@@ -12,12 +12,12 @@ themes:
 - emergence
 - information
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'u_i(s)\ \ge\ u_i(s_{-i},\,s_i'')\quad\forall i,\ \forall s_i'''
   source: no player can improve by unilateral deviation
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: N
   meaning: the number of players in the game

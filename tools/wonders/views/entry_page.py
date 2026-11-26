@@ -1,17 +1,23 @@
 """One page per wonder, at both the short and the readable path.
 
-The page is generated from the entry and its record: the expression, the date,
-the body exactly as the book prints it, the symbol table, the connections, the
-citation, and the neighbouring wonders.  It reads without scripts; mathematics
-is MathML.
+The page is generated from the entry and its record: the expression, the mark,
+the date, the body exactly as the book prints it, the symbol table, the
+connections, the citation, and the neighbouring wonders.  It reads without
+scripts; mathematics is MathML, and the plate is inline SVG so it inherits the
+page's colour in either theme.
 """
 from __future__ import annotations
 
 import re
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
+import yaml
+
 from . import _html
+
+DESIGN = Path(__file__).resolve().parents[3] / "design"
 
 SPEC = {
     "id": "entry-page",
@@ -34,6 +40,32 @@ def _expression(entry) -> str:
     if source:
         return f'<div class="entry-expression proposition">{_html.escape(source)}</div>'
     return ""
+
+
+@lru_cache(maxsize=1)
+def _captions() -> dict[str, str]:
+    path = DESIGN / "plate-captions.yaml"
+    if not path.exists():
+        return {}
+    return {str(k): str(v) for k, v in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).items()}
+
+
+@lru_cache(maxsize=256)
+def _plate_markup(entry_id: str) -> str:
+    """The wonder's mark, inline, sized by the stylesheet."""
+    caption = _captions().get(entry_id, "")
+    if not caption:
+        return ""            # a mark without a caption is not placed
+    return _html.inline_svg(DESIGN / "plates" / f"{entry_id}.svg", caption)
+
+
+def _plate(entry) -> str:
+    caption = _captions().get(entry.id, "")
+    svg = _plate_markup(entry.id)
+    if not svg:
+        return ""
+    return (f'<figure class="entry-plate">\n    {svg}\n'
+            f'    <figcaption>{_html.escape(caption)}</figcaption>\n  </figure>')
 
 
 def _symbols(entry) -> str:
@@ -125,6 +157,7 @@ def _render(ctx, entry) -> list[Path]:
   <h1>{_html.escape(entry.title)}</h1>
   {_date(ctx, entry)}
   {_expression(entry)}
+  {_plate(entry)}
   <div class="entry-body">
 {body_html}
   </div>

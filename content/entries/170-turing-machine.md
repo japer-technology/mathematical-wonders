@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\delta:Q\times\Gamma\to Q\times\Gamma\times\{L,R\}'
   source: finite control + tape + read/write head
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: Q
     meaning: the finite set of states of the control unit

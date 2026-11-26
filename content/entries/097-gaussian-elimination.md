@@ -12,12 +12,12 @@ themes:
   - matrices
   - eigenvalues
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'U=E_k\cdots E_1 A\quad(U\ \text{upper triangular})'
   source: row operations ⇒ echelon form
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: A
     meaning: the coefficient matrix of a linear system, with m rows and n columns

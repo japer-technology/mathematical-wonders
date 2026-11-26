@@ -12,12 +12,12 @@ themes:
   - combinatorics
   - discrete-mathematics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'P(X)>0\ \Rightarrow\ \exists\,\omega\in\Omega:\ X(\omega)'
   source: P(random object has desired property) > 0 ⇒ such an object exists
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: Ω
     meaning: the finite set of candidate objects from which the random draw is made

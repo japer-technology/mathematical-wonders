@@ -12,12 +12,12 @@ themes:
   - combinatorics
   - discrete-mathematics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'Z_G(x_1,\ldots,x_n)=\frac{1}{|G|}\sum_{g\in G}x_1^{c_1(g)}\cdots x_n^{c_n(g)}'
   source: cycle structure + generating functions ⇒ pattern counts
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: G
     meaning: the group acting on the set of positions

@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\nexists\,H\ \text{deciding}\ P(x)\downarrow\ \text{for all}\ P,\ x'
   source: No algorithm decides for every program whether it halts
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: M
     meaning: a Turing machine, or equivalently a program, identified by its finite description

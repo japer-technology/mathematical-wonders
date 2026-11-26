@@ -30,7 +30,30 @@
   <p class="entry-number">Wonder 164 · Part XI · Information &amp; Computation</p>
   <h1>Shannon source-coding theorem</h1>
   <p class="entry-date"><time>1948</time></p>
-  <div class="entry-expression proposition">best average code length ≈ entropy</div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi mathvariant="double-struck">𝔼</mi><mspace width="0.167em"></mspace><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">H(X)\le\mathbb{E}\,\ell(X)&lt;H(X)+1</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="The code tree: shorter paths for likelier symbols.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="50.00" y1="16.00" x2="37.90" y2="42.00"/>
+<line x1="37.90" y1="42.00" x2="31.85" y2="68.00"/>
+<line x1="31.85" y1="68.00" x2="28.82" y2="94.00"/>
+<line x1="31.85" y1="68.00" x2="34.88" y2="94.00"/>
+<line x1="37.90" y1="42.00" x2="43.95" y2="68.00"/>
+<line x1="43.95" y1="68.00" x2="40.93" y2="94.00"/>
+<line x1="43.95" y1="68.00" x2="46.98" y2="94.00"/>
+<line x1="50.00" y1="16.00" x2="62.10" y2="42.00"/>
+<line x1="62.10" y1="42.00" x2="56.05" y2="68.00"/>
+<line x1="56.05" y1="68.00" x2="53.02" y2="94.00"/>
+<line x1="56.05" y1="68.00" x2="59.07" y2="94.00"/>
+<line x1="62.10" y1="42.00" x2="68.15" y2="68.00"/>
+<line x1="68.15" y1="68.00" x2="65.12" y2="94.00"/>
+<line x1="68.15" y1="68.00" x2="71.18" y2="94.00"/>
+<circle cx="50.00" cy="16.00" r="2.40" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>The code tree: shorter paths for likelier symbols.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>Run a compressor over a text file and the size falls. Push harder, with a larger window and a better model, and it falls further, until at some point the gains stop. The floor is not a property of the program. It is a property of the source, and Shannon located it exactly: the entropy in bits per symbol. No procedure that decodes back to the original can beat that average, and codes that come within one bit of it are easy to write.</p>

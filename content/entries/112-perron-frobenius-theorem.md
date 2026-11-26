@@ -12,12 +12,12 @@ themes:
   - matrices
   - eigenvalues
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'A>0\ \Rightarrow\ \exists!\,\lambda>0,\ v>0:\ Av=\lambda v'
   source: positive matrix ⇒ dominant positive eigenvalue/eigenvector
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: A
     meaning: a square matrix of order n whose entries are positive, or non-negative and irreducible

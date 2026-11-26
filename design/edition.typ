@@ -20,17 +20,20 @@
 
 // A formula, or the author's proposition when the entry has no display, sized
 // to the plate and then fitted: a long display is scaled to the measure rather
-// than allowed to run into the margin.
-#let hero(d, size, maxw) = context {
+// than allowed to run into the margin, and a tall one — a binomial, a nested
+// fraction — is scaled to a height budget so it cannot swallow the page.
+#let hero(d, size, maxw, maxh: none) = context {
+  let budget = if maxh == none { size * 2.2 } else { maxh }
   let inner = if d.math != "" {
     eval("$" + d.math + "$", mode: "markup")
   } else {
     text(size: size * 0.6, style: "italic")[#d.display]
   }
   let c = text(size: size)[#inner]
-  let w = measure(c).width
-  if w > maxw {
-    scale(x: maxw / w * 100%, y: maxw / w * 100%, reflow: true,
+  let m = measure(c)
+  let k = calc.min(1.0, maxw / m.width, budget / m.height)
+  if k < 1.0 {
+    scale(x: k * 100%, y: k * 100%, reflow: true,
           origin: top + center, c)
   } else {
     c
@@ -133,7 +136,7 @@
     ]
   ]
 
-  if s.code_mm > 0 [
+  if s.code_mm > 0 and (not planned or plan.items.contains("code")) [
     #v(4mm)
     #align(right)[#qr-code(d.id, size: s.code_mm * 1mm)]
   ]
@@ -155,12 +158,14 @@
   ]
 
   // The mark, at the size the plan measured for it, with the caption it cannot
-  // travel without.
+  // travel without. Drawn at 92% of the measured width: the plan is a
+  // measurement, not the render, and the slack is what keeps a measured page
+  // from spilling its caption on the last millimetre.
   if (wants("image")
       and plan.at("image_mm", default: 0) > 0
       and d.at("image", default: "") != "") [
     #v(4mm)
-    #align(center)[#image(d.image, width: plan.image_mm * 1mm)]
+    #align(center)[#image(d.image, width: plan.image_mm * 0.92 * 1mm)]
     #if wants("caption") and d.at("caption", default: "") != "" [
       #v(2mm)
       #block(width: 92%)[

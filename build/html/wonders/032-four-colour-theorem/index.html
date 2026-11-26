@@ -30,7 +30,19 @@
   <p class="entry-number">Wonder 032 · Part II · Algebra, Combinatorics &amp; Discrete Structure</p>
   <h1>Four-colour theorem</h1>
   <p class="entry-date"><time>1976</time></p>
-  <div class="entry-expression proposition">Every planar map is 4-colourable</div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>4</mn><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">planar</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\chi(G)\le 4\quad(G\ \text{planar})</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Four regions of a map, no two neighbours sharing a colour.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<rect x="10.00" y="16.00" width="80.00" height="68.00" fill="none"/>
+<line x1="46.00" y1="16.00" x2="46.00" y2="60.00"/>
+<line x1="46.00" y1="60.00" x2="90.00" y2="60.00"/>
+<line x1="10.00" y1="46.00" x2="46.00" y2="46.00"/>
+  </g>
+</svg>
+    <figcaption>Four regions of a map, no two neighbours sharing a colour.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour. That claim is easy to state because it ignores every feature that makes a map look geographic: area, length, direction and scale do not matter. Only adjacency matters.</p>
@@ -69,6 +81,7 @@
     <table>
       <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
       <tbody>
+      <tr><td><code>χ(G)</code></td><td>the chromatic number of G, the fewest colours a proper colouring needs</td></tr>
       <tr><td><code>G</code></td><td>a finite planar graph representing the adjacency of map regions</td></tr>
       <tr><td><code>V(G)</code></td><td>the set of vertices of G</td></tr>
       <tr><td><code>c</code></td><td>a colouring function assigning one colour to each vertex or map region</td></tr>

@@ -3,7 +3,7 @@
   "counts": {
     "error": 0,
     "warning": 0,
-    "note": 581
+    "note": 653
   },
   "findings": [
     {
@@ -17,6 +17,18 @@
       "rule": "notation.review",
       "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "012"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "016"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "019"
     },
     {
       "level": "note",
@@ -51,6 +63,36 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "028"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "030"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "031"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as chi(G) <= 4 for planar G; the imported source stays verbal because its graph-theoretic form is clearer in prose",
+      "where": "032"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "034"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: ab",
       "where": "036"
     },
@@ -59,6 +101,24 @@
       "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: AF, BD, CE, DC, EA, FB",
       "where": "043"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "044"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "047"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "048"
     },
     {
       "level": "note",
@@ -99,6 +159,12 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "060"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dt",
       "where": "062"
     },
@@ -129,8 +195,44 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "075"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dz; capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "076"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "078"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "079"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "080"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "084"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "085"
     },
     {
       "level": "note",
@@ -153,6 +255,36 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "091"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "094"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "095"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "096"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "097"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "098"
     },
@@ -161,6 +293,18 @@
       "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: Av",
       "where": "102"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "103"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "104"
     },
     {
       "level": "note",
@@ -183,14 +327,44 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "109"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: At; capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "110"
     },
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "112"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "113"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "115"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "117"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "118"
     },
     {
       "level": "note",
@@ -207,14 +381,122 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "123"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "124"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "125"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "126"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "127"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the natural isomorphism; the imported source stays verbal",
+      "where": "128"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "130"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dA",
       "where": "131"
     },
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "132"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "134"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "135"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "136"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "142"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "143"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "144"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "147"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "152"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "153"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "156"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "159"
     },
     {
       "level": "note",
@@ -231,8 +513,62 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "164"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "169"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "170"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here with an approximation sign because the thesis relates an informal concept to a formal one and is not a proved equality",
+      "where": "171"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "172"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "173"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "174"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "175"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: NP",
       "where": "176"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "177"
     },
     {
       "level": "note",
@@ -255,6 +591,12 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "192"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: ma",
       "where": "193"
     },
@@ -267,14 +609,32 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "196"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: capital sigma/pi read as an operator; confirm it is not a named matrix",
       "where": "197"
     },
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "198"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dt",
       "where": "200"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here for a mechanical action; the exact conserved current still depends on the symmetry and the boundary terms",
+      "where": "202"
     },
     {
       "level": "note",
@@ -315,6 +675,12 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "214"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dx",
       "where": "215"
     },
@@ -327,8 +693,38 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "218"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "219"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: GMk",
       "where": "224"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "232"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "233"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "235"
     },
     {
       "level": "note",
@@ -339,14 +735,32 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the CHSH inequality; the precise bound still depends on the experimental assumptions",
+      "where": "237"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: dA",
       "where": "238"
     },
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "239"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: PV, nRT",
       "where": "241"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "243"
     },
     {
       "level": "note",
@@ -363,14 +777,32 @@
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "248"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: xy",
       "where": "251"
     },
     {
       "level": "note",
       "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "253"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
       "message": "notation conversion is medium: left in math mode as variables: rSV, rV",
       "where": "254"
+    },
+    {
+      "level": "note",
+      "rule": "notation.review",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "where": "255"
     },
     {
       "level": "note",
@@ -3465,7 +3897,7 @@
     {
       "level": "note",
       "rule": "artefact.pdf",
-      "message": "848 pages, title '256 Mathematical Wonders'",
+      "message": "852 pages, title '256 Mathematical Wonders'",
       "where": ""
     },
     {
@@ -3477,13 +3909,13 @@
     {
       "level": "note",
       "rule": "artefact.epub",
-      "message": "31 files, 15872 MathML expressions",
+      "message": "31 files, 15944 MathML expressions",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.html",
-      "message": "256 anchors, 15872 MathML expressions",
+      "message": "256 anchors, 15944 MathML expressions",
       "where": ""
     },
     {

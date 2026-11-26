@@ -27,7 +27,7 @@
   "weight_g": 147,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 1095907,
+  "bytes": 1115113,
   "spill": 0
  },
  {
@@ -58,7 +58,7 @@
   "weight_g": 212,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 1397553,
+  "bytes": 1407461,
   "spill": 0
  },
  {
@@ -89,7 +89,7 @@
   "weight_g": 225,
   "pages_actual": 145,
   "spine_actual_mm": 8.3,
-  "bytes": 499917,
+  "bytes": 528279,
   "spill": 0
  },
  {
@@ -120,7 +120,7 @@
   "weight_g": 279,
   "pages_actual": 145,
   "spine_actual_mm": 8.3,
-  "bytes": 500023,
+  "bytes": 528481,
   "spill": 0
  },
  {
@@ -151,7 +151,7 @@
   "weight_g": 291,
   "pages_actual": 145,
   "spine_actual_mm": 8.3,
-  "bytes": 500375,
+  "bytes": 528778,
   "spill": 0
  },
  {
@@ -182,7 +182,7 @@
   "weight_g": 319,
   "pages_actual": 145,
   "spine_actual_mm": 8.3,
-  "bytes": 500279,
+  "bytes": 528593,
   "spill": 0
  },
  {
@@ -213,7 +213,7 @@
   "weight_g": 697,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2607238,
+  "bytes": 2604832,
   "spill": 0
  },
  {
@@ -244,7 +244,7 @@
   "weight_g": 704,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2673100,
+  "bytes": 2682144,
   "spill": 0
  },
  {
@@ -275,7 +275,7 @@
   "weight_g": 774,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2673979,
+  "bytes": 2681131,
   "spill": 0
  },
  {
@@ -306,7 +306,7 @@
   "weight_g": 848,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2568591,
+  "bytes": 2580781,
   "spill": 0
  },
  {
@@ -337,7 +337,7 @@
   "weight_g": 814,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2741033,
+  "bytes": 2747886,
   "spill": 0
  },
  {
@@ -368,7 +368,7 @@
   "weight_g": 826,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2680595,
+  "bytes": 2693688,
   "spill": 0
  },
  {
@@ -399,7 +399,7 @@
   "weight_g": 950,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2747639,
+  "bytes": 2754814,
   "spill": 0
  },
  {
@@ -430,7 +430,7 @@
   "weight_g": 997,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2749549,
+  "bytes": 2759035,
   "spill": 0
  },
  {
@@ -461,7 +461,7 @@
   "weight_g": 1201,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2695426,
+  "bytes": 2703064,
   "spill": 0
  },
  {
@@ -492,7 +492,7 @@
   "weight_g": 1269,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2593491,
+  "bytes": 2597886,
   "spill": 0
  },
  {
@@ -523,7 +523,7 @@
   "weight_g": 1234,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2740842,
+  "bytes": 2748430,
   "spill": 0
  },
  {
@@ -554,7 +554,7 @@
   "weight_g": 1204,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 1801057,
+  "bytes": 1771086,
   "spill": 0
  },
  {
@@ -585,7 +585,7 @@
   "weight_g": 1408,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3078080,
+  "bytes": 3056315,
   "spill": 0
  },
  {
@@ -616,7 +616,7 @@
   "weight_g": 1703,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3413761,
+  "bytes": 3432862,
   "spill": 0
  },
  {
@@ -647,7 +647,7 @@
   "weight_g": 1706,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2550105,
+  "bytes": 2047358,
   "spill": 0
  },
  {
@@ -678,7 +678,7 @@
   "weight_g": 1884,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3331999,
+  "bytes": 3343501,
   "spill": 0
  },
  {
@@ -709,7 +709,7 @@
   "weight_g": 2457,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2588887,
+  "bytes": 2173176,
   "spill": 0
  },
  {
@@ -740,7 +740,7 @@
   "weight_g": 3405,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3552066,
+  "bytes": 3568233,
   "spill": 0
  },
  {
@@ -771,7 +771,7 @@
   "weight_g": 4778,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3610323,
+  "bytes": 3625979,
   "spill": 0
  },
  {
@@ -802,7 +802,7 @@
   "weight_g": 7371,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3556236,
+  "bytes": 3562763,
   "spill": 0
  },
  {
@@ -833,7 +833,7 @@
   "weight_g": 9555,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3666060,
+  "bytes": 3695800,
   "spill": 0
  }
 ]

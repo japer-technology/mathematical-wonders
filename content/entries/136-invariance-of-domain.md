@@ -12,12 +12,12 @@ themes:
   - geometry
   - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'U\subseteq\mathbb{R}^{n}\ \text{open},\ f:U\hookrightarrow\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ f(U)\ \text{open}'
   source: continuous injective map U⊂ℝⁿ→ℝⁿ is open
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: U
     meaning: an open subset of n-dimensional Euclidean space, the domain of the map

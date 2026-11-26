@@ -11,12 +11,12 @@ themes:
 - complex-numbers
 - analysis
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'f|_{U}=g|_{U},\ U\ \text{open}\neq\varnothing\ \Rightarrow\ f=g'
   source: local analytic definition ⇒ potentially larger unique function
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: Ω
     meaning: the domain on which the functions are first defined, an open connected set

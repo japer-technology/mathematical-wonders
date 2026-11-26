@@ -12,12 +12,12 @@ themes:
   - gravity
   - cosmology
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'm_i=m_g'
   source: locally, uniform acceleration ≈ uniform gravity
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: a
     meaning: the acceleration of a reference frame, as felt by an observer inside it

@@ -12,12 +12,12 @@ themes:
 - dynamics
 - chaos
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\dot x=f(t,x),\ f\ \text{Lipschitz}\ \Rightarrow\ \exists!\,x(t),\ x(t_0)=x_0'
   source: Lipschitz conditions ⇒ local existence and uniqueness
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: t
     meaning: the independent variable, conventionally time, ranging over an interval about t zero

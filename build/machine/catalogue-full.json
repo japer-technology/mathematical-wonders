@@ -1813,12 +1813,12 @@
         "infinity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "|A|>|B|\\ \\Rightarrow\\ \\exists\\,b\\in B:\\ |f^{-1}(b)|\\ge 2",
         "source": "n+1 objects in n boxes ⇒ some box contains at least 2",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -1895,7 +1895,7 @@
       "summary": "Among any five points placed in a unit square, two are at most $0.7071$ apart. Nothing is assumed about where the points lie, and the argument does not locate the pair; the guarantee comes from counting alone.",
       "connection": "a count of objects ↔ a forced repetition",
       "path": "content/entries/016-pigeonhole-principle.md",
-      "body": "### The wonder\n\nAmong any five points placed in a unit square, two are at most $0.7071$ apart.\nNothing is assumed about where the points lie, and the argument does not locate\nthe pair; the guarantee comes from counting alone. That is the pigeonhole\nprinciple: more objects than boxes forces at least one box to hold two. The\nstatement is close to a tautology, and its consequences are not, because the\ndifficulty lies in choosing the boxes so that a collision means something.\n\n### The expression\n\nThe source is a verbal proposition, not an equation, and it quantifies over\nfinite collections. In set form: if $A$ and $B$ are finite sets with\n$|A|>|B|$, then every function $f:A\\to B$ sends two distinct elements of $A$ to\nthe same element of $B$. The general form replaces $|A|>|B|$ with $|A|>m|B|$\nand concludes that some value is taken at least $m+1$ times. No structure is\nassumed on $A$ or $B$; the principle is a statement about cardinalities, and it\nis a theorem of finite set theory, provable in one line from the definition of\nan injection. The finite hypothesis does work: an infinite set can be put in\nbijection with a proper subset of itself, so counting arguments there need a\ndifferent formulation.\n\n### The meaning\n\nThe principle converts a lower bound on a set into an upper bound on distinct\nvalues. It is an existence argument that produces no example: it says a\ncollision exists without saying where. That is why it is powerful and why it is\nlimited. A proof by pigeonhole tells you that a configuration exists; it does\nnot tell you how to find it, and it gives no information about which box is\ncrowded. The skill in using it is entirely in the choice of boxes, which is a\nmodelling decision rather than a calculation.\n\n### The symbols\n\n$n$ is the number of boxes, a positive integer. $n+1$ is the number of objects,\none more than the number of boxes. $A$ is the set of objects and $B$ the set of\nboxes; $|A|$ and $|B|$ are their cardinalities, the number of elements in each.\n$f:A\\to B$ is the assignment of each object to a box. The fibre over $b$ is the\nset of objects assigned to $b$, written $f^{-1}(b)$, and the principle says\nsome fibre has at least two elements. $\\lceil x\\rceil$ denotes the ceiling of\n$x$: the least integer not smaller than $x$. The arrow $\\Rightarrow$ in the\nsource string is read as “implies”.\n\n### The discovery\n\nThe principle is named after Dirichlet, who used it in the 1830s in work on\nDiophantine approximation, and the German name Schubfachprinzip, the drawer\nprinciple, still records that origin. The idea is older than the name: any\nargument that counts residues, intervals or remainders uses it implicitly.\nWhat Dirichlet supplied was a conspicuous application, showing that every\nirrational number has infinitely many rational approximations $p/q$ with\n$|\\alpha-p/q|<1/q^{2}$. That application made the principle a named tool. The\nexact publication and the priority of earlier uses await a check against the sources the entry names\nbefore this paragraph can be treated as final.\n\n### The insight\n\nThe principle is the contrapositive of a counting fact about injections. A\nfunction with no collision is injective, and an injection from a finite set into\na smaller one is impossible: the image would be a subset of $B$ with as many\nelements as $A$, which cannot fit inside a set with fewer. So the content is a\ncomparison of cardinalities, and the proof is a one-line contradiction.\nGeneralised, the same argument counts preimages: if every box held at most $m$\nobjects, the total would be at most $m|B|$, contradicting $|A|>m|B|$.\n\n### The demonstration\n\nFirst example: choose $n+1$ integers from $\\{1,\\dots,2n\\}$. Two of them are\ncoprime. Pair the numbers as $(1,2)$, $(3,4)$, and so on up to $(2n-1,2n)$.\nThere are $n$ pairs and $n+1$ chosen numbers, so two chosen numbers come from\nthe same pair. Those two are consecutive integers, and consecutive integers\nhave no common divisor greater than $1$: any common divisor would divide their\ndifference, which is $1$. For $n=4$, five numbers chosen from $\\{1,\\dots,8\\}$\nmust include such a pair, and examining all $56$ five-element subsets confirms\nthat none is a counterexample.\n\nSecond example: place five points in a unit square. Divide the square into four\nquarter-squares of side $1/2$. Two of the five points lie in the same\nquarter-square, by the principle applied with four boxes. The greatest distance\nbetween two points in a quarter-square is its diagonal,\n$\\sqrt{(1/2)^{2}+(1/2)^{2}}=\\sqrt2/2\\approx0.7071$, so those two points are at\nmost $0.7071$ apart. The bound cannot be improved: four corners together with\nthe centre give a closest pair at exactly $\\sqrt2/2$.\n\nThird, the general form. If $n$ objects are put in $m$ boxes, some box contains\nat least $\\lceil n/m\\rceil$ objects. With $13$ people and $12$ months the\nceiling is $2$; with $25$ people it is $3$. The proof is the same contradiction:\nif every box held at most $\\lceil n/m\\rceil-1$ objects, the total would be\nsmaller than $n$.\n\n### The significance\n\nPigeonhole arguments establish existence where construction is hard. They give\nthe first nontrivial bound in Ramsey theory: at a party of six people, three\nare mutual acquaintances or three are mutual strangers, and the proof begins by\nfixing one person and counting the other five into two boxes. They prove that\nany $n+1$ integers chosen from $\\{1,\\dots,2n\\}$ contain a coprime pair, and that\nany $367$ people include two with the same birthday. In computing they explain\nwhy a hash table with fewer buckets than keys must have collisions. In each\ncase the principle supplies a guarantee and no location.\n\n### The connections\n\n**[030](#w030)** generalises the principle from partitions of a set to\ncolourings of pairs, and the infinite pigeonhole principle is the case of\none-element subsets. **[029](#w029)** is Hall’s marriage theorem, which turns\nthe same counting obstruction into an exact criterion: a matching saturating\none side exists exactly when every set $S$ of vertices on that side has at\nleast $|S|$ neighbours. **[023](#w023)** counts unions exactly by inclusion and\nexclusion; the pigeonhole principle needs only a crude total, which is why it\napplies when the overlaps cannot be computed.\n\n### The reflection\n\nThe principle earns its place by being the smallest example of a general\npattern: a global count constrains local structure. It says nothing about which\nbox is full, and that silence belongs to the method rather than to a defect in\nthe statement. When a problem needs the occupant as well as the guarantee, the\npigeonhole principle is the start of the argument, not the end of it.\n"
+      "body": "### The wonder\n\nAmong any five points placed in a unit square, two are at most $0.7071$ apart.\nNothing is assumed about where the points lie, and the argument does not locate\nthe pair; the guarantee comes from counting alone. That is the pigeonhole\nprinciple: more objects than boxes forces at least one box to hold two. The\nstatement is close to a tautology, and its consequences are not, because the\ndifficulty lies in choosing the boxes so that a collision means something.\n\n### The expression\n\nThe imported source is a verbal proposition; the display above gives it as a formula.\nIt quantifies over finite collections. In set form: if $A$ and $B$ are finite sets with\n$|A|>|B|$, then every function $f:A\\to B$ sends two distinct elements of $A$ to\nthe same element of $B$. The general form replaces $|A|>|B|$ with $|A|>m|B|$\nand concludes that some value is taken at least $m+1$ times. No structure is\nassumed on $A$ or $B$; the principle is a statement about cardinalities, and it\nis a theorem of finite set theory, provable in one line from the definition of\nan injection. The finite hypothesis does work: an infinite set can be put in\nbijection with a proper subset of itself, so counting arguments there need a\ndifferent formulation.\n\n### The meaning\n\nThe principle converts a lower bound on a set into an upper bound on distinct\nvalues. It is an existence argument that produces no example: it says a\ncollision exists without saying where. That is why it is powerful and why it is\nlimited. A proof by pigeonhole tells you that a configuration exists; it does\nnot tell you how to find it, and it gives no information about which box is\ncrowded. The skill in using it is entirely in the choice of boxes, which is a\nmodelling decision rather than a calculation.\n\n### The symbols\n\n$n$ is the number of boxes, a positive integer. $n+1$ is the number of objects,\none more than the number of boxes. $A$ is the set of objects and $B$ the set of\nboxes; $|A|$ and $|B|$ are their cardinalities, the number of elements in each.\n$f:A\\to B$ is the assignment of each object to a box. The fibre over $b$ is the\nset of objects assigned to $b$, written $f^{-1}(b)$, and the principle says\nsome fibre has at least two elements. $\\lceil x\\rceil$ denotes the ceiling of\n$x$: the least integer not smaller than $x$. The arrow $\\Rightarrow$ in the\nsource string is read as “implies”.\n\n### The discovery\n\nThe principle is named after Dirichlet, who used it in the 1830s in work on\nDiophantine approximation, and the German name Schubfachprinzip, the drawer\nprinciple, still records that origin. The idea is older than the name: any\nargument that counts residues, intervals or remainders uses it implicitly.\nWhat Dirichlet supplied was a conspicuous application, showing that every\nirrational number has infinitely many rational approximations $p/q$ with\n$|\\alpha-p/q|<1/q^{2}$. That application made the principle a named tool. The\nexact publication and the priority of earlier uses await a check against the sources the entry names\nbefore this paragraph can be treated as final.\n\n### The insight\n\nThe principle is the contrapositive of a counting fact about injections. A\nfunction with no collision is injective, and an injection from a finite set into\na smaller one is impossible: the image would be a subset of $B$ with as many\nelements as $A$, which cannot fit inside a set with fewer. So the content is a\ncomparison of cardinalities, and the proof is a one-line contradiction.\nGeneralised, the same argument counts preimages: if every box held at most $m$\nobjects, the total would be at most $m|B|$, contradicting $|A|>m|B|$.\n\n### The demonstration\n\nFirst example: choose $n+1$ integers from $\\{1,\\dots,2n\\}$. Two of them are\ncoprime. Pair the numbers as $(1,2)$, $(3,4)$, and so on up to $(2n-1,2n)$.\nThere are $n$ pairs and $n+1$ chosen numbers, so two chosen numbers come from\nthe same pair. Those two are consecutive integers, and consecutive integers\nhave no common divisor greater than $1$: any common divisor would divide their\ndifference, which is $1$. For $n=4$, five numbers chosen from $\\{1,\\dots,8\\}$\nmust include such a pair, and examining all $56$ five-element subsets confirms\nthat none is a counterexample.\n\nSecond example: place five points in a unit square. Divide the square into four\nquarter-squares of side $1/2$. Two of the five points lie in the same\nquarter-square, by the principle applied with four boxes. The greatest distance\nbetween two points in a quarter-square is its diagonal,\n$\\sqrt{(1/2)^{2}+(1/2)^{2}}=\\sqrt2/2\\approx0.7071$, so those two points are at\nmost $0.7071$ apart. The bound cannot be improved: four corners together with\nthe centre give a closest pair at exactly $\\sqrt2/2$.\n\nThird, the general form. If $n$ objects are put in $m$ boxes, some box contains\nat least $\\lceil n/m\\rceil$ objects. With $13$ people and $12$ months the\nceiling is $2$; with $25$ people it is $3$. The proof is the same contradiction:\nif every box held at most $\\lceil n/m\\rceil-1$ objects, the total would be\nsmaller than $n$.\n\n### The significance\n\nPigeonhole arguments establish existence where construction is hard. They give\nthe first nontrivial bound in Ramsey theory: at a party of six people, three\nare mutual acquaintances or three are mutual strangers, and the proof begins by\nfixing one person and counting the other five into two boxes. They prove that\nany $n+1$ integers chosen from $\\{1,\\dots,2n\\}$ contain a coprime pair, and that\nany $367$ people include two with the same birthday. In computing they explain\nwhy a hash table with fewer buckets than keys must have collisions. In each\ncase the principle supplies a guarantee and no location.\n\n### The connections\n\n**[030](#w030)** generalises the principle from partitions of a set to\ncolourings of pairs, and the infinite pigeonhole principle is the case of\none-element subsets. **[029](#w029)** is Hall’s marriage theorem, which turns\nthe same counting obstruction into an exact criterion: a matching saturating\none side exists exactly when every set $S$ of vertices on that side has at\nleast $|S|$ neighbours. **[023](#w023)** counts unions exactly by inclusion and\nexclusion; the pigeonhole principle needs only a crude total, which is why it\napplies when the overlaps cannot be computed.\n\n### The reflection\n\nThe principle earns its place by being the smallest example of a general\npattern: a global count constrains local structure. It says nothing about which\nbox is full, and that silence belongs to the method rather than to a defect in\nthe statement. When a problem needs the occupant as well as the guarantee, the\npigeonhole principle is the start of the argument, not the end of it.\n"
     },
     {
       "id": "017",
@@ -2129,12 +2129,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "p(z)=\\sum_{k=0}^{n}a_k z^{k},\\ a_n\\neq 0\\ \\Rightarrow\\ \\exists\\,z_0\\in\\mathbb{C}:\\ p(z_0)=0",
         "source": "Every nonconstant complex polynomial has a complex root",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -2227,7 +2227,7 @@
       "summary": "Add the square root of minus one to the real numbers, and something unexpected happens: every polynomial equation becomes solvable.",
       "connection": "one imaginary unit ↔ every polynomial equation solved at once",
       "path": "content/entries/019-fundamental-theorem-algebra.md",
-      "body": "### The wonder\n\nAdd the square root of minus one to the real numbers, and something unexpected happens:\nevery polynomial equation becomes solvable. Not only $x^2+1=0$, the equation that\nmotivated the addition, but $x^5-3x+7=0$ and $x^{100}+x+1=0$ and every other polynomial\nwith complex coefficients. One new number closes the door on an infinite list of missing\nroots.\n\nThat is stronger than analogous extensions usually are. Adjoining $\\sqrt2$ to the\nrationals solves $x^2-2=0$ and leaves $x^2-3=0$ untouched. Adjoining $i$ produces a field\nin which no polynomial of positive degree can fail to have a root.\n\n### The expression\n\nThe entry’s expression is a verbal proposition, to be read as a theorem, not a definition.\nIt quantifies over every polynomial with complex coefficients whose degree is at least one,\nand asserts that each has at least one root that is itself a complex number.\nThe quantifier carries the content: one example proves nothing, and no finite list would\nestablish the claim.\n\nA consequence follows by division. If $p$ has a root $r$, then $p(z)=(z-r)q(z)$ with $q$\nof degree one less, so a degree-$n$ polynomial factors into $n$ linear factors and has\nexactly $n$ roots counted with multiplicity. The existence of one root needs proof; the\ncounting is bookkeeping.\n\nThe word “fundamental” is a historical label, not a claim about logical priority: the\ntheorem fails over the reals, and no proof of it stays inside the field axioms.\n\n### The meaning\n\nThe complex numbers are algebraically closed. That phrase has a practical reading: no\npolynomial equation forces you to invent a further number system. Whatever root a\npolynomial is looking for, the plane already contains it.\n\nA second reading concerns factorisation. Over the reals a polynomial can be irreducible,\nas $x^2+1$ is; over the complex numbers the only irreducible polynomials are the linear\nones, so every polynomial is a constant times a product of factors $(z-r_i)$. The plane\nis not an awkward enlargement of the reals that happens to contain one extra number; it\nis the smallest field in which the factorisation story terminates.\n\n### The symbols\n\n$p$ is a polynomial, $z$ its complex variable, $n$ its degree and $a_k$ the coefficient of\n$z^k$, so that $p(z)=a_nz^n+\\cdots+a_1z+a_0$ with $a_n\\ne 0$. The field is $\\mathbb{C}$,\nthe complex numbers, and $\\mathbb{R}$ is the real field used for contrast. A root is a\nnumber $r$ with $p(r)=0$. Multiplicity is the number of times $(z-r)$ divides $p$; a\nrepeated root is counted more than once in the total of $n$. The letter $i$ denotes a\nsquare root of $-1$, and $\\zeta$ is an eighth root of unity.\n\n### The discovery\n\nThe result took about two centuries to move from assertion to proof. Girard stated in\n1629 that a degree-$n$ equation has $n$ roots, counting the ones nobody could exhibit.\nD’Alembert published an attempted proof in 1746, and Euler tried another route; both ran\ninto gaps. Gauss’s 1799 dissertation is conventionally treated as the first proof, though\nit rested on geometric assumptions about algebraic curves that later authors had to\njustify.\n\n**The attributions in this paragraph still await a check against the recorded works**, and so does the\nquestion of how much of Gauss’s argument survives modern standards of rigour. What the\nrecord does show is a change in what counted as a proof: the early attempts argued from\ncurves, the later ones from the topology of the plane.\n\n### The insight\n\nThe mechanism is a minimum that cannot be positive. The modulus $|p(z)|$ grows without\nbound as $|z|$ grows, because the leading term $a_nz^n$ dominates. So $|p|$ has a smallest\nvalue, attained at some point $w$.\n\nSuppose $p(w)\\ne 0$. Expand $p$ around $w$. The constant term is $p(w)$, and the first\nnon-vanishing correction is $c_kh^k$ for some $k\\ge 1$ and some nonzero $c_k$. Choose the\ndirection of $h$ so that $c_kh^k$ points exactly opposite to $p(w)$; the modulus is then\n$|p(w)|-|c_k||h|^k$ plus terms of higher order in $|h|$. For $|h|$ small enough the\ndecrease beats those terms, so $|p(w+h)|<|p(w)|$, contradicting minimality.\n\nThe only escape is $p(w)=0$. A nonzero minimum of the modulus can always be improved, so\nthe minimum must be zero.\n\n### The demonstration\n\nThe growth step can be checked on a specific polynomial. For $p(z)=z^3+z+1$ and $|z|=R$,\nthe leading term dominates enough that $|p(z)|\\ge R^3-R-1$. At $R=2$ the bound is\n$8-2-1=5$, and indeed $p(2)=11$. So the minimum is attained inside a finite disc, and the\nsearch is a search in a compact region.\n\nThe improvement step can be checked numerically. At $w=2$ the value is $11$. Expanding,\n$p(2+h)=11+13h+6h^2+h^3$. Take $h=-0.1$, a step opposite in sign to the value. Then\n$p(1.9)=11-1.3+0.06-0.001=9.759$, smaller than $11$. The linear term does the work, and it\nalways can, because the direction of $h$ is free.\n\nThe conclusion is existence, not location. The theorem guarantees a root of $z^3+z+1$;\nfinding it takes a numerical method, and Newton’s iteration from $-0.7$ reaches\napproximately $-0.6823$ with a residual below $10^{-15}$.\n\nThe factorisation the theorem licenses can be written exactly for a familiar polynomial.\nWith $\\zeta=e^{i\\pi/4}$, the four roots of $z^4+1$ are $\\zeta,\\zeta^3,\\zeta^5,\\zeta^7$,\nand\n\n$$\nz^{4}+1=(z-\\zeta)(z-\\zeta^{3})(z-\\zeta^{5})(z-\\zeta^{7}).\n$$\n\nThe roots sum to $0$ and multiply to $1$, matching the coefficients of $z^4+1$: no $z^3$\nterm, constant term $1$. Four roots, counted with multiplicity, for a quartic.\n\n### The significance\n\nTwo things follow at once. Polynomials factor completely, so partial fractions always\nexist, and with them the solution of linear differential equations by transform methods.\nMatrices have eigenvalues, because the characteristic polynomial splits; without the\ntheorem, the spectral theorem and the Jordan form would be conditional.\n\nThe theorem also draws a line. It guarantees that roots exist; it says nothing about\nwriting them in terms of the coefficients using arithmetic and radicals. Abel and Ruffini\nshowed that no such formula exists for the general quintic, and Galois explained why the\nline falls at degree five. Existence and expressibility are separate questions, and this\ntheorem answers only the first.\n\nIt fails over the rationals and over finite fields. Modulo $3$, the polynomial\n$x^2+1$ takes the values $1,2,2$ at $0,1,2$ and never vanishes; a root has to be added in\nan extension field. Algebraic closure is a property of $\\mathbb{C}$, not a habit that\nfields acquire when they get large.\n\n### The connections\n\n**[018](#w018)** turns the factorisation into arithmetic: once $p$ splits as\n$a(z-r_1)\\cdots(z-r_n)$, the coefficients are the elementary symmetric functions of the\nroots. **[075](#w075)** states Liouville’s theorem, the analytic result behind the shortest\nproof. **[125](#w125)** is the counterweight: roots always exist, but for degree five and\nabove there is no general formula that writes them down.\n\n### The reflection\n\nThe theorem changes what solving a polynomial means. Before it, solving meant finding a\nnumber; after it, solving means factoring, and the difficulty moves from existence to\ndescription. That move is what makes the quintic problem a real problem rather than a\nsearch for something that might not exist: the roots are there, and the question is what\nlanguage can reach them.\n"
+      "body": "### The wonder\n\nAdd the square root of minus one to the real numbers, and something unexpected happens:\nevery polynomial equation becomes solvable. Not only $x^2+1=0$, the equation that\nmotivated the addition, but $x^5-3x+7=0$ and $x^{100}+x+1=0$ and every other polynomial\nwith complex coefficients. One new number closes the door on an infinite list of missing\nroots.\n\nThat is stronger than analogous extensions usually are. Adjoining $\\sqrt2$ to the\nrationals solves $x^2-2=0$ and leaves $x^2-3=0$ untouched. Adjoining $i$ produces a field\nin which no polynomial of positive degree can fail to have a root.\n\n### The expression\n\nThe imported source is a verbal proposition; the display above states it as a theorem, not a definition.\nIt quantifies over every polynomial with complex coefficients whose degree is at least one,\nand asserts that each has at least one root that is itself a complex number.\nThe quantifier carries the content: one example proves nothing, and no finite list would\nestablish the claim.\n\nA consequence follows by division. If $p$ has a root $r$, then $p(z)=(z-r)q(z)$ with $q$\nof degree one less, so a degree-$n$ polynomial factors into $n$ linear factors and has\nexactly $n$ roots counted with multiplicity. The existence of one root needs proof; the\ncounting is bookkeeping.\n\nThe word “fundamental” is a historical label, not a claim about logical priority: the\ntheorem fails over the reals, and no proof of it stays inside the field axioms.\n\n### The meaning\n\nThe complex numbers are algebraically closed. That phrase has a practical reading: no\npolynomial equation forces you to invent a further number system. Whatever root a\npolynomial is looking for, the plane already contains it.\n\nA second reading concerns factorisation. Over the reals a polynomial can be irreducible,\nas $x^2+1$ is; over the complex numbers the only irreducible polynomials are the linear\nones, so every polynomial is a constant times a product of factors $(z-r_i)$. The plane\nis not an awkward enlargement of the reals that happens to contain one extra number; it\nis the smallest field in which the factorisation story terminates.\n\n### The symbols\n\n$p$ is a polynomial, $z$ its complex variable, $n$ its degree and $a_k$ the coefficient of\n$z^k$, so that $p(z)=a_nz^n+\\cdots+a_1z+a_0$ with $a_n\\ne 0$. The field is $\\mathbb{C}$,\nthe complex numbers, and $\\mathbb{R}$ is the real field used for contrast. A root is a\nnumber $r$ with $p(r)=0$. Multiplicity is the number of times $(z-r)$ divides $p$; a\nrepeated root is counted more than once in the total of $n$. The letter $i$ denotes a\nsquare root of $-1$, and $\\zeta$ is an eighth root of unity.\n\n### The discovery\n\nThe result took about two centuries to move from assertion to proof. Girard stated in\n1629 that a degree-$n$ equation has $n$ roots, counting the ones nobody could exhibit.\nD’Alembert published an attempted proof in 1746, and Euler tried another route; both ran\ninto gaps. Gauss’s 1799 dissertation is conventionally treated as the first proof, though\nit rested on geometric assumptions about algebraic curves that later authors had to\njustify.\n\n**The attributions in this paragraph still await a check against the recorded works**, and so does the\nquestion of how much of Gauss’s argument survives modern standards of rigour. What the\nrecord does show is a change in what counted as a proof: the early attempts argued from\ncurves, the later ones from the topology of the plane.\n\n### The insight\n\nThe mechanism is a minimum that cannot be positive. The modulus $|p(z)|$ grows without\nbound as $|z|$ grows, because the leading term $a_nz^n$ dominates. So $|p|$ has a smallest\nvalue, attained at some point $w$.\n\nSuppose $p(w)\\ne 0$. Expand $p$ around $w$. The constant term is $p(w)$, and the first\nnon-vanishing correction is $c_kh^k$ for some $k\\ge 1$ and some nonzero $c_k$. Choose the\ndirection of $h$ so that $c_kh^k$ points exactly opposite to $p(w)$; the modulus is then\n$|p(w)|-|c_k||h|^k$ plus terms of higher order in $|h|$. For $|h|$ small enough the\ndecrease beats those terms, so $|p(w+h)|<|p(w)|$, contradicting minimality.\n\nThe only escape is $p(w)=0$. A nonzero minimum of the modulus can always be improved, so\nthe minimum must be zero.\n\n### The demonstration\n\nThe growth step can be checked on a specific polynomial. For $p(z)=z^3+z+1$ and $|z|=R$,\nthe leading term dominates enough that $|p(z)|\\ge R^3-R-1$. At $R=2$ the bound is\n$8-2-1=5$, and indeed $p(2)=11$. So the minimum is attained inside a finite disc, and the\nsearch is a search in a compact region.\n\nThe improvement step can be checked numerically. At $w=2$ the value is $11$. Expanding,\n$p(2+h)=11+13h+6h^2+h^3$. Take $h=-0.1$, a step opposite in sign to the value. Then\n$p(1.9)=11-1.3+0.06-0.001=9.759$, smaller than $11$. The linear term does the work, and it\nalways can, because the direction of $h$ is free.\n\nThe conclusion is existence, not location. The theorem guarantees a root of $z^3+z+1$;\nfinding it takes a numerical method, and Newton’s iteration from $-0.7$ reaches\napproximately $-0.6823$ with a residual below $10^{-15}$.\n\nThe factorisation the theorem licenses can be written exactly for a familiar polynomial.\nWith $\\zeta=e^{i\\pi/4}$, the four roots of $z^4+1$ are $\\zeta,\\zeta^3,\\zeta^5,\\zeta^7$,\nand\n\n$$\nz^{4}+1=(z-\\zeta)(z-\\zeta^{3})(z-\\zeta^{5})(z-\\zeta^{7}).\n$$\n\nThe roots sum to $0$ and multiply to $1$, matching the coefficients of $z^4+1$: no $z^3$\nterm, constant term $1$. Four roots, counted with multiplicity, for a quartic.\n\n### The significance\n\nTwo things follow at once. Polynomials factor completely, so partial fractions always\nexist, and with them the solution of linear differential equations by transform methods.\nMatrices have eigenvalues, because the characteristic polynomial splits; without the\ntheorem, the spectral theorem and the Jordan form would be conditional.\n\nThe theorem also draws a line. It guarantees that roots exist; it says nothing about\nwriting them in terms of the coefficients using arithmetic and radicals. Abel and Ruffini\nshowed that no such formula exists for the general quintic, and Galois explained why the\nline falls at degree five. Existence and expressibility are separate questions, and this\ntheorem answers only the first.\n\nIt fails over the rationals and over finite fields. Modulo $3$, the polynomial\n$x^2+1$ takes the values $1,2,2$ at $0,1,2$ and never vanishes; a root has to be added in\nan extension field. Algebraic closure is a property of $\\mathbb{C}$, not a habit that\nfields acquire when they get large.\n\n### The connections\n\n**[018](#w018)** turns the factorisation into arithmetic: once $p$ splits as\n$a(z-r_1)\\cdots(z-r_n)$, the coefficients are the elementary symmetric functions of the\nroots. **[075](#w075)** states Liouville’s theorem, the analytic result behind the shortest\nproof. **[125](#w125)** is the counterweight: roots always exist, but for degree five and\nabove there is no general formula that writes them down.\n\n### The reflection\n\nThe theorem changes what solving a polynomial means. Before it, solving meant finding a\nnumber; after it, solving means factoring, and the difficulty moves from existence to\ndescription. That move is what makes the quintic problem a real problem rather than a\nsearch for something that might not exist: the roots are there, and the question is what\nlanguage can reach them.\n"
     },
     {
       "id": "020",
@@ -3080,12 +3080,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "Z_G(x_1,\\ldots,x_n)=\\frac{1}{|G|}\\sum_{g\\in G}x_1^{c_1(g)}\\cdots x_n^{c_n(g)}",
         "source": "cycle structure + generating functions ⇒ pattern counts",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3304,12 +3304,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "R(s,t)\\le\\binom{s+t-2}{s-1}",
         "source": "Large enough structure ⇒ unavoidable ordered substructure",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3410,12 +3410,12 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P(X)>0\\ \\Rightarrow\\ \\exists\\,\\omega\\in\\Omega:\\ X(\\omega)",
         "source": "P(random object has desired property) > 0 ⇒ such an object exists",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -3521,15 +3521,20 @@
         "discrete-mathematics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\chi(G)\\le 4\\quad(G\\ \\text{planar})",
         "source": "Every planar map is 4-colourable",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because its graph-theoretic form is clearer in prose than as a stand-alone formula"
+          "formalised here as chi(G) <= 4 for planar G; the imported source stays verbal because its graph-theoretic form is clearer in prose"
         ]
       },
       "symbols": [
+        {
+          "symbol": "χ(G)",
+          "meaning": "the chromatic number of G, the fewest colours a proper colouring needs",
+          "status": "unverified"
+        },
         {
           "symbol": "G",
           "meaning": "a finite planar graph representing the adjacency of map regions",
@@ -3579,7 +3584,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Every planar map can be coloured with four colours so that no two regions sharing a boundary edge carry the same colour.",
         "equations": [
           {
             "alt": "c maps the vertices of G to the set of colours one, two, three and four, with adjacent vertices receiving different values.",
@@ -3590,7 +3595,7 @@
             "note": "the planar counting relations used in the proof outline"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -3733,12 +3738,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P\\notin\\ell\\ \\Rightarrow\\ \\exists!\\,\\ell':\\ P\\in\\ell',\\ \\ell'\\parallel\\ell",
         "source": "Through a point off a line, exactly one parallel line passes",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -4731,12 +4736,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{AF}{FB}\\cdot\\frac{BD}{DC}\\cdot\\frac{CE}{EA}=-1",
         "source": "product of directed side ratios = -1",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -5029,12 +5034,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "O,\\ G,\\ H\\ \\text{collinear}",
         "source": "O, G, N, H are collinear",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -5138,12 +5143,12 @@
         "trigonometry"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x\\ \\text{constructible}\\iff[\\mathbb{Q}(x):\\mathbb{Q}]=2^{k}",
         "source": "straightedge-and-compass ⇔ field operations + square roots",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -6493,12 +6498,12 @@
         "limits"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\int f\\,d\\mu=\\sup\\left\\{\\int s\\,d\\mu:\\ 0\\le s\\le f,\\ s\\ \\text{simple}\\right\\}",
         "source": "integrate by values and measurable sets",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -6581,7 +6586,7 @@
       "summary": "A loaf sliced vertically gives slices of equal thickness and unequal crust; sliced horizontally, slices of equal crust and unequal thickness.",
       "connection": "the size of a level set ↔ the value of an integral",
       "path": "content/entries/060-lebesgue-integral.md",
-      "body": "### The wonder\n\nA loaf sliced vertically gives slices of equal thickness and unequal crust;\nsliced horizontally, slices of equal crust and unequal thickness. Riemann’s\nintegral slices the domain, cutting the interval into pieces of equal width\nand asking how high the function stands on each. Lebesgue’s integral slices\nthe range, asking how much of the domain stands at each height, measuring that\npart, and adding. The change of axis looks like bookkeeping. It decides which\nfunctions can be integrated at all, and whether a limit of integrable\nfunctions is integrable.\n\n### The expression\n\nThe expression is a verbal proposition, not an equation: it names a\nconstruction, not a theorem. To integrate a nonnegative function, partition\nits range into bands between consecutive heights. For each band take the set\nof points where the function falls in it, measure that set, multiply by a\nheight from the band, and add. The integral is the supremum over all finite\nbandings.\n\nWhat the construction quantifies over is the function’s values, not its\ndomain. That is why the sets matter: the recipe needs each level set to have a\nmeasure, which is the requirement that the function be measurable. The\nproposition is a definition, so it cannot be false. What can be false, and is\na theorem, is that the construction agrees with the Riemann integral whenever\nthe latter exists, and that it behaves well under limits.\n\n### The meaning\n\nThe integral depends on the function only through the sizes of its level sets.\nTwo functions that differ on a set of measure zero have the same level sets up\nto null sets, so they have the same integral; in the space of integrable\nfunctions they are the same element. Point values carry no weight, and a\nsingle bad point cannot break an integral.\n\nThe picture is a stack of horizontal slabs. Each slab has a height and a\nfootprint, the footprint is a measurable set, and the measure supplies its\nsize. A function that jumps at every rational can still have modest slabs if\nthe wild part occupies no area.\n\n### The symbols\n\n$f$ is a nonnegative measurable function; a general function is split into\npositive and negative parts and integrated piece by piece. $\\mu$ is the\nmeasure, with $\\mu(A)$ the size of a measurable set $A$. Each $A_k$ is a level\nset, the part of the domain where $f$ lies in a given band of values. $1_A$ is\nthe indicator of $A$, equal to $1$ on $A$ and $0$ elsewhere; finite sums of\nmultiples of indicators are the simple functions from which the construction\nis built. Almost everywhere, abbreviated a.e., means except on a set of\nmeasure zero. $L^1$ is the resulting space of integrable functions.\n\n### The discovery\n\nHenri Lebesgue presented the construction in his doctoral thesis of 1902,\nIntégrale, longueur, aire. The idea of partitioning the range had appeared in\nspecial cases before, but the general theory of measurable sets, and with it\nthe class of functions the construction could reach, was his.\n\nThe convergence theorems followed quickly and changed the subject: monotone\nand dominated convergence gave conditions under which a limit and an integral\nmay be exchanged, and the completeness of the resulting spaces turned\nintegration into functional analysis rather than a collection of techniques.\n\n### The insight\n\nClosure under countable operations is the hinge. The measure is countably\nadditive, so the integral of a limit of simple functions can be computed band\nby band, and the bands are countable. Monotone limits are then free: if the\nfunctions increase to a limit, their integrals increase to the integral of the\nlimit, because each level set of the limit is a countable union of level sets\nof the approximants.\n\nRiemann’s definition has no such closure. It demands a single number that\nworks for every partition at once, a uniformity over the domain that a\npointwise limit can destroy. Lebesgue’s definition asks only that the level\nsets be measurable, a property preserved under countable operations, so the\nclass of integrable functions is closed under the needed limits.\n\n### The demonstration\n\nA step function shows the recipe plainly. Let $f=1$ on the interval from $0$\nto $1/2$ and $f=2$ on the rest of $[0,1]$. The level sets are the two halves,\neach of measure $1/2$, and the sum is\n$1\\cdot\\tfrac{1}{2}+2\\cdot\\tfrac{1}{2}=3/2$.\n\nOne way to state the construction, used constantly in proofs, is the\nlayer-cake identity:\n\n$$\n\\int f\\,d\\mu=\\int_0^\\infty \\mu(\\{x:f(x)>t\\})\\,dt.\n$$\n\nFor $f(x)=x$ on $[0,1]$ the set where $f>t$ has measure $1-t$ for $0\\le t<1$\nand measure $0$ above, so the right side is $\\int_0^1(1-t)\\,dt=1/2$, which is\nthe value direct integration gives. The identity is an equivalent description,\nnot a second definition.\n\nNow take Dirichlet’s function: $f=1$ on the rationals in $[0,1]$ and $0$\nelsewhere. For $0\\le t<1$ the set where $f>t$ is the rationals in the\ninterval, which has measure zero, so every level set contributes nothing and\nthe integral is $0$. The Riemann integral of the same function does not exist,\nbecause every interval contains both rationals and irrationals.\n\nThe gain appears with a sequence. Enumerate the rationals in $[0,1]$ as\n$q_1,q_2,\\ldots$ and let $f_n$ be the indicator of the first $n$ of them. Each\n$f_n$ is integrable with integral $0$, and $f_n$ increases pointwise to\nDirichlet’s function, whose integral is also $0$. Monotone convergence\nlicenses the passage to the limit. Riemann’s theory has no integral for the\nlimit function.\n\n### The significance\n\nCompleteness is the deepest consequence. The space $L^1$ is complete in its\nnorm, so a Cauchy sequence of integrable functions has an integrable limit;\nFourier series and the solution of partial differential equations rely on that\nguarantee. Without it, limits of approximations could leave the space.\n\nProbability was rebuilt on the same foundation. A random variable is a\nmeasurable function, its expectation is a Lebesgue integral, and the\nconvergence theorems say when limiting distributions may be passed through\nexpectations. The Kolmogorov axioms are axioms for a measure, which is not a\ncoincidence of vocabulary.\n\nThe theory also licenses what applied mathematics does without comment:\ndifferentiating under an integral sign, interchanging sums and integrals,\ndiscarding sets of measure zero.\n\n### The connections\n\n**[059](#w059)** is the theory this one replaces: Riemann’s definition\npartitions the domain and demands uniformity over partitions, while this one\npartitions the range. **[061](#w061)** is the payoff, a theorem that would be\nfalse for the Riemann integral and is true here. **[145](#w145)** builds\nprobability as a measure space, so that expectation is exactly the integral\ndefined here.\n\n### The reflection\n\nThe Lebesgue integral is not a better approximation to area. It is a\ndefinition of integral built so that the space of integrable functions is\ncomplete and the limit operations of analysis stay inside the theory. The cost\nis that integrability now means measurability rather than continuity, and the\ngain is that almost every theorem about limits can be stated without a\nseparate hypothesis of uniform convergence.\n"
+      "body": "### The wonder\n\nA loaf sliced vertically gives slices of equal thickness and unequal crust;\nsliced horizontally, slices of equal crust and unequal thickness. Riemann’s\nintegral slices the domain, cutting the interval into pieces of equal width\nand asking how high the function stands on each. Lebesgue’s integral slices\nthe range, asking how much of the domain stands at each height, measuring that\npart, and adding. The change of axis looks like bookkeeping. It decides which\nfunctions can be integrated at all, and whether a limit of integrable\nfunctions is integrable.\n\n### The expression\n\nThe imported source is a verbal proposition: it names a construction, not a theorem,\nand the display above writes that construction as a supremum. To integrate a nonnegative function, partition\nits range into bands between consecutive heights. For each band take the set\nof points where the function falls in it, measure that set, multiply by a\nheight from the band, and add. The integral is the supremum over all finite\nbandings.\n\nWhat the construction quantifies over is the function’s values, not its\ndomain. That is why the sets matter: the recipe needs each level set to have a\nmeasure, which is the requirement that the function be measurable. The\nproposition is a definition, so it cannot be false. What can be false, and is\na theorem, is that the construction agrees with the Riemann integral whenever\nthe latter exists, and that it behaves well under limits.\n\n### The meaning\n\nThe integral depends on the function only through the sizes of its level sets.\nTwo functions that differ on a set of measure zero have the same level sets up\nto null sets, so they have the same integral; in the space of integrable\nfunctions they are the same element. Point values carry no weight, and a\nsingle bad point cannot break an integral.\n\nThe picture is a stack of horizontal slabs. Each slab has a height and a\nfootprint, the footprint is a measurable set, and the measure supplies its\nsize. A function that jumps at every rational can still have modest slabs if\nthe wild part occupies no area.\n\n### The symbols\n\n$f$ is a nonnegative measurable function; a general function is split into\npositive and negative parts and integrated piece by piece. $\\mu$ is the\nmeasure, with $\\mu(A)$ the size of a measurable set $A$. Each $A_k$ is a level\nset, the part of the domain where $f$ lies in a given band of values. $1_A$ is\nthe indicator of $A$, equal to $1$ on $A$ and $0$ elsewhere; finite sums of\nmultiples of indicators are the simple functions from which the construction\nis built. Almost everywhere, abbreviated a.e., means except on a set of\nmeasure zero. $L^1$ is the resulting space of integrable functions.\n\n### The discovery\n\nHenri Lebesgue presented the construction in his doctoral thesis of 1902,\nIntégrale, longueur, aire. The idea of partitioning the range had appeared in\nspecial cases before, but the general theory of measurable sets, and with it\nthe class of functions the construction could reach, was his.\n\nThe convergence theorems followed quickly and changed the subject: monotone\nand dominated convergence gave conditions under which a limit and an integral\nmay be exchanged, and the completeness of the resulting spaces turned\nintegration into functional analysis rather than a collection of techniques.\n\n### The insight\n\nClosure under countable operations is the hinge. The measure is countably\nadditive, so the integral of a limit of simple functions can be computed band\nby band, and the bands are countable. Monotone limits are then free: if the\nfunctions increase to a limit, their integrals increase to the integral of the\nlimit, because each level set of the limit is a countable union of level sets\nof the approximants.\n\nRiemann’s definition has no such closure. It demands a single number that\nworks for every partition at once, a uniformity over the domain that a\npointwise limit can destroy. Lebesgue’s definition asks only that the level\nsets be measurable, a property preserved under countable operations, so the\nclass of integrable functions is closed under the needed limits.\n\n### The demonstration\n\nA step function shows the recipe plainly. Let $f=1$ on the interval from $0$\nto $1/2$ and $f=2$ on the rest of $[0,1]$. The level sets are the two halves,\neach of measure $1/2$, and the sum is\n$1\\cdot\\tfrac{1}{2}+2\\cdot\\tfrac{1}{2}=3/2$.\n\nOne way to state the construction, used constantly in proofs, is the\nlayer-cake identity:\n\n$$\n\\int f\\,d\\mu=\\int_0^\\infty \\mu(\\{x:f(x)>t\\})\\,dt.\n$$\n\nFor $f(x)=x$ on $[0,1]$ the set where $f>t$ has measure $1-t$ for $0\\le t<1$\nand measure $0$ above, so the right side is $\\int_0^1(1-t)\\,dt=1/2$, which is\nthe value direct integration gives. The identity is an equivalent description,\nnot a second definition.\n\nNow take Dirichlet’s function: $f=1$ on the rationals in $[0,1]$ and $0$\nelsewhere. For $0\\le t<1$ the set where $f>t$ is the rationals in the\ninterval, which has measure zero, so every level set contributes nothing and\nthe integral is $0$. The Riemann integral of the same function does not exist,\nbecause every interval contains both rationals and irrationals.\n\nThe gain appears with a sequence. Enumerate the rationals in $[0,1]$ as\n$q_1,q_2,\\ldots$ and let $f_n$ be the indicator of the first $n$ of them. Each\n$f_n$ is integrable with integral $0$, and $f_n$ increases pointwise to\nDirichlet’s function, whose integral is also $0$. Monotone convergence\nlicenses the passage to the limit. Riemann’s theory has no integral for the\nlimit function.\n\n### The significance\n\nCompleteness is the deepest consequence. The space $L^1$ is complete in its\nnorm, so a Cauchy sequence of integrable functions has an integrable limit;\nFourier series and the solution of partial differential equations rely on that\nguarantee. Without it, limits of approximations could leave the space.\n\nProbability was rebuilt on the same foundation. A random variable is a\nmeasurable function, its expectation is a Lebesgue integral, and the\nconvergence theorems say when limiting distributions may be passed through\nexpectations. The Kolmogorov axioms are axioms for a measure, which is not a\ncoincidence of vocabulary.\n\nThe theory also licenses what applied mathematics does without comment:\ndifferentiating under an integral sign, interchanging sums and integrals,\ndiscarding sets of measure zero.\n\n### The connections\n\n**[059](#w059)** is the theory this one replaces: Riemann’s definition\npartitions the domain and demands uniformity over partitions, while this one\npartitions the range. **[061](#w061)** is the payoff, a theorem that would be\nfalse for the Riemann integral and is true here. **[145](#w145)** builds\nprobability as a measure space, so that expectation is exactly the integral\ndefined here.\n\n### The reflection\n\nThe Lebesgue integral is not a better approximation to area. It is a\ndefinition of integral built so that the space of integrable functions is\ncomplete and the limit operations of analysis stay inside the theory. The cost\nis that integrability now means measurability rather than continuity, and the\ngain is that almost every theorem about limits can be stated without a\nseparate hypothesis of uniform convergence.\n"
     },
     {
       "id": "061",
@@ -8097,12 +8102,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f\\ \\text{entire and bounded}\\ \\Rightarrow\\ f\\ \\text{constant}",
         "source": "bounded entire ⇒ constant",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8448,12 +8453,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Omega\\subset\\mathbb{C},\\ \\Omega\\neq\\mathbb{C}\\ \\text{simply connected}\\Rightarrow\\Omega\\cong\\mathbb{D}",
         "source": "simply connected proper planar domains ≅ unit disk conformally",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8563,12 +8568,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f|_{U}=g|_{U},\\ U\\ \\text{open}\\neq\\varnothing\\ \\Rightarrow\\ f=g",
         "source": "local analytic definition ⇒ potentially larger unique function",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -8678,12 +8683,12 @@
         "analysis"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\left|\\mathbb{C}\\setminus f\\left(\\mathbb{C}\\setminus\\{z_0\\}\\right)\\right|\\le 1",
         "source": "near an essential singularity, almost every complex value occurs infinitely often",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9113,12 +9118,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x\\equiv a_i\\ (\\mathrm{mod}\\ m_i),\\ (m_i,m_j)=1\\ \\Rightarrow\\ \\exists!\\,x\\ (\\mathrm{mod}\\ \\textstyle\\prod_i m_i)",
         "source": "x mod coprime moduli ↔ unique x mod their product",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9205,7 +9210,7 @@
       "summary": "A single integer modulo $105$ has $105$ possible values. Three remainders — modulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations.",
       "connection": "several remainders ↔ one integer modulo the product",
       "path": "content/entries/084-chinese-remainder-theorem.md",
-      "body": "### The wonder\n\nA single integer modulo $105$ has $105$ possible values. Three remainders —\nmodulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations. The\ncounts agree, and the agreement is not a coincidence of these three numbers:\nwhen the moduli share no factor, the remainders determine the integer\ncompletely. Local information, gathered one modulus at a time, reconstructs a\nglobal object with nothing left over.\n\nThe theorem is one of the oldest in the subject and one of the most reusable.\nIts statement is a sentence about congruences; its content is an isomorphism\nof rings, and that version travels to polynomials, to modules and to codes.\n\n### The expression\n\nThe displayed source is a verbal proposition, not an equation, and it should\nbe read as one. It says: given a system $x\\equiv a_i\\pmod{m_i}$ for\n$i=1,\\ldots,k$, with the moduli $m_i$ pairwise coprime, there is exactly one\nsolution modulo the product $M=m_1m_2\\cdots m_k$.\n\nThree conditions are packed into that sentence. The moduli must be pairwise\ncoprime, which is stronger than having no factor common to all of them. The\ncongruences must be simultaneous, one value of $x$ satisfying every one. And\nthe conclusion has two halves, existence and uniqueness, neither of which is\nobvious in advance.\n\nWhen the moduli are not pairwise coprime a solution may still exist, but only\nunder a compatibility condition. For each pair, $\\gcd(m_i,m_j)$ must divide\n$a_i-a_j$. Without that, there is no solution at all.\n\n### The meaning\n\nThe right mental picture is a coordinate system. A residue modulo $105$ can be\nwritten as a triple — its residue modulo $3$, modulo $5$ and modulo $7$ — and\nevery triple occurs exactly once. The single cycle of length $105$ is the same\nobject as the grid of cycles of lengths $3$, $5$ and $7$.\n\nThat is stronger than saying the remainders determine the number. It says the\ndetermination is a bijection, so arithmetic can be done coordinate by\ncoordinate: add two residues modulo $105$ by adding their triples, multiply\nthem by multiplying their triples. One computation on a large cycle becomes\nthree on small ones.\n\n### The symbols\n\n$x$ is the unknown integer; the theorem determines it modulo $M$, not as an\ninteger, and any representative of the class serves. The $m_i$ are the moduli,\npositive integers, pairwise coprime. The $a_i$ are the prescribed remainders,\narbitrary integers.\n\n$M$ is the product of the moduli. $M_i$ is the cofactor $M/m_i$, the product\nof all the moduli except the $i$-th. By construction $M_i$ is divisible by\nevery $m_j$ with $j\\ne i$, and coprime to $m_i$. The inverse of $M_i$ modulo\n$m_i$ is written $M_i^{-1}$ and exists for that reason.\n\n### The discovery\n\nThe problem of recovering a number from several remainders is recorded in the\nSunzi Suanjing, a Chinese text whose date is disputed but usually placed\nbetween the third and fifth centuries. Its example uses the moduli $3$, $5$\nand $7$ and has answer $23$ — the example worked below. A general algorithm\nappears in Qin Jiushao’s Mathematical Treatise in Nine Sections of 1247.\n\nThe modern statement, with the coprimality condition and the ring isomorphism,\nis due to Gauss, who gives it in the Disquisitiones Arithmeticae of 1801. The\nname by which it is known in Europe is a later label, and it records the route\nby which the problem reached European mathematics rather than its origin.\n\n### The insight\n\nThe clean mechanism is counting rather than construction. Consider the map\n\n$$\n\\Phi:\\mathbb{Z}/M\\mathbb{Z}\\longrightarrow\n\\mathbb{Z}/m_1\\mathbb{Z}\\times\\cdots\\times\\mathbb{Z}/m_k\\mathbb{Z},\n\\qquad x\\longmapsto(x\\bmod m_1,\\ldots,x\\bmod m_k).\n$$\n\nIt is a ring homomorphism, because reduction modulo each $m_i$ is one. If\n$\\Phi(x)=0$ then every $m_i$ divides $x$; pairwise coprimality gives\n$M\\mid x$, so the kernel is trivial and the map is injective. Both sides have\n$M$ elements, and an injective map between finite sets of the same size is\nbijective.\n\nThat is the whole proof. The construction with cofactors and inverses is a\nformula for the inverse map, useful in computation, but the theorem does not\nneed it.\n\n### The demonstration\n\nSolve $x\\equiv2\\pmod3$, $x\\equiv3\\pmod5$, $x\\equiv2\\pmod7$. The moduli are\npairwise coprime and $M=105$.\n\nTake $M_1=35$, $M_2=21$, $M_3=15$. Their residues modulo the matching moduli\nare $35\\equiv2\\pmod3$, $21\\equiv1\\pmod5$ and $15\\equiv1\\pmod7$, so the\ninverses are $2$, $1$ and $1$; indeed $2\\cdot2=4\\equiv1\\pmod3$. Then\n\n$$\nx=2\\cdot35\\cdot2+3\\cdot21\\cdot1+2\\cdot15\\cdot1=140+63+30=233.\n$$\n\nEach term is divisible by the two moduli it does not address, so the sum\ncarries the right residue modulo each $m_i$. Since $233=2\\cdot105+23$, the\nsolution is $23$ modulo $105$. Check: $23=7\\cdot3+2$, $23=4\\cdot5+3$ and\n$23=3\\cdot7+2$.\n\nA second example with two moduli: $x\\equiv1\\pmod4$ and $x\\equiv2\\pmod3$. Here\n$M=12$, $M_1=3$ and $M_2=4$, with inverses $3$ modulo $4$ and $1$ modulo $3$.\nThe construction gives $x=1\\cdot3\\cdot3+2\\cdot4\\cdot1=17\\equiv5\\pmod{12}$, and\nindeed $5\\equiv1\\pmod4$ and $5\\equiv2\\pmod3$.\n\nThe failure without coprimality is worth seeing. The system $x\\equiv2\\pmod4$,\n$x\\equiv1\\pmod6$ has no solution: the first congruence makes $x$ even and the\nsecond makes it odd. In the formula, $\\gcd(4,6)=2$ does not divide $2-1=1$,\nwhich is the compatibility condition failing.\n\n### The significance\n\nThe theorem is a computational instrument. Arithmetic modulo a large number\ncan be split into arithmetic modulo its prime-power factors, done in parallel,\nand recombined. This is the residue number system used in signal processing,\nwhere addition and multiplication carry no carries between channels. RSA\ndecryption uses the same split: computing modulo each prime factor separately\nand recombining is about four times faster than working modulo $n$ directly.\n\nThe algebraic version is more general. For coprime ideals $I$ and $J$ in a\ncommutative ring, $R/IJ\\cong R/I\\times R/J$; the integer theorem is the case\n$R=\\mathbb{Z}$. Applied to the polynomial ring $k[x]$, it says that specifying\na polynomial modulo $(x-a_1)\\cdots(x-a_n)$ is the same as specifying its\nvalues at the points $a_i$. That is Lagrange interpolation, and the theorem\nexplains why interpolation and the remainder theorem have the same proof.\n\n### The connections\n\n**[081](#w081)** is the setting: congruences are what the theorem solves.\n**[083](#w083)** makes the construction effective, since the inverse of $M_i$\nmodulo $m_i$ can be computed as $M_i^{\\varphi(m_i)-1}$, or by the extended\nEuclidean algorithm. **[020](#w020)** is the polynomial case, where the\ntheorem becomes Lagrange interpolation.\n\n### The reflection\n\nThe theorem is a statement about information as much as about numbers: $k$\nremainders whose moduli are coprime carry exactly as much as one remainder\nmodulo their product, and the translation between the two descriptions is\neffective. Coprimality is the condition under which nothing is lost, and the\ncompatibility condition for other moduli measures precisely what survives.\n"
+      "body": "### The wonder\n\nA single integer modulo $105$ has $105$ possible values. Three remainders —\nmodulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations. The\ncounts agree, and the agreement is not a coincidence of these three numbers:\nwhen the moduli share no factor, the remainders determine the integer\ncompletely. Local information, gathered one modulus at a time, reconstructs a\nglobal object with nothing left over.\n\nThe theorem is one of the oldest in the subject and one of the most reusable.\nIts statement is a sentence about congruences; its content is an isomorphism\nof rings, and that version travels to polynomials, to modules and to codes.\n\n### The expression\n\nThe imported source is a verbal proposition; the display above states it as a congruence. It says: given a system $x\\equiv a_i\\pmod{m_i}$ for\n$i=1,\\ldots,k$, with the moduli $m_i$ pairwise coprime, there is exactly one\nsolution modulo the product $M=m_1m_2\\cdots m_k$.\n\nThree conditions are packed into that sentence. The moduli must be pairwise\ncoprime, which is stronger than having no factor common to all of them. The\ncongruences must be simultaneous, one value of $x$ satisfying every one. And\nthe conclusion has two halves, existence and uniqueness, neither of which is\nobvious in advance.\n\nWhen the moduli are not pairwise coprime a solution may still exist, but only\nunder a compatibility condition. For each pair, $\\gcd(m_i,m_j)$ must divide\n$a_i-a_j$. Without that, there is no solution at all.\n\n### The meaning\n\nThe right mental picture is a coordinate system. A residue modulo $105$ can be\nwritten as a triple — its residue modulo $3$, modulo $5$ and modulo $7$ — and\nevery triple occurs exactly once. The single cycle of length $105$ is the same\nobject as the grid of cycles of lengths $3$, $5$ and $7$.\n\nThat is stronger than saying the remainders determine the number. It says the\ndetermination is a bijection, so arithmetic can be done coordinate by\ncoordinate: add two residues modulo $105$ by adding their triples, multiply\nthem by multiplying their triples. One computation on a large cycle becomes\nthree on small ones.\n\n### The symbols\n\n$x$ is the unknown integer; the theorem determines it modulo $M$, not as an\ninteger, and any representative of the class serves. The $m_i$ are the moduli,\npositive integers, pairwise coprime. The $a_i$ are the prescribed remainders,\narbitrary integers.\n\n$M$ is the product of the moduli. $M_i$ is the cofactor $M/m_i$, the product\nof all the moduli except the $i$-th. By construction $M_i$ is divisible by\nevery $m_j$ with $j\\ne i$, and coprime to $m_i$. The inverse of $M_i$ modulo\n$m_i$ is written $M_i^{-1}$ and exists for that reason.\n\n### The discovery\n\nThe problem of recovering a number from several remainders is recorded in the\nSunzi Suanjing, a Chinese text whose date is disputed but usually placed\nbetween the third and fifth centuries. Its example uses the moduli $3$, $5$\nand $7$ and has answer $23$ — the example worked below. A general algorithm\nappears in Qin Jiushao’s Mathematical Treatise in Nine Sections of 1247.\n\nThe modern statement, with the coprimality condition and the ring isomorphism,\nis due to Gauss, who gives it in the Disquisitiones Arithmeticae of 1801. The\nname by which it is known in Europe is a later label, and it records the route\nby which the problem reached European mathematics rather than its origin.\n\n### The insight\n\nThe clean mechanism is counting rather than construction. Consider the map\n\n$$\n\\Phi:\\mathbb{Z}/M\\mathbb{Z}\\longrightarrow\n\\mathbb{Z}/m_1\\mathbb{Z}\\times\\cdots\\times\\mathbb{Z}/m_k\\mathbb{Z},\n\\qquad x\\longmapsto(x\\bmod m_1,\\ldots,x\\bmod m_k).\n$$\n\nIt is a ring homomorphism, because reduction modulo each $m_i$ is one. If\n$\\Phi(x)=0$ then every $m_i$ divides $x$; pairwise coprimality gives\n$M\\mid x$, so the kernel is trivial and the map is injective. Both sides have\n$M$ elements, and an injective map between finite sets of the same size is\nbijective.\n\nThat is the whole proof. The construction with cofactors and inverses is a\nformula for the inverse map, useful in computation, but the theorem does not\nneed it.\n\n### The demonstration\n\nSolve $x\\equiv2\\pmod3$, $x\\equiv3\\pmod5$, $x\\equiv2\\pmod7$. The moduli are\npairwise coprime and $M=105$.\n\nTake $M_1=35$, $M_2=21$, $M_3=15$. Their residues modulo the matching moduli\nare $35\\equiv2\\pmod3$, $21\\equiv1\\pmod5$ and $15\\equiv1\\pmod7$, so the\ninverses are $2$, $1$ and $1$; indeed $2\\cdot2=4\\equiv1\\pmod3$. Then\n\n$$\nx=2\\cdot35\\cdot2+3\\cdot21\\cdot1+2\\cdot15\\cdot1=140+63+30=233.\n$$\n\nEach term is divisible by the two moduli it does not address, so the sum\ncarries the right residue modulo each $m_i$. Since $233=2\\cdot105+23$, the\nsolution is $23$ modulo $105$. Check: $23=7\\cdot3+2$, $23=4\\cdot5+3$ and\n$23=3\\cdot7+2$.\n\nA second example with two moduli: $x\\equiv1\\pmod4$ and $x\\equiv2\\pmod3$. Here\n$M=12$, $M_1=3$ and $M_2=4$, with inverses $3$ modulo $4$ and $1$ modulo $3$.\nThe construction gives $x=1\\cdot3\\cdot3+2\\cdot4\\cdot1=17\\equiv5\\pmod{12}$, and\nindeed $5\\equiv1\\pmod4$ and $5\\equiv2\\pmod3$.\n\nThe failure without coprimality is worth seeing. The system $x\\equiv2\\pmod4$,\n$x\\equiv1\\pmod6$ has no solution: the first congruence makes $x$ even and the\nsecond makes it odd. In the formula, $\\gcd(4,6)=2$ does not divide $2-1=1$,\nwhich is the compatibility condition failing.\n\n### The significance\n\nThe theorem is a computational instrument. Arithmetic modulo a large number\ncan be split into arithmetic modulo its prime-power factors, done in parallel,\nand recombined. This is the residue number system used in signal processing,\nwhere addition and multiplication carry no carries between channels. RSA\ndecryption uses the same split: computing modulo each prime factor separately\nand recombining is about four times faster than working modulo $n$ directly.\n\nThe algebraic version is more general. For coprime ideals $I$ and $J$ in a\ncommutative ring, $R/IJ\\cong R/I\\times R/J$; the integer theorem is the case\n$R=\\mathbb{Z}$. Applied to the polynomial ring $k[x]$, it says that specifying\na polynomial modulo $(x-a_1)\\cdots(x-a_n)$ is the same as specifying its\nvalues at the points $a_i$. That is Lagrange interpolation, and the theorem\nexplains why interpolation and the remainder theorem have the same proof.\n\n### The connections\n\n**[081](#w081)** is the setting: congruences are what the theorem solves.\n**[083](#w083)** makes the construction effective, since the inverse of $M_i$\nmodulo $m_i$ can be computed as $M_i^{\\varphi(m_i)-1}$, or by the extended\nEuclidean algorithm. **[020](#w020)** is the polynomial case, where the\ntheorem becomes Lagrange interpolation.\n\n### The reflection\n\nThe theorem is a statement about information as much as about numbers: $k$\nremainders whose moduli are coprime carry exactly as much as one remainder\nmodulo their product, and the translation between the two descriptions is\neffective. Coprimality is the condition under which nothing is lost, and the\ncompatibility condition for other moduli measures precisely what survives.\n"
     },
     {
       "id": "085",
@@ -9222,12 +9227,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "(p-1)!\\equiv-1\\ (\\mathrm{mod}\\ p)\\iff p\\ \\text{prime}",
         "source": "(p-1)! ≡ -1 (mod p) iff p is prime",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -9896,12 +9901,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\xi(s)=\\tfrac12\\,s(s-1)\\,\\pi^{-s/2}\\,\\Gamma(s/2)\\,\\zeta(s),\\quad\\xi(s)=\\xi(1-s)",
         "source": "ζ(s) relates symmetrically to ζ(1-s)",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10008,7 +10013,7 @@
       "summary": "The zeta function is defined by a series that converges only when the real part of $s$ exceeds $1$. Yet its values on the other side of the plane are not independent of its values on the right.",
       "connection": "the value at s ↔ the value at 1 − s",
       "path": "content/entries/091-riemann-zeta-functional-equation.md",
-      "body": "### The wonder\n\nThe zeta function is defined by a series that converges only when the real part of\n$s$ exceeds $1$. Yet its values on the other side of the plane are not independent\nof its values on the right. They are fixed exactly, once the right factors are\ninserted, and the relation is symmetric: the function at $s$ and at $1-s$ carry\nthe same information. Without that relation there would be no critical strip, no\nRiemann hypothesis, and no way to speak of $\\zeta(-1)$ as a number at all.\n\n### The expression\n\nThe source states the proposition in words: $\\zeta(s)$ relates symmetrically to\n$\\zeta(1-s)$. Precisely, the theorem is that the completed function\n\n$$\n\\xi(s)=\\tfrac12\\,s(s-1)\\,\\pi^{-s/2}\\,\\Gamma(s/2)\\,\\zeta(s)\n$$\n\nis entire and satisfies $\\xi(s)=\\xi(1-s)$ for every complex $s$. This is a proved\nidentity, not a conjecture. The factors in front are not decoration. The zeta\nfunction alone is not symmetric, since $\\zeta(2)=1.6449$ while\n$\\zeta(-1)=-0.0833$. The power of $\\pi$ and the gamma factor are exactly the\ncorrection that makes the reflection exact.\n\nBecause the source is verbal, this entry displays no canonical formula. The\ndisplays below give the standard formulation and the checks that test it.\n\n### The meaning\n\nRead the equation as a mirror at $\\operatorname{Re}(s)=1/2$. The map $s\\mapsto1-s$\nreflects the plane across that line, and the completed function is unchanged by\nthe reflection. Every feature on one side has a partner on the other: a zero at\n$\\rho$ implies a zero at $1-\\rho$, and a value at $2$ determines a value at $-1$.\nThe gamma factor supplies the contribution belonging to the real numbers, the\narchimedean place, just as each factor $(1-p^{-s})^{-1}$ belongs to a prime. The\nsymmetry is not an extra property of $\\zeta$; it is what allows the function to be\ndefined in the region where the series fails.\n\n### The symbols\n\n$s$ is a complex variable, written $s=\\sigma+it$ with $\\sigma$ and $t$ real.\n$\\zeta(s)$ is the zeta function, first the sum of $n^{-s}$ and then its\ncontinuation. $\\Gamma$ is the gamma function, the continuous version of the\nfactorial, and its poles at $0,-1,-2,\\dots$ will matter in the demonstration.\n$\\pi$ is the circle constant. $\\xi(s)$ is the completed function, the product of\n$\\zeta$ with the factors that make the symmetry exact. A zero of $\\zeta$ in the\nstrip is conventionally called $\\rho$.\n\n### The discovery\n\nEuler found a relation between $\\zeta(s)$ and $\\zeta(1-s)$ in the 1740s, in a\nform that presupposed a continuation he could not justify. Riemann derived the\nequation in 1859 from the transformation law of the theta function and used it to\ncontinue $\\zeta$ to the whole plane. The completed function $\\xi$ and its symmetry\nare Riemann’s. The priority is usually assigned to him because he supplied both\nthe proof and the use; Euler’s version is real, but it was not part of a theory of\nthe complex function.\n\n### The insight\n\nThe proof runs through Poisson summation applied to a theta function. For $t>0$,\nlet $\\theta(t)=\\sum_{n\\in\\mathbb Z}e^{-\\pi n^2t}$. Poisson summation gives\n$\\theta(t)=t^{-1/2}\\theta(1/t)$, a symmetry under $t\\mapsto1/t$. Integrating\n$\\theta$ against $t^{s/2-1}$ produces $\\pi^{-s/2}\\Gamma(s/2)\\zeta(s)$; the\nintegral is a Mellin transform, and the substitution $t\\mapsto1/t$ turns the\nintegral at $s$ into the integral at $1-s$, with the explicit factors carried\nalong. The reflection of the zeta function is therefore the reflection of a heat\nkernel, and the arithmetic enters only through the integers summed in $\\theta$.\n\n### The demonstration\n\nTest the symmetry at the pair $s=2$ and $s=-1$. At $s=2$,\n\n$$\n\\xi(2)=\\tfrac12\\cdot2\\cdot1\\cdot\\pi^{-1}\\cdot\\Gamma(1)\\cdot\\zeta(2)\n=\\pi^{-1}\\cdot\\frac{\\pi^2}{6}=\\frac{\\pi}{6}.\n$$\n\nAt $s=-1$, using $\\Gamma(-1/2)=-2\\sqrt\\pi$ and $\\zeta(-1)=-1/12$,\n\n$$\n\\xi(-1)=\\tfrac12\\cdot(-1)(-2)\\cdot\\pi^{1/2}\\cdot(-2\\sqrt\\pi)\\cdot\\left(-\\tfrac1{12}\\right)\n=\\sqrt\\pi\\cdot(-2\\sqrt\\pi)\\cdot\\left(-\\tfrac1{12}\\right)=\\frac{\\pi}{6}.\n$$\n\nBoth values are $0.5235988$. This is an exact check, not an approximation: the\nfactors cancel $\\pi$ and $\\sqrt\\pi$ completely.\n\nThe same equation forces the trivial zeros. The gamma factor has poles at\n$s=0,-2,-4,\\dots$. At each negative even integer, $\\xi$ is finite while $s(s-1)$\nis finite and nonzero, so $\\zeta$ must vanish there to cancel the pole. The zeros\nat the negative even integers are not an accident of the series; they are required\nby the symmetry.\n\nThe nontrivial zeros pair as well. If $\\rho$ is a zero then so is $1-\\rho$, and\nbecause $\\zeta$ takes real values on real inputs, the conjugate $\\bar\\rho$ is also\na zero; hence $1-\\bar\\rho$, the reflection of $\\rho$ across the critical line, is\na zero too. The first zero lies at $0.5+14.134725i$ to six places, and a numerical\nevaluation by the Euler–Maclaurin formula gives a value of $|\\zeta|$ below\n$10^{-9}$ there.\n\n### The significance\n\nThe equation makes $\\zeta$ a single function on the plane rather than a formula\nwith a restricted domain, and every use of the function at a negative integer\ndepends on it. The value $\\zeta(-1)=-1/12$ follows from $\\xi(2)=\\xi(-1)$ together\nwith $\\zeta(2)$, and that value is used in zeta-function regularisation, where a\ndivergent mode sum is assigned a finite part. The equation also defines the\ncritical strip, and therefore the object of the Riemann hypothesis: without the\ncontinuation there would be no strip to conjecture about.\n\n### The connections\n\n**[079](#w079)** supplies the continuation that turns the series into a function\non the plane, and so gives the equation something to relate.\n**[090](#w090)** is the Euler product, which supplies the arithmetic side of the\nstory; the completing factors here are the analytic side. **[093](#w093)** is the\nRiemann hypothesis, which concerns the zeros inside the strip that this equation\nmaps to itself.\n\n### The reflection\n\nThe equation determines half the plane from the other half, but it does not\ndetermine where the zeros lie inside the strip, because the reflection maps the\nstrip to itself. That is the precise sense in which the symmetry is understood and\nthe hypothesis is not.\n"
+      "body": "### The wonder\n\nThe zeta function is defined by a series that converges only when the real part of\n$s$ exceeds $1$. Yet its values on the other side of the plane are not independent\nof its values on the right. They are fixed exactly, once the right factors are\ninserted, and the relation is symmetric: the function at $s$ and at $1-s$ carry\nthe same information. Without that relation there would be no critical strip, no\nRiemann hypothesis, and no way to speak of $\\zeta(-1)$ as a number at all.\n\n### The expression\n\nThe source states the proposition in words: $\\zeta(s)$ relates symmetrically to\n$\\zeta(1-s)$. Precisely, the theorem is that the completed function\n\n$$\n\\xi(s)=\\tfrac12\\,s(s-1)\\,\\pi^{-s/2}\\,\\Gamma(s/2)\\,\\zeta(s)\n$$\n\nis entire and satisfies $\\xi(s)=\\xi(1-s)$ for every complex $s$. This is a proved\nidentity, not a conjecture. The factors in front are not decoration. The zeta\nfunction alone is not symmetric, since $\\zeta(2)=1.6449$ while\n$\\zeta(-1)=-0.0833$. The power of $\\pi$ and the gamma factor are exactly the\ncorrection that makes the reflection exact.\n\nThe source is verbal; the display above gives the standard formulation, and the\ndisplays below give the checks that test it.\n\n### The meaning\n\nRead the equation as a mirror at $\\operatorname{Re}(s)=1/2$. The map $s\\mapsto1-s$\nreflects the plane across that line, and the completed function is unchanged by\nthe reflection. Every feature on one side has a partner on the other: a zero at\n$\\rho$ implies a zero at $1-\\rho$, and a value at $2$ determines a value at $-1$.\nThe gamma factor supplies the contribution belonging to the real numbers, the\narchimedean place, just as each factor $(1-p^{-s})^{-1}$ belongs to a prime. The\nsymmetry is not an extra property of $\\zeta$; it is what allows the function to be\ndefined in the region where the series fails.\n\n### The symbols\n\n$s$ is a complex variable, written $s=\\sigma+it$ with $\\sigma$ and $t$ real.\n$\\zeta(s)$ is the zeta function, first the sum of $n^{-s}$ and then its\ncontinuation. $\\Gamma$ is the gamma function, the continuous version of the\nfactorial, and its poles at $0,-1,-2,\\dots$ will matter in the demonstration.\n$\\pi$ is the circle constant. $\\xi(s)$ is the completed function, the product of\n$\\zeta$ with the factors that make the symmetry exact. A zero of $\\zeta$ in the\nstrip is conventionally called $\\rho$.\n\n### The discovery\n\nEuler found a relation between $\\zeta(s)$ and $\\zeta(1-s)$ in the 1740s, in a\nform that presupposed a continuation he could not justify. Riemann derived the\nequation in 1859 from the transformation law of the theta function and used it to\ncontinue $\\zeta$ to the whole plane. The completed function $\\xi$ and its symmetry\nare Riemann’s. The priority is usually assigned to him because he supplied both\nthe proof and the use; Euler’s version is real, but it was not part of a theory of\nthe complex function.\n\n### The insight\n\nThe proof runs through Poisson summation applied to a theta function. For $t>0$,\nlet $\\theta(t)=\\sum_{n\\in\\mathbb Z}e^{-\\pi n^2t}$. Poisson summation gives\n$\\theta(t)=t^{-1/2}\\theta(1/t)$, a symmetry under $t\\mapsto1/t$. Integrating\n$\\theta$ against $t^{s/2-1}$ produces $\\pi^{-s/2}\\Gamma(s/2)\\zeta(s)$; the\nintegral is a Mellin transform, and the substitution $t\\mapsto1/t$ turns the\nintegral at $s$ into the integral at $1-s$, with the explicit factors carried\nalong. The reflection of the zeta function is therefore the reflection of a heat\nkernel, and the arithmetic enters only through the integers summed in $\\theta$.\n\n### The demonstration\n\nTest the symmetry at the pair $s=2$ and $s=-1$. At $s=2$,\n\n$$\n\\xi(2)=\\tfrac12\\cdot2\\cdot1\\cdot\\pi^{-1}\\cdot\\Gamma(1)\\cdot\\zeta(2)\n=\\pi^{-1}\\cdot\\frac{\\pi^2}{6}=\\frac{\\pi}{6}.\n$$\n\nAt $s=-1$, using $\\Gamma(-1/2)=-2\\sqrt\\pi$ and $\\zeta(-1)=-1/12$,\n\n$$\n\\xi(-1)=\\tfrac12\\cdot(-1)(-2)\\cdot\\pi^{1/2}\\cdot(-2\\sqrt\\pi)\\cdot\\left(-\\tfrac1{12}\\right)\n=\\sqrt\\pi\\cdot(-2\\sqrt\\pi)\\cdot\\left(-\\tfrac1{12}\\right)=\\frac{\\pi}{6}.\n$$\n\nBoth values are $0.5235988$. This is an exact check, not an approximation: the\nfactors cancel $\\pi$ and $\\sqrt\\pi$ completely.\n\nThe same equation forces the trivial zeros. The gamma factor has poles at\n$s=0,-2,-4,\\dots$. At each negative even integer, $\\xi$ is finite while $s(s-1)$\nis finite and nonzero, so $\\zeta$ must vanish there to cancel the pole. The zeros\nat the negative even integers are not an accident of the series; they are required\nby the symmetry.\n\nThe nontrivial zeros pair as well. If $\\rho$ is a zero then so is $1-\\rho$, and\nbecause $\\zeta$ takes real values on real inputs, the conjugate $\\bar\\rho$ is also\na zero; hence $1-\\bar\\rho$, the reflection of $\\rho$ across the critical line, is\na zero too. The first zero lies at $0.5+14.134725i$ to six places, and a numerical\nevaluation by the Euler–Maclaurin formula gives a value of $|\\zeta|$ below\n$10^{-9}$ there.\n\n### The significance\n\nThe equation makes $\\zeta$ a single function on the plane rather than a formula\nwith a restricted domain, and every use of the function at a negative integer\ndepends on it. The value $\\zeta(-1)=-1/12$ follows from $\\xi(2)=\\xi(-1)$ together\nwith $\\zeta(2)$, and that value is used in zeta-function regularisation, where a\ndivergent mode sum is assigned a finite part. The equation also defines the\ncritical strip, and therefore the object of the Riemann hypothesis: without the\ncontinuation there would be no strip to conjecture about.\n\n### The connections\n\n**[079](#w079)** supplies the continuation that turns the series into a function\non the plane, and so gives the equation something to relate.\n**[090](#w090)** is the Euler product, which supplies the arithmetic side of the\nstory; the completing factors here are the analytic side. **[093](#w093)** is the\nRiemann hypothesis, which concerns the zeros inside the strip that this equation\nmaps to itself.\n\n### The reflection\n\nThe equation determines half the plane from the other half, but it does not\ndetermine where the zeros lie inside the strip, because the reflection maps the\nstrip to itself. That is the precise sense in which the symmetry is understood and\nthe hypothesis is not.\n"
     },
     {
       "id": "092",
@@ -10284,12 +10289,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "x^{n}+y^{n}=z^{n},\\ xyz\\neq 0\\ \\Rightarrow\\ n\\le 2",
         "source": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10393,12 +10398,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "L(E,s)=L(f,s)\\quad(E\\ \\text{modular},\\ f\\ \\text{a modular form})",
         "source": "elliptic curves over ℚ ↔ modular forms",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10517,12 +10522,12 @@
         "primes"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "p(5n+4)\\equiv 0\\ (\\mathrm{mod}\\ 5)",
         "source": "p(5n+4) ≡ 0 (mod 5), etc.",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -10632,12 +10637,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "U=E_k\\cdots E_1 A\\quad(U\\ \\text{upper triangular})",
         "source": "row operations ⇒ echelon form",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -11342,12 +11347,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "A=A^{*}\\ \\Rightarrow\\ A=U D U^{*}",
         "source": "self-adjoint operator ⇒ orthogonal eigenbasis",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -11471,12 +11476,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\{v_i\\}\\ \\text{independent}\\ \\Rightarrow\\ \\{q_i\\}\\ \\text{orthonormal},\\ \\operatorname{span}\\{q_i\\}=\\operatorname{span}\\{v_i\\}",
         "source": "independent vectors ⇒ orthonormal basis",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12101,12 +12106,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "v_1=\\arg\\max_{\\lVert v\\rVert=1}\\operatorname{Var}(Xv)",
         "source": "principal directions = eigenvectors of covariance",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12436,12 +12441,12 @@
         "eigenvalues"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "A>0\\ \\Rightarrow\\ \\exists!\\,\\lambda>0,\\ v>0:\\ Av=\\lambda v",
         "source": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12562,12 +12567,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "(ab)c=a(bc),\\quad\\exists\\,e:ea=ae=a,\\quad\\exists\\,a^{-1}:aa^{-1}=e",
         "source": "closure, associativity, identity, inverses",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -12762,12 +12767,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "G\\hookrightarrow S_{|G|}",
         "source": "every group ≅ a permutation group",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13078,12 +13083,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "n_p\\equiv 1\\ (\\mathrm{mod}\\ p),\\quad n_p\\mid m",
         "source": "prime-power divisors ⇒ constrained subgroups",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13684,12 +13689,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "G\\cong C_{n_1}\\times\\cdots\\times C_{n_k},\\quad n_i=p_i^{a_i}",
         "source": "finite abelian groups decompose into cyclic prime-power pieces",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13804,12 +13809,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "|\\operatorname{Gal}(L/K)|=[L:K]",
         "source": "polynomial roots ↔ symmetry group",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -13929,12 +13934,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{no solution in radicals for } n\\ge 5",
         "source": "no general radicals formula for degree ≥5",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14055,12 +14060,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\rho:G\\to GL(V)",
         "source": "group elements ↦ matrices",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14189,12 +14194,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "[X,Y]=XY-YX",
         "source": "continuous symmetries ↔ infinitesimal generators",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14313,12 +14318,12 @@
         "abstract-algebra"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\operatorname{Nat}(\\operatorname{Hom}(A,-),F)\\cong F(A)",
         "source": "an object is determined by its maps to or from all other objects",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained; the formal natural-isomorphism statement is deliberately not promoted to a canonical formula in this pilot"
+          "formalised here as the natural isomorphism; the imported source stays verbal"
         ]
       },
       "symbols": [
@@ -14395,7 +14400,7 @@
       "summary": "Most mathematics identifies an object by its internal ingredients. A group has an operation; a topological space has open sets; a vector space has addition and scalar multiplication. The Yoneda lemma begins elsewhere.",
       "connection": "an object’s identity ↔ the pattern of all its morphisms",
       "path": "content/entries/128-yoneda-lemma.md",
-      "body": "### The wonder\n\nMost mathematics identifies an object by its internal ingredients. A group has an\noperation; a topological space has open sets; a vector space has addition and\nscalar multiplication. The Yoneda lemma begins elsewhere. Instead of opening the\nobject, it asks what maps can enter it or leave it, and how those maps change when\nthe rest of the category changes.\n\nThe answer is unexpectedly strong. The complete, coherent pattern of those maps\ndetermines the object up to isomorphism. Two objects that respond in exactly the\nsame natural way to every possible probe are isomorphic.\n\n### The expression\n\nThe imported statement is deliberately verbal. Its standard formal form mentions\ncategories, set-valued functors and natural transformations, and it has both\ncovariant and contravariant versions. Replacing this entry’s proposition with one\nof those formulae would choose a notation-heavy orientation not present in the\nsource. The mathematical content can be stated without that choice.\n\nFix an object $A$. For every object $X$, collect the maps from $A$ to $X$. This\ncollection varies systematically with $X$: whenever there is a map from $X$ to\n$Y$, composition turns each map from $A$ to $X$ into a map from $A$ to $Y$. The\nYoneda lemma says that a natural way to transform this entire map-collecting\nmachine is determined by one datum at $A$ itself.\n\n### The meaning\n\nThink of each map from $A$ as an experiment performed on $A$. A numerical\nmeasurement is too narrow an analogy, because the experiment may land in any\nobject and must respect every route between targets. The requirement of naturality\nis what prevents arbitrary labels from being mistaken for information about $A$.\n\nThe lemma does not say that one convenient list of maps identifies an object. It\nrequires the whole functorial pattern and its compatibility with composition. That\nis why it turns a slogan about relationships into a theorem rather than a loose\nphilosophy of mathematics.\n\n### The symbols\n\n$\\mathcal{C}$ is a category: a setting with objects and morphisms, where morphisms\ncompose and every object has an identity morphism. $A$ is the object being probed,\nand $X$ is a possible target. $\\operatorname{Hom}(A,X)$ denotes the set of maps\nfrom $A$ to $X$. A functor $F$ sends objects and maps of $\\mathcal{C}$ to sets and\nfunctions while preserving composition. The map $1_A$ is the identity of $A$; it is\nthe single map from which the usual proof recovers every component of a natural\ntransformation.\n\n### The discovery\n\nThis historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Category theory was developed in the\nmid-twentieth century as a language for structural relationships, and Nobuo Yoneda\npublished the lemma bearing his name in the 1950s. Exact dates, original wording\nand the relationship between Yoneda’s work and the earlier development of category\ntheory need source records before this entry can advance.\n\nThe lesson does not depend on priority. Once categories treat maps as first-class\nmathematical objects, the lemma is a remarkably economical answer to the question\nof what those maps know.\n\n### The insight\n\nSuppose a natural transformation assigns to every map $f:A\\to X$ an element of\n$F(X)$, in a way compatible with every map between targets. Ask what it does to\n$1_A$. That produces one element of $F(A)$. Naturality then forces the value at\nany $f:A\\to X$: apply $F$ to $f$ and to that one chosen element. There is no\nfreedom left.\n\nThe converse is equally direct. Start with an element of $F(A)$. For each map from\n$A$ to $X$, apply $F$ to that map. The resulting assignments automatically respect\ncomposition, so they form a natural transformation. The two constructions undo one\nanother. The identity map is the point at which the apparently global statement\ncollapses to one local piece of data.\n\n### The demonstration\n\nUse the category of sets and let $A$ be a one-element set containing $*$. A map\nfrom $A$ to a set $X$ is completely determined by the image of $*$, so maps from\n$A$ to $X$ are in one-to-one correspondence with the elements of $X$.\n\nNow take the functor that sends a set $X$ to ordered pairs from $X$. A natural\nassignment taking a chosen element $x$ of $X$ to a pair in $X\\times X$ has no\nroom to choose unrelated elements of $X$: every function out of $X$ must preserve\nthe assignment. Evaluating at the one-element set gives only the pair $(*,*)$.\nNaturality therefore forces the assignment $x\\mapsto(x,x)$ for every set $X$.\n\nThis small case displays the general mechanism. The behaviour on the identity map\nof the representing object determines the behaviour on all maps from it. What looks\nlike an infinite catalogue of compatible rules is controlled by one value.\n\n### The significance\n\nThe lemma makes representability usable. For a covariant functor $F:\\mathcal{C}\nto\\mathbf{Set}$, natural transformations from $\\operatorname{Hom}(A,-)$ to $F$\ncorrespond naturally to elements of $F(A)$. Dually, transformations from\n$\\operatorname{Hom}(-,A)$ to a contravariant set-valued functor correspond to\nits value at $A$. Transformations between representables then correspond to\nmorphisms, with the direction fixed by the chosen convention. Universal\nproperties, which define an object through its maps, become a practical method\nrather than a vague promise of uniqueness.\n\nIt also yields the Yoneda embedding. A category can be embedded fully faithfully\ninto a larger category of set-valued functors, where objects are replaced by their\nfull networks of maps. The objects are not lost in that replacement: the lemma is\nthe reason the embedding remembers them.\n\n### The connections\n\n**[113](#w113)** gives the axioms that make groups into algebraic objects; a group\ncan also be viewed categorically through its maps and actions. **[119](#w119)**\nturns a map into a structural comparison through kernel and image. **[126](#w126)**\nuses maps from abstract group elements to matrices, another case where structure is\nknown by the transformations it permits.\n\n### The reflection\n\nThe Yoneda lemma does not claim that internal structure is unimportant. It says that\ninternal structure leaves a complete trace in the maps it supports, provided those\nmaps are compared naturally. In category theory, identity is not hidden behind the\nrelationships. It is recovered from them.\n"
+      "body": "### The wonder\n\nMost mathematics identifies an object by its internal ingredients. A group has an\noperation; a topological space has open sets; a vector space has addition and\nscalar multiplication. The Yoneda lemma begins elsewhere. Instead of opening the\nobject, it asks what maps can enter it or leave it, and how those maps change when\nthe rest of the category changes.\n\nThe answer is unexpectedly strong. The complete, coherent pattern of those maps\ndetermines the object up to isomorphism. Two objects that respond in exactly the\nsame natural way to every possible probe are isomorphic.\n\n### The expression\n\nThe imported statement is deliberately verbal. Its standard formal form mentions\ncategories, set-valued functors and natural transformations, and it has both\ncovariant and contravariant versions. The display above adopts one of those\nformulae, in the covariant form; the prose that follows keeps the notation-free\nstatement, which does not choose an orientation.\n\nFix an object $A$. For every object $X$, collect the maps from $A$ to $X$. This\ncollection varies systematically with $X$: whenever there is a map from $X$ to\n$Y$, composition turns each map from $A$ to $X$ into a map from $A$ to $Y$. The\nYoneda lemma says that a natural way to transform this entire map-collecting\nmachine is determined by one datum at $A$ itself.\n\n### The meaning\n\nThink of each map from $A$ as an experiment performed on $A$. A numerical\nmeasurement is too narrow an analogy, because the experiment may land in any\nobject and must respect every route between targets. The requirement of naturality\nis what prevents arbitrary labels from being mistaken for information about $A$.\n\nThe lemma does not say that one convenient list of maps identifies an object. It\nrequires the whole functorial pattern and its compatibility with composition. That\nis why it turns a slogan about relationships into a theorem rather than a loose\nphilosophy of mathematics.\n\n### The symbols\n\n$\\mathcal{C}$ is a category: a setting with objects and morphisms, where morphisms\ncompose and every object has an identity morphism. $A$ is the object being probed,\nand $X$ is a possible target. $\\operatorname{Hom}(A,X)$ denotes the set of maps\nfrom $A$ to $X$. A functor $F$ sends objects and maps of $\\mathcal{C}$ to sets and\nfunctions while preserving composition. The map $1_A$ is the identity of $A$; it is\nthe single map from which the usual proof recovers every component of a natural\ntransformation.\n\n### The discovery\n\nThis historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Category theory was developed in the\nmid-twentieth century as a language for structural relationships, and Nobuo Yoneda\npublished the lemma bearing his name in the 1950s. Exact dates, original wording\nand the relationship between Yoneda’s work and the earlier development of category\ntheory need source records before this entry can advance.\n\nThe lesson does not depend on priority. Once categories treat maps as first-class\nmathematical objects, the lemma is a remarkably economical answer to the question\nof what those maps know.\n\n### The insight\n\nSuppose a natural transformation assigns to every map $f:A\\to X$ an element of\n$F(X)$, in a way compatible with every map between targets. Ask what it does to\n$1_A$. That produces one element of $F(A)$. Naturality then forces the value at\nany $f:A\\to X$: apply $F$ to $f$ and to that one chosen element. There is no\nfreedom left.\n\nThe converse is equally direct. Start with an element of $F(A)$. For each map from\n$A$ to $X$, apply $F$ to that map. The resulting assignments automatically respect\ncomposition, so they form a natural transformation. The two constructions undo one\nanother. The identity map is the point at which the apparently global statement\ncollapses to one local piece of data.\n\n### The demonstration\n\nUse the category of sets and let $A$ be a one-element set containing $*$. A map\nfrom $A$ to a set $X$ is completely determined by the image of $*$, so maps from\n$A$ to $X$ are in one-to-one correspondence with the elements of $X$.\n\nNow take the functor that sends a set $X$ to ordered pairs from $X$. A natural\nassignment taking a chosen element $x$ of $X$ to a pair in $X\\times X$ has no\nroom to choose unrelated elements of $X$: every function out of $X$ must preserve\nthe assignment. Evaluating at the one-element set gives only the pair $(*,*)$.\nNaturality therefore forces the assignment $x\\mapsto(x,x)$ for every set $X$.\n\nThis small case displays the general mechanism. The behaviour on the identity map\nof the representing object determines the behaviour on all maps from it. What looks\nlike an infinite catalogue of compatible rules is controlled by one value.\n\n### The significance\n\nThe lemma makes representability usable. For a covariant functor $F:\\mathcal{C}\nto\\mathbf{Set}$, natural transformations from $\\operatorname{Hom}(A,-)$ to $F$\ncorrespond naturally to elements of $F(A)$. Dually, transformations from\n$\\operatorname{Hom}(-,A)$ to a contravariant set-valued functor correspond to\nits value at $A$. Transformations between representables then correspond to\nmorphisms, with the direction fixed by the chosen convention. Universal\nproperties, which define an object through its maps, become a practical method\nrather than a vague promise of uniqueness.\n\nIt also yields the Yoneda embedding. A category can be embedded fully faithfully\ninto a larger category of set-valued functors, where objects are replaced by their\nfull networks of maps. The objects are not lost in that replacement: the lemma is\nthe reason the embedding remembers them.\n\n### The connections\n\n**[113](#w113)** gives the axioms that make groups into algebraic objects; a group\ncan also be viewed categorically through its maps and actions. **[119](#w119)**\nturns a map into a structural comparison through kernel and image. **[126](#w126)**\nuses maps from abstract group elements to matrices, another case where structure is\nknown by the transformations it permits.\n\n### The reflection\n\nThe Yoneda lemma does not claim that internal structure is unimportant. It says that\ninternal structure leaves a complete trace in the maps it supports, provided those\nmaps are compared naturally. In category theory, identity is not hidden behind the\nrelationships. It is recovered from them.\n"
     },
     {
       "id": "129",
@@ -14522,12 +14527,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K\\ \\text{determined by}\\ E,\\ F,\\ G",
         "source": "Gaussian curvature is intrinsic",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14773,12 +14778,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\gamma:S^{1}\\hookrightarrow\\mathbb{R}^{2}\\ \\Rightarrow\\ \\mathbb{R}^{2}\\setminus\\gamma(S^{1})\\ \\text{has two components}",
         "source": "simple closed curve ⇒ inside + outside",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -14995,12 +15000,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "f:S^{n}\\to\\mathbb{R}^{n}\\ \\text{continuous}\\ \\Rightarrow\\ \\exists\\,x:\\ f(x)=f(-x)",
         "source": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15112,12 +15117,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\nexists\\,v:S^{2}\\to TS^{2}\\ \\text{continuous, nowhere zero}",
         "source": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15222,12 +15227,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "U\\subseteq\\mathbb{R}^{n}\\ \\text{open},\\ f:U\\hookrightarrow\\mathbb{R}^{n}\\ \\text{continuous}\\ \\Rightarrow\\ f(U)\\ \\text{open}",
         "source": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -15893,12 +15898,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K\\sim K'\\ \\Rightarrow\\ V_K(t)=V_{K'}(t)",
         "source": "knot → algebraic or polynomial data",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -16009,12 +16014,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Sigma\\cong\\text{sphere with } g \\text{ handles or } k \\text{ crosscaps}",
         "source": "closed surfaces = sphere with handles or nonorientable analogues",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -16125,12 +16130,12 @@
         "invariants"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\pi_1(M)=1,\\ M\\ \\text{closed},\\ \\dim M=3\\ \\Rightarrow\\ M\\cong S^{3}",
         "source": "simply connected closed 3-manifold ⇒ 3-sphere",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17030,12 +17035,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P\\left(\\left|\\bar X_n-\\mu\\right|>\\varepsilon\\right)\\to 0",
         "source": "sample mean → expected value",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17144,12 +17149,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{S_n-n\\mu}{\\sigma\\sqrt{n}}\\Rightarrow N(0,1)",
         "source": "normalised sums ⇒ Gaussian distribution",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17472,12 +17477,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\varphi\\ \\text{convex}\\ \\Rightarrow\\ \\varphi(\\mathbb{E}X)\\le\\mathbb{E}\\varphi(X)",
         "source": "φ(E[X]) ≤ E[φ(X)] for convex φ",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -17791,12 +17796,12 @@
         "statistics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "P(S_n\\ge a)\\le\\exp\\left(-\\sup_{t>0}\\left(ta-\\log\\mathbb{E}e^{tS_n}\\right)\\right)",
         "source": "tail probabilities ≤ exponentially small bounds",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -18388,12 +18393,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "H(X)\\le\\mathbb{E}\\,\\ell(X)<H(X)+1",
         "source": "best average code length ≈ entropy",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -18956,12 +18961,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "X_k=\\sum_{j=0}^{n-1}x_j\\,\\omega^{jk},\\quad\\omega=e^{-2\\pi i/n}",
         "source": "DFT in O(n log n) rather than O(n²)",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19066,12 +19071,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\delta:Q\\times\\Gamma\\to Q\\times\\Gamma\\times\\{L,R\\}",
         "source": "finite control + tape + read/write head",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19177,12 +19182,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{effectively calculable}\\ \\approx\\ \\text{Turing computable}",
         "source": "effectively calculable ≈ Turing-computable",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because the approximation sign records a thesis about an informal concept, not a proved equality of formal definitions"
+          "formalised here with an approximation sign because the thesis relates an informal concept to a formal one and is not a proved equality"
         ]
       },
       "symbols": [
@@ -19267,12 +19272,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\nexists\\,H\\ \\text{deciding}\\ P(x)\\downarrow\\ \\text{for all}\\ P,\\ x",
         "source": "No algorithm decides for every program whether it halts",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19367,12 +19372,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "T\\ \\text{consistent, recursive}\\ \\Rightarrow\\ \\exists\\,\\varphi:\\ T\\nvdash\\varphi,\\ T\\nvdash\\neg\\varphi",
         "source": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19473,12 +19478,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "T\\ \\text{consistent}\\ \\Rightarrow\\ T\\nvdash\\operatorname{Con}(T)",
         "source": "such a system cannot generally prove its own consistency",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19588,12 +19593,12 @@
         "complexity"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "K(x)=\\min\\{\\ell(p):U(p)=x\\}",
         "source": "K(x)=length of shortest program producing x",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -19819,12 +19824,12 @@
         "chaos"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\dot x=f(t,x),\\ f\\ \\text{Lipschitz}\\ \\Rightarrow\\ \\exists!\\,x(t),\\ x(t_0)=x_0",
         "source": "Lipschitz conditions ⇒ local existence and uniqueness",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -21608,12 +21613,12 @@
         "chaos"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "H=H_0+\\epsilon H_1\\ \\Rightarrow\\ \\text{most invariant tori survive}",
         "source": "many invariant tori survive small perturbations",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -22097,12 +22102,12 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{dE}{dt}=0",
         "source": "total energy = constant in an isolated system",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -22387,12 +22392,12 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\frac{dL}{dt}=0",
         "source": "L = constant",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -22896,15 +22901,20 @@
         "fields"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\delta S=0\\ \\text{under a continuous symmetry}\\ \\Rightarrow\\ \\exists\\,J:\\ \\frac{dJ}{dt}=0",
         "source": "continuous symmetry ⇒ conserved quantity",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because its exact mathematical form depends on the variational system, the symmetry and boundary terms"
+          "formalised here for a mechanical action; the exact conserved current still depends on the symmetry and the boundary terms"
         ]
       },
       "symbols": [
+        {
+          "symbol": "J",
+          "meaning": "the conserved quantity the symmetry supplies, a current in time",
+          "status": "unverified"
+        },
         {
           "symbol": "S",
           "meaning": "the action, an integral whose stationary paths describe the system",
@@ -22960,7 +22970,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Every continuous symmetry of a physical system carries with it a conserved quantity.",
         "equations": [
           {
             "alt": "S of q equals the integral from t one to t two of L of q, q dot, and t with respect to t.",
@@ -22983,7 +22993,7 @@
             "note": "worked time-translation example"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -23102,7 +23112,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": "The divergence of the electric field equals the charge density divided by the vacuum permittivity; the divergence of the magnetic field is zero; the curl of the electric field equals minus the rate of change of the magnetic field; and the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.",
+        "spoken": "First, the divergence of the electric field equals the charge density divided by the vacuum permittivity. Second, the divergence of the magnetic field is zero. Third, the curl of the electric field equals minus the rate of change of the magnetic field. Fourth, the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.",
         "equations": [
           {
             "alt": "The rate of change of the electric field equals c squared times the curl of the magnetic field minus the current density divided by epsilon-zero, and the rate of change of the magnetic field equals minus the curl of the electric field.",
@@ -24384,12 +24394,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "m_i=m_g",
         "source": "locally, uniform acceleration ≈ uniform gravity",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -24869,12 +24879,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Delta\\tau=\\sqrt{1-\\frac{r_s}{r}}\\ \\Delta t",
         "source": "clocks deeper in gravity run slower relative to distant clocks",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -24977,7 +24987,7 @@
       "summary": "Put one clock on the floor and an identical one on a table a metre above it. Leave them for a year. They disagree by about three nanoseconds. The difference is not drift or a fault in either instrument.",
       "connection": "depth in a gravitational well ↔ the rate of a clock",
       "path": "content/entries/218-gravitational-time-dilation.md",
-      "body": "### The wonder\n\nPut one clock on the floor and an identical one on a table a metre above it.\nLeave them for a year. They disagree by about three nanoseconds. The difference\nis not drift or a fault in either instrument. It is the rate at which time\npasses at the two heights.\n\nThat a table is enough to change that rate is the content of the statement. The\neffect is largest where gravity is strongest, but it never switches off, and\nclocks separated by a few centimetres can now resolve it.\n\n### The expression\n\nThe canonical expression is a verbal proposition, not a formula, and it needs a\nmetric before it can be calculated. Stated carefully: for observers held at\nfixed position in a stationary field, the ratio of their proper times between\ntwo events is the square root of the ratio of the $g_{tt}$ components of the\nmetric at their two locations. In the Schwarzschild geometry this becomes\n\n$$\n\\Delta\\tau=\\sqrt{1-\\frac{r_{s}}{r}}\\;\\Delta t ,\n$$\n\nwith $t$ the time of a distant observer. The proposition quantifies over pairs\nof observers. It assigns no rate to a place on its own, because a rate must be\nrelative to something.\n\nBoth observers must be static, held at fixed $r$; a falling clock follows a\ndifferent worldline and records a different interval. And the statement follows\nfrom the metric plus the definition of proper time, rather than standing as an\nindependent law.\n\n### The meaning\n\nA clock measures the length of its own worldline. Spacetime assigns a length to\nevery path, and different paths between the same two events have different\nlengths. That is already true in special relativity, where a travelling clock\nruns slow. Here the paths differ in where they sit rather than in how fast they\nmove.\n\nThe useful picture is a gradient in the time direction. Near a mass,\ncoordinate time is stretched relative to proper time, so a local clock completes\nfewer ticks per unit of $t$. Nothing pulls on the mechanism. An atomic\ntransition, a pendulum and a heartbeat would show the same ratio, because what\ndiffers is the interval measured, not the instrument.\n\n### The symbols\n\n$\\tau$ is proper time, the reading of the clock under discussion, and $t$ is\ncoordinate time, kept by a distant static observer. $g_{tt}$ is the time-time\ncomponent of the metric; in Schwarzschild coordinates it equals\n$-(1-r_{s}/r)c^{2}$, with the signature $(-,+,+,+)$. $r_{s}$ is the\nSchwarzschild radius and $r$ the radius at which the clock is held. $\\Phi$ is\nthe Newtonian potential, negative inside a well, and the weak-field form of the\nstatement is $\\Delta\\tau/\\Delta t\\approx1+\\Phi/c^{2}$. $G$, $M$ and $c$ carry\ntheir usual meanings. $\\nu$ is a frequency measured locally, $h$ a height\ndifference and $g$ the local acceleration.\n\n### The discovery\n\nEinstein reached the result in 1907 from the equivalence principle alone,\nbefore he had a metric for gravity: if an accelerated frame shifts the rate of\nclocks, so must a gravitational field. In 1911 he predicted the redshift of\nsolar spectral lines.\n\nThe measurement came much later. Pound and Rebka, at Harvard in 1959–60, used\nthe Mössbauer effect to compare gamma-ray frequencies at the top and bottom of a\n22.5-metre tower. A hydrogen maser flown on a rocket in 1976 confirmed the\neffect to a few parts in $10^{4}$, and satellite navigation then made the\ncorrection an engineering necessity. All of these are measurements; none proves\nthe statement in general.\n\n### The insight\n\nThe local mechanism is a Doppler shift in an accelerating frame. A pulse of\nlight emitted at the floor and absorbed at height $h$ takes a time $h/c$ to\nclimb. During that time the absorber has gained speed $gh/c$ relative to the\ninertial frame in which the emitter was momentarily at rest, so it sees the\nlight redshifted by $gh/c^{2}$. The equivalence principle carries the same\nresult into a gravitational field.\n\nThe global statement is the integral of that local one. The metric’s $g_{tt}$\ncomponent is the accumulated effect of the potential, and the square root\nappears because proper time is a length, so a rate ratio involves the square\nroot of a metric coefficient. The effect is not a force acting on the clock.\nIt is a difference in the length of the time axis, and that is why no clock\ndesign can escape it.\n\n### The demonstration\n\nTake the laboratory first. Over a height $h$ the fractional frequency shift is\n\n$$\n\\frac{\\Delta\\nu}{\\nu}=\\frac{gh}{c^{2}}\n=\\frac{9.80665\\times22.5}{8.98755\\times10^{16}}\n=2.455\\times10^{-15},\n$$\n\nwhich is the quantity Pound and Rebka set out to measure; their result agreed\nwith it to about ten per cent. For a height of one metre the shift is\n$1.09\\times10^{-16}$, and integrated over a year that is $3.4$ nanoseconds. This\nis why optical clocks can now detect a change of height of a few centimetres in\na few hours.\n\nTake the satellite next. At Earth’s surface $GM/(Rc^{2})=6.96\\times10^{-10}$, so\na clock there runs slow relative to one at infinity by about $60$ microseconds\nper day. A navigation satellite at radius $26\\,571$ km moves at $3.87$ km/s: its\ngravitational blueshift relative to the surface is $+45.7$ microseconds per day,\nand its speed costs $-7.2$ microseconds per day. The net is $+38.5$ microseconds\nper day, and the oscillators are offset at manufacture by about $4.5$ parts in\n$10^{10}$ so that the transmitted frequency arrives correct.\n\nThe size of the error is worth stating. Thirty-eight microseconds of light\ntravel is $11.5$ km. An uncorrected satellite clock would be useless within a\nday.\n\n### The significance\n\nEvery global navigation system carries this correction in its definition of\ntime. Relativistic geodesy turns it around: comparing clocks at two sites\nmeasures their difference in potential, and hence their height difference, to\ncentimetres over kilometres. The geoid and international atomic time both\nrequire the effect to be modelled, since a clock at sea level and one on a\nplateau do not run at the same rate.\n\nThe statement is also one of the sharpest low-field tests of general\nrelativity. Comparing optical clocks at different heights tests the equivalence\nprinciple, and any deviation would appear as a rate difference that the metric\ncannot account for.\n\n### The connections\n\n**[211](#w211)** is the special-relativistic effect, where the rate difference\ncomes from velocity; here it comes from position, and in a satellite the two\nmust be added. **[214](#w214)** is the equivalence principle, which converts an\naccelerating frame into a gravitational field and gives the local form of the\nstatement. **[217](#w217)** supplies the coefficient: the factor\n$\\sqrt{1-r_{s}/r}$ is read straight off the Schwarzschild metric.\n\n### The reflection\n\nThe statement is not that time slows down. It is that two clocks compared\nacross a difference in potential disagree, and the disagreement is a measurable\nlength in spacetime. There is no absolute rate for either clock to have, which\nis why the effect is invisible to each observer locally and unmistakable when\nthe readings are brought back together.\n"
+      "body": "### The wonder\n\nPut one clock on the floor and an identical one on a table a metre above it.\nLeave them for a year. They disagree by about three nanoseconds. The difference\nis not drift or a fault in either instrument. It is the rate at which time\npasses at the two heights.\n\nThat a table is enough to change that rate is the content of the statement. The\neffect is largest where gravity is strongest, but it never switches off, and\nclocks separated by a few centimetres can now resolve it.\n\n### The expression\n\nThe imported source is a verbal proposition; the display above is the stationary-field\nform, and it needs a metric before it can be calculated. Stated carefully: for observers held at\nfixed position in a stationary field, the ratio of their proper times between\ntwo events is the square root of the ratio of the $g_{tt}$ components of the\nmetric at their two locations. In the Schwarzschild geometry this becomes\n\n$$\n\\Delta\\tau=\\sqrt{1-\\frac{r_{s}}{r}}\\;\\Delta t ,\n$$\n\nwith $t$ the time of a distant observer. The proposition quantifies over pairs\nof observers. It assigns no rate to a place on its own, because a rate must be\nrelative to something.\n\nBoth observers must be static, held at fixed $r$; a falling clock follows a\ndifferent worldline and records a different interval. And the statement follows\nfrom the metric plus the definition of proper time, rather than standing as an\nindependent law.\n\n### The meaning\n\nA clock measures the length of its own worldline. Spacetime assigns a length to\nevery path, and different paths between the same two events have different\nlengths. That is already true in special relativity, where a travelling clock\nruns slow. Here the paths differ in where they sit rather than in how fast they\nmove.\n\nThe useful picture is a gradient in the time direction. Near a mass,\ncoordinate time is stretched relative to proper time, so a local clock completes\nfewer ticks per unit of $t$. Nothing pulls on the mechanism. An atomic\ntransition, a pendulum and a heartbeat would show the same ratio, because what\ndiffers is the interval measured, not the instrument.\n\n### The symbols\n\n$\\tau$ is proper time, the reading of the clock under discussion, and $t$ is\ncoordinate time, kept by a distant static observer. $g_{tt}$ is the time-time\ncomponent of the metric; in Schwarzschild coordinates it equals\n$-(1-r_{s}/r)c^{2}$, with the signature $(-,+,+,+)$. $r_{s}$ is the\nSchwarzschild radius and $r$ the radius at which the clock is held. $\\Phi$ is\nthe Newtonian potential, negative inside a well, and the weak-field form of the\nstatement is $\\Delta\\tau/\\Delta t\\approx1+\\Phi/c^{2}$. $G$, $M$ and $c$ carry\ntheir usual meanings. $\\nu$ is a frequency measured locally, $h$ a height\ndifference and $g$ the local acceleration.\n\n### The discovery\n\nEinstein reached the result in 1907 from the equivalence principle alone,\nbefore he had a metric for gravity: if an accelerated frame shifts the rate of\nclocks, so must a gravitational field. In 1911 he predicted the redshift of\nsolar spectral lines.\n\nThe measurement came much later. Pound and Rebka, at Harvard in 1959–60, used\nthe Mössbauer effect to compare gamma-ray frequencies at the top and bottom of a\n22.5-metre tower. A hydrogen maser flown on a rocket in 1976 confirmed the\neffect to a few parts in $10^{4}$, and satellite navigation then made the\ncorrection an engineering necessity. All of these are measurements; none proves\nthe statement in general.\n\n### The insight\n\nThe local mechanism is a Doppler shift in an accelerating frame. A pulse of\nlight emitted at the floor and absorbed at height $h$ takes a time $h/c$ to\nclimb. During that time the absorber has gained speed $gh/c$ relative to the\ninertial frame in which the emitter was momentarily at rest, so it sees the\nlight redshifted by $gh/c^{2}$. The equivalence principle carries the same\nresult into a gravitational field.\n\nThe global statement is the integral of that local one. The metric’s $g_{tt}$\ncomponent is the accumulated effect of the potential, and the square root\nappears because proper time is a length, so a rate ratio involves the square\nroot of a metric coefficient. The effect is not a force acting on the clock.\nIt is a difference in the length of the time axis, and that is why no clock\ndesign can escape it.\n\n### The demonstration\n\nTake the laboratory first. Over a height $h$ the fractional frequency shift is\n\n$$\n\\frac{\\Delta\\nu}{\\nu}=\\frac{gh}{c^{2}}\n=\\frac{9.80665\\times22.5}{8.98755\\times10^{16}}\n=2.455\\times10^{-15},\n$$\n\nwhich is the quantity Pound and Rebka set out to measure; their result agreed\nwith it to about ten per cent. For a height of one metre the shift is\n$1.09\\times10^{-16}$, and integrated over a year that is $3.4$ nanoseconds. This\nis why optical clocks can now detect a change of height of a few centimetres in\na few hours.\n\nTake the satellite next. At Earth’s surface $GM/(Rc^{2})=6.96\\times10^{-10}$, so\na clock there runs slow relative to one at infinity by about $60$ microseconds\nper day. A navigation satellite at radius $26\\,571$ km moves at $3.87$ km/s: its\ngravitational blueshift relative to the surface is $+45.7$ microseconds per day,\nand its speed costs $-7.2$ microseconds per day. The net is $+38.5$ microseconds\nper day, and the oscillators are offset at manufacture by about $4.5$ parts in\n$10^{10}$ so that the transmitted frequency arrives correct.\n\nThe size of the error is worth stating. Thirty-eight microseconds of light\ntravel is $11.5$ km. An uncorrected satellite clock would be useless within a\nday.\n\n### The significance\n\nEvery global navigation system carries this correction in its definition of\ntime. Relativistic geodesy turns it around: comparing clocks at two sites\nmeasures their difference in potential, and hence their height difference, to\ncentimetres over kilometres. The geoid and international atomic time both\nrequire the effect to be modelled, since a clock at sea level and one on a\nplateau do not run at the same rate.\n\nThe statement is also one of the sharpest low-field tests of general\nrelativity. Comparing optical clocks at different heights tests the equivalence\nprinciple, and any deviation would appear as a rate difference that the metric\ncannot account for.\n\n### The connections\n\n**[211](#w211)** is the special-relativistic effect, where the rate difference\ncomes from velocity; here it comes from position, and in a satellite the two\nmust be added. **[214](#w214)** is the equivalence principle, which converts an\naccelerating frame into a gravitational field and gives the local form of the\nstatement. **[217](#w217)** supplies the coefficient: the factor\n$\\sqrt{1-r_{s}/r}$ is read straight off the Schwarzschild metric.\n\n### The reflection\n\nThe statement is not that time slows down. It is that two clocks compared\nacross a difference in potential disagree, and the disagreement is a measurable\nlength in spacetime. There is no absolute rate for either clock to have, which\nis why the effect is invisible to each observer locally and unmistakable when\nthe readings are brought back together.\n"
     },
     {
       "id": "219",
@@ -24995,12 +25005,12 @@
         "cosmology"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Box\\,\\bar h_{\\mu\\nu}=-\\frac{16\\pi G}{c^{4}}T_{\\mu\\nu}",
         "source": "ripples in spacetime curvature propagate at c",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26587,12 +26597,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Psi(\\ldots,x_i,\\ldots,x_j,\\ldots)=-\\Psi(\\ldots,x_j,\\ldots,x_i,\\ldots)",
         "source": "no two identical fermions share the same complete quantum state",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26702,12 +26712,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\text{exchange phase}=(-1)^{2s}",
         "source": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -26804,7 +26814,7 @@
       "summary": "Spin is angular momentum, measured in units of $\\hbar$ and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state.",
       "connection": "a particle’s spin ↔ whether it may share a quantum state",
       "path": "content/entries/233-spin-statistics-theorem.md",
-      "body": "### The wonder\n\nSpin is angular momentum, measured in units of $\\hbar$ and taking integer or\nhalf-integer values. Statistics is a counting rule: whether two identical particles\nmay occupy the same state. The two ideas sit in different parts of physics, and in\nnonrelativistic quantum mechanics they are independent. A consistent theory of\nspin-½ bosons can be written down.\n\nRelativity ties them together. In a Lorentz-invariant theory with positive energy\nand causal propagation, a particle of half-integer spin cannot be a boson, and a\nparticle of integer spin cannot be a fermion. The connection is not an extra\nassumption; it is a consistency condition.\n\n### The expression\n\nThe expression is a verbal proposition with two implications: integer spin implies\nbosonic statistics, and half-integer spin implies fermionic statistics. It is a\ntheorem of relativistic quantum field theory, not a definition, although every\nknown particle conforms to it.\n\nThe assumptions belong in the statement. Spacetime is four-dimensional Minkowski\nspace. The theory is Lorentz invariant, its energy is bounded below, and fields\ncommute or anticommute at spacelike separation, the condition that makes causal\npropagation possible. The particle is described by a field of definite spin, and\nthe vacuum is invariant under the Lorentz group. Remove any assumption and the\nconclusion can fail: in two spatial dimensions, particles of intermediate\nstatistics exist.\n\n### The meaning\n\nThe mental model is a loop. Exchanging two identical particles twice is a loop in\nthe configuration space of the pair. In three spatial dimensions that loop can be\ncontracted to a point, so the double exchange returns the state to itself, and the\nsingle exchange can only multiply it by $+1$ or $-1$. Those two signs are the two\nstatistics.\n\nSpin enters because a rotation by $2\\pi$ is not the identity for a spinor. A\nspin-½ object returns to itself with a minus sign after a full turn; a spin-1\nobject returns unchanged. Exchanging two particles is, in a heuristic picture, a\nrelative half-turn of one about the other, so the sign of the exchange follows the\nsign of the rotation. The picture is a heuristic; the theorem shows it is forced.\n\n### The symbols\n\n$s$ is the spin quantum number, so that the magnitude of the spin angular momentum\nis $\\sqrt{s(s+1)}\\,\\hbar$; it takes values $0,\\tfrac12,1,\\tfrac32,\\dots$. $P$ is\nthe exchange operator, which swaps the labels of two identical particles, and\n$\\eta$ is its eigenvalue. $\\psi$ is the field operator, evaluated at the spacetime\npoints $x$ and $y$. $[\\,,\\,]$ and $\\{\\,,\\,\\}$ are the commutator and anticommutator,\nand $J$ is a rotational quantum number.\n\n### The discovery\n\nThe connection was suspected before it was proved. Ehrenfest and Oppenheimer argued\nin 1931 that the symmetry of a molecule’s wavefunction under exchange of its nuclei\nis tied to the nuclear spin.\n\nPauli proved the theorem in 1940. His argument used the requirement that the energy\nbe bounded below and that the theory be Lorentz invariant. Fierz had reached\nrelated conclusions in 1939, and later proofs derived the result from the CPT\ntheorem together with Lorentz invariance.\n\nThe exceptions came later. In two spatial dimensions the exchange loop cannot\nalways be contracted, and particles with fractional statistics, called anyons, are\npossible; they are realised in fractional quantum Hall systems. The dates above\nare **unverified for publication**; those works have not yet been checked in detail.\n\n### The insight\n\nThe theorem is a consistency condition on quantisation. A field of given spin can\nbe quantised with commutators, which makes it bosonic, or with anticommutators,\nwhich makes it fermionic. Only one choice gives a Hamiltonian bounded below and a\ncausal theory, and the spin of the field selects which.\n\nThe mechanism has a compact expression. A rotation by $2\\pi$ acts on a field of\nspin $s$ as multiplication by $(-1)^{2s}$. Exchanging two identical particles acts\non a two-particle state by the same factor. If the field is quantised with the\nwrong rule, the two signs disagree, and the disagreement appears as a\nnegative-energy contribution that cannot be removed. Positivity of energy and the\nsign of the exchange are one requirement seen from two sides.\n\n### The demonstration\n\nBegin with the exchange operator. Exchanging two identical particles twice is the\nidentity, so $P^2=I$. If $P$ is unitary its eigenvalues have modulus one, and\n$P^2=I$ forces $\\eta^2=1$. Hence $\\eta=\\pm1$.\n\nSpin supplies the sign in a worked case. Two spin-½ particles have four spin\nstates. The triplet\n\n$$\n|\\uparrow\\uparrow\\rangle,\\qquad\n\\frac{1}{\\sqrt2}\\bigl(|\\uparrow\\downarrow\\rangle+|\\downarrow\\uparrow\\rangle\\bigr),\n\\qquad|\\downarrow\\downarrow\\rangle\n$$\n\nis symmetric under exchange, and the singlet\n$\\frac{1}{\\sqrt2}(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)$ is\nantisymmetric. The count is $3+1=4$, and exactly one state changes sign.\n\nThe hydrogen molecule makes the sign visible in a spectrum. The two protons are\nspin-½, so the molecular wavefunction is a product of a spin part and a rotational\npart, and the whole must be antisymmetric under exchange of the protons. In the\ntriplet the spin part is symmetric, so the rotational part must be antisymmetric:\nonly odd $J$ are allowed. In the singlet the spin part is antisymmetric, so only\neven $J$ are allowed. The two species are ortho- and para-hydrogen, and the three triplet spin states\nand the one singlet carry statistical weights in the ratio $3:1$.\n\nThe rotational spacing follows from the moment of inertia. For H$_2$ the\ninternuclear distance is about $0.74$ ångström and the reduced mass is half the\nproton mass, $8.36\\times10^{-28}$ kilogram. Then $I=\\mu r^2=4.58\\times10^{-48}$\nkilogram metre squared, and\n\n$$\nE_1-E_0=\\frac{\\hbar^2}{I}=2.43\\times10^{-21}\\ \\text{joule}\n=15.2\\ \\text{millielectronvolts},\n$$\n\nabout $176$ kelvin when divided by Boltzmann’s constant. The gap is small enough to\nbe thermally populated at room temperature, which is why the two species\ninterconvert slowly and why the conversion releases heat when liquid hydrogen is\nprepared.\n\n### The significance\n\nThe theorem explains why the periodic table works. Electrons are spin-½, so they\nare fermions, so they fill orbitals rather than piling into the lowest one. It also\nexplains why bosons do the opposite: photons, phonons and helium-4 atoms can share\na state, which is what makes lasers, superfluidity and Bose–Einstein condensation\npossible.\n\nIn field theory the theorem constrains model building. A theorist who writes a\nLagrangian with a spin-½ field and quantises it with commutators finds that the\nenergy is unbounded below or that causality fails; the failure is not an error to\nbe patched but a sign that the model is inconsistent. The same logic underlies the\nCPT theorem and the existence of antiparticles.\n\n### The connections\n\n**[232](#w232)** states the exclusion principle, the fermionic half of the\nstatement here. **[234](#w234)** is the Dirac equation, whose spin-½ field must be\nquantised with anticommutators. **[245](#w245)** is the partition function, where\nthe two statistics appear as different restrictions on occupation numbers.\n\n### The reflection\n\nThe theorem adds no force and no new quantum number. It says that spin, spacetime\nand positive energy are not independent choices, and that a theory treating them as\nindependent is inconsistent. The sign that separates a boson from a fermion is the\nsign of a full rotation.\n"
+      "body": "### The wonder\n\nSpin is angular momentum, measured in units of $\\hbar$ and taking integer or\nhalf-integer values. Statistics is a counting rule: whether two identical particles\nmay occupy the same state. The two ideas sit in different parts of physics, and in\nnonrelativistic quantum mechanics they are independent. A consistent theory of\nspin-½ bosons can be written down.\n\nRelativity ties them together. In a Lorentz-invariant theory with positive energy\nand causal propagation, a particle of half-integer spin cannot be a boson, and a\nparticle of integer spin cannot be a fermion. The connection is not an extra\nassumption; it is a consistency condition.\n\n### The expression\n\nThe imported source is a verbal proposition with two implications: integer spin implies\nbosonic statistics, and half-integer spin implies fermionic statistics. The display above\nwrites both as a single exchange phase. It is a\ntheorem of relativistic quantum field theory, not a definition, although every\nknown particle conforms to it.\n\nThe assumptions belong in the statement. Spacetime is four-dimensional Minkowski\nspace. The theory is Lorentz invariant, its energy is bounded below, and fields\ncommute or anticommute at spacelike separation, the condition that makes causal\npropagation possible. The particle is described by a field of definite spin, and\nthe vacuum is invariant under the Lorentz group. Remove any assumption and the\nconclusion can fail: in two spatial dimensions, particles of intermediate\nstatistics exist.\n\n### The meaning\n\nThe mental model is a loop. Exchanging two identical particles twice is a loop in\nthe configuration space of the pair. In three spatial dimensions that loop can be\ncontracted to a point, so the double exchange returns the state to itself, and the\nsingle exchange can only multiply it by $+1$ or $-1$. Those two signs are the two\nstatistics.\n\nSpin enters because a rotation by $2\\pi$ is not the identity for a spinor. A\nspin-½ object returns to itself with a minus sign after a full turn; a spin-1\nobject returns unchanged. Exchanging two particles is, in a heuristic picture, a\nrelative half-turn of one about the other, so the sign of the exchange follows the\nsign of the rotation. The picture is a heuristic; the theorem shows it is forced.\n\n### The symbols\n\n$s$ is the spin quantum number, so that the magnitude of the spin angular momentum\nis $\\sqrt{s(s+1)}\\,\\hbar$; it takes values $0,\\tfrac12,1,\\tfrac32,\\dots$. $P$ is\nthe exchange operator, which swaps the labels of two identical particles, and\n$\\eta$ is its eigenvalue. $\\psi$ is the field operator, evaluated at the spacetime\npoints $x$ and $y$. $[\\,,\\,]$ and $\\{\\,,\\,\\}$ are the commutator and anticommutator,\nand $J$ is a rotational quantum number.\n\n### The discovery\n\nThe connection was suspected before it was proved. Ehrenfest and Oppenheimer argued\nin 1931 that the symmetry of a molecule’s wavefunction under exchange of its nuclei\nis tied to the nuclear spin.\n\nPauli proved the theorem in 1940. His argument used the requirement that the energy\nbe bounded below and that the theory be Lorentz invariant. Fierz had reached\nrelated conclusions in 1939, and later proofs derived the result from the CPT\ntheorem together with Lorentz invariance.\n\nThe exceptions came later. In two spatial dimensions the exchange loop cannot\nalways be contracted, and particles with fractional statistics, called anyons, are\npossible; they are realised in fractional quantum Hall systems. The dates above\nare **unverified for publication**; those works have not yet been checked in detail.\n\n### The insight\n\nThe theorem is a consistency condition on quantisation. A field of given spin can\nbe quantised with commutators, which makes it bosonic, or with anticommutators,\nwhich makes it fermionic. Only one choice gives a Hamiltonian bounded below and a\ncausal theory, and the spin of the field selects which.\n\nThe mechanism has a compact expression. A rotation by $2\\pi$ acts on a field of\nspin $s$ as multiplication by $(-1)^{2s}$. Exchanging two identical particles acts\non a two-particle state by the same factor. If the field is quantised with the\nwrong rule, the two signs disagree, and the disagreement appears as a\nnegative-energy contribution that cannot be removed. Positivity of energy and the\nsign of the exchange are one requirement seen from two sides.\n\n### The demonstration\n\nBegin with the exchange operator. Exchanging two identical particles twice is the\nidentity, so $P^2=I$. If $P$ is unitary its eigenvalues have modulus one, and\n$P^2=I$ forces $\\eta^2=1$. Hence $\\eta=\\pm1$.\n\nSpin supplies the sign in a worked case. Two spin-½ particles have four spin\nstates. The triplet\n\n$$\n|\\uparrow\\uparrow\\rangle,\\qquad\n\\frac{1}{\\sqrt2}\\bigl(|\\uparrow\\downarrow\\rangle+|\\downarrow\\uparrow\\rangle\\bigr),\n\\qquad|\\downarrow\\downarrow\\rangle\n$$\n\nis symmetric under exchange, and the singlet\n$\\frac{1}{\\sqrt2}(|\\uparrow\\downarrow\\rangle-|\\downarrow\\uparrow\\rangle)$ is\nantisymmetric. The count is $3+1=4$, and exactly one state changes sign.\n\nThe hydrogen molecule makes the sign visible in a spectrum. The two protons are\nspin-½, so the molecular wavefunction is a product of a spin part and a rotational\npart, and the whole must be antisymmetric under exchange of the protons. In the\ntriplet the spin part is symmetric, so the rotational part must be antisymmetric:\nonly odd $J$ are allowed. In the singlet the spin part is antisymmetric, so only\neven $J$ are allowed. The two species are ortho- and para-hydrogen, and the three triplet spin states\nand the one singlet carry statistical weights in the ratio $3:1$.\n\nThe rotational spacing follows from the moment of inertia. For H$_2$ the\ninternuclear distance is about $0.74$ ångström and the reduced mass is half the\nproton mass, $8.36\\times10^{-28}$ kilogram. Then $I=\\mu r^2=4.58\\times10^{-48}$\nkilogram metre squared, and\n\n$$\nE_1-E_0=\\frac{\\hbar^2}{I}=2.43\\times10^{-21}\\ \\text{joule}\n=15.2\\ \\text{millielectronvolts},\n$$\n\nabout $176$ kelvin when divided by Boltzmann’s constant. The gap is small enough to\nbe thermally populated at room temperature, which is why the two species\ninterconvert slowly and why the conversion releases heat when liquid hydrogen is\nprepared.\n\n### The significance\n\nThe theorem explains why the periodic table works. Electrons are spin-½, so they\nare fermions, so they fill orbitals rather than piling into the lowest one. It also\nexplains why bosons do the opposite: photons, phonons and helium-4 atoms can share\na state, which is what makes lasers, superfluidity and Bose–Einstein condensation\npossible.\n\nIn field theory the theorem constrains model building. A theorist who writes a\nLagrangian with a spin-½ field and quantises it with commutators finds that the\nenergy is unbounded below or that causality fails; the failure is not an error to\nbe patched but a sign that the model is inconsistent. The same logic underlies the\nCPT theorem and the existence of antiparticles.\n\n### The connections\n\n**[232](#w232)** states the exclusion principle, the fermionic half of the\nstatement here. **[234](#w234)** is the Dirac equation, whose spin-½ field must be\nquantised with anticommutators. **[245](#w245)** is the partition function, where\nthe two statistics appear as different restrictions on occupation numbers.\n\n### The reflection\n\nThe theorem adds no force and no new quantum number. It says that spin, spacetime\nand positive energy are not independent choices, and that a theory treating them as\nindependent is inconsistent. The sign that separates a boson from a fermion is the\nsign of a full rotation.\n"
     },
     {
       "id": "234",
@@ -26943,12 +26953,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "E=\\pm\\sqrt{p^{2}c^{2}+m^{2}c^{4}}",
         "source": "negative-energy solutions ⇒ antiparticles",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -27199,12 +27209,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\left|E(a,b)+E(a,b')+E(a',b)-E(a',b')\\right|\\le 2",
         "source": "quantum correlations can violate Bell inequalities",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition retained because the precise inequality depends on a specified experimental scenario and assumptions"
+          "formalised here as the CHSH inequality; the precise bound still depends on the experimental assumptions"
         ]
       },
       "symbols": [
@@ -27257,7 +27267,7 @@
       "sources": [],
       "status": "draft",
       "accessibility": {
-        "spoken": null,
+        "spoken": "Quantum correlations can violate Bell inequalities: no local hidden-variable model reproduces all the predictions of quantum mechanics.",
         "equations": [
           {
             "alt": "The absolute value of S, equal to E of a b plus E of a b prime plus E of a prime b minus E of a prime b prime, is at most two for a local hidden-variable model.",
@@ -27268,7 +27278,7 @@
             "note": "local bound used in the derivation"
           }
         ],
-        "status": "missing"
+        "status": "auto"
       },
       "editorial": {
         "imported": false,
@@ -27434,12 +27444,12 @@
         "particle-physics"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "M=g\\,\\langle\\phi\\rangle",
         "source": "spontaneous symmetry breaking + Higgs field ⇒ masses",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -27935,12 +27945,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "\\Delta S\\ge 0",
         "source": "ΔS ≥ 0 for an isolated system",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -28032,7 +28042,7 @@
       "summary": "Newton’s laws run equally well backwards. A film of two billiard balls colliding looks plausible played in reverse, and so does a film of planets orbiting. Nothing in the microscopic equations distinguishes past from future.",
       "connection": "a count of microscopic arrangements ↔ the direction of spontaneous change",
       "path": "content/entries/243-second-law-thermodynamics.md",
-      "body": "### The wonder\n\nNewton’s laws run equally well backwards. A film of two billiard balls\ncolliding looks plausible played in reverse, and so does a film of planets\norbiting. Nothing in the microscopic equations distinguishes past from future.\nYet coffee cools, a shattered glass does not reassemble, and gas released into\na vacuum fills it and never retreats into the bottle. The second law is the\none law of physics that appears to break that symmetry.\n\nThe appearance is the point. The law is not a microscopic rule but a statement\nabout counts, and counts are where the asymmetry lives. Seeing how reversible\nmechanics plus an enormous number of particles produces irreversible\nthermodynamics is the whole argument.\n\n### The expression\n\nThe expression is a verbal proposition: an inequality quantifying over\nsystems, processes and times. For any isolated system, the entropy of its\nfinal equilibrium state is never less than the entropy of its initial state.\n“Isolated” means that no heat, no work and no matter cross the boundary.\nEquality holds for a reversible process, the inequality is strict for an\nirreversible one, and a decrease is excluded.\n\nIt is not a theorem of mechanics, and it is not an identity. It is an\nempirical law, derivable from statistical assumptions about initial conditions\nand about the size of the system, but not from Newton’s equations alone. It is\nalso a statement about isolated systems. A refrigerator, a growing crystal and\na living organism all lower their own entropy while raising the entropy of\neverything else.\n\n### The meaning\n\nEntropy has two faces, and the law needs the second. Clausius defined it by\nheat divided by temperature; Boltzmann counted the arrangements behind a\nmacroscopic description. The counting version explains why anything should\nhave a direction. Every macrostate occupies a region of the space of\nmicrostates, and the regions are not equally large: the state in which a gas\nfills its box has vastly more microstates than the state in which it sits in\none corner.\n\nSo “entropy increases” becomes “the system moves into a larger region”.\nNothing pushes it there. A system wandering among its possibilities is found in\nthe largest region almost always, for the same reason that a shuffled deck\nrarely comes back in its original order.\n\nThe two definitions agree for equilibrium states. That agreement is not\nobvious, and it is worth saying plainly: they are one quantity reached from two\ndirections.\n\n### The symbols\n\n$\\Delta S$ is the change in entropy between two equilibrium states, measured\nin joules per kelvin. $S$ is entropy itself, $Q$ is heat crossing the boundary\nand $T$ is absolute temperature, so $Q/T$ has the units of entropy. $\\Omega$\ncounts the microstates of a macrostate and $k_B$ converts that count into\njoules per kelvin. $N$ is the number of particles, or of independent two-state\nunits, in a counting argument. “Isolated” is a condition on the boundary, not\na property of the material inside it.\n\n### The discovery\n\nCarnot established the reversible cycle and its efficiency bound in 1824,\nworking inside the caloric theory and without any concept of entropy.\nClausius, through the 1850s, abstracted the quantity that stays unchanged\naround a reversible cycle; he named it entropy in 1865, and the inequality\nfollows from that work. Kelvin gave a formulation in 1851, and Boltzmann\nsupplied the statistical reading in the 1870s.\n\nClausius built the word from Greek roots suggesting a turning or\ntransformation, though the exact reasoning behind the coinage needs checking.\nThe attributions here follow the standard account and remain\n**unverified for publication**.\n\n### The insight\n\nMultiplicities multiply. Two independent systems have joint microstates formed\nby pairing one microstate of each, so $\\Omega_{1+2}=\\Omega_1\\Omega_2$. Any\nadditive measure of multiplicity must therefore be logarithmic, which is why\nentropy carries a logarithm. Once $S=k_B\\ln\\Omega$, independence becomes\naddition.\n\nThen counting does the rest. Ask for the fraction of a gas’s microstates in\nwhich every molecule happens to sit in the left half of the box. That fraction\nis $2^{-N}$. For a thimbleful of gas $N$ is of order $10^{22}$, so the\nfraction is a number with roughly $3\\times10^{21}$ digits after the decimal\npoint. The law’s “never” is a statement about that number.\n\n### The demonstration\n\nMix one kilogram of water at $373$ K with one kilogram at $273$ K in an\ninsulated vessel. Equal masses and equal specific heats give a final\ntemperature of $323$ K. With $c=4184$ joules per kilogram per kelvin,\n\n$$\n\\Delta S=mc\\ln\\frac{T_f}{T_h}+mc\\ln\\frac{T_f}{T_c}\n=4184\\left(\\ln\\frac{323}{373}+\\ln\\frac{323}{273}\\right)=+101\\ \\text{J K}^{-1}.\n$$\n\nPositive, as required. The reverse change — $101$ joules per kelvin vanishing\nfrom an insulated vessel — is not forbidden by mechanics, only by counting.\nThe number also has a price: at an ambient $293$ K, separating the two\nkilograms again costs at least $T\\Delta S=293\\times101=29.7$ kilojoules of\nwork. That is the second law presented as an industrial bill.\n\nNow the counting. Take $N=1000$ two-state units with no energy difference, so\nthat every microstate is equally likely. Arrangements with 500 units in the\nfirst state outnumber those with 600 by a factor of about five hundred\nmillion:\n\n$$\n\\frac{\\Omega(500)}{\\Omega(600)}=e^{20.1}\\approx5.4\\times10^{8}.\n$$\n\nThe entropy difference is $-20.1\\,k_B$, small per unit and decisive in total.\nAt $N=10^{24}$ the same imbalance carries a factor of order\n$e^{-2\\times10^{22}}$, which is why a gas does not gather in one corner of its\nbox and stay there.\n\n### The significance\n\nThe Carnot bound follows: no engine working between $T_h$ and $T_c$ exceeds\n$1-T_c/T_h$. A power station with steam at $800$ K and a condenser at $300$ K\nis capped at $62.5$ per cent; real plant reaches about $40$ per cent, and the\ngap is engineering rather than a loophole in the law.\n\nThe law also fixes the absolute temperature scale, because the ratio of heats\nexchanged in a reversible cycle equals the ratio of temperatures, which\ncalibrates a thermometer without reference to any particular substance. And it\nmakes entropy a usable state function in process design: refrigeration,\ndistillation and heat exchange are arguments about where the entropy goes.\n\n### The connections\n\n**[244](#w244)** supplies the counting that turns the inequality into a\nprobability statement. **[246](#w246)** rewrites the same inequality for a\nsystem held at fixed temperature and pressure, where it becomes $\\Delta G\\le\n0$. **[250](#w250)** applies it to information: erasing one bit lowers the\nentropy of a memory by $k_B\\ln 2$, so at least $k_BT\\ln 2$ must leave as heat.\n\n### The reflection\n\nThe second law does not forbid a broken cup from reassembling. It assigns the\nevent a probability so small that no observation could tell it from\nimpossible. The arrow of time is not built into the mechanics; it is built\ninto the arithmetic of large numbers.\n"
+      "body": "### The wonder\n\nNewton’s laws run equally well backwards. A film of two billiard balls\ncolliding looks plausible played in reverse, and so does a film of planets\norbiting. Nothing in the microscopic equations distinguishes past from future.\nYet coffee cools, a shattered glass does not reassemble, and gas released into\na vacuum fills it and never retreats into the bottle. The second law is the\none law of physics that appears to break that symmetry.\n\nThe appearance is the point. The law is not a microscopic rule but a statement\nabout counts, and counts are where the asymmetry lives. Seeing how reversible\nmechanics plus an enormous number of particles produces irreversible\nthermodynamics is the whole argument.\n\n### The expression\n\nThe imported source is a verbal proposition: an inequality quantifying over systems,\nprocesses and times. The display above states it in symbols. For any isolated system, the entropy of its\nfinal equilibrium state is never less than the entropy of its initial state.\n“Isolated” means that no heat, no work and no matter cross the boundary.\nEquality holds for a reversible process, the inequality is strict for an\nirreversible one, and a decrease is excluded.\n\nIt is not a theorem of mechanics, and it is not an identity. It is an\nempirical law, derivable from statistical assumptions about initial conditions\nand about the size of the system, but not from Newton’s equations alone. It is\nalso a statement about isolated systems. A refrigerator, a growing crystal and\na living organism all lower their own entropy while raising the entropy of\neverything else.\n\n### The meaning\n\nEntropy has two faces, and the law needs the second. Clausius defined it by\nheat divided by temperature; Boltzmann counted the arrangements behind a\nmacroscopic description. The counting version explains why anything should\nhave a direction. Every macrostate occupies a region of the space of\nmicrostates, and the regions are not equally large: the state in which a gas\nfills its box has vastly more microstates than the state in which it sits in\none corner.\n\nSo “entropy increases” becomes “the system moves into a larger region”.\nNothing pushes it there. A system wandering among its possibilities is found in\nthe largest region almost always, for the same reason that a shuffled deck\nrarely comes back in its original order.\n\nThe two definitions agree for equilibrium states. That agreement is not\nobvious, and it is worth saying plainly: they are one quantity reached from two\ndirections.\n\n### The symbols\n\n$\\Delta S$ is the change in entropy between two equilibrium states, measured\nin joules per kelvin. $S$ is entropy itself, $Q$ is heat crossing the boundary\nand $T$ is absolute temperature, so $Q/T$ has the units of entropy. $\\Omega$\ncounts the microstates of a macrostate and $k_B$ converts that count into\njoules per kelvin. $N$ is the number of particles, or of independent two-state\nunits, in a counting argument. “Isolated” is a condition on the boundary, not\na property of the material inside it.\n\n### The discovery\n\nCarnot established the reversible cycle and its efficiency bound in 1824,\nworking inside the caloric theory and without any concept of entropy.\nClausius, through the 1850s, abstracted the quantity that stays unchanged\naround a reversible cycle; he named it entropy in 1865, and the inequality\nfollows from that work. Kelvin gave a formulation in 1851, and Boltzmann\nsupplied the statistical reading in the 1870s.\n\nClausius built the word from Greek roots suggesting a turning or\ntransformation, though the exact reasoning behind the coinage needs checking.\nThe attributions here follow the standard account and remain\n**unverified for publication**.\n\n### The insight\n\nMultiplicities multiply. Two independent systems have joint microstates formed\nby pairing one microstate of each, so $\\Omega_{1+2}=\\Omega_1\\Omega_2$. Any\nadditive measure of multiplicity must therefore be logarithmic, which is why\nentropy carries a logarithm. Once $S=k_B\\ln\\Omega$, independence becomes\naddition.\n\nThen counting does the rest. Ask for the fraction of a gas’s microstates in\nwhich every molecule happens to sit in the left half of the box. That fraction\nis $2^{-N}$. For a thimbleful of gas $N$ is of order $10^{22}$, so the\nfraction is a number with roughly $3\\times10^{21}$ digits after the decimal\npoint. The law’s “never” is a statement about that number.\n\n### The demonstration\n\nMix one kilogram of water at $373$ K with one kilogram at $273$ K in an\ninsulated vessel. Equal masses and equal specific heats give a final\ntemperature of $323$ K. With $c=4184$ joules per kilogram per kelvin,\n\n$$\n\\Delta S=mc\\ln\\frac{T_f}{T_h}+mc\\ln\\frac{T_f}{T_c}\n=4184\\left(\\ln\\frac{323}{373}+\\ln\\frac{323}{273}\\right)=+101\\ \\text{J K}^{-1}.\n$$\n\nPositive, as required. The reverse change — $101$ joules per kelvin vanishing\nfrom an insulated vessel — is not forbidden by mechanics, only by counting.\nThe number also has a price: at an ambient $293$ K, separating the two\nkilograms again costs at least $T\\Delta S=293\\times101=29.7$ kilojoules of\nwork. That is the second law presented as an industrial bill.\n\nNow the counting. Take $N=1000$ two-state units with no energy difference, so\nthat every microstate is equally likely. Arrangements with 500 units in the\nfirst state outnumber those with 600 by a factor of about five hundred\nmillion:\n\n$$\n\\frac{\\Omega(500)}{\\Omega(600)}=e^{20.1}\\approx5.4\\times10^{8}.\n$$\n\nThe entropy difference is $-20.1\\,k_B$, small per unit and decisive in total.\nAt $N=10^{24}$ the same imbalance carries a factor of order\n$e^{-2\\times10^{22}}$, which is why a gas does not gather in one corner of its\nbox and stay there.\n\n### The significance\n\nThe Carnot bound follows: no engine working between $T_h$ and $T_c$ exceeds\n$1-T_c/T_h$. A power station with steam at $800$ K and a condenser at $300$ K\nis capped at $62.5$ per cent; real plant reaches about $40$ per cent, and the\ngap is engineering rather than a loophole in the law.\n\nThe law also fixes the absolute temperature scale, because the ratio of heats\nexchanged in a reversible cycle equals the ratio of temperatures, which\ncalibrates a thermometer without reference to any particular substance. And it\nmakes entropy a usable state function in process design: refrigeration,\ndistillation and heat exchange are arguments about where the entropy goes.\n\n### The connections\n\n**[244](#w244)** supplies the counting that turns the inequality into a\nprobability statement. **[246](#w246)** rewrites the same inequality for a\nsystem held at fixed temperature and pressure, where it becomes $\\Delta G\\le\n0$. **[250](#w250)** applies it to information: erasing one bit lowers the\nentropy of a memory by $k_B\\ln 2$, so at least $k_BT\\ln 2$ must leave as heat.\n\n### The reflection\n\nThe second law does not forbid a broken cup from reassembling. It assigns the\nevent a probability so small that no observation could tell it from\nimpossible. The arrow of time is not built into the mechanics; it is built\ninto the arithmetic of large numbers.\n"
     },
     {
       "id": "244",
@@ -28548,12 +28558,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "S(\\omega)=2k_BT\\,\\operatorname{Re}\\chi(\\omega)",
         "source": "equilibrium fluctuations ↔ linear response",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -29169,12 +29179,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "u_i(s)\\ \\ge\\ u_i(s_{-i},\\,s_i')\\quad\\forall i,\\ \\forall s_i'",
         "source": "no player can improve by unilateral deviation",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -29401,12 +29411,12 @@
         "information"
       ],
       "expression": {
-        "kind": "statement",
-        "latex": null,
+        "kind": "math",
+        "latex": "S\\le\\frac{k_B A}{4\\ell_P^{2}}",
         "source": "information in a volume may scale with boundary area",
-        "confidence": "high",
+        "confidence": "medium",
         "notes": [
-          "verbal proposition: typeset as a proposition, not an equation"
+          "formalised here as the standard statement; the imported source string is kept unchanged"
         ]
       },
       "symbols": [
@@ -29628,9 +29638,8 @@
     "parts": 16,
     "words": 284286,
     "by_kind": {
-      "math": 166,
-      "mixed": 18,
-      "statement": 72
+      "math": 238,
+      "mixed": 18
     },
     "by_status": {
       "editorial-review": 3,

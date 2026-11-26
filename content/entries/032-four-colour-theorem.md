@@ -12,13 +12,16 @@ themes:
   - combinatorics
   - discrete-mathematics
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\chi(G)\le 4\quad(G\ \text{planar})'
   source: Every planar map is 4-colourable
-  confidence: high
+  confidence: medium
   notes:
-    - verbal proposition retained because its graph-theoretic form is clearer in prose than as a stand-alone formula
+    - formalised here as chi(G) <= 4 for planar G; the imported source stays verbal because its graph-theoretic form is clearer in prose
 symbols:
+  - symbol: χ(G)
+    meaning: the chromatic number of G, the fewest colours a proper colouring needs
+    status: unverified
   - symbol: G
     meaning: a finite planar graph representing the adjacency of map regions
     status: unverified

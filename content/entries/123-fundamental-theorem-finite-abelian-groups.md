@@ -12,12 +12,12 @@ themes:
 - symmetry
 - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'G\cong C_{n_1}\times\cdots\times C_{n_k},\quad n_i=p_i^{a_i}'
   source: finite abelian groups decompose into cyclic prime-power pieces
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: G
   meaning: a finite abelian group, the object being classified

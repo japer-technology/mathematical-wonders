@@ -12,12 +12,12 @@ themes:
 - geometry
 - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'f:S^{n}\to\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ \exists\,x:\ f(x)=f(-x)'
   source: continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: Sⁿ
   meaning: the unit sphere in n plus one dimensional Euclidean space, of dimension n

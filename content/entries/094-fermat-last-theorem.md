@@ -11,12 +11,12 @@ themes:
   - number-theory
   - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'x^{n}+y^{n}=z^{n},\ xyz\neq 0\ \Rightarrow\ n\le 2'
   source: xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: x, y, z
     meaning: the positive integer bases in the equation, with z on the sum side

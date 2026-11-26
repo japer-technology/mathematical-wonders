@@ -12,12 +12,12 @@ themes:
   - symmetry
   - abstract-algebra
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)'
   source: an object is determined by its maps to or from all other objects
-  confidence: high
+  confidence: medium
   notes:
-    - verbal proposition retained; the formal natural-isomorphism statement is deliberately not promoted to a canonical formula in this pilot
+    - formalised here as the natural isomorphism; the imported source stays verbal
 symbols:
   - symbol: C
     meaning: a locally small category, containing objects and composable morphisms
@@ -93,9 +93,9 @@ same natural way to every possible probe are isomorphic.
 
 The imported statement is deliberately verbal. Its standard formal form mentions
 categories, set-valued functors and natural transformations, and it has both
-covariant and contravariant versions. Replacing this entry’s proposition with one
-of those formulae would choose a notation-heavy orientation not present in the
-source. The mathematical content can be stated without that choice.
+covariant and contravariant versions. The display above adopts one of those
+formulae, in the covariant form; the prose that follows keeps the notation-free
+statement, which does not choose an orientation.
 
 Fix an object $A$. For every object $X$, collect the maps from $A$ to $X$. This
 collection varies systematically with $X$: whenever there is a map from $X$ to

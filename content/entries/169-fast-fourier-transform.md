@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'X_k=\sum_{j=0}^{n-1}x_j\,\omega^{jk},\quad\omega=e^{-2\pi i/n}'
   source: DFT in O(n log n) rather than O(n²)
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: n
     meaning: the number of samples in the input, taken as a power of two for the radix-2 form

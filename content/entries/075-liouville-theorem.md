@@ -11,12 +11,12 @@ themes:
   - complex-numbers
   - analysis
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'f\ \text{entire and bounded}\ \Rightarrow\ f\ \text{constant}'
   source: bounded entire ⇒ constant
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: f
     meaning: a function analytic at every point of the complex plane, that is, entire

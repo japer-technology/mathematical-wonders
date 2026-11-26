@@ -11,12 +11,12 @@ themes:
   - number-theory
   - primes
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\xi(s)=\tfrac12\,s(s-1)\,\pi^{-s/2}\,\Gamma(s/2)\,\zeta(s),\quad\xi(s)=\xi(1-s)'
   source: ζ(s) relates symmetrically to ζ(1-s)
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: s
     meaning: a complex variable, written as sigma plus i t
@@ -117,8 +117,8 @@ function alone is not symmetric, since $\zeta(2)=1.6449$ while
 $\zeta(-1)=-0.0833$. The power of $\pi$ and the gamma factor are exactly the
 correction that makes the reflection exact.
 
-Because the source is verbal, this entry displays no canonical formula. The
-displays below give the standard formulation and the checks that test it.
+The source is verbal; the display above gives the standard formulation, and the
+displays below give the checks that test it.
 
 ### The meaning
 

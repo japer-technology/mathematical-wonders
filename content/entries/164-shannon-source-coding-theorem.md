@@ -12,12 +12,12 @@ themes:
 - computation
 - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'H(X)\le\mathbb{E}\,\ell(X)<H(X)+1'
   source: best average code length ≈ entropy
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: H
     meaning: the entropy of the source in bits per symbol

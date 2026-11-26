@@ -12,12 +12,12 @@ themes:
   - geometry
   - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\pi_1(M)=1,\ M\ \text{closed},\ \dim M=3\ \Rightarrow\ M\cong S^{3}'
   source: simply connected closed 3-manifold ⇒ 3-sphere
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: M
     meaning: a closed three-manifold, the space under discussion

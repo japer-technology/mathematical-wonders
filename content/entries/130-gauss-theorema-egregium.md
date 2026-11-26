@@ -12,12 +12,12 @@ themes:
 - geometry
 - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'K\ \text{determined by}\ E,\ F,\ G'
   source: Gaussian curvature is intrinsic
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: K
   meaning: the Gaussian curvature at a point of a surface, the product of the two principal curvatures

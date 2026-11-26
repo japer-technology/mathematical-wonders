@@ -12,12 +12,12 @@ themes:
 - emergence
 - information
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'S\le\frac{k_B A}{4\ell_P^{2}}'
   source: information in a volume may scale with boundary area
-  confidence: high
+  confidence: medium
   notes:
-  - 'verbal proposition: typeset as a proposition, not an equation'
+  - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
 - symbol: S
   meaning: the entropy of the state of a region, the logarithm of its number of distinct states

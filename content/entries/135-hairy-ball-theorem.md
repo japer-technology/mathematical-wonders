@@ -12,12 +12,12 @@ themes:
   - geometry
   - invariants
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\nexists\,v:S^{2}\to TS^{2}\ \text{continuous, nowhere zero}'
   source: no nowhere-zero continuous tangent vector field on even-dimensional spheres
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: S^{n}
     meaning: the unit n-sphere, the set of points at distance one from the origin in n plus one dimensional space

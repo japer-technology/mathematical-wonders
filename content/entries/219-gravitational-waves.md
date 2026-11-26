@@ -12,12 +12,12 @@ themes:
   - gravity
   - cosmology
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\Box\,\bar h_{\mu\nu}=-\frac{16\pi G}{c^{4}}T_{\mu\nu}'
   source: ripples in spacetime curvature propagate at c
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: h_μν
     meaning: the small perturbation of the metric away from flat spacetime

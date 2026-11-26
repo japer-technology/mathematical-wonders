@@ -12,12 +12,12 @@ themes:
   - mechanics
   - fields
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: '\frac{dL}{dt}=0'
   source: L = constant
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: L
     meaning: the total angular momentum of the system about a chosen point, a vector in kilogram metre squared per second

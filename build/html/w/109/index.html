@@ -30,7 +30,34 @@
   <p class="entry-number">Wonder 109 · Part VII · Linear Algebra</p>
   <h1>Principal component analysis</h1>
   <p class="entry-date"><time>1901</time></p>
-  <div class="entry-expression proposition">principal directions = eigenvectors of covariance</div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mrow><mi mathvariant="normal">arg</mi><mo>&#8289;</mo></mrow><munder><mi mathvariant="normal">max</mi><mrow><mrow><mo stretchy="true" form="prefix">‖</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow><mo>=</mo><mn>1</mn></mrow></munder><mrow><mi mathvariant="normal">Var</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mi>v</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">v_1=\arg\max_{\lVert v\rVert=1}\operatorname{Var}(Xv)</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="A cloud of points and the axis most of it lies along.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="36.61" cy="76.95" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.47" cy="81.65" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="52.73" cy="64.06" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="16.41" cy="55.55" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="14.85" cy="59.98" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="17.31" cy="80.56" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="44.26" cy="36.39" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="21.41" cy="72.61" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="59.68" cy="29.14" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="55.86" cy="62.20" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="86.20" cy="83.21" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="77.24" cy="68.62" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="22.96" cy="78.93" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.44" cy="37.03" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="25.74" cy="51.10" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="60.56" cy="63.66" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="53.63" cy="82.23" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="16.53" cy="73.64" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<line x1="10.00" y1="88.00" x2="90.00" y2="24.00"/>
+  </g>
+</svg>
+    <figcaption>A cloud of points and the axis most of it lies along.</figcaption>
+  </figure>
   <div class="entry-body">
 <h3 id="the-wonder">The wonder</h3>
 <p>A cloud of points in twenty dimensions cannot be seen, and a table of twenty columns cannot be read. One response is to ask for the direction along which the cloud is longest, then the longest direction perpendicular to it, and to stop when the remaining directions are short. The procedure sounds as though it needs a search over all possible directions. It has a closed answer instead: the directions are the eigenvectors of the covariance matrix, and the squared lengths are its eigenvalues.</p>

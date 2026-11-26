@@ -35,9 +35,15 @@ def render(ctx) -> list[Path]:
         if not entries:
             continue
         items = "\n      ".join(_row(ctx, e) for e in entries)
+        emblem = _html.inline_svg(
+            _html.DESIGN / "emblems" / f"part-{numeral}.svg",
+            f"The sixteen marks of Part {numeral}, arranged in a ring.")
+        emblem_html = (f'<figure class="part-emblem">\n    {emblem}\n  </figure>'
+                       if emblem else "")
         body = f"""<article class="part">
   <p class="entry-number">Part {_html.escape(numeral)}</p>
   <h1>{_html.escape(str(part.get('title', '')))}</h1>
+  {emblem_html}
   <p class="part-intro">Sixteen wonders, in the order the book presents them.</p>
   <ol class="part-list">
       {items}

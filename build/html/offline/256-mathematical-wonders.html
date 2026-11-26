@@ -259,6 +259,19 @@ a { color: var(--accent); }
   padding: .2rem 0 .2rem 1rem; color: var(--ink);
 }
 
+/* The wonder's mark: inline SVG, drawn in currentColor, so it follows the ink
+   in either theme. Sized by the stylesheet rather than the drawing's own mm. */
+.entry-plate { margin: 0 auto 2.6rem; text-align: center; }
+.entry-plate svg { width: min(100%, 20rem); height: auto; color: var(--ink); }
+.entry-plate figcaption {
+  margin-top: .9rem; color: var(--muted); font-size: .92rem;
+  font-style: italic; max-width: 34rem; margin-left: auto; margin-right: auto;
+}
+@media (max-width: 520px) { .entry-plate svg { width: 100%; } }
+
+.part-emblem { margin: 1.6rem 0 2rem; text-align: center; }
+.part-emblem svg { width: min(100%, 22rem); height: auto; color: var(--ink); }
+
 .entry-body > h3:first-child { margin-top: 0; }
 
 .entry-symbols, .entry-next, .entry-cite, .entry-sources {
@@ -3922,9 +3935,7 @@ consequences of one quadratic equation, and they hold for any figure or
 sequence that satisfies it. The rest depends on measurements of
 particular objects, and measurements can be wrong.</p>
 <h2 id="w016">016. Pigeonhole principle</h2>
-<blockquote>
-<p><em>n+1 objects in n boxes ⇒ some box contains at least 2</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>A</mi><mo stretchy="false" form="prefix">|</mo><mo>&gt;</mo><mo stretchy="false" form="prefix">|</mo><mi>B</mi><mo stretchy="false" form="prefix">|</mo><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>b</mi><mo>∈</mo><mi>B</mi><mo>:</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">|</mo><msup><mi>f</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">|</mo><mo>≥</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">|A|&gt;|B|\ \Rightarrow\ \exists\,b\in B:\ |f^{-1}(b)|\ge 2</annotation></semantics></math></p>
 <h3 id="the-wonder-15">The wonder</h3>
 <p>Among any five points placed in a unit square, two are at most
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.7071</mn><annotation encoding="application/x-tex">0.7071</annotation></semantics></math>
@@ -3935,8 +3946,8 @@ box to hold two. The statement is close to a tautology, and its
 consequences are not, because the difficulty lies in choosing the boxes
 so that a collision means something.</p>
 <h3 id="the-expression-15">The expression</h3>
-<p>The source is a verbal proposition, not an equation, and it
-quantifies over finite collections. In set form: if
+<p>The imported source is a verbal proposition; the display above gives
+it as a formula. It quantifies over finite collections. In set form: if
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
 and
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
@@ -4607,9 +4618,7 @@ shuffled. Everything a polynomial can say about its own solutions is
 said in that language; everything else requires leaving the coefficients
 behind.</p>
 <h2 id="w019">019. Fundamental theorem of algebra</h2>
-<blockquote>
-<p><em>Every nonconstant complex polynomial has a complex root</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mi>n</mi></munderover><msub><mi>a</mi><mi>k</mi></msub><msup><mi>z</mi><mi>k</mi></msup><mo>,</mo><mspace width="0.222em"></mspace><msub><mi>a</mi><mi>n</mi></msub><mo>≠</mo><mn>0</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><msub><mi>z</mi><mn>0</mn></msub><mo>∈</mo><mi mathvariant="double-struck">ℂ</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">p(z)=\sum_{k=0}^{n}a_k z^{k},\ a_n\neq 0\ \Rightarrow\ \exists\,z_0\in\mathbb{C}:\ p(z_0)=0</annotation></semantics></math></p>
 <h3 id="the-wonder-18">The wonder</h3>
 <p>Add the square root of minus one to the real numbers, and something
 unexpected happens: every polynomial equation becomes solvable. Not only
@@ -4631,12 +4640,12 @@ untouched. Adjoining
 produces a field in which no polynomial of positive degree can fail to
 have a root.</p>
 <h3 id="the-expression-18">The expression</h3>
-<p>The entry’s expression is a verbal proposition, to be read as a
-theorem, not a definition. It quantifies over every polynomial with
-complex coefficients whose degree is at least one, and asserts that each
-has at least one root that is itself a complex number. The quantifier
-carries the content: one example proves nothing, and no finite list
-would establish the claim.</p>
+<p>The imported source is a verbal proposition; the display above states
+it as a theorem, not a definition. It quantifies over every polynomial
+with complex coefficients whose degree is at least one, and asserts that
+each has at least one root that is itself a complex number. The
+quantifier carries the content: one example proves nothing, and no
+finite list would establish the claim.</p>
 <p>A consequence follows by division. If
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
 has a root
@@ -6624,9 +6633,7 @@ classification problems with the same symmetry group can have different
 answers, because the fixed points depend on the objects and not on the
 group alone.</p>
 <h2 id="w028">028. Pólya enumeration theorem</h2>
-<blockquote>
-<p><em>cycle structure + generating functions ⇒ pattern counts</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mi>G</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mn>1</mn><mrow><mo stretchy="false" form="prefix">|</mo><mi>G</mi><mo stretchy="false" form="prefix">|</mo></mrow></mfrac><munder><mo>∑</mo><mrow><mi>g</mi><mo>∈</mo><mi>G</mi></mrow></munder><msubsup><mi>x</mi><mn>1</mn><mrow><msub><mi>c</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup><mi>⋯</mi><msubsup><mi>x</mi><mi>n</mi><mrow><msub><mi>c</mi><mi>n</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo></mrow></msubsup></mrow><annotation encoding="application/x-tex">Z_G(x_1,\ldots,x_n)=\frac{1}{|G|}\sum_{g\in G}x_1^{c_1(g)}\cdots x_n^{c_n(g)}</annotation></semantics></math></p>
 <h3 id="the-wonder-27">The wonder</h3>
 <p>Benzene with two chlorine atoms has three isomers. The two chlorines
 can sit on adjacent carbons, on carbons separated by one, or on opposite
@@ -7041,10 +7048,7 @@ guarantees that when those counts all pass the search cannot come up
 empty. The certificate of failure is a set, small enough to write
 down.</p>
 <h2 id="w030">030. Ramsey’s theorem</h2>
-<blockquote>
-<p><em>Large enough structure ⇒ unavoidable ordered
-substructure</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>,</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mrow><mi>s</mi><mo>+</mo><mi>t</mi><mo>−</mo><mn>2</mn></mrow><mrow><mi>s</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">R(s,t)\le\binom{s+t-2}{s-1}</annotation></semantics></math></p>
 <h3 id="the-wonder-29">The wonder</h3>
 <p>Six people meet. Colour each pair red if the two already know each
 other and blue if they do not. However the colouring falls, three of the
@@ -7256,10 +7260,7 @@ where the answer is
 The theorem delivers certainty that the search terminates, not the value
 at which it stops.</p>
 <h2 id="w031">031. Probabilistic method</h2>
-<blockquote>
-<p><em>P(random object has desired property) &gt; 0 ⇒ such an object
-exists</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mn>0</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>ω</mi><mo>∈</mo><mi mathvariant="normal">Ω</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>X</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(X)&gt;0\ \Rightarrow\ \exists\,\omega\in\Omega:\ X(\omega)</annotation></semantics></math></p>
 <h3 id="the-wonder-30">The wonder</h3>
 <p>Ask for a graph with no short cycles and a chromatic number of a
 thousand. Every picture you try fails: few short cycles means a sparse
@@ -7440,9 +7441,7 @@ bounded by how well it can make that comparison. Where the estimate is
 crude the method is silent, which is why it proves existence long before
 it proves size.</p>
 <h2 id="w032">032. Four-colour theorem</h2>
-<blockquote>
-<p><em>Every planar map is 4-colourable</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>4</mn><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">planar</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\chi(G)\le 4\quad(G\ \text{planar})</annotation></semantics></math></p>
 <h3 id="the-wonder-31">The wonder</h3>
 <p>A map may have a coastline that turns into a filigree, a hundred
 islands and borders that meet in alarming patterns. It still needs no
@@ -7762,10 +7761,7 @@ read as a fact about perpendicular directions, with the triangle the
 smallest figure in which that fact can be seen: the 3-4-5 triangle is a
 witness, not the subject.</p>
 <h2 id="w034">034. Euclid’s parallel postulate</h2>
-<blockquote>
-<p><em>Through a point off a line, exactly one parallel line
-passes</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>∉</mo><mi>ℓ</mi><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mi>!</mi><mspace width="0.167em"></mspace><msup><mi>ℓ</mi><mo>′</mo></msup><mo>:</mo><mspace width="0.222em"></mspace><mi>P</mi><mo>∈</mo><msup><mi>ℓ</mi><mo>′</mo></msup><mo>,</mo><mspace width="0.222em"></mspace><msup><mi>ℓ</mi><mo>′</mo></msup><mo>∥</mo><mi>ℓ</mi></mrow><annotation encoding="application/x-tex">P\notin\ell\ \Rightarrow\ \exists!\,\ell&#39;:\ P\in\ell&#39;,\ \ell&#39;\parallel\ell</annotation></semantics></math></p>
 <h3 id="the-wonder-33">The wonder</h3>
 <p>For two thousand years, geometers treated one of Euclid’s five
 postulates as a debt. The other four are short and evident; the fifth is
@@ -9817,9 +9813,7 @@ them, and the product is one because the weights cancel. A triangle has
 no room for three unrelated ratios, and the theorem is the bookkeeping
 of that shortage.</p>
 <h2 id="w044">044. Menelaus’ theorem</h2>
-<blockquote>
-<p><em>product of directed side ratios = -1</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>A</mi><mi>F</mi></mrow><mrow><mi>F</mi><mi>B</mi></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mi>B</mi><mi>D</mi></mrow><mrow><mi>D</mi><mi>C</mi></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mi>C</mi><mi>E</mi></mrow><mrow><mi>E</mi><mi>A</mi></mrow></mfrac><mo>=</mo><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=-1</annotation></semantics></math></p>
 <h3 id="the-wonder-43">The wonder</h3>
 <p>Draw a line across a triangle. It can meet two sides from the inside,
 but it cannot meet all three. To reach the third side it has to pass
@@ -10395,9 +10389,7 @@ curvatures, and that the fourth is fixed by a quadratic whose
 coefficients are the other three. The gap between three coins is not a
 shape to be estimated; it is the positive root of an equation.</p>
 <h2 id="w047">047. Euler line</h2>
-<blockquote>
-<p><em>O, G, N, H are collinear</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>G</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>H</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">collinear</mtext></mrow><annotation encoding="application/x-tex">O,\ G,\ H\ \text{collinear}</annotation></semantics></math></p>
 <h3 id="the-wonder-46">The wonder</h3>
 <p>Draw the perpendicular bisectors of a triangle’s sides, join each
 vertex to the opposite midpoint, and drop the three altitudes. The three
@@ -10637,10 +10629,7 @@ and
 carry only two independent pieces of information between them. No
 triangle can disturb the proportions.</p>
 <h2 id="w048">048. Constructible numbers</h2>
-<blockquote>
-<p><em>straightedge-and-compass ⇔ field operations + square
-roots</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">constructible</mtext><mo>⇔</mo><mo stretchy="false" form="prefix">[</mo><mi mathvariant="double-struck">ℚ</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>:</mo><mi mathvariant="double-struck">ℚ</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><msup><mn>2</mn><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">x\ \text{constructible}\iff[\mathbb{Q}(x):\mathbb{Q}]=2^{k}</annotation></semantics></math></p>
 <h3 id="the-wonder-47">The wonder</h3>
 <p>Three construction problems were posed in Greek antiquity and stayed
 open for more than two thousand years: trisecting a general angle,
@@ -13382,9 +13371,7 @@ to loosen, and the shape of the loosening is visible in the definition’s
 weakest point: the demand that one number serve all partitions at
 once.</p>
 <h2 id="w060">060. Lebesgue integral</h2>
-<blockquote>
-<p><em>integrate by values and measurable sets</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>f</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>μ</mi><mo>=</mo><mrow><mi mathvariant="normal">sup</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">{</mo><mo>∫</mo><mi>s</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>μ</mi><mo>:</mo><mspace width="0.222em"></mspace><mn>0</mn><mo>≤</mo><mi>s</mi><mo>≤</mo><mi>f</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>s</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">simple</mtext><mo stretchy="true" form="postfix">}</mo></mrow></mrow><annotation encoding="application/x-tex">\int f\,d\mu=\sup\left\{\int s\,d\mu:\ 0\le s\le f,\ s\ \text{simple}\right\}</annotation></semantics></math></p>
 <h3 id="the-wonder-59">The wonder</h3>
 <p>A loaf sliced vertically gives slices of equal thickness and unequal
 crust; sliced horizontally, slices of equal crust and unequal thickness.
@@ -13396,12 +13383,13 @@ axis looks like bookkeeping. It decides which functions can be
 integrated at all, and whether a limit of integrable functions is
 integrable.</p>
 <h3 id="the-expression-59">The expression</h3>
-<p>The expression is a verbal proposition, not an equation: it names a
-construction, not a theorem. To integrate a nonnegative function,
-partition its range into bands between consecutive heights. For each
-band take the set of points where the function falls in it, measure that
-set, multiply by a height from the band, and add. The integral is the
-supremum over all finite bandings.</p>
+<p>The imported source is a verbal proposition: it names a construction,
+not a theorem, and the display above writes that construction as a
+supremum. To integrate a nonnegative function, partition its range into
+bands between consecutive heights. For each band take the set of points
+where the function falls in it, measure that set, multiply by a height
+from the band, and add. The integral is the supremum over all finite
+bandings.</p>
 <p>What the construction quantifies over is the function’s values, not
 its domain. That is why the sets matter: the recipe needs each level set
 to have a measure, which is the requirement that the function be
@@ -16636,9 +16624,7 @@ freedom, and the kernel is the instrument that reads the boundary. The
 relation is not a constraint but a determination: the boundary does not
 limit the interior, it fixes it.</p>
 <h2 id="w075">075. Liouville’s theorem</h2>
-<blockquote>
-<p><em>bounded entire ⇒ constant</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">entire and bounded</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>f</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">constant</mtext></mrow><annotation encoding="application/x-tex">f\ \text{entire and bounded}\ \Rightarrow\ f\ \text{constant}</annotation></semantics></math></p>
 <h3 id="the-wonder-74">The wonder</h3>
 <p>The complex plane is crowded with entire functions: every polynomial,
 the exponential, the sine, the cosine. Every one of them grows without
@@ -17309,10 +17295,7 @@ computes it. What makes that possible is that the argument cannot change
 by a fraction of a turn while the curve avoids the origin, so the
 topology of the image already contains the algebra of the zeros.</p>
 <h2 id="w078">078. Riemann mapping theorem</h2>
-<blockquote>
-<p><em>simply connected proper planar domains ≅ unit disk
-conformally</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo>⊂</mo><mi mathvariant="double-struck">ℂ</mi><mo>,</mo><mspace width="0.222em"></mspace><mi mathvariant="normal">Ω</mi><mo>≠</mo><mi mathvariant="double-struck">ℂ</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">simply connected</mtext><mo>⇒</mo><mi mathvariant="normal">Ω</mi><mo>≅</mo><mi mathvariant="double-struck">𝔻</mi></mrow><annotation encoding="application/x-tex">\Omega\subset\mathbb{C},\ \Omega\neq\mathbb{C}\ \text{simply connected}\Rightarrow\Omega\cong\mathbb{D}</annotation></semantics></math></p>
 <h3 id="the-wonder-77">The wonder</h3>
 <p>A region with a jagged boundary and a region bounded by a perfect
 circle are, from the inside, the same object. That is the claim, and at
@@ -17548,10 +17531,7 @@ separates one such domain from another is either metric, which the
 conformal class discards, or boundary behaviour, which the statement
 never mentions.</p>
 <h2 id="w079">079. Analytic continuation</h2>
-<blockquote>
-<p><em>local analytic definition ⇒ potentially larger unique
-function</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><msub><mo stretchy="false" form="prefix">|</mo><mi>U</mi></msub><mo>=</mo><mi>g</mi><msub><mo stretchy="false" form="prefix">|</mo><mi>U</mi></msub><mo>,</mo><mspace width="0.222em"></mspace><mi>U</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">open</mtext><mo>≠</mo><mi>⌀</mi><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>f</mi><mo>=</mo><mi>g</mi></mrow><annotation encoding="application/x-tex">f|_{U}=g|_{U},\ U\ \text{open}\neq\varnothing\ \Rightarrow\ f=g</annotation></semantics></math></p>
 <h3 id="the-wonder-78">The wonder</h3>
 <p>A power series converges inside a disk and diverges outside it. The
 divergence is a fact about the formula, not about the function the
@@ -17794,10 +17774,7 @@ is not. So “the analytic continuation” earns its definite article only
 where the continuation exists, and where it fails, the failure is a
 property of the boundary rather than a gap in technique.</p>
 <h2 id="w080">080. Picard’s theorem</h2>
-<blockquote>
-<p><em>near an essential singularity, almost every complex value occurs
-infinitely often</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi mathvariant="double-struck">ℂ</mi><mo>\</mo><mi>f</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi mathvariant="double-struck">ℂ</mi><mo>\</mo><mo stretchy="false" form="prefix">{</mo><msub><mi>z</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">}</mo><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\left|\mathbb{C}\setminus f\left(\mathbb{C}\setminus\{z_0\}\right)\right|\le 1</annotation></semantics></math></p>
 <h3 id="the-wonder-79">The wonder</h3>
 <p>Put
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mo>=</mo><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mo>+</mo><mn>2</mn><mi>π</mi><mi>i</mi><mi>k</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">z=1/(\ln 2+2\pi i k)</annotation></semantics></math>
@@ -18811,9 +18788,7 @@ clothes of a statement about remainders. The clothes are useful, because
 they make the result computable. The group is what makes it true, and
 recognising the group is what turns a trick into a method.</p>
 <h2 id="w084">084. Chinese remainder theorem</h2>
-<blockquote>
-<p><em>x mod coprime moduli ↔︎ unique x mod their product</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≡</mo><msub><mi>a</mi><mi>i</mi></msub><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.222em"></mspace><msub><mi>m</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><msub><mi>m</mi><mi>i</mi></msub><mo>,</mo><msub><mi>m</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mi>!</mi><mspace width="0.167em"></mspace><mi>x</mi><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.222em"></mspace><munder><mo>∏</mo><mi>i</mi></munder><msub><mi>m</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x\equiv a_i\ (\mathrm{mod}\ m_i),\ (m_i,m_j)=1\ \Rightarrow\ \exists!\,x\ (\mathrm{mod}\ \textstyle\prod_i m_i)</annotation></semantics></math></p>
 <h3 id="the-wonder-83">The wonder</h3>
 <p>A single integer modulo
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>105</mn><annotation encoding="application/x-tex">105</annotation></semantics></math>
@@ -18836,8 +18811,8 @@ reusable. Its statement is a sentence about congruences; its content is
 an isomorphism of rings, and that version travels to polynomials, to
 modules and to codes.</p>
 <h3 id="the-expression-83">The expression</h3>
-<p>The displayed source is a verbal proposition, not an equation, and it
-should be read as one. It says: given a system
+<p>The imported source is a verbal proposition; the display above states
+it as a congruence. It says: given a system
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≡</mo><msub><mi>a</mi><mi>i</mi></msub><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">mod</mi><mo>&#8289;</mo></mrow><mspace width="0.222em"></mspace><msub><mi>m</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x\equiv a_i\pmod{m_i}</annotation></semantics></math>
 for
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>k</mi></mrow><annotation encoding="application/x-tex">i=1,\ldots,k</annotation></semantics></math>,
@@ -19071,9 +19046,7 @@ descriptions is effective. Coprimality is the condition under which
 nothing is lost, and the compatibility condition for other moduli
 measures precisely what survives.</p>
 <h2 id="w085">085. Wilson’s theorem</h2>
-<blockquote>
-<p><em>(p-1)! ≡ -1 (mod p) iff p is prime</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>!</mi><mo>≡</mo><mi>−</mi><mn>1</mn><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>⇔</mo><mi>p</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">prime</mtext></mrow><annotation encoding="application/x-tex">(p-1)!\equiv-1\ (\mathrm{mod}\ p)\iff p\ \text{prime}</annotation></semantics></math></p>
 <h3 id="the-wonder-84">The wonder</h3>
 <p>Seven is prime, and
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi>!</mi><mo>=</mo><mn>720</mn></mrow><annotation encoding="application/x-tex">6!=720</annotation></semantics></math>
@@ -20586,9 +20559,7 @@ ways, but not with equal difficulty. Recovering the function from the
 primes is formal; recovering the primes from the function is the hard
 direction, and it is not finished.</p>
 <h2 id="w091">091. Riemann zeta functional equation</h2>
-<blockquote>
-<p><em>ζ(s) relates symmetrically to ζ(1-s)</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ξ</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mspace width="0.167em"></mspace><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msup><mi>π</mi><mrow><mi>−</mi><mi>s</mi><mi>/</mi><mn>2</mn></mrow></msup><mspace width="0.167em"></mspace><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>ζ</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="1.0em"></mspace><mi>ξ</mi><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>ξ</mi><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\xi(s)=\tfrac12\,s(s-1)\,\pi^{-s/2}\,\Gamma(s/2)\,\zeta(s),\quad\xi(s)=\xi(1-s)</annotation></semantics></math></p>
 <h3 id="the-wonder-90">The wonder</h3>
 <p>The zeta function is defined by a series that converges only when the
 real part of
@@ -20625,9 +20596,8 @@ The power of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
 and the gamma factor are exactly the correction that makes the
 reflection exact.</p>
-<p>Because the source is verbal, this entry displays no canonical
-formula. The displays below give the standard formulation and the checks
-that test it.</p>
+<p>The source is verbal; the display above gives the standard
+formulation, and the displays below give the checks that test it.</p>
 <h3 id="the-meaning-90">The meaning</h3>
 <p>Read the equation as a mirror at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Re</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">\operatorname{Re}(s)=1/2</annotation></semantics></math>.
@@ -21174,9 +21144,7 @@ governed by oscillations of one constrained size. The primes remain
 unpredictable one by one, but the hypothesis proposes a precise limit on
 how wild their collective deviation can be.</p>
 <h2 id="w094">094. Fermat’s Last Theorem</h2>
-<blockquote>
-<p><em>xⁿ+yⁿ=zⁿ has no positive integer solutions for n&gt;2</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mi>n</mi></msup><mo>+</mo><msup><mi>y</mi><mi>n</mi></msup><mo>=</mo><msup><mi>z</mi><mi>n</mi></msup><mo>,</mo><mspace width="0.222em"></mspace><mi>x</mi><mi>y</mi><mi>z</mi><mo>≠</mo><mn>0</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>n</mi><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x^{n}+y^{n}=z^{n},\ xyz\neq 0\ \Rightarrow\ n\le 2</annotation></semantics></math></p>
 <h3 id="the-wonder-93">The wonder</h3>
 <p>Nine plus sixteen is twenty-five: two squares can make a third, and
 multiplying by any square gives infinitely many such triples. Cubes give
@@ -21413,9 +21381,7 @@ needs a theory of the objects those operations generate. The equation
 was never the right object, and the right object was a curve whose
 existence the equation forbids.</p>
 <h2 id="w095">095. Modularity theorem</h2>
-<blockquote>
-<p><em>elliptic curves over ℚ ↔︎ modular forms</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo>,</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>L</mi><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo>,</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">modular</mtext><mo>,</mo><mspace width="0.222em"></mspace><mi>f</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">a modular form</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">L(E,s)=L(f,s)\quad(E\ \text{modular},\ f\ \text{a modular form})</annotation></semantics></math></p>
 <h3 id="the-wonder-94">The wonder</h3>
 <p>Count the points of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mi>y</mi><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>10</mn><mi>x</mi><mo>−</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">y^{2}+y=x^{3}-x^{2}-10x-20</annotation></semantics></math>
@@ -21654,9 +21620,7 @@ sequence arises from a modular form. What is ruled out is a curve whose
 arithmetic is not of this type. Numerical agreement never ruled it out;
 the proof did.</p>
 <h2 id="w096">096. Ramanujan partition congruences</h2>
-<blockquote>
-<p><em>p(5n+4) ≡ 0 (mod 5), etc.</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mi>n</mi><mo>+</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>≡</mo><mn>0</mn><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.222em"></mspace><mn>5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">p(5n+4)\equiv 0\ (\mathrm{mod}\ 5)</annotation></semantics></math></p>
 <h3 id="the-wonder-95">The wonder</h3>
 <p>The partitions of four are 4, 3 + 1, 2 + 2, 2 + 1 + 1 and 1 + 1 + 1 +
 1, so
@@ -21879,9 +21843,7 @@ belongs to the function, not the shapes being counted.</p>
 dimensions. It is also the hidden machinery of modern science,
 engineering, statistics, graphics and machine learning.</p>
 <h2 id="w097">097. Gaussian elimination</h2>
-<blockquote>
-<p><em>row operations ⇒ echelon form</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><msub><mi>E</mi><mi>k</mi></msub><mi>⋯</mi><msub><mi>E</mi><mn>1</mn></msub><mi>A</mi><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>U</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">upper triangular</mtext><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">U=E_k\cdots E_1 A\quad(U\ \text{upper triangular})</annotation></semantics></math></p>
 <h3 id="the-wonder-96">The wonder</h3>
 <p>Three equations in three unknowns can be solved by adding one
 equation to another until a variable disappears. That is a schoolroom
@@ -23195,9 +23157,7 @@ eigenvalues and a full set of eigenvectors. The equation asks which
 directions a map preserves, and the field decides whether an answer
 exists.</p>
 <h2 id="w103">103. Spectral theorem</h2>
-<blockquote>
-<p><em>self-adjoint operator ⇒ orthogonal eigenbasis</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><msup><mi>A</mi><mo>*</mo></msup><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>A</mi><mo>=</mo><mi>U</mi><mi>D</mi><msup><mi>U</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">A=A^{*}\ \Rightarrow\ A=U D U^{*}</annotation></semantics></math></p>
 <h3 id="the-wonder-102">The wonder</h3>
 <p>Set a rigid body spinning. It turns steadily about some axes and
 wobbles about others, and the steady axes are perpendicular to one
@@ -23427,9 +23387,7 @@ cannot have a complex eigenvalue, and cannot be short of eigenvectors.
 The orthonormal basis is not a convenient choice imposed on the
 operator; it is the structure the operator already has.</p>
 <h2 id="w104">104. Gram–Schmidt process</h2>
-<blockquote>
-<p><em>independent vectors ⇒ orthonormal basis</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">independent</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">{</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">orthonormal</mtext><mo>,</mo><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">span</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>q</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo><mo>=</mo><mrow><mi mathvariant="normal">span</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>v</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{v_i\}\ \text{independent}\ \Rightarrow\ \{q_i\}\ \text{orthonormal},\ \operatorname{span}\{q_i\}=\operatorname{span}\{v_i\}</annotation></semantics></math></p>
 <h3 id="the-wonder-103">The wonder</h3>
 <p>Finding the coordinate of a vector in a basis means solving a linear
 system. In an orthonormal basis there is nothing to solve: each
@@ -24602,9 +24560,7 @@ poor choice of perpendicular axes can be separated from the map’s
 genuine distortions. What remains after the coordinate changes is a
 short list of stretches.</p>
 <h2 id="w109">109. Principal component analysis</h2>
-<blockquote>
-<p><em>principal directions = eigenvectors of covariance</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>=</mo><mrow><mi mathvariant="normal">arg</mi><mo>&#8289;</mo></mrow><munder><mi mathvariant="normal">max</mi><mrow><mrow><mo stretchy="true" form="prefix">‖</mo><mi>v</mi><mo stretchy="true" form="postfix">‖</mo></mrow><mo>=</mo><mn>1</mn></mrow></munder><mrow><mi mathvariant="normal">Var</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mi>v</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">v_1=\arg\max_{\lVert v\rVert=1}\operatorname{Var}(Xv)</annotation></semantics></math></p>
 <h3 id="the-wonder-108">The wonder</h3>
 <p>A cloud of points in twenty dimensions cannot be seen, and a table of
 twenty columns cannot be read. One response is to ask for the direction
@@ -25361,10 +25317,7 @@ process that runs for arbitrarily many steps without computing more than
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
 matrices.</p>
 <h2 id="w112">112. Perron–Frobenius theorem</h2>
-<blockquote>
-<p><em>positive matrix ⇒ dominant positive
-eigenvalue/eigenvector</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>&gt;</mo><mn>0</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mi>!</mi><mspace width="0.167em"></mspace><mi>λ</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>v</mi><mo>&gt;</mo><mn>0</mn><mo>:</mo><mspace width="0.222em"></mspace><mi>A</mi><mi>v</mi><mo>=</mo><mi>λ</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">A&gt;0\ \Rightarrow\ \exists!\,\lambda&gt;0,\ v&gt;0:\ Av=\lambda v</annotation></semantics></math></p>
 <h3 id="the-wonder-111">The wonder</h3>
 <p>A positive matrix moves mass between components and scales it, but it
 never cancels a term or reverses a sign. That single restriction settles
@@ -25631,9 +25584,7 @@ objects and keep only the rules connecting them. Its answer is symmetry,
 structure and a remarkable ability to unify apparently unrelated
 problems.</p>
 <h2 id="w113">113. Group axioms</h2>
-<blockquote>
-<p><em>closure, associativity, identity, inverses</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mi>c</mi><mo>=</mo><mi>a</mi><mo stretchy="false" form="prefix">(</mo><mi>b</mi><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="1.0em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>e</mi><mo>:</mo><mi>e</mi><mi>a</mi><mo>=</mo><mi>a</mi><mi>e</mi><mo>=</mo><mi>a</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><msup><mi>a</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>:</mo><mi>a</mi><msup><mi>a</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>=</mo><mi>e</mi></mrow><annotation encoding="application/x-tex">(ab)c=a(bc),\quad\exists\,e:ea=ae=a,\quad\exists\,a^{-1}:aa^{-1}=e</annotation></semantics></math></p>
 <h3 id="the-wonder-112">The wonder</h3>
 <p>A definition is not usually a discovery. These four clauses look like
 the least interesting page of an algebra course, yet they are where
@@ -26120,9 +26071,7 @@ statements is where a large part of finite group theory lives. What it
 does settle is exact: a subgroup is a tile, and a group is tiled by any
 of its subgroups.</p>
 <h2 id="w115">115. Cayley’s theorem</h2>
-<blockquote>
-<p><em>every group ≅ a permutation group</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>↪</mo><msub><mi>S</mi><mrow><mo stretchy="false" form="prefix">|</mo><mi>G</mi><mo stretchy="false" form="prefix">|</mo></mrow></msub></mrow><annotation encoding="application/x-tex">G\hookrightarrow S_{|G|}</annotation></semantics></math></p>
 <h3 id="the-wonder-114">The wonder</h3>
 <p>A group of order 6 sits inside a group of order 720. A group of order
 1000 sits inside one of order 1000!, a number with 2568 digits. Cayley’s
@@ -26733,9 +26682,7 @@ partitions can be read modulo a prime. No insight into the
 multiplication is used, only the sizes of the pieces and the fact that
 each divides the whole.</p>
 <h2 id="w118">118. Sylow theorems</h2>
-<blockquote>
-<p><em>prime-power divisors ⇒ constrained subgroups</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>n</mi><mi>p</mi></msub><mo>≡</mo><mn>1</mn><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow><mspace width="0.222em"></mspace><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>n</mi><mi>p</mi></msub><mo>∣</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">n_p\equiv 1\ (\mathrm{mod}\ p),\quad n_p\mid m</annotation></semantics></math></p>
 <h3 id="the-wonder-117">The wonder</h3>
 <p>The converse of Lagrange’s theorem is false, and the smallest witness
 has order 12. The alternating group on four letters has no subgroup of
@@ -28015,10 +27962,7 @@ elements, only a choice of how to write one down, and different choices
 are related by an isomorphism. What looks like a family of objects
 indexed by a polynomial is a single object indexed by a prime power.</p>
 <h2 id="w123">123. Fundamental theorem of finite abelian groups</h2>
-<blockquote>
-<p><em>finite abelian groups decompose into cyclic prime-power
-pieces</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>≅</mo><msub><mi>C</mi><msub><mi>n</mi><mn>1</mn></msub></msub><mo>×</mo><mi>⋯</mi><mo>×</mo><msub><mi>C</mi><msub><mi>n</mi><mi>k</mi></msub></msub><mo>,</mo><mspace width="1.0em"></mspace><msub><mi>n</mi><mi>i</mi></msub><mo>=</mo><msubsup><mi>p</mi><mi>i</mi><msub><mi>a</mi><mi>i</mi></msub></msubsup></mrow><annotation encoding="application/x-tex">G\cong C_{n_1}\times\cdots\times C_{n_k},\quad n_i=p_i^{a_i}</annotation></semantics></math></p>
 <h3 id="the-wonder-122">The wonder</h3>
 <p>There are exactly six abelian groups of order
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>360</mn><annotation encoding="application/x-tex">360</annotation></semantics></math>,
@@ -28269,9 +28213,7 @@ taken apart; uniqueness says that nothing is lost, so the list of prime
 powers is a complete invariant. That is why the abelian theory ends with
 a list while the general theory has no comparable list.</p>
 <h2 id="w124">124. Galois theory</h2>
-<blockquote>
-<p><em>polynomial roots ↔︎ symmetry group</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mrow><mi mathvariant="normal">Gal</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mi>/</mi><mi>K</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">|</mo><mo>=</mo><mo stretchy="false" form="prefix">[</mo><mi>L</mi><mo>:</mo><mi>K</mi><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">|\operatorname{Gal}(L/K)|=[L:K]</annotation></semantics></math></p>
 <h3 id="the-wonder-123">The wonder</h3>
 <p>The polynomial
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">x^{3}-2</annotation></semantics></math>
@@ -28523,9 +28465,7 @@ decision procedure rather than a method of solution, which is why the
 insolubility of the quintic became a theorem rather than a
 suspicion.</p>
 <h2 id="w125">125. Abel–Ruffini theorem</h2>
-<blockquote>
-<p><em>no general radicals formula for degree ≥5</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="normal">no solution in radicals for </mtext><mspace width="0.333em"></mspace></mrow><mi>n</mi><mo>≥</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\text{no solution in radicals for } n\ge 5</annotation></semantics></math></p>
 <h3 id="the-wonder-124">The wonder</h3>
 <p>For three centuries a formula was the standard of a solved problem.
 Cubics had one, quartics had one, and the fifth degree was expected to
@@ -28735,9 +28675,7 @@ in a tower of radical extensions of the coefficient field. That boundary
 is exact: the impossibility belongs to a group of order 120, not to a
 limit of patience.</p>
 <h2 id="w126">126. Representation theory</h2>
-<blockquote>
-<p><em>group elements ↦ matrices</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>:</mo><mi>G</mi><mo>→</mo><mi>G</mi><mi>L</mi><mo stretchy="false" form="prefix">(</mo><mi>V</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\rho:G\to GL(V)</annotation></semantics></math></p>
 <h3 id="the-wonder-125">The wonder</h3>
 <p>Turn an equilateral triangle by a third of a turn. The triangle
 returns to itself, and so does the plane, but no point of the plane
@@ -28957,9 +28895,7 @@ have degree one. What the matrices see is not a shadow of the group but
 a linear record of it, and the record is what makes symmetry
 computable.</p>
 <h2 id="w127">127. Lie groups and Lie algebras</h2>
-<blockquote>
-<p><em>continuous symmetries ↔︎ infinitesimal generators</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mi>X</mi><mi>Y</mi><mo>−</mo><mi>Y</mi><mi>X</mi></mrow><annotation encoding="application/x-tex">[X,Y]=XY-YX</annotation></semantics></math></p>
 <h3 id="the-wonder-126">The wonder</h3>
 <p>A circle has a symmetry for every angle, and there are as many of
 those as there are real numbers. A finite group can be written out in a
@@ -29141,10 +29077,7 @@ share an algebra and differ by a double cover, so the continuous data
 determine the group only up to that discrete ambiguity. Everything
 smooth is captured; the topology is what remains.</p>
 <h2 id="w128">128. Yoneda lemma</h2>
-<blockquote>
-<p><em>an object is determined by its maps to or from all other
-objects</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">Nat</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">Hom</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>−</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mi>F</mi><mo stretchy="false" form="postfix">)</mo><mo>≅</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\operatorname{Nat}(\operatorname{Hom}(A,-),F)\cong F(A)</annotation></semantics></math></p>
 <h3 id="the-wonder-127">The wonder</h3>
 <p>Most mathematics identifies an object by its internal ingredients. A
 group has an operation; a topological space has open sets; a vector
@@ -29160,9 +29093,9 @@ isomorphic.</p>
 <p>The imported statement is deliberately verbal. Its standard formal
 form mentions categories, set-valued functors and natural
 transformations, and it has both covariant and contravariant versions.
-Replacing this entry’s proposition with one of those formulae would
-choose a notation-heavy orientation not present in the source. The
-mathematical content can be stated without that choice.</p>
+The display above adopts one of those formulae, in the covariant form;
+the prose that follows keeps the notation-free statement, which does not
+choose an orientation.</p>
 <p>Fix an object
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.
 For every object
@@ -29556,9 +29489,7 @@ survives the cancellation is a count of holes, which is why bending
 cannot alter it and why the same subtraction reappears inside the
 curvature theorem.</p>
 <h2 id="w130">130. Gauss’s Theorema Egregium</h2>
-<blockquote>
-<p><em>Gaussian curvature is intrinsic</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">determined by</mtext><mspace width="0.222em"></mspace><mi>E</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>F</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>G</mi></mrow><annotation encoding="application/x-tex">K\ \text{determined by}\ E,\ F,\ G</annotation></semantics></math></p>
 <h3 id="the-wonder-129">The wonder</h3>
 <p>A sheet of paper is flat, and it stays flat in the only sense a
 printer cares about: you can roll it into a cylinder or twist it into a
@@ -29975,9 +29906,7 @@ characteristic is zero, which is why the torus can be drawn as a flat
 parallelogram and the sphere cannot be flattened at all. The theorem
 turns a local measurement into a census.</p>
 <h2 id="w132">132. Jordan curve theorem</h2>
-<blockquote>
-<p><em>simple closed curve ⇒ inside + outside</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>:</mo><msup><mi>S</mi><mn>1</mn></msup><mo>↪</mo><msup><mi mathvariant="double-struck">ℝ</mi><mn>2</mn></msup><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><msup><mi mathvariant="double-struck">ℝ</mi><mn>2</mn></msup><mo>\</mo><mi>γ</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>S</mi><mn>1</mn></msup><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">has two components</mtext></mrow><annotation encoding="application/x-tex">\gamma:S^{1}\hookrightarrow\mathbb{R}^{2}\ \Rightarrow\ \mathbb{R}^{2}\setminus\gamma(S^{1})\ \text{has two components}</annotation></semantics></math></p>
 <h3 id="the-wonder-131">The wonder</h3>
 <p>Lay a loop of string on a table, close it, and do not let it cross
 itself. The loop has an inside and an outside, and no one who has looked
@@ -30341,9 +30270,7 @@ change in the map moves them far. Existence and computability are
 different questions, and this is one of the cleanest places to see the
 difference.</p>
 <h2 id="w134">134. Borsuk–Ulam theorem</h2>
-<blockquote>
-<p><em>continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>:</mo><msup><mi>S</mi><mi>n</mi></msup><mo>→</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>n</mi></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">continuous</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>x</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">f:S^{n}\to\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ \exists\,x:\ f(x)=f(-x)</annotation></semantics></math></p>
 <h3 id="the-wonder-133">The wonder</h3>
 <p>At every point of the earth’s surface record two numbers, temperature
 and pressure. However the weather is arranged, some pair of antipodal
@@ -30541,10 +30468,7 @@ admits no continuous odd map to the sphere of dimension
 and that single negative fact implies a fixed point for every continuous
 self-map of a ball.</p>
 <h2 id="w135">135. Hairy-ball theorem</h2>
-<blockquote>
-<p><em>no nowhere-zero continuous tangent vector field on
-even-dimensional spheres</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∄</mi><mspace width="0.167em"></mspace><mi>v</mi><mo>:</mo><msup><mi>S</mi><mn>2</mn></msup><mo>→</mo><mi>T</mi><msup><mi>S</mi><mn>2</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">continuous, nowhere zero</mtext></mrow><annotation encoding="application/x-tex">\nexists\,v:S^{2}\to TS^{2}\ \text{continuous, nowhere zero}</annotation></semantics></math></p>
 <h3 id="the-wonder-134">The wonder</h3>
 <p>Weather maps draw wind as a field of arrows lying flat against the
 Earth. Wherever you look, the arrow points along the ground and never
@@ -30723,9 +30647,7 @@ that the count of zeros is fixed before any combing begins. The cowlick
 is not a failure of technique; it is the sphere reporting its own Euler
 characteristic.</p>
 <h2 id="w136">136. Invariance of domain</h2>
-<blockquote>
-<p><em>continuous injective map U⊂ℝⁿ→ℝⁿ is open</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>⊆</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>n</mi></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">open</mtext><mo>,</mo><mspace width="0.222em"></mspace><mi>f</mi><mo>:</mo><mi>U</mi><mo>↪</mo><msup><mi mathvariant="double-struck">ℝ</mi><mi>n</mi></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">continuous</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>U</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">open</mtext></mrow><annotation encoding="application/x-tex">U\subseteq\mathbb{R}^{n}\ \text{open},\ f:U\hookrightarrow\mathbb{R}^{n}\ \text{continuous}\ \Rightarrow\ f(U)\ \text{open}</annotation></semantics></math></p>
 <h3 id="the-wonder-135">The wonder</h3>
 <p>Continuity is cheap. A continuous curve can fill a square: Peano’s
 construction sends the unit interval onto the whole unit square.
@@ -31898,9 +31820,7 @@ boundary term, so it is blind to every change in the interior that
 leaves the boundary alone. Flux through a closed surface is zero; a curl
 has no divergence; a loop integral of a gradient vanishes.</p>
 <h2 id="w142">142. Knot invariants</h2>
-<blockquote>
-<p><em>knot → algebraic or polynomial data</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>∼</mo><msup><mi>K</mi><mo>′</mo></msup><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><msub><mi>V</mi><mi>K</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>V</mi><msup><mi>K</mi><mo>′</mo></msup></msub><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">K\sim K&#39;\ \Rightarrow\ V_K(t)=V_{K&#39;}(t)</annotation></semantics></math></p>
 <h3 id="the-wonder-141">The wonder</h3>
 <p>A knot has no marked point and no preferred direction, so nothing
 about it can be measured directly. Pull here, slacken there, and the
@@ -32065,10 +31985,7 @@ a Laurent polynomial, and a polynomial’s failure to separate two knots
 becomes a question in its own right rather than a defect of the
 method.</p>
 <h2 id="w143">143. Classification of surfaces</h2>
-<blockquote>
-<p><em>closed surfaces = sphere with handles or nonorientable
-analogues</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Σ</mi><mo>≅</mo><mrow><mtext mathvariant="normal">sphere with </mtext><mspace width="0.333em"></mspace></mrow><mi>g</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> handles or </mtext><mspace width="0.333em"></mspace></mrow><mi>k</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> crosscaps</mtext></mrow></mrow><annotation encoding="application/x-tex">\Sigma\cong\text{sphere with } g \text{ handles or } k \text{ crosscaps}</annotation></semantics></math></p>
 <h3 id="the-wonder-142">The wonder</h3>
 <p>A teacup and a doughnut are the same object to a topologist. Less
 often said is that the doughnut exhausts its category: every closed
@@ -32262,9 +32179,7 @@ Every wild embedding and every crumpled picture is a disguise over one
 entry in the list, and the disguise is invisible to any continuous
 map.</p>
 <h2 id="w144">144. Poincaré conjecture and Ricci flow</h2>
-<blockquote>
-<p><em>simply connected closed 3-manifold ⇒ 3-sphere</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>π</mi><mn>1</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>M</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">closed</mtext><mo>,</mo><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">dim</mi><mo>&#8289;</mo></mrow><mi>M</mi><mo>=</mo><mn>3</mn><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>M</mi><mo>≅</mo><msup><mi>S</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\pi_1(M)=1,\ M\ \text{closed},\ \dim M=3\ \Rightarrow\ M\cong S^{3}</annotation></semantics></math></p>
 <h3 id="the-wonder-143">The wonder</h3>
 <p>In two dimensions the question is easy and old: a closed surface on
 which every loop shrinks to a point is a sphere. In three dimensions it
@@ -33499,9 +33414,7 @@ shape that survives averaging when the variance is finite, which is a
 precise condition and a narrow one. Its authority comes from that
 theorem, and it stops where the theorem’s hypotheses stop.</p>
 <h2 id="w152">152. Law of large numbers</h2>
-<blockquote>
-<p><em>sample mean → expected value</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">|</mo><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mi>n</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>&gt;</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">P\left(\left|\bar X_n-\mu\right|&gt;\varepsilon\right)\to 0</annotation></semantics></math></p>
 <h3 id="the-wonder-151">The wonder</h3>
 <p>Ten thousand tosses of a fair coin should produce about five thousand
 heads, and a proportion close to one half. Nothing in the coin arranges
@@ -33698,9 +33611,7 @@ the sequence stays as random as ever. It prices precision at four times
 the data for twice the accuracy, and it fails completely when the mean
 does not exist. Both follow from the same calculation.</p>
 <h2 id="w153">153. Central limit theorem</h2>
-<blockquote>
-<p><em>normalised sums ⇒ Gaussian distribution</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><msub><mi>S</mi><mi>n</mi></msub><mo>−</mo><mi>n</mi><mi>μ</mi></mrow><mrow><mi>σ</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>⇒</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\frac{S_n-n\mu}{\sigma\sqrt{n}}\Rightarrow N(0,1)</annotation></semantics></math></p>
 <h3 id="the-wonder-152">The wonder</h3>
 <p>Roll one die and the histogram of its faces is flat. Roll ten dice
 and the histogram of the total has a hump. Roll a hundred and the
@@ -34379,9 +34290,7 @@ around the quadratic variation, because the derivative that classical
 analysis assumes does not exist here and the square of the increment
 does.</p>
 <h2 id="w156">156. Jensen’s inequality</h2>
-<blockquote>
-<p><em>φ(E[X]) ≤ E[φ(X)] for convex φ</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>φ</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">convex</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>φ</mi><mo stretchy="false" form="prefix">(</mo><mi mathvariant="double-struck">𝔼</mi><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi mathvariant="double-struck">𝔼</mi><mi>φ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\varphi\ \text{convex}\ \Rightarrow\ \varphi(\mathbb{E}X)\le\mathbb{E}\varphi(X)</annotation></semantics></math></p>
 <h3 id="the-wonder-155">The wonder</h3>
 <p>The numbers 1 and 3 have average 2, and the average of their squares
 is 5, which is larger than 4. Squaring after averaging and averaging
@@ -35084,9 +34993,7 @@ to capture. Where that gap closes, the distribution has been pushed into
 its worst possible shape, and no further argument will improve the
 guarantee.</p>
 <h2 id="w159">159. Chernoff bounds</h2>
-<blockquote>
-<p><em>tail probabilities ≤ exponentially small bounds</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>S</mi><mi>n</mi></msub><mo>≥</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mrow><mi mathvariant="normal">exp</mi><mo>&#8289;</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><munder><mi mathvariant="normal">sup</mi><mrow><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow></munder><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mi>a</mi><mo>−</mo><mi mathvariant="normal">log</mi><mi mathvariant="double-struck">𝔼</mi><msup><mi>e</mi><mrow><mi>t</mi><msub><mi>S</mi><mi>n</mi></msub></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(S_n\ge a)\le\exp\left(-\sup_{t&gt;0}\left(ta-\log\mathbb{E}e^{tS_n}\right)\right)</annotation></semantics></math></p>
 <h3 id="the-wonder-158">The wonder</h3>
 <p>A thousand fair coins land heads six hundred times with probability
 about one part in seven billion. Told only the variance, Chebyshev’s
@@ -36118,9 +36025,7 @@ governs events is not the same as asking the reverse, and the gap
 between the two numbers is where practical judgements about models are
 made.</p>
 <h2 id="w164">164. Shannon source-coding theorem</h2>
-<blockquote>
-<p><em>best average code length ≈ entropy</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mi mathvariant="double-struck">𝔼</mi><mspace width="0.167em"></mspace><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>&lt;</mo><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">H(X)\le\mathbb{E}\,\ell(X)&lt;H(X)+1</annotation></semantics></math></p>
 <h3 id="the-wonder-163">The wonder</h3>
 <p>Run a compressor over a text file and the size falls. Push harder,
 with a larger window and a better model, and it falls further, until at
@@ -37115,9 +37020,7 @@ transfer function vanishes, the loss is real: multiplying by zero
 destroys information, and no inverse transform can restore what the room
 never recorded.</p>
 <h2 id="w169">169. Fast Fourier transform</h2>
-<blockquote>
-<p><em>DFT in O(n log n) rather than O(n²)</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>k</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></munderover><msub><mi>x</mi><mi>j</mi></msub><mspace width="0.167em"></mspace><msup><mi>ω</mi><mrow><mi>j</mi><mi>k</mi></mrow></msup><mo>,</mo><mspace width="1.0em"></mspace><mi>ω</mi><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>π</mi><mi>i</mi><mi>/</mi><mi>n</mi></mrow></msup></mrow><annotation encoding="application/x-tex">X_k=\sum_{j=0}^{n-1}x_j\,\omega^{jk},\quad\omega=e^{-2\pi i/n}</annotation></semantics></math></p>
 <h3 id="the-wonder-168">The wonder</h3>
 <p>A million samples transformed by the definition cost a million
 million multiply-adds. The same job by the fast transform costs about
@@ -37368,9 +37271,7 @@ stages of a recursion, and the description is where the cost lived. A
 cost belongs to a route, not a destination, and factoring one matrix
 into many sparse ones is what the insight consists of.</p>
 <h2 id="w170">170. Turing machine</h2>
-<blockquote>
-<p><em>finite control + tape + read/write head</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>:</mo><mi>Q</mi><mo>×</mo><mi mathvariant="normal">Γ</mi><mo>→</mo><mi>Q</mi><mo>×</mo><mi mathvariant="normal">Γ</mi><mo>×</mo><mo stretchy="false" form="prefix">{</mo><mi>L</mi><mo>,</mo><mi>R</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\delta:Q\times\Gamma\to Q\times\Gamma\times\{L,R\}</annotation></semantics></math></p>
 <h3 id="the-wonder-169">The wonder</h3>
 <p>The machine has no arithmetic. It reads the symbol under its head,
 replaces it, moves one square, and changes state. That is the whole
@@ -37541,9 +37442,7 @@ simulated, that quantifier covers them too. The simplicity is not a
 limitation; it is the condition under which the model can carry a proof
 about computation in general.</p>
 <h2 id="w171">171. Church–Turing thesis</h2>
-<blockquote>
-<p><em>effectively calculable ≈ Turing-computable</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">effectively calculable</mtext><mspace width="0.222em"></mspace><mo>≈</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">Turing computable</mtext></mrow><annotation encoding="application/x-tex">\text{effectively calculable}\ \approx\ \text{Turing computable}</annotation></semantics></math></p>
 <h3 id="the-wonder-170">The wonder</h3>
 <p>Before an algorithm can fail, someone must say what counts as an
 algorithm. “A method that can be carried out by following rules” sounds
@@ -37667,9 +37566,7 @@ computers. Its real work is quieter. It tells us when an everyday demand
 for a method has become a mathematical claim about algorithms, and
 therefore when a proof of impossibility can answer it.</p>
 <h2 id="w172">172. Halting problem</h2>
-<blockquote>
-<p><em>No algorithm decides for every program whether it halts</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>∄</mi><mspace width="0.167em"></mspace><mi>H</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">deciding</mtext><mspace width="0.222em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>↓</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">for all</mtext><mspace width="0.222em"></mspace><mi>P</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>x</mi></mrow><annotation encoding="application/x-tex">\nexists\,H\ \text{deciding}\ P(x)\downarrow\ \text{for all}\ P,\ x</annotation></semantics></math></p>
 <h3 id="the-wonder-171">The wonder</h3>
 <p>Write a program that tests the even numbers above two in order and
 stops at the first one that is not a sum of two primes. Nobody knows
@@ -37858,10 +37755,7 @@ out. What cannot exist is a method that answers for all programs in
 advance. The boundary runs between the individual case, which has an
 answer, and the general question, which has none.</p>
 <h2 id="w173">173. Gödel’s first incompleteness theorem</h2>
-<blockquote>
-<p><em>sufficiently strong consistent formal system ⇒ true statements
-unprovable within it</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">consistent, recursive</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>φ</mi><mo>:</mo><mspace width="0.222em"></mspace><mi>T</mi><mo>⊬</mo><mi>φ</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>T</mi><mo>⊬</mo><mo>¬</mo><mi>φ</mi></mrow><annotation encoding="application/x-tex">T\ \text{consistent, recursive}\ \Rightarrow\ \exists\,\varphi:\ T\nvdash\varphi,\ T\nvdash\neg\varphi</annotation></semantics></math></p>
 <h3 id="the-wonder-172">The wonder</h3>
 <p>“This sentence is not provable.” The liar paradox is old and never
 troubled mathematics, because a sentence about words is not a sentence
@@ -38091,9 +37985,7 @@ the integers have definite properties, and
 has a definite truth value in them. What fails is the certificate, since
 no fixed set of rules can certify every truth of arithmetic.</p>
 <h2 id="w174">174. Gödel’s second incompleteness theorem</h2>
-<blockquote>
-<p><em>such a system cannot generally prove its own consistency</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">consistent</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mi>T</mi><mo>⊬</mo><mrow><mi mathvariant="normal">Con</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T\ \text{consistent}\ \Rightarrow\ T\nvdash\operatorname{Con}(T)</annotation></semantics></math></p>
 <h3 id="the-wonder-173">The wonder</h3>
 <p>Hilbert’s programme asked for a proof that mathematics will never
 contradict itself, using only methods no one could doubt: finite
@@ -38357,9 +38249,7 @@ only by a theory that assumes something
 cannot prove. The result concerns the direction of justification, not
 the reliability of the integers.</p>
 <h2 id="w175">175. Kolmogorov complexity</h2>
-<blockquote>
-<p><em>K(x)=length of shortest program producing x</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>:</mo><mi>U</mi><mo stretchy="false" form="prefix">(</mo><mi>p</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>x</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">K(x)=\min\{\ell(p):U(p)=x\}</annotation></semantics></math></p>
 <h3 id="the-wonder-174">The wonder</h3>
 <p>Take a thousand zeros. Take the string that a thousand coin tosses
 produce. They have the same length and nothing else in common. A
@@ -38821,9 +38711,7 @@ forms reveal a startling fact: deterministic rules can generate
 turbulence, fractals and behaviour that is effectively
 unpredictable.</p>
 <h2 id="w177">177. Picard–Lindelöf theorem</h2>
-<blockquote>
-<p><em>Lipschitz conditions ⇒ local existence and uniqueness</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo>,</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="0.222em"></mspace><mi>f</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">Lipschitz</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mi>!</mi><mspace width="0.167em"></mspace><mi>x</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="0.222em"></mspace><mi>x</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>x</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\dot x=f(t,x),\ f\ \text{Lipschitz}\ \Rightarrow\ \exists!\,x(t),\ x(t_0)=x_0</annotation></semantics></math></p>
 <h3 id="the-wonder-176">The wonder</h3>
 <p>Two curves leave the origin at the same instant and obey the same
 rule. One stays at zero for ever. The other stays at zero until that
@@ -42066,9 +41954,7 @@ open is not its definition but its local geometry: the boundary
 separates the plane, and nobody has settled whether it does so at every
 scale in the manner a curve would.</p>
 <h2 id="w192">192. KAM theorem</h2>
-<blockquote>
-<p><em>many invariant tori survive small perturbations</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mo>=</mo><msub><mi>H</mi><mn>0</mn></msub><mo>+</mo><mi>ϵ</mi><msub><mi>H</mi><mn>1</mn></msub><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mtext mathvariant="normal">most invariant tori survive</mtext></mrow><annotation encoding="application/x-tex">H=H_0+\epsilon H_1\ \Rightarrow\ \text{most invariant tori survive}</annotation></semantics></math></p>
 <h3 id="the-wonder-191">The wonder</h3>
 <p>Perturbation theory in celestial mechanics ran into a wall in the
 nineteenth century. The series that should correct an orbit for the pull
@@ -42737,9 +42623,7 @@ what an inverse-square force looks like when it is seen through periods
 and distances. Two observable numbers carry the shape of the interaction
 that produced them.</p>
 <h2 id="w196">196. Conservation of energy</h2>
-<blockquote>
-<p><em>total energy = constant in an isolated system</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>E</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{dE}{dt}=0</annotation></semantics></math></p>
 <h3 id="the-wonder-195">The wonder</h3>
 <p>A pendulum set swinging in a closed room slows and stops. Nothing has
 left the room. The motion has not been destroyed so much as dispersed,
@@ -42969,9 +42853,7 @@ motion of its exhaust. What cannot happen is a change in the total from
 inside the system, and the reason is a symmetry rather than a force: the
 laws do not care where the system is.</p>
 <h2 id="w198">198. Conservation of angular momentum</h2>
-<blockquote>
-<p><em>L = constant</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>L</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\frac{dL}{dt}=0</annotation></semantics></math></p>
 <h3 id="the-wonder-197">The wonder</h3>
 <p>A skater draws her arms in and spins faster. Nothing pushed her and
 nothing touched her, yet her rotation rate rose from two radians per
@@ -43767,9 +43649,7 @@ to a flow on a space with a preserved area. Energy conservation then
 stops being an extra fact about the world and becomes a property of the
 flow, visible in the level sets of a single function.</p>
 <h2 id="w202">202. Noether’s theorem</h2>
-<blockquote>
-<p><em>continuous symmetry ⇒ conserved quantity</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mi>S</mi><mo>=</mo><mn>0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">under a continuous symmetry</mtext><mspace width="0.222em"></mspace><mo>⇒</mo><mspace width="0.222em"></mspace><mo>∃</mo><mspace width="0.167em"></mspace><mi>J</mi><mo>:</mo><mspace width="0.222em"></mspace><mfrac><mrow><mi>d</mi><mi>J</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\delta S=0\ \text{under a continuous symmetry}\ \Rightarrow\ \exists\,J:\ \frac{dJ}{dt}=0</annotation></semantics></math></p>
 <h3 id="the-wonder-201">The wonder</h3>
 <p>Energy, momentum and angular momentum can look like separate entries
 in a ledger. One is associated with motion through time, one with motion
@@ -46043,9 +45923,7 @@ the Pythagorean relation of spacetime, and its minus sign is what allows
 a particle with no mass to carry both energy and momentum. Nothing in it
 depends on what the particle is made of.</p>
 <h2 id="w214">214. Equivalence principle</h2>
-<blockquote>
-<p><em>locally, uniform acceleration ≈ uniform gravity</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>m</mi><mi>i</mi></msub><mo>=</mo><msub><mi>m</mi><mi>g</mi></msub></mrow><annotation encoding="application/x-tex">m_i=m_g</annotation></semantics></math></p>
 <h3 id="the-wonder-213">The wonder</h3>
 <p>Inside a freely falling lift, a released pen hangs where it was
 released. Gravity has not been switched off; the floor is falling at the
@@ -46802,10 +46680,7 @@ mark where general relativity breaks. It marks where the older
 description of gravity can no longer be patched up, which is a different
 and more useful statement.</p>
 <h2 id="w218">218. Gravitational time dilation</h2>
-<blockquote>
-<p><em>clocks deeper in gravity run slower relative to distant
-clocks</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>τ</mi><mo>=</mo><msqrt><mrow><mn>1</mn><mo>−</mo><mfrac><msub><mi>r</mi><mi>s</mi></msub><mi>r</mi></mfrac></mrow></msqrt><mspace width="0.222em"></mspace><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta\tau=\sqrt{1-\frac{r_s}{r}}\ \Delta t</annotation></semantics></math></p>
 <h3 id="the-wonder-217">The wonder</h3>
 <p>Put one clock on the floor and an identical one on a table a metre
 above it. Leave them for a year. They disagree by about three
@@ -46816,11 +46691,11 @@ statement. The effect is largest where gravity is strongest, but it
 never switches off, and clocks separated by a few centimetres can now
 resolve it.</p>
 <h3 id="the-expression-217">The expression</h3>
-<p>The canonical expression is a verbal proposition, not a formula, and
-it needs a metric before it can be calculated. Stated carefully: for
-observers held at fixed position in a stationary field, the ratio of
-their proper times between two events is the square root of the ratio of
-the
+<p>The imported source is a verbal proposition; the display above is the
+stationary-field form, and it needs a metric before it can be
+calculated. Stated carefully: for observers held at fixed position in a
+stationary field, the ratio of their proper times between two events is
+the square root of the ratio of the
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>g</mi><mrow><mi>t</mi><mi>t</mi></mrow></msub><annotation encoding="application/x-tex">g_{tt}</annotation></semantics></math>
 components of the metric at their two locations. In the Schwarzschild
 geometry this becomes</p>
@@ -46980,9 +46855,7 @@ either clock to have, which is why the effect is invisible to each
 observer locally and unmistakable when the readings are brought back
 together.</p>
 <h2 id="w219">219. Gravitational waves</h2>
-<blockquote>
-<p><em>ripples in spacetime curvature propagate at c</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>□</mo><mspace width="0.167em"></mspace><msub><mover><mi>h</mi><mo accent="true">‾</mo></mover><mrow><mi>μ</mi><mi>ν</mi></mrow></msub><mo>=</mo><mi>−</mi><mfrac><mrow><mn>16</mn><mi>π</mi><mi>G</mi></mrow><msup><mi>c</mi><mn>4</mn></msup></mfrac><msub><mi>T</mi><mrow><mi>μ</mi><mi>ν</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\Box\,\bar h_{\mu\nu}=-\frac{16\pi G}{c^{4}}T_{\mu\nu}</annotation></semantics></math></p>
 <h3 id="the-wonder-218">The wonder</h3>
 <p>On 14 September 2015 two detectors three thousand kilometres apart
 recorded the same waveform seven milliseconds apart. The signal was a
@@ -49477,10 +49350,7 @@ stories illustrate a fact that the algebra states exactly, and the
 algebra is what survives when the illustrations are replaced by better
 experiments.</p>
 <h2 id="w232">232. Pauli exclusion principle</h2>
-<blockquote>
-<p><em>no two identical fermions share the same complete quantum
-state</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ψ</mi><mo stretchy="false" form="prefix">(</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo>,</mo><mi>…</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi mathvariant="normal">Ψ</mi><mo stretchy="false" form="prefix">(</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>j</mi></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><mi>…</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Psi(\ldots,x_i,\ldots,x_j,\ldots)=-\Psi(\ldots,x_j,\ldots,x_i,\ldots)</annotation></semantics></math></p>
 <h3 id="the-wonder-231">The wonder</h3>
 <p>Carbon has six electrons. Two fill the lowest orbital, and the
 remaining four occupy the second shell and give carbon its four bonds.
@@ -49702,9 +49572,7 @@ and
 appears in its statement. Yet the sign is enough to give matter its
 volume, to arrange the elements in rows and to hold up a star.</p>
 <h2 id="w233">233. Spin–statistics theorem</h2>
-<blockquote>
-<p><em>integer spin ⇒ bosons; half-integer spin ⇒ fermions</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">exchange phase</mtext><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mrow><mn>2</mn><mi>s</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\text{exchange phase}=(-1)^{2s}</annotation></semantics></math></p>
 <h3 id="the-wonder-232">The wonder</h3>
 <p>Spin is angular momentum, measured in units of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℏ</mi><annotation encoding="application/x-tex">\hbar</annotation></semantics></math>
@@ -49719,9 +49587,10 @@ cannot be a boson, and a particle of integer spin cannot be a fermion.
 The connection is not an extra assumption; it is a consistency
 condition.</p>
 <h3 id="the-expression-232">The expression</h3>
-<p>The expression is a verbal proposition with two implications: integer
-spin implies bosonic statistics, and half-integer spin implies fermionic
-statistics. It is a theorem of relativistic quantum field theory, not a
+<p>The imported source is a verbal proposition with two implications:
+integer spin implies bosonic statistics, and half-integer spin implies
+fermionic statistics. The display above writes both as a single exchange
+phase. It is a theorem of relativistic quantum field theory, not a
 definition, although every known particle conforms to it.</p>
 <p>The assumptions belong in the statement. Spacetime is
 four-dimensional Minkowski space. The theory is Lorentz invariant, its
@@ -50084,9 +49953,7 @@ density leave almost no freedom, and the little that remains — the
 dimension of the gamma matrices, the number of components, the sign of
 the energy — is where the new physics lives.</p>
 <h2 id="w235">235. Antimatter prediction</h2>
-<blockquote>
-<p><em>negative-energy solutions ⇒ antiparticles</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>±</mi><msqrt><mrow><msup><mi>p</mi><mn>2</mn></msup><msup><mi>c</mi><mn>2</mn></msup><mo>+</mo><msup><mi>m</mi><mn>2</mn></msup><msup><mi>c</mi><mn>4</mn></msup></mrow></msqrt></mrow><annotation encoding="application/x-tex">E=\pm\sqrt{p^{2}c^{2}+m^{2}c^{4}}</annotation></semantics></math></p>
 <h3 id="the-wonder-234">The wonder</h3>
 <p>An equation written for the electron turned out to describe a
 particle that had never been seen. The Dirac equation of 1928 gave the
@@ -50467,9 +50334,7 @@ computed by adding a phase for every route, and the routes that survive
 are those whose phases agree. The classical path is not privileged by
 nature; it is selected by interference.</p>
 <h2 id="w237">237. Bell’s theorem</h2>
-<blockquote>
-<p><em>quantum correlations can violate Bell inequalities</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><msup><mi>b</mi><mo>′</mo></msup><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>a</mi><mo>′</mo></msup><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>−</mo><mi>E</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>a</mi><mo>′</mo></msup><mo>,</mo><msup><mi>b</mi><mo>′</mo></msup><mo stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\left|E(a,b)+E(a,b&#39;)+E(a&#39;,b)-E(a&#39;,b&#39;)\right|\le 2</annotation></semantics></math></p>
 <h3 id="the-wonder-236">The wonder</h3>
 <p>Two particles can be prepared together and then sent far apart.
 Measure one along a chosen direction; measure the other along another.
@@ -50867,9 +50732,7 @@ the mass gap follow from that self-reference, and so does the weakening
 of the interaction at short distances. One quadratic product, two
 regimes, and a definition that has outrun its own proof.</p>
 <h2 id="w239">239. Higgs mechanism</h2>
-<blockquote>
-<p><em>spontaneous symmetry breaking + Higgs field ⇒ masses</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>g</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">⟨</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">⟩</mo></mrow><annotation encoding="application/x-tex">M=g\,\langle\phi\rangle</annotation></semantics></math></p>
 <h3 id="the-wonder-238">The wonder</h3>
 <p>A gauge symmetry forbids mass. The photon is massless because a term
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>m</mi><mn>2</mn></msup><msub><mi>A</mi><mi>μ</mi></msub><msup><mi>A</mi><mi>μ</mi></msup></mrow><annotation encoding="application/x-tex">m^2A_\mu A^\mu</annotation></semantics></math>
@@ -51626,9 +51489,7 @@ law’s enthalpy and the second law’s entropy term.</p>
 which way a process may go. Reverse every sign in it and it remains
 true. That indifference is exactly what the second law breaks.</p>
 <h2 id="w243">243. Second law of thermodynamics</h2>
-<blockquote>
-<p><em>ΔS ≥ 0 for an isolated system</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>S</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\Delta S\ge 0</annotation></semantics></math></p>
 <h3 id="the-wonder-242">The wonder</h3>
 <p>Newton’s laws run equally well backwards. A film of two billiard
 balls colliding looks plausible played in reverse, and so does a film of
@@ -51642,13 +51503,13 @@ statement about counts, and counts are where the asymmetry lives. Seeing
 how reversible mechanics plus an enormous number of particles produces
 irreversible thermodynamics is the whole argument.</p>
 <h3 id="the-expression-242">The expression</h3>
-<p>The expression is a verbal proposition: an inequality quantifying
-over systems, processes and times. For any isolated system, the entropy
-of its final equilibrium state is never less than the entropy of its
-initial state. “Isolated” means that no heat, no work and no matter
-cross the boundary. Equality holds for a reversible process, the
-inequality is strict for an irreversible one, and a decrease is
-excluded.</p>
+<p>The imported source is a verbal proposition: an inequality
+quantifying over systems, processes and times. The display above states
+it in symbols. For any isolated system, the entropy of its final
+equilibrium state is never less than the entropy of its initial state.
+“Isolated” means that no heat, no work and no matter cross the boundary.
+Equality holds for a reversible process, the inequality is strict for an
+irreversible one, and a decrease is excluded.</p>
 <p>It is not a theorem of mechanics, and it is not an identity. It is an
 empirical law, derivable from statistical assumptions about initial
 conditions and about the size of the system, but not from Newton’s
@@ -52615,9 +52476,7 @@ and
 to ten digits, the quantum has already been at work in the object
 measured.</p>
 <h2 id="w248">248. Fluctuation–dissipation theorem</h2>
-<blockquote>
-<p><em>equilibrium fluctuations ↔︎ linear response</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">Re</mi><mo>&#8289;</mo></mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)</annotation></semantics></math></p>
 <h3 id="the-wonder-247">The wonder</h3>
 <p>A glass bead held in a laser trap, sitting in water left alone for an
 hour, wanders by about two nanometres. Nothing is driving it. The
@@ -53518,9 +53377,7 @@ at the fidelity of copying, and it declines to say what will be found
 there. That division of labour is the reason it survives in fields that
 share nothing but the shape of their data.</p>
 <h2 id="w253">253. Nash equilibrium</h2>
-<blockquote>
-<p><em>no player can improve by unilateral deviation</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>u</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>s</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.222em"></mspace><mo>≥</mo><mspace width="0.222em"></mspace><msub><mi>u</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>s</mi><mrow><mi>−</mi><mi>i</mi></mrow></msub><mo>,</mo><mspace width="0.167em"></mspace><msubsup><mi>s</mi><mi>i</mi><mo>′</mo></msubsup><mo stretchy="false" form="postfix">)</mo><mspace width="1.0em"></mspace><mo>∀</mo><mi>i</mi><mo>,</mo><mspace width="0.222em"></mspace><mo>∀</mo><msubsup><mi>s</mi><mi>i</mi><mo>′</mo></msubsup></mrow><annotation encoding="application/x-tex">u_i(s)\ \ge\ u_i(s_{-i},\,s_i&#39;)\quad\forall i,\ \forall s_i&#39;</annotation></semantics></math></p>
 <h3 id="the-wonder-252">The wonder</h3>
 <p>Ask what it would take for a strategic situation to be settled, and
 the obvious answer is that nobody wants to move. Written down, that
@@ -53890,9 +53747,7 @@ cost of a strategy that needs no forecast. That is why it survived the
 discovery that its assumptions are false. What it asserts is conditional
 on a model, and what it delivers is a hedge.</p>
 <h2 id="w255">255. Holographic principle</h2>
-<blockquote>
-<p><em>information in a volume may scale with boundary area</em></p>
-</blockquote>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>≤</mo><mfrac><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>A</mi></mrow><mrow><mn>4</mn><msubsup><mi>ℓ</mi><mi>P</mi><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">S\le\frac{k_B A}{4\ell_P^{2}}</annotation></semantics></math></p>
 <h3 id="the-wonder-254">The wonder</h3>
 <p>Fill a room with matter and ask how much information it can hold.
 Volume suggests the answer grows with the room: twice the space, twice
@@ -54242,6 +54097,11 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 </thead>
 <tbody>
 <tr>
+<td style="text-align: center;">⇒</td>
+<td style="text-align: left;">implies</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr>
 <td style="text-align: center;">∂</td>
 <td style="text-align: left;">partial</td>
 <td style="text-align: right;">26</td>
@@ -54249,27 +54109,47 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">Σ</td>
 <td style="text-align: left;">the sum of</td>
-<td style="text-align: right;">21</td>
+<td style="text-align: right;">24</td>
 </tr>
 <tr>
 <td style="text-align: center;">·</td>
 <td style="text-align: left;">times</td>
-<td style="text-align: right;">18</td>
-</tr>
-<tr>
-<td style="text-align: center;">π</td>
-<td style="text-align: left;">pi</td>
-<td style="text-align: right;">16</td>
+<td style="text-align: right;">20</td>
 </tr>
 <tr>
 <td style="text-align: center;">μ</td>
 <td style="text-align: left;">mu</td>
-<td style="text-align: right;">14</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td style="text-align: center;">π</td>
+<td style="text-align: left;">pi</td>
+<td style="text-align: right;">20</td>
 </tr>
 <tr>
 <td style="text-align: center;">∫</td>
 <td style="text-align: left;">the integral of</td>
-<td style="text-align: right;">12</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td style="text-align: center;">≤</td>
+<td style="text-align: left;">is less than or equal to</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td style="text-align: center;">Δ</td>
+<td style="text-align: left;">Delta</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td style="text-align: center;">≥</td>
+<td style="text-align: left;">is greater than or equal to</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td style="text-align: center;">φ</td>
+<td style="text-align: left;">phi</td>
+<td style="text-align: right;">13</td>
 </tr>
 <tr>
 <td style="text-align: center;">∇</td>
@@ -54277,23 +54157,58 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">12</td>
 </tr>
 <tr>
-<td style="text-align: center;">Δ</td>
-<td style="text-align: left;">Delta</td>
-<td style="text-align: right;">10</td>
+<td style="text-align: center;">→</td>
+<td style="text-align: left;">tends to</td>
+<td style="text-align: right;">11</td>
 </tr>
 <tr>
-<td style="text-align: center;">≥</td>
-<td style="text-align: left;">is greater than or equal to</td>
+<td style="text-align: center;">ℓ</td>
+<td style="text-align: left;">ell</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">ω</td>
+<td style="text-align: left;">omega</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">√</td>
+<td style="text-align: left;">the square root of</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">×</td>
+<td style="text-align: left;">times</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">δ</td>
+<td style="text-align: left;">delta</td>
 <td style="text-align: right;">8</td>
 </tr>
 <tr>
-<td style="text-align: center;">⇒</td>
-<td style="text-align: left;">implies</td>
-<td style="text-align: right;">7</td>
+<td style="text-align: center;">γ</td>
+<td style="text-align: left;">gamma</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td style="text-align: center;">λ</td>
+<td style="text-align: left;">lambda</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td style="text-align: center;">ρ</td>
+<td style="text-align: left;">rho</td>
+<td style="text-align: right;">8</td>
 </tr>
 <tr>
 <td style="text-align: center;">β</td>
 <td style="text-align: left;">beta</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td style="text-align: center;">≡</td>
+<td style="text-align: left;">is congruent to</td>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
@@ -54302,8 +54217,8 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
-<td style="text-align: center;">ρ</td>
-<td style="text-align: left;">rho</td>
+<td style="text-align: center;">σ</td>
+<td style="text-align: left;">sigma</td>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
@@ -54312,39 +54227,19 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
-<td style="text-align: center;">φ</td>
-<td style="text-align: left;">phi</td>
-<td style="text-align: right;">7</td>
-</tr>
-<tr>
-<td style="text-align: center;">δ</td>
-<td style="text-align: left;">delta</td>
+<td style="text-align: center;">Ω</td>
+<td style="text-align: left;">Omega</td>
 <td style="text-align: right;">6</td>
 </tr>
 <tr>
-<td style="text-align: center;">γ</td>
-<td style="text-align: left;">gamma</td>
+<td style="text-align: center;">ν</td>
+<td style="text-align: left;">nu</td>
 <td style="text-align: right;">6</td>
 </tr>
 <tr>
-<td style="text-align: center;">λ</td>
-<td style="text-align: left;">lambda</td>
-<td style="text-align: right;">6</td>
-</tr>
-<tr>
-<td style="text-align: center;">σ</td>
-<td style="text-align: left;">sigma</td>
-<td style="text-align: right;">6</td>
-</tr>
-<tr>
-<td style="text-align: center;">√</td>
-<td style="text-align: left;">the square root of</td>
-<td style="text-align: right;">6</td>
-</tr>
-<tr>
-<td style="text-align: center;">→</td>
-<td style="text-align: left;">tends to</td>
-<td style="text-align: right;">6</td>
+<td style="text-align: center;">Γ</td>
+<td style="text-align: left;">Gamma</td>
+<td style="text-align: right;">5</td>
 </tr>
 <tr>
 <td style="text-align: center;">ℏ</td>
@@ -54352,8 +54247,18 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">5</td>
 </tr>
 <tr>
+<td style="text-align: center;">∈</td>
+<td style="text-align: left;">is an element of</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
 <td style="text-align: center;">∮</td>
 <td style="text-align: left;">the contour integral of</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td style="text-align: center;">τ</td>
+<td style="text-align: left;">tau</td>
 <td style="text-align: right;">5</td>
 </tr>
 <tr>
@@ -54367,18 +54272,13 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">4</td>
 </tr>
 <tr>
-<td style="text-align: center;">ν</td>
-<td style="text-align: left;">nu</td>
+<td style="text-align: center;">χ</td>
+<td style="text-align: left;">chi</td>
 <td style="text-align: right;">4</td>
 </tr>
 <tr>
-<td style="text-align: center;">τ</td>
-<td style="text-align: left;">tau</td>
-<td style="text-align: right;">4</td>
-</tr>
-<tr>
-<td style="text-align: center;">×</td>
-<td style="text-align: left;">times</td>
+<td style="text-align: center;">ε</td>
+<td style="text-align: left;">epsilon</td>
 <td style="text-align: right;">4</td>
 </tr>
 <tr>
@@ -54387,13 +54287,18 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
+<td style="text-align: center;">≈</td>
+<td style="text-align: left;">is approximately</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
 <td style="text-align: center;">…</td>
 <td style="text-align: left;">and so on</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">≡</td>
-<td style="text-align: left;">is congruent to</td>
+<td style="text-align: center;">⇔</td>
+<td style="text-align: left;">if and only if</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
@@ -54402,38 +54307,28 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">≤</td>
-<td style="text-align: left;">is less than or equal to</td>
+<td style="text-align: center;">Re</td>
+<td style="text-align: left;">the real part</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">ω</td>
-<td style="text-align: left;">omega</td>
+<td style="text-align: center;">ξ</td>
+<td style="text-align: left;">xi</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">ε</td>
-<td style="text-align: left;">epsilon</td>
+<td style="text-align: center;">ζ</td>
+<td style="text-align: left;">zeta</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">Γ</td>
-<td style="text-align: left;">Gamma</td>
+<td style="text-align: center;">Ψ</td>
+<td style="text-align: left;">Psi</td>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td style="text-align: center;">Ω</td>
-<td style="text-align: left;">Omega</td>
-<td style="text-align: right;">2</td>
-</tr>
-<tr>
-<td style="text-align: center;">≈</td>
-<td style="text-align: left;">is approximately</td>
-<td style="text-align: right;">2</td>
-</tr>
-<tr>
-<td style="text-align: center;">χ</td>
-<td style="text-align: left;">chi</td>
+<td style="text-align: center;">Sigma</td>
+<td style="text-align: left;">Sigma</td>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
@@ -54442,23 +54337,28 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td style="text-align: center;">Re</td>
-<td style="text-align: left;">the real part</td>
+<td style="text-align: center;">∉</td>
+<td style="text-align: left;">is not an element of</td>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td style="text-align: center;">ζ</td>
-<td style="text-align: left;">zeta</td>
+<td style="text-align: center;">Var</td>
+<td style="text-align: left;">variance</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;">±</td>
+<td style="text-align: left;">plus or minus</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;">∏</td>
+<td style="text-align: left;">the product of</td>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
 <td style="text-align: center;">Φ</td>
 <td style="text-align: left;">Phi</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;">Sigma</td>
-<td style="text-align: left;">Sigma</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
@@ -54469,21 +54369,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">∪</td>
 <td style="text-align: left;">union</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;">ℓ</td>
-<td style="text-align: left;">ell</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;">⇔</td>
-<td style="text-align: left;">if and only if</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;">∉</td>
-<td style="text-align: left;">is not an element of</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
@@ -54512,11 +54397,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td style="text-align: center;">Var</td>
-<td style="text-align: left;">variance</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
 <td style="text-align: center;">nullity</td>
 <td style="text-align: left;">nullity</td>
 <td style="text-align: right;">1</td>
@@ -54527,13 +54407,8 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td style="text-align: center;">±</td>
-<td style="text-align: left;">plus or minus</td>
-<td style="text-align: right;">1</td>
-</tr>
-<tr>
-<td style="text-align: center;">∏</td>
-<td style="text-align: left;">the product of</td>
+<td style="text-align: center;">⊂</td>
+<td style="text-align: left;">is a subset of</td>
 <td style="text-align: right;">1</td>
 </tr>
 </tbody>

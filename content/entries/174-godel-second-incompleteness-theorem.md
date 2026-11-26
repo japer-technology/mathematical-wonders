@@ -12,12 +12,12 @@ themes:
   - computation
   - complexity
 expression:
-  kind: statement
-  latex: null
+  kind: math
+  latex: 'T\ \text{consistent}\ \Rightarrow\ T\nvdash\operatorname{Con}(T)'
   source: such a system cannot generally prove its own consistency
-  confidence: high
+  confidence: medium
   notes:
-    - 'verbal proposition: typeset as a proposition, not an equation'
+    - 'formalised here as the standard statement; the imported source string is kept unchanged'
 symbols:
   - symbol: S
     meaning: the formal theory under discussion, taken to be recursively axiomatised, consistent and strong enough to represent primitive recursive arithmetic
