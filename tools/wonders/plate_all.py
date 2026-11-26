@@ -46,7 +46,12 @@ def head(x1, y1, x2, y2, size=5.0, w=None):
 
 
 def box(x0, y0, x1, y1, w=None):
-    return (f'<rect x="{x0:.2f}" y="{y0:.2f}" width="{x1-x0:.2f}" height="{y1-y0:.2f}" '
+    # Normalise the corners: a family that walks a path and passes the corners
+    # in the other order still gets a rectangle, not a zero- or negative-area
+    # one that renderers drop.
+    left, right = (x0, x1) if x0 <= x1 else (x1, x0)
+    top, bottom = (y0, y1) if y0 <= y1 else (y1, y0)
+    return (f'<rect x="{left:.2f}" y="{top:.2f}" width="{right-left:.2f}" height="{bottom-top:.2f}" '
             f'fill="none"{P._stroke(w)}/>')
 
 
@@ -603,15 +608,14 @@ def fam_dotsrow(n=7, filled=()):
 
 def fam_fib():
     def draw(detail):
-        out = []
-        x, y = 26.0, 66.0
-        sides = [8.0, 8.0, 16.0, 24.0, 40.0]
-        dirs = [(-1, 0), (0, 1), (1, 0), (0, -1), (-1, 0)]
-        for side, (dx, dy) in zip(sides, dirs):
-            nx, ny = x + dx * side, y + dy * side
-            out.append(box(x, y, nx, ny))
-            x, y = nx, ny
-        return out
+        # The tiling itself: two squares of side one, then squares of side two,
+        # three and five, each laid on the exposed edge of the rectangle so far.
+        # In units of one, the rectangle runs x -3..2, y -2..6.
+        squares = [(0, 0, 1, 1), (1, 0, 2, 1), (0, -2, 2, 0),
+                   (-3, -2, 0, 1), (-3, 1, 2, 6)]
+        unit, ox, oy = 10.0, 55.0, 70.0
+        return [box(ox + x0 * unit, oy - y1 * unit, ox + x1 * unit, oy - y0 * unit)
+                for x0, y0, x1, y1 in squares]
     return draw
 
 

@@ -73,3 +73,12 @@ th, td {
 }
 
 img { max-width: 100%; height: auto; }
+
+/* The wonder's mark and the part's emblem, inline SVG, sized for a reader. */
+figure.entry-plate { margin: 1.2em 0; text-align: center; }
+figure.entry-plate svg { width: 58%; max-width: 16em; height: auto; }
+figure.entry-plate figcaption {
+  font-size: 0.85em; color: #666; font-style: italic; margin-top: 0.5em;
+}
+figure.part-emblem { margin: 1em 0; text-align: center; }
+figure.part-emblem svg { width: 66%; max-width: 18em; height: auto; }

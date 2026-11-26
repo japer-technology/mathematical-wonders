@@ -41,8 +41,20 @@ class TestAssembly(unittest.TestCase):
     def test_formulae_are_typesettable_latex(self):
         self.assertGreaterEqual(self.text.count("$$"), 300)
 
-    def test_statements_are_quoted_propositions(self):
-        self.assertGreater(self.text.count("> *"), 60)
+    def test_every_wonder_displays_a_formula(self):
+        """Each entry opens with a displayed formula, or a quoted proposition.
+
+        The 72 wonders that once offered a verbal proposition in place of an
+        equation now carry a formalisation, so the quoted form is allowed but
+        not required — what is not allowed is an entry that opens with neither.
+        """
+        sections = re.split(r"(?m)^## (\d{3})\. ", self.text)[1:]
+        missing = []
+        for number, chunk in zip(sections[0::2], sections[1::2]):
+            opening = chunk.split("### ", 1)[0]
+            if "$$" not in opening and "> *" not in opening:
+                missing.append(number)
+        self.assertEqual(missing, [], "entries opening with no formula: " + ", ".join(missing))
 
     def test_glossary_and_sources_present(self):
         self.assertIn("# Glossary of mathematical symbols", self.text)

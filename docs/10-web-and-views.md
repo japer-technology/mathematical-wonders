@@ -48,6 +48,16 @@ inside the site; `/mw/wonders/<id>-<slug>/` is the canonical URL declared by
 QR vocabulary directly — but no code has been printed yet, so which of the three
 a printed code will carry is still open.
 
+**Navigation is relative; addresses are absolute.** The renderers write links
+from the page to its neighbour — `../../w/014/index.html` — while canonical
+tags, the sitemap and the printed QR codes keep the full
+`https://ericmourant.xyz/mw/...` form. One pass (`views.relativise`) rewrites
+the links after the pages are built, and points directory routes at their
+`index.html`, because a browser opening a file does not serve one for a bare
+directory. Without it the site only worked when served under `/mw`: from the
+filesystem every part page, timeline row and catalogue entry led to a page that
+did not exist.
+
 ## 3. The contract
 
 Every view module declares a `SPEC` and a `render(ctx)`:
@@ -112,6 +122,13 @@ linked: it is drawn in `currentColor`, so it follows the page ink in either
 theme, and it costs no second request. The caption is both the visible note and
 the drawing's accessible name. Each part page carries the part emblem the same
 way — a ring of that part's sixteen marks.
+
+Every other HTML surface carries them too, from the same two files in
+`design/`: the reading page (`index.html`) puts each wonder's plate under its
+formula and each part's emblem under its heading; the catalogue puts a thumb at
+the head of every row; the single-file offline edition embeds all 272 drawings
+inside itself; and the application carries them everywhere it lists a wonder or
+a part — a mark beside every row, the part's wreath above its sixteen entries.
 
 It reads with JavaScript disabled, uses the same stylesheet as the site, and
 sets `lang="en-AU"`. The full body is deliberate: the HTML edition already

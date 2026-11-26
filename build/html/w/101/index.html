@@ -77,9 +77,9 @@
 <p>The rule earns its place as a formula rather than an algorithm. It exhibits each unknown as a rational function of the entries with the single denominator <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">\det A</annotation></semantics></math>, so the dependence on the data is visible without solving anything: the solution varies continuously with the coefficients, and when the entries and the right-hand side are integers with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo>=</mo><mi>±</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">\det A=\pm1</annotation></semantics></math>, the solution is integral.</p>
 <p>Because the derivation uses nothing but a field, the same quotients solve a square system modulo a prime, provided the determinant is not zero there. Numerically, though, the rule is the wrong instrument: the determinant of a large, well-conditioned matrix can be tiny, so the quotient is formed from two small numbers and cancels badly, while elimination costs <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>n</mi><mn>3</mn></msup><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">n^3/3</annotation></semantics></math> operations and keeps the error under control.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/mw/w/100/">100</a></strong> defines the determinant; Cramer’s rule is that function’s multilinearity applied to a single column, written out as a quotient.</p>
-<p><strong><a href="/mw/w/105/">105</a></strong> is the method that replaced it. Elimination factors <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> into triangular matrices and solves by substitution in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>3</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O(n^3)</annotation></semantics></math> operations rather than in the factorial time the determinants cost.</p>
-<p><strong><a href="/mw/w/108/">108</a></strong> explains why the rule is numerically fragile. The singular values measure distance from singularity, and the determinant does not: singular values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">10^{-3}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>3</mn></msup><annotation encoding="application/x-tex">10^{3}</annotation></semantics></math> give determinant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> and a badly conditioned system.</p>
+<p><strong><a href="../100/index.html">100</a></strong> defines the determinant; Cramer’s rule is that function’s multilinearity applied to a single column, written out as a quotient.</p>
+<p><strong><a href="../105/index.html">105</a></strong> is the method that replaced it. Elimination factors <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> into triangular matrices and solves by substitution in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false" form="prefix">(</mo><msup><mi>n</mi><mn>3</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O(n^3)</annotation></semantics></math> operations rather than in the factorial time the determinants cost.</p>
+<p><strong><a href="../108/index.html">108</a></strong> explains why the rule is numerically fragile. The singular values measure distance from singularity, and the determinant does not: singular values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">10^{-3}</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>3</mn></msup><annotation encoding="application/x-tex">10^{3}</annotation></semantics></math> give determinant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> and a badly conditioned system.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>Cramer’s rule is worth keeping because it answers a different question from elimination. Elimination finds the numbers; the rule says what the numbers are, as ratios of volumes and as rational functions of the coefficients. Its denominator is the single quantity that decides whether the question has an answer at all.</p>
   </div>
@@ -109,16 +109,16 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/mw/w/100/">100</a> · Determinant</li>
-      <li><a href="/mw/w/105/">105</a> · LU decomposition</li>
-      <li><a href="/mw/w/108/">108</a> · Singular value decomposition</li>
+      <li><a href="../100/index.html">100</a> · Determinant</li>
+      <li><a href="../105/index.html">105</a> · LU decomposition</li>
+      <li><a href="../108/index.html">108</a> · Singular value decomposition</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
     <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/101-cramer-rule/">https://ericmourant.xyz/mw/wonders/101-cramer-rule/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/100/">← 100 Determinant</a><a rel="next" href="/mw/w/102/">102 Eigenvalue equation →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../100/index.html">← 100 Determinant</a><a rel="next" href="../102/index.html">102 Eigenvalue equation →</a></nav>
 </article>
 </main>
 <footer class="colophon">

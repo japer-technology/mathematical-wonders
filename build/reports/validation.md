@@ -15,7 +15,7 @@ None.
 ## Notes (informational)
 
 - **a11y.review** (256): spoken description is machine-generated and needs editorial review — entries 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014
-- **artefact.docx**: 17280 native equations, 256 level-2 headings
+- **artefact.docx**: 17496 native equations, 256 level-2 headings
 - **artefact.epub**: 31 files, 15944 MathML expressions
 - **artefact.html**: 256 anchors, 15944 MathML expressions
 - **artefact.pdf**: 852 pages, title '256 Mathematical Wonders'

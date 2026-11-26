@@ -21,6 +21,7 @@ from pathlib import Path
 
 from ..records import load_records
 from . import offline
+from .. import marks
 from .people_index import _people
 
 SPEC = {
@@ -61,6 +62,8 @@ body.app { background: var(--paper); }
   color: var(--muted); margin: 0 0 1rem;
 }
 .app-title { font-size: 1.95rem; line-height: 1.12; margin: 0 0 .7rem; padding: 0; border: 0; }
+.app-emblem { margin: .4rem 0 1.4rem; text-align: center; color: var(--ink); }
+.app-emblem svg { width: min(100%, 18rem); height: auto; }
 .app-date { font-size: .84rem; color: var(--muted); margin: 0 0 2rem; }
 .app-basis { color: var(--muted); }
 .app-body > h3 { margin-top: 2rem; }
@@ -82,10 +85,14 @@ body.app { background: var(--paper); }
 .app-numeral { color: var(--muted); font-weight: normal; margin-right: .4rem; }
 .app-entrylist { list-style: none; margin: 0; padding: 0; }
 .app-entrylist li {
-  display: flex; gap: .8rem; align-items: baseline;
+  display: flex; gap: .8rem; align-items: center;
   padding: .28rem 0; border-bottom: 1px solid var(--hairline);
   font-size: .95rem;
 }
+.app-mark { flex: 0 0 2.4rem; }
+.app-mark svg { width: 2.4rem; height: auto; display: block; }
+.app-chapter { margin: .1rem 0 1rem; }
+.app-chapter svg { width: 7rem; height: auto; display: block; }
 .app-entrylist a { text-decoration: none; flex: 1; }
 .app-entrylist a:hover { text-decoration: underline; }
 .app-n { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: .7rem; }
@@ -122,6 +129,9 @@ APP_JS = r"""
   }
   function setTitle(t) { document.title = t ? t + ' · ' + D.book.title : D.book.title; }
   function show(html) { view.innerHTML = html; }
+  function mark(e) {
+    return '<span class="app-mark" aria-hidden="true">' + (e.svg || '') + '</span>';
+  }
   function dateLine(e) {
     if (!e.d) return '<p class="app-date">Date not recorded in the record</p>';
     return '<p class="app-date">' + esc(e.d) +
@@ -167,9 +177,10 @@ APP_JS = r"""
     if (!p) return missing('part', key);
     var list = D.entries.filter(function (e) { return e.p === p.s; });
     show('<p class="app-kicker">Part ' + esc(p.n) + '</p><h1 class="app-title">' + esc(p.t) + '</h1>' +
+      '<div class="app-emblem">' + (p.em || '') + '</div>' +
       '<p class="app-date">' + list.length + ' wonders</p><ol class="app-entrylist">' +
       list.map(function (e) {
-        return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
+        return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
           '<br><span class="app-small">' + esc(e.sm) + '</span></a><span class="app-d">' + esc(e.d || '—') + '</span></li>';
       }).join('') + '</ol>');
     setTitle('Part ' + p.n + '. ' + p.t);
@@ -182,7 +193,7 @@ APP_JS = r"""
     show('<p class="app-kicker">People</p><h1 class="app-title">' + esc(p.n) + '</h1>' +
       '<p class="app-date">' + list.length + (list.length === 1 ? ' wonder names them' : ' wonders name them') + '</p>' +
       '<ol class="app-entrylist">' + list.map(function (e) {
-        return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a>' +
+        return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a>' +
           '<span class="app-d">' + esc(e.d || '—') + '</span></li>';
       }).join('') + '</ol>');
     setTitle(p.n);
@@ -197,11 +208,11 @@ APP_JS = r"""
       (list.length
         ? '<p class="app-date">' + list.length + (list.length === 1 ? ' wonder carries this date' : ' wonders carry this date') + '</p><ol class="app-entrylist">' +
           list.map(function (e) {
-            return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a></li>';
+            return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a></li>';
           }).join('') + '</ol>'
         : '<p class="app-note">No wonder carries the date ' + esc(y) + '.</p>') +
       (near.length ? '<h2>Nearby</h2><ol class="app-entrylist">' + near.map(function (e) {
-        return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a><span class="app-d">' + esc(e.d) + '</span></li>';
+        return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) + '</a><span class="app-d">' + esc(e.d) + '</span></li>';
       }).join('') + '</ol>' : ''));
     setTitle('The year ' + y);
   }
@@ -214,7 +225,7 @@ APP_JS = r"""
     show('<p class="app-kicker">Search</p><h1 class="app-title">' + (q ? esc(q) : 'Everything') + '</h1>' +
       '<p class="app-date">' + hits.length + (hits.length === 1 ? ' wonder' : ' wonders') + '</p>' +
       '<ol class="app-entrylist">' + hits.map(function (e) {
-        return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
+        return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
           '<br><span class="app-small">' + esc(e.sm) + '</span></a><span class="app-d">' + esc(e.d || '—') + '</span></li>';
       }).join('') + '</ol>');
     setTitle('Search');
@@ -247,8 +258,8 @@ APP_JS = r"""
     var parts = D.parts.map(function (p) {
       var list = D.entries.filter(function (e) { return e.p === p.s; });
       return '<section class="app-part"><h2><span class="app-numeral">' + esc(p.n) + '</span>' + esc(p.t) +
-        '</h2><ol class="app-entrylist">' + list.map(function (e) {
-          return '<li><a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
+        '</h2><div class="app-chapter">' + (p.ems || p.em || '') + '</div><ol class="app-entrylist">' + list.map(function (e) {
+          return '<li>' + mark(e) + '<a href="' + href({ w: e.n }) + '"><span class="app-n">' + e.n + '</span>' + esc(e.t) +
             '</a><span class="app-d">' + esc(e.d || '—') + '</span></li>';
         }).join('') + '</ol></section>';
     }).join('');
@@ -377,6 +388,7 @@ def _island(ctx, bodies, order, back, backorder) -> dict:
             "pt": e.part["title"],
             "d": str(chron.get("display") or ""),
             "st": str(chron.get("status") or ""),
+            "svg": marks.mark(e.id, small=True),
             "b": str(chron.get("basis") or ""),
             "sm": e.summary,
             "h": bodies.get(e.id, ""),
@@ -387,7 +399,12 @@ def _island(ctx, bodies, order, back, backorder) -> dict:
     for e in ctx.book.entries:
         if e.part["slug"] not in seen:
             seen.add(e.part["slug"])
-            parts.append({"s": e.part["slug"], "n": e.part["numeral"], "t": e.part["title"]})
+            parts.append({"s": e.part["slug"], "n": e.part["numeral"],
+                          "t": e.part["title"],
+                          "em": marks.emblem(str(e.part["numeral"])),
+                          # The contents list shows the wreath at a thumbnail;
+                          # the part page shows the printed drawing.
+                          "ems": marks.emblem(str(e.part["numeral"]), small=True)})
 
     config = ctx.book.config
     return {

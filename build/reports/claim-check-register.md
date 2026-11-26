@@ -1,6 +1,6 @@
 # Claim-check register
 
-Generated 2026-11-25 by `python wonders.py audit` (tools/wonders/editorial_audit.py). The Q2 worksheet: every claim, person, date and gap the author's check must see, sorted by open work. Regenerating wipes nothing but this file's ticks — record a decision in the record or the entry, not here.
+Generated 2026-11-26 by `python wonders.py audit` (tools/wonders/editorial_audit.py). The Q2 worksheet: every claim, person, date and gap the author's check must see, sorted by open work. Regenerating wipes nothing but this file's ticks — record a decision in the record or the entry, not here.
 
 Score = 2 × undated + unverified claims + unverified people + unverified secondary dates + recorded gaps.
 

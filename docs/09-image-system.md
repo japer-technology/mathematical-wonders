@@ -122,6 +122,15 @@ by the plate:
 Uniqueness is not the test. Two hundred and fifty-six random marks would all be
 unique. Specificity is the test.
 
+A drawing must also be there. A `<rect>` with a zero or negative side is valid
+XML that every renderer drops without a word, so a family that walks a path and
+hands its corners over in the wrong order yields a plate that is blank in every
+format at once and no stage complains. Entry 014 shipped that way: five
+degenerate rectangles, an empty 40 mm frame. `box()` in `plate_all.py` now
+normalises the corners, and `tests/test_plates.py` fails on any rectangle with a
+side of zero or less, on any plate whose contents are empty, and on any part
+missing either emblem variant.
+
 ### Families, and what a family is allowed to be
 
 Two hundred and ten of the marks were not drawn one at a time. They are drawn by
@@ -167,6 +176,13 @@ they are printed inside it. `tools/wonders/emblems.py` composes them from
 `design/plates/` and writes `design/emblems/part-<numeral>.svg`; the opener picks
 the file up through the projection, and prints it at 52 % of the text width.
 
+Each emblem is written twice. The second file, `part-<numeral>-small.svg`, takes
+the stroke weight a mark would carry printed at 5.5 mm and a heavier ring: at
+thumbnail size — the application's contents list, where the wreath is 112 px
+wide — the printed hairlines would otherwise vanish into the background. The
+geometry is identical in both; only the weight of the line differs, exactly as
+the `-small` plate masters differ from the 40 mm ones.
+
 Nothing is added to an emblem that is not in the part. The hairline ring is a
 compositional device — the line the marks sit on — not a claim, and it is the
 only element that is not one of the sixteen.
@@ -179,6 +195,7 @@ only element that is not one of the sixteen.
 - **Weak and duplicate shapes remain.** Four marks are flagged `status: weak`,
   and several families repeat across entries that deserve their own drawing —
   the curve marks especially. The set is complete before it is good.
-- The part emblem — the superposition of a part's sixteen marks — is not built.
+- The part emblem exists as a printed drawing and a screen variant; it is not
+  proofed as print art.
 - No image has been proofed on paper. The 0.30 mm stroke is an arithmetic fact,
   not a press result.

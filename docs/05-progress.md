@@ -131,7 +131,7 @@ A clean checkout plus those three commands reproduces every file in `build/`.
 | Pandoc | 3.13 | `winget install JohnMacFarlane.Pandoc` (user scope) |
 | GNU Make | 4.4.1 | `winget install ezwinports.make` (user scope) |
 | Python | 3.11.16 | existing, pinned in `.venv` by `uv` |
-| Python packages | PyYAML 6.0.3, jsonschema 4.26.0, pypdf 6.21.4, pillow 13.0.0, python-docx 1.2.0, pypdfium2 5.14.0 (QA only) | `pyproject.toml`, exact pins |
+| Python packages | PyYAML 6.0.3, jsonschema 4.26.0, pypdf 6.21.4, pillow 13.0.0, python-docx 1.2.0, resvg-py 0.5.0, pypdfium2 5.14.0 (QA only) | `pyproject.toml`, exact pins |
 
 No TeX distribution was installed. Everything that would have needed one is
 produced by Typst or Pandoc.

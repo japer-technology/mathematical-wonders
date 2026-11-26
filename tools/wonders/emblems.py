@@ -32,11 +32,16 @@ RING = 200.0          # radius on which the marks sit
 MARK_MM = 15.0        # printed size of one mark inside the emblem
 SCALE = 0.76          # 100-unit mark field -> emblem units
 DETAIL = "full"
+# The same wreath, drawn for a screen a tenth of the print size: a stroke that
+# holds at 15 mm on paper vanishes at 30 mm on a screen, so the small variant
+# takes the stroke weight the mark would carry if it were printed at 5.5 mm.
+MARK_MM_SMALL = 5.5
+RING_SMALL = 2.0
 
 
-def elements(kind, title: str, ident: str) -> str:
+def elements(kind, title: str, ident: str, mark_mm: float = MARK_MM) -> str:
     """One mark's drawing, without its own <svg> wrapper."""
-    svg = P.svg(kind, DETAIL, MARK_MM, title, ident)
+    svg = P.svg(kind, DETAIL, mark_mm, title, ident)
     # Drop the XML declaration first: it also ends in ">", so splitting before
     # removing it leaves the mark's own <svg> element in the fragment.
     svg = re.sub(r"<\?xml[^>]*\?>", "", svg, count=1).strip()
@@ -44,11 +49,12 @@ def elements(kind, title: str, ident: str) -> str:
     return re.sub(r"</svg>\s*$", "", inner.strip())
 
 
-def emblem(entries: list[tuple[str, str, object]]) -> str:
+def emblem(entries: list[tuple[str, str, object]], mark_mm: float = MARK_MM,
+           ring_width: float = 0.8) -> str:
     # The ring the marks sit on, as a hairline: it makes the wreath read as one
     # object rather than sixteen things that happen to be near each other.
     body = [f'<circle cx="{VIEW/2:.1f}" cy="{VIEW/2:.1f}" r="{RING:.1f}" '
-            f'fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.25"/>']
+            f'fill="none" stroke="currentColor" stroke-width="{ring_width}" opacity="0.25"/>']
     n = len(entries)
     for i, (ident, title, kind) in enumerate(entries):
         ang = -math.pi / 2 + 2 * math.pi * i / n
@@ -56,7 +62,7 @@ def emblem(entries: list[tuple[str, str, object]]) -> str:
         y = VIEW / 2 + RING * math.sin(ang)
         body.append(
             f'<g transform="translate({x:.2f} {y:.2f}) scale({SCALE}) '
-            f'translate(-50 -50)" aria-label="{title}">{elements(kind, title, ident)}</g>')
+            f'translate(-50 -50)" aria-label="{title}">{elements(kind, title, ident, mark_mm)}</g>')
     return (f'<?xml version="1.0" encoding="UTF-8"?>\n'
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {VIEW:.0f} {VIEW:.0f}" '
             f'width="{VIEW:.0f}" height="{VIEW:.0f}" role="img" '
@@ -82,6 +88,8 @@ def main() -> int:
             raise SystemExit(f"part {numeral} has {len(ids)} wonders, expected 16")
         rows = [(i, all_marks[i][0], all_marks[i][1]) for i in ids]
         (OUT / f"part-{numeral}.svg").write_text(emblem(rows), encoding="utf-8", newline="\n")
+        (OUT / f"part-{numeral}-small.svg").write_text(
+            emblem(rows, MARK_MM_SMALL, RING_SMALL), encoding="utf-8", newline="\n")
         print(f"part {numeral:>3}  {len(ids)} marks  {part['title']}")
     print(f"{len(parts)} emblems -> design/emblems/")
     return 0

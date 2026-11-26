@@ -78,9 +78,9 @@ U=\begin{pmatrix}2&amp;1&amp;1\\0&amp;1&amp;1\\0&amp;0&amp;2\end{pmatrix}.</anno
 <p>The factorisation is the standard way to solve many systems with one matrix. Implicit time-stepping in a simulation reuses one factorisation across hundreds of steps while only the right-hand side changes, a nonlinear solver can reuse the factors of a Jacobian for several iterations, and a structural model with many load cases is factorised once and solved repeatedly.</p>
 <p>It also exposes structure that a bare matrix hides. Symmetry and positive definiteness permit the Cholesky form, which halves the storage and the work. Sparsity survives a good ordering of rows and columns, and the fill-in created by elimination is the central cost in finite-element software. The determinant, the inverse and the rank all fall out of the factors.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/mw/w/097/">097</a></strong> performs the elimination that this entry records, and its multipliers are exactly the entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>.</p>
-<p><strong><a href="/mw/w/100/">100</a></strong> defines the determinant; for a factorised matrix it is the product of the diagonal entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>, with a sign change for each row exchange.</p>
-<p><strong><a href="/mw/w/107/">107</a></strong> is the symmetric case: when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is positive definite the factors can be chosen as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mi mathvariant="sans-serif">𝖳</mi></msup><annotation encoding="application/x-tex">L^{\mathsf T}</annotation></semantics></math>, which is Cholesky’s decomposition.</p>
+<p><strong><a href="../097/index.html">097</a></strong> performs the elimination that this entry records, and its multipliers are exactly the entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>.</p>
+<p><strong><a href="../100/index.html">100</a></strong> defines the determinant; for a factorised matrix it is the product of the diagonal entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>, with a sign change for each row exchange.</p>
+<p><strong><a href="../107/index.html">107</a></strong> is the symmetric case: when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is positive definite the factors can be chosen as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mi mathvariant="sans-serif">𝖳</mi></msup><annotation encoding="application/x-tex">L^{\mathsf T}</annotation></semantics></math>, which is Cholesky’s decomposition.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>Elimination is usually described as a way of destroying a matrix until it becomes solvable. The factorisation shows that nothing was destroyed: the operations were being recorded, and the record is as valuable as the result. A matrix, once factored, is a description of an operator rather than a single problem.</p>
   </div>
@@ -112,16 +112,16 @@ U=\begin{pmatrix}2&amp;1&amp;1\\0&amp;1&amp;1\\0&amp;0&amp;2\end{pmatrix}.</anno
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/mw/w/097/">097</a> · Gaussian elimination</li>
-      <li><a href="/mw/w/100/">100</a> · Determinant</li>
-      <li><a href="/mw/w/107/">107</a> · Cholesky decomposition</li>
+      <li><a href="../097/index.html">097</a> · Gaussian elimination</li>
+      <li><a href="../100/index.html">100</a> · Determinant</li>
+      <li><a href="../107/index.html">107</a> · Cholesky decomposition</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
     <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/105-lu-decomposition/">https://ericmourant.xyz/mw/wonders/105-lu-decomposition/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/104/">← 104 Gram–Schmidt process</a><a rel="next" href="/mw/w/106/">106 QR decomposition →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../104/index.html">← 104 Gram–Schmidt process</a><a rel="next" href="../106/index.html">106 QR decomposition →</a></nav>
 </article>
 </main>
 <footer class="colophon">

@@ -86,7 +86,49 @@ def build(book: Book, out: Path | None = None, only: set[str] | None = None) -> 
         if only and module.SPEC["id"] not in only:
             continue
         written.extend(module.render(ctx))
+    relativise(ctx.site, ctx.prefix, [p for p in written if p.suffix == ".html"])
     return written
+
+
+def relativise(site: Path, prefix: str, pages: list[Path]) -> int:
+    """Turn the pages' root-absolute links into links relative to each page.
+
+    The renderers write ``/mw/w/014/`` because the site is published under
+    ``https://ericmourant.xyz/mw``. That is right on the server and wrong for
+    the copy a reader opens from the filesystem: ``file:///C:/mw/w/014/`` is not
+    there, so every part page, timeline row and catalogue entry leads to a
+    dead end. One pass over the pages just written fixes that for all of them:
+    a relative path resolves under any prefix and from disk, and directory
+    routes are pointed at their ``index.html`` because a browser opening a file
+    does not serve one for a bare directory.
+
+    Canonical URLs, the sitemap and the printed QR codes keep the absolute
+    form: those are addresses on the web, not navigation inside the book.
+    """
+    import os
+    import re
+
+    prefix = prefix.rstrip("/")
+    if not prefix:
+        return 0
+    pattern = re.compile(r'(href|src)="' + re.escape(prefix) + r'/([^"]*)"')
+    changed = 0
+
+    for page in pages:
+        def rewrite(match: re.Match, page: Path = page) -> str:
+            attr, target = match.group(1), match.group(2)
+            landing = site / target
+            if not target or target.endswith("/"):
+                landing = landing / "index.html"
+            rel = os.path.relpath(landing, page.parent).replace(os.sep, "/")
+            return f'{attr}="{rel}"'
+
+        text = page.read_text(encoding="utf-8")
+        updated = pattern.sub(rewrite, text)
+        if updated != text:
+            page.write_text(updated, encoding="utf-8", newline="\n")
+            changed += 1
+    return changed
 
 
 def _seed_static(out: Path) -> None:

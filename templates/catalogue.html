@@ -18,8 +18,13 @@
   .count { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
   .rows { list-style: none; margin: 0; padding: 0; }
   .rows li { border-bottom: 1px solid var(--hairline); padding: .8rem 0; }
-  .rows a { text-decoration: none; color: var(--ink); }
+  .rows a { text-decoration: none; color: var(--ink); display: grid;
+    grid-template-columns: 3.2rem 1fr; column-gap: .9rem; align-items: center; }
   .rows a:hover .title { color: var(--accent); }
+  .row-mark { display: block; color: var(--ink); opacity: .85; grid-row: 1 / span 2; }
+  .row-mark svg { width: 3.2rem; height: auto; display: block; }
+  .row-mark:empty { visibility: hidden; }
+  .rows a > .row-head, .rows a > .meta { grid-column: 2; }
   .row-head { display: flex; gap: .8rem; align-items: baseline; }
   .num { font-size: .72rem; letter-spacing: .16em; color: var(--accent); min-width: 2.6rem; }
   .title { font-size: 1.05rem; }
@@ -77,6 +82,7 @@
     for (var i = 0; i < items.length; i++) {
       var e = items[i];
       html += '<li><a href="' + e.url + '">' +
+        '<span class="row-mark" aria-hidden="true">' + (e.svg || '') + '</span>' +
         '<span class="row-head"><span class="num">' + e.id + '</span>' +
         '<span class="title">' + escapeHtml(e.title) + '</span></span>' +
         '<span class="meta">' + escapeHtml(e.partTitle) +

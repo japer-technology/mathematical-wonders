@@ -310,7 +310,8 @@ class TestBuiltSite(unittest.TestCase):
     def test_paths_account_for_every_wonder(self):
         html = self._read("paths/index.html")
         entries = set(self.book.by_id)
-        listed = set(re.findall(r'href="[^"]*/w/(\d{3})/"', html))
+        # Links are relative and land on a file: ../../w/014/index.html
+        listed = set(re.findall(r'href="[^"]*?w/(\d{3})/(?:index\.html)?"', html))
         self.assertEqual(entries, listed)
 
     def test_paths_report_no_cycle(self):

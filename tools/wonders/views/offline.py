@@ -21,6 +21,7 @@ import tempfile
 from pathlib import Path
 
 from .. import build as build_mod
+from .. import marks
 from ..build import find_tool
 from ..paths import BUILD, TEMPLATES
 
@@ -143,6 +144,9 @@ def book_html(ctx) -> str:
             check=True, capture_output=True, text=True, encoding="utf-8",
         )
         html = raw.read_text(encoding="utf-8")
+    # The marks travel inside the file: every wonder's plate, every part's emblem.
+    html = marks.decorate(html, {str(p["numeral"]).lower(): str(p["numeral"])
+                                 for p in ctx.book.parts})
     _RENDERED[key] = html
     return html
 

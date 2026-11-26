@@ -58,7 +58,7 @@ Outputs land in `build/`, organised by format, never mixed in with the sources:
 
 ```
 build/pdf/       print, digital and PDF/A-2b interiors, print cover
-build/docx/      Word edition with native equations
+build/docx/      Word edition with native equations and drawings
 build/epub/      EPUB 3 and its cover artwork
 build/html/      the site and its searchable catalogue
 build/text/      portable plain-text edition

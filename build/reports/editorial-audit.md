@@ -1,6 +1,6 @@
 # Editorial audit
 
-Generated 2026-11-25 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Read-only: no entry, record or bibliography file was changed. The rules below are mechanical sieves; a pass is not editorial approval, and a flag is not a defect until a human reads it (AGENTS.md §4).
+Generated 2026-11-26 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Read-only: no entry, record or bibliography file was changed. The rules below are mechanical sieves; a pass is not editorial approval, and a flag is not a defect until a human reads it (AGENTS.md §4).
 
 ## Summary
 

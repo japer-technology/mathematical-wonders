@@ -11,7 +11,7 @@ something has checked it.**
 | Print PDF (156 × 234 mm) | `build/pdf/256-mathematical-wonders-print.pdf` | Built and inspected page by page. Not PDF/X. |
 | Digital PDF (A5) | `build/pdf/256-mathematical-wonders-digital.pdf` | Built; hyperlinked, bookmarked, searchable text. |
 | Archival PDF | `build/pdf/256-mathematical-wonders-digital-a-2b.pdf` | **PDF/A-2b, enforced by the typesetter at write time**; XMP declares `pdfaid:part = 2`. Not independently verified with veraPDF. |
-| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (667 of them). |
+| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (667 of them), and 272 drawings — 256 wonder marks and 16 part emblems — rasterised to PNG and placed under their formula or heading. |
 | EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. Not run through epubcheck (no Java on the author's machine). |
 | HTML site | `build/html/index.html` + `catalogue.html` | Script-free mathematics, 256 stable anchors, client-side search. |
 | Plain text | `build/text/256-mathematical-wonders.txt` | Portable notation, no engine needed. |
@@ -48,6 +48,11 @@ conversion, or ink-limit compliance.
 - Mathematics is converted by Pandoc into native Word equations (OMML), which are
   editable and reflow correctly. 667 equation objects are present in the built
   file, verified by the validator reading `word/document.xml`.
+- Every drawing is rasterised by resvg at 600 px (marks) and 900 px (emblems),
+  cached in `build/docx/img/`, and inserted by python-docx: a wonder's plate
+  under its equation with the authored caption beneath, a part's emblem under
+  its heading. Word cannot take SVG through python-docx, so the PNGs are the
+  deliverable rather than a fallback.
 - **What does not round-trip faithfully:** equation *spacing* (Word's layout
   engine differs from Typst's), display-equation centring inside narrow columns,
   and the accent-ruled proposition block, which becomes an indented italic quote.

@@ -35,11 +35,11 @@
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="Squares growing by Fibonacci&#x27;s rule, each the sum of the two before it.">
   <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
-<rect x="26.00" y="66.00" width="-8.00" height="0.00" fill="none"/>
-<rect x="18.00" y="66.00" width="0.00" height="8.00" fill="none"/>
-<rect x="18.00" y="74.00" width="16.00" height="0.00" fill="none"/>
-<rect x="34.00" y="74.00" width="0.00" height="-24.00" fill="none"/>
-<rect x="34.00" y="50.00" width="-40.00" height="0.00" fill="none"/>
+<rect x="55.00" y="60.00" width="10.00" height="10.00" fill="none"/>
+<rect x="65.00" y="60.00" width="10.00" height="10.00" fill="none"/>
+<rect x="55.00" y="70.00" width="20.00" height="20.00" fill="none"/>
+<rect x="25.00" y="60.00" width="30.00" height="30.00" fill="none"/>
+<rect x="25.00" y="10.00" width="50.00" height="50.00" fill="none"/>
   </g>
 </svg>
     <figcaption>Squares growing by Fibonacci&#x27;s rule, each the sum of the two before it.</figcaption>
@@ -72,7 +72,7 @@
 <h3 id="the-significance">The significance</h3>
 <p>The closed form turns a recursive definition into a statement about size. Because <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>ψ</mi><mo stretchy="false" form="prefix">|</mo><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">|\psi|&lt;1</annotation></semantics></math>, the term <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ψ</mi><mi>n</mi></msup><annotation encoding="application/x-tex">\psi^{n}</annotation></semantics></math> tends to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>n</mi></msub><annotation encoding="application/x-tex">F_{n}</annotation></semantics></math> is the nearest integer to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>φ</mi><mi>n</mi></msup><mi>/</mi><msqrt><mn>5</mn></msqrt></mrow><annotation encoding="application/x-tex">\varphi^{n}/\sqrt5</annotation></semantics></math> for every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">n\ge0</annotation></semantics></math>; at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">n=10</annotation></semantics></math> that quotient is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55.0036</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">55.0036\ldots</annotation></semantics></math>, whose nearest integer is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>55</mn><annotation encoding="application/x-tex">55</annotation></semantics></math>. The recurrence also counts things: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><annotation encoding="application/x-tex">F_{n+1}</annotation></semantics></math> is the number of ways to tile a strip of length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> with squares and dominoes, since the first tile is either a square, leaving a strip of length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n-1</annotation></semantics></math>, or a domino, leaving one of length <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n-2</annotation></semantics></math>. That is the recurrence again, with the same initial values.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/mw/w/015/">015</a></strong> derives the golden ratio as the positive root of the same quadratic, and gives the closed form used here. <strong><a href="/mw/w/021/">021</a></strong> treats general linear recurrences, for which this sequence is the standard example and the characteristic equation the general method. <strong><a href="/mw/w/004/">004</a></strong> describes the Euclidean algorithm, whose slowest case is a pair of consecutive Fibonacci numbers: the quotients are all <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> until the final step, so the remainders shrink as slowly as the algorithm allows.</p>
+<p><strong><a href="../015/index.html">015</a></strong> derives the golden ratio as the positive root of the same quadratic, and gives the closed form used here. <strong><a href="../021/index.html">021</a></strong> treats general linear recurrences, for which this sequence is the standard example and the characteristic equation the general method. <strong><a href="../004/index.html">004</a></strong> describes the Euclidean algorithm, whose slowest case is a pair of consecutive Fibonacci numbers: the quotients are all <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> until the final step, so the remainders shrink as slowly as the algorithm allows.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>A recurrence with two terms of memory is not a formula for the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th term; it is a rule for producing one. The closed form shows that the rule and the geometry of the golden ratio are one fact seen twice. The exponential rate is a property of the rule rather than of the seeds: change the seeds and the same rate survives, change the coefficients and it does not.</p>
   </div>
@@ -99,16 +99,16 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/mw/w/015/">015</a> · Golden ratio</li>
-      <li><a href="/mw/w/021/">021</a> · Recurrence relations</li>
-      <li><a href="/mw/w/004/">004</a> · Euclidean algorithm</li>
+      <li><a href="../015/index.html">015</a> · Golden ratio</li>
+      <li><a href="../021/index.html">021</a> · Recurrence relations</li>
+      <li><a href="../004/index.html">004</a> · Euclidean algorithm</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
     <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/014-fibonacci-recurrence/">https://ericmourant.xyz/mw/wonders/014-fibonacci-recurrence/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/mw/w/013/">← 013 Pascal’s triangle</a><a rel="next" href="/mw/w/015/">015 Golden ratio →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../013/index.html">← 013 Pascal’s triangle</a><a rel="next" href="../015/index.html">015 Golden ratio →</a></nav>
 </article>
 </main>
 <footer class="colophon">

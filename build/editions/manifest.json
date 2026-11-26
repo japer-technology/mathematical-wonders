@@ -213,7 +213,7 @@
   "weight_g": 697,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2604832,
+  "bytes": 2604945,
   "spill": 0
  },
  {
@@ -244,7 +244,7 @@
   "weight_g": 704,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2682144,
+  "bytes": 2682258,
   "spill": 0
  },
  {
@@ -275,7 +275,7 @@
   "weight_g": 774,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2681131,
+  "bytes": 2681243,
   "spill": 0
  },
  {
@@ -306,7 +306,7 @@
   "weight_g": 848,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2580781,
+  "bytes": 2580892,
   "spill": 0
  },
  {
@@ -337,7 +337,7 @@
   "weight_g": 814,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2747886,
+  "bytes": 2747995,
   "spill": 0
  },
  {
@@ -368,7 +368,7 @@
   "weight_g": 826,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2693688,
+  "bytes": 2693802,
   "spill": 0
  },
  {
@@ -399,7 +399,7 @@
   "weight_g": 950,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2754814,
+  "bytes": 2754924,
   "spill": 0
  },
  {
@@ -430,7 +430,7 @@
   "weight_g": 997,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2759035,
+  "bytes": 2759144,
   "spill": 0
  },
  {
@@ -461,7 +461,7 @@
   "weight_g": 1201,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2703064,
+  "bytes": 2703170,
   "spill": 0
  },
  {
@@ -492,7 +492,7 @@
   "weight_g": 1269,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2597886,
+  "bytes": 2598002,
   "spill": 0
  },
  {
@@ -523,7 +523,7 @@
   "weight_g": 1234,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 2748430,
+  "bytes": 2748540,
   "spill": 0
  },
  {
@@ -616,7 +616,7 @@
   "weight_g": 1703,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3432862,
+  "bytes": 3432972,
   "spill": 0
  },
  {
@@ -707,10 +707,7 @@
   "pages": 273,
   "spine_mm": 15.6,
   "weight_g": 2457,
-  "pages_actual": 273,
-  "spine_actual_mm": 15.6,
-  "bytes": 2173176,
-  "spill": 0
+  "error": "error: failed to write PDF file (The process cannot access the file because it is being used by another process. (os error 32))"
  },
  {
   "name": "a3",
@@ -740,7 +737,7 @@
   "weight_g": 3405,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3568233,
+  "bytes": 3568340,
   "spill": 0
  },
  {
@@ -771,7 +768,7 @@
   "weight_g": 4778,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3625979,
+  "bytes": 3626089,
   "spill": 0
  },
  {
@@ -802,7 +799,7 @@
   "weight_g": 7371,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3562763,
+  "bytes": 3562872,
   "spill": 0
  },
  {
@@ -833,7 +830,7 @@
   "weight_g": 9555,
   "pages_actual": 273,
   "spine_actual_mm": 15.6,
-  "bytes": 3695800,
+  "bytes": 3695909,
   "spill": 0
  }
 ]

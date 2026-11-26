@@ -22,7 +22,7 @@ import unicodedata
 import time
 from pathlib import Path
 
-from . import notation
+from . import docx_marks, marks, notation
 from .loader import (Book, EPILOGUE, HOW_TO_READ, PREFACE,
                      load_book, load_fragment, write_catalogue)
 from .poster_text import parts as text_parts, to_math
@@ -395,6 +395,9 @@ def build_docx(book: Book, source: Path) -> Path:
     if reference.exists():
         cmd += ["--reference-doc", str(reference)]
     run(cmd)
+    # Word gets rasterised drawings: python-docx cannot carry SVG.
+    added = docx_marks.add_marks(target, book, OUT["docx"] / "img")
+    print(f"   {added} marks drawn into the Word edition")
     return target
 
 
@@ -413,7 +416,31 @@ def build_epub(book: Book, source: Path, cover: Path | None) -> Path:
     if cover and cover.exists():
         cmd += ["--epub-cover-image", str(cover)]
     run(cmd)
+    _decorate_epub(book, target)
     return target
+
+
+def _decorate_epub(book: Book, target: Path) -> None:
+    """Inline every wonder's mark and every part's emblem into the EPUB.
+
+    The drawings are inline SVG inside the existing XHTML documents, so nothing
+    is added to the archive and the manifest needs no new entries. Pandoc has
+    already wrapped each entry in ``<section id="wNNN">``; the marks go in
+    after the heading, before the formula, exactly as in the printed page order.
+    """
+    import zipfile
+
+    part_map = {str(p["numeral"]).lower(): str(p["numeral"]) for p in book.parts}
+    staging = target.parent / (target.name + ".tmp")
+    with zipfile.ZipFile(target) as source, zipfile.ZipFile(staging, "w") as out:
+        for item in source.infolist():
+            data = source.read(item.filename)
+            if item.filename.endswith((".xhtml", ".html")):
+                text = data.decode("utf-8")
+                data = marks.decorate_sections(text, part_map).encode("utf-8")
+            out.writestr(item, data)
+    staging.replace(target)
+
 
 
 def build_html(book: Book, source: Path) -> Path:
@@ -435,6 +462,9 @@ def build_html(book: Book, source: Path) -> Path:
     html = target.read_text(encoding="utf-8")
     html = re.sub(r'<h2 id="[^"]*">(\d{3})\.',
                   lambda m: f'<h2 id="w{m.group(1)}">{m.group(1)}.', html)
+    # Every wonder's mark and every part's emblem, inline: this page is the book.
+    html = marks.decorate(html, {str(p["numeral"]).lower(): str(p["numeral"])
+                                 for p in book.parts})
     target.write_text(html, encoding="utf-8", newline="\n")
     write_catalogue_html(book, site)
     return target
@@ -454,6 +484,7 @@ def write_catalogue_html(book: Book, site: Path) -> Path:
             "kind": entry.kind,
             "status": entry.status,
             "url": f"index.html#w{entry.id}",
+            "svg": marks.mark(entry.id, small=True),
         })
     data = json.dumps(rows, ensure_ascii=False)
     target = site / "catalogue.html"
