@@ -2179,16 +2179,16 @@ means something.
 
 The expression
 
-The source is a verbal proposition, not an equation, and it quantifies over
-finite collections. In set form: if $A$ and $B$ are finite sets with
-$|A|>|B|$, then every function $f:A\to B$ sends two distinct elements of $A$
-to the same element of $B$. The general form replaces $|A|>|B|$ with
-$|A|>m|B|$ and concludes that some value is taken at least $m+1$ times. No
-structure is assumed on $A$ or $B$; the principle is a statement about
-cardinalities, and it is a theorem of finite set theory, provable in one
-line from the definition of an injection. The finite hypothesis does work:
-an infinite set can be put in bijection with a proper subset of itself, so
-counting arguments there need a different formulation.
+The imported source is a verbal proposition; the display above gives it as a
+formula. It quantifies over finite collections. In set form: if $A$ and $B$
+are finite sets with $|A|>|B|$, then every function $f:A\to B$ sends two
+distinct elements of $A$ to the same element of $B$. The general form
+replaces $|A|>|B|$ with $|A|>m|B|$ and concludes that some value is taken at
+least $m+1$ times. No structure is assumed on $A$ or $B$; the principle is a
+statement about cardinalities, and it is a theorem of finite set theory,
+provable in one line from the definition of an injection. The finite
+hypothesis does work: an infinite set can be put in bijection with a proper
+subset of itself, so counting arguments there need a different formulation.
 
 The meaning
 
@@ -2628,11 +2628,12 @@ have a root.
 
 The expression
 
-The entry’s expression is a verbal proposition, to be read as a theorem, not
-a definition. It quantifies over every polynomial with complex coefficients
-whose degree is at least one, and asserts that each has at least one root
-that is itself a complex number. The quantifier carries the content: one
-example proves nothing, and no finite list would establish the claim.
+The imported source is a verbal proposition; the display above states it as
+a theorem, not a definition. It quantifies over every polynomial with
+complex coefficients whose degree is at least one, and asserts that each has
+at least one root that is itself a complex number. The quantifier carries
+the content: one example proves nothing, and no finite list would establish
+the claim.
 
 A consequence follows by division. If $p$ has a root $r$, then
 $p(z)=(z-r)q(z)$ with $q$ of degree one less, so a degree-$n$ polynomial
@@ -8733,12 +8734,12 @@ functions is integrable.
 
 The expression
 
-The expression is a verbal proposition, not an equation: it names a
-construction, not a theorem. To integrate a nonnegative function, partition
-its range into bands between consecutive heights. For each band take the set
-of points where the function falls in it, measure that set, multiply by a
-height from the band, and add. The integral is the supremum over all finite
-bandings.
+The imported source is a verbal proposition: it names a construction, not a
+theorem, and the display above writes that construction as a supremum. To
+integrate a nonnegative function, partition its range into bands between
+consecutive heights. For each band take the set of points where the function
+falls in it, measure that set, multiply by a height from the band, and add.
+The integral is the supremum over all finite bandings.
 
 What the construction quantifies over is the function’s values, not its
 domain. That is why the sets matter: the recipe needs each level set to have
@@ -12333,8 +12334,8 @@ and to codes.
 
 The expression
 
-The displayed source is a verbal proposition, not an equation, and it should
-be read as one. It says: given a system $x\equiv a_i\pmod{m_i}$ for
+The imported source is a verbal proposition; the display above states it as
+a congruence. It says: given a system $x\equiv a_i\pmod{m_i}$ for
 $i=1,\ldots,k$, with the moduli $m_i$ pairwise coprime, there is exactly one
 solution modulo the product $M=m_1m_2\cdots m_k$.
 
@@ -13377,8 +13378,8 @@ The zeta function alone is not symmetric, since $\zeta(2)=1.6449$ while
 $\zeta(-1)=-0.0833$. The power of $\pi$ and the gamma factor are exactly the
 correction that makes the reflection exact.
 
-Because the source is verbal, this entry displays no canonical formula. The
-displays below give the standard formulation and the checks that test it.
+The source is verbal; the display above gives the standard formulation, and
+the displays below give the checks that test it.
 
 The meaning
 
@@ -19043,10 +19044,9 @@ The expression
 
 The imported statement is deliberately verbal. Its standard formal form
 mentions categories, set-valued functors and natural transformations, and it
-has both covariant and contravariant versions. Replacing this entry’s
-proposition with one of those formulae would choose a notation-heavy
-orientation not present in the source. The mathematical content can be
-stated without that choice.
+has both covariant and contravariant versions. The display above adopts one
+of those formulae, in the covariant form; the prose that follows keeps the
+notation-free statement, which does not choose an orientation.
 
 Fix an object $A$. For every object $X$, collect the maps from $A$ to $X$.
 This collection varies systematically with $X$: whenever there is a map from
@@ -32928,12 +32928,12 @@ and clocks separated by a few centimetres can now resolve it.
 
 The expression
 
-The canonical expression is a verbal proposition, not a formula, and it
-needs a metric before it can be calculated. Stated carefully: for observers
-held at fixed position in a stationary field, the ratio of their proper
-times between two events is the square root of the ratio of the $g_{tt}$
-components of the metric at their two locations. In the Schwarzschild
-geometry this becomes
+The imported source is a verbal proposition; the display above is the
+stationary-field form, and it needs a metric before it can be calculated.
+Stated carefully: for observers held at fixed position in a stationary
+field, the ratio of their proper times between two events is the square root
+of the ratio of the $g_{tt}$ components of the metric at their two
+locations. In the Schwarzschild geometry this becomes
 
 $$ \Delta\tau=\sqrt{1-\frac{r_{s}}{r}}\;\Delta t , $$
 
@@ -35250,10 +35250,11 @@ not an extra assumption; it is a consistency condition.
 
 The expression
 
-The expression is a verbal proposition with two implications: integer spin
-implies bosonic statistics, and half-integer spin implies fermionic
-statistics. It is a theorem of relativistic quantum field theory, not a
-definition, although every known particle conforms to it.
+The imported source is a verbal proposition with two implications: integer
+spin implies bosonic statistics, and half-integer spin implies fermionic
+statistics. The display above writes both as a single exchange phase. It is
+a theorem of relativistic quantum field theory, not a definition, although
+every known particle conforms to it.
 
 The assumptions belong in the statement. Spacetime is four-dimensional
 Minkowski space. The theory is Lorentz invariant, its energy is bounded
@@ -36760,12 +36761,13 @@ irreversible thermodynamics is the whole argument.
 
 The expression
 
-The expression is a verbal proposition: an inequality quantifying over
-systems, processes and times. For any isolated system, the entropy of its
-final equilibrium state is never less than the entropy of its initial state.
-“Isolated” means that no heat, no work and no matter cross the boundary.
-Equality holds for a reversible process, the inequality is strict for an
-irreversible one, and a decrease is excluded.
+The imported source is a verbal proposition: an inequality quantifying over
+systems, processes and times. The display above states it in symbols. For
+any isolated system, the entropy of its final equilibrium state is never
+less than the entropy of its initial state. “Isolated” means that no heat,
+no work and no matter cross the boundary. Equality holds for a reversible
+process, the inequality is strict for an irreversible one, and a decrease is
+excluded.
 
 It is not a theorem of mechanics, and it is not an identity. It is an
 empirical law, derivable from statistical assumptions about initial
@@ -38880,65 +38882,69 @@ GLOSSARY OF MATHEMATICAL SYMBOLS
 Symbols are listed with their spoken form and the number of wonders that use
 them. See the HTML and PDF editions for set notation.
 
+  implies                                         ⇒  ×31
   partial                                         ∂  ×26
-  the sum of                                      Σ  ×21
-  times                                           ·  ×18
-  pi                                              π  ×16
-  mu                                              μ  ×14
-  the integral of                                 ∫  ×12
+  the sum of                                      Σ  ×24
+  times                                           ·  ×20
+  mu                                              μ  ×20
+  pi                                              π  ×20
+  the integral of                                 ∫  ×14
+  is less than or equal to                        ≤  ×14
+  Delta                                           Δ  ×13
+  is greater than or equal to                     ≥  ×13
+  phi                                             φ  ×13
   nabla                                           ∇  ×12
-  Delta                                           Δ  ×10
-  is greater than or equal to                     ≥  ×8
-  implies                                         ⇒  ×7
+  tends to                                        →  ×11
+  ell                                             ℓ  ×9
+  omega                                           ω  ×9
+  the square root of                              √  ×9
+  times                                           ×  ×9
+  delta                                           δ  ×8
+  gamma                                           γ  ×8
+  lambda                                          λ  ×8
+  rho                                             ρ  ×8
   beta                                            β  ×7
+  is congruent to                                 ≡  ×7
   psi                                             ψ  ×7
-  rho                                             ρ  ×7
+  sigma                                           σ  ×7
   theta                                           θ  ×7
-  phi                                             φ  ×7
-  delta                                           δ  ×6
-  gamma                                           γ  ×6
-  lambda                                          λ  ×6
-  sigma                                           σ  ×6
-  the square root of                              √  ×6
-  tends to                                        →  ×6
+  Omega                                           Ω  ×6
+  nu                                              ν  ×6
+  Gamma                                           Γ  ×5
   h bar                                           ℏ  ×5
+  is an element of                                ∈  ×5
   the contour integral of                         ∮  ×5
+  tau                                             τ  ×5
   alpha                                           α  ×4
   modulo                                        mod  ×4
-  nu                                              ν  ×4
-  tau                                             τ  ×4
-  times                                           ×  ×4
+  chi                                             χ  ×4
+  epsilon                                         ε  ×4
   Lambda                                          Λ  ×3
+  is approximately                                ≈  ×3
   and so on                                       …  ×3
-  is congruent to                                 ≡  ×3
+  if and only if                                  ⇔  ×3
   infinity                                        ∞  ×3
-  is less than or equal to                        ≤  ×3
-  omega                                           ω  ×3
-  epsilon                                         ε  ×3
-  Gamma                                           Γ  ×2
-  Omega                                           Ω  ×2
-  is approximately                                ≈  ×2
-  chi                                             χ  ×2
+  the real part                                  Re  ×3
+  xi                                              ξ  ×3
+  zeta                                            ζ  ×3
+  Psi                                             Ψ  ×2
+  Sigma                                       Sigma  ×2
   corresponds to                                  ↔  ×2
-  the real part                                  Re  ×2
-  zeta                                            ζ  ×2
+  is not an element of                            ∉  ×2
+  variance                                      Var  ×2
+  plus or minus                                   ±  ×2
+  the product of                                  ∏  ×2
   Phi                                             Φ  ×1
-  Sigma                                       Sigma  ×1
   intersection                                    ∩  ×1
   union                                           ∪  ×1
-  ell                                             ℓ  ×1
-  if and only if                                  ⇔  ×1
-  is not an element of                            ∉  ×1
   covariance                                    Cov  ×1
   fixed points                                  Fix  ×1
   orbit                                         Orb  ×1
   residue                                       Res  ×1
   stabiliser                                   Stab  ×1
-  variance                                      Var  ×1
   nullity                                    nullity  ×1
   rank                                         rank  ×1
-  plus or minus                                   ±  ×1
-  the product of                                  ∏  ×1
+  is a subset of                                  ⊂  ×1
 
 SOURCES
 ========
@@ -38953,8 +38959,8 @@ SOURCES
     démontre l'impossibilité de la résolution de l'équation générale du
     cinquième degré, 1824.
 
-- Abel, Niels Henrik, Untersuchungen über die Reihe $1 + fracm1x +
-    fracm(m-1)1 cdot 2x^2 + cdots$, 1826.
+- Abel, Niels Henrik, Untersuchungen über die Reihe $1 + \frac{m}{1}x +
+    \frac{m(m-1)}{1 \cdot 2}x^2 + \cdots$, 1826.
 
 - al-Karaji, al-Fakhri.
 
@@ -39060,7 +39066,7 @@ SOURCES
 - Brahmagupta, Brahmasphutasiddhanta.
 
 - Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, On the
-    modularity of elliptic curves over $mathbbQ$: wild 3-adic exercises,
+    modularity of elliptic curves over $\mathbb{Q}$: wild 3-adic exercises,
     2001.
 
 - Brout, Robert; Englert, Franc cois, Broken symmetry and the mass of gauge
@@ -39079,7 +39085,7 @@ SOURCES
     pollen of plants; and on the general existence of active molecules in
     organic and inorganic bodies, 1828.
 
-- Burnside, William, On groups of order $p^alpha q^beta$, 1904.
+- Burnside, William, On groups of order $p^{\alpha} q^{\beta}$, 1904.
 
 - Burnside, William, The Theory of Groups of Finite Order, 1897.
 
@@ -39135,7 +39141,7 @@ SOURCES
 - Cayley, Arthur, A memoir on the theory of matrices, 1858.
 
 - Cayley, Arthur, On the theory of groups, as depending on the symbolic
-    equation $theta^n = 1$, 1854.
+    equation $\theta^n = 1$, 1854.
 
 - Ceva, Giovanni, De lineis rectis se invicem secantibus statica
     constructio, 1678.
@@ -39194,8 +39200,8 @@ SOURCES
     finitis, ad instar regularum pro cubicis quae vocantur Cardani,
     resolutio analytica, 1707.
 
-- de Moivre, Abraham, Approximatio ad summam terminorum binomii $(a+b)^n$ in
-    seriem expansi, 1733.
+- de Moivre, Abraham, Approximatio ad summam terminorum binomii $(a+b)^{n}$
+    in seriem expansi, 1733.
 
 - de Moivre, Abraham, Miscellanea analytica de seriebus et quadraturis,
     1730.
@@ -39411,7 +39417,7 @@ SOURCES
 - Gödel, Kurt, Über formal unentscheidbare Sätze der Principia Mathematica
     und verwandter Systeme I, 1931.
 
-- Hadamard, Jacques, Sur la distribution des zéros de la fonction $zeta(s)$
+- Hadamard, Jacques, Sur la distribution des zéros de la fonction $\zeta(s)$
     et ses conséquences arithmétiques, 1896.
 
 - Hall, Philip, On representatives of subsets, 1935.
@@ -39548,7 +39554,7 @@ SOURCES
 
 - Lie, Sophus, Theorie der Transformationsgruppen. Erster Abschnitt, 1888.
 
-- Lindemann, Ferdinand, Über die Zahl $pi$, 1882.
+- Lindemann, Ferdinand, Über die Zahl $\pi$, 1882.
 
 - Liouville, Joseph, Lec cons sur les fonctions doublement périodiques,
     1847.
@@ -39587,8 +39593,8 @@ SOURCES
 
 - Malthus, Thomas Robert, An Essay on the Principle of Population, 1798.
 
-- Mandelbrot, Benoit B., Fractal Aspects of the Iteration of $z mapsto
-    lambda z(1-z)$ for Complex $lambda$ and $z$, 1980.
+- Mandelbrot, Benoit B., Fractal Aspects of the Iteration of $z \mapsto
+    \lambda z(1-z)$ for Complex $\lambda$ and $z$, 1980.
 
 - Markov, Andrey, Extension of the law of large numbers to dependent
     quantities, 1906.

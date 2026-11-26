@@ -17888,7 +17888,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - 't Hooft, Gerard, #emph[Dimensional reduction in quantum gravity], 1993.
 - 't Hooft, Gerard, #emph[Renormalization of massless Yang-Mills fields], 1971.
 - Abel, Niels Henrik, #emph[Mémoire sur les équations algébriques, où l'on démontre l'impossibilité de la résolution de l'équation générale du cinquième degré], 1824.
-- Abel, Niels Henrik, #emph[Untersuchungen über die Reihe $1 + f r a c m 1 x + f r a c m\(m - 1\)1 c d o t 2 x^2 + c d o t s$], 1826.
+- Abel, Niels Henrik, #emph[Untersuchungen über die Reihe $1 + m / 1 x + frac(m\(m - 1\), 1 dot.op 2) x^2 + dots.h.c$], 1826.
 - al-Karaji, #emph[al-Fakhri].
 - al-Khwarizmi, #emph[Kitab al-mukhtasar fi hisab al-jabr wa-al-muqabala].
 - al-Tusi, Nasir al-Din, #emph[Kitab al-Shakl al-Qatta'], 1260.
@@ -17929,13 +17929,13 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Boyer, Carl B.; Merzbach, Uta C., #emph[A History of Mathematics], 2011.
 - Boyle, Robert, #emph[New Experiments Physico-Mechanical, Touching the Spring of the Air, and its Effects], 1662.
 - Brahmagupta, #emph[Brahmasphutasiddhanta].
-- Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, #emph[On the modularity of elliptic curves over $m a t h b b Q$: wild 3-adic exercises], 2001.
+- Breuil, Christophe; Conrad, Brian; Diamond, Fred; Taylor, Richard, #emph[On the modularity of elliptic curves over $bb(Q)$: wild 3-adic exercises], 2001.
 - Brout, Robert; Englert, Franc cois, #emph[Broken symmetry and the mass of gauge vector mesons], 1964.
 - Brouwer, Luitzen Egbertus Jan, #emph[Beweis der Invarianz des n-dimensionalen Gebiets], 1912.
 - Brouwer, Luitzen Egbertus Jan, #emph[Beweis des Jordanschen Kurvensatzes], 1910.
 - Brouwer, Luitzen Egbertus Jan, #emph[Über Abbildung von Mannigfaltigkeiten], 1911.
 - Brown, Robert, #emph[A brief account of microscopical observations made in the months of June, July and August 1827, on the particles contained in the pollen of plants; and on the general existence of active molecules in organic and inorganic bodies], 1828.
-- Burnside, William, #emph[On groups of order $p^a l p h a q^b e t a$], 1904.
+- Burnside, William, #emph[On groups of order $p^alpha q^beta$], 1904.
 - Burnside, William, #emph[The Theory of Groups of Finite Order], 1897.
 - Cajori, Florian, #emph[A History of Mathematical Notations], 1928.
 - Callen, Herbert; Welton, Theodore, #emph[Irreversibility and generalized noise], 1951.
@@ -17955,7 +17955,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cauchy, Augustin-Louis, #emph[Sur un nouveau genre de calcul analogue au calcul infinitésimal], 1826.
 - Cavendish, Henry, #emph[Experiments to determine the density of the earth], 1798.
 - Cayley, Arthur, #emph[A memoir on the theory of matrices], 1858.
-- Cayley, Arthur, #emph[On the theory of groups, as depending on the symbolic equation $t h e t a^n = 1$], 1854.
+- Cayley, Arthur, #emph[On the theory of groups, as depending on the symbolic equation $theta^n = 1$], 1854.
 - Ceva, Giovanni, #emph[De lineis rectis se invicem secantibus statica constructio], 1678.
 - Chebyshev, Pafnuty, #emph[Des valeurs moyennes], 1867.
 - Chernoff, Herman, #emph[A measure of asymptotic efficiency for tests of a hypothesis based on the sum of observations], 1952.
@@ -18059,7 +18059,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Gubser, Steven; Klebanov, Igor; Polyakov, Alexander, #emph[Gauge theory correlators from non-critical string theory], 1998.
 - Gödel, Kurt, #emph[Letter to John von Neumann, 20 March 1956], 1956.
 - Gödel, Kurt, #emph[Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I], 1931.
-- Hadamard, Jacques, #emph[Sur la distribution des zéros de la fonction $z e t a\(s\)$ et ses conséquences arithmétiques], 1896.
+- Hadamard, Jacques, #emph[Sur la distribution des zéros de la fonction $zeta\(s\)$ et ses conséquences arithmétiques], 1896.
 - Hall, Philip, #emph[On representatives of subsets], 1935.
 - Hamilton, William Rowan, #emph[On a general method in dynamics], 1834.
 - Hartley, R. V. L., #emph[Transmission of Information], 1928.
@@ -18112,7 +18112,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Lema^itre, Georges, #emph[Un univers homogène de masse constante et de rayon croissant rendant compte de la vitesse radiale des nébuleuses extra-galactiques], 1927.
 - Lewis, Gilbert N.; Randall, Merle, #emph[Thermodynamics and the Free Energy of Chemical Substances], 1923.
 - Lie, Sophus, #emph[Theorie der Transformationsgruppen. Erster Abschnitt], 1888.
-- Lindemann, Ferdinand, #emph[Über die Zahl $p i$], 1882.
+- Lindemann, Ferdinand, #emph[Über die Zahl $pi$], 1882.
 - Liouville, Joseph, #emph[Lec cons sur les fonctions doublement périodiques], 1847.
 - Liouville, Joseph, #emph[Sur le développement des fonctions ou parties de fonctions en séries dont les divers termes sont assujettis à satisfaire à une même équation différentielle du second ordre contenant un paramètre variable], 1836.
 - Lobachevsky, Nikolai, #emph[O nachalakh geometrii], 1829.
@@ -18127,7 +18127,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Maclaurin, Colin, #emph[A Treatise of Fluxions], 1742.
 - Maldacena, Juan, #emph[The large N limit of superconformal field theories and supergravity], 1998.
 - Malthus, Thomas Robert, #emph[An Essay on the Principle of Population], 1798.
-- Mandelbrot, Benoit B., #emph[Fractal Aspects of the Iteration of $z m a p s t o l a m b d a z\(1 - z\)$ for Complex $l a m b d a$ and $z$], 1980.
+- Mandelbrot, Benoit B., #emph[Fractal Aspects of the Iteration of $z mapsto lambda z\(1 - z\)$ for Complex $lambda$ and $z$], 1980.
 - Markov, Andrey, #emph[Extension of the law of large numbers to dependent quantities], 1906.
 - Martzloff, Jean-Claude, #emph[A History of Chinese Mathematics], 1997.
 - Maupertuis, Pierre Louis Moreau de, #emph[Accord de différentes lois de la nature qui avaient jusqu'ici paru incompatibles], 1744.
