@@ -1,4 +1,5 @@
-# Generated artefacts: rebuild with `make all`, never commit.
+# Generated artefacts: build/ is tracked deliberately (the published PDFs and
+# editions are part of the repository); regenerate with `make all`.
 dist/
 
 # Python

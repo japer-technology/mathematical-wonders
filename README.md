@@ -5,7 +5,7 @@ the workshop that produces it. The prose lives in `content/entries/`; every
 edition is generated from there, so no format is ever edited by hand.
 
 **Current state:** 256 entries, 284,286 words, 16 parts. The print edition is
-830 pages at 156 × 234 mm; the digital edition is 1,030 pages at A5. The same
+852 pages at 156 × 234 mm; the digital edition is 1,052 pages at A5. The same
 manuscript produces the print PDF, the digital and archival PDFs, the Word
 edition, EPUB 3, the website, a plain-text edition, posters, a single-file
 offline book, and `mw.html` — the book as one application.

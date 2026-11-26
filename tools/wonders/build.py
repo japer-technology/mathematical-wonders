@@ -194,16 +194,31 @@ _TEX_SYMBOLS = {
 }
 
 
+_MATH_SPAN = re.compile(r"(\$[^$]+\$)")
+
+
 def tex_to_unicode(text: str) -> str:
-    r"""Turn BibTeX escapes into printable Unicode: {\"o} -> ö, {\ss} -> ß."""
-    text = re.sub(r"\{\\([\"'`^~=.vucH])([A-Za-z])\}",
-                  lambda m: m.group(2) + _TEX_ACCENTS[m.group(1)], text)
-    text = re.sub(r"\{\\c\{([A-Za-z])\}\}", lambda m: m.group(1) + "\u0327", text)
-    text = re.sub(r"\{\\([A-Za-z]+)\}",
-                  lambda m: _TEX_SYMBOLS.get(m.group(0)[1:-1], m.group(0)[1:-1]),
-                  text)
-    text = text.replace("{", "").replace("}", "").replace("\\", "")
-    return unicodedata.normalize("NFC", text)
+    r"""Turn BibTeX escapes into printable Unicode: {\"o} -> ö, {\ss} -> ß.
+
+    Maths spans ($...$) are kept verbatim so that titles such as
+    `...die Reihe $1 + \frac{m}{1}x + \cdots$` pass through to the
+    assembled manuscript intact and are typeset like entry mathematics
+    instead of being flattened to `fracm1x`.
+    """
+    parts = _MATH_SPAN.split(text)
+    out: list[str] = []
+    for i, part in enumerate(parts):
+        if i % 2:
+            out.append(part)
+            continue
+        part = re.sub(r"\{\\([\"'`^~=.vucH])([A-Za-z])\}",
+                      lambda m: m.group(2) + _TEX_ACCENTS[m.group(1)], part)
+        part = re.sub(r"\{\\c\{([A-Za-z])\}\}", lambda m: m.group(1) + "\u0327", part)
+        part = re.sub(r"\{\\([A-Za-z]+)\}",
+                      lambda m: _TEX_SYMBOLS.get(m.group(0)[1:-1], m.group(0)[1:-1]), part)
+        part = part.replace("{", "").replace("}", "").replace("\\", "")
+        out.append(part)
+    return unicodedata.normalize("NFC", "".join(out))
 
 
 def bibliography(book: Book) -> str:

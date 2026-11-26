@@ -52,6 +52,9 @@ jobs:
       - name: Validate
         run: python wonders.py validate
 
+      - name: Audit records against entries and the bibliography
+        run: python wonders.py record-check
+
       - name: Build the views and the single-file editions
         run: python wonders.py views
 

@@ -131,7 +131,7 @@ spine width computed as
 spine_mm ≈ pages × 0.0572    (60# white offset stock)
 ```
 
-For the current 107-page interior that gives 6.12 mm. Cream stock is thicker
+For the current 852-page interior that gives 48.73 mm. Cream stock is thicker
 (≈ 0.0635 mm/page); if the book prints on cream, change the constant. The
 calculation is written to `build/pdf/cover-print.txt` beside the file, and the
 barcode area is left clear as printers require. **Not validated against any

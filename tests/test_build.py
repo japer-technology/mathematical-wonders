@@ -68,6 +68,16 @@ class TestAssembly(unittest.TestCase):
             stray = [c for c in block if ord(c) > 127]
             self.assertFalse(stray, f"stray characters {stray} in {block[:40]}")
 
+    def test_bibliography_math_survives_assembly(self):
+        """Titles that carry maths must not be flattened: the writer keeps
+        $...$ spans verbatim, so the assembled Sources must still contain
+        the LaTeX commands and no residue like `fracm1x`."""
+        self.assertIn(r"\frac{m}{1}x", self.text)
+        self.assertIn(r"\mathbb{Q}", self.text)
+        self.assertIn(r"\theta^n", self.text)
+        self.assertNotIn("fracm1x", self.text)
+        self.assertNotIn("mathbbQ", self.text)
+
 
 class TestProof(unittest.TestCase):
     """The single-wonder proof must contain that wonder and nothing else."""

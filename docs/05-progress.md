@@ -64,9 +64,9 @@ what is not. This is the engineering log; the writing backlog lives in
 
 ## Phase 6 — Quality and automation
 
-- Validator: 1,543 checks over catalogue integrity, schema conformance,
+- Validator: 1,293 checks over catalogue integrity, schema conformance,
   notation, accessibility, references, style, statuses, preservation and the
-  built artefacts themselves. Current state: **0 errors, 1 warning, 330 notes.**
+  built artefacts themselves. Current state: **0 errors, 0 warnings, 653 notes.**
 - Report written to `build/reports/validation.md` and `.json` after every run.
 - One GitHub Actions workflow builds and validates on push, and uploads the
   publications.
@@ -89,7 +89,7 @@ writing programme; they are kept as a record, not as current fact. Run
 | Entries | 256 (16 parts × 16) |
 | Words | 15,499 |
 | Formats built | 8 |
-| Automated checks | 1,543 (0 errors) |
+| Automated checks | 1,293 (0 errors) |
 | Print PDF | 107 pages, 1.21 MB, 156 × 234 mm |
 | Digital PDF | hyperlinked, bookmarked, searchable |
 | Archival PDF | PDF/A-2b, XMP `pdfaid:part = 2` |
@@ -105,8 +105,10 @@ These figures are a snapshot of the build at the time of writing. `make status` 
    documented rather than faked (`docs/03-publishing.md` §5).
 2. **EPUBCheck.** Not run: no JVM on this machine. The command that closes the gap
    is in the publishing document.
-3. **253 entries at summary length.** The writing programme, not an engineering
-   task.
+3. **The review ladder.** All 256 entries are written to the ten-section
+   standard (284,286 words), but 253 still carry `draft` until the claim-check
+   register, the math and history reviews and the spoken-description hearing
+   recorded in `11-closing-the-two-worklists.md` are worked through.
 4. **No index.** Requires human term selection; the searchable catalogue serves
    the same need for the digital editions.
 5. **Poster art direction.** One typographic family exists; expression-specific
@@ -117,7 +119,7 @@ These figures are a snapshot of the build at the time of writing. `make status` 
 ```bash
 make setup     # once: Python environment, pinned dependencies, Word styles
 make all       # every format
-make validate  # 1,543 checks
+make validate  # 1,293 checks
 make status    # what exists, and its size
 ```
 

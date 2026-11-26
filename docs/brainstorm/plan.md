@@ -21,7 +21,7 @@ says what to build, in what order, and what to decline.
 
 ## 1. The diagnosis in one page
 
-The corpus is finished. 256 entries, 16 parts, 284,286 words, 830 printed pages,
+The corpus is finished. 256 entries, 16 parts, 284,286 words, 852 printed pages,
 1,293 automated checks, 15,858 MathML expressions, 256 stable ids. Nothing in
 this plan rewrites a word of it.
 
