@@ -1,6 +1,6 @@
 # Spoken-description hearing order
 
-Generated 2026-11-26 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Risk-ranked order for the Q4 hearing: the 256 spoken descriptions every entry needs before its accessibility status may move from `auto` to `reviewed`. Read-only; the hearing itself is human.
+Generated 2026-11-27 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Risk-ranked order for the Q4 hearing: the 256 spoken descriptions every entry needs before its accessibility status may move from `auto` to `reviewed`. Read-only; the hearing itself is human.
 
 Risk = length + 2 × uncommon-word count + 2 × number count + LaTeX command count + symbol count. The three new drafts sit at the top because nothing hears a fresh draft like its author; 203 carries its length flag.
 
@@ -9,15 +9,15 @@ Risk = length + 2 × uncommon-word count + 2 × number count + LaTeX command cou
 | 1 | 032 | Four-colour theorem | 0 | 0 | new draft |
 | 2 | 202 | Noether’s theorem | 0 | 0 | new draft |
 | 3 | 237 | Bell’s theorem | 0 | 0 | new draft |
-| 4 | 203 | Maxwell’s equations | 74 | 187 | length |
-| 5 | 018 | Viète’s formulas | 38 | 111 |  |
-| 6 | 188 | Lorenz equations | 44 | 106 |  |
-| 7 | 254 | Black–Scholes equation | 46 | 106 |  |
-| 8 | 003 | Positional number systems | 42 | 105 |  |
-| 9 | 013 | Pascal’s triangle | 38 | 105 |  |
-| 10 | 030 | Ramsey’s theorem | 46 | 105 |  |
-| 11 | 234 | Dirac equation | 37 | 105 |  |
-| 12 | 256 | AdS/CFT correspondence | 40 | 103 |  |
+| 4 | 018 | Viète’s formulas | 38 | 111 |  |
+| 5 | 188 | Lorenz equations | 44 | 106 |  |
+| 6 | 254 | Black–Scholes equation | 46 | 106 |  |
+| 7 | 003 | Positional number systems | 42 | 105 |  |
+| 8 | 013 | Pascal’s triangle | 38 | 105 |  |
+| 9 | 030 | Ramsey’s theorem | 46 | 105 |  |
+| 10 | 234 | Dirac equation | 37 | 105 |  |
+| 11 | 256 | AdS/CFT correspondence | 40 | 103 |  |
+| 12 | 203 | Maxwell’s equations | 31 | 102 |  |
 | 13 | 255 | Holographic principle | 42 | 101 |  |
 | 14 | 159 | Chernoff bounds | 44 | 100 |  |
 | 15 | 014 | Fibonacci recurrence | 29 | 96 |  |
@@ -100,23 +100,23 @@ Risk = length + 2 × uncommon-word count + 2 × number count + LaTeX command cou
 | 92 | 227 | Schrödinger equation | 28 | 72 |  |
 | 93 | 232 | Pauli exclusion principle | 26 | 72 |  |
 | 94 | 245 | Partition function | 30 | 72 |  |
-| 95 | 048 | Constructible numbers | 30 | 71 |  |
-| 96 | 060 | Lebesgue integral | 31 | 71 |  |
-| 97 | 113 | Group axioms | 32 | 71 |  |
-| 98 | 169 | Fast Fourier transform | 28 | 71 |  |
-| 99 | 215 | Geodesic equation | 23 | 71 |  |
-| 100 | 249 | Jarzynski equality | 27 | 71 |  |
-| 101 | 001 | Peano axioms | 24 | 70 |  |
-| 102 | 011 | Divergence of the harmonic series | 24 | 70 |  |
-| 103 | 055 | Newton’s method | 31 | 70 |  |
-| 104 | 077 | Argument principle | 29 | 70 |  |
-| 105 | 131 | Gauss–Bonnet theorem | 25 | 70 |  |
-| 106 | 164 | Shannon source-coding theorem | 27 | 70 |  |
-| 107 | 165 | Shannon channel-capacity theorem | 27 | 70 |  |
-| 108 | 183 | Heat equation | 29 | 70 |  |
-| 109 | 192 | KAM theorem | 27 | 70 |  |
-| 110 | 238 | Yang–Mills theory | 27 | 70 |  |
-| 111 | 248 | Fluctuation–dissipation theorem | 28 | 70 |  |
+| 95 | 248 | Fluctuation–dissipation theorem | 28 | 72 |  |
+| 96 | 048 | Constructible numbers | 30 | 71 |  |
+| 97 | 060 | Lebesgue integral | 31 | 71 |  |
+| 98 | 113 | Group axioms | 32 | 71 |  |
+| 99 | 169 | Fast Fourier transform | 28 | 71 |  |
+| 100 | 215 | Geodesic equation | 23 | 71 |  |
+| 101 | 249 | Jarzynski equality | 27 | 71 |  |
+| 102 | 001 | Peano axioms | 24 | 70 |  |
+| 103 | 011 | Divergence of the harmonic series | 24 | 70 |  |
+| 104 | 055 | Newton’s method | 31 | 70 |  |
+| 105 | 077 | Argument principle | 29 | 70 |  |
+| 106 | 131 | Gauss–Bonnet theorem | 25 | 70 |  |
+| 107 | 164 | Shannon source-coding theorem | 27 | 70 |  |
+| 108 | 165 | Shannon channel-capacity theorem | 27 | 70 |  |
+| 109 | 183 | Heat equation | 29 | 70 |  |
+| 110 | 192 | KAM theorem | 27 | 70 |  |
+| 111 | 238 | Yang–Mills theory | 27 | 70 |  |
 | 112 | 058 | L’Hôpital’s rule | 29 | 69 |  |
 | 113 | 117 | Class equation | 28 | 69 |  |
 | 114 | 123 | Fundamental theorem of finite abelian groups | 30 | 69 |  |
