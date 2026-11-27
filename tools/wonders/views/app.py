@@ -329,6 +329,17 @@ APP_JS = r"""
 """
 
 
+def _carve(html: str) -> str:
+    """Rewrite in-page wonder anchors to app routes.
+
+    The rendered book links connections as ``href="#wNNN"``, which resolves
+    on the single-page edition but not inside the application, where one
+    wonder is rendered at a time. The application's router answers
+    ``?w=NNN``, so the anchors are rewritten before the bodies are embedded.
+    """
+    return re.sub(r'href="#w(\d{3})"', r'href="?w=\1"', html)
+
+
 def _split(html: str) -> tuple[dict[str, str], list[str], dict[str, dict], list[str]]:
     """Carve the rendered book into entry bodies and back-matter sections."""
     hits = list(ENTRY.finditer(html))
@@ -343,7 +354,7 @@ def _split(html: str) -> tuple[dict[str, str], list[str], dict[str, dict], list[
         else:
             tail = html.find("<h1", start)
             end = tail if tail > 0 else len(html)
-        bodies[hit.group(1)] = html[start:end]
+        bodies[hit.group(1)] = _carve(html[start:end])
         order.append(hit.group(1))
 
     back: dict[str, dict] = {}
@@ -357,7 +368,7 @@ def _split(html: str) -> tuple[dict[str, str], list[str], dict[str, dict], list[
             end = heads[i + 1].start() if i + 1 < len(heads) else len(tail)
             key = head.group(1)
             back[key] = {"t": re.sub(r"<[^>]+>", "", head.group(2)).strip(),
-                         "h": tail[start:end]}
+                         "h": _carve(tail[start:end])}
             backorder.append(key)
     return bodies, order, back, backorder
 

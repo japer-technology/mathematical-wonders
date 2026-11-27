@@ -226,6 +226,24 @@ def check(book: Book) -> list[str]:
         ctx = make_context(book, Path(a))
         problems.extend(_missing_outputs(ctx))
         problems.extend(_broken_links(ctx))
+        problems.extend(_app_anchor_check(ctx))
+    return problems
+
+
+def _app_anchor_check(ctx: Context) -> list[str]:
+    """The single-file application must not embed in-page wonder anchors.
+
+    Entry bodies are rendered one at a time, so a leftover ``href="#wNNN"``
+    inside the embedded content is a dead link (OPF of the app route set is
+    ``?w=NNN``; the carve step rewrites them). Check the built file directly,
+    including the JSON-escaped form.
+    """
+    problems: list[str] = []
+    for app in ctx.site.glob("mw.html"):
+        text = app.read_text(encoding="utf-8")
+        if 'href=\\"#w' in text or 'href="#w' in text:
+            problems.append("mw.html embeds in-page wonder anchors; "
+                            "connection links must be ?w=NNN routes")
     return problems
 
 
