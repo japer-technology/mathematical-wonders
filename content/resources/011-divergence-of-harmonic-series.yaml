@@ -19,12 +19,12 @@ people:
   - name: Oresme
     role: author
     basis: oresme1350
-    note: the grouping argument is attributed to him; the entry says the attribution rests on manuscript scholarship it has not checked, and should be treated as probable
+    note: the grouping argument is attributed to him; the entry says the attribution rests on manuscript scholarship it has not checked, and should be treated as probable; checked against the SEP and MacTutor, which place the argument in Question 2 of the Questiones super geometriam Euclidis, with the first published proof Mengoli's of 1650
   - name: Euler
     role: author
     work: the divergence of the reciprocals of the primes, 1737
     basis: euler1737
-    note: used the harmonic series to prove something stronger than Euclid
+    note: used the harmonic series to prove something stronger than Euclid; checked against the Euler Archive record for E72, presented 1737 and published 1744, where Theorem 19 states the divergence
 
 places: []
 
@@ -32,32 +32,32 @@ claims:
   - id: c1
     text: the harmonic series diverges, because for every bound there is a partial sum greater than it
     kind: theorem
-    scope: infinity on the right is shorthand for unboundedness, not a value attained
-    basis: unverified
+    scope: infinity on the right is shorthand for unboundedness, not a value attained; the divergence is Oresme's theorem from Question 2 of the Questiones
+    basis: oresme1350
     status: attested
   - id: c2
     text: every block of doubling length contributes at least a half, so the running total has no bound
     kind: theorem
-    scope: the grouping argument, where doubling the block length halves the terms inside it
-    basis: unverified
+    scope: the grouping argument, where doubling the block length halves the terms inside it; the block of length two to the k minus one, from two to the k minus one plus one up to two to the k, sums to at least one half
+    basis: oresme1350
     status: attested
   - id: c3
     text: adding the bounds gives a partial sum above one plus m over two, so the sum grows like a logarithm
     kind: theorem
-    scope: the bound is designed to be unbeatable rather than accurate
+    scope: the bound is designed to be unbeatable rather than accurate; H of two to the m is at least one plus m over two, strict for m at least two, and at m equal to one the bound is the equality H two equals three halves; recomputed H of 1024 is 7.509176 against the bound 6 at m equal to ten
     basis: unverified
     status: attested
   - id: c4
     text: the sum of one over n to the s converges when s exceeds one and diverges when s is at most one
     kind: theorem
-    scope: the integral test; the harmonic case is the edge of the family
+    scope: the integral test; the harmonic case is the edge of the family; standard result with no dedicated bibliography record
     basis: unverified
     status: attested
   - id: c5
     text: the sum of the reciprocals of the primes diverges, which strengthens the statement that there are infinitely many primes
     kind: theorem
-    scope: the argument of Euler, which joins this divergence to the Euler product
-    basis: unverified
+    scope: the argument of Euler, which joins this divergence to the Euler product; Theorem 19 of E72 states the divergence
+    basis: euler1737
     status: attested
 
 facets:

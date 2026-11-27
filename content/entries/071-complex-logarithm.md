@@ -19,29 +19,31 @@ expression:
 symbols:
   - symbol: z
     meaning: a nonzero complex number, the input of the logarithm
-    status: unverified
+    status: verified
   - symbol: '|z|'
     meaning: the modulus of z, its distance from the origin, a positive real number
-    status: unverified
+    status: verified
   - symbol: arg z
     meaning: any one angle from the positive real axis to the ray through z, in radians
-    status: unverified
+    status: verified
   - symbol: ln
     meaning: the ordinary real natural logarithm, applied to the positive number modulus of z
-    status: unverified
+    status: verified
   - symbol: k
     meaning: an arbitrary integer, counting how many whole turns the angle may be increased by
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with square equal to minus one
-    status: unverified
+    status: verified
 connection: "the inverse of the exponential ↔ an angle counted only up to whole turns"
 connections:
   - '068'
   - '077'
   - '079'
-sources: []
-status: draft
+sources:
+- euler1749
+- riemann1851
+status: editorial-review
 accessibility:
   spoken: The logarithm of z equals the natural logarithm of the modulus of z plus i times the argument of z plus two pi k, for any integer k.
   equations:
@@ -65,10 +67,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Euler and Riemann attributions and their publication dates need primary-source checking
-  - the claim that no continuous logarithm exists on the punctured plane rests on the loop integral and needs a topology review note
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - mathematical review by the author not yet recorded
+  - the claim that no continuous logarithm exists on the punctured plane was re-derived (loop integral of dz over z); a topology review note remains desirable
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: Euler's paper E807 (written 1749, printed 1751 in Mémoires de l'Académie de Berlin 5, 139-179) confirms the multivalued logarithm and documents both sides of the Leibniz-Bernoulli dispute; Riemann's 1851 dissertation introduced the multi-sheeted surface construction, and the log's infinite-sheeted surface is the standard example (secondary accounts); bib addition proposed to complete the data for euler1749"
   review_proposed:
   - math
   - history
@@ -143,9 +145,10 @@ point does not fit the definition of a function at all.
 
 The resolution came from geometry. Riemann’s dissertation of 1851 replaced the
 plane by a surface spread over it, on which the logarithm becomes single-valued
-because each sheet carries a different number of completed turns. The logarithm is
-the standard example of that construction, and the surface it produces is a helix.
-The dates here are conventional and need checking against the sources.
+because each sheet carries a different number of completed turns. The
+infinite-sheeted surface of the logarithm is the standard example of that
+construction, and the surface it produces is a helix. The dates here were
+checked against the recorded works on 2026-11-27.
 
 ### The insight
 

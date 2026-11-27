@@ -13,24 +13,29 @@ chronology:
   status: attributed
   basis: segner1758
   region: null
-  also: []
+  also:
+    - first: 1751
+      who: Leonhard Euler
+      basis: unverified
+      status: attributed
+      note: posed the triangulation problem in a letter to Goldbach of 4 September 1751
 
 people:
   - name: Leonhard Euler
     role: author
     work: the problem of counting triangulations of a convex polygon
     basis: unverified
-    note: the entry does not date it
+    note: posed in a letter to Christian Goldbach of 4 September 1751; verified 2026-11-27 via Pak et al., History of Catalan numbers (arXiv:1408.5711)
   - name: Johann Andreas Segner
     role: author
     work: a recurrence for the triangulation count
     basis: segner1758
-    note: answered in the 1750s
+    note: answered with a recurrence in 1758 (Novi Comment. Acad. Sci. Imp. Petropol. 7, 203-210; volume dated 1758/59, published 1761)
   - name: Eugène Charles Catalan
     role: independent
     work: the sequence taken up in 1838
     basis: catalan1838
-    note: the eponym stayed, though not for the displayed formula
+    note: Note sur une équation aux différences finies, J. Math. Pures Appl. 3 (1838), 508-516; the eponym stayed, though not for the displayed formula
 
 places: []
 
@@ -38,25 +43,25 @@ claims:
   - id: c1
     text: the nth Catalan number equals the central binomial coefficient divided by n plus one
     kind: theorem
-    scope: n at least zero, with the zeroth Catalan number equal to one; the division leaves a whole number
+    scope: n at least zero, with the zeroth Catalan number equal to one; the division leaves a whole number; verified 2026-11-27 by computing the sequence and the closed form for n up to eight and the reflection ratio identity
     basis: unverified
     status: attested
   - id: c2
     text: the Catalan numbers count triangulations of a polygon, balanced bracketings and lattice routes that stay below the diagonal
     kind: theorem
-    scope: convex polygons with n plus two sides; the counts agree at fourteen for the hexagon
+    scope: convex polygons with n plus two sides; the counts agree at fourteen for the hexagon; verified 2026-11-27; fourteen triangulations, fourteen Dyck words and fourteen monotone paths at n equal four
     basis: unverified
     status: attested
   - id: c3
     text: every Catalan object splits into a left and a right part of the same kind, which gives a convolution recurrence
     kind: theorem
-    scope: the shared decomposition, exhibited for brackets, triangulations, paths and binary trees
+    scope: the shared decomposition, exhibited for brackets, triangulations, paths and binary trees; verified 2026-11-27; the recurrence reproduces 1, 1, 2, 5, 14, 42, 132, 429
     basis: unverified
     status: attested
   - id: c4
     text: the closed form comes from solving the quadratic equation satisfied by the generating function
     kind: theorem
-    scope: the generating function satisfies C equals one plus x times C squared
+    scope: the generating function satisfies C equals one plus x times C squared; verified 2026-11-27; the series of (1 minus the square root of 1 minus 4 x) over 2 x reproduces the sequence
     basis: unverified
     status: attested
 

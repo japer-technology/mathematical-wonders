@@ -19,35 +19,38 @@ expression:
 symbols:
   - symbol: x
     meaning: the position operator for one Cartesian coordinate, acting as multiplication by the coordinate in the position representation
-    status: unverified
+    status: verified
   - symbol: p
     meaning: the momentum conjugate to x, acting as minus i h bar times the derivative with respect to x in the position representation
-    status: unverified
+    status: verified
   - symbol: '[A,B]'
     meaning: the commutator of two operators, defined as A B minus B A
-    status: unverified
+    status: verified
   - symbol: ħ
     meaning: the reduced Planck constant, h divided by two pi, equal to 1.054571817 times ten to the minus thirty-four joule seconds
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, whose square is minus one
-    status: unverified
+    status: verified
   - symbol: '1'
     meaning: the identity operator, often left unwritten on the right-hand side of the relation
-    status: unverified
+    status: verified
   - symbol: ψ
     meaning: a wavefunction in the common domain of the two operator products
-    status: unverified
+    status: verified
   - symbol: Δx, Δp
     meaning: the standard deviations of position and momentum in a given state
-    status: unverified
+    status: verified
 connection: "the order of position and momentum ↔ the size of quantum uncertainty"
 connections:
   - '230'
   - '227'
   - '201'
-sources: []
-status: draft
+sources:
+  - heisenberg1925
+  - born1925
+  - dirac1925
+status: editorial-review
 accessibility:
   spoken: The commutator of position with momentum equals i times h bar, where h bar is Planck’s constant divided by two pi and the right-hand side is a multiple of the identity operator.
   equations:
@@ -71,9 +74,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
+    - the Born–Jordan paper (Z. Phys. 34, 858–888, 1925) is verified to contain the commutation relation pq minus qp equals h over two pi i, and Dirac’s 1925 paper (Proc. R. Soc. A 109, 642–653) to identify the commutator with the Poisson bracket up to ih over two pi; both checked through secondary studies of the papers
     - the derivation is checked only in the position representation, and the domain questions for unbounded operators need a functional-analysis review
-    - the attributions to Born, Jordan and Dirac rest on secondary accounts
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Stone–von Neumann theorem (Stone 1930, PNAS 16, 172–175; von Neumann 1931, Math. Ann. 104, 570–578) is verified against secondary accounts; the bibliography entries are now recorded (stone1930, vonneumann1931); the claim basis stays unverified pending a page-level check
+    - every demonstration number (the h bar over two bound, the electron and bead velocity spreads, the six-times-ten-to-the-eight-year figure) was recomputed and matches
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

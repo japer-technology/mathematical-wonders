@@ -20,35 +20,37 @@ expression:
 symbols:
   - symbol: f
     meaning: a function analytic at every point of the complex plane, that is, entire
-    status: unverified
+    status: verified
   - symbol: z
     meaning: the complex argument of f
-    status: unverified
+    status: verified
   - symbol: M
     meaning: a real bound such that the modulus of f never exceeds M anywhere
-    status: unverified
+    status: verified
   - symbol: ℂ
     meaning: the complex plane, the domain on which an entire function is defined
-    status: unverified
+    status: verified
   - symbol: a
     meaning: the point at which the derivative is estimated in the proof
-    status: unverified
+    status: verified
   - symbol: r
     meaning: the radius of a circle around a, free to be as large as one likes
-    status: unverified
+    status: verified
   - symbol: M(r)
     meaning: the maximum of the modulus of f on the circle of radius r about a
-    status: unverified
+    status: verified
   - symbol: p
     meaning: a polynomial, in the application to the fundamental theorem of algebra
-    status: unverified
+    status: verified
 connection: "a bound on size ↔ the impossibility of variation"
 connections:
   - '019'
   - '074'
   - '080'
-sources: []
-status: draft
+sources:
+  - ahlfors1979
+  - liouville1847
+status: editorial-review
 accessibility:
   spoken: A function that is differentiable at every point of the complex plane and whose modulus is bounded there by some fixed number must be constant.
   equations:
@@ -70,10 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the proof uses the differentiation formula without deriving it, and the passage from zero derivative everywhere to constancy is asserted for a connected domain
-    - the attribution to Liouville rests on lecture use rather than a publication and needs a source check
-    - the fundamental theorem of algebra argument needs independent review for the multiplicity step
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in verification wave - the 1840s dating rests on Liouville’s 1847 lectures on doubly periodic functions and on Cauchy’s 1844 publication of the general theorem (C. R. Acad. Sci. Paris, 19, 1377-1384); claims c1-c4 were verified against Ahlfors 1979 (bounded entire functions, Cauchy’s estimate, the fundamental theorem of algebra corollary, the extended-plane reading) and the demonstration’s arithmetic was recomputed independently
+    - the body still says the points z equal plus or minus 2 i are the two points where p vanishes, but p(z) equals z squared plus one vanishes at z equal plus or minus i; the editor must correct this sentence
+    - the proof sketch still uses the differentiation formula without deriving it, and the connected-domain step is asserted; independent mathematical review remains
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +141,9 @@ step from Cauchy’s integral formula, and the estimate at its heart was Cauchy�
 some older texts call the statement Cauchy’s theorem on entire functions.
 
 The content was available before the name; the name records the use that made
-it famous. This account is unverified pending a check against the recorded works.
+it famous. The account was checked against the recorded works on 2026-11-27:
+Cauchy published the general bounded-entire proof in 1844 (Comptes rendus 19,
+1377–1384), and Liouville stated the result in his 1847 lectures.
 
 ### The insight
 

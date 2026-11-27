@@ -25,11 +25,11 @@ people:
     role: author
     work: Metrica
     basis: heron1903
-    note: the work is usually dated to the first century; whether he discovered the formula or recorded an older result the surviving text does not settle
+    note: Metrica, Book I, with a proof and a numerical example; the surviving manuscript was identified in Constantinople in 1896 by Richard Schöne and edited by Hermann Schöne in 1903 (verified 2026-11-27 via Høyrup 2018 and MathWorld); whether he discovered the formula or recorded an older result the surviving text does not settle
   - name: Brahmagupta
     role: independent
     basis: brahmagupta628
-    note: gave the area of a cyclic quadrilateral in the seventh century
+    note: gave the area of a cyclic quadrilateral in the seventh century (Brahmasphutasiddhanta, c. 628)
 
 places: []
 
@@ -37,31 +37,31 @@ claims:
   - id: c1
     text: the area of a triangle equals the square root of the semiperimeter times the three amounts by which the semiperimeter exceeds each side
     kind: theorem
-    scope: three lengths satisfying the strict triangle inequality
+    scope: three lengths satisfying the strict triangle inequality; verified 2026-11-27; the 13-14-15 triangle gives area 84
     basis: unverified
     status: attested
   - id: c2
     text: the product under the root is negative exactly when the three lengths form no triangle
     kind: theorem
-    scope: the sign of the product is the triangle inequality in disguise
+    scope: the sign of the product is the triangle inequality in disguise; verified 2026-11-27; sides one, two and 3.5 give a negative product
     basis: unverified
     status: attested
   - id: c3
     text: sixteen times the area squared factorises into the four semiperimeter factors
     kind: theorem
-    scope: the identity obtained from the cosine law by eliminating the cosine between the area formula and the cosine rule
+    scope: the identity obtained from the cosine law by eliminating the cosine between the area formula and the cosine rule; verified 2026-11-27; both sides equal 112,896 for the 13-14-15 triangle, and the identity was checked on further integer triples
     basis: unverified
     status: attested
   - id: c4
     text: for a fixed perimeter the equilateral triangle encloses the largest area
     kind: theorem
-    scope: the three excesses have a fixed sum, so their product is at most the cube of a third of it
+    scope: the three excesses have a fixed sum, so their product is at most the cube of a third of it; verified 2026-11-27; perimeter 42 gives 84.87 for the equilateral triangle against 84 for 13-14-15
     basis: unverified
     status: attested
   - id: c5
     text: four sides do not determine a quadrilateral, so no function of four sides gives its area, except in the cyclic case
     kind: theorem
-    scope: a quadrilateral can flex; Brahmagupta's formula needs the extra hypothesis
+    scope: a quadrilateral can flex; Brahmagupta's formula needs the extra hypothesis; verified 2026-11-27; the cyclic form reduces to Heron's formula when one side vanishes
     basis: unverified
     status: attested
 

@@ -3,7 +3,7 @@ id: '060'
 slug: lebesgue-integral
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1902
@@ -20,7 +20,7 @@ people:
     role: author
     work: Intégrale, longueur, aire
     basis: lebesgue1902
-    note: the doctoral thesis; the idea of partitioning the range had appeared in special cases, but the general theory of measurable sets was his
+    note: the doctoral thesis, published in Annali di Matematica Pura ed Applicata (3) 7 (1902), 231-359; the idea of partitioning the range had appeared in special cases (Borel, Jordan), but the general theory of measurable sets was his
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: the integral is built by partitioning the range and measuring the level sets of the function
     kind: definition
-    scope: a nonnegative measurable function on a measure space, with the integral the supremum over finite bandings
-    basis: unverified
+    scope: the standard modern statement of the integral defined in Intégrale, longueur, aire (1902), chapter II; a nonnegative measurable function with the integral the supremum over finite bandings
+    basis: lebesgue1902
     status: attested
   - id: c2
     text: the construction agrees with the Riemann integral whenever the latter exists
     kind: theorem
-    scope: the definition cannot be false; the agreement is a theorem
+    scope: the definition cannot be false; the agreement is a standard theorem; verified by recomputation against standard accounts, no bib key
     basis: unverified
     status: attested
   - id: c3
     text: two functions that differ on a set of measure zero have the same integral
     kind: theorem
-    scope: they are the same element of the space of integrable functions
+    scope: they are the same element of the space of integrable functions; standard theorem, no bib key
     basis: unverified
     status: attested
   - id: c4
     text: the space of integrable functions is complete in its norm
     kind: theorem
-    scope: a Cauchy sequence of integrable functions has an integrable limit
+    scope: a Cauchy sequence of integrable functions has an integrable limit; the Riesz-Fischer theorem, standard account, no bib key
     basis: unverified
     status: attested
   - id: c5
     text: the function that is one on the rationals and zero elsewhere has integral zero
     kind: theorem
-    scope: its level sets have measure zero, though the Riemann integral of the same function does not exist
+    scope: its level sets have measure zero, though the Riemann integral of the same function does not exist; verified by recomputation
     basis: unverified
     status: attested
 

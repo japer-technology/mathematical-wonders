@@ -41,8 +41,9 @@ connections:
 - '114'
 - '117'
 - '027'
-sources: []
-status: draft
+sources:
+- burnside1897
+status: editorial-review
 accessibility:
   spoken: For a finite group acting on a set, the order of the group equals the number of places a chosen point can be moved to, multiplied by the number of group elements that leave that point where it is.
   equations:
@@ -64,9 +65,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the absence of a single originating paper is stated but not documented
+  - "wave 4 verification (2026-11-27): the 1897 first edition was checked at §104 Theorem I (orbit-stabiliser in transitive-group form) and §26; the absence of a single originating paper is consistent with the entry's account and the Frobenius 1887 attribution of the counting lemma"
   - the body-diagonal stabiliser is described in words and checked by computation, not proved geometrically
-  - "no paper is recorded for this theorem: the entry says it is the meeting point of coset decomposition and group actions, so a first statement cannot be attributed to one date"
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

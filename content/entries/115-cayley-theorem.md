@@ -42,8 +42,9 @@ connections:
 - '113'
 - '126'
 - '128'
-sources: []
-status: draft
+sources:
+- cayley1854
+status: editorial-review
 accessibility:
   spoken: Every group is isomorphic to a group of permutations of some set, because each element can be read as the rearrangement that multiplies every element of the group on the left.
   equations:
@@ -65,9 +66,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the exact wording of Cayley’s 1854 statement needs checking against the paper
+  - "wave 4 verification (2026-11-27): the paper record (Phil. Mag., ser. 4, vol. 7, 1854, pp. 40-47) and the DSB account (vol. III, pp. 162-170) confirm the abstract definition and the permutation-group theorem; the paper's wording was checked through these accounts, not read line by line from the scan"
   - the claim that the minimal faithful degree is a genuine invariant is asserted without proof
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

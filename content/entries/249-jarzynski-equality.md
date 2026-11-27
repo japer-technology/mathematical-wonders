@@ -51,7 +51,7 @@ connections:
   - '156'
   - '246'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The average of e to the power minus beta times the work, taken over many repetitions, equals e to the power minus beta times the free-energy difference.
   equations:
@@ -77,9 +77,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1997 paper and the Crooks refinement await a check against the recorded works, and the single-molecule experiments that tested the equality should be named only once those records exist
+    - checked 2026-11-27; the 1997 paper and the Crooks 1999 refinement were verified against the published records, and the 2002 Liphardt et al. RNA pulling test was verified; a bibliography key for the Liphardt paper is now recorded (liphardt2002)
+    - checked 2026-11-27; the Gaussian demonstration, the Jensen argument and the numerical experiment were recomputed and are consistent
     - the treatment of the bath coupling and the definition of work used here should be checked by a statistical physicist
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

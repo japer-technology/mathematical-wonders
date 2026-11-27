@@ -39,7 +39,7 @@ connections:
   - '022'
   - '026'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The size of the union of two sets equals the size of the first plus the size of the second, minus the size of their overlap.
   equations:
@@ -63,9 +63,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attributions to de Moivre, Legendre and Poincaré need primary-source checking before the discovery section can advance
-  - the general n-set form is stated and used but its derivation is only sketched
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - verified 2026-11-27; the de Moivre 1718 attribution and Legendre's 1798 Essai sieve are supported by secondary accounts, and Poincaré's name on the probability form is standard French usage (formule de Poincaré, formule du crible)
+  - primary-text reading of de Moivre's Doctrine of Chances and Legendre's Essai remains open; the records keep basis unverified where no bibliography entry exists
+  - the general n-set form is stated and used but its derivation is only sketched in the body
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

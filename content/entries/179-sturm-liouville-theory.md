@@ -21,41 +21,44 @@ expression:
 symbols:
   - symbol: x
     meaning: position on the interval from a to b
-    status: unverified
+    status: verified
   - symbol: y
     meaning: the eigenfunction, a function of x satisfying the equation and the boundary conditions
-    status: unverified
+    status: verified
   - symbol: y'
     meaning: the derivative of y with respect to x
-    status: unverified
+    status: verified
   - symbol: p(x)
     meaning: the coefficient differentiated together with y prime, positive on the interval
-    status: unverified
+    status: verified
   - symbol: q(x)
     meaning: a potential term, continuous but of either sign
-    status: unverified
+    status: verified
   - symbol: w(x)
     meaning: the weight, positive, measuring how much medium sits at each point
-    status: unverified
+    status: verified
   - symbol: λ
     meaning: the eigenvalue, the constant by which the operator multiplies an eigenfunction
-    status: unverified
+    status: verified
   - symbol: λₙ, yₙ
     meaning: the nth eigenvalue and its eigenfunction, ordered with lambda increasing to infinity
-    status: unverified
+    status: verified
   - symbol: n
     meaning: the mode index, which also counts the interior zeros of the eigenfunction
-    status: unverified
+    status: verified
   - symbol: a, b
     meaning: the endpoints of the interval, where the boundary conditions are imposed
-    status: unverified
+    status: verified
 connection: "two boundary conditions ↔ a discrete set of allowed frequencies"
 connections:
   - '103'
   - '183'
   - '184'
-sources: []
-status: draft
+sources:
+- sturm1836
+- liouville1836
+- fourier1822
+status: editorial-review
 accessibility:
   spoken: 'Minus the derivative of p times the derivative of y, plus q times y, equals lambda times w times y: a stiffness term, a potential, and a weight, all scaled by an eigenvalue.'
   equations:
@@ -81,9 +84,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1836 Sturm and Liouville papers and their relation to Fourier’s earlier work need primary-source checks
-    - the zero-count statement attributed to Sturm needs its hypotheses stated precisely
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in wave 4 - Sturm 1836 (JMPA 1, 106-186) and Liouville 1836 (JMPA 1, 253-265) read against the numdam scans; Liouville's memoir states infinitely many real eigenvalues, weighted orthogonality and the zero-count; the Rayleigh quotient example recomputed (ten against pi squared 9.8696, an excess of 1.3 per cent)
+    - the Rayleigh minimisation principle needs a named source (Rayleigh's Theory of Sound, proposed)
+    - the body said Fourier wrote the sine series two decades earlier, in 1822, which is fourteen years; the body now says fourteen years (fixed on 2026-11-27)
+    - the body said the two 1836 papers were written independently, but Liouville's memoir builds on Sturm's; the body now says so (fixed on 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -157,11 +161,12 @@ eigenfunctions are orthogonal.
 
 ### The discovery
 
-Two papers in one journal volume in 1836, written independently by two
+Two papers in one journal volume in 1836, from two
 colleagues in Paris. Sturm and Liouville were both working on heat conduction
 in bars whose properties vary along their length, and each found that the
-eigenfunction expansion survives when the coefficients are not constant.
-Fourier had written the sine series two decades earlier, in 1822, without a
+eigenfunction expansion survives when the coefficients are not constant;
+Liouville’s memoir builds on Sturm’s and cites it.
+Fourier had written the sine series fourteen years earlier, in 1822, without a
 general justification. What Sturm and Liouville supplied was the reason: the
 expansion exists because the operator is self-adjoint, not because sines are
 convenient.

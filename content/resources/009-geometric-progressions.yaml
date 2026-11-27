@@ -20,12 +20,12 @@ people:
     role: author
     work: logarithms, published in 1614
     basis: napier1614
-    note: designed to convert multiplication into addition, which is the conversion of a geometric progression into an arithmetic one
+    note: designed to convert multiplication into addition, which is the conversion of a geometric progression into an arithmetic one; the 1614 Edinburgh printing verified against library catalogues
   - name: Malthus
     role: author
     work: Essay on Population of 1798
     basis: malthus1798
-    note: used the contrast between geometric and arithmetic increase to argue that population outruns subsistence
+    note: used the contrast between geometric and arithmetic increase to argue that population outruns subsistence; verified against the 1798 Essay, chapter 1
 
 places: []
 
@@ -33,31 +33,31 @@ claims:
   - id: c1
     text: the term at position n equals the first term multiplied by the common ratio raised to n minus one
     kind: definition
-    scope: the ratio is taken nonzero; a negative ratio alternates the signs while the magnitudes obey the rule
+    scope: the ratio is taken nonzero; a negative ratio alternates the signs while the magnitudes obey the rule; consistent with the constant-ratio definition
     basis: unverified
     status: attested
   - id: c2
     text: the sum of the first n terms equals the first term times one minus r to the n over one minus r
     kind: theorem
-    scope: any ratio other than one, derived by telescoping
+    scope: any ratio other than one, derived by telescoping; recomputed for the worked example, 2 times one minus 81 over one minus 3, which gives 80
     basis: unverified
     status: attested
   - id: c3
     text: taking logarithms turns the closed form into an arithmetic progression
     kind: theorem
-    scope: any fixed base, since only the additive property of the logarithm is used
+    scope: any fixed base, since only the additive property of the logarithm is used; log of a sub n equals log of a sub one plus n minus one times log r, verified
     basis: unverified
     status: attested
   - id: c4
     text: each term is the geometric mean of its neighbours
     kind: theorem
-    scope: a squared equals the product of the adjacent terms, as each arithmetic term is the arithmetic mean
+    scope: a squared equals the product of the adjacent terms, as each arithmetic term is the arithmetic mean; verified by substitution
     basis: unverified
     status: attested
   - id: c5
     text: a geometric progression with ratio above one eventually overtakes any polynomial
     kind: theorem
-    scope: every fixed exponent; two to the n exceeds n squared from n equal to five onward
+    scope: every fixed exponent; recomputed, with two to the n exceeding n squared from n equal to five onward and n cubed from n equal to ten onward; the general statement is standard
     basis: unverified
     status: attested
 

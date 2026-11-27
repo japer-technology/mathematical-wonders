@@ -3,7 +3,7 @@ id: '170'
 slug: turing-machine
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1936
@@ -31,31 +31,31 @@ claims:
   - id: c1
     text: a Turing machine is fixed by a finite set of states, a finite tape alphabet containing a blank, a start state and a transition rule
     kind: definition
-    scope: a specification rather than a proposition with a truth value; the unbounded tape and the moving head follow from applying the rule repeatedly
-    basis: unverified
+    scope: matches Turing 1936 sections 1-2 (finite m-configurations, tape of squares, symbols with blank, behaviour fixed by the scanned pair); the transition-rule notation is the modern rendering of Turing's behaviour table
+    basis: turing1936
     status: attested
   - id: c2
     text: the transition rule maps a state and a read symbol to a new state, a written symbol and a direction, and where it is undefined the machine stops
     kind: definition
-    scope: the rule is allowed to be undefined on some pairs, and that is how halting is represented
-    basis: unverified
+    scope: Turing 1936 section 1, where the behaviour is determined by the configuration and a machine with no applicable move stops; the paper's circular machine reaches such a configuration
+    basis: turing1936
     status: attested
   - id: c3
     text: a configuration is the state together with the tape contents and the head position, and a run is a sequence of configurations
     kind: definition
-    scope: each step changes exactly one cell, and the next change depends only on a bounded part of the present configuration
-    basis: unverified
+    scope: Turing 1936 section 2 defines the complete configuration as the scanned square number, the whole tape and the m-configuration, changing one cell at a time
+    basis: turing1936
     status: attested
   - id: c4
     text: because the transition table is a finite string it can be written on a tape, so one universal machine can carry out any computation that any other machine can carry out
     kind: theorem
-    scope: programs treated as data; the fact on which stored programs, the halting problem and shortest descriptions all depend
-    basis: unverified
+    scope: Turing 1936 sections 6-7 construct the universal machine from the standard description; programmes-as-data underlies stored programs, the halting problem and shortest descriptions
+    basis: turing1936
     status: attested
   - id: c5
     text: richer models with more tapes, more heads or a two-dimensional grid of cells can each be simulated by the basic machine with a polynomial slowdown
     kind: theorem
-    scope: the simulation results that make computability by Turing machine a model-independent notion
+    scope: standard textbook simulation results (several tapes, several heads, two-dimensional grids) with polynomial slowdown; not in Turing 1936, and no bibliography record exists yet
     basis: unverified
     status: attested
 

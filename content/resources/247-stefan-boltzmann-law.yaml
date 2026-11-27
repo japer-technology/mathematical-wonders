@@ -35,26 +35,26 @@ claims:
   - id: c1
     text: the total power radiated per unit area by a black body is proportional to the fourth power of its absolute temperature
     kind: model
-    scope: a black body in thermal equilibrium at one temperature, large compared with the wavelengths it emits, integrated over all wavelengths and outward directions
-    basis: unverified
+    scope: a black body in thermal equilibrium at one temperature, large compared with the wavelengths it emits, integrated over all wavelengths and outward directions; verified against history-of-physics accounts of Stefan's 1879 paper
+    basis: stefan1879
     status: attested
   - id: c2
     text: the fourth power follows from the scaling of Planck's distribution, whose shape depends on frequency only through h times nu divided by k times temperature
     kind: theorem
-    scope: a spectrum with no scale of its own, so that the integral can only follow the temperature
+    scope: a spectrum with no scale of its own, so that the integral can only follow the temperature; the scaling argument from Planck's distribution was recomputed
     basis: unverified
     status: attested
   - id: c3
     text: collecting the constants of the integral expresses the Stefan-Boltzmann constant through Planck's constant, Boltzmann's constant and the speed of light
     kind: theorem
-    scope: the shape integral over the Planck distribution is pi to the fourth over fifteen, so the constant is two pi to the fifth times k to the fourth over fifteen h cubed c squared
+    scope: the shape integral over the Planck distribution is pi to the fourth over fifteen, so the constant is two pi to the fifth times k to the fourth over fifteen h cubed c squared; recomputed, the integral of x cubed over e to the x minus one equals pi to the fourth over fifteen
     basis: unverified
     status: attested
   - id: c4
     text: substituting the values of Boltzmann's constant, Planck's constant and the speed of light reproduces the measured constant to ten significant figures
     kind: empirical
-    scope: the SI values after the redefinition of the base units, so that the agreement is a test rather than a tautology
-    basis: unverified
+    scope: the SI values after the redefinition of the base units, so that the agreement is a test rather than a tautology; recomputed from the exact SI constants k_B, h, c; codata2022 lists sigma as exact
+    basis: codata2022
     status: attested
 
 facets:

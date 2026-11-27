@@ -21,32 +21,35 @@ expression:
 symbols:
   - symbol: A
     meaning: a real symmetric positive-definite matrix of order n
-    status: unverified
+    status: verified
   - symbol: L
     meaning: the lower triangular factor, with zero entries above the diagonal and positive diagonal entries
-    status: unverified
+    status: verified
   - symbol: Lᵀ
     meaning: the transpose of L, which is upper triangular
-    status: unverified
+    status: verified
   - symbol: l_jk
     meaning: the entry in row j and column k of L, zero when j is less than k
-    status: unverified
+    status: verified
   - symbol: n
     meaning: the order of A and of L
-    status: unverified
+    status: verified
   - symbol: x
     meaning: an arbitrary nonzero vector in the quadratic form x transpose A x
-    status: unverified
+    status: verified
   - symbol: z
     meaning: a vector of independent unit-variance entries in the statistical reading
-    status: unverified
+    status: verified
 connection: "a symmetric positive-definite matrix ↔ a triangular square root"
 connections:
   - '105'
   - '104'
   - '103'
-sources: []
-status: draft
+sources:
+  - cholesky1924
+  - golub2013
+  - hornjohnson2013
+status: editorial-review
 accessibility:
   spoken: The symmetric positive-definite matrix A equals L times L transpose, where L is lower triangular with a positive diagonal and is unique under that convention.
   equations:
@@ -70,9 +73,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the account of Cholesky’s career and the 1924 publication needs a primary source
-    - the flop counts and the backward-stability claim need independent numerical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in verification wave - Cholesky died on 31 August 1918 and the method was published by Commandant Benoit in the Bulletin geodesique, volume 2 (1924), pages 67-77, matching the recorded basis; claims c1 and c3 were verified against Golub and Van Loan, Matrix Computations, fourth edition (the Cholesky factorisation theorem and its breakdown behaviour); claim c2 was verified against Horn and Johnson, Matrix Analysis (Sylvester’s criterion and the eigenvalue characterisation); the worked arithmetic in the demonstration was recomputed independently
+    - the flop counts (n cubed over three against two n cubed over three) and the backward-stability claim were checked against Golub and Van Loan but still lack an independent numerical review
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -145,8 +147,10 @@ are symmetric and positive definite by construction. He died in 1918 before the
 work appeared in print; the method was published in 1924, in a geodesy
 bulletin, through the efforts of a colleague. The attribution is a convenience
 rather than a verdict, since closely related elimination appears in earlier
-geodetic writing and the record of priority is not settled. This passage is
-**unverified for publication**.
+geodetic writing and the record of priority is not settled. The publication
+details were checked against the recorded works on 2026-11-27: Cholesky died on
+31 August 1918 and Commandant Benoit published the method in the Bulletin
+géodésique 2 (1924), 67–77.
 
 The statisticians’ name, the square-root method, describes the factor rather
 than its discoverer.

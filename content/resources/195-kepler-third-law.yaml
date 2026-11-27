@@ -32,31 +32,31 @@ claims:
   - id: c1
     text: the square of an orbit's period is proportional to the cube of its semi-major axis
     kind: empirical
-    scope: bound orbits of one system, with the sidereal period and a the semi-major axis; the quotient is the same for every orbit of that system
-    basis: unverified
+    scope: bound orbits of one system, with the sidereal period and a the semi-major axis; the quotient is the same for every orbit of that system; verified against secondary accounts of Harmonices Mundi Book V (HAO, NASA), not the primary text
+    basis: kepler1619
     status: attested
   - id: c2
     text: for Newtonian gravity the quotient is four pi squared divided by G times the sum of the masses
     kind: theorem
-    scope: derived from an inverse-square force; the one-body form is the approximation in which the central mass dominates
-    basis: unverified
+    scope: derived from an inverse-square force; the one-body form is the approximation in which the central mass dominates; the circular-orbit derivation was recomputed and matches the entry's figures
+    basis: newton1687
     status: attested
   - id: c3
     text: an exponent of three is the fingerprint of an inverse-square force, since a force going as r to the n gives a squared period going as r to the one minus n
     kind: theorem
-    scope: circular orbits; the argument fixes the exponent, not the independence from eccentricity
+    scope: circular orbits; the argument fixes the exponent, not the independence from eccentricity; recomputed, T squared proportional to r to the one minus n for a force proportional to r to the n
     basis: unverified
     status: attested
   - id: c4
     text: a moon's period and distance give the mass of the body it circles, which is how the Sun, the planets and the Earth were weighed before G was measured
     kind: model
-    scope: a bound orbit about a dominant mass; the system must be effectively two bodies
+    scope: a bound orbit about a dominant mass; the system must be effectively two bodies; the arithmetic was recomputed; the historical weighing claim rests on standard accounts and has no bibliography entry yet
     basis: unverified
     status: attested
   - id: c5
     text: in spiral galaxies the rotation speed stays roughly constant far out, so the mass grows in proportion to the radius and dark matter was inferred
     kind: empirical
-    scope: rotation curves instead of the inverse-square-root fall that the visible mass alone would give
+    scope: rotation curves instead of the inverse-square-root fall that the visible mass alone would give; recomputed, constant speed with v squared equals G M of r over r gives M of r proportional to r; the empirical rotation-curve claim awaits a bibliography entry
     basis: unverified
     status: attested
 

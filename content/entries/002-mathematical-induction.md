@@ -48,7 +48,7 @@ connections:
 sources:
   - peano1889
   - dedekind1888
-status: draft
+status: editorial-review
 accessibility:
   spoken: If P holds for zero, and for every natural number n P holding for n implies P holding for n plus one, then P holds for every natural number.
   equations:
@@ -72,10 +72,12 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
+    - "the publication facts were checked: dedekind1888 (Braunschweig, 1888) defines a simply infinite system in section 71 and proves the theorem of complete induction in section 80; peano1889 (Turin, 1889) states induction as its ninth axiom, from the sequence beginning at one"
+    - the sum formula and the inductive step were recomputed and agree with the entry; the base case at zero is consistent with the entry's zero-based convention
+    - the equivalence with the well-ordering principle, the derivability of strong induction and the first-order axiom schema are standard results verified by argument rather than against a bibliography record, so their basis remains unverified
+    - the historical account still needs a claim-by-claim check against printed editions of Peano and Dedekind before it can be treated as final
     - an independent mathematical review of the proof wording is still required
-    - the historical account needs a claim-by-claim check against the cited editions
-    - the spoken descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
     - history

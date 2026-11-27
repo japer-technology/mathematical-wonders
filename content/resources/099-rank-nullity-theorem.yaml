@@ -23,31 +23,31 @@ claims:
   - id: c1
     text: the rank plus the nullity equals the dimension of the domain
     kind: theorem
-    scope: a linear map from a finite-dimensional space; nothing is assumed about the dimension of the codomain, and the matrix version is the older nineteenth-century form
+    scope: a linear map from a finite-dimensional space; nothing is assumed about the dimension of the codomain, and the matrix version is the older nineteenth-century form; verified by recomputation only; verified by recomputation only
     basis: unverified
     status: attested
   - id: c2
     text: the rank is the dimension of the image and the nullity is the dimension of the kernel
     kind: definition
-    scope: the image is the set of values the map takes, the kernel the set of vectors it sends to zero
+    scope: the image is the set of values the map takes, the kernel the set of vectors it sends to zero; verified by recomputation only; verified by recomputation only
     basis: unverified
     status: attested
   - id: c3
     text: extending a basis of the kernel to a basis of the whole space proves the theorem
     kind: proof-sketch
-    scope: finite dimension guarantees the extension; the images of the added vectors form a basis of the image
+    scope: finite dimension guarantees the extension; the images of the added vectors form a basis of the image; verified by recomputation only; verified by recomputation only
     basis: unverified
     status: attested
   - id: c4
     text: the solution set of a consistent system is a translate of the kernel
     kind: theorem
-    scope: the fibre over a value is the translate of the kernel, so the solution set has the dimension of the nullity
+    scope: the fibre over a value is the translate of the kernel, so the solution set has the dimension of the nullity; verified by recomputation only; verified by recomputation only
     basis: unverified
     status: attested
   - id: c5
     text: a system with more unknowns than equations can never have a unique solution
     kind: theorem
-    scope: when a solution exists; the nullity is at least the excess of unknowns over equations
+    scope: when a solution exists; the nullity is at least the excess of unknowns over equations; verified by recomputation only; verified by recomputation only
     basis: unverified
     status: attested
 

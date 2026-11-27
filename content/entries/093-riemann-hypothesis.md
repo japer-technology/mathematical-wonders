@@ -20,35 +20,38 @@ expression:
 symbols:
   - symbol: ζ(s)
     meaning: the Riemann zeta function, initially the sum of n to the power minus s over positive integers n, then analytically continued
-    status: unverified
+    status: verified
   - symbol: s
     meaning: a complex variable, usually written as σ plus i t
-    status: unverified
+    status: verified
   - symbol: Re(s)
     meaning: the real part of the complex number s
-    status: unverified
+    status: verified
   - symbol: ρ
     meaning: a nontrivial zero of the zeta function when used in an explicit formula
-    status: unverified
+    status: verified
   - symbol: n, p
     meaning: respectively a positive integer in the defining series and a prime in the Euler product
-    status: unverified
+    status: verified
   - symbol: σ, t
     meaning: the real and imaginary coordinates when a zero is written as rho equals sigma plus i t
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with i squared equal to minus one
-    status: unverified
+    status: verified
   - symbol: x
     meaning: a positive real parameter in the schematic explicit-formula terms
-    status: unverified
+    status: verified
 connection: "complex zeros ↔ the size of fluctuations in prime distribution"
 connections:
   - '090'
   - '091'
   - '092'
-sources: []
-status: draft
+sources:
+  - riemann1859
+  - hadamard1896
+  - valleepoussin1896
+status: editorial-review
 accessibility:
   spoken: Every nontrivial zero of the Riemann zeta function zeta of s has real part one half.
   equations:
@@ -76,10 +79,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and authoritative secondary sources on Riemann’s paper and modern consequences have not yet been checked
+    - checked in verification wave - the 1859 paper (Monatsberichte der Koeniglich Preussischen Akademie, November 1859) was consulted in transcription; it states the hypothesis (all roots of xi real), gives the trivial zeros at the negative even integers and locates the nontrivial zeros in the critical strip; the 1896 Hadamard and de la Vallee Poussin proofs of the prime number theorem, which did not use the hypothesis, were verified
+    - the conditional error-bound claim has no recorded source in research/references.bib yet; a von Koch 1901 bibliography entry is proposed
     - an independent number-theory review is required for the explicit-formula discussion
-    - the spoken descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
     - history
@@ -153,12 +156,12 @@ it does not mean that the remaining zeros are easy or unimportant.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Bernhard Riemann
+Bernhard Riemann
 formulated the hypothesis in his 1859 paper on the number of primes. Later work
 proved the prime number theorem without proving the hypothesis, and modern number
-theory has established many conditional consequences from it. The exact history,
-including the wording of Riemann’s original conjecture, needs primary-source checks
-before this entry can advance.
+theory has established many conditional consequences from it. The wording of
+Riemann’s original conjecture and the 1896 proofs of Hadamard and de la Vallée
+Poussin were checked against the recorded works on 2026-11-27.
 
 The survival of the question is itself instructive. The statement is elementary to
 write once the zeta function is known, yet it lies beyond techniques that have

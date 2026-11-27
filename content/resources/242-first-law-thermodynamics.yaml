@@ -23,7 +23,8 @@ people:
   - name: James Prescott Joule
     role: author
     work: the measurement with falling weights driving paddles in insulated water
-    basis: unverified
+    basis: joule1850
+    note: the Phil. Trans. 1850 paper records his definitive mechanical-equivalent measurements
   - name: Hermann von Helmholtz
     role: author
     work: the general formulation of 1847
@@ -31,7 +32,7 @@ people:
   - name: Sadi Carnot
     role: independent
     work: the cycle of 1824, worked in the caloric picture, which still gave the right efficiency bound
-    basis: unverified
+    basis: carnot1824
 
 places: []
 
@@ -39,25 +40,25 @@ claims:
   - id: c1
     text: the change in internal energy equals the heat added to the system minus the work done by the system
     kind: empirical
-    scope: a closed system at rest that exchanges energy but not matter with its surroundings, in the convention where the work is done by the system
+    scope: a closed system at rest that exchanges energy but not matter with its surroundings, in the convention where the work is done by the system; the modern thermodynamic form of the conservation principle of Mayer (1842) and Helmholtz (1847); recomputed in the worked cycle
     basis: unverified
     status: attested
   - id: c2
     text: heat and work depend on the route between two states while the change in internal energy does not
     kind: theorem
-    scope: state functions of a closed system; the difference of the two path-dependent quantities is path-independent
+    scope: state functions of a closed system; the difference of the two path-dependent quantities is path-independent; verified in the worked cycle, where Q and W differ by route while Delta U returns to zero
     basis: unverified
     status: attested
   - id: c3
     text: around any closed cycle the total heat added equals the total work done, which excludes the first kind of perpetual motion
     kind: theorem
-    scope: cycles returning to the starting state; the exclusion is bookkeeping rather than an extra prohibition
+    scope: cycles returning to the starting state; the exclusion is bookkeeping rather than an extra prohibition; verified by recomputation of the worked cycle, where both totals equal 576 J
     basis: unverified
     status: attested
   - id: c4
     text: at constant pressure the heat exchanged equals the change in enthalpy, defined as internal energy plus pressure times volume
     kind: definition
-    scope: a closed system doing only pressure-volume work
+    scope: a closed system doing only pressure-volume work; the constant-pressure property follows by direct computation
     basis: unverified
     status: attested
 

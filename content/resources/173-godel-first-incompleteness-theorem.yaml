@@ -3,7 +3,7 @@ id: '173'
 slug: godel-first-incompleteness-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1931
@@ -23,7 +23,7 @@ chronology:
       who: Gerhard Gentzen
       basis: unverified
       status: attributed
-      note: proved the consistency of arithmetic by transfinite induction, a method the system does not contain
+      note: the consistency proof of 1936, Mathematische Annalen 112, 493-565, by transfinite induction up to epsilon zero; a bibliography entry has been proposed
 
 people:
   - name: Kurt Gödel
@@ -36,7 +36,7 @@ people:
     basis: rosser1936
   - name: Gerhard Gentzen
     role: independent
-    work: the consistency proof of 1936 by transfinite induction
+    work: the consistency proof of 1936, Mathematische Annalen 112, 493-565, by transfinite induction up to epsilon zero
     basis: unverified
 
 places: []
@@ -69,7 +69,7 @@ claims:
   - id: c5
     text: Presburger arithmetic has addition but not multiplication, is recursively axiomatised, complete, consistent and decidable, so the strength hypothesis is doing real work
     kind: theorem
-    scope: the test of the strength hypothesis by removing it; the argument fails because sequences of symbols cannot be coded
+    scope: verified against the congress record reported with the English translation (presented Warsaw, 23-27 September 1929; proceedings published 1930, pages 92-101 and 395); a bibliography entry has been proposed
     basis: unverified
     status: attested
   - id: c6

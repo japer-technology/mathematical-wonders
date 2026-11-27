@@ -3,7 +3,7 @@ id: '115'
 slug: cayley-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1854
@@ -14,12 +14,13 @@ chronology:
   basis: cayley1854
   region: null
   also: []
+  note: "verified against the paper record: Philosophical Magazine, ser. 4, vol. 7 (1854), pp. 40-47; the paper proposes the abstract group definition and states the permutation-group theorem (DSB, vol. III, pp. 162-170)"
 
 people:
   - name: Cayley
     role: author
     work: the 1854 paper that also proposed an abstract definition of a group
-    note: mentioned the result in passing; the date is recorded as unverified in the entry
+    note: "the 1854 paper (Phil. Mag., ser. 4, vol. 7, pp. 40-47) proposes the abstract definition and proves every finite group is isomorphic to a group of permutations, per the DSB account (vol. III, pp. 162-170) of the paper"
     basis: cayley1854
 
 places: []
@@ -28,25 +29,25 @@ claims:
   - id: c1
     text: Every group is isomorphic to a group of permutations of some set
     kind: theorem
-    scope: an existence claim; the image is a subgroup of a symmetric group, not the whole of it
-    basis: unverified
+    scope: "verified against the 1854 paper record and the DSB account of it; Cayley states the finite case, and the same left-multiplication argument covers every group by recomputation"
+    basis: cayley1854
     status: attested
   - id: c2
     text: Left multiplication by each element is a distinct permutation of the group, and the map sending an element to that permutation is an injective homomorphism
     kind: theorem
-    scope: the proof takes the set being permuted to be the group itself
+    scope: "verified by recomputation in wave 4: L_g is a bijection with inverse L_{g^-1}, and g maps to L_g is a homomorphism that is injective because L_g(e) = g"
     basis: unverified
     status: attested
   - id: c3
     text: The embedding puts a group of order n inside a symmetric group of order n factorial, which is far larger than necessary
     kind: theorem
-    scope: the theorem guarantees a faithful representation, not an economical one
+    scope: "recomputed in wave 4: 6! = 720, 8! = 40320, 4! = 24, and 1000! has 2568 digits; the image of a group of order n in S_n has order n, so the embedding is generally far from surjective"
     basis: unverified
     status: attested
   - id: c4
     text: Since every finite group is a permutation group, algorithms that manipulate permutations apply to a group given only by a multiplication table
     kind: theorem
-    scope: the computational consequence, exploited by computer algebra systems
+    scope: "standard computational practice (Schreier-Sims and orbit algorithms assume a permutation representation); stated from standard knowledge, not separately cited"
     basis: unverified
     status: attested
 

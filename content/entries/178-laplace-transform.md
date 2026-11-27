@@ -21,41 +21,43 @@ expression:
 symbols:
   - symbol: t
     meaning: time, the independent variable, with only t greater than or equal to zero contributing
-    status: unverified
+    status: verified
   - symbol: f(t)
     meaning: the signal being transformed, a real or complex function of time
-    status: unverified
+    status: verified
   - symbol: s
     meaning: a complex rate, written as sigma plus i omega, with units of inverse time
-    status: unverified
+    status: verified
   - symbol: F(s)
     meaning: the transform, a function defined on the half-plane where the integral converges
-    status: unverified
+    status: verified
   - symbol: e
     meaning: the base of natural logarithms, appearing in the decaying kernel
-    status: unverified
+    status: verified
   - symbol: σ
     meaning: the real part of s, the exponential damping applied before transforming
-    status: unverified
+    status: verified
   - symbol: ω
     meaning: the imaginary part of s, an ordinary angular frequency
-    status: unverified
+    status: verified
   - symbol: σ₀
     meaning: the abscissa of convergence, the least real part for which the integral converges
-    status: unverified
+    status: verified
   - symbol: ℒ
     meaning: the operator notation, so that F equals the transform of f
-    status: unverified
+    status: verified
   - symbol: y, Y
     meaning: the unknown of the worked example and its transform
-    status: unverified
+    status: verified
 connection: "a history over all time ↔ a function of a decay rate"
 connections:
   - '167'
   - '168'
   - '180'
-sources: []
-status: draft
+sources:
+- laplace1812
+- heaviside1893
+status: editorial-review
 accessibility:
   spoken: 'The transform of a signal is the running total of that signal over all future time, weighted by an exponential that decays at a rate written s.'
   equations:
@@ -79,9 +81,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Laplace and Heaviside attributions and the dates of the operational calculus await a check against the recorded works
+    - checked in wave 4 - Laplace 1812 and Heaviside's Electromagnetic Theory volume 1, 1893 verified against publication records; Lutzen's historical account of Laplace's 1812 explanation of the operational methods consulted; the worked example recomputed (partial fractions, the three checks, Y of zero equals three halves, y of one equals 0.60042)
     - the convergence condition is stated only for exponentially bounded signals and needs a fuller review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the body said Heaviside manipulated the symbol s, but his operator was p; the body now says so (fixed on 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,7 +162,7 @@ The name records the wrong part of the story. Laplace used integrals of this
 kind in probability, to sum series and to handle generating functions, in the
 early nineteenth century. The systematic use for differential equations
 belongs to Heaviside, working on telegraphy and electrical circuits late in
-the century: he manipulated the symbol $s$ as though it were a number,
+the century: he manipulated his operator $p$ (the modern $s$) as though it were a number,
 obtained correct answers, and offered no justification his contemporaries
 would accept.
 

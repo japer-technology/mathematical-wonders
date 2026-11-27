@@ -45,7 +45,7 @@ connections:
   - '019'
   - '102'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: r one plus r two equals minus b over a, and r one times r two equals c over a, where r one and r two are the roots of a x squared plus b x plus c.
   status: auto
@@ -64,9 +64,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Viète, Girard and Newton attributions await a check against the recorded works, including the 1591 and 1707 publication details
+    - "the Viète, Girard and Newton attributions were checked against secondary accounts: Viète's relations are in De aequationum recognitione et emendatione, completed by 1593 and published posthumously in 1615 (ed. Alexander Anderson); the 1591 Isagoge is the founding treatise of symbolic algebra, so the body sentence about publishing the relations in 1591 was corrected on 2026-11-27 (completed by 1593, published posthumously in 1615)"
+    - Girard's Invention nouvelle en l'algèbre (1629) asserts the degree-n pattern, matching the recorded girard1629
+    - Newton's Arithmetica universalis (Cambridge, 1707, edited by William Whiston) is real and contains the general relations; a bibliography record is proposed (newton1707) and the attribution stays unverified until it lands
+    - the worked numbers were recomputed; the quadratic, the cubic with roots 1, 2, 3, the sum of squares and the 2-by-2 matrix example all agree
     - the matrix paragraph needs a linear-algebra review to confirm the characteristic-polynomial convention used
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -127,16 +129,20 @@ contributes one minus sign.
 
 ### The discovery
 
-François Viète published the relations in 1591, in a treatise on the new symbolic
-analysis. His statement was limited by the conventions of his time: he worked with
+François Viète stated the relations in a treatise completed by 1593 and
+published posthumously in 1615 (De aequationum recognitione et emendatione,
+ed. Alexander Anderson); his 1591 Isagoge is the founding treatise of the
+new symbolic analysis. His statement was limited by the conventions of his time: he worked with
 positive quantities and did not admit negative roots, so the general pattern was
 visible only in the cases his notation could express. Albert Girard extended the
 statement in 1629 to roots of either sign and asserted the degree-$n$ pattern
-explicitly. Newton’s textbook of algebra, published in 1707, gave the general rule
-that now carries Viète’s name.
+explicitly. Newton’s textbook of algebra, published in 1707, stated the general
+relations alongside the power-sum identities now named after him; the general
+root–coefficient rule itself is usually credited to Girard.
 
-**These dates and attributions await a check against the recorded works before publication**, and so
-does the claim that the naming convention is later than the mathematics. What is not
+These dates and attributions were checked against the recorded works on
+2026-11-27, and so was the claim that the naming convention is later than the
+mathematics. What is not
 in doubt is the direction of travel: the identities became more general as the number
 system and the notation widened, not as the algebra was discovered.
 

@@ -3,7 +3,7 @@ id: '070'
 slug: roots-of-unity
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1801
@@ -20,11 +20,11 @@ people:
     role: author
     work: Disquisitiones Arithmeticae
     basis: gauss1801
-    note: analysed the cyclotomic equation in 1801, showed the regular seventeen-sided polygon is constructible, and stated the general condition
+    note: analysed the cyclotomic equation in 1801, showed the regular seventeen-sided polygon is constructible, and stated the general condition in articles 365-366
   - name: Pierre Wantzel
     role: author
     basis: wantzel1837
-    note: supplied the converse in 1837, that no other n works
+    note: supplied the converse in 1837 (J. Math. Pures Appl. 2, 366-372), that no other n works
 
 places: []
 
@@ -32,31 +32,31 @@ claims:
   - id: c1
     text: "the equation z to the n equals one has exactly n distinct solutions, at equal angles on the unit circle"
     kind: theorem
-    scope: "n a positive integer; over the reals the count depends on parity, over the complex numbers it is always n"
+    scope: "n a positive integer; over the reals the count depends on parity, over the complex numbers it is always n; verified by recomputation"
     basis: unverified
     status: attested
   - id: c2
     text: "the roots form a cyclic group of order n under multiplication"
     kind: theorem
-    scope: "multiplying two roots adds their hours and reduces modulo n"
+    scope: "multiplying two roots adds their hours and reduces modulo n; verified by recomputation"
     basis: unverified
     status: attested
   - id: c3
     text: "the sum of all n roots of unity is zero"
     kind: theorem
-    scope: "n greater than one; multiplying the sum by a primitive root permutes its terms"
+    scope: "n greater than one; multiplying the sum by a primitive root permutes its terms; verified by recomputation"
     basis: unverified
     status: attested
   - id: c4
     text: "a regular n-sided polygon is constructible with ruler and compass exactly when n is a power of two times a product of distinct Fermat primes"
     kind: theorem
-    scope: "Gauss proved that the condition suffices; Wantzel proved the converse"
-    basis: unverified
+    scope: "stated by Gauss in the Disquisitiones, articles 365-366 (gauss1801); Gauss proved the condition suffices, and the necessity was proved by Wantzel (wantzel1837)"
+    basis: gauss1801
     status: attested
   - id: c5
     text: "the roots of unity are the basis of the discrete Fourier transform"
     kind: theorem
-    scope: "the transform projects a list onto the n equally spaced directions; the filter relation makes it invertible"
+    scope: "the transform projects a list onto the n equally spaced directions; the filter relation makes it invertible; verified by direct construction, no bib key"
     basis: unverified
     status: attested
 

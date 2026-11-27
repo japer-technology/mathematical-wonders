@@ -47,8 +47,9 @@ connections:
   - '145'
   - '147'
   - '149'
-sources: []
-status: draft
+sources:
+- bayes1763
+status: editorial-review
 accessibility:
   spoken: The probability of A given B equals the probability of B given A times the probability of A, divided by the probability of B.
   equations:
@@ -72,10 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - historical sources for Bayes’s essay, Richard Price’s editorial role and later interpretations have not yet been checked
+    - "wave 4 verification (2026-11-27): the Royal Society publication record was checked (Phil. Trans. 53, 1763, 370-418; read 23 December 1763; Price's letter to Canton printed with the essay); the essay's text was not analysed page by page, and later interpretations (Laplace onward) are outside this entry's scope"
     - an independent probability review is required for the conditional-probability exposition
     - the spoken descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

@@ -21,32 +21,34 @@ expression:
 symbols:
   - symbol: Q
     meaning: the finite set of states of the control unit
-    status: unverified
+    status: verified
   - symbol: Γ
     meaning: the finite tape alphabet, which includes a blank symbol for unwritten cells
-    status: unverified
+    status: verified
   - symbol: Σ
     meaning: the input alphabet, the symbols allowed in the initial written string
-    status: unverified
+    status: verified
   - symbol: δ
     meaning: the transition rule that maps a state and a read symbol to a new state, a written symbol and a direction
-    status: unverified
+    status: verified
   - symbol: L, R
     meaning: the two directions in which the head may move, one square per step
-    status: unverified
+    status: verified
   - symbol: q₀
     meaning: the designated start state
-    status: unverified
+    status: verified
   - symbol: configuration
     meaning: the complete instantaneous description of the machine, namely its state, its tape contents and the head position
-    status: unverified
+    status: verified
 connection: "a finite rule table ↔ any effective computation"
 connections:
   - '171'
   - '172'
   - '175'
-sources: []
-status: draft
+sources:
+  - turing1936
+  - post1936
+status: editorial-review
 accessibility:
   spoken: A Turing machine is a finite control, an unbounded tape and a read-write head, a small set of rules acting on a writeable memory.
   equations:
@@ -68,9 +70,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the details of Turing’s 1936 paper and of Post’s independent model come from secondary summaries and have not been checked against the recorded works
-    - the claim about the route from the universal machine to stored-program design is stated cautiously and needs historical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in wave 4 - Turing 1936 read against the paper text (machine definition in sections 1-2, universal machine in sections 6-7, diagonal argument in section 8, thesis arguments in section 9); Post 1936 read against the paper text (independent formulation, confirmed by the journal's editorial note)
+    - checked in wave 4 - the binary-increment demonstration recomputed (1011 to 1100 in three steps; 111 to 1000 in four steps)
+    - the simulation claims for richer models (polynomial slowdown) need a named textbook source in the bibliography
+    - the route from the universal machine to stored-program design is stated cautiously and still needs historical review
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

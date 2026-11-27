@@ -45,7 +45,7 @@ connections:
   - '019'
   - '021'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: x equals minus b plus or minus the square root of b squared minus four a c, all divided by two a, where a is not zero.
   equations:
@@ -69,9 +69,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Babylonian and al-Khwārizmī material awaits a check against the sources the entry names, especially the tablet dates
-    - the numerical-conditioning paragraph should be reviewed against a standard floating-point reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Babylonian material was checked against secondary accounts; tablet BM 13901 is a graduated course of quadratic problems from the Old Babylonian period, about 1800 to 1600 BCE, which matches the early second millennium BCE display; boyer2011 itself was not consulted page by page
+    - al-Khwarizmi's treatise (Baghdad, c. 820) sorts quadratics into six cases with positive coefficients only, as the entry states; the recorded bibliography entry (alkhwarizmi820) marks its date approximate
+    - Descartes's basis was set to descartes1637; La Geometrie (1637) introduces the notation for powers and the a, b, c and x, y, z conventions the entry credits to him
+    - the derivations were recomputed and the three worked equations with their substitutions check out; the floating-point example returns minus 7.450580596923828 times ten to the minus nine against a true value near minus ten to the minus eight, an error of about a quarter as the entry claims
+    - the numerical-conditioning paragraph should still be reviewed against a standard floating-point reference (goldberg1991 is already in the bibliography)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

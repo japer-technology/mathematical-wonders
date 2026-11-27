@@ -21,29 +21,31 @@ expression:
 symbols:
   - symbol: M
     meaning: a Turing machine, or equivalently a program, identified by its finite description
-    status: unverified
+    status: verified
   - symbol: w
     meaning: the finite input string on which the machine is run
-    status: unverified
+    status: verified
   - symbol: ⟨M, w⟩
     meaning: a single string encoding both the machine and its input, so that a machine can be given a machine as data
-    status: unverified
+    status: verified
   - symbol: H
     meaning: the halting set, the set of encoded pairs whose machine halts on its input
-    status: unverified
+    status: verified
   - symbol: D
     meaning: the supposed decision procedure that always halts and answers yes or no for any pair
-    status: unverified
+    status: verified
   - symbol: C
     meaning: the diagonal machine built from D, which halts exactly when D says it does not
-    status: unverified
+    status: verified
 connection: "every program ↔ a question about programs that no program answers"
 connections:
   - '170'
   - '171'
   - '173'
-sources: []
-status: draft
+sources:
+  - turing1936
+  - church1936
+status: editorial-review
 accessibility:
   spoken: No algorithm decides, for every program and input, whether that program eventually halts.
   status: auto
@@ -62,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the account of Turing’s 1936 proof, including his term circular machine, needs primary-source checking
+    - checked in wave 4 - Turing 1936 section 8 read against the paper text (his term circular machine confirmed); Church 1936 concurrent unsolvability verified; the diagonal demonstration re-checked
+    - the malware-detector application is standard folklore and needs a named source before publication
     - the claim that no proof decides the general case is a theorem about Turing machines and its transfer to informal algorithms rests on a thesis that needs review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

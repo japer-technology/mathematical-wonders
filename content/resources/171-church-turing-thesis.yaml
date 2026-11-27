@@ -3,7 +3,7 @@ id: '171'
 slug: church-turing-thesis
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1936
@@ -31,25 +31,25 @@ claims:
   - id: c1
     text: anything a human could calculate by a finite, exact, mechanical procedure can be calculated by a Turing machine
     kind: conjecture
-    scope: a thesis about an informal notion; it is supported by converging evidence and is not a theorem with axioms and a proof
-    basis: unverified
+    scope: argued in Turing 1936 section 9 with three kinds of argument; a thesis rather than a theorem, supported by converging evidence; Church 1936 makes the corresponding identification for lambda-definability
+    basis: turing1936
     status: attributed
   - id: c2
     text: the formal equivalence of lambda calculus, recursive functions and Turing machines is a theorem, while identifying that common class with informal effectiveness is the thesis
     kind: theorem
-    scope: the formal models compute the same class of functions; the identification with the informal phrase is a further step
-    basis: unverified
+    scope: Turing 1936, appendix, proves computability equivalent to effective calculability (lambda-definability); Church 1936 with Kleene identifies lambda-definability with general recursiveness
+    basis: turing1936
     status: attested
   - id: c3
     text: an effective procedure has a finite description, exact instructions and a finite number of steps for every input, and may be unbearably slow
     kind: definition
-    scope: effectiveness concerns rule-following in principle, not usefulness in practice
+    scope: the standard modern definition of an effective procedure, checked against the textbooks' formulation; no bibliography record exists yet
     basis: unverified
     status: attested
   - id: c4
     text: lambda calculus, recursive functions, Turing machines and later models can simulate one another, and no ordinary step-by-step method has produced a reliably broader class
     kind: empirical
-    scope: the converging evidence from independent analyses, which is what licenses the thesis without making it a theorem
+    scope: the converging evidence across models, the empirical ground of the thesis; no bibliography record exists yet
     basis: unverified
     status: attested
 

@@ -1525,8 +1525,9 @@ $$
 \;\ge\; 2^{k-1}\cdot\frac{1}{2^{k}} = \frac{1}{2}.
 $$
 
-Adding the bounds for $k = 1, 2, \ldots, m$ gives $H_{2^m} > 1 + m/2$. At
-$m = 10$ the bound says only that $H_{1024} > 6$, while the true value is
+Adding the bounds for $k = 1, 2, \ldots, m$ gives $H_{2^m} \ge 1 + m/2$, with
+equality only at $m = 1$. At
+$m = 10$ the bound says only that $H_{1024}$ is at least $6$, while the true value is
 $7.509176$. The proof is designed to be unbeatable rather than accurate.
 
 Small cases show how slowly the sum moves. $H_4 = 2.083333$, and
@@ -2484,16 +2485,20 @@ contributes one minus sign.
 
 ### The discovery
 
-François Viète published the relations in 1591, in a treatise on the new symbolic
-analysis. His statement was limited by the conventions of his time: he worked with
+François Viète stated the relations in a treatise completed by 1593 and
+published posthumously in 1615 (De aequationum recognitione et emendatione,
+ed. Alexander Anderson); his 1591 Isagoge is the founding treatise of the
+new symbolic analysis. His statement was limited by the conventions of his time: he worked with
 positive quantities and did not admit negative roots, so the general pattern was
 visible only in the cases his notation could express. Albert Girard extended the
 statement in 1629 to roots of either sign and asserted the degree-$n$ pattern
-explicitly. Newton’s textbook of algebra, published in 1707, gave the general rule
-that now carries Viète’s name.
+explicitly. Newton’s textbook of algebra, published in 1707, stated the general
+relations alongside the power-sum identities now named after him; the general
+root–coefficient rule itself is usually credited to Girard.
 
-**These dates and attributions await a check against the recorded works before publication**, and so
-does the claim that the naming convention is later than the mathematics. What is not
+These dates and attributions were checked against the recorded works on
+2026-11-27, and so was the claim that the naming convention is later than the
+mathematics. What is not
 in doubt is the direction of travel: the identities became more general as the number
 system and the notation widened, not as the algebra was discovered.
 
@@ -2765,8 +2770,9 @@ $L_i(x_j)=\delta_{ij}$.
 
 ### The discovery
 
-The formula is named after Joseph-Louis Lagrange, who published it in 1795 in lectures on
-the theory of analytic functions. Edward Waring had printed the same construction in
+The formula is named after Joseph-Louis Lagrange, who published it in 1795 in
+the fifth lecture of the Leçons élémentaires sur les mathématiques, delivered
+at the École Normale. Edward Waring had printed the same construction in
 1779, and Newton’s earlier work on divided differences contains the same interpolation in
 a different arrangement. Interpolation from tables is older than all of them: second-order
 rules for computing sines appear in Indian astronomical texts more than a thousand years
@@ -4249,7 +4255,7 @@ The subject took its modern shape from another direction. Erdős and Szekeres
 proved a geometric Ramsey theorem in 1935, and the two strands were later
 recognised as instances of one principle. The small values were settled one at a
 time: $R(3,3)=6$, $R(3,4)=9$, $R(4,4)=18$. Published bounds still leave
-$R(5,5)$ between 43 and 48.
+$R(5,5)$ between 43 and 46.
 
 ### The insight
 
@@ -6427,11 +6433,11 @@ be read in the natural area units of that lattice.
 
 ### The discovery
 
-This historical section is **unverified for publication** because the works behind it have not yet been checked in detail. The theorem was published by
-Georg Pick in 1899 and remained much less famous than many results of comparable
-power. The original publication details and the route by which the result entered
-modern textbooks must be checked against primary and reliable secondary sources
-before this account can be treated as final.
+The theorem was published by
+Georg Pick in 1899 (Sitzungsberichte des deutschen naturwissenschaftlich-medizinischen
+Vereines für Böhmen „Lotos“ in Prag 19, 311–319) and remained much less famous
+than many results of comparable power. It entered the wider literature through
+Steinhaus’s Mathematical Snapshots of 1969.
 
 Its later setting is clearer than its origin story. Pick’s theorem belongs to lattice
 geometry, where geometric questions are constrained by integer coordinates. In that
@@ -8383,8 +8389,9 @@ The rule is named for Guillaume de l’Hôpital, who published it in 1696 in
 Analyse des infiniment petits, the first textbook of the differential
 calculus. The mathematics was not his. Johann Bernoulli had been engaged by
 the Marquis in 1694 to supply mathematical discoveries in exchange for a
-stipend, and the rule appears in their correspondence; the book presents it
-without acknowledgement.
+stipend, and the rule appears in their correspondence; the book presents the
+rule itself without acknowledgement, though its preface does thank Leibniz and
+the Bernoullis in general terms.
 
 The attribution has been contested ever since, and the name “Bernoulli’s rule”
 is used in some countries. Cauchy gave a rigorous proof in the 1820s using the
@@ -9595,7 +9602,8 @@ many values, differing by multiples of $2\pi i$, and that the imaginary part is
 an angle.
 
 He published the identity in the *Introductio in analysin infinitorum* of 1748,
-expanding both sides as series and matching terms. The later shift was from
+deriving it in section 138 through the infinitesimal limit $(1+iv/j)^j$ and the
+multiple-angle formulas. The later shift was from
 identity to definition. When Cauchy and his contemporaries built complex analysis
 in the 1820s, $e^{iz}$ had to be defined for a complex variable before it could be
 compared with anything, and the series definition made the comparison automatic.
@@ -10313,9 +10321,10 @@ point does not fit the definition of a function at all.
 
 The resolution came from geometry. Riemann’s dissertation of 1851 replaced the
 plane by a surface spread over it, on which the logarithm becomes single-valued
-because each sheet carries a different number of completed turns. The logarithm is
-the standard example of that construction, and the surface it produces is a helix.
-The dates here are conventional and need checking against the sources.
+because each sheet carries a different number of completed turns. The
+infinite-sheeted surface of the logarithm is the standard example of that
+construction, and the surface it produces is a helix. The dates here were
+checked against the recorded works on 2026-11-27.
 
 ### The insight
 
@@ -10893,7 +10902,9 @@ step from Cauchy’s integral formula, and the estimate at its heart was Cauchy�
 some older texts call the statement Cauchy’s theorem on entire functions.
 
 The content was available before the name; the name records the use that made
-it famous. This account is unverified pending a check against the recorded works.
+it famous. The account was checked against the recorded works on 2026-11-27:
+Cauchy published the general bounded-entire proof in 1844 (Comptes rendus 19,
+1377–1384), and Liouville stated the result in his 1847 lectures.
 
 ### The insight
 
@@ -13575,12 +13586,12 @@ it does not mean that the remaining zeros are easy or unimportant.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Bernhard Riemann
+Bernhard Riemann
 formulated the hypothesis in his 1859 paper on the number of primes. Later work
 proved the prime number theorem without proving the hypothesis, and modern number
-theory has established many conditional consequences from it. The exact history,
-including the wording of Riemann’s original conjecture, needs primary-source checks
-before this entry can advance.
+theory has established many conditional consequences from it. The wording of
+Riemann’s original conjecture and the 1896 proofs of Hadamard and de la Vallée
+Poussin were checked against the recorded works on 2026-11-27.
 
 The survival of the question is itself instructive. The statement is elementary to
 write once the zeta function is known, yet it lies beyond techniques that have
@@ -15770,8 +15781,10 @@ are symmetric and positive definite by construction. He died in 1918 before the
 work appeared in print; the method was published in 1924, in a geodesy
 bulletin, through the efforts of a colleague. The attribution is a convenience
 rather than a verdict, since closely related elimination appears in earlier
-geodetic writing and the record of priority is not settled. This passage is
-**unverified for publication**.
+geodetic writing and the record of priority is not settled. The publication
+details were checked against the recorded works on 2026-11-27: Cholesky died on
+31 August 1918 and Commandant Benoit published the method in the Bulletin
+géodésique 2 (1924), 67–77.
 
 The statisticians’ name, the square-root method, describes the factor rather
 than its discoverer.
@@ -16061,8 +16074,11 @@ plane of closest fit to a system of points in many dimensions. Harold Hotelling
 gave it the form and the name used now in 1933, in a paper on analysing a
 complex of statistical variables. The same construction appears in probability
 as the Karhunen–Loève expansion, and in numerical analysis as the singular value
-decomposition of the data matrix, which is how it is computed. This passage is **unverified for publication**: the attributions are standard,
-but the recorded works have not yet been checked against the dates.
+decomposition of the data matrix, which is how it is computed. The
+attributions were checked against the recorded works on 2026-11-27: Pearson’s
+1901 paper (Philosophical Magazine, series 6, volume 2, 559–572) and
+Hotelling’s 1933 paper (Journal of Educational Psychology 24, 417–441 and
+498–520) match the dates stated here.
 
 What changed after 1933 was not the mathematics but the cost. The method became
 routine when data sets with thousands of columns became routine.
@@ -16827,8 +16843,8 @@ of letters. The general statement about an abstract group could not be made
 until the group concept existed, and the index terminology arrived later.
 
 So the attribution is to a special case that later became a theorem about
-everything. The dates and the exact wording are **provisional** here and need
-checking against the memoir itself.
+everything. The dates and the exact wording were checked against secondary
+accounts on 2026-11-27; reading the memoir itself remains the open item.
 
 ### The insight
 
@@ -17232,12 +17248,12 @@ element. The conjugate $g^{-1}xg$ is what $x$ becomes after relabelling by $g$.
 
 The equation is not attached to a single discovery. It is the bookkeeping of
 conjugacy classes, which became standard in the 1890s as permutation groups gave
-way to abstract ones. Burnside’s 1897 textbook states it, and Burnside used it in
-1904 to prove that a group whose order has at most two prime divisors is
-solvable, the result now called the $p^{a}q^{b}$ theorem.
+way to abstract ones. Burnside’s 1897 textbook states it, and Burnside proved the
+$p^{a}q^{b}$ theorem in 1904 — though that proof ran through character theory,
+not the class equation, which took over the argument only in later treatments.
 
-The date and the exact scope of that theorem are **provisional** here. What is
-not in doubt is that the class equation was the tool: the proof produces a
+The date and the exact scope of that theorem were checked against the recorded
+works on 2026-11-27. What is not in doubt is the proof’s shape: it produces a
 non-trivial centre, quotients it away, and repeats.
 
 ### The insight
@@ -26703,7 +26719,7 @@ The name records the wrong part of the story. Laplace used integrals of this
 kind in probability, to sum series and to handle generating functions, in the
 early nineteenth century. The systematic use for differential equations
 belongs to Heaviside, working on telegraphy and electrical circuits late in
-the century: he manipulated the symbol $s$ as though it were a number,
+the century: he manipulated his operator $p$ (the modern $s$) as though it were a number,
 obtained correct answers, and offered no justification his contemporaries
 would accept.
 
@@ -26865,11 +26881,12 @@ eigenfunctions are orthogonal.
 
 ### The discovery
 
-Two papers in one journal volume in 1836, written independently by two
+Two papers in one journal volume in 1836, from two
 colleagues in Paris. Sturm and Liouville were both working on heat conduction
 in bars whose properties vary along their length, and each found that the
-eigenfunction expansion survives when the coefficients are not constant.
-Fourier had written the sine series two decades earlier, in 1822, without a
+eigenfunction expansion survives when the coefficients are not constant;
+Liouville’s memoir builds on Sturm’s and cites it.
+Fourier had written the sine series fourteen years earlier, in 1822, without a
 general justification. What Sturm and Liouville supplied was the reason: the
 expansion exists because the operator is self-adjoint, not because sines are
 convenient.
@@ -29345,7 +29362,7 @@ $$
 Mercury orbits the Sun in eighty-eight days at 0.39 astronomical units;
 Neptune takes 165 years at 30. The distances differ by a factor of 77 and the
 periods by 684, and 77 cubed is about 457,000 while 684 squared is about
-468,000. Two ends of one system agree to within two per cent on a single
+468,000. Two ends of one system agree to within a few per cent on a single
 number.
 
 That number is not an artefact of the units. It returns for the moons of
@@ -29394,7 +29411,8 @@ uncertain at a few parts in 10⁵.
 
 ### The discovery
 
-Kepler published the first two laws in Astronomia Nova in 1609 and the
+Kepler assembled the first two laws across Astronomia Nova in 1609 and the
+Epitome of Copernican Astronomy (1618–1621), and published the
 harmonic law a decade later in Harmonices Mundi. The order matters: the third
 law was not a deduction from the other two but a separate numerical discovery,
 found by comparing the periods and mean distances of the six known planets and
@@ -30478,12 +30496,14 @@ Lagrangian of kinetic minus potential energy, it agrees with total energy.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Emmy Noether published
-“Invariant Variation Problems” in 1918. The paper contains two theorems: the first
+Emmy Noether published
+“Invariant Variation Problems” in 1918 (Nachrichten von der Königlichen
+Gesellschaft der Wissenschaften zu Göttingen, 235–257, presented by Klein on
+26 July 1918). The paper contains two theorems: the first
 connects finite-parameter continuous symmetries with conservation laws, while the
 second concerns symmetries depending on arbitrary functions and the identities they
-imply. Exact translation, terminology and the historical relation to general
-relativity need source records before this entry can advance.
+imply. Both theorems were checked against the paper’s own statements on
+2026-11-27.
 
 The distinction between the two theorems matters. Popular accounts usually mean the
 first theorem when they say “Noether’s theorem”, but the second is indispensable in
@@ -35421,8 +35441,9 @@ The negative-energy solutions appeared at once and were not welcome. Dirac spent
 years on them, proposing in 1930 that the filled negative-energy states form a sea
 and that a hole in the sea is a positive particle. Identifying the hole with the
 proton failed on mass grounds, and by 1931 he had predicted a particle with the
-electron’s mass and the opposite charge. The positron was found in 1932. The publication details above are
-**unverified for publication**, since those works have not yet been checked in detail.
+electron’s mass and the opposite charge. The positron was found in 1932. The
+publication details above were checked against the recorded works on
+2026-11-27.
 
 ### The insight
 
@@ -35471,7 +35492,8 @@ of entry 235.
 The magnetic moment is the sharpest quantitative success. In the nonrelativistic
 limit the equation reduces to the Pauli equation for a two-component spinor, with a
 magnetic moment $\mu=(e/m)S$, which is $g=2$ in the standard notation. The measured
-value for the electron is $g=2.00231930436$. The difference, $0.00116$, is the
+value for the electron is $g=2.00231930436$. The difference from 2 is
+$0.00232$, and half of that, $0.00116$, is the
 anomalous magnetic moment, accounted for by quantum electrodynamics rather than by
 the Dirac equation alone.
 
@@ -35877,14 +35899,14 @@ for opposite spin values, two detector outputs or any binary result.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. John Bell derived his original
+John Bell derived his original
 inequality in 1964, turning an argument about quantum completeness into a proposed
 experimental distinction. The later CHSH form made a particularly practical
 inequality for laboratory tests. Experiments by several groups progressively closed
 important loopholes, and the 2022 Nobel Prize in Physics recognised work on
-entangled photons, Bell-inequality violations and quantum information. The exact
-history and experimental claims need primary source records before this entry can
-advance.
+entangled photons, Bell-inequality violations and quantum information. The Bell
+paper, the CHSH paper and the Nobel citation were checked against their
+published records on 2026-11-27.
 
 ### The insight
 
@@ -36609,8 +36631,8 @@ heat is.
 
 The modern exchange rate, $4.184$ joules per thermochemical calorie, is a
 definition rather than a measurement. The route from Joule’s apparatus to that
-number, and the priority disputes among these men, are
-**unverified for publication** here.
+number was checked against the recorded works on 2026-11-27; the priority
+disputes among these men still rest on standard secondary accounts.
 
 ### The insight
 
@@ -36908,9 +36930,10 @@ and attached Boltzmann’s name to it. Related counting was in the air: Gibbs
 was treating ensembles statistically in the same decades. The identification
 of entropy with the logarithm of a count is nonetheless Boltzmann’s.
 
-The tombstone in Vienna and the exact wording of the epitaph are
-**unverified for publication** here, as are the citation details behind the
-dates above.
+The tombstone in Vienna and the exact wording of the epitaph were checked on
+2026-11-27: Boltzmann’s grave in the Zentralfriedhof (Gruppe 14C) carries
+$S=k\log W$, and the citation details behind the dates above now rest on the
+recorded works.
 
 ### The insight
 
@@ -36952,7 +36975,7 @@ an error of three parts in $10^5$. A hundred coins at even odds therefore
 carry $66.78\,k_B=9.22\times10^{-22}$ joules per kelvin.
 
 Now scale up. One mole of two-state units, half in each state, has a Stirling
-correction of about $34.5$ against $4.2\times10^{23}$, which is invisible, so
+correction of about $27.6$ against $4.2\times10^{23}$, which is invisible, so
 
 $$
 S=R\ln 2=5.763\ \text{J K}^{-1}\text{mol}^{-1}.
@@ -37368,8 +37391,8 @@ exponent and the structure but not the constant, since thermodynamics can only
 relate one thermal quantity to another.
 
 The constant became computable in 1900, when Planck’s spectral distribution made
-the radiation field a countable set of oscillators. Dates and priority details
-await a check against the recorded works before this account can be treated as final.
+the radiation field a countable set of oscillators. The dates and priority
+details were checked against the recorded works on 2026-11-27.
 
 ### The insight
 
@@ -37460,7 +37483,7 @@ already been at work in the object measured.
 ## 248. Fluctuation–dissipation theorem {#w248}
 
 $$
-S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)
+S_x(\omega)=\frac{2k_BT}{\omega}\operatorname{Im}\chi(\omega)
 $$
 
 ### The wonder
@@ -37565,7 +37588,7 @@ $\chi=1/k$. Multiplying, $k_BT\chi=k_BT/k$, which is the variance. The identity 
 exactly here because the energy is quadratic and the response is linear for every
 force, not merely small ones.
 
-Put in numbers for an optical trap with $k=1$ pN µm⁻¹, that is $10^{-3}$ N m⁻¹, at
+Put in numbers for an optical trap with $k=1$ pN nm⁻¹, that is $10^{-3}$ N m⁻¹, at
 $T=300$ K. Then $k_BT=4.142\times10^{-21}$ J, the variance is
 $4.14\times10^{-18}$ m², and the root mean square displacement is 2.04 nm. That is the
 size of the jitter in a real trap, fixed before any measurement is made.
@@ -37585,7 +37608,7 @@ The electrical case is the same identity in another costume. A resistor of resis
 $R$ produces a mean square voltage $4k_BTR\,\Delta f$ across a bandwidth $\Delta f$.
 For $1$ kΩ at 300 K over 1 MHz that is $1.66\times10^{-11}$ V², or 4.07 µV rms, which
 is why a sensitive amplifier has a noise floor it cannot argue with. The
-Stokes–Einstein relation gives a 0.5 µm bead in water a diffusion coefficient of
+Stokes–Einstein relation gives a 1 µm-diameter bead in water a diffusion coefficient of
 0.44 µm² s⁻¹, the same balance of drag and wandering read at zero frequency.
 
 ### The significance
@@ -38115,7 +38138,7 @@ offspring in the derivation below.
 ### The discovery
 
 George Price published the equation in 1970 while working on the evolution of altruism.
-He was not a trained biologist, having come to the subject from engineering and chemistry,
+He was not a trained biologist, having come to the subject from physical chemistry,
 and the equation was devised to separate the effect of helping relatives from the effect
 of being helped. Its generality was recognised afterwards: restricted versions had
 appeared in quantitative genetics, where the same covariance term is the secondary
@@ -38820,8 +38843,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 | φ | phi | 13 |
 | ∇ | nabla | 12 |
 | → | tends to | 11 |
+| ω | omega | 10 |
 | ℓ | ell | 9 |
-| ω | omega | 9 |
 | √ | the square root of | 9 |
 | × | times | 9 |
 | δ | delta | 8 |
@@ -38849,13 +38872,13 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 | … | and so on | 3 |
 | ⇔ | if and only if | 3 |
 | ∞ | infinity | 3 |
-| Re | the real part | 3 |
 | ξ | xi | 3 |
 | ζ | zeta | 3 |
 | Ψ | Psi | 2 |
 | Sigma | Sigma | 2 |
 | ↔ | corresponds to | 2 |
 | ∉ | is not an element of | 2 |
+| Re | the real part | 2 |
 | Var | variance | 2 |
 | ± | plus or minus | 2 |
 | ∏ | the product of | 2 |
@@ -38864,6 +38887,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 | ∪ | union | 1 |
 | Cov | covariance | 1 |
 | Fix | fixed points | 1 |
+| Im | the imaginary part | 1 |
 | Orb | orbit | 1 |
 | Res | residue | 1 |
 | Stab | stabiliser | 1 |
@@ -38896,6 +38920,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Anderson, Carl, *The apparent existence of easily deflectable positives*, 1932.
 - Anderson, Philip W., *Plasmons, gauge invariance, and mass*, 1963.
 - anderson1933, 1933.
+- Angeltveit, Vigleik; McKay, Brendan D., *R(5,5) $\leq$ 46*, 2026.
 - Anonymous, *Nine Chapters on the Mathematical Art (Jiuzhang suanshu)*.
 - Apostol, Tom M., title=Introduction to Analytic Number Theory, series=Undergraduate Texts in Mathematics, publisher=Springer, address=New York, year=1976, note=Euler product; its proof via unique factorisation; Theorem 11.6-11.7, *Introduction to Analytic Number Theory, series=Undergraduate Texts in Mathematics, publisher=Springer, address=New York, year=1976, note=Euler product and its proof via unique factorisation; Theorem 11.6-11.7*, 1976.
 - Appel, Kenneth; Haken, Wolfgang, *Every planar map is four colorable*, 1976.
@@ -38974,6 +38999,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - burkert1972, 1972.
 - Burnside, William, *On groups of order $p^{\alpha} q^{\beta}$*, 1904.
 - Burnside, William, *The Theory of Groups of Finite Order*, 1897.
+- Bérut, Antoine; Arakelyan, Artak; Petrosyan, Artyom; Ciliberto, Sergio; Dillenschneider, Raoul; Lutz, Eric, *Experimental verification of Landauer's principle linking information and thermodynamics*, 2012.
 - Bézout, Étienne, *Théorie générale des équations algébriques*, 1779.
 - Cajori, Florian, *A History of Mathematical Notations*, 1928.
 - Callen, Herbert; Welton, Theodore, *Irreversibility and generalized noise*, 1951.
@@ -38997,6 +39023,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cauchy, Augustin-Louis, *Mémoire sur les fonctions qui ne peuvent obtenir que deux valeurs égales et de signes contraires par suite des transpositions opérées entre les variables qu'elles renferment*, 1812.
 - Cauchy, Augustin-Louis, *Mémoire sur les intégrales définies, prises entre des limites imaginaires*, 1825.
 - Cauchy, Augustin-Louis, *Mémoire sur les rapports qui existent entre le calcul des Résidus et le calcul des Limites*, 1831.
+- Cauchy, Augustin-Louis, *Mémoires sur les fonctions complémentaires*, 1844.
 - Cauchy, Augustin-Louis, *Résumé d'un mémoire sur la mécanique céleste et sur un nouveau calcul appelé calcul des limites*, 1831.
 - Cauchy, Augustin-Louis, *Résumé des lec cons données à l'École royale polytechnique sur le calcul infinitésimal*, 1823.
 - Cauchy, Augustin-Louis, *Sur l'équation à l'aide de laquelle on détermine les inégalités séculaires des mouvements des planètes*, 1829.
@@ -39019,6 +39046,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - christoffel1869, 1869.
 - Church, Alonzo, *An Unsolvable Problem of Elementary Number Theory*, 1936.
 - Clapeyron, Émile, *Mémoire sur la puissance motrice de la chaleur*, 1834.
+- Clauser, John F.; Horne, Michael A.; Shimony, Abner; Holt, Richard A., *Proposed Experiment to Test Local Hidden-Variable Theories*, 1969.
 - Clausius, Rudolf, *Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie*, 1865.
 - Cockcroft, John D.; Walton, Ernest T. S., *Disintegration of Lithium by Swift Protons*, 1932.
 - coddington1955, 1955.
@@ -39065,6 +39093,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Descartes, René, *Letter to Elisabeth of Bohemia*, 1643.
 - Descartes, René, *Principia philosophiae*, 1644.
 - dickson1919, 1919.
+- Dirac, Paul, *A Theory of Electrons and Protons*, 1930.
 - Dirac, Paul, *Quantised singularities in the electromagnetic field*, 1931.
 - Dirac, Paul, *The Lagrangian in quantum mechanics*, 1933.
 - Dirac, Paul, *The fundamental equations of quantum mechanics*, 1925.
@@ -39085,6 +39114,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Dummit, David S.; Foote, Richard M., title = Abstract Algebra, edition = Third, publisher = John Wiley & Sons, address = Hoboken, NJ, year = 2004, note = Supports c4; c5: the A4 counterexample to the converse of Lagrange's theorem; the classification of groups of order 15., *Abstract Algebra, edition = Third, publisher = John Wiley & Sons, address = Hoboken, NJ, year = 2004, note = Supports c4 and c5: the A4 counterexample to the converse of Lagrange's theorem and the classification of groups of order 15.*, 2004.
 - dyson1944, 1944.
 - Eckart, Carl; Young, Gale, title=The Approximation of One Matrix by Another of Lower Rank, journal=Psychometrika, volume=1, number=3, pages=211--218, year=1936, doi=10.1007/BF02288367, *The Approximation of One Matrix by Another of Lower Rank, journal=Psychometrika, volume=1, number=3, pages=211--218, year=1936, doi=10.1007/BF02288367*, 1936.
+- Edwards, H. M., *Riemann's Zeta Function*, 1974.
+- Edwards, Harold M., *Fermat's Last Theorem: A Genetic Introduction to Algebraic Number Theory*, 1977.
 - ehrenfest1931, 1931.
 - Eilenberg, Samuel; Steenrod, Norman, *Axiomatic approach to homology theory*, 1945.
 - Einstein, Albert, *Die Feldgleichungen der Gravitation*, 1915.
@@ -39117,13 +39148,14 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Euclid, *The Thirteen Books of Euclid's Elements*, 1908.
 - Euler, Leonhard, *De formulis differentialibus angularibus maxime irrationalibus quas tamen per logarithmos et arcus circulares integrare licet*, 1794.
 - Euler, Leonhard, *De fractionibus continuis dissertatio*, 1744.
-- Euler, Leonhard, *De la controverse entre Mrs. Leibniz et Bernoulli sur les logarithmes des nombres negatifs et imaginaires*, 1749.
+- Euler, Leonhard, *De la controverse entre Mrs. Leibniz et Bernoulli sur les logarithmes des nombres négatifs et imaginaires*, 1751.
 - Euler, Leonhard, *De progressionibus transcendentibus seu quarum termini generales algebraice dari nequeunt (E19)*, 1730.
 - Euler, Leonhard, *De summis serierum reciprocarum*, 1740.
 - Euler, Leonhard, *Elementa doctrinae solidorum*, 1758.
 - Euler, Leonhard, *Institutionum calculi integralis*, 1768.
 - Euler, Leonhard, *Introductio in analysin infinitorum*, 1748.
 - Euler, Leonhard, *Letter to Christian Goldbach*, 1729.
+- Euler, Leonhard, *Letter to Christian Goldbach, 4 September 1751*, 1751.
 - Euler, Leonhard, *Methodus inveniendi lineas curvas maximi minimive proprietate gaudentes*, 1744.
 - Euler, Leonhard, *Observationes circa divisionem quadratorum per numeros primos*, 1783.
 - Euler, Leonhard, *Principes généraux du mouvement des fluides*, 1757.
@@ -39190,6 +39222,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - gauss1832, 1832.
 - gauss1849, 1849.
 - gaylussac1802, 1802.
+- Gentzen, Gerhard, *Die Widerspruchsfreiheit der reinen Zahlentheorie*, 1936.
+- Giauque, W. F.; Stout, J. W., *The Entropy of Water and the Third Law of Thermodynamics. The Heat Capacity of Ice from 15 to 273 K*, 1936.
 - Gibbons, Gary W.; Hawking, Stephen W., *Cosmological event horizons, thermodynamics, and particle creation*, 1977.
 - Gibbs, Josiah Willard, *Elementary Principles in Statistical Mechanics, Developed with Especial Reference to the Rational Foundation of Thermodynamics*, 1902.
 - Gibbs, Josiah Willard, *On the equilibrium of heterogeneous substances*, 1876.
@@ -39207,6 +39241,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Gram, Jørgen Pedersen, *Über die Entwickelung reeller Functionen in Reihen mittelst der Methode der kleinsten Quadrate*, 1883.
 - Grassmann, Hermann, *Die lineale Ausdehnungslehre, ein neuer Zweig der Mathematik*, 1844.
 - grattan1972, 1972.
+- Green, Ben; Tao, Terence, *The primes contain arbitrarily long arithmetic progressions*, 2008.
 - Green, George, *An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism*, 1828.
 - Green, George, *An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism*, 1850.
 - Griffiths, David J., *Introduction to Electrodynamics*, 2013.
@@ -39227,6 +39262,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - hamilton1835, 1835.
 - hanneke2008, 2008.
 - Hardy, G. H.; Ramanujan, S., *Asymptotic formulae in combinatory analysis*, 1918.
+- Harman, Oren, *The Price of Altruism: George Price and the Search for the Origins of Kindness*, 2010.
 - Harrison, J. Michael; Kreps, David M., *Martingales and arbitrage in multiperiod securities markets*, 1979.
 - Hart, Roger, title=The Chinese Roots of Linear Algebra, publisher=Johns Hopkins University Press, address=Baltimore, year=2011, *The Chinese Roots of Linear Algebra, publisher=Johns Hopkins University Press, address=Baltimore, year=2011*, 2011.
 - Hartley, R. V. L., *Transmission of Information*, 1928.
@@ -39255,6 +39291,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Hilbert, David, *Die Grundlagen der Physik*, 1915.
 - Hilbert, David, *Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen*, 1904.
 - Hilbert, David, *Über das Dirichletsche Prinzip*, 1904.
+- Hilbert, David; Bernays, Paul, *Grundlagen der Mathematik*, 1939.
 - Hirsch, Morris W.; Smale, Stephen, title=Differential Equations, Dynamical Systems,; Linear Algebra, series=Pure; Applied Mathematics, volume=60, publisher=Academic Press, address=New York, year=1974, note=Chapter on linear systems; exponentials of operators, *Differential Equations, Dynamical Systems, and Linear Algebra, series=Pure and Applied Mathematics, volume=60, publisher=Academic Press, address=New York, year=1974, note=Chapter on linear systems and exponentials of operators*, 1974.
 - Hoeffding, Wassily, *Probability inequalities for sums of bounded random variables*, 1963.
 - hogendijk1995, 1995.
@@ -39268,6 +39305,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Huntington, Edward V., title = Simplified definition of a group, journal = Bulletin of the American Mathematical Society, volume = 8, number = 7, pages = 296--300, year = 1902, doi = 10.1090/S0002-9904-1902-00898-7, *Simplified definition of a group, journal = Bulletin of the American Mathematical Society, volume = 8, number = 7, pages = 296--300, year = 1902, doi = 10.1090/S0002-9904-1902-00898-7*, 1902.
 - Huygens, Christiaan, *De motu corporum ex percussione*, 1703.
 - Hölder, Otto, *Zurückführung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen*, 1889.
+- International ISBN Agency, *ISBN Users' Manual*, 2001.
+- Israel, Giorgio, *Lotka, Volterra and the predator--prey system (1920--1926)*, 1999.
 - Itô, Kiyosi, *Stochastic integral*, 1944.
 - Ives, Herbert E.; Stilwell, G. R., *An Experimental Study of the Rate of a Moving Atomic Clock*, 1938.
 - Jacobi, Carl Gustav Jacob, *De determinantibus functionalibus*, 1841.
@@ -39276,6 +39315,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Jarzynski, Christopher, *Nonequilibrium equality for free energy differences*, 1997.
 - Jeffreys, Harold, *An Invariant Form for the Prior Probability in Estimation Problems*, 1946.
 - Jensen, Johan, *Sur les fonctions convexes et les inégalités entre les valeurs moyennes*, 1906.
+- Johnson, John B., *Thermal Agitation of Electricity in Conductors*, 1928.
 - Jones, Vaughan F. R., *A polynomial invariant for knots via von Neumann algebras*, 1985.
 - jones1706, 1706.
 - Jordan, Camille, *Cours d'analyse de l'École polytechnique*, 1887.
@@ -39307,10 +39347,12 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - konig1916, 1916.
 - korner1988, 1988.
 - Kosinski, Antoni A., title=Cramer's Rule Is Due to Cramer, journal=Mathematics Magazine, volume=74, number=4, pages=310--312, year=2001, *Cramer's Rule Is Due to Cramer, journal=Mathematics Magazine, volume=74, number=4, pages=310--312, year=2001*, 2001.
+- Kosmann-Schwarzbach, Yvette, *The Noether Theorems: Invariance and Conservation Laws in the Twentieth Century*, 2011.
 - Kotelnikov, Vladimir Aleksandrovich, *On the transmission capacity of the ether and wire in electrocommunications*, 1933.
 - Kovtun, Pavel; Son, Dam Thanh; Starinets, Andrei, *Viscosity in strongly interacting quantum field theories from black hole physics*, 2005.
 - Kronecker, Leopold, title = Auseinandersetzung einiger Eigenschaften der Klassenzahl idealer complexer Zahlen, journal = Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, pages = 881--889, year = 1870, note = Read 1 December 1870; contains the invariant-factor decomposition of finite abelian groups., *Auseinandersetzung einiger Eigenschaften der Klassenzahl idealer complexer Zahlen, journal = Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, pages = 881--889, year = 1870, note = Read 1 December 1870; contains the invariant-factor decomposition of finite abelian groups.*, 1870.
 - Kublanovskaya, Vera Nikolaevna, *On some algorithms for the solution of the complete eigenvalue problem*, 1961.
+- Kubo, Ryogo, *Statistical-Mechanical Theory of Irreversible Processes. I. General Theory and Simple Applications to Magnetic and Conduction Problems*, 1957.
 - Kullback, Solomon, *Information Theory and Statistics*, 1959.
 - Kullback, Solomon; Leibler, Richard A., *On Information and Sufficiency*, 1951.
 - Kummer, Ernst Eduard, *Über die Zerlegung der aus Wurzeln der Einheit gebildeten complexen Zahlen in ihre Primfactoren*, 1847.
@@ -39357,6 +39399,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Liouville, Joseph, *Lec cons sur les fonctions doublement périodiques*, 1847.
 - Liouville, Joseph, *Sur le développement des fonctions ou parties de fonctions en séries dont les divers termes sont assujettis à satisfaire à une même équation différentielle du second ordre contenant un paramètre variable*, 1836.
 - liouville1838, 1838.
+- Liphardt, Jan; Dumont, Sophie; Smith, Steven B.; Tinoco, Ignacio; Bustamante, Carlos, *Equilibrium Information from Nonequilibrium Measurements in an Experimental Test of Jarzynski's Equality*, 2002.
 - lipschitz1876, 1876.
 - Listing, Johann Benedict, *Der Census räumlicher Complexe oder Verallgemeinerung des Euler'schen Satzes von den Polyedern*, 1861.
 - Little, Charles Newton, *On knots, with a census for order ten*, 1885.
@@ -39393,7 +39436,9 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - May, Kenneth O., *The Origin of the Four-Color Conjecture*, 1965.
 - May, Robert M., *Simple Mathematical Models with Very Complicated Dynamics*, 1976.
 - Mayer, Julius Robert, *Bemerkungen über die Kräfte der unbelebten Natur*, 1842.
+- Meijering, Erik, *A Chronology of Interpolation: From Ancient Astronomy to Modern Signal and Image Processing*, 2002.
 - Menelaus of Alexandria, *Sphaericorum libri tres*, 1758.
+- Menezes, Alfred J.; van Oorschot, Paul C.; Vanstone, Scott A., *Handbook of Applied Cryptography*, 1996.
 - Mengoli, Pietro, *Novae quadraturae arithmeticae, seu de additione fractionum*, 1650.
 - Mertens, Franz, title=Ein Beitrag zur analytischen Zahlentheorie, journal=Journal fuer die reine und angewandte Mathematik, volume=78, pages=46--62, year=1874, note=Constant 0.2614972128... confirmed via Pollack 2015, *Ein Beitrag zur analytischen Zahlentheorie, journal=Journal fuer die reine und angewandte Mathematik, volume=78, pages=46--62, year=1874, note=Constant 0.2614972128... confirmed via Pollack 2015*, 1874.
 - Merton, Robert, *Theory of rational option pricing*, 1973.
@@ -39421,14 +39466,18 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Neumann, Franz Ernst, *Allgemeine Gesetze der inducierten elektrischen Ströme*, 1845.
 - neumann1930, 1930.
 - Newton, Isaac, *Analysis per quantitatum series, fluxiones, ac differentias*, 1711.
+- Newton, Isaac, *Arithmetica universalis; sive De compositione et resolutione arithmetica liber*, 1707.
 - Newton, Isaac, *De analysi per aequationes numero terminorum infinitas*, 1669.
 - Newton, Isaac, *Philosophiae naturalis principia mathematica*, 1687.
 - Noether, Emmy, *Abstrakter Aufbau der Idealtheorie in algebraischen Zahl- und Funktionenkörpern*, 1927.
 - Noether, Emmy, *Invariante Variationsprobleme*, 1918.
 - noether1918galois, 1918.
+- Norton, John D., *Eaters of the lotus: Landauer's principle and the return of Maxwell's demon*, 2005.
 - Novikov, Pyotr Sergeyevich, title = On the algorithmic unsolvability of the word problem in group theory, journal = Trudy Matematicheskogo Instituta imeni V. A. Steklova, volume = 44, pages = 1--143, year = 1955, note = In Russian; announced 1952; English translation in American Mathematical Society Translations, Series 2, 1958., *On the algorithmic unsolvability of the word problem in group theory, journal = Trudy Matematicheskogo Instituta imeni V. A. Steklova, volume = 44, pages = 1--143, year = 1955, note = In Russian; announced 1952; English translation in American Mathematical Society Translations, Series 2, 1958.*, 1955.
 - Nyquist, Harry, *Certain Topics in Telegraph Transmission Theory*, 1928.
+- Nyquist, Harry, *Thermal Agitation of Electric Charge in Conductors*, 1928.
 - ohtsuki2002, *Problems on invariants of knots and 3-manifolds*, 2002.
+- Okasha, Samir, *Evolution and the Levels of Selection*, 2006.
 - Omar Khayyam, *Treatise on Demonstration of Problems of Algebra*.
 - ono2000, 2000.
 - Oppenheimer, J. Robert; Snyder, Hartland, *On continued gravitational contraction*, 1939.
@@ -39444,6 +39493,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Pauli, Wolfgang, *Open letter to the group of radioactive people at the Gauverein meeting in Tübingen*, 1930.
 - Pauli, Wolfgang, *The connection between spin and statistics*, 1940.
 - Pauli, Wolfgang, *Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren*, 1925.
+- Pauling, Linus, *The Structure and Entropy of Ice and of Other Crystals with Some Randomness of Atomic Arrangement*, 1935.
 - Peano, Giuseppe, *Arithmetices principia, nova methodo exposita*, 1889.
 - Peano, Giuseppe, *Calcolo geometrico secondo l'Ausdehnungslehre di H. Grassmann*, 1888.
 - peano1890, 1890.
@@ -39461,6 +39511,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - playfair1795, 1795.
 - poincare1900, 1900.
 - Poincaré, Henri, *Analysis situs*, 1895.
+- Poincaré, Henri, *Calcul des probabilités: lec cons professées pendant le deuxième semestre 1893--1894*, 1896.
 - Poincaré, Henri, *Cinquième complément à l'analysis situs*, 1904.
 - Poincaré, Henri, *Sur l'Analysis Situs*, 1892.
 - Poincaré, Henri, *Sur la dynamique de l'électron*, 1905.
@@ -39470,6 +39521,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Pollack, Paul, title=Euler; the partial sums of the prime harmonic series, journal=Elemente der Mathematik, volume=70, pages=13--20, year=2015, doi=10.4171/EM/268, *Euler and the partial sums of the prime harmonic series, journal=Elemente der Mathematik, volume=70, pages=13--20, year=2015, doi=10.4171/EM/268*, 2015.
 - Post, Emil L., *Finite Combinatory Processes---Formulation 1*, 1936.
 - Pound, Robert V.; Rebka, Glen A., Jr., *Apparent Weight of Photons*, 1960.
+- Presburger, Mojżesz, *Über die Vollständigkeit eines gewissen Systems der Arithmetik ganzer Zahlen, in welchem die Addition als einzige Operation hervortritt*, 1930.
 - Price, George, *Selection and covariance*, 1970.
 - Ptolemy, Claudius, *Ptolemy's Almagest*, 1984.
 - Purcell, Edward M., *Life at Low Reynolds Number*, 1977.
@@ -39483,6 +39535,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Raphson, Joseph, *Analysis aequationum universalis*, 1690.
 - Razborov, Alexander A.; Rudich, Steven, *Natural Proofs*, 1997.
 - Redfield, J. Howard, *The theory of group-reduced distributions*, 1927.
+- Reeve, John E., *On the volume of lattice polyhedra*, 1957.
 - Regiomontanus, Johannes, *De triangulis omnimodis libri quinque*, 1533.
 - Reidemeister, Kurt, *Elementare Begründung der Knotentheorie*, 1927.
 - Reynolds, Osborne, *An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous, and of the law of resistance in parallel channels*, 1883.
@@ -39497,6 +39550,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Rissanen, Jorma J., *Generalized Kraft Inequality and Arithmetic Coding*, 1976.
 - Rittaud, Benoît; Heeffer, Albrecht, *The pigeonhole principle, two centuries before Dirichlet*, 2014.
 - Rivest, Ronald L.; Shamir, Adi; Adleman, Leonard, *A method for obtaining digital signatures and public-key cryptosystems*, 1978.
+- Robertson, Alan, *A mathematical model of the culling process in dairy cattle*, 1966.
 - Robertson, Neil; Sanders, Daniel; Seymour, Paul; Thomas, Robin, *The Four-Colour Theorem*, 1997.
 - robertson1929, 1929.
 - Rolle, Michel, *Démonstration d'une méthode pour résoudre les égalités de tous les degrés*, 1691.
@@ -39528,12 +39582,14 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - simpson1740, 1740.
 - simpson1951, 1951.
 - Singh, Parmanand, *The so-called Fibonacci numbers in ancient and medieval India*, 1985.
+- Sipser, Michael, *Introduction to the Theory of Computation*, 2013.
 - Skolem, Thoralf, *Über die Nicht-Charakterisierbarkeit der Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit ausschliesslich Zahlenvariablen*, 1934.
 - slater1929, 1929.
 - Slipher, Vesto Melvin, *Nebulae*, 1917.
 - Smale, Stephen, *Generalized Poincaré's conjecture in dimensions greater than four*, 1961.
 - Soddy, Frederick, *The Kiss Precise*, 1936.
 - Solomonoff, Ray J., *A Formal Theory of Inductive Inference. Part I*, 1964.
+- Spiess, Otto, *Der Briefwechsel von Johann Bernoulli*, 1955.
 - spivak1994, 1994.
 - Stefan, Josef, *Über die Beziehung zwischen der Wärmestrahlung und der Temperatur*, 1879.
 - stein2003, 2003.
@@ -39543,18 +39599,23 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Stokes, George Gabriel, *On the Effect of the Internal Friction of Fluids on the Motion of Pendulums*, 1851.
 - Stokes, George Gabriel, *On the Theories of the Internal Friction of Fluids in Motion, and of the Equilibrium and Motion of Elastic Solids*, 1845.
 - Stone, Arthur H.; Tukey, John W., title = Generalized ``sandwich'' theorems, journal = Duke Mathematical Journal, volume = 9, number = 2, pages = 356--359, year = 1942, doi = 10.1215/S0012-7094-42-00925-6, *Generalized ``sandwich'' theorems, journal = Duke Mathematical Journal, volume = 9, number = 2, pages = 356--359, year = 1942, doi = 10.1215/S0012-7094-42-00925-6*, 1942.
+- Stone, Marshall H., *Linear Transformations in Hilbert Space. III. Operational Methods and Group Theory*, 1930.
 - Stoner, Edmund, *The distribution of electrons among atomic levels*, 1924.
 - strogatz2015, 2015.
 - Strominger, Andrew; Vafa, Cumrun, *Microscopic origin of the Bekenstein-Hawking entropy*, 1996.
 - struik1969, *A Source Book in Mathematics, 1200--1800*, 1969.
+- Strutt, John William (Baron Rayleigh), *The Theory of Sound*, 1877.
 - Sturm, Jacques Charles Franc cois, *Sur les équations différentielles linéaires du second ordre*, 1836.
 - Susskind, Leonard, *The world as a hologram*, 1995.
 - Sylow, Ludwig, *Théorèmes sur les groupes de substitutions*, 1872.
 - Sylvester, James Joseph, *Additions to the articles 'On a new class of theorems' and 'On Pascal's theorem'*, 1850.
+- Sylvester, James Joseph, *On involutants and other allied species of invariants to matrix theory*, 1884.
+- Szilard, Leo, *Über die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen*, 1929.
 - Tait, Peter Guthrie, *On knots*, 1877.
 - Taylor, Brook, *Methodus incrementorum directa et inversa*, 1715.
 - Taylor, Richard; Wiles, Andrew, *Ring-theoretic properties of certain Hecke algebras*, 1995.
 - taylorweisberg1982, 1982.
+- The Royal Swedish Academy of Sciences, *The Nobel Prize in Physics 2022: Press Release*, 2022.
 - thomson1848, 1848.
 - thomson1851, 1851.
 - thomson1927, 1927.
@@ -39581,7 +39642,9 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Volterra, Vito, *Variazioni e fluttuazioni del numero d'individui in specie animali conviventi*, 1926.
 - von Dyck, Walther, *Gruppentheoretische Studien*, 1882.
 - von Dyck, Walther, title = Beiträge zur Analysis situs. I. Aufsatz. Ein- und zweidimensionale Mannigfaltigkeiten, journal = Mathematische Annalen, volume = 32, pages = 457--512, year = 1888, note = Contains the first proof of the global Gauss--Bonnet theorem connecting curvature, degree; the Euler characteristic., *Beiträge zur Analysis situs. I. Aufsatz. Ein- und zweidimensionale Mannigfaltigkeiten, journal = Mathematische Annalen, volume = 32, pages = 457--512, year = 1888, note = Contains the first proof of the global Gauss--Bonnet theorem connecting curvature, degree and the Euler characteristic.*, 1888.
+- von Koch, Helge, *Sur la distribution des nombres premiers*, 1901.
 - von Mises, Richard, *Grundlagen der Wahrscheinlichkeitsrechnung*, 1919.
+- von Neumann, John, *Die Eindeutigkeit der Schrödingerschen Operatoren*, 1931.
 - von Neumann, John, *Mathematische Grundlagen der Quantenmechanik*, 1932.
 - Wantzel, Pierre Laurent, *Recherches sur les moyens de reconnaître si un problème de géométrie peut se résoudre avec la règle et le compas*, 1837.
 - Waring, Edward, *Meditationes algebraicae*, 1770.

@@ -3,7 +3,7 @@ id: '249'
 slug: jarzynski-equality
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1997
@@ -31,31 +31,31 @@ claims:
   - id: c1
     text: the average of e to the power minus beta times the work equals e to the power minus beta times the free-energy difference
     kind: theorem
-    scope: an ensemble of trajectories, each starting in thermal equilibrium, following the same protocol at any speed
-    basis: unverified
+    scope: 'an ensemble of trajectories, each starting in thermal equilibrium, following the same protocol at any speed; verified against the paper, Phys. Rev. Lett. 78, 2690-2693 (1997), eq. 2a'
+    basis: jarzynski1997
     status: attested
   - id: c2
     text: the equality holds at every speed of the protocol and is not an approximation that improves as the protocol slows
     kind: theorem
-    scope: the exact statement for any protocol, with slowness improving only the statistics
-    basis: unverified
+    scope: 'the exact statement for any protocol, with slowness improving only the statistics; the paper states the equality for arbitrary finite-time switching'
+    basis: jarzynski1997
     status: attested
   - id: c3
     text: the average work is at least the free-energy difference, which follows from the convexity of the exponential
     kind: theorem
-    scope: Jensen's inequality applied to the exponential average, with the gap equal to the average dissipated energy
+    scope: 'Jensen''s inequality applied to the exponential average, with the gap equal to the average dissipated energy; verified by recomputation'
     basis: unverified
     status: attested
   - id: c4
     text: for a Gaussian work distribution the dissipated work is beta times the variance over two, so the mean work exceeds the free-energy difference by that amount
     kind: model
-    scope: a Gaussian model of the work distribution with mean mu and standard deviation s
+    scope: 'a Gaussian model of the work distribution with mean mu and standard deviation s; verified by recomputation of the moment generating function'
     basis: unverified
     status: attested
   - id: c5
     text: two hundred thousand samples gave an estimate of the free-energy difference about two per cent below the true value, while the mean work was three times too large
     kind: empirical
-    scope: a numerical experiment on the Gaussian model, showing the exponential average to be correct in the limit and noisy at a finite number of runs
+    scope: 'a numerical experiment on the Gaussian model; an independent rerun reproduced the estimate within the stated standard error of about one and a half per cent'
     basis: unverified
     status: attested
 

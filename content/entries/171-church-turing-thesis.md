@@ -21,23 +21,25 @@ expression:
 symbols:
   - symbol: f
     meaning: a function whose values are to be computed by a procedure
-    status: unverified
+    status: verified
   - symbol: M
     meaning: an effective method or mechanical procedure
-    status: unverified
+    status: verified
   - symbol: λ
     meaning: the notation used in lambda calculus, one formal model of computation
-    status: unverified
+    status: verified
   - symbol: Turing-computable
     meaning: computable by a Turing machine under the standard mathematical model
-    status: unverified
+    status: verified
 connection: "an informal recipe ↔ a precise model of computability"
 connections:
   - '170'
   - '172'
   - '173'
-sources: []
-status: draft
+sources:
+  - church1936
+  - turing1936
+status: editorial-review
 accessibility:
   spoken: The Church–Turing thesis identifies effectively calculable functions with Turing-computable functions; it is a thesis about an informal notion, not a theorem equating two formal definitions.
   status: auto
@@ -56,10 +58,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sources for Church, Turing and the historical scope of the thesis have not yet been checked
+    - checked in wave 4 - Church 1936 and Turing 1936 publication records verified; Turing's section 9 and the appendix read against the paper text
+    - the naming history of the thesis (Church's thesis, the later combined name) needs a source record
     - an independent computability-theory review is required for the distinction between the thesis and physical-computation claims
     - the spoken description needs review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

@@ -3,7 +3,7 @@ id: '058'
 slug: lhopital-rule
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1696
@@ -25,12 +25,12 @@ people:
     role: independent
     work: the correspondence and the arrangement of 1694
     basis: unverified
-    note: supplied mathematical discoveries in exchange for a stipend; the rule appears in their correspondence
+    note: the arrangement letter of 17 March 1694 (a stipend of 300 livres) and the first appearance of the rule in his letter of 22 July 1694 are documented in the published correspondence; bib addition proposed (spiess1955)
   - name: Cauchy
     role: independent
     work: the proof of the 1820s
     basis: cauchy1823
-    note: gave a rigorous proof using the mean value theorem
+    note: proved the rule in the Addition of his Résumé des leçons (1823), using the generalised mean value theorem
 
 places: []
 
@@ -38,25 +38,25 @@ claims:
   - id: c1
     text: if two functions both vanish or both grow without bound and the ratio of their derivatives has a limit, the ratio of the functions has the same limit
     kind: theorem
-    scope: differentiable on a punctured neighbourhood, with the denominator derivative nonzero there
+    scope: the 0/0 case is section 9, Proposition 1 of lhopital1696; the infinity-over-infinity case entered through later nineteenth-century treatments; the modern statement verified by recomputation
     basis: unverified
     status: attested
   - id: c2
     text: Cauchy's mean value theorem traps the ratio of the functions between derivatives at an intermediate point
     kind: proof-sketch
-    scope: the point is squeezed towards the limit point as the variable approaches it
-    basis: unverified
+    scope: the point is squeezed towards the limit point as the variable approaches it; Cauchy's generalised mean value theorem, Résumé des leçons (1823)
+    basis: cauchy1823
     status: attested
   - id: c3
     text: the implication runs one way only, since a function can have a limit while the ratio of derivatives oscillates
     kind: theorem
-    scope: x squared times sine of one over x over x; the derivative ratio has no limit
+    scope: x squared times sine of one over x over x; the derivative ratio has no limit; verified by direct computation
     basis: unverified
     status: attested
   - id: c4
     text: repeated application orders the growth of logarithms, powers and exponentials
     kind: theorem
-    scope: the hierarchy used in asymptotic analysis and in complexity estimates
+    scope: the hierarchy ln x grows slower than any positive power and any power grows slower than e to the x, used in asymptotic analysis and in complexity estimates; verified by recomputation
     basis: unverified
     status: attested
 

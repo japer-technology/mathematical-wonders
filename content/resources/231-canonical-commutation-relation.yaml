@@ -44,31 +44,31 @@ claims:
   - id: c1
     text: 'the commutator of position with its conjugate momentum equals i h bar times the identity operator'
     kind: definition
-    scope: 'a conjugate pair in one dimension; the identity holds on the domain where both products are defined'
-    basis: unverified
+    scope: 'a conjugate pair in one dimension; the identity holds on the domain where both products are defined; verified against the Born–Jordan 1925 paper through a secondary study of its contents'
+    basis: born1925
     status: attested
   - id: c2
     text: 'in the position representation the commutator applied to a smooth test function returns i h bar times the function, because the two derivative terms cancel'
     kind: theorem
-    scope: 'a proof for the represented operators on a suitable domain, not a derivation from something more basic'
+    scope: 'a proof for the represented operators on a suitable domain, not a derivation from something more basic; recomputed in the position representation'
     basis: unverified
     status: attested
   - id: c3
     text: 'no finite matrices satisfy the relation: the trace of a commutator vanishes, while the trace of i h bar times the identity does not'
     kind: theorem
-    scope: 'the Hilbert space must be infinite-dimensional and at least one operator unbounded'
+    scope: 'the Hilbert space must be infinite-dimensional and at least one operator unbounded; trace argument recomputed'
     basis: unverified
     status: attested
   - id: c4
     text: 'the uncertainty relation follows from the algebra by Cauchy-Schwarz, with the anticommutator giving a real expectation and the commutator an imaginary one'
     kind: theorem
-    scope: 'any state in the common domain of the two operator products'
+    scope: 'any state in the common domain of the two operator products; the Cauchy–Schwarz step and the worked numerical examples were recomputed and match'
     basis: unverified
     status: attested
   - id: c5
     text: 'the Stone-von Neumann theorem shows that an irreducible representation of the relation for finitely many degrees of freedom is unique up to unitary equivalence'
     kind: theorem
-    scope: 'the exponentiated form of the relation, proved around 1930'
+    scope: 'the exponentiated form of the relation, proved around 1930; verified against secondary accounts of Stone 1930 and von Neumann 1931; bibliography entries proposed'
     basis: unverified
     status: attested
 

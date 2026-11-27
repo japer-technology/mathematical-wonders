@@ -14,13 +14,14 @@ chronology:
   basis: boyer2011
   region: null
   also: []
+  note: "Old Babylonian tablets with quadratic problems, for example BM 13901, are dated about 1800 to 1600 BCE by standard secondary accounts"
 
 people:
   - name: Al-Khwārizmī
     role: author
     work: the case-by-case treatment of quadratics, written in Baghdad
     basis: alkhwarizmi820
-    note: ninth century; the entry dates the work to the ninth century, not to a single year
+    note: ninth century; the entry dates the work to the ninth century, not to a single year; the six-case treatment with positive coefficients only was checked against MacTutor
   - name: Viète
     role: author
     work: the symbolic notation assembled in the sixteenth century
@@ -29,8 +30,8 @@ people:
   - name: Descartes
     role: author
     work: the general notation for powers
-    basis: unverified
-    note: named with Viète as the makers of the apparatus
+    basis: descartes1637
+    note: named with Viète as the makers of the apparatus; La Géométrie (1637) carries the modern notation for powers and the a, b, c and x, y, z conventions
 
 places:
   - name: Baghdad
@@ -40,25 +41,25 @@ claims:
   - id: c1
     text: the formula returns both solutions of a quadratic equation, one for each choice of sign
     kind: theorem
-    scope: any quadratic with a nonzero leading coefficient, over the real or the complex numbers
+    scope: any quadratic with a nonzero leading coefficient, over the real or the complex numbers; recomputed for the three worked equations, with roots 3 and one half, minus one plus or minus 2i, and 3 twice
     basis: unverified
     status: attested
   - id: c2
     text: the sign of the discriminant decides whether the roots are real and distinct, repeated, or a complex conjugate pair
     kind: theorem
-    scope: quadratics with real coefficients; the three signs exhaust the cases
+    scope: quadratics with real coefficients; the three signs exhaust the cases; recomputed for the three worked equations
     basis: unverified
     status: attested
   - id: c3
     text: completing the square shifts the unknown to the axis of symmetry and leaves a square equal to a number
     kind: theorem
-    scope: an identity for any quadratic with a nonzero leading coefficient
+    scope: an identity for any quadratic with a nonzero leading coefficient; the shift x equals u minus b over two a removes the linear term; recomputed
     basis: unverified
     status: attested
   - id: c4
     text: when the squared coefficient greatly exceeds four times the product, the formula subtracts nearly equal numbers and loses accuracy
     kind: empirical
-    scope: floating-point arithmetic in double precision; the example with coefficient ten to the eighth errs by about a quarter
+    scope: floating-point arithmetic in double precision; recomputed for x squared plus ten to the eighth x plus one, where the naive smaller root is minus 7.450580596923828 times ten to the minus nine against a true value near minus ten to the minus eight, a relative error of about 25.5 per cent
     basis: unverified
     status: attested
 

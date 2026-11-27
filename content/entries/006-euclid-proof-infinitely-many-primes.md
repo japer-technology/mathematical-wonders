@@ -42,7 +42,7 @@ connections:
   - '004'
   - '089'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For any finite list of distinct primes, the product of the list plus one has a prime factor that is not on the list.
   equations:
@@ -64,9 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that Euclid’s version uses the least common multiple rather than the product needs checking against a translation of the Elements
-    - the account of this argument as the ancestor of diagonal proofs is an editorial judgement and needs mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - "Book IX, Proposition 20 was checked against Heath's translation (euclid1908): the proposition reads 'Prime numbers are more than any assigned multitude of prime numbers', takes the least number measured by the assigned primes, adds a unit, and separates the prime and composite cases, so the entry's least-common-multiple wording is confirmed"
+    - the worked numbers were recomputed; 2 times 3 times 5 times 7 times 11 times 13 equals 30030, 30031 equals 59 times 509, and 3, 7, 31, 211, 2311 are prime while 30031 is composite
+    - the comparison with Cantor's diagonal argument and Turing's computable functions remains an editorial judgement and needs mathematical review
+    - the bound q at most N and the n log n scale of the prime number theorem rest on standard results (hadamard1896); Bertrand's postulate is cited from the recorded bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

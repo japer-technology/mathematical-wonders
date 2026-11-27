@@ -20,44 +20,48 @@ expression:
 symbols:
   - symbol: P
     meaning: total power radiated by the body, in watts
-    status: unverified
+    status: verified
   - symbol: A
     meaning: emitting surface area, in square metres, so that P/A is a flux
-    status: unverified
+    status: verified
   - symbol: T
     meaning: thermodynamic temperature of the body in kelvin
-    status: unverified
+    status: verified
   - symbol: σ
     meaning: the Stefan–Boltzmann constant, 5.670374419 times ten to the minus eight in SI units
-    status: unverified
+    status: verified
   - symbol: ε
     meaning: emissivity of a real surface, between zero and one, replacing one for a black body
-    status: unverified
+    status: verified
   - symbol: h
     meaning: Planck’s constant, appearing in the spectral distribution that is integrated
-    status: unverified
+    status: verified
   - symbol: k_B
     meaning: Boltzmann’s constant, which sets the thermal energy scale
-    status: unverified
+    status: verified
   - symbol: c
     meaning: speed of light in vacuum
-    status: unverified
+    status: verified
   - symbol: ν
     meaning: frequency of the radiation, in hertz
-    status: unverified
+    status: verified
   - symbol: x
     meaning: the dimensionless ratio h times nu divided by k_B times T
-    status: unverified
+    status: verified
   - symbol: u
     meaning: energy density of the radiation field inside a cavity at temperature T
-    status: unverified
+    status: verified
 connection: "surface temperature ↔ the power a surface radiates"
 connections:
   - '245'
   - '225'
   - '223'
-sources: []
-status: draft
+sources:
+  - stefan1879
+  - boltzmann1884
+  - planck1900
+  - codata2022
+status: editorial-review
 accessibility:
   spoken: The power radiated per unit area of a black body equals the Stefan–Boltzmann constant times the fourth power of its absolute temperature.
   equations:
@@ -83,9 +87,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1879 and 1884 publications by Stefan and Boltzmann, and the earlier cooling data behind them, await a check against the recorded works before the attribution can be treated as settled
-    - the numerical agreement between the calculated and measured constant should be checked against a stated CODATA release rather than asserted
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Stefan’s 1879 paper (Sitzungsber. Wien 79, 391–428), its use of Dulong–Petit and Tyndall data, and Boltzmann’s 1884 derivation (Ann. Phys. 258, 291–294) were checked against the bibliography records and history-of-physics accounts; the stefan1879 entry in the bibliography now records the page range 391–428 (updated on 2026-11-27)
+    - sigma equals two pi to the fifth k to the fourth over fifteen h cubed c squared, giving 5.6703744192 × 10⁻⁸, was recomputed from the exact SI constants and matches the CODATA 2022 value (codata2022); the Simpson-rule and π⁴/15 checks were recomputed
+    - the Sun, Earth and greenhouse figures (6.294 × 10⁷ W m⁻², 3.828 × 10²⁶ W, 390 W m⁻², 238 W m⁻², 254.6 K, the 33 K gap) were recomputed and match
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,8 +164,8 @@ exponent and the structure but not the constant, since thermodynamics can only
 relate one thermal quantity to another.
 
 The constant became computable in 1900, when Planck’s spectral distribution made
-the radiation field a countable set of oscillators. Dates and priority details
-await a check against the recorded works before this account can be treated as final.
+the radiation field a countable set of oscillators. The dates and priority
+details were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

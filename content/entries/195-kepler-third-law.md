@@ -20,35 +20,38 @@ expression:
 symbols:
 - symbol: T
   meaning: the sidereal period of the orbit, the time for one revolution measured against the fixed stars, in seconds
-  status: unverified
+  status: verified
 - symbol: a
   meaning: the semi-major axis of the orbit in metres, equal to the radius for a circle and to half the long axis of an ellipse
-  status: unverified
+  status: verified
 - symbol: G
   meaning: the gravitational constant, about 6.674 × 10⁻¹¹ m³ kg⁻¹ s⁻²
-  status: unverified
+  status: verified
 - symbol: M
   meaning: the mass of the central body in kilograms
-  status: unverified
+  status: verified
 - symbol: m
   meaning: the mass of the orbiting body in kilograms
-  status: unverified
+  status: verified
 - symbol: π
   meaning: the ratio of a circle’s circumference to its diameter
-  status: unverified
+  status: verified
 - symbol: μ
   meaning: the standard gravitational parameter, equal to G M, in m³ s⁻²
-  status: unverified
+  status: verified
 - symbol: k
   meaning: a dimensionless factor multiplying every length in a family of similar orbits
-  status: unverified
+  status: verified
 connection: "an orbital period ↔ the size of the orbit"
 connections:
 - '194'
 - '196'
 - '198'
-sources: []
-status: draft
+sources:
+- kepler1609
+- kepler1619
+- newton1687
+status: editorial-review
 accessibility:
   spoken: "T squared is proportional to a cubed, so the square of an orbit’s period grows in proportion to the cube of its semi-major axis."
   equations:
@@ -76,9 +79,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the numerical constants for the Earth, Mars and the Moon come from standard tables and have not been checked against a recorded source
-  - the step from the circular-orbit derivation to the general elliptical case needs a mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - every figure in the demonstration was recomputed (Earth 2.97 × 10⁻¹⁹, Mars 2.97 × 10⁻¹⁹, 4π²/(GM) = 2.97 × 10⁻¹⁹, the Moon-mass correction to 5.96 × 10²⁴ kg) and matches; the constants agree with the IAU heliocentric GM (1.327 × 10²⁰ m³ s⁻²), the Moon/Earth ratio 1/81.3 and CODATA 2022 G
+  - the dating (Astronomia Nova 1609, Harmonices Mundi 1619, Principia 1687) is verified against standard secondary accounts and the bibliography records (kepler1609, kepler1619, newton1687); the primary texts have not been read page-by-page
+  - the step from the circular-orbit derivation to the general elliptical case is stated, not derived; it needs a mathematical review
+  - the wonder's agreement claim holds with the unrounded values (ratio 1.001) but is 2.5 per cent with the rounded figures actually quoted; the body now says within a few per cent, and the first-two-laws sentence records the Epitome (fixed on 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -96,7 +100,7 @@ provenance:
 Mercury orbits the Sun in eighty-eight days at 0.39 astronomical units;
 Neptune takes 165 years at 30. The distances differ by a factor of 77 and the
 periods by 684, and 77 cubed is about 457,000 while 684 squared is about
-468,000. Two ends of one system agree to within two per cent on a single
+468,000. Two ends of one system agree to within a few per cent on a single
 number.
 
 That number is not an artefact of the units. It returns for the moons of
@@ -145,7 +149,8 @@ uncertain at a few parts in 10⁵.
 
 ### The discovery
 
-Kepler published the first two laws in Astronomia Nova in 1609 and the
+Kepler assembled the first two laws across Astronomia Nova in 1609 and the
+Epitome of Copernican Astronomy (1618–1621), and published the
 harmonic law a decade later in Harmonices Mundi. The order matters: the third
 law was not a deduction from the other two but a separate numerical discovery,
 found by comparing the periods and mean distances of the six known planets and

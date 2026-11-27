@@ -3213,11 +3213,15 @@ the block sums towards zero, so the running total has no bound.</p>
 <p>Adding the bounds for
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mi>…</mi><mo>,</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">k = 1, 2, \ldots, m</annotation></semantics></math>
 gives
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><msup><mn>2</mn><mi>m</mi></msup></msub><mo>&gt;</mo><mn>1</mn><mo>+</mo><mi>m</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">H_{2^m} &gt; 1 + m/2</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><msup><mn>2</mn><mi>m</mi></msup></msub><mo>≥</mo><mn>1</mn><mo>+</mo><mi>m</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">H_{2^m} \ge 1 + m/2</annotation></semantics></math>,
+with equality only at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">m = 1</annotation></semantics></math>.
 At
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">m = 10</annotation></semantics></math>
 the bound says only that
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1024</mn></msub><mo>&gt;</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">H_{1024} &gt; 6</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1024</mn></msub><annotation encoding="application/x-tex">H_{1024}</annotation></semantics></math>
+is at least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>6</mn><annotation encoding="application/x-tex">6</annotation></semantics></math>,
 while the true value is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>7.509176</mn><annotation encoding="application/x-tex">7.509176</annotation></semantics></math>.
 The proof is designed to be unbeatable rather than accurate.</p>
@@ -5048,21 +5052,24 @@ alternates because each factor
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>−</mo><msub><mi>r</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(x-r_i)</annotation></semantics></math>
 contributes one minus sign.</p>
 <h3 id="the-discovery-17">The discovery</h3>
-<p>François Viète published the relations in 1591, in a treatise on the
-new symbolic analysis. His statement was limited by the conventions of
-his time: he worked with positive quantities and did not admit negative
-roots, so the general pattern was visible only in the cases his notation
-could express. Albert Girard extended the statement in 1629 to roots of
-either sign and asserted the
+<p>François Viète stated the relations in a treatise completed by 1593
+and published posthumously in 1615 (De aequationum recognitione et
+emendatione, ed. Alexander Anderson); his 1591 Isagoge is the founding
+treatise of the new symbolic analysis. His statement was limited by the
+conventions of his time: he worked with positive quantities and did not
+admit negative roots, so the general pattern was visible only in the
+cases his notation could express. Albert Girard extended the statement
+in 1629 to roots of either sign and asserted the
 degree-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
 pattern explicitly. Newton’s textbook of algebra, published in 1707,
-gave the general rule that now carries Viète’s name.</p>
-<p><strong>These dates and attributions await a check against the
-recorded works before publication</strong>, and so does the claim that
-the naming convention is later than the mathematics. What is not in
-doubt is the direction of travel: the identities became more general as
-the number system and the notation widened, not as the algebra was
-discovered.</p>
+stated the general relations alongside the power-sum identities now
+named after him; the general root–coefficient rule itself is usually
+credited to Girard.</p>
+<p>These dates and attributions were checked against the recorded works
+on 2026-11-27, and so was the claim that the naming convention is later
+than the mathematics. What is not in doubt is the direction of travel:
+the identities became more general as the number system and the notation
+widened, not as the algebra was discovered.</p>
 <h3 id="the-insight-17">The insight</h3>
 <p>The mechanism is coefficient comparison after factorisation. A monic
 quadratic with roots
@@ -5581,12 +5588,13 @@ otherwise; the defining property of the basis is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><msub><mi>δ</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><annotation encoding="application/x-tex">L_i(x_j)=\delta_{ij}</annotation></semantics></math>.</p>
 <h3 id="the-discovery-19">The discovery</h3>
 <p>The formula is named after Joseph-Louis Lagrange, who published it in
-1795 in lectures on the theory of analytic functions. Edward Waring had
-printed the same construction in 1779, and Newton’s earlier work on
-divided differences contains the same interpolation in a different
-arrangement. Interpolation from tables is older than all of them:
-second-order rules for computing sines appear in Indian astronomical
-texts more than a thousand years before the European formula.</p>
+1795 in the fifth lecture of the Leçons élémentaires sur les
+mathématiques, delivered at the École Normale. Edward Waring had printed
+the same construction in 1779, and Newton’s earlier work on divided
+differences contains the same interpolation in a different arrangement.
+Interpolation from tables is older than all of them: second-order rules
+for computing sines appear in Indian astronomical texts more than a
+thousand years before the European formula.</p>
 <p><strong>These dates and the priority question await a check against
 the recorded works</strong>, and the attribution to Waring in particular
 should be checked against the original memoir. The mathematics is not in
@@ -7892,7 +7900,7 @@ were settled one at a time:
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>18</mn></mrow><annotation encoding="application/x-tex">R(4,4)=18</annotation></semantics></math>.
 Published bounds still leave
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo stretchy="false" form="prefix">(</mo><mn>5</mn><mo>,</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">R(5,5)</annotation></semantics></math>
-between 43 and 48.</p>
+between 43 and 46.</p>
 <h3 id="the-insight-29">The insight</h3>
 <p>The mechanism is one vertex and a pigeonhole. Take a vertex
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
@@ -11285,13 +11293,11 @@ spacing changes, the unit used for
 changes with it; the formula should be read in the natural area units of
 that lattice.</p>
 <h3 id="the-discovery-44">The discovery</h3>
-<p>This historical section is <strong>unverified for
-publication</strong> because the works behind it have not yet been
-checked in detail. The theorem was published by Georg Pick in 1899 and
-remained much less famous than many results of comparable power. The
-original publication details and the route by which the result entered
-modern textbooks must be checked against primary and reliable secondary
-sources before this account can be treated as final.</p>
+<p>The theorem was published by Georg Pick in 1899 (Sitzungsberichte des
+deutschen naturwissenschaftlich-medizinischen Vereines für Böhmen
+„Lotos“ in Prag 19, 311–319) and remained much less famous than many
+results of comparable power. It entered the wider literature through
+Steinhaus’s Mathematical Snapshots of 1969.</p>
 <p>Its later setting is clearer than its origin story. Pick’s theorem
 belongs to lattice geometry, where geometric questions are constrained
 by integer coordinates. In that setting, an area formula can become a
@@ -14562,7 +14568,8 @@ is a shorthand for the pair of limits.</p>
 differential calculus. The mathematics was not his. Johann Bernoulli had
 been engaged by the Marquis in 1694 to supply mathematical discoveries
 in exchange for a stipend, and the rule appears in their correspondence;
-the book presents it without acknowledgement.</p>
+the book presents the rule itself without acknowledgement, though its
+preface does thank Leibniz and the Bernoullis in general terms.</p>
 <p>The attribution has been contested ever since, and the name
 “Bernoulli’s rule” is used in some countries. Cauchy gave a rigorous
 proof in the 1820s using the mean value theorem, and the infinite case
@@ -16632,9 +16639,12 @@ has infinitely many values, differing by multiples of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><mi>i</mi></mrow><annotation encoding="application/x-tex">2\pi i</annotation></semantics></math>,
 and that the imaginary part is an angle.</p>
 <p>He published the identity in the <em>Introductio in analysin
-infinitorum</em> of 1748, expanding both sides as series and matching
-terms. The later shift was from identity to definition. When Cauchy and
-his contemporaries built complex analysis in the 1820s,
+infinitorum</em> of 1748, deriving it in section 138 through the
+infinitesimal limit
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>i</mi><mi>v</mi><mi>/</mi><mi>j</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>j</mi></msup></mrow><annotation encoding="application/x-tex">(1+iv/j)^j</annotation></semantics></math>
+and the multiple-angle formulas. The later shift was from identity to
+definition. When Cauchy and his contemporaries built complex analysis in
+the 1820s,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>i</mi><mi>z</mi></mrow></msup><annotation encoding="application/x-tex">e^{iz}</annotation></semantics></math>
 had to be defined for a complex variable before it could be compared
 with anything, and the series definition made the comparison
@@ -17794,9 +17804,10 @@ definition of a function at all.</p>
 <p>The resolution came from geometry. Riemann’s dissertation of 1851
 replaced the plane by a surface spread over it, on which the logarithm
 becomes single-valued because each sheet carries a different number of
-completed turns. The logarithm is the standard example of that
-construction, and the surface it produces is a helix. The dates here are
-conventional and need checking against the sources.</p>
+completed turns. The infinite-sheeted surface of the logarithm is the
+standard example of that construction, and the surface it produces is a
+helix. The dates here were checked against the recorded works on
+2026-11-27.</p>
 <h3 id="the-insight-70">The insight</h3>
 <p>The exponential wraps the plane onto the punctured plane, infinitely
 many times. A logarithm is an attempt to unwrap it, and the attempt can
@@ -18654,8 +18665,10 @@ stuck. The proof, though, is a short step from Cauchy’s integral
 formula, and the estimate at its heart was Cauchy’s; some older texts
 call the statement Cauchy’s theorem on entire functions.</p>
 <p>The content was available before the name; the name records the use
-that made it famous. This account is unverified pending a check against
-the recorded works.</p>
+that made it famous. The account was checked against the recorded works
+on 2026-11-27: Cauchy published the general bounded-entire proof in 1844
+(Comptes rendus 19, 1377–1384), and Liouville stated the result in his
+1847 lectures.</p>
 <h3 id="the-insight-74">The insight</h3>
 <p>The theorem sits in one inequality: for every
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r&gt;0</annotation></semantics></math>,
@@ -23503,14 +23516,12 @@ The term “nontrivial” excludes the zeros at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>2</mn><mo>,</mo><mi>−</mi><mn>4</mn><mo>,</mo><mi>−</mi><mn>6</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">-2,-4,-6,\ldots</annotation></semantics></math>;
 it does not mean that the remaining zeros are easy or unimportant.</p>
 <h3 id="the-discovery-92">The discovery</h3>
-<p>This historical paragraph is <strong>unverified for
-publication</strong> because the works behind it have not yet been
-checked in detail. Bernhard Riemann formulated the hypothesis in his
-1859 paper on the number of primes. Later work proved the prime number
-theorem without proving the hypothesis, and modern number theory has
-established many conditional consequences from it. The exact history,
-including the wording of Riemann’s original conjecture, needs
-primary-source checks before this entry can advance.</p>
+<p>Bernhard Riemann formulated the hypothesis in his 1859 paper on the
+number of primes. Later work proved the prime number theorem without
+proving the hypothesis, and modern number theory has established many
+conditional consequences from it. The wording of Riemann’s original
+conjecture and the 1896 proofs of Hadamard and de la Vallée Poussin were
+checked against the recorded works on 2026-11-27.</p>
 <p>The survival of the question is itself instructive. The statement is
 elementary to write once the zeta function is known, yet it lies beyond
 techniques that have settled many nearby questions about primes.</p>
@@ -27100,8 +27111,10 @@ construction. He died in 1918 before the work appeared in print; the
 method was published in 1924, in a geodesy bulletin, through the efforts
 of a colleague. The attribution is a convenience rather than a verdict,
 since closely related elimination appears in earlier geodetic writing
-and the record of priority is not settled. This passage is
-<strong>unverified for publication</strong>.</p>
+and the record of priority is not settled. The publication details were
+checked against the recorded works on 2026-11-27: Cholesky died on 31
+August 1918 and Commandant Benoit published the method in the Bulletin
+géodésique 2 (1924), 67–77.</p>
 <p>The statisticians’ name, the square-root method, describes the factor
 rather than its discoverer.</p>
 <h3 id="the-insight-106">The insight</h3>
@@ -27528,10 +27541,11 @@ dimensions. Harold Hotelling gave it the form and the name used now in
 1933, in a paper on analysing a complex of statistical variables. The
 same construction appears in probability as the Karhunen–Loève
 expansion, and in numerical analysis as the singular value decomposition
-of the data matrix, which is how it is computed. This passage is
-<strong>unverified for publication</strong>: the attributions are
-standard, but the recorded works have not yet been checked against the
-dates.</p>
+of the data matrix, which is how it is computed. The attributions were
+checked against the recorded works on 2026-11-27: Pearson’s 1901 paper
+(Philosophical Magazine, series 6, volume 2, 559–572) and Hotelling’s
+1933 paper (Journal of Educational Psychology 24, 417–441 and 498–520)
+match the dates stated here.</p>
 <p>What changed after 1933 was not the mathematics but the cost. The
 method became routine when data sets with thousands of columns became
 routine.</p>
@@ -29082,9 +29096,9 @@ the factorial of the number of letters. The general statement about an
 abstract group could not be made until the group concept existed, and
 the index terminology arrived later.</p>
 <p>So the attribution is to a special case that later became a theorem
-about everything. The dates and the exact wording are
-<strong>provisional</strong> here and need checking against the memoir
-itself.</p>
+about everything. The dates and the exact wording were checked against
+secondary accounts on 2026-11-27; reading the memoir itself remains the
+open item.</p>
 <h3 id="the-insight-113">The insight</h3>
 <p>The mechanism is an equivalence relation. Declare
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
@@ -29757,15 +29771,14 @@ becomes after relabelling by
 <p>The equation is not attached to a single discovery. It is the
 bookkeeping of conjugacy classes, which became standard in the 1890s as
 permutation groups gave way to abstract ones. Burnside’s 1897 textbook
-states it, and Burnside used it in 1904 to prove that a group whose
-order has at most two prime divisors is solvable, the result now called
-the
+states it, and Burnside proved the
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mi>a</mi></msup><msup><mi>q</mi><mi>b</mi></msup></mrow><annotation encoding="application/x-tex">p^{a}q^{b}</annotation></semantics></math>
-theorem.</p>
-<p>The date and the exact scope of that theorem are
-<strong>provisional</strong> here. What is not in doubt is that the
-class equation was the tool: the proof produces a non-trivial centre,
-quotients it away, and repeats.</p>
+theorem in 1904 — though that proof ran through character theory, not
+the class equation, which took over the argument only in later
+treatments.</p>
+<p>The date and the exact scope of that theorem were checked against the
+recorded works on 2026-11-27. What is not in doubt is the proof’s shape:
+it produces a non-trivial centre, quotients it away, and repeats.</p>
 <h3 id="the-insight-116">The insight</h3>
 <p>Everything turns on a congruence. Every term
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">[</mo><mi>G</mi><mo>:</mo><msub><mi>C</mi><mi>G</mi></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[G:C_{G}(x_{i})]</annotation></semantics></math>
@@ -43999,8 +44012,10 @@ abbreviates the operation, so that
 of this kind in probability, to sum series and to handle generating
 functions, in the early nineteenth century. The systematic use for
 differential equations belongs to Heaviside, working on telegraphy and
-electrical circuits late in the century: he manipulated the symbol
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
+electrical circuits late in the century: he manipulated his operator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+(the modern
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>)
 as though it were a number, obtained correct answers, and offered no
 justification his contemporaries would accept.</p>
 <p>The justification came afterwards, through complex inversion and
@@ -44257,14 +44272,15 @@ denotes
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><mi>w</mi><mi>f</mi><mi>g</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int wfg\,dx</annotation></semantics></math>,
 the inner product in which the eigenfunctions are orthogonal.</p>
 <h3 id="the-discovery-178">The discovery</h3>
-<p>Two papers in one journal volume in 1836, written independently by
-two colleagues in Paris. Sturm and Liouville were both working on heat
-conduction in bars whose properties vary along their length, and each
-found that the eigenfunction expansion survives when the coefficients
-are not constant. Fourier had written the sine series two decades
-earlier, in 1822, without a general justification. What Sturm and
-Liouville supplied was the reason: the expansion exists because the
-operator is self-adjoint, not because sines are convenient.</p>
+<p>Two papers in one journal volume in 1836, from two colleagues in
+Paris. Sturm and Liouville were both working on heat conduction in bars
+whose properties vary along their length, and each found that the
+eigenfunction expansion survives when the coefficients are not constant;
+Liouville’s memoir builds on Sturm’s and cites it. Fourier had written
+the sine series fourteen years earlier, in 1822, without a general
+justification. What Sturm and Liouville supplied was the reason: the
+expansion exists because the operator is self-adjoint, not because sines
+are convenient.</p>
 <p>The operator formulation, with its Hilbert space and spectral
 theorem, came in the twentieth century and made their computation a
 special case. Dates need checking.</p>
@@ -47867,8 +47883,8 @@ turns into geometry.</p>
 <p>Mercury orbits the Sun in eighty-eight days at 0.39 astronomical
 units; Neptune takes 165 years at 30. The distances differ by a factor
 of 77 and the periods by 684, and 77 cubed is about 457,000 while 684
-squared is about 468,000. Two ends of one system agree to within two per
-cent on a single number.</p>
+squared is about 468,000. Two ends of one system agree to within a few
+per cent on a single number.</p>
 <p>That number is not an artefact of the units. It returns for the moons
 of Jupiter and for planets of other stars, and its constancy is what a
 law looks like before anyone knows the cause. When Newton supplied the
@@ -47906,9 +47922,10 @@ kilograms. The combination μ = GM is what astronomy measures directly,
 and it is known far better than G, which is uncertain at a few parts in
 10⁵.</p>
 <h3 id="the-discovery-194">The discovery</h3>
-<p>Kepler published the first two laws in Astronomia Nova in 1609 and
-the harmonic law a decade later in Harmonices Mundi. The order matters:
-the third law was not a deduction from the other two but a separate
+<p>Kepler assembled the first two laws across Astronomia Nova in 1609
+and the Epitome of Copernican Astronomy (1618–1621), and published the
+harmonic law a decade later in Harmonices Mundi. The order matters: the
+third law was not a deduction from the other two but a separate
 numerical discovery, found by comparing the periods and mean distances
 of the six known planets and looking for a ratio that could be stated as
 a harmony.</p>
@@ -49163,15 +49180,14 @@ The quantity
 is the Hamiltonian expression. For the usual mechanical Lagrangian of
 kinetic minus potential energy, it agrees with total energy.</p>
 <h3 id="the-discovery-201">The discovery</h3>
-<p>This historical paragraph is <strong>unverified for
-publication</strong> because the works behind it have not yet been
-checked in detail. Emmy Noether published “Invariant Variation Problems”
-in 1918. The paper contains two theorems: the first connects
-finite-parameter continuous symmetries with conservation laws, while the
-second concerns symmetries depending on arbitrary functions and the
-identities they imply. Exact translation, terminology and the historical
-relation to general relativity need source records before this entry can
-advance.</p>
+<p>Emmy Noether published “Invariant Variation Problems” in 1918
+(Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu
+Göttingen, 235–257, presented by Klein on 26 July 1918). The paper
+contains two theorems: the first connects finite-parameter continuous
+symmetries with conservation laws, while the second concerns symmetries
+depending on arbitrary functions and the identities they imply. Both
+theorems were checked against the paper’s own statements on
+2026-11-27.</p>
 <p>The distinction between the two theorems matters. Popular accounts
 usually mean the first theorem when they say “Noether’s theorem”, but
 the second is indispensable in gauge theories and in the modern
@@ -56132,9 +56148,8 @@ negative-energy states form a sea and that a hole in the sea is a
 positive particle. Identifying the hole with the proton failed on mass
 grounds, and by 1931 he had predicted a particle with the electron’s
 mass and the opposite charge. The positron was found in 1932. The
-publication details above are <strong>unverified for
-publication</strong>, since those works have not yet been checked in
-detail.</p>
+publication details above were checked against the recorded works on
+2026-11-27.</p>
 <h3 id="the-insight-233">The insight</h3>
 <p>The central idea is that the Clifford algebra is forced. Suppose the
 equation is to be first order, of the form
@@ -56196,7 +56211,9 @@ which is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">g=2</annotation></semantics></math>
 in the standard notation. The measured value for the electron is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>2.00231930436</mn></mrow><annotation encoding="application/x-tex">g=2.00231930436</annotation></semantics></math>.
-The difference,
+The difference from 2 is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.00232</mn><annotation encoding="application/x-tex">0.00232</annotation></semantics></math>,
+and half of that,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.00116</mn><annotation encoding="application/x-tex">0.00116</annotation></semantics></math>,
 is the anomalous magnetic moment, accounted for by quantum
 electrodynamics rather than by the Dirac equation alone.</p>
@@ -56724,16 +56741,14 @@ and
 merely encode two outcomes; they can stand for opposite spin values, two
 detector outputs or any binary result.</p>
 <h3 id="the-discovery-236">The discovery</h3>
-<p>This historical paragraph is <strong>unverified for
-publication</strong> because the works behind it have not yet been
-checked in detail. John Bell derived his original inequality in 1964,
-turning an argument about quantum completeness into a proposed
-experimental distinction. The later CHSH form made a particularly
-practical inequality for laboratory tests. Experiments by several groups
+<p>John Bell derived his original inequality in 1964, turning an
+argument about quantum completeness into a proposed experimental
+distinction. The later CHSH form made a particularly practical
+inequality for laboratory tests. Experiments by several groups
 progressively closed important loopholes, and the 2022 Nobel Prize in
 Physics recognised work on entangled photons, Bell-inequality violations
-and quantum information. The exact history and experimental claims need
-primary source records before this entry can advance.</p>
+and quantum information. The Bell paper, the CHSH paper and the Nobel
+citation were checked against their published records on 2026-11-27.</p>
 <h3 id="the-insight-236">The insight</h3>
 <p>A local hidden-variable theory may be complicated, but the CHSH
 combination forces it into a simple arithmetic corner. For a fixed
@@ -57973,9 +57988,9 @@ result can survive a wrong account of what heat is.</p>
 <p>The modern exchange rate,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>4.184</mn><annotation encoding="application/x-tex">4.184</annotation></semantics></math>
 joules per thermochemical calorie, is a definition rather than a
-measurement. The route from Joule’s apparatus to that number, and the
-priority disputes among these men, are <strong>unverified for
-publication</strong> here.</p>
+measurement. The route from Joule’s apparatus to that number was checked
+against the recorded works on 2026-11-27; the priority disputes among
+these men still rest on standard secondary accounts.</p>
 <h3 id="the-insight-241">The insight</h3>
 <p>The argument turns on the differential being exact. Because
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>U</mi><annotation encoding="application/x-tex">U</annotation></semantics></math>
@@ -58350,9 +58365,12 @@ and attached Boltzmann’s name to it. Related counting was in the air:
 Gibbs was treating ensembles statistically in the same decades. The
 identification of entropy with the logarithm of a count is nonetheless
 Boltzmann’s.</p>
-<p>The tombstone in Vienna and the exact wording of the epitaph are
-<strong>unverified for publication</strong> here, as are the citation
-details behind the dates above.</p>
+<p>The tombstone in Vienna and the exact wording of the epitaph were
+checked on 2026-11-27: Boltzmann’s grave in the Zentralfriedhof (Gruppe
+14C) carries
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mi>k</mi><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>W</mi></mrow><annotation encoding="application/x-tex">S=k\log W</annotation></semantics></math>,
+and the citation details behind the dates above now rest on the recorded
+works.</p>
 <h3 id="the-insight-243">The insight</h3>
 <p>Additivity forces the logarithm. Two independent systems pair their
 microstates, so
@@ -58416,7 +58434,7 @@ A hundred coins at even odds therefore carry
 joules per kelvin.</p>
 <p>Now scale up. One mole of two-state units, half in each state, has a
 Stirling correction of about
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>34.5</mn><annotation encoding="application/x-tex">34.5</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>27.6</mn><annotation encoding="application/x-tex">27.6</annotation></semantics></math>
 against
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.2</mn><mo>×</mo><msup><mn>10</mn><mn>23</mn></msup></mrow><annotation encoding="application/x-tex">4.2\times10^{23}</annotation></semantics></math>,
 which is invisible, so</p>
@@ -59002,8 +59020,8 @@ the constant, since thermodynamics can only relate one thermal quantity
 to another.</p>
 <p>The constant became computable in 1900, when Planck’s spectral
 distribution made the radiation field a countable set of oscillators.
-Dates and priority details await a check against the recorded works
-before this account can be treated as final.</p>
+The dates and priority details were checked against the recorded works
+on 2026-11-27.</p>
 <h3 id="the-insight-246">The insight</h3>
 <p>The mechanism is scaling. Planck’s distribution depends on frequency
 only through
@@ -59125,7 +59143,7 @@ and
 to ten digits, the quantum has already been at work in the object
 measured.</p>
 <h2 id="w248">248. Fluctuation–dissipation theorem</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mspace width="0.167em"></mspace><mrow><mi mathvariant="normal">Re</mi><mo>&#8289;</mo></mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>x</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mn>2</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><mi>ω</mi></mfrac><mrow><mi mathvariant="normal">Im</mi><mo>&#8289;</mo></mrow><mi>χ</mi><mo stretchy="false" form="prefix">(</mo><mi>ω</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S_x(\omega)=\frac{2k_BT}{\omega}\operatorname{Im}\chi(\omega)</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A noisy path, held near its equilibrium.">
@@ -59255,7 +59273,7 @@ energy is quadratic and the response is linear for every force, not
 merely small ones.</p>
 <p>Put in numbers for an optical trap with
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k=1</annotation></semantics></math>
-pN µm⁻¹, that is
+pN nm⁻¹, that is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup><annotation encoding="application/x-tex">10^{-3}</annotation></semantics></math>
 N m⁻¹, at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">T=300</annotation></semantics></math>
@@ -59288,9 +59306,9 @@ For
 kΩ at 300 K over 1 MHz that is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.66</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>11</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.66\times10^{-11}</annotation></semantics></math>
 V², or 4.07 µV rms, which is why a sensitive amplifier has a noise floor
-it cannot argue with. The Stokes–Einstein relation gives a 0.5 µm bead
-in water a diffusion coefficient of 0.44 µm² s⁻¹, the same balance of
-drag and wandering read at zero frequency.</p>
+it cannot argue with. The Stokes–Einstein relation gives a 1 µm-diameter
+bead in water a diffusion coefficient of 0.44 µm² s⁻¹, the same balance
+of drag and wandering read at zero frequency.</p>
 <h3 id="the-significance-247">The significance</h3>
 <p>The theorem turned noise into an instrument. Microrheology infers the
 viscoelastic response of a fluid from the thermal motion of probes
@@ -59986,8 +60004,8 @@ below.</p>
 <h3 id="the-discovery-251">The discovery</h3>
 <p>George Price published the equation in 1970 while working on the
 evolution of altruism. He was not a trained biologist, having come to
-the subject from engineering and chemistry, and the equation was devised
-to separate the effect of helping relatives from the effect of being
+the subject from physical chemistry, and the equation was devised to
+separate the effect of helping relatives from the effect of being
 helped. Its generality was recognised afterwards: restricted versions
 had appeared in quantitative genetics, where the same covariance term is
 the secondary theorem of natural selection.</p>
@@ -60939,13 +60957,13 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">11</td>
 </tr>
 <tr>
-<td style="text-align: center;">ℓ</td>
-<td style="text-align: left;">ell</td>
-<td style="text-align: right;">9</td>
-</tr>
-<tr>
 <td style="text-align: center;">ω</td>
 <td style="text-align: left;">omega</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td style="text-align: center;">ℓ</td>
+<td style="text-align: left;">ell</td>
 <td style="text-align: right;">9</td>
 </tr>
 <tr>
@@ -61084,11 +61102,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>
-<td style="text-align: center;">Re</td>
-<td style="text-align: left;">the real part</td>
-<td style="text-align: right;">3</td>
-</tr>
-<tr>
 <td style="text-align: center;">ξ</td>
 <td style="text-align: left;">xi</td>
 <td style="text-align: right;">3</td>
@@ -61116,6 +61129,11 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">∉</td>
 <td style="text-align: left;">is not an element of</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;">Re</td>
+<td style="text-align: left;">the real part</td>
 <td style="text-align: right;">2</td>
 </tr>
 <tr>
@@ -61156,6 +61174,11 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">Fix</td>
 <td style="text-align: left;">fixed points</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">Im</td>
+<td style="text-align: left;">the imaginary part</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr>
@@ -61233,6 +61256,9 @@ positives</em>, 1932.</li>
 <li>Anderson, Philip W., <em>Plasmons, gauge invariance, and mass</em>,
 1963.</li>
 <li>anderson1933, 1933.</li>
+<li>Angeltveit, Vigleik; McKay, Brendan D., <em>R(5,5)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>≤</mo><annotation encoding="application/x-tex">\leq</annotation></semantics></math>
+46</em>, 2026.</li>
 <li>Anonymous, <em>Nine Chapters on the Mathematical Art (Jiuzhang
 suanshu)</em>.</li>
 <li>Apostol, Tom M., title=Introduction to Analytic Number Theory,
@@ -61382,6 +61408,10 @@ active molecules in organic and inorganic bodies</em>, 1828.</li>
 1904.</li>
 <li>Burnside, William, <em>The Theory of Groups of Finite Order</em>,
 1897.</li>
+<li>Bérut, Antoine; Arakelyan, Artak; Petrosyan, Artyom; Ciliberto,
+Sergio; Dillenschneider, Raoul; Lutz, Eric, <em>Experimental
+verification of Landauer’s principle linking information and
+thermodynamics</em>, 2012.</li>
 <li>Bézout, Étienne, <em>Théorie générale des équations
 algébriques</em>, 1779.</li>
 <li>Cajori, Florian, <em>A History of Mathematical Notations</em>,
@@ -61430,6 +61460,8 @@ transpositions opérées entre les variables qu’elles renferment</em>,
 prises entre des limites imaginaires</em>, 1825.</li>
 <li>Cauchy, Augustin-Louis, <em>Mémoire sur les rapports qui existent
 entre le calcul des Résidus et le calcul des Limites</em>, 1831.</li>
+<li>Cauchy, Augustin-Louis, <em>Mémoires sur les fonctions
+complémentaires</em>, 1844.</li>
 <li>Cauchy, Augustin-Louis, <em>Résumé d’un mémoire sur la mécanique
 céleste et sur un nouveau calcul appelé calcul des limites</em>,
 1831.</li>
@@ -61473,6 +61505,9 @@ des inconnues</em>, 1924.</li>
 Theory</em>, 1936.</li>
 <li>Clapeyron, Émile, <em>Mémoire sur la puissance motrice de la
 chaleur</em>, 1834.</li>
+<li>Clauser, John F.; Horne, Michael A.; Shimony, Abner; Holt, Richard
+A., <em>Proposed Experiment to Test Local Hidden-Variable Theories</em>,
+1969.</li>
 <li>Clausius, Rudolf, <em>Ueber verschiedene für die Anwendung bequeme
 Formen der Hauptgleichungen der mechanischen Wärmetheorie</em>,
 1865.</li>
@@ -61561,6 +61596,7 @@ diskontinuierliche Gruppen, journal = Mathematische Annalen, volume =
 <li>Descartes, René, <em>Letter to Elisabeth of Bohemia</em>, 1643.</li>
 <li>Descartes, René, <em>Principia philosophiae</em>, 1644.</li>
 <li>dickson1919, 1919.</li>
+<li>Dirac, Paul, <em>A Theory of Electrons and Protons</em>, 1930.</li>
 <li>Dirac, Paul, <em>Quantised singularities in the electromagnetic
 field</em>, 1931.</li>
 <li>Dirac, Paul, <em>The Lagrangian in quantum mechanics</em>,
@@ -61620,6 +61656,9 @@ pages=211–218, year=1936, doi=10.1007/BF02288367, <em>The Approximation
 of One Matrix by Another of Lower Rank, journal=Psychometrika, volume=1,
 number=3, pages=211–218, year=1936, doi=10.1007/BF02288367</em>,
 1936.</li>
+<li>Edwards, H. M., <em>Riemann’s Zeta Function</em>, 1974.</li>
+<li>Edwards, Harold M., <em>Fermat’s Last Theorem: A Genetic
+Introduction to Algebraic Number Theory</em>, 1977.</li>
 <li>ehrenfest1931, 1931.</li>
 <li>Eilenberg, Samuel; Steenrod, Norman, <em>Axiomatic approach to
 homology theory</em>, 1945.</li>
@@ -61681,8 +61720,8 @@ licet</em>, 1794.</li>
 <li>Euler, Leonhard, <em>De fractionibus continuis dissertatio</em>,
 1744.</li>
 <li>Euler, Leonhard, <em>De la controverse entre Mrs. Leibniz et
-Bernoulli sur les logarithmes des nombres negatifs et imaginaires</em>,
-1749.</li>
+Bernoulli sur les logarithmes des nombres négatifs et imaginaires</em>,
+1751.</li>
 <li>Euler, Leonhard, <em>De progressionibus transcendentibus seu quarum
 termini generales algebraice dari nequeunt (E19)</em>, 1730.</li>
 <li>Euler, Leonhard, <em>De summis serierum reciprocarum</em>,
@@ -61693,6 +61732,8 @@ termini generales algebraice dari nequeunt (E19)</em>, 1730.</li>
 <li>Euler, Leonhard, <em>Introductio in analysin infinitorum</em>,
 1748.</li>
 <li>Euler, Leonhard, <em>Letter to Christian Goldbach</em>, 1729.</li>
+<li>Euler, Leonhard, <em>Letter to Christian Goldbach, 4 September
+1751</em>, 1751.</li>
 <li>Euler, Leonhard, <em>Methodus inveniendi lineas curvas maximi
 minimive proprietate gaudentes</em>, 1744.</li>
 <li>Euler, Leonhard, <em>Observationes circa divisionem quadratorum per
@@ -61821,6 +61862,11 @@ sectionibus conicis solem ambientium</em>, 1809.</li>
 <li>gauss1832, 1832.</li>
 <li>gauss1849, 1849.</li>
 <li>gaylussac1802, 1802.</li>
+<li>Gentzen, Gerhard, <em>Die Widerspruchsfreiheit der reinen
+Zahlentheorie</em>, 1936.</li>
+<li>Giauque, W. F.; Stout, J. W., <em>The Entropy of Water and the Third
+Law of Thermodynamics. The Heat Capacity of Ice from 15 to 273 K</em>,
+1936.</li>
 <li>Gibbons, Gary W.; Hawking, Stephen W., <em>Cosmological event
 horizons, thermodynamics, and particle creation</em>, 1977.</li>
 <li>Gibbs, Josiah Willard, <em>Elementary Principles in Statistical
@@ -61856,6 +61902,8 @@ in Reihen mittelst der Methode der kleinsten Quadrate</em>, 1883.</li>
 <li>Grassmann, Hermann, <em>Die lineale Ausdehnungslehre, ein neuer
 Zweig der Mathematik</em>, 1844.</li>
 <li>grattan1972, 1972.</li>
+<li>Green, Ben; Tao, Terence, <em>The primes contain arbitrarily long
+arithmetic progressions</em>, 2008.</li>
 <li>Green, George, <em>An Essay on the Application of Mathematical
 Analysis to the Theories of Electricity and Magnetism</em>, 1828.</li>
 <li>Green, George, <em>An Essay on the Application of Mathematical
@@ -61901,6 +61949,8 @@ became the Cayley-Hamilton theorem</em>, 1853.</li>
 <li>hanneke2008, 2008.</li>
 <li>Hardy, G. H.; Ramanujan, S., <em>Asymptotic formulae in combinatory
 analysis</em>, 1918.</li>
+<li>Harman, Oren, <em>The Price of Altruism: George Price and the Search
+for the Origins of Kindness</em>, 2010.</li>
 <li>Harrison, J. Michael; Kreps, David M., <em>Martingales and arbitrage
 in multiperiod securities markets</em>, 1979.</li>
 <li>Hart, Roger, title=The Chinese Roots of Linear Algebra,
@@ -61946,6 +61996,8 @@ bosons</em>, 1964.</li>
 <li>Hilbert, David, <em>Grundzüge einer allgemeinen Theorie der linearen
 Integralgleichungen</em>, 1904.</li>
 <li>Hilbert, David, <em>Über das Dirichletsche Prinzip</em>, 1904.</li>
+<li>Hilbert, David; Bernays, Paul, <em>Grundlagen der Mathematik</em>,
+1939.</li>
 <li>Hirsch, Morris W.; Smale, Stephen, title=Differential Equations,
 Dynamical Systems,; Linear Algebra, series=Pure; Applied Mathematics,
 volume=60, publisher=Academic Press, address=New York, year=1974,
@@ -61983,6 +62035,9 @@ number = 7, pages = 296–300, year = 1902, doi =
 1703.</li>
 <li>Hölder, Otto, <em>Zurückführung einer beliebigen algebraischen
 Gleichung auf eine Kette von Gleichungen</em>, 1889.</li>
+<li>International ISBN Agency, <em>ISBN Users’ Manual</em>, 2001.</li>
+<li>Israel, Giorgio, <em>Lotka, Volterra and the predator–prey system
+(1920–1926)</em>, 1999.</li>
 <li>Itô, Kiyosi, <em>Stochastic integral</em>, 1944.</li>
 <li>Ives, Herbert E.; Stilwell, G. R., <em>An Experimental Study of the
 Rate of a Moving Atomic Clock</em>, 1938.</li>
@@ -61997,6 +62052,8 @@ differences</em>, 1997.</li>
 Estimation Problems</em>, 1946.</li>
 <li>Jensen, Johan, <em>Sur les fonctions convexes et les inégalités
 entre les valeurs moyennes</em>, 1906.</li>
+<li>Johnson, John B., <em>Thermal Agitation of Electricity in
+Conductors</em>, 1928.</li>
 <li>Jones, Vaughan F. R., <em>A polynomial invariant for knots via von
 Neumann algebras</em>, 1985.</li>
 <li>jones1706, 1706.</li>
@@ -62063,6 +62120,8 @@ de matière et son application à un problème biologique</em>, 1937.</li>
 journal=Mathematics Magazine, volume=74, number=4, pages=310–312,
 year=2001, <em>Cramer’s Rule Is Due to Cramer, journal=Mathematics
 Magazine, volume=74, number=4, pages=310–312, year=2001</em>, 2001.</li>
+<li>Kosmann-Schwarzbach, Yvette, <em>The Noether Theorems: Invariance
+and Conservation Laws in the Twentieth Century</em>, 2011.</li>
 <li>Kotelnikov, Vladimir Aleksandrovich, <em>On the transmission
 capacity of the ether and wire in electrocommunications</em>, 1933.</li>
 <li>Kovtun, Pavel; Son, Dam Thanh; Starinets, Andrei, <em>Viscosity in
@@ -62080,6 +62139,9 @@ note = Read 1 December 1870; contains the invariant-factor decomposition
 of finite abelian groups.</em>, 1870.</li>
 <li>Kublanovskaya, Vera Nikolaevna, <em>On some algorithms for the
 solution of the complete eigenvalue problem</em>, 1961.</li>
+<li>Kubo, Ryogo, <em>Statistical-Mechanical Theory of Irreversible
+Processes. I. General Theory and Simple Applications to Magnetic and
+Conduction Problems</em>, 1957.</li>
 <li>Kullback, Solomon, <em>Information Theory and Statistics</em>,
 1959.</li>
 <li>Kullback, Solomon; Leibler, Richard A., <em>On Information and
@@ -62168,6 +62230,10 @@ de fonctions en séries dont les divers termes sont assujettis à
 satisfaire à une même équation différentielle du second ordre contenant
 un paramètre variable</em>, 1836.</li>
 <li>liouville1838, 1838.</li>
+<li>Liphardt, Jan; Dumont, Sophie; Smith, Steven B.; Tinoco, Ignacio;
+Bustamante, Carlos, <em>Equilibrium Information from Nonequilibrium
+Measurements in an Experimental Test of Jarzynski’s Equality</em>,
+2002.</li>
 <li>lipschitz1876, 1876.</li>
 <li>Listing, Johann Benedict, <em>Der Census räumlicher Complexe oder
 Verallgemeinerung des Euler’schen Satzes von den Polyedern</em>,
@@ -62245,7 +62311,11 @@ field</em>, 1865.</li>
 Dynamics</em>, 1976.</li>
 <li>Mayer, Julius Robert, <em>Bemerkungen über die Kräfte der unbelebten
 Natur</em>, 1842.</li>
+<li>Meijering, Erik, <em>A Chronology of Interpolation: From Ancient
+Astronomy to Modern Signal and Image Processing</em>, 2002.</li>
 <li>Menelaus of Alexandria, <em>Sphaericorum libri tres</em>, 1758.</li>
+<li>Menezes, Alfred J.; van Oorschot, Paul C.; Vanstone, Scott A.,
+<em>Handbook of Applied Cryptography</em>, 1996.</li>
 <li>Mengoli, Pietro, <em>Novae quadraturae arithmeticae, seu de
 additione fractionum</em>, 1650.</li>
 <li>Mertens, Franz, title=Ein Beitrag zur analytischen Zahlentheorie,
@@ -62312,6 +62382,8 @@ elektrischen Ströme</em>, 1845.</li>
 <li>neumann1930, 1930.</li>
 <li>Newton, Isaac, <em>Analysis per quantitatum series, fluxiones, ac
 differentias</em>, 1711.</li>
+<li>Newton, Isaac, <em>Arithmetica universalis; sive De compositione et
+resolutione arithmetica liber</em>, 1707.</li>
 <li>Newton, Isaac, <em>De analysi per aequationes numero terminorum
 infinitas</em>, 1669.</li>
 <li>Newton, Isaac, <em>Philosophiae naturalis principia
@@ -62320,6 +62392,8 @@ mathematica</em>, 1687.</li>
 algebraischen Zahl- und Funktionenkörpern</em>, 1927.</li>
 <li>Noether, Emmy, <em>Invariante Variationsprobleme</em>, 1918.</li>
 <li>noether1918galois, 1918.</li>
+<li>Norton, John D., <em>Eaters of the lotus: Landauer’s principle and
+the return of Maxwell’s demon</em>, 2005.</li>
 <li>Novikov, Pyotr Sergeyevich, title = On the algorithmic unsolvability
 of the word problem in group theory, journal = Trudy Matematicheskogo
 Instituta imeni V. A. Steklova, volume = 44, pages = 1–143, year = 1955,
@@ -62332,8 +62406,12 @@ translation in American Mathematical Society Translations, Series 2,
 1958.</em>, 1955.</li>
 <li>Nyquist, Harry, <em>Certain Topics in Telegraph Transmission
 Theory</em>, 1928.</li>
+<li>Nyquist, Harry, <em>Thermal Agitation of Electric Charge in
+Conductors</em>, 1928.</li>
 <li>ohtsuki2002, <em>Problems on invariants of knots and
 3-manifolds</em>, 2002.</li>
+<li>Okasha, Samir, <em>Evolution and the Levels of Selection</em>,
+2006.</li>
 <li>Omar Khayyam, <em>Treatise on Demonstration of Problems of
 Algebra</em>.</li>
 <li>ono2000, 2000.</li>
@@ -62359,6 +62437,8 @@ statistics</em>, 1940.</li>
 <li>Pauli, Wolfgang, <em>Über den Zusammenhang des Abschlusses der
 Elektronengruppen im Atom mit der Komplexstruktur der Spektren</em>,
 1925.</li>
+<li>Pauling, Linus, <em>The Structure and Entropy of Ice and of Other
+Crystals with Some Randomness of Atomic Arrangement</em>, 1935.</li>
 <li>Peano, Giuseppe, <em>Arithmetices principia, nova methodo
 exposita</em>, 1889.</li>
 <li>Peano, Giuseppe, <em>Calcolo geometrico secondo l’Ausdehnungslehre
@@ -62388,6 +62468,8 @@ Normalspectrum</em>, 1900.</li>
 <li>playfair1795, 1795.</li>
 <li>poincare1900, 1900.</li>
 <li>Poincaré, Henri, <em>Analysis situs</em>, 1895.</li>
+<li>Poincaré, Henri, <em>Calcul des probabilités: lec cons professées
+pendant le deuxième semestre 1893–1894</em>, 1896.</li>
 <li>Poincaré, Henri, <em>Cinquième complément à l’analysis situs</em>,
 1904.</li>
 <li>Poincaré, Henri, <em>Sur l’Analysis Situs</em>, 1892.</li>
@@ -62409,6 +62491,9 @@ pages=13–20, year=2015, doi=10.4171/EM/268</em>, 2015.</li>
 1936.</li>
 <li>Pound, Robert V.; Rebka, Glen A., Jr., <em>Apparent Weight of
 Photons</em>, 1960.</li>
+<li>Presburger, Mojżesz, <em>Über die Vollständigkeit eines gewissen
+Systems der Arithmetik ganzer Zahlen, in welchem die Addition als
+einzige Operation hervortritt</em>, 1930.</li>
 <li>Price, George, <em>Selection and covariance</em>, 1970.</li>
 <li>Ptolemy, Claudius, <em>Ptolemy’s Almagest</em>, 1984.</li>
 <li>Purcell, Edward M., <em>Life at Low Reynolds Number</em>, 1977.</li>
@@ -62435,6 +62520,8 @@ attainable in the estimation of statistical parameters</em>, 1945.</li>
 1997.</li>
 <li>Redfield, J. Howard, <em>The theory of group-reduced
 distributions</em>, 1927.</li>
+<li>Reeve, John E., <em>On the volume of lattice polyhedra</em>,
+1957.</li>
 <li>Regiomontanus, Johannes, <em>De triangulis omnimodis libri
 quinque</em>, 1533.</li>
 <li>Reidemeister, Kurt, <em>Elementare Begründung der
@@ -62473,6 +62560,8 @@ two centuries before Dirichlet</em>, 2014.</li>
 <li>Rivest, Ronald L.; Shamir, Adi; Adleman, Leonard, <em>A method for
 obtaining digital signatures and public-key cryptosystems</em>,
 1978.</li>
+<li>Robertson, Alan, <em>A mathematical model of the culling process in
+dairy cattle</em>, 1966.</li>
 <li>Robertson, Neil; Sanders, Daniel; Seymour, Paul; Thomas, Robin,
 <em>The Four-Colour Theorem</em>, 1997.</li>
 <li>robertson1929, 1929.</li>
@@ -62528,6 +62617,8 @@ recollections</em>, 1989.</li>
 <li>simpson1951, 1951.</li>
 <li>Singh, Parmanand, <em>The so-called Fibonacci numbers in ancient and
 medieval India</em>, 1985.</li>
+<li>Sipser, Michael, <em>Introduction to the Theory of Computation</em>,
+2013.</li>
 <li>Skolem, Thoralf, <em>Über die Nicht-Charakterisierbarkeit der
 Zahlenreihe mittels endlich oder abzählbar unendlich vieler Aussagen mit
 ausschliesslich Zahlenvariablen</em>, 1934.</li>
@@ -62538,6 +62629,8 @@ greater than four</em>, 1961.</li>
 <li>Soddy, Frederick, <em>The Kiss Precise</em>, 1936.</li>
 <li>Solomonoff, Ray J., <em>A Formal Theory of Inductive Inference. Part
 I</em>, 1964.</li>
+<li>Spiess, Otto, <em>Der Briefwechsel von Johann Bernoulli</em>,
+1955.</li>
 <li>spivak1994, 1994.</li>
 <li>Stefan, Josef, <em>Über die Beziehung zwischen der Wärmestrahlung
 und der Temperatur</em>, 1879.</li>
@@ -62556,6 +62649,8 @@ Solids</em>, 1845.</li>
 theorems, journal = Duke Mathematical Journal, volume = 9, number = 2,
 pages = 356–359, year = 1942, doi = 10.1215/S0012-7094-42-00925-6*,
 1942.</li>
+<li>Stone, Marshall H., <em>Linear Transformations in Hilbert Space.
+III. Operational Methods and Group Theory</em>, 1930.</li>
 <li>Stoner, Edmund, <em>The distribution of electrons among atomic
 levels</em>, 1924.</li>
 <li>strogatz2015, 2015.</li>
@@ -62563,6 +62658,8 @@ levels</em>, 1924.</li>
 Bekenstein-Hawking entropy</em>, 1996.</li>
 <li>struik1969, <em>A Source Book in Mathematics, 1200–1800</em>,
 1969.</li>
+<li>Strutt, John William (Baron Rayleigh), <em>The Theory of Sound</em>,
+1877.</li>
 <li>Sturm, Jacques Charles Franc cois, <em>Sur les équations
 différentielles linéaires du second ordre</em>, 1836.</li>
 <li>Susskind, Leonard, <em>The world as a hologram</em>, 1995.</li>
@@ -62570,12 +62667,19 @@ différentielles linéaires du second ordre</em>, 1836.</li>
 1872.</li>
 <li>Sylvester, James Joseph, <em>Additions to the articles ‘On a new
 class of theorems’ and ‘On Pascal’s theorem’</em>, 1850.</li>
+<li>Sylvester, James Joseph, <em>On involutants and other allied species
+of invariants to matrix theory</em>, 1884.</li>
+<li>Szilard, Leo, <em>Über die Entropieverminderung in einem
+thermodynamischen System bei Eingriffen intelligenter Wesen</em>,
+1929.</li>
 <li>Tait, Peter Guthrie, <em>On knots</em>, 1877.</li>
 <li>Taylor, Brook, <em>Methodus incrementorum directa et inversa</em>,
 1715.</li>
 <li>Taylor, Richard; Wiles, Andrew, <em>Ring-theoretic properties of
 certain Hecke algebras</em>, 1995.</li>
 <li>taylorweisberg1982, 1982.</li>
+<li>The Royal Swedish Academy of Sciences, <em>The Nobel Prize in
+Physics 2022: Press Release</em>, 2022.</li>
 <li>thomson1848, 1848.</li>
 <li>thomson1851, 1851.</li>
 <li>thomson1927, 1927.</li>
@@ -62634,8 +62738,12 @@ Aufsatz. Ein- und zweidimensionale Mannigfaltigkeiten, journal =
 Mathematische Annalen, volume = 32, pages = 457–512, year = 1888, note =
 Contains the first proof of the global Gauss–Bonnet theorem connecting
 curvature, degree and the Euler characteristic.</em>, 1888.</li>
+<li>von Koch, Helge, <em>Sur la distribution des nombres premiers</em>,
+1901.</li>
 <li>von Mises, Richard, <em>Grundlagen der
 Wahrscheinlichkeitsrechnung</em>, 1919.</li>
+<li>von Neumann, John, <em>Die Eindeutigkeit der Schrödingerschen
+Operatoren</em>, 1931.</li>
 <li>von Neumann, John, <em>Mathematische Grundlagen der
 Quantenmechanik</em>, 1932.</li>
 <li>Wantzel, Pierre Laurent, <em>Recherches sur les moyens de

@@ -39,7 +39,7 @@ connections:
   - '007'
   - '088'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: phi equals one plus the square root of five, all divided by two, and phi squared equals phi plus one.
   equations:
@@ -63,9 +63,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the name and the details of Pacioli’s text await a check against the sources the entry names
-    - the fixed-point convergence argument needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Euclid's extreme and mean ratio (Book VI, definition 3, with the construction in II.11) and Book XIII, Proposition 8, which cuts a pentagon diagonal in extreme and mean ratio with the greater segment equal to the side, were checked against Heath's translation (euclid1908)
+    - Pacioli's De divina proportione was checked; printed in Venice in 1509 by Paganino Paganini, and the modern label golden section is a nineteenth-century term (Wolff 1833, Ohm 1835), both as the entry says
+    - the worked numbers were recomputed; phi squared equals phi plus one, one over phi equals phi minus one (about 0.618), the geometric series sums to phi, the fixed-point derivative has magnitude about 0.382, and the pentagon diagonal over the side equals two times the cosine of 36 degrees, which is phi
+    - the fixed-point convergence argument was recomputed and holds; an independent mathematical review is still wanted
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

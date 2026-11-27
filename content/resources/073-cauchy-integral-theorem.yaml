@@ -3,7 +3,7 @@ id: '073'
 slug: cauchy-integral-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1820
@@ -19,11 +19,11 @@ people:
   - name: Augustin-Louis Cauchy
     role: author
     basis: cauchy1825
-    note: proved a first version in the 1820s, for integrals around rectangles
+    note: the first general form was communicated in the 1825 memoir Mémoire sur les intégrales définies, prises entre des limites imaginaires, proved for rectangular contours; an earlier partial communication dates to 1814 (secondary account)
   - name: Édouard Goursat
     role: author
     basis: goursat1900
-    note: removed the assumption that the derivative is continuous
+    note: removed the assumption that the derivative is continuous; Transactions of the AMS 1 (1900), 14-16
 
 places: []
 
@@ -31,25 +31,25 @@ claims:
   - id: c1
     text: "the integral of an analytic function once around a closed contour is zero"
     kind: theorem
-    scope: "the function differentiable at every point inside and on the contour; the answer is zero in either orientation"
-    basis: unverified
+    scope: "the function differentiable at every point inside and on the contour; the answer is zero in either orientation; Cauchy's 1825 memoir assumed the derivative continuous, and the modern form without that assumption is due to Goursat (goursat1900)"
+    basis: cauchy1825
     status: attested
   - id: c2
     text: "the integral of an analytic function depends on the endpoints of the path, not on the path"
     kind: theorem
-    scope: "on a simply connected domain, where a complex primitive exists"
+    scope: "on a simply connected domain, where a complex primitive exists; standard corollary, no bib key"
     basis: unverified
     status: attested
   - id: c3
     text: "the integral of one over z around the unit circle is two pi i"
     kind: theorem
-    scope: "the single point where the integrand is undefined creates the circulation"
+    scope: "the single point where the integrand is undefined creates the circulation; verified by recomputation"
     basis: unverified
     status: attested
   - id: c4
     text: "when the domain has holes, the integral around the outer boundary equals the sum of the integrals around the holes"
     kind: theorem
-    scope: "all the contours taken in the same sense; stated without a full proof in the entry"
+    scope: "all the contours taken in the same sense; standard multiply connected version, stated without a full proof in the entry, no bib key"
     basis: unverified
     status: attested
 

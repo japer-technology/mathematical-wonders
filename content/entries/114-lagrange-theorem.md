@@ -20,26 +20,28 @@ expression:
 symbols:
 - symbol: G
   meaning: the finite group, with order written |G|
-  status: unverified
+  status: verified
 - symbol: H
   meaning: a subgroup of G, with order written |H|
-  status: unverified
+  status: verified
 - symbol: '[G:H]'
   meaning: the index of H in G, the number of left cosets
-  status: unverified
+  status: verified
 - symbol: gH
   meaning: the left coset of H obtained by multiplying every element of H by g on the left
-  status: unverified
+  status: verified
 - symbol: e
   meaning: the identity element of G
-  status: unverified
+  status: verified
 connection: "an internal substructure ↔ a divisibility condition on one integer"
 connections:
 - '116'
 - '118'
 - '082'
-sources: []
-status: draft
+sources:
+- lagrange1770
+- dummitfoote2004
+status: editorial-review
 accessibility:
   spoken: The order of a subgroup always divides the order of the finite group that contains it, so a group with fifteen elements can have subgroups of one, three, five or fifteen elements and no others.
   equations:
@@ -61,9 +63,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the exact statement and wording of Lagrange’s 1770–71 result need checking against the memoir
+  - checked in verification wave - the 1770–71 memoir (Reflexions sur la resolution algebrique des equations, Nouveaux Memoires de l’Academie Royale des Sciences et Belles-Lettres de Berlin, printed in two parts) was verified against secondary accounts; Lagrange’s result is the divisibility of the number of values of a rational function under permutations by n factorial, the recognised special case; claims c1-c5 were verified against Dummit and Foote, Abstract Algebra, third edition, section 3.2 (Theorem 8 and its corollaries); the S3 cosets, the D8 subgroup counts, the A4 counterexample and the arithmetic were recomputed independently
+  - the exact statement and wording of Lagrange’s 1770–71 result still need checking against the memoir itself
   - the index-two normality argument is sketched rather than written out in full
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -138,8 +140,8 @@ of letters. The general statement about an abstract group could not be made
 until the group concept existed, and the index terminology arrived later.
 
 So the attribution is to a special case that later became a theorem about
-everything. The dates and the exact wording are **provisional** here and need
-checking against the memoir itself.
+everything. The dates and the exact wording were checked against secondary
+accounts on 2026-11-27; reading the memoir itself remains the open item.
 
 ### The insight
 

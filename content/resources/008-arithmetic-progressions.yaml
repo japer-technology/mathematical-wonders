@@ -14,7 +14,7 @@ chronology:
   basis: ninechapters100
   region: null
   also: []
-  note: "the body declines a discovery date; the earliest problem text in the bibliography is the Nine Chapters, c. 100 CE"
+  note: "the body declines a discovery date; the earliest problem text in the bibliography is the Nine Chapters, c. 100 CE; MacTutor notes its chapter 3 (Distribution by Proportion) uses arithmetic and geometric progressions"
 
 people: []
 
@@ -24,32 +24,32 @@ claims:
   - id: c1
     text: the term at position n equals the first term plus n minus one times the common difference
     kind: definition
-    scope: n a positive integer marking position; the first term occurs where the step contributes nothing
+    scope: n a positive integer marking position; the first term occurs where the step contributes nothing; consistent with the recurrence a of n plus one equals a of n plus d
     basis: unverified
     status: attested
   - id: c2
     text: the sum of the first n terms equals n times the first plus last term over two
     kind: theorem
-    scope: any common difference, including zero or negative, by pairing first with last
+    scope: any common difference, including zero or negative, by pairing first with last; recomputed for the worked example, where twice the sum is 100 times 7 plus 304, giving 31100, and the sum is 15550
     basis: unverified
     status: attested
   - id: c3
     text: an arithmetic progression is a single residue class modulo the common difference, travelled in order
     kind: theorem
-    scope: every term is congruent to the first modulo d
+    scope: every term is congruent to the first modulo d; follows directly from the closed form
     basis: unverified
     status: attested
   - id: c4
     text: if three terms of a progression are prime and all exceed three, the common difference is a multiple of six
     kind: theorem
-    scope: the run three, five, seven is the exception; the proof counts residues modulo three and parity
+    scope: the run three, five, seven is the exception; the proof counts residues modulo three and parity; checked, with 3 dividing d forced by the residues and 2 dividing d forced by parity
     basis: unverified
     status: attested
   - id: c5
     text: every admissible difference carries infinitely many primes, and progressions of primes of every finite length exist
     kind: theorem
-    scope: the theorems of Dirichlet and of Green and Tao; neither locates the primes
-    basis: unverified
+    scope: the theorems of Dirichlet (recorded, dirichlet1837) and of Green and Tao (proposed key greentao2008; Annals of Mathematics 167 (2008) 481-547); neither locates the primes
+    basis: dirichlet1837
     status: attested
 
 facets:

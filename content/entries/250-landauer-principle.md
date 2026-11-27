@@ -48,7 +48,7 @@ connections:
   - '161'
   - '243'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Erasing one bit of information costs at least Boltzmann’s constant times the temperature of the surroundings times the natural logarithm of two, paid as heat.
   equations:
@@ -72,9 +72,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1961 argument and Bennett’s 1982 reply await a check against the recorded works, and the current dispute over whether the principle is derived or assumed should be given a citation
-    - the experimental tests of the bound on colloidal systems are referred to only generically and need named sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked 2026-11-27; Landauer 1961 and Bennett 1982 were verified against the papers and named secondary accounts; bibliography keys for Szilard's 1929 paper, the Berut et al. 2012 experiment and the Norton 2005 dispute paper are now recorded (szilard1929, berut2012, norton2005)
+    - checked 2026-11-27; the numerical bound values were recomputed (2.871e-21 J per bit at 300 K, 1.729 kJ per mole, 2.87 pW at a billion bits per second, 3.48e5 times below a femtojoule switch)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

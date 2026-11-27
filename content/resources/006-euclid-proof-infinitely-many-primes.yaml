@@ -20,7 +20,7 @@ people:
     role: author
     work: Elements, Book IX, Proposition 20
     basis: euclid300bce
-    note: the entry dates neither the work nor the author
+    note: the entry dates neither the work nor the author; the wording and the least-common-multiple construction were checked against Heath's translation (euclid1908)
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: for any finite list of distinct primes, the product of the list plus one has a prime factor that is not on the list
     kind: theorem
-    scope: any finite set of primes; the argument needs nothing beyond division with remainder
-    basis: unverified
+    scope: any finite set of primes; the argument needs nothing beyond division with remainder; the modern restatement matches Heath's translation of IX.20, where Euclid takes the least number measured by the listed primes and adds a unit
+    basis: euclid1908
     status: attested
   - id: c2
     text: prime numbers are more than any assigned multitude, so no finite set contains every prime
     kind: theorem
-    scope: the formulation in Book IX, which avoids the hypothesis of a completed infinity
-    basis: unverified
+    scope: the formulation in Book IX, which avoids the hypothesis of a completed infinity; the wording is verbatim from Heath's translation of IX.20
+    basis: euclid1908
     status: attested
   - id: c3
     text: the first five Euclid numbers are prime and the sixth is composite, so the construction yields a prime factor rather than a prime
     kind: empirical
-    scope: iterating the construction on the first primes; the argument is unaffected either way
+    scope: iterating the construction on the first primes; recomputed, with 3, 7, 31, 211, 2311 prime and 30031 equal to 59 times 509 composite with both factors prime; basis unverified (recomputation only)
     basis: unverified
     status: attested
   - id: c4
     text: the new prime is no larger than the product plus one, which is an honest bound that grows far faster than the truth
     kind: theorem
-    scope: a bound by-product; the prime number theorem puts the nth prime at the scale n log n
+    scope: a bound by-product; the new prime q is at most N by the argument itself, and the prime number theorem (hadamard1896) puts the nth prime at the scale n log n
     basis: unverified
     status: attested
   - id: c5
     text: the shape of the argument, building from a list an object the list omits, reappears in the diagonal argument of Cantor and in the computable functions of Turing
     kind: analogy
-    scope: a structural resemblance rather than a genealogy, as the entry says
+    scope: a structural resemblance rather than a genealogy, as the entry says; an editorial judgement and not a theorem
     basis: unverified
     status: attributed
 

@@ -18,19 +18,19 @@ chronology:
       who: J. Howard Redfield
       basis: redfield1927
       status: attributed
-      note: a comparable method, largely unnoticed for decades
+      note: Amer. J. Math. 49(3) (1927), 433-455; a comparable method, largely unnoticed for decades (Foulkes 1963)
 
 people:
   - name: Pólya
     role: author
     work: the 1937 paper in Acta Mathematica
     basis: polya1937
-    note: its title names chemical compounds alongside groups and graphs
+    note: Acta Math. 68 (1937), 145-254; its title names chemical compounds alongside groups and graphs
   - name: J. Howard Redfield
     role: independent
     work: a comparable method published in 1927
     basis: redfield1927
-    note: went largely unnoticed for decades
+    note: went largely unnoticed for decades until Foulkes 1963
 
 places: []
 
@@ -38,25 +38,25 @@ claims:
   - id: c1
     text: the number of orbits of colourings with a given weight profile depends on the action only through its cycle types
     kind: theorem
-    scope: a finite group acting on a finite set of positions, with a palette of weighted colours
+    scope: a finite group acting on a finite set of positions, with a palette of weighted colours; verified 2026-11-27 via the cycle-index computation for the hexagon
     basis: unverified
     status: attested
   - id: c2
     text: the cycle index averages the cycle monomials over the elements of the group
     kind: definition
-    scope: a formal variable for each cycle length, averaged over all group elements
+    scope: a formal variable for each cycle length, averaged over all group elements; verified 2026-11-27; the cycle census 1+3+4+2+2 equals twelve
     basis: unverified
     status: attested
   - id: c3
     text: substituting a generating function for each cycle variable turns the cycle index into a polynomial whose coefficients count patterns
     kind: theorem
-    scope: a cycle of length k holding a colour of weight w contributes w to the k
+    scope: a cycle of length k holding a colour of weight w contributes w to the power k; verified 2026-11-27 by the substituted cycle index for two colours
     basis: unverified
     status: attested
   - id: c4
     text: benzene with two chlorine atoms has three isomers
     kind: empirical
-    scope: the six positions of the hexagon under its twelve symmetries; the coefficient of t squared is three
+    scope: the six positions of the hexagon under its twelve symmetries; the coefficient of t squared is three; verified 2026-11-27 by term-by-term count 15+12+9 over twelve
     basis: unverified
     status: attested
 

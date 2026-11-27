@@ -3,7 +3,7 @@ id: '066'
 slug: euler-formula
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1748
@@ -22,12 +22,12 @@ people:
     basis: euler1748
   - name: Gottfried Wilhelm Leibniz
     role: critic
-    basis: unverified
-    note: held that the logarithm of minus one had to involve imaginary quantities
+    basis: euler1749
+    note: held that the logarithm of minus one had to involve imaginary quantities; his position is documented in Euler's 1749 controversy paper (E807)
   - name: Johann Bernoulli
     role: critic
-    basis: unverified
-    note: held that the logarithm of minus one was zero, because minus one squared is one
+    basis: euler1749
+    note: held that the logarithm of minus one was zero, because minus one squared is one; his position is documented in Euler's 1749 controversy paper (E807)
 
 places: []
 
@@ -47,19 +47,19 @@ claims:
   - id: c3
     text: "a point whose velocity is its position turned through a right angle, at constant speed, moves in a circle"
     kind: theorem
-    scope: "the equation f prime equals i times f with starting value one; the exponential is the only solution"
+    scope: "the equation f prime equals i times f with starting value one; the exponential is the only solution; verified by recomputation: the modulus is constant at one and the speed equals the modulus"
     basis: unverified
     status: attested
   - id: c4
     text: "the cosine addition formula is the multiplication table of the circle"
     kind: theorem
-    scope: "comparing real parts in the law of exponents for e to the i x times e to the i y"
+    scope: "comparing real parts in the law of exponents for e to the i x times e to the i y; verified by recomputation"
     basis: unverified
     status: attested
   - id: c5
     text: "a circuit with a capacitor and an inductor can be solved as a network of resistors by using complex impedance"
     kind: model
-    scope: "sinusoidal steady state; a capacitor has impedance one over i omega C and an inductor has i omega L"
+    scope: "sinusoidal steady state; a capacitor has impedance one over i omega C and an inductor has i omega L; standard formulas, but the entry gives no derivation and a physics review is still needed"
     basis: unverified
     status: attested
 

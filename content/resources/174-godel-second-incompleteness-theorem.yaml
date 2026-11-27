@@ -3,7 +3,7 @@ id: '174'
 slug: godel-second-incompleteness-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1931
@@ -22,11 +22,11 @@ people:
     basis: godel1931
   - name: David Hilbert
     role: author
-    work: the programme the theorem answers, and with Bernays the derivability conditions
+    work: the programme the theorem answers; with Bernays, the derivability conditions, isolated in Grundlagen der Mathematik II, 1939
     basis: unverified
   - name: Paul Bernays
     role: author
-    work: the derivability conditions, isolated with Hilbert
+    work: the derivability conditions, isolated with Hilbert in Grundlagen der Mathematik II, 1939
     basis: unverified
   - name: Martin Löb
     role: independent
@@ -34,7 +34,7 @@ people:
     basis: loeb1955
   - name: Gerhard Gentzen
     role: independent
-    work: the consistency proof of 1936, by transfinite induction up to epsilon zero
+    work: the consistency proof of 1936, Mathematische Annalen 112, 493-565, by transfinite induction up to epsilon zero
     basis: unverified
 
 places: []
@@ -43,19 +43,19 @@ claims:
   - id: c1
     text: a formal theory whose axioms a machine can list, which is consistent and strong enough to represent the primitive recursive functions, does not prove the sentence saying that no number codes a proof of a contradiction
     kind: theorem
-    scope: the three hypotheses; the consistency sentence is built in the theory's own language
+    scope: Godel 1931 states the theorem (Theorem XI) with a sketch; the consistency sentence is built in the theory's own language
     basis: godel1931
     status: attested
   - id: c2
     text: the theorem does not forbid every proof of consistency, since set theory proves the consistency of arithmetic by exhibiting a model; what it forbids is the self-certifying case
     kind: theorem
-    scope: a stronger theory may prove the consistency of a weaker one, and inherits the question one level up
+    scope: the standard model-theoretic fact that a stronger theory proves the consistency of a weaker one by exhibiting a model; the precise metatheory statement still needs a model-theory review
     basis: unverified
     status: attested
   - id: c3
     text: formalising the first theorem needs the derivability conditions, and the condition that lets the system iterate its own provability predicate is the one the first theorem does not need
     kind: theorem
-    scope: the conditions labelled D1 to D3, which turn a hypothetical proof of the Gödel sentence into a proof of a contradiction
+    scope: Godel's 1931 sketch uses the conditions implicitly; the explicit D1-D3 formulation follows Hilbert-Bernays 1939, for which a bibliography entry has been proposed
     basis: godel1931
     status: attested
   - id: c4
@@ -67,8 +67,8 @@ claims:
   - id: c5
     text: Löb's theorem states that if the system proves that provability of a sentence implies the sentence, then it proves the sentence, and the second theorem is the case of the contradiction
     kind: theorem
-    scope: the general form of 1955, with the derivability conditions becoming axioms of provability logic
-    basis: unverified
+    scope: Lob 1955, Journal of Symbolic Logic 20, 115-118, proves the general form; the second theorem is the case phi equals the contradiction
+    basis: loeb1955
     status: attested
 
 facets:

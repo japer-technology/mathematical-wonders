@@ -3,7 +3,7 @@ id: '178'
 slug: laplace-transform
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1800
@@ -31,31 +31,31 @@ claims:
   - id: c1
     text: the transform pairs a function of time from zero onward with a function of a complex rate, by integrating the signal against a decaying exponential
     kind: definition
-    scope: signals on the non-negative time axis whose integral converges for some real part of the rate
-    basis: unverified
+    scope: Laplace 1812 explains the operational methods by the integral transformation (per Lutzen's historical account, Archive for History of Exact Sciences 21, 1979); the modern one-sided complex-s form was standardised in the twentieth century
+    basis: laplace1812
     status: attested
   - id: c2
     text: differentiation becomes multiplication, because integration by parts gives the transform of a derivative as the rate times the transform minus the initial value
     kind: theorem
-    scope: functions whose transform converges and whose boundary term vanishes at infinity
+    scope: verified by recomputation, integration by parts with the boundary term minus f of zero; no bibliography record exists yet
     basis: unverified
     status: attested
   - id: c3
     text: the transform of a convolution is the product of the transforms, so cascaded systems multiply their transfer functions
     kind: theorem
-    scope: linear time-invariant systems, where convolution in time becomes multiplication in the rate
+    scope: the standard theorem for linear time-invariant systems; no bibliography record exists yet
     basis: unverified
     status: attested
   - id: c4
     text: the transform exists on the half-plane where the real part of the rate exceeds the abscissa of convergence
     kind: definition
-    scope: signals bounded by an exponential, so that the integral converges absolutely on that half-plane
+    scope: the exponential-boundedness condition, verified for the worked example e to the 2t with real part of s above 2; the general convergence theory needs a fuller review
     basis: unverified
     status: attested
   - id: c5
     text: the poles of the transform sit at the exponential rates of the signal, so behaviour in time becomes location in the plane
     kind: theorem
-    scope: sums of exponentials and damped oscillations; the real part of a pole is a decay rate and the imaginary part a frequency
+    scope: verified by recomputation, the transform of e to the a t is one over s minus a with a pole at s equals a; no bibliography record exists yet
     basis: unverified
     status: attested
 

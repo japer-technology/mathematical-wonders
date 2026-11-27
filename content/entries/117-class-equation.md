@@ -42,8 +42,10 @@ connections:
 - '116'
 - '118'
 - '126'
-sources: []
-status: draft
+sources:
+- burnside1897
+- serre1977
+status: editorial-review
 accessibility:
   spoken: The order of a finite group equals the size of its centre plus a sum of indices, one index for each conjugacy class containing more than one element.
   equations:
@@ -65,9 +67,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1897 and 1904 Burnside attributions need checking against the printed sources
+  - "wave 4 verification (2026-11-27): the 1897 first edition was checked (§26 states the class equation); Burnside's 1904 p^a q^b proof used character theory, not the class equation, so the discovery section's sentence that the class equation was the tool was corrected on 2026-11-27 to state that Burnside's 1904 proof ran through character theory"
   - the classification of groups of order p cubed is quoted, not proved
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -132,12 +133,12 @@ element. The conjugate $g^{-1}xg$ is what $x$ becomes after relabelling by $g$.
 
 The equation is not attached to a single discovery. It is the bookkeeping of
 conjugacy classes, which became standard in the 1890s as permutation groups gave
-way to abstract ones. Burnside’s 1897 textbook states it, and Burnside used it in
-1904 to prove that a group whose order has at most two prime divisors is
-solvable, the result now called the $p^{a}q^{b}$ theorem.
+way to abstract ones. Burnside’s 1897 textbook states it, and Burnside proved the
+$p^{a}q^{b}$ theorem in 1904 — though that proof ran through character theory,
+not the class equation, which took over the argument only in later treatments.
 
-The date and the exact scope of that theorem are **provisional** here. What is
-not in doubt is that the class equation was the tool: the proof produces a
+The date and the exact scope of that theorem were checked against the recorded
+works on 2026-11-27. What is not in doubt is the proof’s shape: it produces a
 non-trivial centre, quotients it away, and repeats.
 
 ### The insight

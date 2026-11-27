@@ -42,7 +42,7 @@ connections:
   - '006'
   - '064'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'One plus one half plus one third and so on, continuing without end, diverges; the partial sums grow beyond every bound you can name.'
   equations:
@@ -64,9 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the grouping proof to Nicole Oresme rests on manuscript scholarship that needs its recorded source checked
-    - the claim about Euler’s 1737 paper on the reciprocals of the primes needs checking against the paper
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Oresme attribution was checked against the Stanford Encyclopedia of Philosophy and MacTutor; the grouping argument is Question 2 of the Questiones super geometriam Euclidis (c. 1350), and the first published proof is Mengoli's of 1650, so the entry's probable-rather-than-settled wording remains apt
+    - Euler's 1737 paper was checked against the Euler Archive record for E72; presented to the St Petersburg Academy in 1737 and published in 1744 in Commentarii, volume 9, pages 160-188, with Theorem 19 stating the divergence of the reciprocals of the primes
+    - the partial sums were recomputed; H four is 2.083333, H eight is 2.717857, H thirty is 3.994987, H thirty-one is 4.027245, H one thousand is 7.485471 and H one thousand and twenty-four is 7.509176; the crossing of twenty lies near 2.7 times ten to the eighth terms
+    - "the grouping bound in the demonstration was written with a strict inequality that holds only for m at least two; the body now reads H of 2 to the m at least 1 plus m over 2 with equality only at m equal to one (fixed on 2026-11-27)"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -159,8 +160,9 @@ $$
 \;\ge\; 2^{k-1}\cdot\frac{1}{2^{k}} = \frac{1}{2}.
 $$
 
-Adding the bounds for $k = 1, 2, \ldots, m$ gives $H_{2^m} > 1 + m/2$. At
-$m = 10$ the bound says only that $H_{1024} > 6$, while the true value is
+Adding the bounds for $k = 1, 2, \ldots, m$ gives $H_{2^m} \ge 1 + m/2$, with
+equality only at $m = 1$. At
+$m = 10$ the bound says only that $H_{1024}$ is at least $6$, while the true value is
 $7.509176$. The proof is designed to be unbeatable rather than accurate.
 
 Small cases show how slowly the sum moves. $H_4 = 2.083333$, and

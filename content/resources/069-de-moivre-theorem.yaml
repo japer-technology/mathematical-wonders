@@ -3,7 +3,7 @@ id: '069'
 slug: de-moivre-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1707
@@ -20,7 +20,7 @@ people:
     role: author
     work: Miscellanea Analytica
     basis: demoivre1730
-    note: a French Protestant exile working in London; the formula appears in a note of 1707 and again, more developed, in the book of 1730
+    note: a French Protestant exile working in London; the formula appears implicitly in his note of 1707 (Philosophical Transactions 25, no. 309, 2368-2371) and again, more developed, as Lemma 1 of Miscellanea Analytica (1730)
 
 places:
   - name: London
@@ -30,31 +30,31 @@ claims:
   - id: c1
     text: "cosine theta plus i sine theta raised to the power n equals cosine n theta plus i sine n theta"
     kind: theorem
-    scope: "every real theta and every integer n, including zero and negative powers"
-    basis: unverified
+    scope: "every real theta and every integer n, including zero and negative powers; implicit in the 1707 note and stated in Miscellanea Analytica (1730), Lemma 1; the modern notation is Euler's (euler1748)"
+    basis: demoivre1707
     status: attested
   - id: c2
     text: "the identity holds only for whole-number powers; a fractional power silently chooses one root"
     kind: theorem
-    scope: "at n equal to one half and theta equal to two pi the formula returns minus one rather than plus one"
+    scope: "at n equal to one half and theta equal to two pi the formula returns minus one rather than plus one; verified by recomputation"
     basis: unverified
     status: attested
   - id: c3
     text: "raising a unit complex number to a power repeats a rotation"
     kind: theorem
-    scope: "n rotations by theta make a rotation by n theta; the theorem is the group law of the circle"
+    scope: "n rotations by theta make a rotation by n theta; the theorem is the group law of the circle; verified by recomputation"
     basis: unverified
     status: attested
   - id: c4
     text: "the real part of the expansion makes cosine n theta a polynomial of degree n in cosine theta"
     kind: theorem
-    scope: "the Chebyshev polynomials, four x cubed minus three x for n equal to three"
+    scope: "the Chebyshev polynomials, four x cubed minus three x for n equal to three and sixteen x to the fifth minus twenty x cubed plus five x for n equal to five; both verified by recomputation"
     basis: unverified
     status: attested
   - id: c5
     text: "running the theorem backwards divides an angle and gives n roots of a nonzero complex number"
     kind: theorem
-    scope: "solves z to the n equals w with n distinct answers rather than one"
+    scope: "solves z to the n equals w with n distinct answers rather than one; verified by recomputation"
     basis: unverified
     status: attested
 

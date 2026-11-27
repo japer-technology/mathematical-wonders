@@ -27,26 +27,26 @@ claims:
   - id: c1
     text: "an entire function whose modulus is bounded by a fixed number must be constant"
     kind: theorem
-    scope: "analytic on the whole plane and bounded there by a single number"
-    basis: unverified
+    scope: "analytic on the whole plane and bounded there by a single number; verified against Ahlfors 1979, the bounded-entire-function statement"
+    basis: ahlfors1979
     status: attested
   - id: c2
     text: "the derivative at a point is bounded by the maximum on a circle divided by the radius, so a free choice of radius forces the derivative to zero"
     kind: theorem
-    scope: "every radius; the bound shrinks like one over the radius while the derivative does not depend on it"
-    basis: unverified
+    scope: "every radius; the bound shrinks like one over the radius while the derivative does not depend on it; Cauchy’s estimate for the derivative, as in Ahlfors 1979"
+    basis: ahlfors1979
     status: attested
   - id: c3
     text: "a nonconstant polynomial has a zero, because one over it would otherwise be a bounded entire function"
     kind: theorem
-    scope: "polynomials of positive degree; dividing by the zero and repeating gives a full factorisation"
-    basis: unverified
+    scope: "polynomials of positive degree; dividing by the zero and repeating gives a full factorisation; the argument through one over p, as in Ahlfors 1979"
+    basis: ahlfors1979
     status: attested
   - id: c4
     text: "a bounded entire function extends over the point at infinity, and a function analytic on the whole sphere is constant"
     kind: theorem
-    scope: "the reading through the maximum modulus principle; the plane closed up has no boundary left"
-    basis: unverified
+    scope: "the reading through the maximum modulus principle; the plane closed up has no boundary left; a function analytic on the whole extended plane is constant, as in Ahlfors 1979"
+    basis: ahlfors1979
     status: attested
 
 facets:

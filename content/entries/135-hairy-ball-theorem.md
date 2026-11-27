@@ -42,8 +42,10 @@ connections:
   - '129'
   - '134'
   - '140'
-sources: []
-status: draft
+sources:
+- hopf1927
+- poincare1881
+status: editorial-review
 accessibility:
   spoken: No continuous field of arrows lying flat on an even-dimensional sphere can avoid vanishing somewhere, so at least one point must carry the zero arrow.
   equations:
@@ -67,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the index-sum theorem to Hopf, and its relation to Poincaré’s earlier index theory for planar flows, await a check against the recorded works
+    - "wave 4 verification (2026-11-27): Hopf's paper was checked from the printed text (received 11 August 1925, published Math. Ann. 96, 1927, 225-250); the paper credits Poincare with the surface case and Brouwer with the sphere case; the record's submission year is 1925, and the popular citation year 1926 explains the display"
     - the origin and first appearance of the name hairy-ball theorem are not established here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

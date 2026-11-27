@@ -3,7 +3,7 @@ id: '172'
 slug: halting-problem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1936
@@ -31,32 +31,32 @@ claims:
   - id: c1
     text: there is no Turing machine which, given a description of a machine and an input, always halts and answers yes exactly when the machine halts on that input
     kind: theorem
-    scope: about Turing machines it is proved; the reading as a limit on algorithms in general depends on the Church-Turing thesis
-    basis: unverified
+    scope: Turing 1936 section 8 shows no general process decides whether a machine is circle-free; the halting formulation is the standard modern restatement of that result
+    basis: turing1936
     status: attested
   - id: c2
     text: the halting set is computably enumerable, since running the program gives a yes in finite time when it halts, while no certificate of non-halting is available in finite time for every input
     kind: theorem
-    scope: the partial method of simulation, which lists the halting cases and never stops
-    basis: unverified
+    scope: Turing 1936 section 5 enumerates the computable sequences; the computably-enumerable reading and the missing certificate of non-halting are the modern restatement
+    basis: turing1936
     status: attested
   - id: c3
     text: fixing a number of steps makes the question decidable, so the impossibility comes from the absence of a bound rather than from any inability to simulate
     kind: theorem
-    scope: the bounded question, decidable by simulating that many steps; every individual instance has a definite answer
+    scope: verified by direct argument, simulating the machine for N steps and watching; every individual instance has a definite answer; no bibliography record exists yet
     basis: unverified
     status: attested
   - id: c4
     text: a machine built from a supposed decider halts exactly when the decider says it does not, so the decider is refuted on the pair consisting of that machine and its own description
     kind: proof-sketch
-    scope: the diagonal construction, which assumes the decider is correct on every pair and derives a contradiction
-    basis: unverified
+    scope: Turing 1936 section 8, the application of the diagonal process; the machine built from the decider refutes it on the pair with its own description
+    basis: turing1936
     status: attested
   - id: c5
     text: no general termination checker can exist, and the same argument rules out a perfect detector of malicious software
     kind: theorem
-    scope: tools that prove termination work on restricted classes or accept false alarms, and real detectors trade coverage against false positives
-    basis: unverified
+    scope: the termination part is Turing's theorem; the malware-detector reading is the entry's own reduction through a harness, standard in the security literature but not yet recorded in the bibliography
+    basis: turing1936
     status: attested
 
 facets:

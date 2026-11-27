@@ -3,7 +3,7 @@ id: '251'
 slug: lotka-volterra-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1925
@@ -18,7 +18,7 @@ chronology:
       who: Vito Volterra
       basis: volterra1926
       status: attributed
-      note: the same equations reached independently, through the mathematics of populations and a fisheries question
+      note: 'the same equations reached independently, through the mathematics of populations and a fisheries question; the memoir is Mem. R. Accad. Naz. Lincei, ser. 6, vol. 2, pp. 31-113 (September 1926), pagination confirmed via named secondary accounts'
 
 people:
   - name: Alfred Lotka
@@ -36,31 +36,31 @@ claims:
   - id: c1
     text: the prey grows at rate alpha times the prey minus beta times prey times predator, and the predator grows at delta times prey times predator minus gamma times predator
     kind: definition
-    scope: a closed system, with no carrying capacity, no delay, no space, continuous breeding and complete mixing
-    basis: unverified
+    scope: 'a closed system, with no carrying capacity, no delay, no space, continuous breeding and complete mixing; verified against the equations of the memoir via named secondary accounts quoting it, and against lotka1925'
+    basis: volterra1926
     status: attested
   - id: c2
     text: the system has a hidden conserved quantity whose level curves are the orbits, so the orbits close
     kind: theorem
-    scope: the classical two-species system, with the conserved quantity delta x minus gamma log x plus beta y minus alpha log y
+    scope: 'the classical two-species system; the conserved quantity and its time derivative were recomputed and the six terms cancel in pairs'
     basis: unverified
     status: attested
   - id: c3
     text: the interior rest point is a centre and not an attractor, so the amplitude is set by the initial condition rather than by the parameters
     kind: theorem
-    scope: a bounded level curve of a smooth function in the plane, with a pure imaginary pair of eigenvalues at the rest point
+    scope: 'a bounded level curve of a smooth function in the plane; the eigenvalues plus or minus i times the square root of alpha gamma were recomputed'
     basis: unverified
     status: attested
   - id: c4
     text: the time average of the prey over one period equals gamma divided by delta, the density at which the predators break even
     kind: theorem
-    scope: periodic orbits of the classical system, exact over a full period
+    scope: 'periodic orbits of the classical system; the log-integral argument recomputed and the numerical time average reproduced (about 10 for gamma over delta equal to 10)'
     basis: unverified
     status: attested
   - id: c5
     text: adding a logistic self-limitation gives the rest point a negative trace, so the centre becomes a spiral sink and the cycle decays
     kind: theorem
-    scope: the modified model with a carrying capacity; the neutral cycle is fragile
+    scope: 'the modified model with a carrying capacity; the negative-trace argument is standard but was verified by recomputation only'
     basis: unverified
     status: attested
 

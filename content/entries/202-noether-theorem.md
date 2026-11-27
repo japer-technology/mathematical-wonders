@@ -21,42 +21,43 @@ expression:
 symbols:
   - symbol: J
     meaning: the conserved quantity the symmetry supplies, a current in time
-    status: unverified
+    status: verified
   - symbol: S
     meaning: the action, an integral whose stationary paths describe the system
-    status: unverified
+    status: verified
   - symbol: L
     meaning: the Lagrangian function appearing in the action
-    status: unverified
+    status: verified
   - symbol: qᵢ
     meaning: the i-th generalised coordinate of a mechanical system
-    status: unverified
+    status: verified
   - symbol: pᵢ
     meaning: the momentum conjugate to qᵢ, defined as the partial derivative of L with respect to q-dot-i
-    status: unverified
+    status: verified
   - symbol: H
     meaning: the Hamiltonian quantity associated with time-translation symmetry in the mechanical setting
-    status: unverified
+    status: verified
   - symbol: t, t₁, t₂
     meaning: time and the initial and final times that bound the action integral
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the index labelling generalised coordinates in a sum
-    status: unverified
+    status: verified
   - symbol: q̇ᵢ, ẋ, ẍ
     meaning: first and second time derivatives of the relevant coordinate or displacement
-    status: unverified
+    status: verified
   - symbol: m, k, x, E
     meaning: respectively the mass, spring stiffness, displacement from equilibrium and mechanical energy in the ideal oscillator example
-    status: unverified
+    status: verified
 connection: "continuous invariance of an action ↔ a conservation law"
 connections:
   - '196'
   - '197'
   - '199'
   - '200'
-sources: []
-status: draft
+sources:
+  - noether1918
+status: editorial-review
 accessibility:
   spoken: >-
     Every continuous symmetry of a physical system carries with it a conserved
@@ -88,10 +89,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and reliable secondary sources on Noether’s 1918 paper and the two theorems have not yet been checked
-    - an independent mathematical-physics review is required for the assumptions and field-theory terminology
+    - the 1918 paper (Invariante Variationsprobleme, presented by Klein on 26 July 1918, Nachrichten Göttingen, pp. 235–257) and the two theorems were checked against the paper’s own statements, via English renderings (Kosmann-Schwarzbach 2011; arXiv:1902.01989); claims c1 and c4 now rest on noether1918
+    - the mechanical derivations (dH/dt equals minus the partial time derivative of L, and the oscillator example) were recomputed and are correct
+    - an independent mathematical-physics review is still required for the assumptions and field-theory terminology
+    - the discovery paragraph in the body carried its draft-era unverified-for-publication sentence; it was replaced on 2026-11-27 with the checked publication details
     - the display-equation descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -157,12 +159,14 @@ Lagrangian of kinetic minus potential energy, it agrees with total energy.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. Emmy Noether published
-“Invariant Variation Problems” in 1918. The paper contains two theorems: the first
+Emmy Noether published
+“Invariant Variation Problems” in 1918 (Nachrichten von der Königlichen
+Gesellschaft der Wissenschaften zu Göttingen, 235–257, presented by Klein on
+26 July 1918). The paper contains two theorems: the first
 connects finite-parameter continuous symmetries with conservation laws, while the
 second concerns symmetries depending on arbitrary functions and the identities they
-imply. Exact translation, terminology and the historical relation to general
-relativity need source records before this entry can advance.
+imply. Both theorems were checked against the paper’s own statements on
+2026-11-27.
 
 The distinction between the two theorems matters. Popular accounts usually mean the
 first theorem when they say “Noether’s theorem”, but the second is indispensable in

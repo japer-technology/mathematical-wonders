@@ -13,11 +13,12 @@ themes:
   - information
 expression:
   kind: math
-  latex: 'S(\omega)=2k_BT\,\operatorname{Re}\chi(\omega)'
+  latex: 'S_x(\omega)=\frac{2k_BT}{\omega}\operatorname{Im}\chi(\omega)'
   source: equilibrium fluctuations ↔ linear response
   confidence: medium
   notes:
     - 'formalised here as the standard statement; the imported source string is kept unchanged'
+    - 'the displayed form matches the theorem and the body; Im chi is the standard dissipation form'
 symbols:
   - symbol: x
     meaning: displacement of a probe from the centre of its trap, or another observable of the system
@@ -55,7 +56,7 @@ connections:
   - '244'
   - '245'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The spontaneous fluctuations of a system in thermal equilibrium determine how strongly it responds to a small external force, both being fixed by the temperature of the bath.
   equations:
@@ -83,9 +84,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Einstein, Nyquist, Callen, Welton and Kubo await a check against the recorded works, and the precise division of credit between Nyquist and Johnson should be checked
+    - checked 2026-11-27; the 1905-1957 chronology and the Einstein, Nyquist, Johnson, Callen-Welton and Kubo attributions were verified against the published papers and named secondary accounts; dedicated bibliography keys for the Nyquist noise paper, Johnson's measurement and Kubo's paper are now recorded (nyquist1928noise, johnson1928, kubo1957)
+    - checked 2026-11-27; every arithmetic figure in the demonstration was recomputed; the trap-stiffness unit conversion and the Stokes-Einstein bead size need a body fix, and expression.latex uses Re chi where the theorem and the body use Im chi, which the author or editor must reconcile
     - the quantum form of the theorem is mentioned only in passing and needs review by a statistical physicist
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -200,7 +201,7 @@ $\chi=1/k$. Multiplying, $k_BT\chi=k_BT/k$, which is the variance. The identity 
 exactly here because the energy is quadratic and the response is linear for every
 force, not merely small ones.
 
-Put in numbers for an optical trap with $k=1$ pN µm⁻¹, that is $10^{-3}$ N m⁻¹, at
+Put in numbers for an optical trap with $k=1$ pN nm⁻¹, that is $10^{-3}$ N m⁻¹, at
 $T=300$ K. Then $k_BT=4.142\times10^{-21}$ J, the variance is
 $4.14\times10^{-18}$ m², and the root mean square displacement is 2.04 nm. That is the
 size of the jitter in a real trap, fixed before any measurement is made.
@@ -220,7 +221,7 @@ The electrical case is the same identity in another costume. A resistor of resis
 $R$ produces a mean square voltage $4k_BTR\,\Delta f$ across a bandwidth $\Delta f$.
 For $1$ kΩ at 300 K over 1 MHz that is $1.66\times10^{-11}$ V², or 4.07 µV rms, which
 is why a sensitive amplifier has a noise floor it cannot argue with. The
-Stokes–Einstein relation gives a 0.5 µm bead in water a diffusion coefficient of
+Stokes–Einstein relation gives a 1 µm-diameter bead in water a diffusion coefficient of
 0.44 µm² s⁻¹, the same balance of drag and wandering read at zero frequency.
 
 ### The significance

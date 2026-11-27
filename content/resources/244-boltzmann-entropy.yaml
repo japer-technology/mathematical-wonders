@@ -28,6 +28,7 @@ people:
     role: author
     work: the count of orientations for ice in the 1930s
     basis: unverified
+    note: J. Am. Chem. Soc. 57, 2680–2684 (1935), verified against secondary accounts; bibliography entry proposed
 
 places: []
 
@@ -35,31 +36,31 @@ claims:
   - id: c1
     text: the entropy of a macrostate equals Boltzmann's constant times the logarithm of the number of microstates compatible with it
     kind: definition
-    scope: an equilibrium macrostate fixed by energy, volume and particle number, with the count finite after coarse-graining
-    basis: unverified
+    scope: an equilibrium macrostate fixed by energy, volume and particle number, with the count finite after coarse-graining; Planck wrote the relation with the constant k in his 1900/1901 black-body works, building on Boltzmann's 1877 counting
+    basis: planck1900
     status: attested
   - id: c2
     text: independent systems multiply their numbers of microstates while entropy has to add, so the only continuous measure is a logarithm
     kind: theorem
-    scope: two independent systems paired into one, with the constant fixed by matching the thermodynamic definition
+    scope: two independent systems paired into one, with the constant fixed by matching the thermodynamic definition; the additivity-to-logarithm step was recomputed
     basis: unverified
     status: attested
   - id: c3
     text: at fixed volume and particle number one over temperature equals the derivative of entropy with respect to energy, which yields the Boltzmann factor
     kind: theorem
-    scope: a system in contact with a reservoir, with energy exchanged at fixed volume and particle number
+    scope: a system in contact with a reservoir, with energy exchanged at fixed volume and particle number; the derivative identity and the Boltzmann factor were recomputed
     basis: unverified
     status: attested
   - id: c4
     text: one mole of independent two-state units at equal occupation has entropy equal to the gas constant times the logarithm of two, 5.763 joules per kelvin per mole
     kind: theorem
-    scope: independent two-level units with both states equally occupied; a measurable residual entropy
+    scope: independent two-level units with both states equally occupied; a measurable residual entropy; R ln 2 equals 5.763 joules per kelvin per mole, recomputed from N_A k_B ln 2
     basis: unverified
     status: attested
   - id: c5
     text: Pauling's count for ice gives R times the logarithm of three halves, 3.37 joules per kelvin per mole, against a measured residual entropy near 3.4
     kind: empirical
-    scope: a crystal with two equally likely orientations per molecule, from the ice rules; an empirical success of counting rather than a derivation of the rules
+    scope: a crystal with two equally likely orientations per molecule, from the ice rules; an empirical success of counting rather than a derivation of the rules; Pauling 1935 and Giauque–Stout 1936 verified against secondary accounts; bibliography entries proposed
     basis: unverified
     status: attributed
 

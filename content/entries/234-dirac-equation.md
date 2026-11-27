@@ -19,38 +19,43 @@ expression:
 symbols:
   - symbol: γ^μ
     meaning: the four Dirac matrices, which anticommute according to the Minkowski metric
-    status: unverified
+    status: verified
   - symbol: ∂_μ
     meaning: the four-gradient, the derivative with respect to the spacetime coordinate x to the mu
-    status: unverified
+    status: verified
   - symbol: ψ
     meaning: the four-component Dirac spinor
-    status: unverified
+    status: verified
   - symbol: m
     meaning: the mass of the particle described by the field
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, whose square is minus one
-    status: unverified
+    status: verified
   - symbol: x^μ
     meaning: the spacetime coordinate, with time as the zeroth component
-    status: unverified
+    status: verified
   - symbol: η^{μν}
     meaning: the Minkowski metric, with signature plus minus minus minus
-    status: unverified
+    status: verified
   - symbol: α, β
     meaning: the matrices of Dirac’s original form, related to the gamma matrices by gamma zero equals beta and gamma i equals beta alpha i
-    status: unverified
+    status: verified
   - symbol: g
     meaning: the gyromagnetic ratio, equal to two for the Dirac equation at lowest order
-    status: unverified
+    status: verified
 connection: "a first-order wave equation ↔ spin and antimatter"
 connections:
   - '235'
   - '233'
   - '213'
-sources: []
-status: draft
+sources:
+  - dirac1928a
+  - dirac1928b
+  - dirac1931
+  - anderson1933
+  - codata2022
+status: editorial-review
 accessibility:
   spoken: Open bracket i gamma mu, the derivative with respect to x mu, minus the mass, close bracket, applied to the four-component spinor psi, equals zero, in units where h bar and the speed of light are one.
   equations:
@@ -74,9 +79,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
+    - Dirac’s two 1928 papers, the 1930 sea paper (Proc. R. Soc. A 126, 360–365), the 1931 anti-electron paper and Anderson’s 1933 positron paper were checked against publisher records and secondary accounts; a bibliography entry for the 1930 sea paper is proposed
+    - the electron g-factor 2.00231930436 and the anomaly (g−2)/2 = 0.00116 are the CODATA 2022 values (codata2022); the body’s sentence mislabelled the anomaly as the difference; it now distinguishes g minus 2 equals 0.00232 from the anomaly (g minus 2) over 2 equals 0.00116 (fixed on 2026-11-27)
+    - the plane-wave numbers (1.123 MeV, 0.612 MeV, 0.890c) and the squaring of the Dirac operator were recomputed and match
     - the natural-units convention and metric signature are stated in prose, because the expression itself does not encode them
     - the derivation of g equals two from the nonrelativistic limit is summarised rather than carried out
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -153,8 +160,9 @@ The negative-energy solutions appeared at once and were not welcome. Dirac spent
 years on them, proposing in 1930 that the filled negative-energy states form a sea
 and that a hole in the sea is a positive particle. Identifying the hole with the
 proton failed on mass grounds, and by 1931 he had predicted a particle with the
-electron’s mass and the opposite charge. The positron was found in 1932. The publication details above are
-**unverified for publication**, since those works have not yet been checked in detail.
+electron’s mass and the opposite charge. The positron was found in 1932. The
+publication details above were checked against the recorded works on
+2026-11-27.
 
 ### The insight
 
@@ -203,7 +211,8 @@ of entry 235.
 The magnetic moment is the sharpest quantitative success. In the nonrelativistic
 limit the equation reduces to the Pauli equation for a two-component spinor, with a
 magnetic moment $\mu=(e/m)S$, which is $g=2$ in the standard notation. The measured
-value for the electron is $g=2.00231930436$. The difference, $0.00116$, is the
+value for the electron is $g=2.00231930436$. The difference from 2 is
+$0.00232$, and half of that, $0.00116$, is the
 anomalous magnetic moment, accounted for by quantum electrodynamics rather than by
 the Dirac equation alone.
 

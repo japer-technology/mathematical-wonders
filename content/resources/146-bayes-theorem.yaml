@@ -3,7 +3,7 @@ id: '146'
 slug: bayes-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1763
@@ -14,16 +14,19 @@ chronology:
   basis: bayes1763
   region: null
   also: []
+  note: "verified against the Royal Society publication record: Phil. Trans. 53 (1763), 370-418, read 23 December 1763, communicated by Richard Price in a letter to John Canton"
 
 people:
   - name: Thomas Bayes
     role: author
     work: the posthumous essay communicated to the Royal Society
     basis: bayes1763
+    note: "the essay was read to the Royal Society on 23 December 1763 and published in Phil. Trans. 53 (1763), 370-418 (Royal Society record)"
   - name: Richard Price
     role: editor
     work: the communication of the essay in 1763
     basis: bayes1763
+    note: "Price's letter to John Canton (Newington Green, 10 November 1763) accompanies the essay and is printed with it"
 
 places: []
 
@@ -31,25 +34,25 @@ claims:
   - id: c1
     text: the probability of a hypothesis given the evidence equals the probability of the evidence given the hypothesis times the prior, divided by the probability of the evidence
     kind: theorem
-    scope: conditional probability with both the hypothesis and the evidence of positive probability
-    basis: unverified
+    scope: "the 1763 essay solves the inverse problem; the displayed formula is the modern rendering of the argument (conditional-probability notation is later than Bayes, whose essay argues with events and odds)"
+    basis: bayes1763
     status: attested
   - id: c2
     text: the theorem follows from writing the probability of the overlap in two orders, so it is a consequence of the definition and not an optional rule
     kind: theorem
-    scope: the identity for the joint probability of two events, rearranged
+    scope: "verified by recomputation in wave 4: P(A and B) = P(A|B)P(B) = P(B|A)P(A), rearranged"
     basis: unverified
     status: attested
   - id: c3
     text: a positive test for a condition affecting one per cent of a population raises its probability to about fifteen point four per cent, not to ninety per cent
     kind: model
-    scope: a hypothetical test with ninety per cent sensitivity and a five per cent false-positive rate
+    scope: "recomputed in wave 4: 0.90 x 0.01 / (0.90 x 0.01 + 0.05 x 0.99) = 2/13 = 0.153846..., about 15.4 per cent, with 90 per cent sensitivity and 5 per cent false-positive rate"
     basis: unverified
     status: attested
   - id: c4
     text: when several hypotheses compete, the denominator is the law of total probability, the sum of each likelihood times its prior
     kind: theorem
-    scope: mutually exclusive and exhaustive hypotheses, each of positive probability
+    scope: "verified by recomputation in wave 4: P(B) = sum of P(B|A_i)P(A_i) over mutually exclusive and exhaustive A_i"
     basis: unverified
     status: attested
 

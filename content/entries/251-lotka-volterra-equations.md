@@ -49,7 +49,7 @@ connections:
   - '201'
   - '253'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The rate of change of the prey equals alpha times the prey minus beta times prey times predator, and the rate of change of the predator equals delta times prey times predator minus gamma times predator.
   equations:
@@ -73,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1925 and 1926 publications and the Adriatic fisheries motivation await a check against the recorded works before the historical account can be treated as final
+    - checked 2026-11-27; Lotka 1925 and Volterra 1926 were verified, the memoir pagination (ser. 6, vol. 2, pp. 31-113, September 1926) was confirmed via named secondary accounts, and the Adriatic fisheries motivation was verified via D'Ancona's statistics as described in the secondary literature; a key for an account of that history is now recorded (israel1999)
+    - checked 2026-11-27; the conserved quantity, the eigenvalues, the time averages and the period computations were reproduced numerically
     - the claim that the neutral centre is non-generic should be checked against a text on planar dynamical systems
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -3,7 +3,7 @@ id: '179'
 slug: sturm-liouville-theory
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1836
@@ -18,7 +18,7 @@ chronology:
       who: Joseph Liouville
       basis: liouville1836
       status: attributed
-      note: the companion paper in the same journal volume, written independently
+      note: the companion paper in the same journal volume, which builds on Sturm's memoir and cites it
 
 people:
   - name: Jacques Charles François Sturm
@@ -38,31 +38,31 @@ claims:
   - id: c1
     text: a second-order equation in self-adjoint form with two boundary conditions produces a discrete sequence of eigenvalues and eigenfunctions orthogonal with respect to a weight
     kind: theorem
-    scope: the regular case, with the coefficients continuous and the weight positive on a closed interval
-    basis: unverified
+    scope: Liouville 1836 (Journal de Mathematiques Pures et Appliquees 1, 253-265) proves the eigenvalues are real, distinct and infinite in number and the eigenfunctions orthogonal with respect to the weight
+    basis: liouville1836
     status: attested
   - id: c2
     text: the boundary conditions make the operator symmetric, and symmetry yields real eigenvalues and orthogonal eigenfunctions
     kind: theorem
-    scope: separated boundary conditions under which the boundary term in the integration by parts vanishes
-    basis: unverified
+    scope: Liouville's memoir carries the orthogonality computation whose boundary term vanishes under the separated conditions; the self-adjoint-operator reading is the modern formulation
+    basis: liouville1836
     status: attested
   - id: c3
     text: the nth eigenfunction has exactly n minus one interior zeros
     kind: theorem
-    scope: eigenvalues ordered increasingly; this is Sturm's oscillation theorem
-    basis: unverified
+    scope: Sturm 1836 (same volume, 106-186) proves the comparison and oscillation theorems; Liouville's paper in the same volume states the zero-count as a consequence
+    basis: sturm1836
     status: attested
   - id: c4
     text: on the unit interval with Dirichlet conditions the eigenfunctions are sine of n pi x and the eigenvalues are n squared pi squared
     kind: theorem
-    scope: the case of constant coefficients with the weight equal to one
+    scope: verified by recomputation, the demonstration solves minus y double prime equals lambda y on the unit interval; the sine eigenfunctions also appear in Fourier 1822
     basis: unverified
     status: attested
   - id: c5
     text: the Rayleigh quotient makes the first eigenvalue the least value of the integral of y prime squared divided by the integral of y squared
     kind: theorem
-    scope: nonzero admissible functions satisfying the boundary conditions; the quotient equals the eigenvalue only at an eigenfunction
+    scope: the quotient one third divided by one thirtieth equals ten against pi squared 9.8696 is recomputed; the minimisation principle is Rayleigh's, and a bibliography entry has been proposed
     basis: unverified
     status: attested
 

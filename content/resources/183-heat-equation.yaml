@@ -3,7 +3,7 @@ id: '183'
 slug: heat-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1807
@@ -28,32 +28,32 @@ claims:
   - id: c1
     text: the rate of change of temperature at a point equals the thermal diffusivity times the Laplacian of the temperature
     kind: definition
-    scope: a homogeneous material of constant diffusivity, with an initial field and a boundary condition supplied separately
-    basis: unverified
+    scope: the equation is Fourier's, introduced in the 1807 memoir and set out in the 1822 book (per the historical account of Narasimhan, Physics Today, 2009); the diffusivity notation is modern
+    basis: fourier1822
     status: attested
   - id: c2
     text: a sinusoidal profile keeps its shape and decays at a rate equal to the diffusivity times the square of the wavenumber
     kind: theorem
-    scope: a cosine on a rod with insulated ends, where the separated solution satisfies the equation at every point and time
+    scope: verified by recomputation in the demonstration, u equals e to the minus alpha k squared t times cosine k x satisfies the equation
     basis: unverified
     status: attested
   - id: c3
     text: halving the wavelength makes a feature decay four times faster
     kind: theorem
-    scope: the quadratic dependence of the decay rate on the wavenumber
+    scope: the quadratic dependence of the decay rate on the wavenumber, verified by recomputation
     basis: unverified
     status: attested
   - id: c4
     text: the equation cannot be run backwards stably, because replacing time by minus time gives an equation whose solutions grow
     kind: theorem
-    scope: the arrow of time carried by the sign of the diffusivity
+    scope: the standard parabolic-theory fact that the backward equation is ill-posed; no bibliography record exists yet
     basis: unverified
     status: attested
   - id: c5
     text: the Green's function of the heat equation on the whole line is the Gaussian kernel, which is also the transition density of Brownian motion
     kind: theorem
-    scope: the Cauchy problem on the whole line, where the fundamental solution is the Gaussian heat kernel
-    basis: unverified
+    scope: the Gaussian heat kernel is the classical fundamental solution on the line; its identification with the transition density of Brownian motion is Einstein's 1905 paper on suspended particles
+    basis: einstein1905b
     status: attested
 
 facets:

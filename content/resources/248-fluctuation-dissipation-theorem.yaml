@@ -3,7 +3,7 @@ id: '248'
 slug: fluctuation-dissipation-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1905
@@ -12,13 +12,14 @@ chronology:
   display: '1905–1957'
   status: attributed
   basis: einstein1905b
+  note: 'the range runs from Einstein’s zero-frequency relation (1905) to Kubo’s linear-response formula (J. Phys. Soc. Jpn. 12, 570-586, 1957); a dedicated bibliography key for the Kubo paper is proposed'
   region: null
   also:
     - first: 1928
       who: Harry Nyquist
-      basis: nyquist1928
+      basis: nyquist1928noise
       status: attributed
-      note: the electrical version, the voltage noise of a resistor expressed through its resistance
+      note: 'the electrical version, the voltage noise of a resistor expressed through its resistance; the noise derivation is the paper Thermal Agitation of Electric Charge in Conductors, Phys. Rev. 32, 110-113 (1928)'
 
 people:
   - name: Albert Einstein
@@ -29,6 +30,12 @@ people:
     role: author
     work: the electrical version of 1928, explained shortly after Johnson had measured it
     basis: unverified
+    note: 'verified against Nyquist’s paper, Phys. Rev. 32, 110-113 (1928), which states the mean square voltage 4 R k T dv; the recorded nyquist1928 key is the telegraph-transmission paper of the same year, so a dedicated key is proposed'
+  - name: John B. Johnson
+    role: author
+    work: measured the voltage noise of a resistor in 1928, shortly before Nyquist’s explanation
+    basis: unverified
+    note: 'the measurement paper is Phys. Rev. 32, 97-109 (1928); a dedicated bibliography key is proposed'
   - name: Herbert Callen
     role: author
     work: the general quantum statement of 1951, with Welton
@@ -41,6 +48,7 @@ people:
     role: author
     work: the linear-response formula of 1957 that turned the theorem into a working tool
     basis: unverified
+    note: 'verified against the paper, J. Phys. Soc. Jpn. 12, 570-586 (1957); a dedicated bibliography key is proposed'
 
 places: []
 
@@ -48,25 +56,25 @@ claims:
   - id: c1
     text: the susceptibility equals beta times the variance of the fluctuating quantity
     kind: theorem
-    scope: a system in thermal equilibrium, with a perturbation weak enough that the response is linear
+    scope: 'a system in thermal equilibrium, with a perturbation weak enough that the response is linear; verified by recomputation from the derivatives of the partition function with a force included, and equivalent to the zero-frequency Einstein relation of einstein1905b'
     basis: unverified
     status: attested
   - id: c2
     text: the power spectral density of the fluctuations at angular frequency omega equals two k T over omega times the imaginary part of the susceptibility
     kind: theorem
-    scope: the frequency-dependent form, for an observable with a steady unperturbed mean
-    basis: unverified
+    scope: 'the frequency-dependent form, for an observable with a steady unperturbed mean; the general quantum relation is the content of callen1951 and the stated form is its classical limit'
+    basis: callen1951
     status: attested
   - id: c3
     text: a resistor of resistance R produces a mean square voltage of four k T R times the bandwidth
     kind: theorem
-    scope: the electrical case, in equilibrium at temperature T over a bandwidth small enough for the resistance to be constant
-    basis: unverified
+    scope: 'the electrical case, in equilibrium at temperature T over a bandwidth small enough for the resistance to be constant; verified against Nyquist’s paper (Phys. Rev. 32, 110-113, 1928)'
+    basis: nyquist1928noise
     status: attested
   - id: c4
-    text: a bead in a harmonic trap of stiffness k has variance k T over k, which is two nanometres for a trap of one piconewton per micrometre at room temperature
+    text: a bead in a harmonic trap of stiffness k has variance k T over k, which is two nanometres for a trap of one piconewton per nanometre at room temperature
     kind: theorem
-    scope: a quadratic trap, where the response is linear for every force and the identity holds exactly
+    scope: 'a quadratic trap, where the response is linear for every force and the identity holds exactly; numbers recomputed and correct for k = 10^-3 N/m (the body labels this 1 pN per micrometre, where 1 pN per nanometre is meant)'
     basis: unverified
     status: attested
 

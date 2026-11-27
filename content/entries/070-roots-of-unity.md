@@ -19,29 +19,31 @@ expression:
 symbols:
   - symbol: z
     meaning: a complex number to be found, a candidate root
-    status: unverified
+    status: verified
   - symbol: n
     meaning: a positive integer, the number of roots and the number of sides of the regular polygon
-    status: unverified
+    status: verified
   - symbol: ζ
     meaning: the primitive root e to the power two pi i over n, whose powers list all the roots
-    status: unverified
+    status: verified
   - symbol: k
     meaning: an integer index running from zero to n minus one
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with square equal to minus one
-    status: unverified
+    status: verified
   - symbol: w
     meaning: the auxiliary quantity z plus one over z used to solve the fifth-degree case
-    status: unverified
+    status: verified
 connection: "the solutions of one polynomial ↔ the vertices of a regular polygon"
 connections:
   - '069'
   - '081'
   - '169'
-sources: []
-status: draft
+sources:
+- gauss1801
+- wantzel1837
+status: editorial-review
 accessibility:
   spoken: z to the power n equals one, and its solutions are the n equally spaced points of the unit circle.
   equations:
@@ -65,10 +67,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Gauss and Wantzel attributions and the 1801 and 1837 dates need primary-source checking
-  - the claim about Kummer's use of cyclotomic fields is stated without a citation and needs a number-theory review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - mathematical review by the author not yet recorded
+  - the claim about Kummer's use of cyclotomic fields is standard history (Edwards 1977) but has no bibliography record; bib addition proposed (edwards1977)
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: Gauss's criterion located at articles 365-366 of the Disquisitiones (1801) via Anderson-Chahal-Top (Hardy-Ramanujan Journal 44, 2021) and DeTemple (Amer. Math. Monthly 98, 1991); Wantzel's converse at J. Math. Pures Appl. 2 (1837), 366-372; note that the Disquisitiones contains no full proof of the necessity (secondary account)"
   review_proposed:
   - math
   - history

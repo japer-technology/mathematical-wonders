@@ -20,7 +20,7 @@ people:
     role: author
     work: Invariant Variation Problems, 1918
     basis: noether1918
-    note: the paper contains two theorems; the entry marks its historical paragraph as unverified for publication
+    note: the paper contains two theorems, both checked against the paper's own statements via English renderings; the body's historical paragraph still carries a draft-era unverified marker
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: a continuous transformation that leaves the action unchanged up to a boundary term supplies a conserved quantity
     kind: theorem
-    scope: Noether's first theorem, for a system described by an action; discrete symmetries require different arguments
-    basis: unverified
+    scope: Noether's first theorem, for a system described by an action; discrete symmetries require different arguments; checked against the paper's statement of theorem I
+    basis: noether1918
     status: attested
   - id: c2
     text: time-translation symmetry gives energy, spatial translation gives linear momentum and rotation gives angular momentum
     kind: theorem
-    scope: three ways an action can fail to distinguish one time, position or direction from another
+    scope: three ways an action can fail to distinguish one time, position or direction from another; standard textbook consequences, recomputed in the mechanical setting
     basis: unverified
     status: attested
   - id: c3
     text: if the Lagrangian has no explicit time dependence, the Hamiltonian expression is conserved
     kind: theorem
-    scope: the worked oscillator, where the derivative of the energy vanishes by the equation of motion
+    scope: the worked oscillator, where the derivative of the energy vanishes by the equation of motion; the derivative dH over dt equals minus partial L over partial t was recomputed and is correct
     basis: unverified
     status: attested
   - id: c4
     text: gauge symmetries lead to a second theorem, identities among the equations rather than one conserved number per symmetry
     kind: theorem
-    scope: symmetries depending on arbitrary functions
-    basis: unverified
+    scope: symmetries depending on arbitrary functions; checked against the paper's statement of theorem II
+    basis: noether1918
     status: attested
   - id: c5
     text: the theorem predicts the conserved quantity from a symmetry of the formulation before any particular trajectory is known
     kind: theorem
-    scope: a construction tool, not merely an explanation of familiar laws
+    scope: a construction tool, not merely an explanation of familiar laws; restates the first theorem's constructive role, checked by recomputation
     basis: unverified
     status: attested
 

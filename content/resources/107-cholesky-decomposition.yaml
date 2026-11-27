@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: a real symmetric positive-definite matrix has a unique lower triangular factor with a positive diagonal whose product with its transpose is the matrix
     kind: theorem
-    scope: positive definiteness, not symmetry alone, is what keeps the factor real
-    basis: unverified
+    scope: positive definiteness, not symmetry alone, is what keeps the factor real; existence, uniqueness and the positive diagonal are Golub and Van Loan, Matrix Computations, fourth edition, the Cholesky factorisation theorem
+    basis: golub2013
     status: attested
   - id: c2
     text: a symmetric matrix is positive definite exactly when all its eigenvalues are positive, and exactly when all its leading principal minors are positive
     kind: theorem
-    scope: the second test is what elimination performs implicitly, since the leading minors are products of the pivots
-    basis: unverified
+    scope: the second test is what elimination performs implicitly, since the leading minors are products of the pivots; Horn and Johnson, Matrix Analysis, Theorem 7.2.5 (Sylvester’s criterion) and the eigenvalue characterisation
+    basis: hornjohnson2013
     status: attested
   - id: c3
     text: the run fails at a specific entry when the matrix is not positive definite, so the factorisation is a decomposition and a test at once
     kind: theorem
-    scope: a zero eigenvalue leaves no factor with a positive diagonal, and an indefinite matrix has no real factor
-    basis: unverified
+    scope: a zero eigenvalue leaves no factor with a positive diagonal, and an indefinite matrix has no real factor; the square-root step of the algorithm fails on a nonpositive value, as in Golub and Van Loan, section 4.2
+    basis: golub2013
     status: attested
   - id: c4
     text: the change of variable by the transpose of L turns the quadratic form into a sum of squares
     kind: theorem
-    scope: and the change respects the order of the variables, unlike a rotation
+    scope: and the change respects the order of the variables, unlike a rotation; the identity x transpose A x equals the squared norm of L transpose x is algebra, verified by recomputation only
     basis: unverified
     status: attested
   - id: c5
     text: if z has independent unit-variance entries then the covariance of L z is A, and the squared diagonal entry is the variance left after the earlier variables
     kind: theorem
-    scope: the statistical reading of the factor, which manufactures correlated data from independent noise
+    scope: the statistical reading of the factor, which manufactures correlated data from independent noise; verified by recomputation only, since the covariance of L z is L L transpose
     basis: unverified
     status: attested
 

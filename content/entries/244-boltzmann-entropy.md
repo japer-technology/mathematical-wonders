@@ -20,32 +20,34 @@ expression:
 symbols:
   - symbol: S
     meaning: the entropy of a macrostate, in joules per kelvin
-    status: unverified
+    status: verified
   - symbol: k_B
     meaning: Boltzmann’s constant, 1.381 times ten to the minus 23 joules per kelvin, which sets the scale
-    status: unverified
+    status: verified
   - symbol: Ω
     meaning: the number of microstates compatible with the macrostate
-    status: unverified
+    status: verified
   - symbol: W
     meaning: Boltzmann’s own letter for the same count, from the German for probability
-    status: unverified
+    status: verified
   - symbol: N
     meaning: the number of independent units, particles or two-level systems
-    status: unverified
+    status: verified
   - symbol: k
     meaning: the number of excited units in a two-level model
-    status: unverified
+    status: verified
   - symbol: E, T
     meaning: the energy of a macrostate and the absolute temperature of the system or its reservoir
-    status: unverified
+    status: verified
 connection: "a count of microscopic arrangements ↔ a measurable entropy in joules per kelvin"
 connections:
   - '161'
   - '243'
   - '245'
-sources: []
-status: draft
+sources:
+  - boltzmann1877
+  - planck1900
+status: editorial-review
 accessibility:
   spoken: The entropy equals Boltzmann’s constant multiplied by the natural logarithm of Omega, where Omega counts the microscopic arrangements that look like the same macroscopic state.
   equations:
@@ -71,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the constant and of the formula to Boltzmann and Planck awaits a check against the recorded works and a check of the primary papers
-    - the report that the formula is carved on Boltzmann’s tombstone needs a source before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Boltzmann’s 1877 paper and Planck’s 1900/1901 works (which introduced S equals k log W with the constant k) were checked against the bibliography records and secondary accounts; the tombstone inscription S equals k dot log W on Boltzmann’s grave in the Vienna Zentralfriedhof is confirmed by photo documentation
+    - every figure in the demonstration (30 k_B ln 2, ln of 100 choose 50, the Stirling check, R ln 2 equals 5.763, R ln three halves equals 3.37) was recomputed and matches, the body’s Stirling-correction figure for one mole was corrected on 2026-11-27 from about 34.5 to the correct value of about 27.6
+    - Pauling’s 1935 paper (J. Am. Chem. Soc. 57, 2680–2684) and the Giauque–Stout measurement (0.82 cal per mole per kelvin, J. Am. Chem. Soc. 58, 1144, 1936) are verified against secondary accounts; the bibliography entries are now recorded (pauling1935, giauquestout1936); the claim bases stay unverified pending page-level checks
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -148,9 +150,10 @@ and attached Boltzmann’s name to it. Related counting was in the air: Gibbs
 was treating ensembles statistically in the same decades. The identification
 of entropy with the logarithm of a count is nonetheless Boltzmann’s.
 
-The tombstone in Vienna and the exact wording of the epitaph are
-**unverified for publication** here, as are the citation details behind the
-dates above.
+The tombstone in Vienna and the exact wording of the epitaph were checked on
+2026-11-27: Boltzmann’s grave in the Zentralfriedhof (Gruppe 14C) carries
+$S=k\log W$, and the citation details behind the dates above now rest on the
+recorded works.
 
 ### The insight
 
@@ -192,7 +195,7 @@ an error of three parts in $10^5$. A hundred coins at even odds therefore
 carry $66.78\,k_B=9.22\times10^{-22}$ joules per kelvin.
 
 Now scale up. One mole of two-state units, half in each state, has a Stirling
-correction of about $34.5$ against $4.2\times10^{23}$, which is invisible, so
+correction of about $27.6$ against $4.2\times10^{23}$, which is invisible, so
 
 $$
 S=R\ln 2=5.763\ \text{J K}^{-1}\text{mol}^{-1}.

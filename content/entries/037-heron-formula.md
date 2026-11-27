@@ -35,7 +35,7 @@ connections:
   - '036'
   - '035'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The area of a triangle equals the square root of the semiperimeter times the three amounts by which the semiperimeter exceeds each side.
   equations:
@@ -57,9 +57,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date of the Metrica and the circumstances of its rediscovery need primary-source checking
-    - the numerical claims, including the sixteen-area-squared identity, need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - verified 2026-11-27; the Metrica manuscript was identified in Constantinople in 1896 by Richard Schöne (edition 1903) and Brahmagupta's cyclic form is in the Brahmasphutasiddhanta (c. 628); the 16 A squared identity, the 13-14-15 demonstration and the degenerate case were all recomputed
+    - whether Heron discovered the formula or recorded an older result remains unsettled, as the body says
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

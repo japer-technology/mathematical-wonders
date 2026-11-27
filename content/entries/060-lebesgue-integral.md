@@ -21,29 +21,30 @@ expression:
 symbols:
   - symbol: f
     meaning: a nonnegative measurable function on a measure space
-    status: unverified
+    status: verified
   - symbol: μ
     meaning: a measure on the space, assigning a size to each measurable set
-    status: unverified
+    status: verified
   - symbol: A_k
     meaning: the level set where the function lies between two consecutive heights
-    status: unverified
+    status: verified
   - symbol: 1_A
     meaning: the indicator function of a set A, equal to one on the set and zero outside
-    status: unverified
+    status: verified
   - symbol: a.e.
     meaning: almost everywhere, that is, except on a set of measure zero
-    status: unverified
+    status: verified
   - symbol: L¹
     meaning: the space of integrable functions, with functions equal almost everywhere identified
-    status: unverified
+    status: verified
 connection: "the size of a level set ↔ the value of an integral"
 connections:
   - '059'
   - '061'
   - '145'
-sources: []
-status: draft
+sources:
+- lebesgue1902
+status: editorial-review
 accessibility:
   spoken: The integral is built by grouping the points where the function takes similar values, measuring the size of each group, and adding each height multiplied by the measure of its group.
   equations:
@@ -65,10 +66,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the relation between Lebesgue’s 1902 thesis and earlier range-partitioning arguments awaits a check against the recorded works
-  - the completeness and convergence claims attached to L¹ need independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - mathematical review by the author not yet recorded
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: thesis details confirmed (Annali di Matematica Pura ed Applicata (3) 7 (1902), 231-359, doi 10.1007/BF02420592); the earlier range-partitioning work of Borel and Jordan confirmed via MacTutor; claims c2-c5 verified by recomputation against standard accounts; bib addition proposed to complete the volume and page data for lebesgue1902"
   review_proposed:
   - math
   - history

@@ -36,7 +36,7 @@ connections:
   - '021'
   - '022'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The nth Catalan number equals the number of ways to choose n objects from two n objects, divided by n plus one.
   equations:
@@ -60,9 +60,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates and priority for Euler, Segner and Catalan await a check against the recorded works before the discovery section can advance
+  - verified 2026-11-27; Euler's 1751 letter to Goldbach, Segner 1758 (Novi Comment. 7, 203-210) and Catalan 1838 (J. Math. Pures Appl. 3, 508-516); all demonstration arithmetic recomputed and correct
+  - the Euler-Goldbach letter is now recorded in the bibliography as euler1751goldbach; the record basis stays unverified pending a page-level check
   - the generating-function solution of the Catalan recurrence is quoted without its full derivation
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

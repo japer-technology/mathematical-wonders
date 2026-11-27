@@ -44,8 +44,9 @@ connections:
 - '131'
 - '138'
 - '143'
-sources: []
-status: draft
+sources:
+- euler1758
+status: editorial-review
 accessibility:
   spoken: The Euler characteristic equals the number of vertices minus the number of edges
     plus the number of faces of a decomposition.
@@ -68,9 +69,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the publication history of the polyhedron formula and the attribution of the alternating-sum definition need primary sources
-  - the cell counts given for the torus, the Klein bottle and the projective plane need a reviewer’s check against standard cell structures
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - "wave 4 verification (2026-11-27): E230's record was checked on the Euler Archive and against Sandifer's How Euler Did It columns (read 1750, published 1758, Novi Commentarii 4, 109-140); priority claims around the formula (Descartes, Legendre) were not examined"
+  - "the cell counts for the torus, Klein bottle and projective plane were recomputed in wave 4 and match the standard cell structures; a geometer's review remains open"
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

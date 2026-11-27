@@ -3,7 +3,7 @@ id: '135'
 slug: hairy-ball-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1926
@@ -12,24 +12,24 @@ chronology:
   display: '1926'
   status: attributed
   basis: hopf1927
-  note: "1926 is the submission; the basis is the 1927 publication"
+  note: "the paper was received 11 August 1925 and published in Mathematische Annalen 96 (1927) 225-250; it is often cited as 1926 (e.g. Encyclopedia of Mathematics, Poincare-Hopf theorem), which is why the display year is 1926"
   region: null
   also:
-    - first: 1880
+    - first: 1881
       who: Henri Poincaré
       basis: poincare1881
       status: attributed
-      note: the index of a singular point and the sum of the indices, in his work on differential equations in the 1880s
+      note: the index of a singular point and the sum of the indices, in his work on differential equations in the 1880s (J. Math. Pures Appl. (3) 7, 1881, first of four parts)
 
 people:
   - name: Heinz Hopf
     role: author
     basis: hopf1927
-    note: proved the general theorem for manifolds in 1926; the date is provisional
+    note: "proved the general index-sum theorem for manifolds; the paper was received 11 August 1925 and published in Mathematische Annalen 96 (1927) 225-250; often cited as 1926"
   - name: Henri Poincaré
     role: independent
     basis: poincare1881
-    note: the index of a singular point of a planar flow, and the sum of the indices, in the 1880s
+    note: "the index of a singular point of a planar flow, and the sum of the indices, in his work on differential equations in the 1880s; Hopf's own paper credits Poincare with the surface case (index sum 2 - 2p)"
 
 places: []
 
@@ -37,31 +37,31 @@ claims:
   - id: c1
     text: every continuous tangent vector field on an even-dimensional sphere has at least one zero
     kind: theorem
-    scope: all even-dimensional spheres; odd-dimensional spheres and the torus admit fields with no zeros
-    basis: unverified
+    scope: "verified against Hopf's paper: the index sum is fixed, the even sphere has Euler characteristic 2, so a nowhere-zero field (sum 0) is impossible; the paper's opening credits Brouwer with the earlier n-dimensional sphere result"
+    basis: hopf1927
     status: attested
   - id: c2
     text: the sum of the indices of the zeros equals the Euler characteristic of the surface
     kind: theorem
-    scope: closed surfaces; the statement is the Poincaré-Hopf theorem
-    basis: unverified
+    scope: "the index-sum theorem is the paper's main theorem (Math. Ann. 96, 1927, 225-250); the surface case 2 - 2p is credited in the paper to Poincare (basis poincare1881)"
+    basis: hopf1927
     status: attested
   - id: c3
     text: a zero of index plus one cannot disappear while the field changes continuously
     kind: theorem
-    scope: the total index is conserved; pairs of opposite index can collide and annihilate
+    scope: "verified by recomputation in wave 4: the index is an integer that depends continuously on the field, so it is constant along a deformation; pairs of opposite indices can annihilate"
     basis: unverified
     status: attested
   - id: c4
     text: a closed manifold admits a field with no zeros exactly when its Euler characteristic vanishes
     kind: theorem
-    scope: Hopf's criterion for closed manifolds
-    basis: unverified
+    scope: "Hopf's criterion, proved in the 1927 paper; odd spheres have characteristic 0 and carry nowhere-zero fields, even spheres have characteristic 2 and do not"
+    basis: hopf1927
     status: attested
   - id: c5
     text: the three-sphere carries a continuous tangent field with no zeros
     kind: theorem
-    scope: the explicit field on the three-sphere vanishes only at the origin, which is not on the sphere
+    scope: "recomputed in wave 4: v(p) = (-p2, p1, -p4, p3) has dot product with p equal to 0, so it is tangent, and it vanishes only at the origin, which is not on the sphere"
     basis: unverified
     status: attested
 

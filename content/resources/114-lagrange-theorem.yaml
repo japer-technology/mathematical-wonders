@@ -28,32 +28,32 @@ claims:
   - id: c1
     text: The order of a subgroup divides the order of the finite group that contains it
     kind: theorem
-    scope: finite groups only, since the argument counts cosets
-    basis: unverified
+    scope: finite groups only, since the argument counts cosets; Dummit and Foote, Abstract Algebra, third edition, section 3.2, Theorem 8
+    basis: dummitfoote2004
     status: attested
   - id: c2
     text: The cosets of a subgroup partition the group into blocks of equal size, so the order of the group is the order of the subgroup times the index
     kind: theorem
-    scope: left cosets throughout; the right cosets give a different partition of the same size
-    basis: unverified
+    scope: left cosets throughout; the right cosets give a different partition of the same size; the coset partition is Dummit and Foote, section 3.2, Proposition 4, used in the proof of Theorem 8
+    basis: dummitfoote2004
     status: attested
   - id: c3
     text: Divisibility is necessary but not sufficient, since a group of order twelve can have no subgroup of order six
     kind: theorem
-    scope: the converse fails in general; the theorem is a filter, not a criterion
-    basis: unverified
+    scope: the converse fails in general; the theorem is a filter, not a criterion; the A4 counterexample is in Dummit and Foote, section 3.2
+    basis: dummitfoote2004
     status: attested
   - id: c4
     text: A subgroup of index two is normal, because the left and right coset partitions are then the same two sets
     kind: proof-sketch
-    scope: argued from the two partitions coinciding; the entry records that the argument is sketched rather than written out
-    basis: unverified
+    scope: argued from the two partitions coinciding; the entry records that the argument is sketched rather than written out; the corollary that an index-two subgroup is normal is in Dummit and Foote, section 3.2
+    basis: dummitfoote2004
     status: attested
   - id: c5
     text: Fermat's little theorem follows by applying the theorem to the nonzero residues modulo a prime
     kind: theorem
-    scope: the multiplicative group of order p minus one, so a to the p minus one equals one
-    basis: unverified
+    scope: the multiplicative group of order p minus one, so a to the p minus one equals one; Fermat’s little theorem via Lagrange is given in Dummit and Foote, section 3.2
+    basis: dummitfoote2004
     status: attested
 
 facets:

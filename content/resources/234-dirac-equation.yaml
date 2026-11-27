@@ -28,32 +28,32 @@ claims:
   - id: c1
     text: 'the equation is a first-order wave equation for a four-component spinor, built from four gamma matrices that anticommute according to the Minkowski metric'
     kind: definition
-    scope: 'units with h bar and c equal to one; a free particle, with minimal substitution coupling it to electromagnetism'
-    basis: unverified
+    scope: 'units with h bar and c equal to one; a free particle, with minimal substitution coupling it to electromagnetism; the displayed gamma-matrix form is the modern rendering of the rho-matrix equation in the 1928 paper'
+    basis: dirac1928a
     status: attested
   - id: c2
     text: 'squaring the Dirac operator gives the Klein-Gordon equation, so every component of the spinor satisfies the relativistic wave equation'
     kind: theorem
-    scope: 'a free particle; the cross terms cancel because the gamma matrices anticommute'
+    scope: 'a free particle; the cross terms cancel because the gamma matrices anticommute; the squaring was recomputed and matches'
     basis: unverified
     status: attested
   - id: c3
     text: 'the gamma matrices are forced by the requirement that the square of the operator be the wave operator, and their dimension fixes the number of components of the field'
     kind: theorem
-    scope: 'the Clifford algebra of the Minkowski metric'
+    scope: 'the Clifford algebra of the Minkowski metric; recomputed from the anticommutation requirement'
     basis: unverified
     status: attested
   - id: c4
     text: 'in the non-relativistic limit the equation reduces to the Pauli equation for a two-component spinor with a gyromagnetic ratio of two'
     kind: theorem
-    scope: 'lowest order; the difference from two is accounted for by quantum electrodynamics'
+    scope: 'lowest order; the departure from two is accounted for by quantum electrodynamics; the limit is summarised here rather than derived'
     basis: unverified
     status: attested
   - id: c5
-    text: 'the measured gyromagnetic ratio of the electron is 2.00231930436, and the difference from two is the anomalous magnetic moment'
+    text: 'the measured gyromagnetic ratio of the electron is 2.00231930436; the anomalous magnetic moment, half the difference from two, is 0.00116'
     kind: empirical
-    scope: 'measured; the Dirac equation alone gives exactly two'
-    basis: unverified
+    scope: 'the CODATA 2022 recommended values; the Dirac equation alone gives exactly two'
+    basis: codata2022
     status: attested
 
 facets:

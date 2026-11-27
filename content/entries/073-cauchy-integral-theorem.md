@@ -20,32 +20,34 @@ expression:
 symbols:
   - symbol: f
     meaning: a complex-valued function, assumed analytic on and inside the contour
-    status: unverified
+    status: verified
   - symbol: z
     meaning: the complex variable of integration
-    status: unverified
+    status: verified
   - symbol: dz
     meaning: the complex differential dx plus i dy, not an element of arc length
-    status: unverified
+    status: verified
   - symbol: γ
     meaning: a closed contour in the complex plane, traversed once
-    status: unverified
+    status: verified
   - symbol: ∮
     meaning: integration once around a closed contour
-    status: unverified
+    status: verified
   - symbol: u, v
     meaning: the real and imaginary parts of f, used in the proof
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with i squared equal to minus one
-    status: unverified
+    status: verified
 connection: "a closed loop in the plane ↔ a vanishing integral"
 connections:
   - '052'
   - '074'
   - '141'
-sources: []
-status: draft
+sources:
+  - cauchy1825
+  - goursat1900
+status: editorial-review
 accessibility:
   spoken: The integral of f of z, with respect to z, once around a closed contour is zero, provided f is differentiable at every point inside and on the contour.
   equations:
@@ -69,9 +71,8 @@ editorial:
   gaps:
     - the proof given is the Green’s theorem route, which assumes continuous partial derivatives; Goursat’s removal of that hypothesis is described but not proved
     - the multiply connected version is stated without a diagram or a full proof
-    - Cauchy’s exact publication sequence needs checking against primary sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
+    - "verified 2026-11-27: the first general form was communicated in the 1825 memoir (an earlier partial communication dates to 1814, secondary account); Goursat's paper at Transactions of the AMS 1 (1900), 14-16 confirmed; bib addition proposed to complete the page range for goursat1900"
   review_proposed:
     - math
     - history

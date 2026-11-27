@@ -48,7 +48,7 @@ connections:
   - '251'
   - '253'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The change in the mean trait equals the covariance between offspring number and trait, divided by the mean offspring number, plus the offspring-weighted average of the within-family change in trait, also divided by the mean offspring number.
   equations:
@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1970 publication and the relation to Robertson’s secondary theorem await a check against the recorded works
-    - the claim that the identity carries no empirical content without a model for fitness and transmission needs an explicit citation in the philosophy of biology literature
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked 2026-11-27; the 1970 Nature paper was verified, and the relation to Robertson's 1966 secondary theorem was verified via named secondary accounts; bibliography keys for Robertson and for a biography of Price are now recorded (robertson1966, harman2010)
+    - checked 2026-11-27; the four-individual example, the imperfect-copying variant and the breeder's-equation numbers were recomputed and are correct
+    - the claim that the identity carries no empirical content without a model for fitness and transmission needs an explicit citation in the philosophy of biology literature, proposed to the bibliography owner
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +140,7 @@ offspring in the derivation below.
 ### The discovery
 
 George Price published the equation in 1970 while working on the evolution of altruism.
-He was not a trained biologist, having come to the subject from engineering and chemistry,
+He was not a trained biologist, having come to the subject from physical chemistry,
 and the equation was devised to separate the effect of helping relatives from the effect
 of being helped. Its generality was recognised afterwards: restricted versions had
 appeared in quantitative genetics, where the same covariance term is the secondary

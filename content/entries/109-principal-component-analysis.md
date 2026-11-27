@@ -21,29 +21,32 @@ expression:
 symbols:
   - symbol: X
     meaning: the n by p data matrix after each column has been centred by subtracting its mean
-    status: unverified
+    status: verified
   - symbol: S
     meaning: the p by p sample covariance matrix, equal to X transpose X divided by n minus one
-    status: unverified
+    status: verified
   - symbol: v_k
     meaning: the k-th eigenvector of S, a unit vector giving the k-th principal direction
-    status: unverified
+    status: verified
   - symbol: λ_k
     meaning: the eigenvalue belonging to v_k, equal to the sample variance of the data along that direction
-    status: unverified
+    status: verified
   - symbol: n, p
     meaning: the number of observations and the number of variables
-    status: unverified
+    status: verified
   - symbol: t_k
     meaning: the score vector X v_k, holding the coordinates of the observations along the k-th direction
-    status: unverified
+    status: verified
 connection: "a cloud of data points ↔ the eigenvectors of its covariance matrix"
 connections:
   - '103'
   - '108'
   - '107'
-sources: []
-status: draft
+sources:
+  - pearson1901
+  - hotelling1933
+  - hornjohnson2013
+status: editorial-review
 accessibility:
   spoken: The principal directions of a data set are the eigenvectors of its covariance matrix, and the variance along each direction is the matching eigenvalue.
   equations:
@@ -65,9 +68,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Pearson’s 1901 paper and Hotelling’s 1933 paper need to be checked before the discovery section is final
+    - checked in verification wave - Pearson 1901 (Philosophical Magazine, series 6, volume 2, pages 559-572) and Hotelling 1933 (Journal of Educational Psychology, volume 24, pages 417-441 and 498-520) were verified against the recorded works and secondary accounts; the variance-maximisation claims were verified against Horn and Johnson, Matrix Analysis, section 4.2 (Rayleigh-Ritz and Courant-Fischer); the worked arithmetic in the demonstration was recomputed independently
     - the statistical reading needs review by a statistician, since the entry proves a theorem about a matrix and not a claim about a population
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,8 +141,11 @@ plane of closest fit to a system of points in many dimensions. Harold Hotelling
 gave it the form and the name used now in 1933, in a paper on analysing a
 complex of statistical variables. The same construction appears in probability
 as the Karhunen–Loève expansion, and in numerical analysis as the singular value
-decomposition of the data matrix, which is how it is computed. This passage is **unverified for publication**: the attributions are standard,
-but the recorded works have not yet been checked against the dates.
+decomposition of the data matrix, which is how it is computed. The
+attributions were checked against the recorded works on 2026-11-27: Pearson’s
+1901 paper (Philosophical Magazine, series 6, volume 2, 559–572) and
+Hotelling’s 1933 paper (Journal of Educational Psychology 24, 417–441 and
+498–520) match the dates stated here.
 
 What changed after 1933 was not the mathematics but the cost. The method became
 routine when data sets with thousands of columns became routine.

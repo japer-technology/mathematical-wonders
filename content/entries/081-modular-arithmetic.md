@@ -19,29 +19,30 @@ expression:
 symbols:
   - symbol: a
     meaning: an integer whose residue is under discussion
-    status: unverified
+    status: verified
   - symbol: b
     meaning: a second integer, congruent to a exactly when n divides a minus b
-    status: unverified
+    status: verified
   - symbol: n
     meaning: the modulus, a positive integer that fixes the congruence
-    status: unverified
+    status: verified
   - symbol: k
     meaning: the integer witness in the equation a minus b equals k times n
-    status: unverified
+    status: verified
   - symbol: u, v
     meaning: a second pair of integers used to show that congruent inputs give congruent outputs
-    status: unverified
+    status: verified
   - symbol: ℤ/nℤ
     meaning: the ring of residue classes modulo n, with addition and multiplication inherited from the integers
-    status: unverified
+    status: verified
 connection: "a remainder on division ↔ a finite ring in which arithmetic still works"
 connections:
   - '084'
   - '082'
   - '096'
-sources: []
-status: draft
+sources:
+  - gauss1801
+status: editorial-review
 accessibility:
   spoken: A is congruent to b modulo n, which means that n divides the difference a minus b.
   equations:
@@ -65,9 +66,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the congruence notation to the Disquisitiones of 1801 needs its recorded source checked
-    - the ISBN-10 check-digit weights and its error-detecting claims need a standards reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in verification wave - the congruence notation, its reflexivity and transitivity, the residue classes and the compatibility of addition and multiplication were verified against the Clarke translation of the Disquisitiones Arithmeticae (articles 1-8); the worked arithmetic in the demonstration was recomputed independently
+    - the ISBN-10 check-digit claim is correct as mathematics (the weights one through ten are all coprime to eleven, and adjacent weights differ by one) but still lacks a standards reference in research/references.bib
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

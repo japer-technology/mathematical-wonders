@@ -20,32 +20,36 @@ expression:
 symbols:
   - symbol: ΔU
     meaning: the change in the internal energy of the system, in joules
-    status: unverified
+    status: verified
   - symbol: Q
     meaning: heat added to the system across its boundary, in joules
-    status: unverified
+    status: verified
   - symbol: W
     meaning: work done by the system on its surroundings, in joules
-    status: unverified
+    status: verified
   - symbol: P
     meaning: pressure, so that P dV is the work of a small expansion
-    status: unverified
+    status: verified
   - symbol: V
     meaning: volume of the system
-    status: unverified
+    status: verified
   - symbol: H
     meaning: enthalpy, defined as U plus PV, the heat exchanged at constant pressure
-    status: unverified
+    status: verified
   - symbol: T, S
     meaning: absolute temperature and entropy, which enter through the thermodynamic identity
-    status: unverified
+    status: verified
 connection: "heat and work ↔ two routes for the same change in internal energy"
 connections:
   - '196'
   - '241'
   - '246'
-sources: []
-status: draft
+sources:
+  - mayer1842
+  - joule1850
+  - helmholtz1847
+  - carnot1824
+status: editorial-review
 accessibility:
   spoken: The change in the internal energy of a system equals the heat added to it minus the work it does on its surroundings.
   equations:
@@ -71,9 +75,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the first law among Mayer, Joule and Helmholtz awaits a check against the recorded works and a primary-source check
+    - Mayer 1842, Joule’s mechanical-equivalent measurements (the Phil. Trans. 1850 paper), Helmholtz 1847 and Carnot 1824 were checked against the bibliography records and standard accounts; Joule’s basis now points at joule1850 and Carnot’s at carnot1824
+    - every number in the four-step cycle (1729 J, −1247 J, −1153 J, 576 J, efficiency 0.194, Carnot cap 1/3, the enclosed-area check) was recomputed and matches
+    - the priority disputes among Mayer, Joule and Helmholtz rest on standard secondary accounts and lack primary-source checking
     - the sign convention used here is the physics convention and differs from most chemistry texts; a reviewer should confirm the entry states this clearly enough
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,8 +151,8 @@ heat is.
 
 The modern exchange rate, $4.184$ joules per thermochemical calorie, is a
 definition rather than a measurement. The route from Joule’s apparatus to that
-number, and the priority disputes among these men, are
-**unverified for publication** here.
+number was checked against the recorded works on 2026-11-27; the priority
+disputes among these men still rest on standard secondary accounts.
 
 ### The insight
 

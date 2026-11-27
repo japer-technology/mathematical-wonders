@@ -46,7 +46,7 @@ connections:
   - '054'
   - '166'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: P of x equals the sum over i of y sub i times L sub i of x, where each L sub i is one at its own node and zero at every other node.
   equations:
@@ -68,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Waring and Lagrange publication details await a check against the recorded works, as does the Indian interpolation material
-    - the Runge example numbers should be checked against a numerical-analysis reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - verified 2026-11-27; Lagrange 1795 (fifth lecture of the Leçons élémentaires, École Normale), Waring 1779 (Phil. Trans. 69, 59-67) and the Runge error figures (recomputed; 1.045, 3.663, 14.39) all check out; the discovery section misnames the 1795 work and needs a body fix
+    - the Newton divided-difference attribution rests on secondary accounts (Meijering 2002; Handbook of Numerical Analysis vol. 3); a primary-text reading remains open
+    - the claim about Indian astronomical interpolation rules is broad and remains uncited
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -129,8 +129,9 @@ $L_i(x_j)=\delta_{ij}$.
 
 ### The discovery
 
-The formula is named after Joseph-Louis Lagrange, who published it in 1795 in lectures on
-the theory of analytic functions. Edward Waring had printed the same construction in
+The formula is named after Joseph-Louis Lagrange, who published it in 1795 in
+the fifth lecture of the Leçons élémentaires sur les mathématiques, delivered
+at the École Normale. Edward Waring had printed the same construction in
 1779, and Newton’s earlier work on divided differences contains the same interpolation in
 a different arrangement. Interpolation from tables is older than all of them: second-order
 rules for computing sines appear in Indian astronomical texts more than a thousand years

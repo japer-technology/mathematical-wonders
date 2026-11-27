@@ -36,7 +36,7 @@ connections:
   - '035'
   - '042'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The square of one side of a triangle equals the sum of the squares of the other two sides, minus twice their product times the cosine of the angle between them.
   equations:
@@ -58,9 +58,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the correspondence between Euclid II.12 and II.13 and the modern algebraic form needs primary-source checking
-    - the numerical examples are quoted to four decimal places and need independent verification
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - verified 2026-11-27; Euclid II.12 and II.13 state the obtuse and acute cases, and every demonstration number (6.2450, 10.4403, 104.48 degrees and the coordinate checks) was recomputed and is correct
+    - the Islamic-tradition transmission claim in the discovery section is general and remains uncited
+    - the dating of Euclid (c. 300 BCE) is the conventional attribution recorded in the bibliography, not independently established
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

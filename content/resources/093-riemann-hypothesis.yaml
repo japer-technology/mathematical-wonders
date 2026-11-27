@@ -27,19 +27,19 @@ claims:
   - id: c1
     text: every non-trivial zero of the zeta function has real part one half
     kind: conjecture
-    scope: the Riemann zeta function; stated in 1859 and still open
-    basis: unverified
+    scope: the Riemann zeta function; stated in 1859 and still open; Riemann’s paper states it for the roots of xi of t (very probably all roots are real), equivalent to real part one half for the nontrivial zeros
+    basis: riemann1859
     status: attributed
   - id: c2
     text: the prime number theorem was proved without the hypothesis
     kind: theorem
-    scope: 1896, by two independent arguments
-    basis: unverified
+    scope: 1896, by two independent arguments (Hadamard and de la Vallee Poussin), neither of which used the hypothesis
+    basis: hadamard1896
     status: attested
   - id: c3
     text: the hypothesis controls the size of the error in the prime counting function
     kind: theorem
-    scope: conditional on the hypothesis; the error bound follows from it
+    scope: conditional on the hypothesis; the error bound follows from it; the von Koch 1901 equivalence, for which no source is recorded in the bibliography yet
     basis: unverified
     status: attested
 

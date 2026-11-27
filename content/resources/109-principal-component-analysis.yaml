@@ -32,31 +32,31 @@ claims:
   - id: c1
     text: the directions of greatest variance are the eigenvectors of the covariance matrix, and the variance along each is the matching eigenvalue
     kind: theorem
-    scope: the sample covariance matrix of a centred data matrix; it is a theorem, not a modelling assumption
-    basis: unverified
+    scope: the sample covariance matrix of a centred data matrix; it is a theorem, not a modelling assumption; the direction of greatest projected variance is the top eigenvector by Rayleigh-Ritz, Horn and Johnson, section 4.2
+    basis: hornjohnson2013
     status: attested
   - id: c2
     text: the covariance matrix is X transpose X over n minus one, of size p by p and symmetric
     kind: definition
-    scope: each column is centred by subtracting its mean before the matrix is formed
+    scope: each column is centred by subtracting its mean before the matrix is formed; the sample covariance definition is standard statistics, verified by recomputation only; the sample covariance definition is standard statistics, verified by recomputation only
     basis: unverified
     status: attested
   - id: c3
     text: the components are ordered because each is the maximum of the projected variance subject to unit length
     kind: theorem
-    scope: the variational argument, with a Lagrange multiplier giving the eigenvalue equation
-    basis: unverified
+    scope: the variational argument, with a Lagrange multiplier giving the eigenvalue equation; the ordered maxima are the Courant-Fischer characterisation, Horn and Johnson, section 4.2
+    basis: hornjohnson2013
     status: attested
   - id: c4
     text: the ratio of the first k eigenvalues to the trace is the fraction of variance carried by the first k components
     kind: theorem
-    scope: the trace of the covariance matrix is the total variance
-    basis: unverified
+    scope: the trace of the covariance matrix is the total variance; the trace equals the sum of the eigenvalues (Horn and Johnson 1.2.12) and the fraction follows by recomputation
+    basis: hornjohnson2013
     status: attested
   - id: c5
     text: rescaling the columns changes the eigenvectors, so variables in different units can be dominated by the largest numerical spread
     kind: theorem
-    scope: the method measures variance in the units the columns happen to carry
+    scope: the method measures variance in the units the columns happen to carry; rescaling by a diagonal matrix changes the eigenvectors in general, verified by recomputation only; rescaling by a diagonal matrix changes the eigenvectors in general, verified by recomputation only
     basis: unverified
     status: attested
 

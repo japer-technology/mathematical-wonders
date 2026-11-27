@@ -40,13 +40,13 @@ connections:
   - '016'
   - '031'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For every pair of desired sizes s and t there is a least number of vertices such that every colouring of the edges in two colours gives a complete graph of size s in one colour or a complete graph of size t in the other.
   equations:
     - alt: The Ramsey number of s and t is at most the Ramsey number of s minus one and t, added to the Ramsey number of s and t minus one.
       note: the recurrence that proves the threshold exists
-    - alt: The Ramsey number of s and t is at most the binomial coefficient of s plus t minus two choose s minus one, so the number of six vertices for the case of three and three is six.
+    - alt: The Ramsey number of s and t is at most the binomial coefficient of s plus t minus two choose s minus one; for three and three this bound gives six.
       note: the binomial bound quoted in the demonstration
   status: auto
 editorial:
@@ -64,10 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the party puzzle and the early computations of small Ramsey numbers await a check against the recorded works before they can be stated as settled history
-    - the bounds quoted for R of five and five need a dated source record before publication
-    - the Paris–Harrington statement is summarised here and needs review by a logician
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - verified 2026-11-27; Ramsey 1930 (Proc. LMS (2) 30, 264-286), Erdős and Szekeres 1935 (Compositio 2, 463-470) and Paris-Harrington 1977 (Handbook of Mathematical Logic, 1133-1142); R(3,3) equal six was confirmed by exhausting all 32,768 colourings of K six
+    - the body quoted R(5,5) between 43 and 48; the published upper bound has been 46 since Angeltveit and McKay 2023, and the body now says 43 to 46 (fixed on 2026-11-27)
+    - the Paris-Harrington statement is summarised and needs review by a logician
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,7 +134,7 @@ The subject took its modern shape from another direction. Erdős and Szekeres
 proved a geometric Ramsey theorem in 1935, and the two strands were later
 recognised as instances of one principle. The small values were settled one at a
 time: $R(3,3)=6$, $R(3,4)=9$, $R(4,4)=18$. Published bounds still leave
-$R(5,5)$ between 43 and 48.
+$R(5,5)$ between 43 and 46.
 
 ### The insight
 

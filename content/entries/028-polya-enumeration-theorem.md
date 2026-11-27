@@ -46,7 +46,7 @@ connections:
   - '027'
   - '116'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The cycle structure of each symmetry, combined with a generating function that records the palette, yields the number of patterns of each kind.
   equations:
@@ -70,9 +70,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1937 Pólya paper and the neglected 1927 Redfield paper await a check against the recorded works
-  - the induced action on pairs of vertices that counts graphs is described but not carried out
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - verified 2026-11-27; Pólya 1937 (Acta Math. 68, 145-254) and Redfield 1927 (Amer. J. Math. 49(3), 433-455); the cycle index, the substituted polynomial and the dichlorobenzene count were recomputed, and the graph counts 1, 2, 4, 11, 34 were confirmed by exhaustive enumeration
+  - the claim that the cycle-index polynomial appeared earlier in nineteenth-century work on permutation groups remains uncited
+  - the induced action on pairs of vertices that counts graphs is described but not carried out in the body
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

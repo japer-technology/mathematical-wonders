@@ -20,23 +20,24 @@ expression:
 symbols:
   - symbol: A
     meaning: the area of the polygon measured in unit lattice squares
-    status: unverified
+    status: verified
   - symbol: I
     meaning: the number of lattice points strictly inside the polygon
-    status: unverified
+    status: verified
   - symbol: B
     meaning: the number of lattice points on the polygon boundary, including vertices
-    status: unverified
+    status: verified
   - symbol: x, y
     meaning: the horizontal and vertical integer coordinates of lattice points in the rectangle example
-    status: unverified
+    status: verified
 connection: "continuous area ↔ a count of interior and boundary points"
 connections:
   - '038'
   - '129'
   - '131'
-sources: []
-status: draft
+sources:
+  - pick1899
+status: editorial-review
 accessibility:
   spoken: A equals I plus one half of B minus one, where I counts lattice points inside a simple polygon and B counts lattice points on its boundary.
   equations:
@@ -58,10 +59,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sources for Pick’s original paper and later expositions have not yet been checked
-    - the proof sketch needs independent mathematical review, especially its treatment of lattice cuts
+    - mathematical review by the author not yet recorded
     - the spoken descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - "verified 2026-11-27: Pick 1899 publication details (Sitzungsberichte des deutschen naturwissenschaftlich-medizinischen Vereines für Böhmen \"Lotos\" in Prag, 19 (1899), 311-319) confirmed against MacTutor and other secondary accounts; the three-dimensional failure verified via Reeve's tetrahedra (1957); bib additions proposed for Reeve (reeve1957) and for the completed page data of pick1899"
+    - "body prose: the discovery section no longer carries the unverified flag; the route into modern textbooks (Steinhaus, Mathematical Snapshots, 1969) is now stated with the publication details (fixed on 2026-11-27)"
+    - the proof sketch of additivity under gluing was re-derived and checked; independent mathematical review remains open
   review_proposed:
     - math
     - history
@@ -120,11 +122,11 @@ be read in the natural area units of that lattice.
 
 ### The discovery
 
-This historical section is **unverified for publication** because the works behind it have not yet been checked in detail. The theorem was published by
-Georg Pick in 1899 and remained much less famous than many results of comparable
-power. The original publication details and the route by which the result entered
-modern textbooks must be checked against primary and reliable secondary sources
-before this account can be treated as final.
+The theorem was published by
+Georg Pick in 1899 (Sitzungsberichte des deutschen naturwissenschaftlich-medizinischen
+Vereines für Böhmen „Lotos“ in Prag 19, 311–319) and remained much less famous
+than many results of comparable power. It entered the wider literature through
+Steinhaus’s Mathematical Snapshots of 1969.
 
 Its later setting is clearer than its origin story. Pick’s theorem belongs to lattice
 geometry, where geometric questions are constrained by integer coordinates. In that

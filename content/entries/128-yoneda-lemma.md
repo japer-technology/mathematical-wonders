@@ -42,8 +42,9 @@ connections:
   - '113'
   - '119'
   - '126'
-sources: []
-status: draft
+sources:
+- yoneda1954
+status: editorial-review
 accessibility:
   spoken: The Yoneda lemma says that an object in a category is determined, up to isomorphism, by the natural pattern of maps between it and every other object.
   status: auto
@@ -62,10 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary and secondary historical sources on Yoneda’s formulation and category theory have not yet been checked
+    - "wave 4 verification (2026-11-27): Mac Lane's note in Categories for the Working Mathematician and his Mathematica Japonica obituary of Yoneda were consulted (secondary accounts); the lemma was named by Mac Lane after Yoneda explained it in 1954, and the 1954 paper carries the module-theoretic form; Yoneda's paper itself was not read page by page"
     - an independent category-theory review is required for the covariant and contravariant terminology
     - the spoken description needs review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

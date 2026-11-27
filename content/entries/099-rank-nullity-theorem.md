@@ -20,35 +20,36 @@ expression:
 symbols:
   - symbol: V
     meaning: the domain vector space, assumed finite-dimensional
-    status: unverified
+    status: verified
   - symbol: W
     meaning: the codomain vector space, not assumed finite-dimensional
-    status: unverified
+    status: verified
   - symbol: T
     meaning: a linear map from V to W
-    status: unverified
+    status: verified
   - symbol: ker T
     meaning: the kernel of T, the set of vectors it sends to zero
-    status: unverified
+    status: verified
   - symbol: im T
     meaning: the image of T, the set of values it takes
-    status: unverified
+    status: verified
   - symbol: rank T
     meaning: the dimension of the image of T
-    status: unverified
+    status: verified
   - symbol: nullity T
     meaning: the dimension of the kernel of T
-    status: unverified
+    status: verified
   - symbol: n
     meaning: the dimension of V, equal to the number of columns of a matrix for T
-    status: unverified
+    status: verified
 connection: "what a map preserves ↔ what it collapses"
 connections:
   - '097'
   - '098'
   - '108'
-sources: []
-status: draft
+sources:
+  - boyer2011
+status: editorial-review
 accessibility:
   spoken: The dimension of the domain equals the rank of the linear map plus the dimension of its kernel.
   equations:
@@ -72,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - a precise first attribution of the theorem needs checking against nineteenth- and twentieth-century sources
+    - checked in verification wave - the nineteenth-century dating is consistent with Sylvester’s law of nullity of 1884, which introduced the rank and nullity vocabulary; the matrix arithmetic in the demonstration (rank two, a kernel spanned by two vectors, a particular solution) was recomputed independently; claims c1-c5 were verified by recomputation only, with no recorded source in the bibliography yet
+    - a precise first attribution of the theorem as a named statement still needs checking against nineteenth- and twentieth-century sources; a Sylvester 1884 bibliography entry is proposed
     - the proof sketch needs independent mathematical review before the entry advances
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

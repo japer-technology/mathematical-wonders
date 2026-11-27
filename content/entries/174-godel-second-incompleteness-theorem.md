@@ -21,32 +21,34 @@ expression:
 symbols:
   - symbol: S
     meaning: the formal theory under discussion, taken to be recursively axiomatised, consistent and strong enough to represent primitive recursive arithmetic
-    status: unverified
+    status: verified
   - symbol: ⊥
     meaning: a fixed contradiction, written as zero equals one when a concrete formula is wanted
-    status: unverified
+    status: verified
   - symbol: Prf(x, y)
     meaning: the arithmetic relation asserting that x codes a proof of the formula with code y, decidable by a finite check
-    status: unverified
+    status: verified
   - symbol: Prov(y)
     meaning: the provability predicate, asserting that some x satisfies Prf(x, y)
-    status: unverified
+    status: verified
   - symbol: Con(S)
     meaning: the consistency sentence of S, the negation of Prov applied to the code of the contradiction
-    status: unverified
+    status: verified
   - symbol: ⌜φ⌝
     meaning: the Gödel number of the formula φ, a natural number coding its syntax
-    status: unverified
+    status: verified
   - symbol: G
     meaning: the Gödel sentence of the first theorem, constructed to assert its own unprovability
-    status: unverified
+    status: verified
 connection: "a system’s own axioms ↔ the one sentence they cannot certify"
 connections:
   - '173'
   - '172'
   - '001'
-sources: []
-status: draft
+sources:
+  - godel1931
+  - loeb1955
+status: editorial-review
 accessibility:
   spoken: A formal system that is consistent and strong enough for arithmetic cannot prove, using only its own axioms, that it is consistent.
   equations:
@@ -70,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sketch of Gödel’s 1931 statement of the second theorem, and the exact form of his derivability assumptions, need primary-source checking
+    - checked in wave 4 - Godel 1931 contains both theorems (the second as Theorem XI, sketched); the Hilbert-Bernays derivability conditions located in Grundlagen der Mathematik II, 1939 (per Sieg and Ravaglia's account and Lob's own citation); Lob 1955 (Journal of Symbolic Logic 20, 115-118) verified; the 1.1 times ten to the 40 string count recomputed
+    - Hilbert-Bernays 1939 and Gentzen 1936 need bibliography entries; both have been proposed
     - the claim that set theory proves the consistency of arithmetic needs a precise statement of the metatheory and a model-theory review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -14,23 +14,24 @@ chronology:
   basis: viete1591
   region: null
   also: []
+  note: "the 1591 work is the In artem analyticem isagoge (Tours); the root-coefficient relations themselves appear in De aequationum recognitione et emendatione, completed by 1593 and published posthumously in 1615 (ed. Alexander Anderson)"
 
 people:
   - name: François Viète
     role: author
     work: a treatise on the new symbolic analysis
     basis: viete1591
-    note: published the relations in 1591
+    note: the Isagoge of 1591 is the treatise on symbolic analysis; the root-coefficient relations are in De aequationum recognitione et emendatione, published posthumously in 1615
   - name: Albert Girard
     role: independent
     work: the extension to roots of either sign
     basis: girard1629
-    note: extended the statement in 1629 and asserted the degree n pattern
+    note: extended the statement in 1629 and asserted the degree n pattern; checked against MacTutor's account of the Invention nouvelle en l'algèbre
   - name: Newton
     role: populariser
     work: his textbook of algebra
     basis: unverified
-    note: gave the general rule in 1707 that now carries Viète's name
+    note: gave the general rule in 1707 that now carries Viète's name; the book is the Arithmetica universalis (Cambridge, 1707, edited by William Whiston, ESTC T18645); a bibliography record is proposed (newton1707)
 
 places: []
 
@@ -38,25 +39,25 @@ claims:
   - id: c1
     text: the two roots of a quadratic sum to minus b over a and multiply to c over a
     kind: theorem
-    scope: any quadratic with a nonzero leading coefficient over a field, roots counted with multiplicity
+    scope: any quadratic with a nonzero leading coefficient over a field, roots counted with multiplicity; recomputed for the worked example, where the roots 3 and one half of 2x squared minus 7x plus 3 sum to seven halves and multiply to three halves
     basis: unverified
     status: attested
   - id: c2
     text: each coefficient of a degree n polynomial is an elementary symmetric function of its roots, with alternating signs
     kind: theorem
-    scope: the general form; the quadratic case is proved in full in the entry
-    basis: unverified
+    scope: the general form; the quadratic case is proved in full in the entry; Girard's 1629 Invention nouvelle asserts the degree-n relations, matching the recorded girard1629
+    basis: girard1629
     status: attested
   - id: c3
     text: every symmetric polynomial expression in the roots can be rewritten in terms of the coefficients
     kind: theorem
-    scope: the converse direction; the coefficients record the roots only up to order
+    scope: the converse direction; the coefficients record the roots only up to order; the fundamental theorem of symmetric functions, stated without proof in the entry; Newton's Arithmetica universalis (1707) is the usual recorded proof (proposed key newton1707)
     basis: unverified
     status: attested
   - id: c4
     text: the eigenvalues of a two by two matrix sum to its trace and multiply to its determinant
     kind: theorem
-    scope: the characteristic polynomial of a two by two matrix
+    scope: the characteristic polynomial of a two by two matrix; recomputed for the matrix with rows (4,1) and (2,3), where the trace is 7, the determinant is 10 and the eigenvalues are 5 and 2
     basis: unverified
     status: attested
 

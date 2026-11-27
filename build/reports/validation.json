@@ -777,7 +777,7 @@
     {
       "level": "note",
       "rule": "notation.review",
-      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged",
+      "message": "notation conversion is medium: formalised here as the standard statement; the imported source string is kept unchanged; the displayed form matches the theorem and the body; Im chi is the stan",
       "where": "248"
     },
     {

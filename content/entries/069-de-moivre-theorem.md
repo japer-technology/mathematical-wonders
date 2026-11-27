@@ -19,26 +19,28 @@ expression:
 symbols:
   - symbol: θ
     meaning: a real angle in radians, the argument of the unit complex number on the left
-    status: unverified
+    status: verified
   - symbol: n
     meaning: an integer exponent, positive on the main statement and allowed to be zero or negative
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with square equal to minus one
-    status: unverified
+    status: verified
   - symbol: cos θ, sin θ
     meaning: the horizontal and vertical coordinates of the point of the unit circle at angle theta
-    status: unverified
+    status: verified
   - symbol: cos nθ, sin nθ
     meaning: those coordinates after the angle has been multiplied by n
-    status: unverified
+    status: verified
 connection: "raising to a power ↔ multiplying an angle"
 connections:
   - '041'
   - '066'
   - '070'
-sources: []
-status: draft
+sources:
+- demoivre1707
+- demoivre1730
+status: editorial-review
 accessibility:
   spoken: The quantity cosine theta plus i sine theta, raised to the power n, equals cosine n theta plus i sine n theta.
   equations:
@@ -62,10 +64,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1707 and 1730 publication details and the attribution to De Moivre need checking against primary sources
-  - the Chebyshev approximation remark needs a numerical-analysis review to confirm the error-spreading claim
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - mathematical review by the author not yet recorded
+  - the Chebyshev approximation remark needs a numerical-analysis review to confirm the error-spreading claim; the equioscillation property is the standard account
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: the 1707 note (Philosophical Transactions 25, no. 309, 2368-2371) and the 1730 Miscellanea Analytica (Lemma 1) confirmed against secondary accounts (Encyclopedia of Mathematics; Fraser, CMS 2008); bib addition proposed to complete the volume and page data for demoivre1707"
   review_proposed:
   - math
   - history

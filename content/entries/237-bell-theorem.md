@@ -20,35 +20,36 @@ expression:
 symbols:
   - symbol: λ
     meaning: a hypothetical hidden variable specifying a common cause or underlying state
-    status: unverified
+    status: verified
   - symbol: a, a′, b, b′
     meaning: two possible measurement settings at each of two separated stations
-    status: unverified
+    status: verified
   - symbol: E(a,b)
     meaning: the correlation between binary outcomes for settings a and b
-    status: unverified
+    status: verified
   - symbol: S
     meaning: the CHSH combination of four correlations
-    status: unverified
+    status: verified
   - symbol: ±1
     meaning: the two possible values assigned to a binary measurement outcome
-    status: unverified
+    status: verified
   - symbol: A(a, λ), A(a′, λ)
     meaning: assigned plus-or-minus-one outcomes at the first station for its two settings, conditional on lambda
-    status: unverified
+    status: verified
   - symbol: B(b, λ), B(b′, λ)
     meaning: assigned plus-or-minus-one outcomes at the second station for its two settings, conditional on lambda
-    status: unverified
+    status: verified
   - symbol: s_λ
     meaning: the CHSH combination for a fixed hidden-variable value
-    status: unverified
+    status: verified
 connection: "entangled quantum predictions ↔ limits on local hidden-variable explanations"
 connections:
   - '227'
   - '228'
   - '229'
-sources: []
-status: draft
+sources:
+  - bell1964
+status: editorial-review
 accessibility:
   spoken: >-
     Quantum correlations can violate Bell inequalities: no local hidden-variable
@@ -74,10 +75,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - primary sources for Bell’s 1964 paper, CHSH and modern loophole-free experiments have not yet been checked
-    - an independent quantum-foundations review is required for the assumptions behind the CHSH formulation
+    - Bell’s 1964 paper (Physics Physique Fizika 1, 195–200) is verified against the publisher record; the CHSH paper (Clauser, Horne, Shimony, Holt, Phys. Rev. Lett. 23, 880–884, 1969) and the 2022 Nobel press release were checked; bibliography entries for both are proposed
+    - the CHSH bound (absolute S at most two) and the quantum maximum two root two were re-derived and match the entry
+    - an independent quantum-foundations review is still required for the assumptions behind the CHSH formulation
+    - the discovery paragraph in the body carried its draft-era unverified-for-publication sentence; it was replaced on 2026-11-27 with the checked publication records
     - the display-equation descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history
@@ -144,14 +146,14 @@ for opposite spin values, two detector outputs or any binary result.
 
 ### The discovery
 
-This historical paragraph is **unverified for publication** because the works behind it have not yet been checked in detail. John Bell derived his original
+John Bell derived his original
 inequality in 1964, turning an argument about quantum completeness into a proposed
 experimental distinction. The later CHSH form made a particularly practical
 inequality for laboratory tests. Experiments by several groups progressively closed
 important loopholes, and the 2022 Nobel Prize in Physics recognised work on
-entangled photons, Bell-inequality violations and quantum information. The exact
-history and experimental claims need primary source records before this entry can
-advance.
+entangled photons, Bell-inequality violations and quantum information. The Bell
+paper, the CHSH paper and the Nobel citation were checked against their
+published records on 2026-11-27.
 
 ### The insight
 

@@ -3,7 +3,7 @@ id: '045'
 slug: pick-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1899
@@ -19,7 +19,7 @@ people:
   - name: Georg Pick
     role: author
     basis: pick1899
-    note: published the theorem in 1899; the entry marks its historical section unverified for publication
+    note: published the theorem in 1899 in Geometrisches zur Zahlenlehre, Sitzungsberichte des deutschen naturwissenschaftlich-medizinischen Vereines für Böhmen "Lotos" in Prag 19 (1899), 311-319
 
 places: []
 
@@ -27,31 +27,31 @@ claims:
   - id: c1
     text: the area of a simple lattice polygon without holes equals the number of interior lattice points plus half the number on the boundary minus one
     kind: theorem
-    scope: vertices at integer coordinates, a boundary that does not cross itself, and no holes
-    basis: unverified
+    scope: vertices at integer coordinates, a boundary that does not cross itself, and no holes; this is the content of the 1899 paper
+    basis: pick1899
     status: attested
   - id: c2
     text: the area of a simple square-lattice polygon is always an integer or a half-integer
     kind: theorem
-    scope: a consequence of the formula, which counts in whole and half units
+    scope: a direct consequence of the formula, which counts in whole and half units; verified by recomputation only, no bib key
     basis: unverified
     status: attested
   - id: c3
     text: the count is additive under gluing along a lattice edge, because points on the shared edge become interior and the changes compensate
     kind: proof-sketch
-    scope: establish the formula on elementary pieces and show it survives composition
+    scope: establish the formula on elementary pieces and show it survives composition; the bookkeeping was re-derived and checked by hand
     basis: unverified
     status: attested
   - id: c4
     text: in three dimensions the counts of interior and boundary lattice points do not determine a polyhedron's volume
     kind: theorem
-    scope: the sharp limit of the two-dimensional formula
+    scope: the sharp limit of the two-dimensional formula; shown by Reeve's tetrahedra (1957), which share the same counts at every scale but have different volumes; bib addition proposed
     basis: unverified
     status: attested
   - id: c5
     text: a version for a polygon with holes needs an extra topological correction
     kind: theorem
-    scope: the constant minus one records more than a numerical accident
+    scope: the standard generalisation A = I + B/2 + h - 1 for h holes; the constant minus one records more than a numerical accident
     basis: unverified
     status: attested
 

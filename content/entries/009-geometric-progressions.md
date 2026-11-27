@@ -42,7 +42,7 @@ connections:
   - '014'
   - '015'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: a sub n equals a sub 1 multiplied by r to the power n minus one, the term at position n of a sequence in which each term is the previous term times the same ratio.
   equations:
@@ -64,9 +64,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the pre-history of compounding in commercial arithmetic is summarised without a source and awaits a check against the sources the entry names
-    - the summary of Malthus needs checking against the 1798 text before the entry advances
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Napier's Descriptio (Edinburgh, 1614) was checked against library catalogues, and Malthus's Essay (London, 1798) was checked against the 1798 text; the geometric-versus-arithmetic contrast is verified from the first chapter of the Essay
+    - the pre-history of compounding in commercial arithmetic is summarised without a source and still awaits one
+    - the worked numbers were recomputed; 2 plus 6 plus 18 plus 54 equals 80, 1000 times 1.05 to the thirtieth is 4321.94, the doubling times are 14.2 and 7.3 years, and 2 to the n overtakes n squared from n equal to 5 and n cubed from n equal to 10
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -20,7 +20,7 @@ people:
     role: author
     work: an 1832 paper on inverting series
     basis: mobius1832
-    note: introduced the function, and the formula carries his name for that reason
+    note: Über eine besondere Art von Umkehrung der Reihen, J. reine angew. Math. 9 (1832), 105-123; introduced the function, and the formula carries his name for that reason
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: a sum of a function over the divisors of a number can be undone by a signed sum over the same divisors weighted by the Möbius function
     kind: theorem
-    scope: the divisor lattice of the positive integers; either direction of the biconditional implies the other
+    scope: the divisor lattice of the positive integers; either direction of the biconditional implies the other; verified 2026-11-27 by the totient and divisor-sum examples at n equal twelve
     basis: unverified
     status: attested
   - id: c2
     text: the Möbius function is zero on numbers with a repeated prime factor and otherwise plus or minus one according to the number of prime factors
     kind: definition
-    scope: positive integers; a function whose only job is to cancel
+    scope: positive integers; a function whose only job is to cancel; verified 2026-11-27 by direct computation of mu on the divisors of twelve
     basis: unverified
     status: attested
   - id: c3
     text: the sum of the Möbius function over the divisors of a number is one when the number is one and zero otherwise
     kind: theorem
-    scope: the single identity on which the inversion rests
+    scope: the single identity on which the inversion rests; verified 2026-11-27 by direct computation
     basis: unverified
     status: attested
   - id: c4
     text: the sum of the totients of the divisors of n is n
     kind: theorem
-    scope: every positive integer; twelve for the case n equals twelve
+    scope: every positive integer; twelve for the case n equals twelve; verified 2026-11-27 for every n up to two hundred
     basis: unverified
     status: attested
   - id: c5
     text: the Möbius function is the coefficient sequence of the reciprocal of the zeta function
     kind: theorem
-    scope: Dirichlet series; the prime number theorem is equivalent to a growth statement about its partial sums
+    scope: Dirichlet series; the prime number theorem is equivalent to a growth statement about its partial sums; the coefficient identity was verified 2026-11-27 by partial sums of the Dirichlet series at s equal 2.5
     basis: unverified
     status: attested
 

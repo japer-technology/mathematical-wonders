@@ -3,7 +3,7 @@ id: '117'
 slug: class-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1897
@@ -14,12 +14,13 @@ chronology:
   basis: burnside1897
   region: null
   also: []
+  note: "verified against the 1897 first edition §26, which writes the order N as the sum of the sizes of the complete sets of conjugate operations (N = m1 + m2 + ... + ms)"
 
 people:
   - name: Burnside
     role: author
     work: the 1897 textbook
-    note: states the class equation, and used it in 1904 for the theorem now called the p to the a q to the b theorem
+    note: "states the class equation (§26 of the 1897 first edition, verified); his 1904 proof of the p^a q^b theorem used character theory, not the class equation (Burde's group theory notes; Lam, AMS Notices 1998); purely group-theoretic proofs came in the early 1970s"
     basis: burnside1897
 
 places: []
@@ -28,32 +29,32 @@ claims:
   - id: c1
     text: The order of a finite group is the size of its centre plus the sum of the indices of the centralisers of one representative from each non-central conjugacy class
     kind: theorem
-    scope: an identity among integers, asserting nothing beyond a partition into conjugacy classes
-    basis: unverified
+    scope: "verified against Burnside 1897 §26, which partitions the order N into the sizes of the complete sets of conjugate operations; the centraliser-index form is the same partition"
+    basis: burnside1897
     status: attested
   - id: c2
     text: Every term divides the order of the group, so in a group of prime-power order the centre has size divisible by the prime
     kind: theorem
-    scope: the reduction modulo the prime, resting on Lagrange's theorem for each index
+    scope: "verified by recomputation in wave 4: each index divides |G| by Lagrange; in a p-group every non-central class has index divisible by p, so |Z(G)| is congruent to |G| congruent to 0 modulo p"
     basis: unverified
     status: attested
   - id: c3
     text: Every group of prime-power order has a non-trivial centre
     kind: theorem
-    scope: the centre contains the identity, so a positive multiple of the prime is at least the prime
+    scope: "verified by recomputation in wave 4: the centre contains the identity, so |Z(G)| at least 1 and p dividing |Z(G)| forces |Z(G)| at least p; for 343 = 7 cubed the centre has size at least 7"
     basis: unverified
     status: attested
   - id: c4
     text: Every group of order p squared is abelian
     kind: theorem
-    scope: follows from the centre being non-trivial; the case of a centre of order p leads to a contradiction
+    scope: "verified by recomputation in wave 4: |Z| = p gives cyclic G/Z, which forces G abelian, contradicting |Z| = p; only |Z| = p squared remains"
     basis: unverified
     status: attested
   - id: c5
     text: The number of irreducible characters of a finite group over the complex numbers equals the number of conjugacy classes
     kind: theorem
-    scope: stated as the doorway into representation theory, and not proved here
-    basis: unverified
+    scope: "verified against Serre, Linear Representations of Finite Groups, §2.5 Theorem 7 (the number of irreducible representations up to isomorphism equals the number of classes)"
+    basis: serre1977
     status: attested
 
 facets:

@@ -40,7 +40,7 @@ connections:
   - '023'
   - 083
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'Summing a function over the divisors of a number can be undone: the original value is recovered by a signed sum over the same divisors, weighted by the Möbius function.'
   equations:
@@ -62,9 +62,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1832 Möbius paper and the priority of the totient relation await a check against the recorded works
-  - the equivalence between the prime number theorem and the growth of the partial sums of the Möbius function is stated without proof
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - verified 2026-11-27; the Möbius 1832 paper (Crelle 9, 105-123), the totient divisor sum, the inversion examples at n equal twelve and the Dirichlet-series identity were recomputed and match
+  - the equivalence between the prime number theorem and the growth of the partial sums of the Möbius function is stated without proof and remains basis unverified
+  - the historical priority of the totient divisor-sum relation is not checked against a primary text
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

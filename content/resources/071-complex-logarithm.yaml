@@ -3,7 +3,7 @@ id: '071'
 slug: complex-logarithm
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1851
@@ -13,18 +13,23 @@ chronology:
   status: attributed
   basis: riemann1851
   region: null
-  also: []
+  also:
+    - first: 1749
+      who: Leonhard Euler
+      basis: euler1749
+      status: attested
+      note: established that the logarithm of a negative or imaginary number is an infinite family, with an angle as its imaginary part; written 1749, printed 1751
 
 people:
   - name: Leonhard Euler
     role: author
     basis: euler1749
-    note: established in the middle of the eighteenth century that the logarithm of a negative or imaginary number is an infinite family, with an angle as its imaginary part
+    note: established in the middle of the eighteenth century that the logarithm of a negative or imaginary number is an infinite family, with an angle as its imaginary part; E807, written 1749, printed 1751
   - name: Bernhard Riemann
     role: author
     work: dissertation of 1851
     basis: riemann1851
-    note: replaced the plane by a surface spread over it, on which the logarithm becomes single-valued
+    note: replaced the plane by a surface spread over it, on which multi-valued functions become single-valued; the logarithm's infinite-sheeted surface is the standard example of that construction
 
 places: []
 
@@ -32,31 +37,31 @@ claims:
   - id: c1
     text: "the logarithm of a nonzero complex number is the natural logarithm of its modulus plus i times its argument plus two pi k"
     kind: definition
-    scope: "an integer k for each value; the formula defines a family, one member per whole turn"
-    basis: unverified
+    scope: "an integer k for each value; the formula defines a family, one member per whole turn; the infinite family of values was established by Euler (1749); the modern formula is a notational restatement"
+    basis: euler1749
     status: attested
   - id: c2
     text: "each member of the family is an exact logarithm, because exponentiating it returns the number"
     kind: theorem
-    scope: "since e to the power two pi i k equals one for every integer k"
+    scope: "since e to the power two pi i k equals one for every integer k; verified by recomputation"
     basis: unverified
     status: attested
   - id: c3
     text: "the rule that a logarithm of a product is the sum of the logarithms can fail by a multiple of two pi i"
     kind: theorem
-    scope: "principal values of minus one and i: the sum is three pi i over two while the product minus i has principal logarithm minus i pi over two"
+    scope: "principal values of minus one and i: the sum is three pi i over two while the product minus i has principal logarithm minus i pi over two; verified by recomputation"
     basis: unverified
     status: attested
   - id: c4
     text: "no continuous single-valued logarithm exists on the plane with the origin removed"
     kind: theorem
-    scope: "the integral of dz over z once around the unit circle is two pi i, not zero"
+    scope: "the integral of dz over z once around the unit circle is two pi i, not zero; the entry's argument was re-derived and checked"
     basis: unverified
     status: attested
   - id: c5
     text: "the ambiguity of the logarithm measures how many times a path goes round the origin"
     kind: theorem
-    scope: "the obstruction is countable and is the winding number of the path"
+    scope: "the obstruction is countable and is the winding number of the path; standard account, no bib key"
     basis: unverified
     status: attested
 

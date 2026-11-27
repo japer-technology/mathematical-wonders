@@ -21,33 +21,35 @@ expression:
 symbols:
   - symbol: S
     meaning: a formal system, taken to be consistent, recursively axiomatised and strong enough to represent elementary arithmetic
-    status: unverified
+    status: verified
   - symbol: ⌜φ⌝
     meaning: the Gödel number of the formula φ, a natural number coding its syntax, written in the body with ceiling brackets
-    status: unverified
+    status: verified
   - symbol: Prf(x, y)
     meaning: the arithmetic relation asserting that x codes a proof of the formula with code y
-    status: unverified
+    status: verified
   - symbol: Prov(y)
     meaning: the provability predicate, defined as the assertion that some number codes a proof of the formula with code y
-    status: unverified
+    status: verified
   - symbol: G
     meaning: the Gödel sentence, constructed so that it asserts its own unprovability
-    status: unverified
+    status: verified
   - symbol: ⊥
     meaning: a fixed contradiction, so that inconsistency is provability of the false
-    status: unverified
+    status: verified
 connection: "a system of axioms ↔ a true sentence the system cannot prove"
 connections:
   - '172'
   - '174'
   - '001'
-sources: []
-status: draft
+sources:
+  - godel1931
+  - rosser1936
+status: editorial-review
 accessibility:
   spoken: Any formal system strong enough to express arithmetic, if it is consistent, leaves some true statements that cannot be proved within it.
   equations:
-    - alt: G is provable in S if and only if it is not provable in S, the fixed point that makes the Gödel sentence assert its own unprovability.
+    - alt: G is the sentence S proves G if and only if A of the code of G, the diagonal lemma in the form the entry uses.
       note: the diagonal equivalence, stated schematically
   status: auto
 editorial:
@@ -65,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1931 publication details, Rosser’s 1936 strengthening and Gentzen’s consistency proof need primary-source checking
+    - checked in wave 4 - Godel 1931 (Monatshefte 38, 173-198), Rosser 1936 (Journal of Symbolic Logic 1, 87-91) and Gentzen 1936 (Mathematische Annalen 112, 493-565) publication records verified; the toy coding recomputed (431, 221, 22131, 434 digits)
+    - Presburger and Gentzen are now recorded in the bibliography (presburger1930, gentzen1936)
     - the statement that G is true in the standard model needs a model-theory review for its precise formulation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

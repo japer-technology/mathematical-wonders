@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: 'a local hidden-variable model must satisfy the CHSH inequality: the combination of four correlations has magnitude at most two'
     kind: theorem
-    scope: 'two separated stations, two settings each, binary outcomes, local causality and measurement independence'
+    scope: 'two separated stations, two settings each, binary outcomes, local causality and measurement independence; the CHSH form is due to Clauser, Horne, Shimony and Holt 1969 (Phys. Rev. Lett. 23, 880–884, verified; bibliography entry proposed)'
     basis: unverified
     status: attested
   - id: c2
     text: 'quantum mechanics predicts settings and entangled states for which the magnitude reaches two times the square root of two'
     kind: theorem
-    scope: 'a violation rules out the whole class of models used to derive the bound, not every completion of quantum theory'
+    scope: 'a violation rules out the whole class of models used to derive the bound, not every completion of quantum theory; the Tsirelson bound two root two was re-derived'
     basis: unverified
     status: attested
   - id: c3
     text: 'for a fixed hidden variable the CHSH combination is always plus or minus two, and averaging cannot enlarge it'
     kind: theorem
-    scope: 'the four prospective outcomes are each plus or minus one'
+    scope: 'the four prospective outcomes are each plus or minus one; recomputed, little s is plus or minus two for every lambda'
     basis: unverified
     status: attested
   - id: c4
     text: 'local here means local causality: conditional on the hidden variable, the joint outcome probability is a product of response probabilities, each depending only on its own setting'
     kind: definition
-    scope: 'measurement independence is the further assumption that the distribution of the hidden variable does not depend on the settings'
+    scope: 'measurement independence is the further assumption that the distribution of the hidden variable does not depend on the settings; standard local-causality factorisation, matching the CHSH assumptions'
     basis: unverified
     status: attested
   - id: c5
     text: 'experiments observe correlations that violate the inequality while the relevant loopholes are controlled'
     kind: empirical
-    scope: 'the 2022 Nobel Prize recognised work on entangled photons, Bell-inequality violations and quantum information'
+    scope: 'the 2022 Nobel Prize recognised work on entangled photons, Bell-inequality violations and quantum information; the Nobel press release of 4 October 2022 (Aspect, Clauser, Zeilinger) confirms this; bibliography entry proposed'
     basis: unverified
     status: attributed
 

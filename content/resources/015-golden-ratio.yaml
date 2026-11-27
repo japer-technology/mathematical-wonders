@@ -20,12 +20,12 @@ people:
     role: author
     work: Elements
     basis: euclid300bce
-    note: contains the division of a line in extreme and mean ratio, stated geometrically, without singling the ratio out as a named number
+    note: contains the division of a line in extreme and mean ratio, stated geometrically, without singling the ratio out as a named number; XIII.8 cuts the pentagon diagonals in that ratio
   - name: Pacioli
     role: author
     work: De divina proportione, printed in the early sixteenth century
     basis: pacioli1509
-    note: gave the ratio a theological reading that the mathematics does not require
+    note: gave the ratio a theological reading that the mathematics does not require; the Venice printing of 1509 by Paganino Paganini was checked
 
 places: []
 
@@ -33,31 +33,31 @@ claims:
   - id: c1
     text: phi is the positive root of x squared minus x minus one, and the same equation rearranged gives phi squared equals phi plus one
     kind: definition
-    scope: the positive root, because a ratio of lengths is positive; the negative root solves the equation but is not a ratio
+    scope: the positive root, because a ratio of lengths is positive; the negative root solves the equation but is not a ratio; recomputed, with phi equal to one plus root five over two, about 1.618034, and phi squared equal to phi plus one
     basis: unverified
     status: attested
   - id: c2
     text: phi is irrational, since a monic quadratic with integer coefficients has no rational root here
     kind: theorem
-    scope: the rational root theorem would allow only plus or minus one, and neither value is a root
+    scope: the rational root theorem would allow only plus or minus one, and neither value is a root; the argument was checked
     basis: unverified
     status: attested
   - id: c3
     text: phi is the fixed point of the map sending x to one plus one over x, and the derivative there has magnitude about nought point three eight two, which is why the iteration converges
     kind: theorem
-    scope: the contraction factor sets the rate at which each step reduces the error
+    scope: the contraction factor sets the rate at which each step reduces the error; recomputed, with the derivative at phi equal to minus one over phi squared, of magnitude about 0.381966
     basis: unverified
     status: attested
   - id: c4
     text: the ratio of the diagonal to the side of a regular pentagon is exactly phi
     kind: theorem
-    scope: the geometry of the regular pentagon, and the coordinates of the icosahedron and dodecahedron
-    basis: unverified
+    scope: the geometry of the regular pentagon, and the coordinates of the icosahedron and dodecahedron; Euclid XIII.8 cuts each diagonal in extreme and mean ratio with the greater segment equal to the side, and two times the cosine of 36 degrees equals phi, both checked
+    basis: euclid1908
     status: attested
   - id: c5
     text: claims that a particular building uses the ratio are measurement claims about the building, settled by measurement rather than by the algebra
     kind: empirical
-    scope: the cultural claims about architecture and beauty, which the algebra does not establish
+    scope: the cultural claims about architecture and beauty, which the algebra does not establish; an epistemic point about measurement, not a mathematical claim
     basis: unverified
     status: attested
 

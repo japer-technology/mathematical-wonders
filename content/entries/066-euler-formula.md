@@ -19,26 +19,28 @@ expression:
 symbols:
   - symbol: e
     meaning: the base of the natural exponential, about 2.71828, the number whose exponential is its own derivative
-    status: unverified
+    status: verified
   - symbol: i
     meaning: the imaginary unit, with square equal to minus one
-    status: unverified
+    status: verified
   - symbol: x
     meaning: a real exponent, an angle in radians and also an arc length on the unit circle
-    status: unverified
+    status: verified
   - symbol: cos x, sin x
     meaning: the cosine and sine of the angle x, the horizontal and vertical coordinates of a point on the unit circle
-    status: unverified
+    status: verified
   - symbol: E(x)
     meaning: the auxiliary product of e to the power i x with cosine x minus i sine x, used to prove the identity
-    status: unverified
+    status: verified
 connection: "growth at its own rate ↔ uniform motion round a circle"
 connections:
   - '067'
   - '068'
   - '167'
-sources: []
-status: draft
+sources:
+- euler1748
+- euler1749
+status: editorial-review
 accessibility:
   spoken: e to the power i x equals cosine x plus i sine x, so an imaginary exponent traces the unit circle.
   equations:
@@ -60,10 +62,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Leibniz and Bernoulli positions and the 1748 and 1749 publication dates need primary-source checking
+  - mathematical review by the author not yet recorded
   - the impedance and quantum examples are stated without derivation and need a physics review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: the formula located at section 138 of the Introductio (1748) via a facsimile of the first edition and its translations; the Leibniz and Bernoulli positions confirmed from Euler's own account (E807, written 1749, printed 1751); note that the body had said Euler expanded both sides as series; it now describes the section-138 argument through infinitesimal limits (fixed on 2026-11-27)"
   review_proposed:
   - math
   - history
@@ -133,7 +135,8 @@ many values, differing by multiples of $2\pi i$, and that the imaginary part is
 an angle.
 
 He published the identity in the *Introductio in analysin infinitorum* of 1748,
-expanding both sides as series and matching terms. The later shift was from
+deriving it in section 138 through the infinitesimal limit $(1+iv/j)^j$ and the
+multiple-angle formulas. The later shift was from
 identity to definition. When Cauchy and his contemporaries built complex analysis
 in the 1820s, $e^{iz}$ had to be defined for a complex variable before it could be
 compared with anything, and the series definition made the comparison automatic.

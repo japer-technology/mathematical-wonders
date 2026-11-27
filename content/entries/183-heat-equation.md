@@ -20,32 +20,35 @@ expression:
 symbols:
   - symbol: u
     meaning: the temperature, or another diffusing quantity, at position x and time t
-    status: unverified
+    status: verified
   - symbol: t
     meaning: time, the single independent variable that the equation is first order in
-    status: unverified
+    status: verified
   - symbol: x
     meaning: position in space, a vector in two or three dimensions and a single coordinate on a rod
-    status: unverified
+    status: verified
   - symbol: α
     meaning: the thermal diffusivity of the material, in square metres per second, assumed constant
-    status: unverified
+    status: verified
   - symbol: ∇²
     meaning: the Laplacian, the sum of the second partial derivatives in the spatial variables
-    status: unverified
+    status: verified
   - symbol: k
     meaning: the wavenumber of a sinusoidal temperature profile, in radians per metre
-    status: unverified
+    status: verified
   - symbol: L
     meaning: the length of the insulated rod in the worked example
-    status: unverified
+    status: verified
 connection: "local imbalance ↔ smoothing at a rate fixed by wavelength"
 connections:
   - '181'
   - '184'
   - '180'
-sources: []
-status: draft
+sources:
+  - fourier1822
+  - grattan1972
+  - einstein1905b
+status: editorial-review
 accessibility:
   spoken: The rate at which temperature changes at a point equals the thermal diffusivity multiplied by the Laplacian of the temperature field, which compares the point with its immediate neighbourhood.
   equations:
@@ -69,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the 1807 memoir and the 1822 book awaits a check against the recorded works and a check against Fourier’s own text
+    - checked in wave 4 - the 1807 memoir and the 1822 book verified (Fourier's own 1822 preface records the memoir handed to the Institut de France at the end of 1807; the book, Firmin Didot, Paris, 1822); the copper-rod arithmetic recomputed (decay rate 1.086 times ten to the minus 3 per second, time constant 921 seconds, half-life 638 seconds, amplitudes 0.521 and 0.074)
+    - the backward-equation claim needs a named parabolic-theory source
     - the decay times assume a constant diffusivity for copper, which holds only over a limited temperature range
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

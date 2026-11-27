@@ -3,7 +3,7 @@ id: '129'
 slug: euler-characteristic
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1700
@@ -14,12 +14,13 @@ chronology:
   basis: euler1758
   region: null
   also: []
+  note: "the formula was announced in a letter to Goldbach of 14 November 1750 and published in 1758 (Novi Commentarii 4, 109-140); first/last 1700 encodes century precision"
 
 people:
   - name: Leonhard Euler
     role: author
     basis: euler1758
-    note: the polyhedron formula is his; the publication history and the priority order remain unsettled
+    note: "E230 Elementa doctrinae solidorum, read 1750, published 1758 (Novi Commentarii 4, 109-140); Euler stated the formula there as Proposition 4 (S + H = A + 2) but could not prove it, and its publication history is tangled (Sandifer, How Euler Did It, June-July 2004)"
 
 places: []
 
@@ -27,31 +28,31 @@ claims:
   - id: c1
     text: for a convex polyhedron the alternating count of vertices, edges and faces is two
     kind: theorem
-    scope: a finite cell decomposition of a topological ball with no handle; a cube with a square tunnel bored through it gives zero
-    basis: unverified
+    scope: "verified against E230 (Elementa doctrinae solidorum, Novi Commentarii 4, 1758, 109-140), Proposition 4: the sum of solid angles and faces exceeds the number of edges by 2; the convex-polyhedron hypotheses are modern precision, and Euler himself overreached in places (Sandifer 2004)"
+    basis: euler1758
     status: attested
   - id: c2
     text: the alternating count is the same for every finite decomposition of the same space
     kind: theorem
-    scope: the value does not depend on how the space is cut into cells
+    scope: "the subdivision argument (vertex inserted on an edge, edge drawn across a face) was checked by recomputation in wave 4; full invariance for arbitrary decompositions is a twentieth-century homology theorem not separately cited here"
     basis: unverified
     status: attested
   - id: c3
     text: a closed orientable surface with a given number of handles has characteristic two minus twice that number
     kind: theorem
-    scope: the sphere gives two, the torus zero and the double torus minus two
+    scope: "recomputed in wave 4: g = 0 gives 2, g = 1 gives 0, g = 2 gives -2, matching the cell counts in the demonstration"
     basis: unverified
     status: attested
   - id: c4
     text: the count equals the number of connected pieces minus the number of independent loops plus the number of enclosed voids
     kind: theorem
-    scope: for a surface, where no count beyond the second can be nonzero
+    scope: "recomputed in wave 4: sphere 1 - 0 + 1 = 2, torus 1 - 2 + 1 = 0; the Betti-number reading is homology, not separately cited"
     basis: unverified
     status: attested
   - id: c5
     text: a simple connected planar graph has at most three times as many edges as vertices, minus six
     kind: theorem
-    scope: the complete graph on five vertices has ten edges against a bound of nine, so it cannot be drawn without crossings
+    scope: "recomputed in wave 4: 3F is at most 2E and V - E + F = 2 give E is at most 3V - 6; K5 has V = 5 and E = 10 against a bound of 9"
     basis: unverified
     status: attested
 

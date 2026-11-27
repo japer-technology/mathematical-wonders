@@ -48,8 +48,10 @@ connections:
 - '120'
 - '099'
 - '121'
-sources: []
-status: draft
+sources:
+- noether1927
+- waerden1930
+status: editorial-review
 accessibility:
   spoken: The quotient of a group by the kernel of a homomorphism is isomorphic to the image of that homomorphism, so the group modulo everything the map forgets is exactly what the map sees.
   equations:
@@ -77,9 +79,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution to Noether and the route through van der Waerden need checking against the primary papers
-  - the claim that the numbering of the isomorphism theorems varies between textbooks is stated from memory and needs a survey of editions
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - "wave 4 verification (2026-11-27): the attribution to Noether (1927, Math. Ann. 96, 26-61) and the route through van der Waerden's Moderne Algebra (1930) were checked against the Wikipedia account of the paper and the textbook (secondary); the primary texts were not read line by line"
+  - "the claim that the numbering of the isomorphism theorems varies between textbooks is confirmed by the Wikipedia comparison of van der Waerden and Durbin against other textbooks (secondary); a survey of editions remains open"
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

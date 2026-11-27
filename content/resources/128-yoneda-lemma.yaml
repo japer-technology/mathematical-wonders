@@ -3,7 +3,7 @@ id: '128'
 slug: yoneda-lemma
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1950
@@ -14,11 +14,12 @@ chronology:
   basis: yoneda1954
   region: null
   also: []
+  note: "the lemma was named by Mac Lane after Yoneda explained it to him in 1954 (Mac Lane's note in Categories for the Working Mathematician; Mac Lane's obituary of Yoneda, Mathematica Japonica); the 1954 paper (J. Fac. Sci. Univ. Tokyo, Sect. I, 7, 193-227) contains the lemma in module-theoretic form"
 
 people:
   - name: Nobuo Yoneda
     role: author
-    note: published the lemma bearing his name in the 1950s; exact dates and original wording are unverified
+    note: "published the lemma in module-theoretic form in the 1954 paper (J. Fac. Sci. Univ. Tokyo, Sect. I, 7, 193-227); the lemma was named by Mac Lane after Yoneda explained it to him in 1954, per Mac Lane's note in Categories for the Working Mathematician and his Mathematica Japonica obituary"
     basis: yoneda1954
 
 places: []
@@ -27,31 +28,31 @@ claims:
   - id: c1
     text: A natural transformation from the functor of maps out of an object is determined by its value at the identity map of that object
     kind: theorem
-    scope: the identity map is the single point at which the apparently global statement collapses to one local piece of data
-    basis: unverified
+    scope: "the lemma as named and dated rests on Mac Lane's note in Categories for the Working Mathematician (attributing it to Yoneda, citing the 1954 paper) and on the module-theoretic argument in the 1954 paper; the fully general set-valued form is Mac Lane's formulation (secondary accounts consulted)"
+    basis: yoneda1954
     status: attested
   - id: c2
     text: Natural transformations from the maps out of an object to a set-valued functor correspond naturally to the elements of that functor at the object
     kind: theorem
-    scope: the covariant form; the contravariant form is dual
-    basis: unverified
+    scope: "the covariant form; the bijection Nat(Hom(A,-),F) to F(A) sending a transformation to its value on the identity is verified by recomputation in wave 4; the print record of the general form is Mac Lane's formulation, with Yoneda's 1954 paper carrying the module-theoretic case"
+    basis: yoneda1954
     status: attested
   - id: c3
     text: Two objects that respond in the same natural way to every possible probe are isomorphic
     kind: theorem
-    scope: the complete functorial pattern is required, not one convenient list of maps
+    scope: "verified by recomputation in wave 4: a natural isomorphism of the Hom functors is induced by an isomorphism of the representing objects, which is the fully-faithfulness of the Yoneda embedding"
     basis: unverified
     status: attested
   - id: c4
     text: A category embeds fully faithfully into a larger category of set-valued functors, where objects are replaced by their full networks of maps
     kind: theorem
-    scope: the Yoneda embedding, and the lemma is the reason the embedding remembers the objects
+    scope: "the Yoneda embedding; verified by recomputation in wave 4 from c2 (applied to representable functors), no separate citation recorded"
     basis: unverified
     status: attested
   - id: c5
     text: In the category of sets, maps from a one-element set to a set correspond one to one with the elements of that set
     kind: theorem
-    scope: the small case used in the demonstration, where naturality forces a chosen element to be paired with itself
+    scope: "verified by recomputation in wave 4: a map from the one-point set is determined by the image of the point, and naturality forces the diagonal assignment x maps to (x,x) in the demonstration"
     basis: unverified
     status: attested
 

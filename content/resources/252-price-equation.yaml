@@ -3,7 +3,7 @@ id: '252'
 slug: price-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1970
@@ -27,25 +27,25 @@ claims:
   - id: c1
     text: the change in the mean trait equals the covariance between offspring number and trait divided by mean offspring number, plus the offspring-weighted average of the within-family change divided by mean offspring number
     kind: theorem
-    scope: an identity for any trait, any measure of reproductive success and any rule by which parents resemble their offspring
-    basis: unverified
+    scope: 'an identity for any trait, any measure of reproductive success and any rule by which parents resemble their offspring; verified against the paper''s record and a Royal Society theme-issue account quoting the equation'
+    basis: price1970
     status: attested
   - id: c2
     text: the first term is selection, large when individuals with more offspring also have more or less of the trait, and the second is transmission
     kind: definition
-    scope: the reading of the two terms, with no claim about which dominates
-    basis: unverified
+    scope: 'the reading of the two terms, with no claim about which dominates; the selection-versus-transmission decomposition is stated in the paper'
+    basis: price1970
     status: attested
   - id: c3
     text: the identity is not an approximation or a model but holds for any numbers, so it cannot be wrong and cannot by itself predict anything
     kind: theorem
-    scope: an accounting identity, whose content depends on the model supplied for fitness and transmission
+    scope: 'an accounting identity, whose content depends on the model supplied for fitness and transmission; the claim is a philosophical point and still needs a citation in the philosophy-of-biology literature'
     basis: unverified
     status: attested
   - id: c4
     text: with faithful transmission the change equals the covariance term alone, and with a linear regression of offspring on parent the total is h squared times the selection differential
     kind: model
-    scope: the breeder's equation, which requires the offspring trait to be a linear regression on the parental trait with slope h squared
+    scope: 'the breeder''s equation, which requires the offspring trait to be a linear regression on the parental trait with slope h squared; verified by recomputation, with the relation to Robertson''s secondary theorem noted in the discovery'
     basis: unverified
     status: attested
 

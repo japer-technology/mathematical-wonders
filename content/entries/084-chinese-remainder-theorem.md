@@ -20,29 +20,32 @@ expression:
 symbols:
   - symbol: x
     meaning: the unknown integer, determined modulo M rather than as an integer
-    status: unverified
+    status: verified
   - symbol: m_i
     meaning: the i-th modulus, a positive integer; the moduli are pairwise coprime
-    status: unverified
+    status: verified
   - symbol: a_i
     meaning: the prescribed remainder modulo the modulus m_i
-    status: unverified
+    status: verified
   - symbol: M
     meaning: the product of all the moduli
-    status: unverified
+    status: verified
   - symbol: M_i
     meaning: the cofactor M divided by m_i
-    status: unverified
+    status: verified
   - symbol: Φ
     meaning: the map from a residue modulo M to the tuple of its residues modulo each m_i
-    status: unverified
+    status: verified
 connection: "several remainders ↔ one integer modulo the product"
 connections:
   - '081'
   - '083'
   - '020'
-sources: []
-status: draft
+sources:
+  - gauss1801
+  - martzloff1997
+  - qin1247
+status: editorial-review
 accessibility:
   spoken: If x satisfies several congruences whose moduli are pairwise coprime, then x is determined uniquely modulo the product of those moduli.
   equations:
@@ -66,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date of the Sunzi Suanjing and the attribution of the general algorithm to Qin Jiushao need sinological sources
-    - the estimate that recombination is about four times faster for RSA decryption needs a measured reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - checked in verification wave - the Sunzi Suanjing example (remainders two, three and two modulo three, five and seven, with answer twenty-three) and the disputed third-to-fifth-century dating were verified against Martzloff 1997 and a secondary account of the dating debate; Qin Jiushao’s general algorithm of 1247 (Shushu jiuzhang) was verified; the pairwise-coprime theorem and the gcd compatibility condition were verified against Gauss, Disquisitiones Arithmeticae articles 32-36 (Clarke translation); the worked arithmetic was recomputed independently
+    - the estimate that recombination is about four times faster for RSA decryption still needs a measured reference
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

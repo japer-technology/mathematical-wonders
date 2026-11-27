@@ -20,32 +20,34 @@ expression:
 symbols:
   - symbol: f
     meaning: the numerator function, differentiable on a punctured neighbourhood of the point
-    status: unverified
+    status: verified
   - symbol: g
     meaning: the denominator function, differentiable and nonzero near the point but at the point itself
-    status: unverified
+    status: verified
   - symbol: a
     meaning: the point at which the two limits are taken
-    status: unverified
+    status: verified
   - symbol: x
     meaning: the variable approaching a, written x tends to a
-    status: unverified
+    status: verified
   - symbol: f′
     meaning: the derivative of the numerator, whose ratio to the derivative of the denominator is compared
-    status: unverified
+    status: verified
   - symbol: g′
     meaning: the derivative of the denominator, required to be nonzero near the point
-    status: unverified
+    status: verified
   - symbol: L
     meaning: the common limiting value, when it exists
-    status: unverified
+    status: verified
 connection: "two vanishing quantities ↔ the ratio of their rates"
 connections:
   - '049'
   - '053'
   - '054'
-sources: []
-status: draft
+sources:
+- lhopital1696
+- cauchy1823
+status: editorial-review
 accessibility:
   spoken: The limit of f over g equals the limit of f prime over g prime, provided both functions vanish or both grow without bound and the second limit exists.
   equations:
@@ -67,10 +69,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the terms of the 1694 arrangement between l’Hôpital and Johann Bernoulli, and the date of Cauchy’s proof, await a check against the recorded works
-  - the oscillation example in the demonstration needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - mathematical review by the author not yet recorded
   - spoken descriptions are machine-authored and need review by a screen-reader user
+  - "verified 2026-11-27: the 1694 arrangement (letter of 17 March 1694, a stipend of 300 livres) and the first appearance of the rule in Bernoulli's letter of 22 July 1694 confirmed via the published correspondence (Springer chapter; secondary account); Cauchy's proof located in the Addition of the 1823 Résumé des leçons (cauchy1823); bib addition proposed for the Bernoulli correspondence (spiess1955)"
+  - the oscillation example in the demonstration was re-derived and checked; independent mathematical review remains open
   review_proposed:
   - math
   - history
@@ -135,8 +137,9 @@ The rule is named for Guillaume de l’Hôpital, who published it in 1696 in
 Analyse des infiniment petits, the first textbook of the differential
 calculus. The mathematics was not his. Johann Bernoulli had been engaged by
 the Marquis in 1694 to supply mathematical discoveries in exchange for a
-stipend, and the rule appears in their correspondence; the book presents it
-without acknowledgement.
+stipend, and the rule appears in their correspondence; the book presents the
+rule itself without acknowledgement, though its preface does thank Leibniz and
+the Bernoullis in general terms.
 
 The attribution has been contested ever since, and the name “Bernoulli’s rule”
 is used in some countries. Cauchy gave a rigorous proof in the 1820s using the

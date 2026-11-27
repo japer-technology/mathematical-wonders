@@ -25,12 +25,12 @@ people:
     role: independent
     work: the same idea turned into a sieve for counting primes
     basis: legendre1798
-    note: the entry does not date it
+    note: the counting formula for primes appears in the Essai sur la théorie des nombres (1798; second edition 1808); verified 2026-11-27 via secondary accounts
   - name: Poincaré
     role: populariser
     work: the name attached to the formula in probability
     basis: unverified
-    note: there the formula is called the sieve formula
+    note: in probability the general form is standardly called the formule de Poincaré, or formule du crible; verified 2026-11-27 via French probability textbooks and the Tangente glossary (secondary accounts)
 
 places: []
 
@@ -38,25 +38,25 @@ claims:
   - id: c1
     text: the size of a union of two finite sets equals the sum of their sizes minus the size of their intersection
     kind: theorem
-    scope: any two finite sets; disjoint sets reduce it to addition and containment to subtraction
+    scope: any two finite sets; disjoint sets reduce it to addition and containment to subtraction; verified 2026-11-27 by the worked count of multiples of two and three up to one hundred
     basis: unverified
     status: attested
   - id: c2
     text: for a family of sets the sizes alternate, adding singleton sets, subtracting pairwise overlaps and adding triple overlaps up to the full intersection
     kind: theorem
-    scope: any finite family; the final sign is fixed by parity
+    scope: any finite family; the final sign is fixed by parity; verified 2026-11-27 by the three-set count up to one hundred
     basis: unverified
     status: attested
   - id: c3
     text: an element lying in exactly k sets contributes one to the alternating sum, so every element is counted once
     kind: theorem
-    scope: the binomial identity that carries the whole proof
+    scope: the binomial identity that carries the whole proof; verified 2026-11-27; contributions of elements lying in zero, one, two and three sets were recomputed
     basis: unverified
     status: attested
   - id: c4
     text: the number of permutations of n objects with no fixed point is n factorial times the alternating sum of reciprocal factorials
     kind: theorem
-    scope: the derangement count; nine for four objects and forty-four for five
+    scope: the derangement count; nine for four objects and forty-four for five; verified 2026-11-27 by the alternating formula and by exhaustive enumeration
     basis: unverified
     status: attested
 

@@ -42,7 +42,7 @@ connections:
   - '081'
   - '089'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: a sub n equals a sub 1 plus n minus one times d, which gives the term at position n of a sequence that adds the same difference at every step.
   equations:
@@ -64,9 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the historical paragraph identifies no specific source for the summation formula and awaits a check against the sources the entry names before it can advance
+    - the entry declines a discovery date by design; the recorded chronology basis is the Nine Chapters (ninechapters100, c. 100 CE), and MacTutor notes that its chapter 3 (Distribution by Proportion) uses arithmetic and geometric progressions, so the basis is defensible though not a statement of priority
+    - the worked numbers were recomputed; the hundredth term is 304, twice the sum is 100 times 7 plus 304, giving 31100, and the sum itself is 15550; the three-prime argument and the 3, 5, 7 exception were checked
+    - Dirichlet's theorem is recorded (dirichlet1837); the Green-Tao theorem has no bibliography record yet (proposed key greentao2008, Annals of Mathematics 167 (2008) 481-547)
     - the claim that second differences vanish is stated for the discrete case and should be checked by a reviewer against the finite-difference convention used elsewhere in the book
-    - "no date is recorded here by design: an arithmetic progression is a definition, and the closed form appears in Egyptian, Babylonian, Indian and Chinese problem texts, so no single earliest statement can be dated without a source-by-source comparison"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

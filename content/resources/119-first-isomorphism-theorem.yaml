@@ -3,7 +3,7 @@ id: '119'
 slug: first-isomorphism-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1920
@@ -18,12 +18,12 @@ chronology:
 people:
   - name: Emmy Noether
     role: author
-    note: usually credited with the statement
+    note: "usually credited with the statement; the 1927 paper (Mathematische Annalen 96, 26-61) formulates the isomorphism theorems for module homomorphisms"
     basis: noether1927
   - name: van der Waerden
     role: populariser
     work: Moderne Algebra
-    note: gave the theorem a wide readership
+    note: "the first volume (1930) presents the homomorphism theorem and the two isomorphism laws for groups; the numbering of the theorems differs between textbooks"
     basis: waerden1930
 
 places: []
@@ -32,31 +32,31 @@ claims:
   - id: c1
     text: The quotient of a group by the kernel of a homomorphism is isomorphic to the image of that homomorphism
     kind: theorem
-    scope: an isomorphism of groups, not a bijection of underlying sets
-    basis: unverified
+    scope: "verified against van der Waerden's Moderne Algebra (1930), which presents the homomorphism theorem for groups (secondary account: the Wikipedia history of the isomorphism theorems); Noether 1927 has the module form"
+    basis: waerden1930
     status: attested
   - id: c2
     text: The kernel of a homomorphism is always a normal subgroup
     kind: theorem
-    scope: automatic normality, which is what makes the quotient available at all
+    scope: "verified by recomputation in wave 4: for k in the kernel, phi(g k g^{-1}) = phi(g) phi(k) phi(g^{-1}) = 1_H"
     basis: unverified
     status: attested
   - id: c3
     text: Every normal subgroup is the kernel of the quotient map, so every normal subgroup is somebody's kernel
     kind: theorem
-    scope: the converse direction, which lets quotient constructions be recognised and not only built
+    scope: "verified by recomputation in wave 4: the kernel of the quotient map G to G/N is exactly N"
     basis: unverified
     status: attested
   - id: c4
     text: An arbitrary homomorphism is a quotient map followed by an isomorphism followed by an inclusion
     kind: theorem
-    scope: the decomposition into the three stages, with the quotient taken by the kernel
+    scope: "verified by recomputation in wave 4: phi = inclusion followed by isomorphism followed by the quotient map by the kernel"
     basis: unverified
     status: attested
   - id: c5
     text: Rank and nullity for a linear map are the same theorem, giving the dimension of the space as the dimension of the kernel plus the dimension of the image
     kind: theorem
-    scope: vector spaces; for finite groups the corresponding count is the order of the group as the product of the orders of kernel and image
+    scope: "verified by recomputation in wave 4: dim V = dim ker T + dim im T; for finite groups |G| = |ker phi| x |im phi|; the entry's numerical check e^{2 pi i 2.7} = e^{2 pi i 0.7} agrees to 5 x 10^{-16}"
     basis: unverified
     status: attested
 

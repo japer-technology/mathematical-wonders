@@ -20,7 +20,7 @@ people:
     role: author
     work: Elements, Book II, Propositions 12 and 13
     basis: euclid1908
-    note: the obtuse and acute cases stated separately, as claims about squares on a cut line
+    note: Book II, Propositions 12 and 13 state the obtuse and acute cases separately, as claims about squares on a line cut by a perpendicular; verified 2026-11-27 against the text of the Elements
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
   - id: c1
     text: the square on one side equals the sum of the squares on the other two minus twice their product times the cosine of the angle between them
     kind: theorem
-    scope: every triangle, with the angle between zero and a straight angle
+    scope: every triangle, with the angle between zero and a straight angle; verified 2026-11-27 by recomputing the examples with sides five and seven at sixty and one hundred twenty degrees
     basis: unverified
     status: attested
   - id: c2
     text: at a right angle the correction vanishes and the Pythagorean theorem returns
     kind: theorem
-    scope: the right-angled case, which is the fixed point of the family
+    scope: the right-angled case, which is the fixed point of the family; verified 2026-11-27; three, four, five at a right angle
     basis: unverified
     status: attested
   - id: c3
     text: rearranged, three measured lengths give an angle, and a negative cosine is the arithmetic form of the third side squared exceeding the sum of the other two
     kind: theorem
-    scope: the obtuse case, which Euclid had to state as a separate proposition
+    scope: the obtuse case, which Euclid had to state as a separate proposition; verified 2026-11-27; sides two, three, four give cosine C equal minus one quarter and C about 104.48 degrees
     basis: unverified
     status: attested
   - id: c4
     text: the same equation gives the squared length of a difference of two vectors wherever an inner product exists
     kind: theorem
-    scope: vector spaces, where the equation defines the angle between two vectors and Cauchy-Schwarz keeps the cosine between minus one and one
+    scope: vector spaces, where the equation defines the angle between two vectors and Cauchy-Schwarz keeps the cosine between minus one and one; verified 2026-11-27; the squared norm of u minus v expands to the claimed form
     basis: unverified
     status: attested
   - id: c5
     text: the correction is the shadow one side casts on the other, counted twice
     kind: analogy
-    scope: a reading of the correction as a projection, offered as a way to see why the term has the size it does
+    scope: a reading of the correction as a projection, offered as a way to see why the term has the size it does; checked 2026-11-27 against the coordinate computation
     basis: unverified
     status: attributed
 

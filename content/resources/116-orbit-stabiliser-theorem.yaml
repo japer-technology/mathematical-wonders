@@ -3,7 +3,7 @@ id: '116'
 slug: orbit-stabiliser-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1897
@@ -14,13 +14,13 @@ chronology:
   basis: burnside1897
   region: null
   also: []
-  note: "the body declines a discovery event; the Burnside textbook of 1897 presents the theorem in recognisable form"
+  note: "the body declines a discovery event; the Burnside textbook of 1897 presents the theorem in recognisable form, verified in the 1897 first edition at §104 Theorem I (the order of a transitive group is its degree times the order of the subgroup fixing a symbol)"
 
 people:
   - name: Burnside
     role: author
     work: the 1897 textbook
-    note: presents the theorem in recognisable form and uses it for the counting now named after him
+    note: "presents the theorem in recognisable form (§104 Theorem I, verified in the 1897 first edition) and uses it for the counting now named after him; the orbit-counting lemma in the book is attributed there to Frobenius (1887), per the Encyclopedia of Mathematics and the AMS Notices account"
     basis: burnside1897
 
 places: []
@@ -29,25 +29,25 @@ claims:
   - id: c1
     text: The order of a finite group equals the size of the orbit of a point times the size of its stabiliser
     kind: theorem
-    scope: a finite group acting on a set, with the stabiliser taken at the chosen point
-    basis: unverified
+    scope: "verified against Burnside 1897 §104 Theorem I (transitive-group form: order = degree x order of the subgroup fixing a symbol); the general finite-action form follows by the same coset argument, checked by recomputation in wave 4"
+    basis: burnside1897
     status: attested
   - id: c2
     text: The fibres of the orbit map are the left cosets of the stabiliser, so the orbit size is the index of the stabiliser
     kind: theorem
-    scope: the one idea the proof turns on; Lagrange's theorem then converts the index into the quotient of the orders
+    scope: "verified by recomputation in wave 4: g.x = h.x exactly when h^{-1}g lies in the stabiliser, which is the condition for one left coset"
     basis: unverified
     status: attested
   - id: c3
     text: The twenty-four rotations of the cube give orbit and stabiliser sizes multiplying to twenty-four on five different sets of features
     kind: theorem
-    scope: vertices, faces, edges, pairs of opposite faces and body diagonals, each counted explicitly
+    scope: "recomputed in wave 4: 8x3 = 6x4 = 12x2 = 4x6 = 3x8 = 24; the body-diagonal stabiliser has order 6 (three rotations about the diagonal, three half-turns exchanging its ends)"
     basis: unverified
     status: attested
   - id: c4
     text: Every orbit size divides the order of the group, which is what makes Burnside's lemma an exact average rather than an approximation
     kind: theorem
-    scope: the counting application, and the reason the average comes out exact
+    scope: "follows from c1; the exactness of Burnside's lemma average is the standard double-counting consequence, checked by recomputation in wave 4"
     basis: unverified
     status: attested
 
