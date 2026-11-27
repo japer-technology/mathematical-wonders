@@ -35,7 +35,7 @@ connections:
   - '036'
   - '042'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The square on the longest side of a right triangle equals the sum of the squares on the two shorter sides.
   equations:
@@ -57,9 +57,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Pythagoras and the dating of the Babylonian tablet need primary-source checking
-    - the equivalence of this theorem with the parallel postulate is asserted in outline and needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attribution to Pythagoras is checked against Burkert 1972 (key burkert1972, added 2026-11-27), which documents that the reports are centuries late; the dating of Plimpton 322 rests on neugebauer1945 and has not been independently re-examined
+    - the equivalence of the theorem with the parallel postulate is verified against Hartshorne's account (key hartshorne2000, added 2026-11-27); the entry states it in outline and would be strengthened by a fuller citation
+    - the Euclidean propositions I.47, I.48 and VI.8 carry the theorem, the converse and the projection relations (euclid1908) and are now checked against the record
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

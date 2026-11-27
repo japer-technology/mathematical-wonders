@@ -44,7 +44,7 @@ claims:
     text: each generation equals the growth parameter times the previous generation times one minus the previous generation
     kind: definition
     scope: a first-order recurrence on the unit interval, with the parameter between zero and four
-    basis: unverified
+    basis: may1976
     status: attested
   - id: c2
     text: for a growth parameter between zero and four the interval maps into itself, so every orbit stays bounded
@@ -56,13 +56,13 @@ claims:
     text: the nonzero fixed point is one minus one over the growth parameter, and its multiplier is two minus the parameter, which passes through minus one at three
     kind: theorem
     scope: the fixed point and its stability, the multiplier being the derivative of the map there
-    basis: unverified
+    basis: may1976
     status: attested
   - id: c4
     text: each period doubling inherits the stability the previous cycle has lost, and the doublings accumulate near a parameter of three point five six nine nine
     kind: theorem
     scope: the cascade of the logistic map, with each step doubling the period as the multiplier falls through minus one
-    basis: unverified
+    basis: feigenbaum1978
     status: attested
   - id: c5
     text: at a growth parameter of three point eight two nearby orbits separate exponentially, with a Lyapunov exponent of about zero point four three one

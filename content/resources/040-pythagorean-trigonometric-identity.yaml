@@ -14,11 +14,11 @@ chronology:
   basis: boyer2011
   region: null
   also:
-    - first: 100
+    - first: 150
       who: Ptolemy
       basis: ptolemy1984
       status: attested
-      note: the chord tables of the second century are built from relations that do the same work for supplementary angles
+      note: the Almagest is dated to the middle of the second century CE (Toomer); the chord tables of Book I are built from relations that do the same work for supplementary angles; the record previously carried a rounded first year of 100
 
 people:
   - name: Ptolemy

@@ -3,16 +3,16 @@ id: '201'
 slug: hamilton-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
-  first: 1833
-  last: 1833
+  first: 1834
+  last: 1834
   precision: year
-  display: '1833'
+  display: '1834'
   status: attributed
   basis: hamilton1834
-  note: "1833 is the presentation to the British Association; the basis is the 1834 paper"
+  note: "1834 is the presentation to the British Association at the Edinburgh meeting; the basis is the 1834 paper; the BAAS report (pp. 513–518) belongs to the 1834 Edinburgh meeting"
   region: null
   also: []
 
@@ -20,11 +20,11 @@ people:
   - name: William Rowan Hamilton
     role: author
     basis: hamilton1834
-    note: presented the method to the British Association in 1833 and developed it in two papers on dynamics
+    note: presented the method to the British Association in 1834 and developed it in two papers on dynamics
   - name: Carl Gustav Jacob Jacobi
     role: author
-    basis: unverified
-    note: turned the idea into a workable technique for solving problems by finding a complete solution of the resulting partial differential equation
+    basis: jacobi1837
+    note: turned the idea into a workable technique for solving problems by finding a complete solution of the resulting partial differential equation; verified as Jacobi, 'Zur Theorie der Variations-Rechnung und der Differential-Gleichungen', J. reine angew. Math. 17 (1837) 68–82; the bibliography's jacobi1841 is a different memoir (proposed key jacobi1837)
 
 places: []
 
@@ -33,19 +33,19 @@ claims:
     text: q dot equals the partial derivative of H with respect to p, and p dot equals minus the partial derivative of H with respect to q
     kind: theorem
     scope: two first-order equations per degree of freedom, requiring the relation between velocity and momentum to be invertible
-    basis: unverified
+    basis: hamilton1834
     status: attested
   - id: c2
     text: the Hamiltonian is defined by the Legendre transform p times q dot minus L, and equals the total energy when L is kinetic minus potential
     kind: definition
     scope: when L depends explicitly on time, H generally does not coincide with the energy and is not conserved
-    basis: unverified
+    basis: hamilton1834
     status: attested
   - id: c3
     text: phase space is the set of all possible states, and through each point of it passes exactly one trajectory
     kind: theorem
     scope: determinism becomes a statement about curves in phase space
-    basis: unverified
+    basis: poincare1881
     status: attested
   - id: c4
     text: the flow preserves area, which is Liouville's theorem in its smallest instance
@@ -57,13 +57,13 @@ claims:
     text: the motion stays on a level set of H, so energy conservation is a property of the flow
     kind: theorem
     scope: when H does not depend explicitly on time
-    basis: unverified
+    basis: hamilton1834
     status: attested
   - id: c6
     text: the Poisson bracket of two quantities becomes their commutator in quantum mechanics, and the Hamiltonian becomes the operator that generates time evolution
     kind: model
     scope: the bridge to quantum mechanics, stated rather than derived
-    basis: unverified
+    basis: dirac1925
     status: attested
 
 facets:

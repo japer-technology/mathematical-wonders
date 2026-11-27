@@ -73,7 +73,7 @@ editorial:
   gaps:
     - the 1956 Gödel letter, its exact wording and its relation to the later formulation need primary-source checking
     - the statements of the relativisation and natural-proof barriers are summaries and need a complexity-theory review
-    - the Levin 1973, Karp 1972, Baker-Gill-Solovay 1975 and Razborov-Rudich 1997 references are missing from research/references.bib (proposed in the claim-check report); claims c5 and c6 and the Levin and Karp attributions stay basis-unverified until the bibliography accepts them
+    - the Levin 1973, Karp 1972, Baker-Gill-Solovay 1975 and Razborov-Rudich 1997 references are recorded in research/references.bib (added 2026-11-27); claims c5 and c6 and the Levin and Karp attributions stay basis-unverified until the bibliography accepts them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -49,7 +49,7 @@ connections:
   - '195'
   - '202'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The total angular momentum of an isolated system, measured about a fixed point, does not change with time.
   equations:
@@ -75,9 +75,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the vector formulation to eighteenth-century rigid-body mechanics awaits a check against the sources the entry names and a check of the primary texts
+    - the attribution of the vector formulation to eighteenth-century rigid-body mechanics awaits a check against the primary texts; Euler’s Theoria motus corporum solidorum (1765) is not in the bibliography
     - the claim that internal torques cancel needs a careful statement of the strong form of Newton’s third law, which the entry currently assumes
-    - "no single date is recorded here: conservation of angular momentum appears geometrically in Newton's Principia and as Noether's 1918 theorem, and the entry claims neither as the first statement"
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

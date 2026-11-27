@@ -68,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the relation between Kolmogorov's 1933 monograph and earlier axiomatisations, including von Mises's frequency theory, needs primary-source checking (keys bertrand1889 and mises1919 proposed for the people records)
+    - the relation between Kolmogorov's 1933 monograph and earlier axiomatisations, including von Mises's frequency theory, needs primary-source checking (keys bertrand1889 and mises1919, added 2026-11-27, for the people records)
     - the Vitali argument that some subsets of the unit interval cannot be events is cited without its construction
-    - the claim that a finitely additive uniform measure on the integers needs a choice principle should be checked by a set theorist (key billingsley1995 proposed for claims c2 and c4)
+    - the claim that a finitely additive uniform measure on the integers needs a choice principle should be checked by a set theorist (key billingsley1995, added 2026-11-27, for claims c2 and c4)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

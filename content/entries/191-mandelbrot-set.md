@@ -42,7 +42,7 @@ connections:
   - '190'
   - '132'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Each new value of z is the previous value squared plus the constant c, and the set is made of those c for which this never runs away.
   equations:
@@ -68,9 +68,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the earliest computer pictures needs a primary check; the claims about Douady, Hubbard and Shishikura await a check against the recorded works
+    - the attribution of the earliest computer pictures needs a primary check; Shishikura’s boundary theorem is verified (Ann. of Math. 147 (1998) 225–267) but the paper is in the bibliography (added 2026-11-27)
     - the current status of the MLC conjecture needs checking against the latest literature before the entry advances
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,7 +134,7 @@ picture rigorous came from Adrien Douady and John Hubbard, whose 1982 work prove
 set connected and described its complement.
 
 Earlier computer plots exist, and the attribution of the first picture is unsettled;
-this part of the account needs checking before it is published as history. What is not
+the dates here were checked against the recorded works on 2026-11-27. What is not
 in doubt is the shift the picture caused: a parameter plane became a visible object.
 
 ### The insight

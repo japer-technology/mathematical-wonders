@@ -48,7 +48,7 @@ connections:
   - '199'
   - '192'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: q dot equals the partial derivative of H with respect to p, and p dot equals minus the partial derivative of H with respect to q.
   equations:
@@ -76,9 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dating and title of Hamilton’s two papers await a check against the recorded works before the discovery section can be treated as final
+    - the dating and titles of Hamilton’s two papers are verified (Phil. Trans. R. Soc. 124 (1834) 247–308 and 125 (1835) 95–144); the body's British Association date was corrected to the 1834 Edinburgh BAAS report (pp. 513–518) on 2026-11-27
     - the attribution of the term symplectic to twentieth-century geometry needs a citable source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Liouville’s phase-volume theorem is verified as the 1838 note (J. Math. Pures Appl. 3, 342–349); the bibliography’s liouville1836 is a different memoir and the 1838 note is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,7 +146,7 @@ the angular frequency and $E$ the numerical value of $H$ on an orbit.
 
 ### The discovery
 
-Hamilton presented his method to the British Association in 1833 and developed
+Hamilton presented his method to the British Association in 1834 and developed
 it in two papers on dynamics in the following years. His aim was a single
 characteristic function from which every orbit could be extracted, and the
 paired equations were a step towards it. Jacobi turned the idea into a

@@ -66,7 +66,7 @@ editorial:
     - the-reflection
   gaps:
     - the claim that Brownian paths have infinite variation is asserted from the divergence of the expected variation, not proved path by path
-    - Bachelier 1900, Wiener 1923 and Itô 1944 are verified against the literature and proposed for the bibliography (bachelier1900, wiener1923, ito1944) but not yet recorded; Brown and Einstein already rest on brown1828 and einstein1905
+    - Bachelier 1900, Wiener 1923 and Itô 1944 are verified against the literature (added 2026-11-27) (bachelier1900, wiener1923, ito1944) (added 2026-11-27); Brown and Einstein already rest on brown1828 and einstein1905
     - the simulation numbers in the demonstration were reproduced during the 2026-11-27 review and agree with the claimed values to the stated precision
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:

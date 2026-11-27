@@ -59,7 +59,7 @@ editorial:
     - the-reflection
   gaps:
     - the model-theoretic independence proofs (Beltrami 1868, Poincaré) still need bibliography keys; beltrami1868 (added to the bibliography 2026-11-27)
-    - the secondary sources for Saccheri 1733, Playfair 1795 and Gauss’s letters are verified but await bibliography keys (saccheri1733, playfair1795, bonola1912)
+    - the secondary sources for Saccheri 1733, Playfair 1795 and Gauss’s letters are verified and are recorded (keys saccheri1733, playfair1795, bonola1912, added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

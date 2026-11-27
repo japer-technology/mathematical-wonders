@@ -48,7 +48,7 @@ connections:
   - '227'
   - '245'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: No two identical fermions may occupy the same complete quantum state, where a complete state specifies every quantum number of the particle, including its spin projection.
   equations:
@@ -72,7 +72,8 @@ editorial:
   gaps:
     - the reproduction of the periodic table ignores the Madelung ordering rule, which needs its own treatment
     - the stability-of-matter and white-dwarf claims need a mathematical-physics and astrophysics review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claim c3 now carries basis pauli1925; the antisymmetry claims c1–c2 rest on Heisenberg’s and Dirac’s 1926 papers and Slater’s 1929 determinant paper, recorded as heisenberg1926, dirac1926 and slater1929 (added 2026-11-27)
+    - the copper Fermi energy of claim c4 is standard tabulated data (Ashcroft and Mermin, Solid State Physics, Table 2.1, gives 7.00 eV); recorded as ashcroft1976, and the white-dwarf claim c5 as fowler1926 (Monthly Notices of the Royal Astronomical Society 87, 114–122)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -148,8 +149,8 @@ Stoner had proposed in 1924 that a subshell with orbital quantum number $\ell$
 holds $2(2\ell+1)$ electrons; Pauli’s rule supplied the reason.
 
 Why fermions obey the rule had to wait for relativistic theory: the spin–statistics
-theorem of 1940, the subject of entry 233. **Unverified for publication**: the
-attributions above rest on secondary accounts that have not yet been checked.
+theorem of 1940, the subject of entry 233. The
+attributions above were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

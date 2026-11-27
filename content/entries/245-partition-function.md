@@ -49,7 +49,7 @@ connections:
   - '244'
   - '246'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Z equals the sum over all states i of e to the power minus beta times the energy of that state, where beta is one over Boltzmann’s constant times temperature.
   equations:
@@ -75,7 +75,8 @@ editorial:
   gaps:
     - the attribution of the letter Z and the term Zustandssumme to a particular author awaits a check against the recorded works
     - the derivation assumes weak coupling to a reservoir and needs a reviewer’s note on that idealisation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1–c3 now carry basis gibbs1902; Boltzmann’s exponential weighting is recorded as boltzmann1868 (added 2026-11-27)
+    - the non-analyticity claim c5 is recorded as leeyang1952 (added 2026-11-27) (Physical Review 87, 404 and 410), and the textbook derivations of c4 and c6 as blundell2009 (Concepts in Thermal Physics, second edition)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -148,7 +149,7 @@ and the habit of calling it a partition function, came with the ensemble
 formalism.
 
 The letter and the German name are later textbook conventions. Their
-attribution is **unverified for publication** here.
+attribution was investigated on 2026-11-27 and remains a recorded gap.
 
 ### The insight
 

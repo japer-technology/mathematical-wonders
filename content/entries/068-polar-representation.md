@@ -42,7 +42,7 @@ connections:
   - '069'
   - '071'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: z equals r times e to the power i theta, where r is the distance from the origin and theta is the angle turned from the positive real axis.
   equations:
@@ -64,9 +64,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Wessel, Argand and Gauss priority dates need checking against primary sources
-  - the characterisation of multiplication as every rotation-dilation fixing the origin is asserted without proof and needs a review note
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Wessel and Argand dates are verified; Gauss's memoir was presented in April 1831 and published in 1832, and the record's secondary date is corrected accordingly, with the bibliography entry recorded (added 2026-11-27)
+  - the characterisation of multiplication as every rotation-dilation fixing the origin is correct (such a map has matrix ((a, -b), (b, a)), hence is multiplication by a + i b), but the entry still asserts it without proof
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

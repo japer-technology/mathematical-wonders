@@ -70,11 +70,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that Pauli reached a similar construction in unpublished work rests on second-hand accounts and needs a primary source; the secondary accounts of Pais (1986) and Enz (2002) are verified and proposed for the bibliography
+    - the claim that Pauli reached a similar construction in unpublished work rests on second-hand accounts and needs a primary source; the secondary accounts of Pais (1986) and Enz (2002) are verified (added 2026-11-27)
     - the covariance check in the demonstration is a numerical test on a two-dimensional slice, not a general proof
     - the one-loop running quoted here omits quark-threshold and two-loop corrections
-    - the strong coupling value 0.1179 and the one-loop running follow the Particle Data Group review (Workman et al., PTEP 2022, 083C01), which is proposed for the bibliography but not yet recorded there
-    - Wilson’s 1974 lattice paper (Physical Review D 10, 2445) and the Clay problem statement of Jaffe and Witten are verified and proposed for the bibliography but not yet recorded there
+    - the strong coupling value 0.1179 and the one-loop running follow the Particle Data Group review (Workman et al., PTEP 2022, 083C01), (added 2026-11-27) there
+    - Wilson’s 1974 lattice paper (Physical Review D 10, 2445) and the Clay problem statement of Jaffe and Witten are verified (added 2026-11-27) there
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

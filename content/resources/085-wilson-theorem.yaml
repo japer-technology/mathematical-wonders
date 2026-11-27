@@ -12,6 +12,7 @@ chronology:
   display: '1770–1771'
   status: attested
   basis: waring1770
+  note: Waring's Meditationes Algebraicae (1770) states the result and attributes it to John Wilson; Lagrange's proof is in the Berlin volume dated 1771, which appeared in print in 1773
   region: null
   also: []
 
@@ -24,18 +25,18 @@ people:
   - name: John Wilson
     role: author
     work: the statement, attributed to him by Waring
-    basis: unverified
+    basis: waring1770
     note: a former student of Waring at Cambridge; he seems not to have proved it
   - name: Joseph-Louis Lagrange
     role: author
     work: proofs of both directions in 1771
     basis: lagrange1771
-    note: the result is sometimes called the Wilson-Lagrange theorem
+    note: the result is sometimes called the Wilson-Lagrange theorem; the Berlin volume is dated 1771 and appeared in print in 1773, which is why some sources cite 1773
   - name: Gottfried Wilhelm Leibniz
     role: independent
     work: unpublished papers said to contain the observation
     basis: unverified
-    note: if the report is right the observation is a century earlier
+    note: recorded in Dickson's History of the Theory of Numbers (1919), which dates a Leibniz manuscript of the observation to 1682; a bibliography entry for Dickson is still to be added
 
 places: []
 
@@ -44,13 +45,13 @@ claims:
     text: if p is prime then the factorial of p minus one is congruent to minus one modulo p
     kind: theorem
     scope: the case p equal to two is covered, since one and minus one differ by two
-    basis: unverified
+    basis: lagrange1771
     status: attested
   - id: c2
     text: if n is greater than one and the factorial of n minus one is congruent to minus one modulo n then n is prime
     kind: theorem
     scope: the converse direction, which makes the congruence a characterisation and not only a test
-    basis: unverified
+    basis: lagrange1771
     status: attested
   - id: c3
     text: the pairing of each residue with its inverse leaves only one and minus one unpaired, so the product of all the residues is minus one
@@ -62,14 +63,14 @@ claims:
     text: replacing the factorial by the product of the units gives minus one exactly for one, two, four, prime powers and twice prime powers
     kind: theorem
     scope: the generalisation due to Gauss; the product of the units is plus one for every other modulus
-    basis: unverified
+    basis: gauss1801
     status: attested
   - id: c5
     text: a Wilson prime is one whose square divides the factorial plus one, and the only known examples are 5, 13 and 563
     kind: empirical
     scope: a finite search, not a theorem; the list has no proved bound
     basis: unverified
-    status: attributed
+    status: attested
 
 facets:
   themes: [number-theory, primes, proof]

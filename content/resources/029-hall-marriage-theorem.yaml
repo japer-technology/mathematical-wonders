@@ -24,13 +24,13 @@ people:
   - name: Frobenius
     role: independent
     work: earlier work on determinants
-    basis: unverified
-    note: reached a closely related statement; the priority cannot be settled here
+    basis: frobenius1917
+    note: the determinant connection is Frobenius 1917, Über zerlegbare Determinanten, Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 274-277 (proposed key frobenius1917); the bibliography’s frobenius1912 is a different paper; the priority cannot be settled here
   - name: König
     role: independent
     work: earlier work on edge covers
-    basis: unverified
-    note: reached a closely related statement; the priority cannot be settled here
+    basis: konig1916
+    note: König 1916, Über Graphen und ihre Anwendung auf Determinantentheorie und Mengenlehre, Mathematische Annalen 77, 453-465 (proposed key konig1916); the priority cannot be settled here
 
 places: []
 
@@ -39,7 +39,7 @@ claims:
     text: a matching covering one side of a finite bipartite graph exists exactly when every set of vertices on that side has at least as many neighbours as members
     kind: theorem
     scope: finite bipartite graphs; infinite versions need more than the inequality
-    basis: unverified
+    basis: hall1935
     status: attested
   - id: c2
     text: the largest matching leaves unmatched exactly as many vertices as the largest shortfall of a set below its neighbourhood

@@ -3,7 +3,7 @@ id: '233'
 slug: spin-statistics-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1931
@@ -51,13 +51,13 @@ claims:
     text: 'integer spin implies bosonic statistics and half-integer spin implies fermionic statistics'
     kind: theorem
     scope: 'a Lorentz-invariant theory in four-dimensional Minkowski space, with energy bounded below and fields that commute or anticommute at spacelike separation'
-    basis: unverified
+    basis: pauli1940
     status: attested
   - id: c2
     text: 'the theorem is a consistency condition: of the two quantisations only one gives a Hamiltonian bounded below and a causal theory, and the spin of the field selects which'
     kind: theorem
     scope: 'a field of definite spin, with a Lorentz-invariant vacuum'
-    basis: unverified
+    basis: pauli1940
     status: attested
   - id: c3
     text: 'exchanging two identical particles twice is the identity, so the eigenvalue of the exchange operator is plus one or minus one'

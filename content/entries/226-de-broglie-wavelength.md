@@ -47,7 +47,7 @@ connections:
   - '167'
   - '230'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The wavelength of a particle equals the Planck constant divided by the particle’s momentum.
   equations:
@@ -69,9 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - de Broglie’s 1924 thesis argument and Einstein’s endorsement need primary-source records
-    - the Davisson–Germer discovery route is often described as an accident and needs checking against the original papers
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Einstein’s endorsement of the relation needs a primary-source record; recorded as einstein1925 (the second quantum-gas paper, Sitzungsberichte der Preußischen Akademie der Wissenschaften, 1925, pages 3–14)
+    - the accident-of-a-broken-vacuum-system story about the Davisson–Germer discovery remains unverified; davisson1927 documents the diffraction but not the laboratory narrative
+    - the translation-generator argument of claim c2 rests on the modern formalism and needs a textbook record; recorded as dirac1930 (The Principles of Quantum Mechanics)
+    - claims c1, c3 and c5 now carry basis debroglie1924 and c4 carries davisson1927; George Paget Thomson’s 1927 film-diffraction paper is recorded as thomson1927 (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

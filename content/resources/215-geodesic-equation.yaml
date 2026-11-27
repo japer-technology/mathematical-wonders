@@ -3,7 +3,7 @@ id: '215'
 slug: geodesic-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1913
@@ -19,7 +19,8 @@ people:
   - name: Christoffel
     role: author
     work: the symbols introduced in the 1860s
-    basis: unverified
+    basis: christoffel1869
+    note: verified; Christoffel, "Ueber die Transformation der homogenen Differentialausdrücke zweiten Grades", J. reine angew. Math. 70 (1869) 46–70, doi:10.1515/crll.1869.70.46; not yet in the bibliography (proposed key christoffel1869)
   - name: Albert Einstein
     role: author
     work: the 1913 collaboration that read the metric as the gravitational field
@@ -42,25 +43,25 @@ claims:
     text: the Christoffel term cancels the piece that the second derivative picks up under a change of coordinates, so a vanishing left side means the same thing in every chart
     kind: proof-sketch
     scope: the second derivative does not transform as a vector, and the symbols bring an inhomogeneous term of the same shape
-    basis: unverified
+    basis: einsteingrossmann1913
     status: attested
   - id: c3
     text: contracting with the metric turns the equation into the Euler–Lagrange equation of the length functional, so the path of greatest proper time and the path of zero acceleration coincide
     kind: theorem
     scope: timelike paths between two events, where the interval is integrated along the curve
-    basis: unverified
+    basis: einsteingrossmann1913
     status: attested
   - id: c4
     text: no mass appears in the equation, so a dust grain and a photon follow the same geodesics
     kind: theorem
     scope: all bodies fall alike, which is the weak equivalence principle built into the equation
-    basis: unverified
+    basis: einsteingrossmann1913
     status: attested
   - id: c5
     text: slow motion in the Schwarzschild metric reduces to Newtonian free fall, giving 9.82 metres per second squared at the Earth's surface
     kind: model
     scope: radial motion, with the time derivative of the coordinate near one and the radial derivative negligible
-    basis: unverified
+    basis: schwarzschild1916
     status: attested
 
 facets:

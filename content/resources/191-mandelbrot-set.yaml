@@ -3,7 +3,7 @@ id: '191'
 slug: mandelbrot-set
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1980
@@ -31,7 +31,8 @@ people:
   - name: Mitsuhiro Shishikura
     role: independent
     work: the theorem that the boundary has Hausdorff dimension two
-    basis: unverified
+    basis: shishikura1998
+    note: verified; Shishikura, "The Hausdorff dimension of the boundary of the Mandelbrot set and Julia sets", Ann. of Math. (2) 147 (1998) 225–267; not yet in research/references.bib (proposed key shishikura1998)
 
 places: []
 
@@ -40,25 +41,25 @@ claims:
     text: the set consists of the complex parameters for which the orbit of zero under squaring and adding the parameter stays bounded
     kind: definition
     scope: the parameter plane of the family z squared plus c, with the orbit started at the critical point zero
-    basis: unverified
+    basis: douadyhubbard1982
     status: attested
   - id: c2
     text: the critical orbit stays bounded exactly when the filled Julia set is connected, so a single test on zero classifies the whole family
     kind: theorem
     scope: the quadratic family, where zero is the critical point and the derivative vanishes
-    basis: unverified
+    basis: douadyhubbard1982
     status: attested
   - id: c3
     text: once an orbit leaves the disc of radius two it never returns, which gives a finite escape test
     kind: theorem
     scope: parameters inside the disc of radius two; the modulus then grows at least as fast as the square at each step
-    basis: unverified
+    basis: douadyhubbard1982
     status: attested
   - id: c4
     text: Douady and Hubbard proved the set is connected, by building a conformal map from its complement to the exterior of the unit disc
     kind: theorem
     scope: the connectedness of the Mandelbrot set, which is a theorem rather than a conjecture
-    basis: unverified
+    basis: douadyhubbard1982
     status: attested
   - id: c5
     text: the boundary of the set has Hausdorff dimension two, a theorem of Shishikura
@@ -70,7 +71,7 @@ claims:
     text: whether the set is locally connected, the MLC conjecture, is not settled
     kind: conjecture
     scope: local connectedness of the boundary, which the entry says should not be described as though it were proved
-    basis: unverified
+    basis: douadyhubbard1982
     status: attested
 
 facets:

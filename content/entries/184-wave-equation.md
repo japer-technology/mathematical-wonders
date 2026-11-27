@@ -45,7 +45,7 @@ connections:
   - '179'
   - '180'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The second rate of change of displacement in time equals the wave speed squared times the Laplacian of displacement, so curvature in space produces acceleration in time.
   equations:
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date and content of d’Alembert’s 1747 memoir and the subsequent priority dispute await a check against the recorded works
+    - the Euler and Daniel Bernoulli roles in the priority dispute are verified against published accounts but have no entries in research/references.bib (keys euler1748, dbernoulli1753 proposed)
     - the small-amplitude derivation from tension and linear density is asserted, not carried out
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the factorisation, propagation-speed and initial-data claims c3, c4 and c5 have no bibliography entry (key evans2010 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

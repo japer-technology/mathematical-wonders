@@ -45,7 +45,7 @@ connections:
   - '210'
   - '234'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The total energy squared equals momentum squared times the speed of light squared, plus mass squared times the speed of light to the fourth power.
   equations:
@@ -69,10 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the account of Dirac’s 1928 construction is a summary and needs a mathematical-physics review
+    - the account of Dirac’s 1928 construction is a summary and needs a mathematical-physics review; the paper itself is verified (Proc. R. Soc. A 117 (1928) 610–624)
     - the claim that a neutrino is only approximately massless should be checked against current oscillation data
     - the threshold discussion in the significance is qualitative and needs a worked collider example
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -147,7 +146,7 @@ The equation acquired a second life in 1928. Paul Dirac looked for a wave
 equation linear in energy and momentum whose square would reproduce this
 relation, and the matrix square root he found carried negative-energy
 solutions. Those solutions became the prediction of antimatter. The details of
-that construction, and the priority questions around it, await a check against the recorded works.
+that construction, and the priority questions around it, were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

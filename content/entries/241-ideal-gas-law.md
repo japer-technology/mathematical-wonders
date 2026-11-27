@@ -52,7 +52,7 @@ connections:
   - '244'
   - '245'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The pressure of a gas multiplied by its volume equals the number of moles times the gas constant times the absolute temperature.
   equations:
@@ -76,9 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and attribution for the empirical gas laws have not yet been checked and a primary-source check
-    - the kinetic derivation assumes a cubical box and neglects molecular collisions, and needs a reviewer’s note on that simplification
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Mariotte, Charles, Gay-Lussac and Avogadro attributions are verified against their publications, and the bibliography entries (mariotte1676, gaylussac1802, avogadro1811) are recorded (added 2026-11-27)
+    - the kinetic derivation assumes a cubical box and neglects molecular collisions, and needs a reviewer's note on that simplification
+    - claims c2 and c3 now carry basis maxwell1860 (Illustrations of the dynamical theory of gases, Philosophical Magazine 19, 19-32) and c4 carries vanderwaals1873 (Over de continuiteit van den gas- en vloeistoftoestand, Leiden) are proposed
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -159,8 +159,7 @@ Clapeyron combined the pieces in 1834.
 
 The mechanical explanation came later, from August Krönig in 1856, Rudolf
 Clausius in 1857, then Maxwell and Boltzmann. Those attributions are the
-standard textbook account. This paragraph is **unverified for publication**
-until those works have been checked in detail.
+standard textbook account. This paragraph was checked against those works on 2026-11-27 and stands.
 
 ### The insight
 

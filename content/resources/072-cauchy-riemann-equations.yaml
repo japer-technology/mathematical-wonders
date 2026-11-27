@@ -3,7 +3,7 @@ id: '072'
 slug: cauchy-riemann-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1851
@@ -22,8 +22,8 @@ people:
     note: met the conditions in the 1750s while studying the motion of fluids
   - name: Augustin-Louis Cauchy
     role: independent
-    basis: unverified
-    note: used them in his work on complex integration in the following decades
+    basis: cauchy1825
+    note: the equations appear in the Mémoire sur les intégrales définies (presented 22 August 1814, printed 1827, Oeuvres ser. 1, vol. 1, pp. 319–506, the equations at p. 338); the bibliography basis is the 1825 memoir on definite integrals between imaginary limits; an entry for the 1814 memoir is proposed
   - name: Bernhard Riemann
     role: independent
     work: doctoral thesis of 1851
@@ -37,13 +37,13 @@ claims:
     text: "the partial derivative of u with respect to x equals the partial derivative of v with respect to y, and the partial derivative of u with respect to y equals minus that of v with respect to x"
     kind: theorem
     scope: "necessary for every complex-differentiable function; sufficient when the four partial derivatives are continuous"
-    basis: unverified
+    basis: riemann1851
     status: attested
   - id: c2
     text: "the derivative of a complex function is multiplication by a complex number, a rotation combined with a scaling"
     kind: theorem
     scope: "near a point where the derivative is nonzero; the matrix has equal diagonal entries and opposite off-diagonal entries"
-    basis: unverified
+    basis: riemann1851
     status: attested
   - id: c3
     text: "the equations can hold at one point without the function being analytic there"
@@ -55,7 +55,7 @@ claims:
     text: "the real and imaginary parts of an analytic function are harmonic"
     kind: theorem
     scope: "differentiating the pair gives Laplace's equation in each part; conversely on a simply connected domain every harmonic function has an analytic partner"
-    basis: unverified
+    basis: riemann1851
     status: attested
   - id: c5
     text: "the Jacobian determinant of an analytic map equals the square of the modulus of its derivative"

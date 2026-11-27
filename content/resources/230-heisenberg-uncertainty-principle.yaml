@@ -28,11 +28,13 @@ people:
   - name: Hermann Weyl
     role: independent
     work: the proof of the inequality
-    basis: unverified
+    basis: weyl1928
+    note: proposed for the bibliography as weyl1928 (Gruppentheorie und Quantenmechanik, first edition, S. Hirzel, Leipzig, 1928)
   - name: Howard Robertson
     role: independent
     work: the generalisation to arbitrary observables in 1929
-    basis: unverified
+    basis: robertson1929
+    note: proposed for the bibliography as robertson1929 (Physical Review 34, 163–164, 1929)
 
 places: []
 
@@ -41,7 +43,7 @@ claims:
     text: 'the product of the standard deviations of position and momentum is at least the reduced Planck constant divided by two'
     kind: theorem
     scope: 'any state; both spreads are computed in the same preparation'
-    basis: unverified
+    basis: kennard1927
     status: attested
   - id: c2
     text: 'for any two observables the product of their spreads is at least half the modulus of the expectation of their commutator'
@@ -53,7 +55,7 @@ claims:
     text: 'the Gaussian packet attains the bound, with a position spread of sigma and a momentum spread of h bar over two sigma'
     kind: theorem
     scope: 'the state that sits exactly on the floor, as the coherent states of the harmonic oscillator do'
-    basis: unverified
+    basis: heisenberg1927
     status: attested
   - id: c4
     text: 'the energy-time relation is not the same statement, because time is a parameter rather than an operator, and its precise version is the Mandelstam-Tamm inequality'

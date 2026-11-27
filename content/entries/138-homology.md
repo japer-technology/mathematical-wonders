@@ -45,7 +45,7 @@ connections:
   - '137'
   - '140'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The n-th homology group of a space is the group of closed n-dimensional pieces that are not themselves the boundary of anything, taken modulo the ones that are.
   equations:
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the group formulation to Noether and the dates of Poincaré’s supplements await a check against the sources the entry names
-    - the claim that simplicial, singular and cellular homology agree is stated from the axiomatic literature and needs a citation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Noether 1925 attribution now rests on weibel1999, whose entry in the bibliography records the report and the Göttingen lectures; a primary source for the lectures would still be welcome
+    - the agreement of simplicial, singular and cellular homology follows from the Eilenberg-Steenrod uniqueness theorem; the bibliography has the 1945 PNAS announcement (eilenbergsteenrod1945) but not their 1952 book Foundations of Algebraic Topology, where the full theorem appears
+    - the second complement to Poincaré's Analysis situs (Proceedings of the London Mathematical Society 32, 1900) is in the bibliography (added 2026-11-27) alongside poincare1895 and poincare1904
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

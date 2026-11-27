@@ -3,7 +3,7 @@ id: '056'
 slug: integration-by-parts
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1684
@@ -30,10 +30,12 @@ people:
     role: author
     work: the quadrature formula of the 1730s
     basis: unverified
+    note: the summation formula was stated in E25 (presented 1732) and proved in E47 (presented 13 October 1735, printed in Commentarii academiae scientiarum Petropolitanae 8, 1741, pp. 9–22); a bibliography entry is proposed
   - name: Maclaurin
     role: author
     work: the same quadrature formula
-    basis: unverified
+    basis: maclaurin1742
+    note: the Treatise of Fluxions (1742) contains the summation formula; the first volume was already typeset in 1737, so the entry's '1730s' is slightly early for Maclaurin
 
 places: []
 
@@ -41,8 +43,8 @@ claims:
   - id: c1
     text: the integral of u against the change in v equals the product at the endpoints minus the integral of v against the change in u
     kind: theorem
-    scope: continuously differentiable functions on the interval, in the definite form
-    basis: unverified
+    scope: continuously differentiable functions on the interval, in the definite form; the product rule is in Leibniz's 1684 paper, and the integrated form follows by summing
+    basis: leibniz1684
     status: attested
   - id: c2
     text: integrating the product rule and applying the fundamental theorem gives the formula

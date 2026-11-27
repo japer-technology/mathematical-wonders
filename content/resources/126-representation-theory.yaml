@@ -23,7 +23,7 @@ people:
   - name: Dedekind
     role: author
     note: posed the question about the group determinant that started the character theory
-    basis: unverified
+    basis: frobenius1896
   - name: Burnside
     role: author
     note: used characters in 1904 to prove that a group whose order has at most two prime factors is solvable
@@ -54,13 +54,13 @@ claims:
     text: The character, the trace of the matrix assigned to a group element, is constant on conjugacy classes and unchanged when the basis changes
     kind: theorem
     scope: one number per element, the numerical shadow of a representation
-    basis: unverified
+    basis: frobenius1896
     status: attested
   - id: c5
     text: The squares of the degrees of the distinct irreducible representations add up to the order of the group
     kind: theorem
     scope: checked in the demonstration, where one plus one plus four equals six
-    basis: unverified
+    basis: frobenius1896
     status: attested
 
 facets:

@@ -39,7 +39,7 @@ connections:
   - '049'
   - '022'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: One plus r plus r squared and so on, continuing without end, equals one divided by one minus r, provided r lies strictly between minus one and one.
   equations:
@@ -64,8 +64,8 @@ editorial:
     - the-reflection
   gaps:
     - the account of Archimedes’ quadrature is a summary and needs checking against a translation before the entry advances
-    - the attribution of the limit definition to nineteenth-century analysis awaits a check against the sources the entry names
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attribution of the limit definition to nineteenth-century analysis now carries basis cauchy1821; the bibliography note on cauchy1821 is marked publisher-unchecked and remains to be confirmed
+    - claims c1, c2, c4 and c5 now carry basis cauchy1821 and c3 carries archimedes250bce; Zeno’s dichotomy is recorded as aristotlephysics (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -49,7 +49,7 @@ connections:
 - '123'
 - '124'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Galois field with p to the n elements is the unique field of that size, built by adjoining a root of an irreducible polynomial of degree n to the integers modulo p.
   equations:
@@ -75,9 +75,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1830 date for Galois and the 1893 attribution to Moore need checking against the original memoirs
-  - the description of the field with four elements omits a full multiplication table and needs independent review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the 1830 date and the Galois attribution are checked against galois1830; the 1893 Moore attribution still needs Moore's Chicago congress paper, recorded as moore1893 (added 2026-11-27)
+  - the existence of GF(p to the n) for general n is standardly credited to Serret's 1866 Cours d'algèbre supérieure, which the entry does not name; the credit line for the converse should be reconciled with that genealogy before publication
+  - the arithmetic of the field with four elements has been independently rechecked (omega times omega equals omega plus one, omega times omega plus one equals one, omega plus one squared equals omega, and x to the fourth minus x equals x times x plus one times x squared plus x plus one); the text still omits a full multiplication table
+  - the structure claims c1 to c5 rest on standard finite-field theory; a textbook citation, proposed as Lidl and Niederreiter 1997, is in the bibliography (added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

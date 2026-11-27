@@ -76,7 +76,7 @@ editorial:
     - the-reflection
   gaps:
     - the conductor claim was checked by matching the level of the eta product rather than against a curated elliptic-curve database such as LMFDB
-    - Ribet's level-lowering paper (announced 1986, published 1990) is proposed for the bibliography (ribet1990) but not yet recorded
+    - Ribet's level-lowering paper (announced 1986, published 1990) is recorded (ribet1990, added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

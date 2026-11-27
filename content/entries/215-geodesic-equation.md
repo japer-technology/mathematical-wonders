@@ -43,7 +43,7 @@ connections:
   - '214'
   - '216'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The second derivative of the coordinates with respect to proper time, plus the Christoffel symbol contracted with the two velocity components, equals zero.
   equations:
@@ -71,8 +71,7 @@ editorial:
   gaps:
     - the reduction from the full geodesic equation to Newtonian motion is checked for radial motion only
     - the Christoffel symbols for the two-sphere are quoted without showing every metric derivative
-    - the 1913 Einstein-Grossmann attribution and the 1938 Einstein-Infeld-Hoffmann argument need primary sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1913 Einstein–Grossmann attribution is verified (the Entwurf derives the point-particle equation of motion from the variational principle and its Newtonian limit); the 1938 Einstein–Infeld–Hoffmann argument still needs a primary source; Christoffel’s 1869 memoir (Crelle 70, 46–70) is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

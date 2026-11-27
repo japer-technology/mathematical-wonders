@@ -12,6 +12,7 @@ chronology:
   display: '1829–1855'
   status: attributed
   basis: cauchy1829
+  note: Cauchy's 1829 Exercices de mathematiques paper; Hermite's extension is Comptes Rendus 41 (1855) 181-183
   region: null
   also: []
 
@@ -27,12 +28,13 @@ people:
   - name: David Hilbert
     role: author
     work: the operator formulation, from work on integral equations
-    basis: unverified
+    basis: hilbert1904
     note: the entry places this in the first decades of the twentieth century
   - name: John von Neumann
     role: author
     work: the operator formulation, including the spectrum in infinite dimensions
     basis: unverified
+    note: "'Allgemeine Eigenwerttheorie Hermitescher Funktionaloperatoren', Mathematische Annalen 102 (1930), 49-131; a bibliography entry is still to be added"
 
 places: []
 
@@ -47,7 +49,7 @@ claims:
     text: every eigenvalue of a self-adjoint operator is real
     kind: theorem
     scope: the adjoint is taken with respect to the inner product
-    basis: unverified
+    basis: cauchy1829
     status: attested
   - id: c3
     text: eigenvectors belonging to distinct eigenvalues are orthogonal
@@ -59,13 +61,13 @@ claims:
     text: a real symmetric matrix attains the maximum of its quadratic form on the unit sphere at an eigenvector, by Lagrange multipliers
     kind: proof-sketch
     scope: the variational step that supplies existence of an eigenvector
-    basis: unverified
+    basis: cauchy1829
     status: attested
   - id: c5
     text: a real symmetric matrix factors as Q D Q transpose, with Q orthogonal and D diagonal
     kind: theorem
     scope: the spectral decomposition; a complex Hermitian matrix uses a unitary factor
-    basis: unverified
+    basis: cauchy1829
     status: attested
 
 facets:

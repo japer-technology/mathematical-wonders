@@ -46,7 +46,7 @@ connections:
   - '185'
   - '188'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'If the rule for the slope varies continuously in time and does not change too quickly with the unknown, then one starting point yields exactly one solution, at least for a short while.'
   equations:
@@ -70,9 +70,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Cauchy, Lipschitz, Picard, Lindelöf and Banach attributions and their dates need primary-source verification
-    - the non-uniqueness example and the contraction estimate need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Cauchy, Lipschitz and Lindelöf attributions are verified against published sources but have no entries in research/references.bib (keys cauchy1835, lipschitz1876, lindelof1894 proposed)
+    - claims c2 and c4 rest on modern textbook treatments with no bibliography entry (key coddington1955 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

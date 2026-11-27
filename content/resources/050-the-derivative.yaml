@@ -3,7 +3,7 @@ id: '050'
 slug: the-derivative
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1669
@@ -34,8 +34,8 @@ people:
   - name: Lagrange
     role: populariser
     work: the prime notation
-    basis: unverified
-    note: the prime is his, from the end of the eighteenth century; the limit definition belongs to the nineteenth
+    basis: cajori1928
+    note: Cajori (vol. 2, p. 207) records f'x in the Théorie des fonctions analytiques of 1797, with an antecedent in Lagrange's memoir of 1770; the limit definition belongs to the nineteenth century
 
 places: []
 
@@ -44,7 +44,7 @@ claims:
     text: the derivative is the limit of the difference quotient as the step tends to zero
     kind: definition
     scope: a real function on an open interval; the step approaches zero through positive and negative values
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c2
     text: the derivative is the number for which the change is that number times the step plus an error vanishing faster than the step

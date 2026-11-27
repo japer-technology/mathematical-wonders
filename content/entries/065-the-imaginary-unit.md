@@ -65,7 +65,7 @@ editorial:
   gaps:
   - the Cardano 1545 and Bombelli 1572 dates rest on bibliography entries that are themselves marked details-unchecked; the Descartes 1637 name and Euler's first use of i in 1777 now rest on Cajori's history of notations, with the primary editions (La Géométrie; De formulis differentialibus angularibus) proposed for the bibliography; the Gauss 1830s biquadratic-residues claim still has no source recorded
   - the claim that no route through real radicals can solve an irreducible cubic needs a citation to its nineteenth-century proof
-  - the Hamilton 1837 pair construction is proposed for the bibliography (hamilton1837) but not yet recorded there
+  - the Hamilton 1837 pair construction is recorded (hamilton1837, added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

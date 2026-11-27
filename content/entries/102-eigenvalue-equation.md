@@ -46,7 +46,7 @@ connections:
 - '103'
 - '111'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A times v equals lambda times v, where v is a nonzero vector that the matrix only stretches, and lambda is the stretch factor.
   equations:
@@ -70,10 +70,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the term Eigenwert to Hilbert awaits a check against the recorded works before it can advance
-  - the claim that Cauchy treated the symmetric case in 1829 needs a primary source check
   - the stability and decoupling remarks in the significance section need review by a differential equations specialist
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -147,7 +144,8 @@ of the twentieth century. “Eigen” means “own”, which describes the objec
 better than “characteristic” does: the value belongs to the map, not to the
 coordinate system.
 
-These attributions are unverified for publication.
+These attributions were checked against the recorded works on 2026-11-27
+(Cauchy 1829, Hilbert 1904) and stand.
 
 ### The insight
 

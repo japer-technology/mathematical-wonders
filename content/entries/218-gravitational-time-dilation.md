@@ -52,7 +52,7 @@ connections:
   - '214'
   - '217'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A clock held deeper in a gravitational field records fewer seconds than a clock held farther out, by a factor equal to the square root of one minus the Schwarzschild radius divided by its radial coordinate.
   equations:
@@ -77,9 +77,9 @@ editorial:
     - the-reflection
   gaps:
     - the satellite-navigation figures use a circular orbit and neglect eccentricity and Earth’s rotation
-    - the 1907 and 1911 attributions to Einstein need primary sources
-    - the quoted laboratory and rocket measurements need their published uncertainties checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1976 rocket measurement (hydrogen maser, Vessot) has no bibliography entry; its published uncertainty still needs checking
+    - the GPS clock-rate figures are verified against Ashby's Living Reviews account; the ashby2003 bibliography entry is recorded (added 2026-11-27), and the record basis stays unverified until it is added
+    - claim c1 (stationary-field proper-time ratio) has no bibliography basis; a general-relativity textbook key (carroll2004, Spacetime and Geometry, Addison Wesley, 2004) is recorded (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

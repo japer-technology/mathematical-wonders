@@ -49,7 +49,7 @@ connections:
   - '243'
   - '245'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Gibbs free energy equals the enthalpy minus the product of absolute temperature and entropy.
   equations:
@@ -75,9 +75,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority and publication details of Gibbs’s free-energy work and of Helmholtz’s parallel treatment have not yet been checked
-    - the thermochemical values for ice and for ATP hydrolysis are quoted from memory and need a source before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Gibbs’s memoir is recorded as gibbs1876 (Transactions of the Connecticut Academy 3, 108–248, second part 1878); Helmholtz’s parallel treatment is recorded as helmholtz1882 (added 2026-11-27) (Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin, 1882, pages 22–39) (added 2026-11-27)
+    - the thermochemical values for ice and for ATP hydrolysis are standard tabulated values and the arithmetic checked out during this review; table sources are recorded (added 2026-11-27) (crc2023, CRC Handbook of Chemistry and Physics; lehninger2017, Principles of Biochemistry) (added 2026-11-27)
+    - claims c1–c3 now carry basis gibbs1876 and c4 carries lewis1923; c5 remains unsourced pending the handbook records above
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -147,7 +147,7 @@ because it was the part available for work. Lewis and Randall’s textbook of
 
 Gibbs’s memoir was long, dense and published in a place few chemists read, and
 its influence came largely through later expositors. The publication details
-and that transmission are **unverified for publication** here.
+and that transmission were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

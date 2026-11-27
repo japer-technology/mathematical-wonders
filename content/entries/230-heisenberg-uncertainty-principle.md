@@ -47,7 +47,7 @@ connections:
   - '167'
   - '226'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The spread in position multiplied by the spread in momentum is at least the reduced Planck constant divided by two.
   equations:
@@ -71,9 +71,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Heisenberg’s 1927 argument and the separate proofs by Kennard and Weyl need primary-source records
+    - Weyl’s proof and Robertson’s generalisation need primary-source records; recorded as weyl1928 (Gruppentheorie und Quantenmechanik, first edition, S. Hirzel, Leipzig, 1928) and robertson1929 (Physical Review 34, 163–164)
     - the account of error–disturbance relations is compressed and needs a quantum-optics review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1 and c3 now carry bases kennard1927 and heisenberg1927; c2 and c4 remain unsourced (proposals are robertson1929 and mandelstam1945, Journal of Physics USSR 9, 249–254), and the confinement estimate of c5 needs a textbook record (proposal is heisenberg1930, The Physical Principles of the Quantum Theory)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

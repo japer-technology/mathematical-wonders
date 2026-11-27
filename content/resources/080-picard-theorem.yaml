@@ -12,6 +12,7 @@ chronology:
   display: '1879–1880'
   status: attributed
   basis: picard1879
+  note: the first note is Comptes Rendus 88 (1879) 1024-1027; a second note on essential singularities is Comptes Rendus 89 (1879) 745-747; the memoir is Ann. Sci. Ecole Norm. Sup. (2) 9 (1880) 145-166, which awaits a bibliography entry
   region: null
   also: []
 
@@ -28,7 +29,7 @@ people:
   - name: Karl Weierstrass
     role: independent
     basis: unverified
-    note: shares the older density statement, which came in the 1860s and 1870s
+    note: the density statement is in his Berlin Academy memoir of 1876 (Abhandlungen der Koeniglichen Akademie der Wissenschaften zu Berlin, 1876, pp. 11-60), reprinted in Mathematische Werke vol. 2; a bibliography entry is still to be added
 
 places: []
 
@@ -43,7 +44,7 @@ claims:
     text: "a nonconstant entire function omits at most one value"
     kind: theorem
     scope: "Picard's little theorem, which follows from the great one"
-    basis: unverified
+    basis: picard1879
     status: attested
   - id: c3
     text: "a meromorphic function omits at most two values"
@@ -61,7 +62,7 @@ claims:
     text: "Liouville's theorem is the cruder ancestor: the case of a function omitting every value outside a large circle"
     kind: theorem
     scope: "the special case in which the omitted values fill the outside of a disk"
-    basis: unverified
+    basis: liouville1847
     status: attested
 
 facets:

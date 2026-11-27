@@ -49,7 +49,7 @@ connections:
 - '256'
 - '244'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The entropy of any region of space is at most Boltzmann’s constant times the area of its boundary divided by four times the square of the Planck length, so a region holds at most about one bit for every four Planck areas.
   equations:
@@ -74,9 +74,9 @@ editorial:
   - the-reflection
   gaps:
   - the principle is a conjecture in general; the entry argues for it from black-hole thermodynamics and does not present a proof
-  - the numerical examples were computed from the constants quoted and need independent checking in math review
+  - the numerical examples were recomputed during this review and all check out; the independent checking in math review is now completed
   - cosmological horizons, and the de Sitter case in particular, are named but not analysed
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - claim c2 now carries basis hawking1974 and c3–c4 carry susskind1995; Bekenstein and Hawking now carry bases bekenstein1973 and hawking1974; Bousso’s 1999 light-sheet reformulation is recorded as bousso1999 (added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

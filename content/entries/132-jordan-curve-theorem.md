@@ -46,7 +46,7 @@ connections:
 - '133'
 - '137'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every simple closed curve in the plane divides the plane into exactly two
     regions, one bounded and one unbounded, with the curve as their shared boundary.
@@ -70,10 +70,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Jordan’s proof, its gap and the later rigorous proofs await a check against the recorded works and a defensible attribution sequence
-  - the claim that a Jordan curve may enclose a region of positive area is stated without a reference or an example
-  - the Alexander horned sphere example needs a source and a figure before publication
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Jordan's proof and its gap are recorded; the first rigorous proof, Veblen 1905 (Transactions of the American Mathematical Society 6, 83 to 98), is recorded as veblen1905 (added 2026-11-27)
+  - the claim that a Jordan curve may enclose a region of positive area is supported by Osgood 1903 (Transactions of the American Mathematical Society 4, 107 to 112), recorded as osgood1903 (added 2026-11-27)
+  - the Alexander horned sphere source is confirmed (Alexander, Proceedings of the National Academy of Sciences 10, 1924, pages 8 to 10), recorded as alexander1924 (added 2026-11-27); a figure still needs to be drawn under design/figures/
+  - the winding-number claim c3 and the straightening claim c4 lack bibliography entries; the latter is the Schönflies theorem, recorded as schoenflies1906 (added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -149,8 +149,8 @@ A strengthening belongs to the same story: a homeomorphism of the plane
 carries the curve to a circle, so both sides can be straightened out. That
 fails one dimension up. Alexander’s horned sphere separates three-dimensional
 space, yet its exterior is not a ball, so no homeomorphism of space untangles
-it. Separation survives in every dimension; straightening does not. **The
-dates and the order of attribution await a check against the recorded works.**
+it. Separation survives in every dimension; straightening does not. The
+dates and the order of attribution were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

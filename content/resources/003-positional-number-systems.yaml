@@ -23,8 +23,8 @@ people:
     note: writing in the seventh century, as the entry states
   - name: al-Khwarizmi
     role: author
-    basis: unverified
-    note: his account of Indian reckoning survives only in Latin, and his Latinised name is the root of the word algorithm
+    basis: crossleyhenry1990
+    note: his account of Indian reckoning survives only in Latin, and his Latinised name is the root of the word algorithm; verified against Crossley and Henry 1990, Historia Mathematica 17, 103-131, the translation of Cambridge University Library Ms. Ii.vi.5 (proposed key crossleyhenry1990)
 
 places: []
 
@@ -56,8 +56,8 @@ claims:
   - id: c5
     text: one tenth has no finite binary expansion, so in double precision nought point one is not exactly one tenth
     kind: theorem
-    scope: ten has prime factors two and five while two has only two; the double-precision value is a computed instance
-    basis: unverified
+    scope: ten has prime factors two and five while two has only two; verified against binary64, where nought point one is stored as 0.10000000000000000555 and nought point one plus nought point two is not nought point three (proposed printed reference goldberg1991)
+    basis: goldberg1991
     status: attested
 
 facets:

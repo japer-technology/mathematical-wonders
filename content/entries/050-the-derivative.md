@@ -42,7 +42,7 @@ connections:
 - '057'
 - '058'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The derivative of f at x equals the limit, as the step h tends to zero, of the change in f over that step divided by the step.
   equations:
@@ -64,10 +64,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates for Newton’s tract De Analysi and for the Leibniz paper of 1684 await a check against the recorded works before they can be cited
-  - the claim that Lagrange introduced the prime notation needs a source and a precise date
   - the single worked example is a cubic, so a second function, differentiated by the product or quotient rule, would test the definition further
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the prime notation is now cited to Cajori (1928), who records it in the Théorie des fonctions analytiques of 1797; the related notation Euler used in 1770 is not mentioned in the entry
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

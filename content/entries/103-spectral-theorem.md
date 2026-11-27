@@ -52,7 +52,7 @@ connections:
   - '108'
   - '109'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every self-adjoint operator on a finite-dimensional inner-product space has an orthonormal basis of eigenvectors, and every eigenvalue of such an operator is real.
   equations:
@@ -78,9 +78,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Cauchy in 1829 and Hermite in 1855 need primary-source checking
-    - the variational step in the proof sketch needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - a bibliography entry for von Neumann's Mathematische Annalen 102 (1930) paper is still to be added; Hilbert's basis (hilbert1904) is already recorded
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

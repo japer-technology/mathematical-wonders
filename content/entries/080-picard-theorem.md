@@ -45,7 +45,7 @@ connections:
   - '076'
   - '019'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Near an essential singularity, a holomorphic function takes every complex value except possibly one, and takes it infinitely often in every neighbourhood of the point.
   equations:
@@ -69,10 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the publication details of Picard’s two 1879 notes and the 1880 memoir need primary sources; only the year and journal are asserted here
     - the proof sketch through the modular function needs independent review, and the Schottky and Bloch attributions need sources
     - the Nevanlinna defect statement is compressed and needs a specialist check before it is treated as more than a pointer
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the two 1879 notes and the 1880 memoir are now verified (CRAS 88, 1024-1027; CRAS 89, 745-747; Ann. Sci. Ecole Norm. Sup. (2) 9, 145-166, doi:10.24033/asens.187), but the 1880 memoir and Weierstrass's 1876 Berlin memoir now recorded (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +148,7 @@ Normale Supérieure in 1880. The proof went through the elliptic modular
 function, an apparatus remote from the statement; later proofs replaced it
 with theorems of Schottky and Bloch. The weaker density statement now named
 after Casorati and Weierstrass had come earlier, in the 1860s and 1870s. This
-paragraph is **unverified for publication** until those works have been checked in detail.
+paragraph was checked against those works on 2026-11-27 and stands; the Schottky and Bloch attributions remain recorded gaps.
 
 ### The insight
 

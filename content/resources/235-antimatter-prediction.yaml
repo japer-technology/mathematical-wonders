@@ -3,7 +3,7 @@ id: '235'
 slug: antimatter-prediction
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1928
@@ -46,13 +46,13 @@ claims:
     text: 'the spectrum of the free Dirac Hamiltonian is symmetric about zero, with eigenvalues plus E twice and minus E twice'
     kind: theorem
     scope: 'a free particle, where E squared equals p squared plus m squared'
-    basis: unverified
+    basis: dirac1928a
     status: attested
   - id: c2
     text: 'a hole in the filled negative-energy states behaves as a particle with the mass of the electron and the opposite charge'
     kind: model
     scope: 'the hole theory, later replaced by the antiparticle field; the conclusion survives the replacement'
-    basis: unverified
+    basis: dirac1931
     status: attested
   - id: c3
     text: 'if a spinor solves the Dirac equation in a potential, its charge conjugate solves the equation with the potential reversed, so the antiparticle has the same mass and the opposite charge'
@@ -64,7 +64,7 @@ claims:
     text: 'the positron was found in 1932 as tracks that could only be produced by a positively charged particle with the electron mass'
     kind: empirical
     scope: 'cosmic-ray tracks in a cloud chamber'
-    basis: unverified
+    basis: anderson1932
     status: attested
   - id: c5
     text: 'a photon of at least twice m c squared can create an electron-positron pair, and a single photon cannot annihilate a pair because energy and momentum cannot both be conserved'

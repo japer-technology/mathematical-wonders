@@ -12,6 +12,7 @@ chronology:
   display: '1907–1912'
   status: attributed
   basis: perron1907
+  note: Perron, Mathematische Annalen 64 (1907) 248-263; Frobenius, Sitzungsberichte der Koeniglich Preussischen Akademie der Wissenschaften (1912) 456-477
   region: null
   also: []
 
@@ -32,19 +33,19 @@ claims:
     text: a strictly positive square matrix has a real eigenvalue larger in modulus than every other, of algebraic multiplicity one
     kind: theorem
     scope: strictly positive entries; the inequality is strict
-    basis: unverified
+    basis: perron1907
     status: attested
   - id: c2
     text: for a non-negative irreducible matrix the conclusion survives with a non-strict inequality
     kind: theorem
     scope: equality is possible for other eigenvalues when the matrix is periodic
-    basis: unverified
+    basis: frobenius1912
     status: attested
   - id: c3
     text: the matching eigenvector can be chosen with strictly positive entries, as can a left eigenvector
     kind: theorem
     scope: both are one-signed; the root is the asymptotic growth rate along the dominant direction
-    basis: unverified
+    basis: perron1907
     status: attested
   - id: c4
     text: the normalised iterates converge to a multiple of the Perron vector for any positive starting vector

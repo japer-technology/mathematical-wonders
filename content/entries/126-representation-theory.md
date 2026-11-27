@@ -52,7 +52,7 @@ connections:
   - '115'
   - '103'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A representation assigns to each element of a group an invertible matrix, so that multiplying two group elements corresponds exactly to multiplying their two matrices, and the identity element corresponds to the identity matrix.
   equations:
@@ -80,10 +80,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the statement that two representations of a finite group with the same character are isomorphic is used without proof and needs the orthogonality relations
-    - the Frobenius, Burnside and Dedekind attributions, and the claim about the word Darstellung, need checking against the recorded works
+    - the statement that two representations of a finite group with the same character are isomorphic is used without proof and needs the orthogonality relations; a textbook citation, recorded as serre1977 (added 2026-11-27), is in the bibliography (added 2026-11-27)
     - the chemical and particle-physics examples are named without sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the complete-reducibility claims c2 and c3 rest on Maschke's theorem, recorded as maschke1899 (Mathematische Annalen 52, 363 to 368, added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -77,7 +77,7 @@ editorial:
     - the-reflection
   gaps:
     - the orthogonalisation attribution rests on gram1883 and schmidt1907, both marked details-unchecked in the bibliography; the earlier Laplace and Cauchy uses remain unsourced
-    - Householder 1958, Kublanovskaya 1961 and Francis 1961 are verified against the literature and proposed for the bibliography (householder1958, kublanovskaya1961, francis1961); the floating-point claims (backward stability, operation counts) remain unsourced
+    - Householder 1958, Kublanovskaya 1961 and Francis 1961 are verified against the literature and recorded (householder1958, kublanovskaya1961, francis1961, added 2026-11-27); the floating-point claims (backward stability, operation counts) remain unsourced
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

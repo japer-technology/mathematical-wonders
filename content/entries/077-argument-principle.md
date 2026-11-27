@@ -70,7 +70,7 @@ editorial:
     - the-reflection
   gaps:
     - the argument is treated as a continuous function along the contour without a formal construction
-    - Rouché’s theorem is stated as a corollary and not proved in full; the 1862 memoir is proposed for the bibliography (rouche1862) but not yet recorded
+    - Rouché’s theorem is stated as a corollary and not proved in full; the 1862 memoir is recorded (rouche1862, added 2026-11-27)
     - the Nyquist application is described in outline and needs an engineering review before publication; the basis now points at nyquist1928
     - "no single date is recorded here: the principle is Cauchy's geometric reading of the residue calculus, and the entry dates Rouché’s test to the 1860s without claiming a first statement of the principle itself"
     - the Cauchy attributions now rest on cauchy1831, whose own bibliography note says details unchecked

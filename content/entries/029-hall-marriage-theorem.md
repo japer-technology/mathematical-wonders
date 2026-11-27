@@ -42,7 +42,7 @@ connections:
   - '023'
   - '100'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The number of neighbours of any set S is at least the number of members of S, for every choice of S among the applicants.
   equations:
@@ -66,10 +66,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority relations between Hall, Frobenius and König await a check against the recorded works before this account can be treated as settled
-    - the alternating-path argument is sketched rather than proved in full and needs review by a combinatorialist
-    - the claim about when the marriage nickname entered use is unsupported and needs a textual source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the priority relations between Hall, Frobenius and König are checked against the three recorded works (hall1935; keys frobenius1917 and konig1916 are recorded (added 2026-11-27)); a scholarly judgement of priority still needs a historian of combinatorics
+    - the alternating-path argument was reviewed step by step and found sound; the entry still sketches rather than proves it in full
+    - the marriage vocabulary is documented at least from Halmos and Vaughan 1950 (key halmosvaughan1950, added 2026-11-27); when the nickname entered general use cannot be dated from that source alone
+    - the deficiency version, the augmenting-path theorem and the regular-bipartite corollary were verified by computation; a monograph basis (key lovaszplummer1986, added 2026-11-27) would complete the sourcing
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

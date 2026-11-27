@@ -69,7 +69,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1644 date for Mengoli's posing of the problem appears in secondary accounts, but his own publication is the Novae quadraturae arithmeticae of 1650; the 1644 source needs checking before publication (proposed key mengoli1650)
+    - the 1644 date for Mengoli's posing of the problem appears in secondary accounts, but his own publication is the Novae quadraturae arithmeticae of 1650; the 1644 source needs checking before publication (key mengoli1650, added 2026-11-27)
     - Euler's announcement of December 1735 and the 1740 publication are recorded in research/references.bib, as is the Bernoulli treatise, but the primary texts have not been consulted directly
     - the sine product is used without justifying the passage from a finite to an infinite product, which is the step Euler himself did not supply
     - the natural-density reading of the coprime claim is stated in the prose; the result is verified (Cesàro 1883; earlier as a density statement by Dirichlet 1849), and a bibliography entry (key cesaro1883 added 2026-11-27)

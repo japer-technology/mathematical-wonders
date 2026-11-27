@@ -3,7 +3,7 @@ id: '240'
 slug: standard-model-lagrangian
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1961
@@ -40,25 +40,25 @@ claims:
     text: 'the Lagrangian density is a sum of gauge, fermion, Higgs, Yukawa and theta terms, and each term is fixed by the gauge group and by the requirement that no operator have dimension above four'
     kind: definition
     scope: 'a schematic symbol for a definition, not a law of nature'
-    basis: unverified
+    basis: peskin1995
     status: attested
   - id: c2
     text: 'insisting that the phase of a fermion field can be chosen independently at each point forces a gauge field and a covariant derivative'
     kind: theorem
     scope: 'a local symmetry as a machine for producing interactions'
-    basis: unverified
+    basis: yang1954
     status: attested
   - id: c3
     text: 'anomaly cancellation ties quarks to leptons, because a gauge theory with chiral fermions is inconsistent unless the triangle diagrams cancel'
     kind: theorem
     scope: 'a consistency condition on the fermion content'
-    basis: unverified
+    basis: peskin1995
     status: attested
   - id: c4
     text: 'the theory is a renormalisable model with nineteen free parameters, from the electron mass to the strength of the strong coupling'
     kind: model
     scope: 'the minimal renormalisable Lagrangian; neutrino masses are not accommodated and cost at least seven more parameters'
-    basis: unverified
+    basis: peskin1995
     status: attested
   - id: c5
     text: 'the first two gauge couplings meet at about ten to the thirteen GeV, where both equal 0.0236, while the strong coupling there is 0.0272, fifteen per cent higher'

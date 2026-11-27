@@ -80,7 +80,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Hawking’s 1975 paper (Communications in Mathematical Physics 43, 199–220) and the Euclidean argument of Gibbons and Hawking (Physical Review D 15, 2738, 1977) have been checked and are proposed for the bibliography but not yet recorded there
+    - Hawking’s 1975 paper (Communications in Mathematical Physics 43, 199–220) and the Euclidean argument of Gibbons and Hawking (Physical Review D 15, 2738, 1977) have been checked and are proposed for the bibliography and recorded there (added 2026-11-27)
     - the 1974 Nature letter states the temperature with a prefactor that differs by a factor of two from the settled formula; the displayed eight-pi form rests on the 1975 paper
     - no observation of Hawking radiation exists; the entry must not be read as reporting a measured effect
     - the numerical lifetime uses the blackbody approximation and omits greybody factors, which change it by factors of order unity

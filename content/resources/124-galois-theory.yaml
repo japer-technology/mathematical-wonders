@@ -58,7 +58,7 @@ claims:
     text: A polynomial is solvable by radicals exactly when its Galois group is solvable
     kind: theorem
     scope: the pay-off of the correspondence, stated as the third part of the theory
-    basis: unverified
+    basis: galois1846
     status: attested
   - id: c4
     text: The order of the Galois group is at most the degree of the extension, with equality exactly for Galois extensions
@@ -70,7 +70,7 @@ claims:
     text: A regular polygon is constructible with compass and straightedge exactly when the count of integers coprime to its number of sides is a power of two
     kind: theorem
     scope: constructing the polygon is a tower of quadratic extensions, and the Galois group of the cyclotomic field is the multiplicative group modulo the number of sides
-    basis: unverified
+    basis: wantzel1837
     status: attested
 
 facets:

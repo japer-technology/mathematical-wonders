@@ -27,7 +27,7 @@ people:
   - name: Bernhard Riemann
     role: independent
     work: the reading through the Cauchy–Riemann equations, in the nineteenth century
-    basis: unverified
+    basis: riemann1851
 
 places: []
 
@@ -36,13 +36,13 @@ claims:
     text: the sum of the second partial derivatives of the unknown in each coordinate direction is zero
     kind: definition
     scope: a twice differentiable function on a domain, with a boundary condition supplied separately
-    basis: unverified
+    basis: poisson1813
     status: attested
   - id: c2
     text: a harmonic function equals its average over any sphere round a point, and has no interior maximum or minimum unless it is constant
     kind: theorem
     scope: the mean value property and the maximum principle on a connected domain
-    basis: unverified
+    basis: gauss1840
     status: attested
   - id: c3
     text: a boundary value problem for the Laplace equation has at most one solution
@@ -54,7 +54,7 @@ claims:
     text: the real and imaginary parts of a holomorphic function are harmonic, so a conformal map carries a Laplace problem from a difficult domain to an easy one
     kind: theorem
     scope: two dimensions, on a simply connected domain where a conjugate harmonic function exists
-    basis: unverified
+    basis: riemann1851
     status: attested
   - id: c5
     text: a soap film minimises area, and for small slopes its height is harmonic

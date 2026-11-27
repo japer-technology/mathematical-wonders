@@ -48,7 +48,7 @@ connections:
   - '182'
   - '183'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'The sum of the second derivatives of the potential in every direction is zero, so the function equals its own average around every point.'
   equations:
@@ -72,9 +72,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the eighteenth-century origin of the equation and the attribution of the mean value property to Gauss need primary-source checks
-    - the convergence of the averaging iteration is asserted without a proof and needs review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Laplace 1780s attribution is verified against published sources but has no entry in research/references.bib (key laplace1785 proposed)
+    - the uniqueness and soap-film claims c3 and c5 have no bibliography entry (key evans2010 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

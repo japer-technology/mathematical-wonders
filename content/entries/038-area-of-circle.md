@@ -38,7 +38,7 @@ connections:
   - '045'
   - '048'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The area of a circle equals pi times the square of its radius.
   equations:
@@ -60,9 +60,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates for Lambert, Lindemann and the adoption of the symbol π need primary-source checking
-    - the polygon bounds and the difference quotient are computed here and need independent verification
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the dates for Lambert (1761) and Lindemann (1882) are checked against the recorded works (lambert1761, lindemann1882); the Jones 1706 adoption of the symbol pi rests on Cajori's history (cajori1928) and the original text has not been inspected
+    - the polygon bounds and the difference quotient were recomputed independently and agree with the entry
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

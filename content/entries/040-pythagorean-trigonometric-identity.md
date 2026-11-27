@@ -38,7 +38,7 @@ connections:
   - '041'
   - '036'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The square of the sine of an angle plus the square of its cosine equals one, for every angle.
   equations:
@@ -62,10 +62,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that the identity appears in substance in Ptolemy's chord constructions needs a checked source
+    - the claim that the identity appears in substance in Ptolemy's chord constructions is checked against ptolemy1984 - the chord-table relation for supplementary angles is the identity in chord form
     - the role of the identity in the history of function notation is asserted in outline and needs a reviewer with a history-of-mathematics background
-    - the hyperbolic comparison should be confirmed by a geometer before the entry leaves draft
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the hyperbolic comparison is verified symbolically and numerically (cosh squared t minus sinh squared t equals one); the remark that the minus sign is why a Lorentz interval is not a distance has not been checked against a relativity source
+    - the power-series coefficients, the differentiation argument and the numerical examples were recomputed and agree with the entry
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

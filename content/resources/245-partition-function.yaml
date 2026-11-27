@@ -27,7 +27,8 @@ people:
   - name: Ludwig Boltzmann
     role: author
     work: the exponential weighting of states
-    basis: unverified
+    basis: boltzmann1868
+    note: proposed for the bibliography as boltzmann1868 (Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten, Wiener Berichte 58, 517–560, 1868), where the exponential distribution over states appears
 
 places: []
 
@@ -36,19 +37,19 @@ claims:
     text: the partition function is the sum over microstates of e to the power minus beta times the energy of that state, with beta equal to one over Boltzmann's constant times temperature
     kind: definition
     scope: the canonical ensemble, with fixed volume, no exchange of particles and a reservoir at temperature T
-    basis: unverified
+    basis: gibbs1902
     status: attested
   - id: c2
     text: the probability of a state is e to the power minus beta times its energy divided by the partition function, which is the normalising denominator
     kind: theorem
     scope: the canonical ensemble at equilibrium
-    basis: unverified
+    basis: gibbs1902
     status: attested
   - id: c3
     text: every equilibrium thermodynamic quantity is a derivative of the logarithm of the partition function, and the Helmholtz free energy is minus k T times that logarithm
     kind: theorem
     scope: the canonical ensemble, with the sum over states rather than over energy levels
-    basis: unverified
+    basis: gibbs1902
     status: attested
   - id: c4
     text: the partition function is a Laplace transform of the density of states, turning a function of energy into a function of temperature

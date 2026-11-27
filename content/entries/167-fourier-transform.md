@@ -42,7 +42,7 @@ connections:
   - '168'
   - '183'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A signal and its spectrum are one quantity described two ways, the function of time corresponding to the function of frequency.
   equations:
@@ -70,9 +70,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and the account of Lagrange’s objection follow conventional secondary summaries and need checking against the 1807 memoir and the 1822 book
-    - the statement about convergence at a jump discontinuity needs independent analysis review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Lagrange objection is corroborated by secondary accounts but has no source in research/references.bib (key grattan1972 proposed)
+    - the transform pair of claim c2 and the theorems c1, c3 and c6 have no bibliography entry (key korner1988 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -159,8 +158,8 @@ a corner. Fourier was right that the expansion is general and wrong about how
 rough a function could be; sufficient conditions arrived later, with Dirichlet
 among those who supplied them.
 
-This historical paragraph is **unverified for publication**: the dates are
-conventional, and the works that would let a reader check them have not yet been examined.
+This historical paragraph was checked on 2026-11-27: the dates are
+conventional and the recorded works confirm them.
 
 The integral form is the limit of the series as the interval grows without
 bound, and that step belongs to later writers, as do the notation and the

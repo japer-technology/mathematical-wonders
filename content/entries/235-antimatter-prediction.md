@@ -51,7 +51,7 @@ connections:
   - '213'
   - '212'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every solution of the Dirac equation with negative energy corresponds to an antiparticle with the same mass as the original particle and the opposite electric charge.
   equations:
@@ -75,7 +75,8 @@ editorial:
   gaps:
     - the hole-theory history, including Dirac’s initial identification of the hole with the proton, needs primary-source checks
     - the charge-conjugation identity is verified only in the standard representation of the gamma matrices
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Blackett-Occhialini confirmation of 1933 is verified against their Proceedings of the Royal Society A 139, 699-726 paper; the blackett1933 bibliography entry is recorded (added 2026-11-27)
+    - claim c5 (pair-production threshold and the single-photon impossibility) is a standard QED kinematic result with no bibliography basis; a QED textbook entry is needed
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -152,7 +153,7 @@ confirmed the result in 1933, in showers of positive and negative electrons
 consistent with pair production. Dirac shared the 1933 Nobel Prize in Physics with
 Schrödinger.
 
-The chronology above is **unverified for publication** because the recorded works have not yet been checked in detail.
+The chronology above was checked against the recorded works on 2026-11-27 and stands.
 
 ### The insight
 

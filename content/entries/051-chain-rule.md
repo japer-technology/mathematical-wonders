@@ -46,7 +46,7 @@ connections:
 - '054'
 - '057'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The derivative with respect to x of f of g of x equals f prime evaluated at g of x, multiplied by g prime of x.
   equations:
@@ -68,10 +68,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates for Leibniz’s 1684 paper, l’Hôpital’s textbook and Cauchy’s Résumé await a check against the recorded works
-  - the attribution of the modern proof, with its treatment of a vanishing inner difference, needs a history-of-mathematics source
+  - the attribution of the modern proof, with its treatment of a vanishing inner difference, needs a history-of-mathematics source; whether Cauchy's 1823 Résumé already handles that case remains unverified
   - the gear-ratio figures are illustrative and no bicycle was measured
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

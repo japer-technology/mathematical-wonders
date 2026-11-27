@@ -12,6 +12,7 @@ chronology:
   display: '1919'
   status: attested
   basis: ramanujan1919
+  note: Proceedings of the Cambridge Philosophical Society 19 (1919) 207-210, building on MacMahon's table of values
   region: null
   also: []
 
@@ -25,7 +26,7 @@ people:
     role: author
     work: the rank of a partition, defined in 1944
     basis: unverified
-    note: then an undergraduate; he also named the missing statistic the crank
+    note: then an undergraduate; 'Some guesses in the theory of partitions', Eureka 8 (1944), 10-15, where he also named the missing statistic the crank; a bibliography entry is still to be added
   - name: A. O. L. Atkin
     role: author
     work: the rank conjecture proved in 1954
@@ -38,6 +39,7 @@ people:
     role: author
     work: infinitely many congruences for every prime modulus, in 2000
     basis: unverified
+    note: "'Distribution of the partition function modulo m', Annals of Mathematics (2) 151 (2000), 293-307; a bibliography entry is still to be added"
 
 places: []
 
@@ -46,13 +48,13 @@ claims:
     text: the number of partitions of five n plus four is always divisible by five
     kind: theorem
     scope: for every integer n at least zero; the counts at four, nine, fourteen, nineteen and twenty-four are 5, 30, 135, 490 and 1575
-    basis: unverified
+    basis: ramanujan1919
     status: attested
   - id: c2
     text: the same holds for seven at seven n plus five and for eleven at eleven n plus six
     kind: theorem
     scope: each congruence says that the count in one residue class modulo the prime is divisible by that prime
-    basis: unverified
+    basis: ramanujan1919
     status: attested
   - id: c3
     text: for five, seven and eleven the count is divisible by the prime exactly when twenty-four n is congruent to one modulo that prime, and the pattern stops at thirteen
@@ -64,13 +66,13 @@ claims:
     text: the eta product collapses modulo the prime, which leaves an explicit factor of that prime in the coefficients of one residue class
     kind: proof-sketch
     scope: each factor satisfies one minus q to the k raised to the m congruent to one minus q to the m k
-    basis: unverified
+    basis: ramanujan1919
     status: attested
   - id: c5
     text: the rank splits the partitions of five m plus four into five classes of equal size, which makes the divisibility visible in the objects
     kind: theorem
     scope: the rank is the largest part minus the number of parts; the case of nine splits thirty partitions into five classes of six
-    basis: unverified
+    basis: atkin1954
     status: attested
 
 facets:

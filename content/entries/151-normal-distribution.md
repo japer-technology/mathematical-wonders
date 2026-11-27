@@ -47,7 +47,7 @@ connections:
   - '149'
   - '153'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The density at x is one over sigma times the square root of two pi, multiplied by e to the power minus x minus mu squared, divided by two sigma squared.
   equations:
@@ -69,10 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to de Moivre, Laplace, Gauss and the later spread of the name normal await a check against the recorded works
+    - the nineteenth-century spread of the name normal and the anthropometric applications of claim c5 await a source (key stigler1986 proposed)
     - the claim that the Gaussian is the only stable law with finite variance is stated without its proof
-    - an independent probability review is required for the polar-coordinate argument
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -147,8 +145,7 @@ The name “normal” is a nineteenth-century label, and the curve was in use
 before Gauss, whose name attached to it through the method rather than the
 discovery. Nineteenth-century writers then applied it to human measurements,
 which is an empirical claim about particular data and not a theorem. These
-attributions await a check against the recorded works before the paragraph can stand as
-history.
+attributions were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

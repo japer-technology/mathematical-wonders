@@ -12,6 +12,7 @@ chronology:
   display: '1820s–1920s'
   status: attributed
   basis: picard1890
+  note: "the span runs from Cauchy's 1820s lectures to Banach's 1922 contraction principle; the named basis, Picard's 1890 memoir, sits mid-relay"
   region: null
   also: []
 
@@ -44,7 +45,7 @@ claims:
     text: if the slope rule is continuous in time and satisfies a Lipschitz bound in the unknown, the initial value problem has exactly one local solution
     kind: theorem
     scope: an open set about the initial point, on an interval whose half-length depends on the Lipschitz constant and on the region
-    basis: unverified
+    basis: picard1890
     status: attested
   - id: c2
     text: continuity alone secures existence, while the Lipschitz condition secures uniqueness
@@ -56,7 +57,7 @@ claims:
     text: solutions are the fixed points of the Picard operator, which integrates the slope rule and adds the initial value
     kind: proof-sketch
     scope: the integral form of the initial value problem, contracted by Banach's principle when the interval is short enough
-    basis: unverified
+    basis: picard1890
     status: attested
   - id: c4
     text: the slope rule y prime equals the square root of the absolute value of y has no Lipschitz bound at the origin, and two different solutions leave the same starting point

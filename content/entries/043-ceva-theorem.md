@@ -42,7 +42,7 @@ connections:
   - '047'
   - '035'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The ratios AF over FB, BD over DC and CE over EA multiply to one exactly when the three lines from the vertices meet at a single point.
   equations:
@@ -64,10 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that an eleventh-century Andalusian treatise states the theorem before Ceva needs a manuscript-based source
-    - the trigonometric form is asserted to appear in Ceva's own book and needs checking
-    - the barycentric proof sketch should be reviewed by a geometer
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Andalusian precedent is verified against Hogendijk 1995 (key hogendijk1995, added 2026-11-27); the Istikmal survives in fragments and a direct inspection of the manuscript text is still wanted
+    - the claim that the trigonometric form appears in the European tradition shortly after 1678 needs a named source; the entry does not assert that Ceva's own book contains it
+    - the barycentric proof sketch was reviewed and found sound; the worked triangle, the mass model and the converse case were recomputed and agree with the entry
+    - the theorem and its corollaries were verified by recomputation; the book itself (ceva1678) has not been inspected page by page
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -19,11 +19,11 @@ people:
   - name: Jacob Bekenstein
     role: author
     work: the argument of 1973 that a black hole's entropy must be proportional to its horizon area
-    basis: unverified
+    basis: bekenstein1973
   - name: Stephen Hawking
     role: author
     work: the calculation of 1974 that fixed the constant at one quarter and gave the hole a temperature
-    basis: unverified
+    basis: hawking1974
   - name: Gerard 't Hooft
     role: author
     work: the conference contribution of 1993 that put the general statement forward
@@ -35,7 +35,8 @@ people:
   - name: Raphael Bousso
     role: author
     work: the light-sheet reformulation of 1999
-    basis: unverified
+    basis: bousso1999
+    note: proposed for the bibliography as bousso1999 (Journal of High Energy Physics 07 (1999) 004)
 
 places: []
 
@@ -50,19 +51,19 @@ claims:
     text: a black hole's entropy equals its horizon area divided by four Planck areas, which fixes the constant at one quarter
     kind: theorem
     scope: semiclassical black-hole thermodynamics, where the bound is saturated
-    basis: unverified
+    basis: hawking1974
     status: attested
   - id: c3
     text: the bound follows from a consistency argument, since packing more entropy than the black hole of the same radius would collapse the region and enlarge the horizon beyond it
     kind: proof-sketch
     scope: a heuristic that assumes the second law and the area law for black holes, and does not say what the microscopic degrees of freedom are
-    basis: unverified
+    basis: susskind1995
     status: attested
   - id: c4
     text: the interior of a region is a projection of its boundary data, the way a three-dimensional image is encoded on a flat plate
     kind: analogy
     scope: an analogy, and the source of the name, not a description of the mechanism; it does not say that space is two-dimensional
-    basis: unverified
+    basis: susskind1995
     status: attributed
 
 facets:

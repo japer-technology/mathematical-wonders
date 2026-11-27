@@ -51,7 +51,7 @@ connections:
   - '221'
   - '222'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The square of the expansion rate equals eight pi G over three times the density, minus the curvature over the square of the scale factor, plus the cosmological constant over three.
   equations:
@@ -76,9 +76,7 @@ editorial:
     - the-reflection
   gaps:
     - the age integral is evaluated numerically from the stated parameters, not from a closed-form solution
-    - the 1922 and 1927 attributions and the history of the cosmological constant need primary sources
-    - the curvature bound quoted from cosmic microwave background data needs a current survey reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the curvature figure of 0.002 matches the Planck 2018 one-sigma constraint (0.0007 plus or minus 0.0019) rather than the 95 per cent limit; the wording should be reviewed at editorial
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

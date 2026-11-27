@@ -12,7 +12,7 @@ themes:
 - primes
 expression:
   kind: math
-  latex: '(p-1)!\equiv-1\ (\mathrm{mod}\ p)\iff p\ \text{prime}'
+  latex: '(p-1)!\equiv-1\ (\mathrm{mod}\ p)\iff p\ \text{prime}\ (p>1)'
   source: (p-1)! ≡ -1 (mod p) iff p is prime
   confidence: medium
   notes:
@@ -39,7 +39,7 @@ connections:
   - '081'
   - '086'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The factorial of p minus one is congruent to minus one modulo p exactly when p is a prime number greater than one.
   equations:
@@ -61,9 +61,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Waring’s 1770 attribution to Wilson and Lagrange’s 1771 proofs await a check against the recorded works before the dating is kept
-    - the list of known Wilson primes needs a checked computational source and a stated search bound
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - "the list of known Wilson primes is verified against Costa, Gerbicz and Harvey, Math. Comp. 83 (2014) 3071-3091 (doi:10.1090/S0025-5718-2014-02800-7): only 5, 13 and 563, with none below 2 times 10 to the 13; a bibliography entry is still to be added"
+    - the Leibniz manuscript attribution rests on Dickson's History of the Theory of Numbers (1919), which dates a Leibniz manuscript of the observation to 1682; a bibliography entry is still to be added
+    - the Berlin volume carrying Lagrange's proof is dated 1771 and appeared in print in 1773; the display dates are kept, but the print year deserves a footnote in the entry
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

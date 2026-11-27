@@ -78,7 +78,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1837 date and the description of Dirichlet’s introduction of characters rest on secondary sources not yet recorded in research/references.bib
+    - the 1837 date and the description of Dirichlet’s introduction of characters rest on secondary sources recorded in research/references.bib (added 2026-11-27)
     - the statement that the case of modulus four can be settled elementarily needs checking against a standard textbook treatment
     - the prime counts modulo four at each range should be recomputed independently of the script used here
     - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them

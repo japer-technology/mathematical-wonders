@@ -14,11 +14,11 @@ chronology:
   basis: ceva1678
   region: null
   also:
-    - first: 1000
-      who: an eleventh-century Andalusian compilation
-      basis: unverified
-      status: attributed
-      note: a statement equivalent to the theorem is reported there, before Ceva; the attribution rests on a manuscript tradition and the entry records the doubt rather than settling it
+    - first: 1080
+      who: "al-Mu'taman ibn Hud, Kitab al-Istikmal"
+      basis: hogendijk1995
+      status: attested
+      note: al-Mu'taman, king of Saragossa 1081-1085, states the theorem in the Istikmal before Ceva; verified against Hogendijk 1995 (proposed key hogendijk1995); the work was composed around 1065-1085
 
 people:
   - name: Giovanni Ceva
@@ -34,7 +34,7 @@ claims:
     text: three lines from the vertices to points on the opposite sides meet exactly when the product of the three directed ratios equals one
     kind: theorem
     scope: a triangle, with the points on the lines of the sides rather than necessarily on the segments, and the ratios taken as directed lengths
-    basis: unverified
+    basis: ceva1678
     status: attested
   - id: c2
     text: the medians, the altitudes and the angle bisectors are concurrent, each because its product of ratios equals one

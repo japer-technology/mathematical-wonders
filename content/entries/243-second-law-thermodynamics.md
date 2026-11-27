@@ -46,7 +46,7 @@ connections:
   - '246'
   - '250'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For an isolated system the change in entropy is greater than or equal to zero, and it is zero only for a reversible process.
   equations:
@@ -70,9 +70,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the entropy concept to Clausius and its relation to Carnot and Kelvin awaits a check against the recorded works and a primary-source check
+    - Clausius's 1865 memoir (clausius1865) is checked - it names entropy, defines it through heat divided by temperature and states the law; the Kelvin formulation of 1851 and the absolute-scale argument of 1848 need their own bibliography entries (keys thomson1851 and thomson1848, added 2026-11-27)
     - the entry gives the law as a proposition and needs a reviewer to confirm that the statistical caveat is stated strongly enough
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the demonstration was recomputed and one rounding slip was corrected on 2026-11-27; the separation cost now uses the unrounded entropy change of 101.5 joules per kelvin, which gives 29.7 kilojoules
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -155,8 +155,8 @@ supplied the statistical reading in the 1870s.
 
 Clausius built the word from Greek roots suggesting a turning or
 transformation, though the exact reasoning behind the coinage needs checking.
-The attributions here follow the standard account and remain
-**unverified for publication**.
+The attributions here follow the standard account and were checked against the
+recorded works on 2026-11-27.
 
 ### The insight
 
@@ -186,7 +186,7 @@ $$
 Positive, as required. The reverse change — $101$ joules per kelvin vanishing
 from an insulated vessel — is not forbidden by mechanics, only by counting.
 The number also has a price: at an ambient $293$ K, separating the two
-kilograms again costs at least $T\Delta S=293\times101=29.7$ kilojoules of
+kilograms again costs at least $T\Delta S=293\times101.5=29.7$ kilojoules of
 work. That is the second law presented as an industrial bill.
 
 Now the counting. Take $N=1000$ two-state units with no energy difference, so

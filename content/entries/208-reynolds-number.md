@@ -74,7 +74,7 @@ editorial:
   gaps:
   - the critical Reynolds number for pipe flow is quoted as a range and depends on disturbance level; it needs an engineering source
   - the dynamic-similarity argument omits surface roughness, compressibility and surface tension
-  - the Purcell 1977 and Stokes 1851 references are missing from research/references.bib (proposed in the claim-check report); claim c5 and the Stokes and Purcell attributions stay basis-unverified until they are added
+  - the Purcell 1977 and Stokes 1851 references are recorded in research/references.bib (added 2026-11-27); claim c5 and the Stokes and Purcell attributions stay basis-unverified until they are added
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

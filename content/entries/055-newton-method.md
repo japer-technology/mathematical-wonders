@@ -45,7 +45,7 @@ connections:
   - '053'
   - '054'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The next estimate equals the current estimate minus the value of the function there divided by its slope there, so each step follows the tangent line to where it crosses zero.
   equations:
@@ -69,9 +69,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date and the exact form of Newton’s 1669 manuscript method, and the extent of Raphson’s and Simpson’s contributions, need primary-source checking
-  - the claim that the two-cycle in the failure example is superattracting needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Simpson 1740 form is verified against secondary scholarship (Gander's 'Landmarks' survey; historical literature), and the superattracting two-cycle is confirmed by direct computation; a bibliography entry for Simpson 1740 is proposed but not yet added
+  - a direct reading of Newton's 1669 manuscript and Simpson's essay of 1740 remains desirable
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

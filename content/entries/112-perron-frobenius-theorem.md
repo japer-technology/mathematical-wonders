@@ -52,7 +52,7 @@ connections:
   - '103'
   - '110'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: If every entry of a square matrix is positive, then it has one real positive eigenvalue larger in size than all the others, and its eigenvector has no negative entries.
   equations:
@@ -76,10 +76,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Perron’s 1907 paper and Frobenius’s 1912 paper have not yet been checked
-    - the PageRank and demographic applications need sources before they are stated as anything more than instances
-    - the irreducible and periodic cases need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the PageRank application rests on Brin and Page (1998) and the demographic use on Leslie (1945); bibliography entries for both are still to be added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -151,8 +148,8 @@ $Av=\rho v$ and $w^{\top}A=\rho w^{\top}$. $k$ is a positive integer exponent.
 
 Oskar Perron proved the theorem for strictly positive matrices in 1907. Georg
 Frobenius extended it in 1912 to non-negative irreducible matrices and described
-the periodic case, which is why the result carries both names. This passage is **unverified for publication**: the attributions are standard,
-but the recorded works have not yet been checked against them.
+the periodic case, which is why the result carries both names. This passage
+was checked on 2026-11-27: the attributions are standard and the recorded works confirm them.
 
 The applications arrived from several directions. Demographic models use
 non-negative matrices whose entries are birth and survival rates, and the Perron

@@ -46,7 +46,7 @@ connections:
   - '141'
   - '062'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The integral of u with respect to v equals u times v minus the integral of v with respect to u, with the product evaluated at the endpoints when limits are present.
   equations:
@@ -72,9 +72,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the integrated form to Leibniz’s papers of the 1680s, and the date at which the name entered English usage, await a check against the recorded works
-  - the claim about Fourier coefficient decay and the weak-derivative definition needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the date at which the name 'integration by parts' entered English usage remains unverified
+  - Euler's summation-formula papers (E25, E47) and modern references for the skew-adjoint, Fourier-decay and weak-derivative claims are in the bibliography (added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

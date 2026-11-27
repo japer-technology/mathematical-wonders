@@ -3,7 +3,7 @@ id: '213'
 slug: relativistic-energy-momentum-relation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1905
@@ -27,7 +27,7 @@ people:
   - name: Paul Dirac
     role: author
     work: the 1928 wave equation whose square reproduces the relation
-    basis: unverified
+    basis: dirac1928a
 
 places: []
 
@@ -36,31 +36,31 @@ claims:
     text: the total energy squared minus momentum squared times c squared equals mass squared times c to the fourth
     kind: theorem
     scope: a free particle, with the energy taken to include the rest energy
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c2
     text: energy and momentum form a four-vector whose invariant length is the mass, and a boost slides a point along a hyperbola
     kind: theorem
     scope: the components mix as the time and space coordinates do, so the combination is unchanged by boosts
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c3
     text: mass is the invariant length of the energy-momentum four-vector
     kind: definition
     scope: a label of the particle, the same in every inertial frame
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c4
     text: setting the mass to zero leaves energy equal to momentum times c, so a massless particle has one speed in every frame
     kind: theorem
     scope: the null case, whose hyperbola collapses onto its asymptotes
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c5
     text: the slope of the curve of energy against momentum is the particle's velocity
     kind: theorem
     scope: differentiating the relation gives the speed, which approaches c as the momentum grows
-    basis: unverified
+    basis: einstein1905c
     status: attested
 
 facets:

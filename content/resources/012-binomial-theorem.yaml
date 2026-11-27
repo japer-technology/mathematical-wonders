@@ -23,7 +23,7 @@ people:
   - name: Pascal
     role: author
     work: the treatise on the triangle, written in 1654 and published after his death
-    basis: unverified
+    basis: pascal1665
   - name: Newton
     role: author
     basis: newton1669
@@ -38,31 +38,31 @@ claims:
     text: x plus y to the n equals the sum over k of C of n and k times x to the n minus k times y to the k
     kind: theorem
     scope: every non-negative integer n and every pair of commuting quantities; for matrices the identity fails
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c2
     text: each coefficient counts the ways to choose which factors supply y, so a statement about algebra is also a statement about subsets
     kind: theorem
     scope: expanding n copies of the binomial, where words with the same number of y collapse into one term
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c3
     text: the coefficient of x to the n minus k y to the k is the number of k-element subsets of an n-element set
     kind: theorem
     scope: the counting argument; the algebraic identity and the count are one sentence in two vocabularies
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c4
     text: setting x and y to one gives the sum of the coefficients as two to the n, the number of subsets
     kind: theorem
     scope: a specialisation that can be checked independently; it is not a proof of the theorem
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c5
     text: the probabilities of exactly k heads in n tosses sum to one, which is the theorem evaluated at p and one minus p
     kind: theorem
     scope: a coin with probability p of heads; the binomial distribution
-    basis: unverified
+    basis: bernoulli1713
     status: attested
 
 facets:

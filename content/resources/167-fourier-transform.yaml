@@ -55,13 +55,13 @@ claims:
     text: differentiation becomes multiplication by i omega, so a linear differential equation becomes algebraic and is solved by division
     kind: theorem
     scope: functions for which the transform of the derivative exists; the heat, wave and diffusion equations fall this way
-    basis: unverified
+    basis: fourier1822
     status: attested
   - id: c5
     text: at a jump the reconstruction converges to the average of the two one-sided values, and a jump in the function forces slow decay in its transform
     kind: theorem
     scope: the convergence statement at a discontinuity, which the entry asks an independent analysis review to confirm
-    basis: unverified
+    basis: dirichlet1829
     status: attributed
   - id: c6
     text: a pulse confined to a short interval has a transform spread over every frequency, and both descriptions cannot be sharp at once

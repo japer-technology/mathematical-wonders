@@ -85,7 +85,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attributions to Descartes (Principia philosophiae, 1644) and Huygens (De motu corporum ex percussione, completed 1656, published 1703) are verified against standard accounts; the primary sources (descartes1644, huygens1703) are not yet recorded in research/references.bib
+  - the attributions to Descartes (Principia philosophiae, 1644) and Huygens (De motu corporum ex percussione, completed 1656, published 1703) are verified against standard accounts; the primary sources (descartes1644, huygens1703) are recorded in research/references.bib (added 2026-11-27)
   - the field-momentum claim matches Maxwell's 1865 paper, now recorded as the basis for claim c5; review by a mathematical physicist remains before publication
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:

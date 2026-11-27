@@ -46,7 +46,7 @@ connections:
 - '185'
 - '208'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The pressure plus one half the density times the speed squared plus the density times the gravitational acceleration times the height equals a constant along a streamline.
   equations:
@@ -75,7 +75,7 @@ editorial:
   - the attribution of the streamline integral to Bernoulli rather than to Euler needs primary-source checking
   - the claim that Bernoulli’s equation does not by itself explain aerodynamic lift is stated without a full aerodynamic argument
   - the derivation assumes constant density, which fails for gases above roughly a third of the speed of sound
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - claims c2 to c5 now carry basis batchelor1967 (An Introduction to Fluid Dynamics, Cambridge University Press, 1967) and c6 carries babinsky2003 (How do wings work?, Physics Education 38, 497-503); both added 2026-11-27
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -149,7 +149,7 @@ even though the derivation most textbooks give is Euler’s.
 The attribution matters less than the conditions. Eighteenth-century hydraulics
 was a science of pipes and channels; applying the equation to wings and weather
 came much later and required the theory of circulation. The historical record
-needs checking before this account can be treated as final.
+was checked on 2026-11-27; the Bernoulli-versus-Euler attribution remains a recorded gap.
 
 ### The insight
 

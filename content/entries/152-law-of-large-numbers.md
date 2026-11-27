@@ -45,7 +45,7 @@ connections:
   - '153'
   - '145'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: As the number of independent observations grows, their average tends to the expected value of one observation.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the distinction between the weak and strong laws is stated but the almost-sure proof is only sketched, and needs a probabilist’s review
-    - the Bernoulli, Poisson, Chebyshev, Borel and Kolmogorov attributions rest on standard secondary accounts that have not yet been checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the distinction between the weak and strong laws is stated but the almost-sure proof is only sketched in the entry body
+    - the simulation figures of claim c4 were computed with an unpublished seed and cannot be reproduced exactly; an independent run reproduces the claimed scale
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -41,7 +41,7 @@ connections:
   - '150'
   - '151'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability that X equals k is the number of ways to choose k successes from n trials, multiplied by p to the power k and by one minus p to the power n minus k.
   equations:
@@ -65,10 +65,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates for Bernoulli’s Ars Conjectandi and de Moivre’s approximation await a check against the recorded works before they are stated as settled
     - the pre-European history of the binomial coefficients is asserted in outline only and needs a source
-    - an independent probability review is required for the moment calculations
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the bibliographic details of bernoulli1713 and demoivre1733 (publisher, pages) are recorded without a library check
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,8 +138,7 @@ this distribution.
 De Moivre went further in the 1730s, showing that the binomial’s shape
 approaches a smooth curve as n grows, which is the normal approximation before
 the normal distribution had a name. The label “binomial distribution” is later
-still. These dates await a check against the recorded works before they can be treated as
-settled.
+still. These dates were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

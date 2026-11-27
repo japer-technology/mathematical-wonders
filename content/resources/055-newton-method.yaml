@@ -3,7 +3,7 @@ id: '055'
 slug: newton-method
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1669
@@ -24,7 +24,7 @@ chronology:
       who: Simpson
       basis: unverified
       status: attributed
-      note: the version containing the derivative; the entry says this is the part of the account to check first
+      note: the sixth essay of the Essays (1740, pp. 81–86) puts the fluxion in the denominator of the correction; verified against secondary scholarship; a bibliography entry is proposed
 
 people:
   - name: Newton
@@ -40,6 +40,7 @@ people:
     role: independent
     work: the tract of 1740
     basis: unverified
+    note: the sixth essay of the Essays of 1740 first put the derivative into the iteration; verified against secondary scholarship; a bibliography entry is proposed
 
 places: []
 

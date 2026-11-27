@@ -63,9 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority sequence is documented by Seneta's tricentenary history (proposed for the bibliography as seneta2013); the 1853 and 1867 primary texts themselves have not been read for this edition
+    - the priority sequence is documented by Seneta's tricentenary history (recorded as seneta2013); the 1853 and 1867 primary texts themselves have not been read for this edition
     - the purpose of Des valeurs moyennes is confirmed by Chebyshev's own 1874 statement, quoted second-hand from Seneta 2013
-    - the one-sided refinement is Cantelli's, Atti del Congresso Internazionale dei Matematici 6 (1928) 47-59, proposed for the bibliography (cantelli1928) but not yet recorded
+    - the one-sided refinement is Cantelli's, Atti del Congresso Internazionale dei Matematici 6 (1928) 47-59, proposed for the bibliography (cantelli1928) (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

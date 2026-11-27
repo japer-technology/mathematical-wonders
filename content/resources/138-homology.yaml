@@ -23,7 +23,7 @@ people:
     note: analysis situs, where incidence numbers between cells were introduced to compute the numbers Betti had studied
   - name: Emmy Noether
     role: author
-    basis: unverified
+    basis: weibel1999
     note: the suggestion, around 1925, that Betti numbers be defined as ranks of quotient groups rather than counts of independent cycles
   - name: Samuel Eilenberg
     role: author
@@ -41,37 +41,37 @@ claims:
     text: the homology group in degree n is the group of cycles modulo the group of boundaries
     kind: definition
     scope: a chain complex whose boundary maps compose to zero
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c2
     text: the boundary of a boundary is empty, which is what makes the quotient well defined
     kind: theorem
     scope: chain complexes; every boundary is a cycle, so the nesting of images inside kernels holds
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c3
     text: homology counts closed pieces that do not bound, namely loops in dimension one, cavities in dimension two and components in dimension zero
     kind: definition
     scope: for a surface; the classes are closed but not filled in
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c4
     text: for the surface of a tetrahedron both boundary maps have rank three, so there is one hole in dimension two and none in dimension one
     kind: theorem
     scope: the triangulated sphere; the computation is integer linear algebra on the boundary matrices
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c5
     text: the alternating sum of the Betti numbers equals the alternating count of cells
     kind: theorem
     scope: the Euler-Poincaré formula, which makes the Euler characteristic a topological invariant
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c6
     text: homology with integer coefficients keeps torsion that the Betti numbers do not see
     kind: theorem
     scope: the projective plane has first homology group of order two
-    basis: unverified
+    basis: hatcher2002
     status: attested
 
 facets:

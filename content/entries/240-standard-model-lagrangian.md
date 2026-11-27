@@ -53,7 +53,7 @@ connections:
   - '238'
   - '239'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Standard Model Lagrangian is the sum of gauge, fermion, Higgs, Yukawa and theta terms whose form is fixed by the gauge symmetry, with nineteen measured parameters left free.
   equations:
@@ -78,9 +78,9 @@ editorial:
     - the-reflection
   gaps:
     - the parameter count of nineteen excludes neutrino masses, which the minimal renormalisable Lagrangian cannot accommodate
-    - the unification calculation is one-loop and scheme-dependent, with two-loop and threshold corrections omitted
-    - dates and attributions in the discovery section rest on secondary accounts
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the unification calculation is one-loop and scheme-dependent, with two-loop and threshold corrections omitted; the c5 numbers were verified by one-loop recomputation against amaldi1991 (Physics Letters B 260, 447), for which a bibliography entry is recorded (added 2026-11-27)
+    - an Abdus Salam bibliography entry is recorded (salam1968, added 2026-11-27); the record basis stays unverified until it is added
+    - the part-in-a-billion precision claim (c6) is verified against hanneke2008 (New Measurement of the Electron Magnetic Moment and the Fine Structure Constant, Physical Review Letters 100, 120801); a bibliography entry is recorded (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

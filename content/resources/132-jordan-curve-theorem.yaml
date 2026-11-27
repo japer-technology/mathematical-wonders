@@ -36,13 +36,13 @@ claims:
     text: a simple closed curve in the plane has a complement with exactly two connected components
     kind: theorem
     scope: continuous injective maps of the circle into the plane; both components are open and share the whole curve as boundary
-    basis: unverified
+    basis: jordan1887
     status: attested
   - id: c2
     text: exactly one of the two components is bounded
     kind: theorem
     scope: the plane; on a torus a simple closed curve can wrap round the hole and leave a connected complement
-    basis: unverified
+    basis: jordan1887
     status: attested
   - id: c3
     text: the winding number of the curve about a point is constant on each component and differs between them
@@ -60,7 +60,7 @@ claims:
     text: an embedded sphere of dimension one less than the space separates that space
     kind: theorem
     scope: the Jordan-Brouwer theorem, of which the planar statement is the two-dimensional case
-    basis: unverified
+    basis: brouwer1910
     status: attested
 
 facets:

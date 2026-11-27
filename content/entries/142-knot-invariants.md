@@ -70,7 +70,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the knot tables to Tait and Little is verified against their published tables (Tait 1877, Trans. Roy. Soc. Edin. 28; Little 1885, Trans. Connecticut Acad. Sci. 18) but the primary sources are not yet recorded in research/references.bib
+    - the attribution of the knot tables to Tait and Little is verified against their published tables (Tait 1877, Trans. Roy. Soc. Edin. 28; Little 1885, Trans. Connecticut Acad. Sci. 18) but the primary sources are recorded in research/references.bib (added 2026-11-27)
     - the HOMFLY polynomial is verified as a joint 1985 publication of four independent groups (Freyd–Yetter, Hoste, Lickorish–Millett, Ocneanu; Bull. Amer. Math. Soc. 12, 239–246) but has no recorded source in research/references.bib
     - whether the Jones polynomial detects the unknot remains open (checked against Dasbach–Hougardy 1997 and the Ohtsuki problem list); a citable survey should be recorded in research/references.bib before publication
     - the claims were checked against the recorded sources on 2026-11-27; bases for Reidemeister and for claims c1, c2, c5 and c6 remain unrecorded pending bibliography proposals

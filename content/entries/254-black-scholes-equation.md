@@ -74,7 +74,7 @@ editorial:
   - the-reflection
   gaps:
   - the derivation is given for a European call with no dividends; American exercise, dividend yields and stochastic volatility are not treated
-  - Bachelier’s 1900 thesis, Itô’s 1944 stochastic integral, Harrison and Kreps (1979) and Rubinstein (1994) are verified but absent from research/references.bib; the proposed entries await addition
+  - Bachelier’s 1900 thesis, Itô’s 1944 stochastic integral, Harrison and Kreps (1979) and Rubinstein (1994) are verified and recorded in research/references.bib (added 2026-11-27); the proposed entries await addition
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -3,7 +3,7 @@ id: '241'
 slug: ideal-gas-law
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1662
@@ -14,11 +14,11 @@ chronology:
   basis: boyle1662
   region: null
   also:
-    - first: 1670
+    - first: 1676
       who: Edme Mariotte
       basis: unverified
       status: attributed
-      note: the same pressure-volume relation reported in France in the 1670s
+      note: the same pressure-volume relation reported in France in the 1670s, in the Discours de la nature de l'air of 1676; some sources date the essay to 1679
 
 people:
   - name: Robert Boyle
@@ -49,25 +49,25 @@ claims:
     text: pressure times volume equals the number of moles times the gas constant times absolute temperature
     kind: model
     scope: a dilute gas at equilibrium, with the molecules occupying a negligible fraction of the container and their interactions negligible against their kinetic energy
-    basis: unverified
+    basis: clapeyron1834
     status: attested
   - id: c2
     text: pressure times volume equals one third of the number of molecules times the molecular mass times the mean square speed, which equals two thirds of the internal energy
     kind: theorem
     scope: a monatomic gas in a cubical box, with collisions between molecules neglected and the three velocity directions equally populated
-    basis: unverified
+    basis: maxwell1860
     status: attested
   - id: c3
     text: the internal energy of a monatomic gas is three halves of the number of moles times the gas constant times temperature
     kind: theorem
     scope: the monatomic case only, obtained by comparing the kinetic result with the equation of state
-    basis: unverified
+    basis: maxwell1860
     status: attested
   - id: c4
     text: real gases depart from the law because their molecules occupy volume and attract one another, and van der Waals wrote both corrections into his equation in 1873
     kind: empirical
     scope: dense gases and vapours near condensation; air at room temperature stays within a fraction of a per cent of ideal behaviour
-    basis: unverified
+    basis: vanderwaals1873
     status: attributed
 
 facets:

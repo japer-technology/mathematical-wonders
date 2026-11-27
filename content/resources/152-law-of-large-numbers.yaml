@@ -28,7 +28,7 @@ people:
   - name: Siméon Denis Poisson
     role: populariser
     work: the name of the general phenomenon, given in 1837
-    basis: unverified
+    basis: poisson1837
   - name: Émile Borel
     role: independent
     work: the almost sure form for coin tossing in 1909
@@ -36,7 +36,7 @@ people:
   - name: Andrey Kolmogorov
     role: independent
     work: the general almost sure theorem under a finite mean in the 1930s
-    basis: unverified
+    basis: kolmogorov1933
 
 places: []
 
@@ -45,19 +45,19 @@ claims:
     text: the sample mean converges in probability to the expected value, and with probability one when the mean is finite
     kind: theorem
     scope: identically distributed observations; the weak law needs a settling average of means, the strong law a finite mean
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c2
     text: the variance of the sample mean is the variance of one observation divided by the number of observations
     kind: theorem
     scope: independent observations with a finite variance
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c3
     text: the strong law needs a sparse subsequence, the Borel-Cantelli lemma and a maximal inequality, and the argument given here is a sketch rather than a proof
     kind: proof-sketch
     scope: the almost sure statement, where a bound at each n does not control infinitely many chances
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c4
     text: three hundred simulated batches of twenty-five thousand tosses stayed within zero point zero one of one half
@@ -69,7 +69,7 @@ claims:
     text: the average of independent Cauchy variables has exactly the same Cauchy distribution, so more data bought no concentration
     kind: theorem
     scope: the standard Cauchy law, whose mean is undefined and whose finite mean cannot be dropped
-    basis: unverified
+    basis: feller1971
     status: attested
 
 facets:

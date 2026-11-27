@@ -3,7 +3,7 @@ id: '053'
 slug: mean-value-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1797
@@ -38,7 +38,7 @@ people:
   - name: Cauchy
     role: author
     work: Résumé of 1823
-    basis: unverified
+    basis: cauchy1823
     note: gave the theorem in the form above, with continuity and differentiability as explicit hypotheses
 
 places: []
@@ -48,13 +48,13 @@ claims:
     text: some point strictly inside the interval has derivative equal to the average rate of change over the interval
     kind: theorem
     scope: f continuous on the closed interval and differentiable inside it
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c2
     text: the sign of the derivative decides whether a function increases or decreases
     kind: theorem
     scope: a consequence of the theorem on any interval where the derivative keeps one sign
-    basis: unverified
+    basis: lagrange1797
     status: attested
   - id: c3
     text: a derivative bounded by a constant gives a Lipschitz bound on the function

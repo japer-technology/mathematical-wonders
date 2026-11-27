@@ -3,7 +3,7 @@ id: '207'
 slug: bernoulli-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1738
@@ -22,7 +22,8 @@ people:
     basis: bernoulli1738
   - name: Leonhard Euler
     role: author
-    basis: unverified
+    work: Principes généraux du mouvement des fluides, 1757 (written 1755)
+    basis: euler1757
     note: the equations of fluid motion came later, in the 1750s; the derivation most textbooks give is his
 
 places: []
@@ -31,38 +32,38 @@ claims:
   - id: c1
     text: pressure plus one half the density times the speed squared plus the density times g times height is constant along a streamline
     kind: model
-    scope: steady, inviscid, incompressible flow along a streamline; the constant may differ between streamlines
-    basis: unverified
+    scope: steady, inviscid, incompressible flow along a streamline; the constant may differ between streamlines; the modern form is later than the Hydrodynamica statement
+    basis: bernoulli1738
     status: attested
   - id: c2
     text: the constant is the same across the whole flow only when the flow is irrotational
     kind: theorem
     scope: otherwise each streamline carries its own constant
-    basis: unverified
+    basis: batchelor1967
     status: attested
   - id: c3
     text: the equation is the work-energy theorem for a fluid element, written per unit volume
     kind: proof-sketch
     scope: obtained by applying Newton's second law to a streamtube and integrating along the streamline
-    basis: unverified
+    basis: batchelor1967
     status: attested
   - id: c4
     text: where a pipe narrows the fluid speeds up and the pressure falls
     kind: theorem
     scope: the Venturi example, where continuity fixes the speed and the integral fixes the pressure drop
-    basis: unverified
+    basis: batchelor1967
     status: attested
   - id: c5
     text: the equation fails in a gas above roughly a third of the speed of sound, because density changes along the streamline
     kind: empirical
     scope: the incompressible assumption; a viscous fluid also loses energy downstream
-    basis: unverified
+    basis: batchelor1967
     status: attested
   - id: c6
     text: a wing is not explained by the equation alone, which relates speed to pressure while the speed field comes from the circulation the wing's shape and angle of attack generate
     kind: model
     scope: the limit of the equation as an explanation of lift
-    basis: unverified
+    basis: babinsky2003
     status: attested
 
 facets:

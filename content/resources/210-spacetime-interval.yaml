@@ -3,7 +3,7 @@ id: '210'
 slug: spacetime-interval
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1905
@@ -17,15 +17,15 @@ chronology:
   also:
     - first: 1905
       who: Henri Poincaré
-      basis: unverified
-      status: attributed
-      note: observed the invariance in his work on the electron
+      basis: poincare1905
+      status: attested
+      note: observed the invariance in his work on the electron; the Comptes Rendus note of June 1905 shows the invariance and the group character of the Lorentz transformations
 
 people:
   - name: Henri Poincaré
     role: author
     work: the invariance of x squared minus c squared t squared, used in his 1905 work on the electron
-    basis: unverified
+    basis: poincare1905
   - name: Hermann Minkowski
     role: author
     work: the 1908 lecture that treated the four coordinates as one space and the interval as its metric
@@ -38,31 +38,31 @@ claims:
     text: the interval is a quadratic form in the coordinate differences of two events, with the spatial squares subtracted from the time term
     kind: definition
     scope: flat spacetime, inertial coordinates and Cartesian axes; the overall sign is a convention
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c2
     text: every inertial observer agrees on the interval, because the cross terms cancel and the Lorentz factor squared times one minus beta squared equals one
     kind: theorem
     scope: boosts along one axis; the same cancellation holds for the general transformation
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c3
     text: the sign of the squared interval classifies a separation as timelike, spacelike or null, and the classification survives every boost
     kind: theorem
     scope: a constant interval defines a hyperbola in the x and ct plane, with the light cone as its asymptote
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c4
     text: the Lorentz transformations are exactly the linear maps that leave the interval alone
     kind: theorem
     scope: linear changes of inertial coordinates that preserve the light cone
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c5
     text: a clock travelling between two timelike-separated events reads the interval divided by c
     kind: definition
     scope: the operational content of proper time along a worldline
-    basis: unverified
+    basis: minkowski1909
     status: attested
 
 facets:

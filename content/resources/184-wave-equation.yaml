@@ -36,13 +36,13 @@ claims:
     text: the second rate of change of displacement in time equals the wave speed squared times the Laplacian of displacement
     kind: definition
     scope: a uniform undamped medium, with displacement and velocity supplied as initial data
-    basis: unverified
+    basis: dalembert1747
     status: attested
   - id: c2
     text: in one dimension every solution is a sum of one profile travelling right and one travelling left, each preserving its shape
     kind: theorem
     scope: d’Alembert's general solution, for profiles smooth enough to be differentiated twice
-    basis: unverified
+    basis: dalembert1747
     status: attested
   - id: c3
     text: the equation factors into two first-order pieces, one for each direction of travel

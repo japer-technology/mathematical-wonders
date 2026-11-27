@@ -70,10 +70,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the orientable classification to Möbius (1861) and Jordan (1866) and of the non-orientable case to Klein (1870s–1882) is verified against secondary accounts; the primary sources (jordan1866, klein1882, listing1861) are not yet recorded in research/references.bib
-    - the undecidability of the homeomorphism problem for closed four-manifolds is verified against Markov's 1958 note (Dokl. Akad. Nauk SSSR 121, 218–220), which is not yet recorded in research/references.bib
+    - the attribution of the orientable classification to Möbius (1861) and Jordan (1866) and of the non-orientable case to Klein (1870s–1882) is verified against secondary accounts; the primary sources (jordan1866, klein1882, listing1861) are recorded in research/references.bib (added 2026-11-27)
+    - the undecidability of the homeomorphism problem for closed four-manifolds is verified against Markov's 1958 note (Dokl. Akad. Nauk SSSR 121, 218–220), which is recorded in research/references.bib (added 2026-11-27)
     - the induction in the insight section is a sketch; the existence lemma for a non-separating curve is asserted, not proved
-    - claims c1–c6 were checked mathematically on 2026-11-27 and hold as stated; c1–c5 still carry no recorded source (a modern survey such as Gallier–Xu 2013 is proposed)
+    - claims c1–c6 were checked mathematically on 2026-11-27 and hold as stated; c1–c5 still carry no recorded source (a modern survey such as Gallier–Xu 2013 is recorded (gallier2013, added 2026-11-27))
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

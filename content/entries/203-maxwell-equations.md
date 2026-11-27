@@ -92,7 +92,7 @@ editorial:
   - the relation between Maxwell’s original twenty-equation form and the modern vector form is verified in outline; a primary-source comparison remains open
   - the priority of the displacement current (Maxwell 1861–62, 'On physical lines of force') and of the four-equation vector form (Heaviside 1884–85, collected 1893) is verified in outline; details remain for history review
   - the sign conventions and unit system are stated for SI; Gaussian-unit forms differ
-  - Hertz's 1887–88 wave experiments and Einstein's 1905 paper are cited in prose but not yet recorded in research/references.bib (hertz1888, einstein1905 proposed)
+  - Hertz's 1887–88 wave experiments and Einstein's 1905 paper are cited in prose but recorded in research/references.bib (added 2026-11-27) (hertz1888, einstein1905 proposed)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

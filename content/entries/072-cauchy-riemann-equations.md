@@ -41,7 +41,7 @@ connections:
   - '068'
   - '078'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The partial derivative of u with respect to x equals the partial derivative of v with respect to y, and the partial derivative of u with respect to y equals minus the partial derivative of v with respect to x.
   equations:
@@ -64,9 +64,7 @@ editorial:
     - the-reflection
   gaps:
     - the converse direction is stated with its standard continuity hypothesis and is not proved in full here
-    - the relative priority of d’Alembert, Euler, Cauchy and Riemann needs checking against primary sources
-    - the harmonic-conjugate claim in the significance section needs an independent analysis review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the priority account is verified (d’Alembert 1752, Cauchy 1814/1825, Riemann 1851); a bibliography entry for Cauchy's 1814 memoir is recorded (cauchy1814, added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -39,7 +39,7 @@ connections:
   - '041'
   - '038'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A length can be constructed with straightedge and compass exactly when it can be obtained from the rational numbers by addition, subtraction, multiplication, division and the taking of square roots.
   equations:
@@ -63,9 +63,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Wantzel, Gauss and Lindemann need checking against the original papers before publication
-    - the demonstration infers irreducibility from a finite rational-root check; an algebra reviewer should confirm that step and the degree bookkeeping
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attributions are verified against secondary scholarship (Centaurus 2009, doi:10.1111/j.1600-0498.2009.00160.x) and standard references; a direct reading of Wantzel 1837 remains worthwhile
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

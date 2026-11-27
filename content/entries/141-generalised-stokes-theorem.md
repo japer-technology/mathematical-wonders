@@ -69,7 +69,7 @@ editorial:
     - the Thomson–Stokes 1854 transmission is documented in Katz (1979), but that source is now in research/references.bib (key katz1979, added 2026-11-27)
     - the general form is usually credited to Goursat (1917), building on Volterra (1889) and Poincaré (1899); the entry's attribution to Cartan compresses several partial statements and needs a history review
     - the partition-of-unity step in the proof sketch is asserted rather than carried out
-    - claims c1 to c4 lack a supporting source; a modern manifolds textbook (key lee2012 proposed) would close them
+    - claims c1 to c4 lack a supporting source; a modern manifolds textbook (key lee2012, added 2026-11-27) would close them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

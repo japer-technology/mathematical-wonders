@@ -71,7 +71,7 @@ editorial:
   - the-reflection
   gaps:
   - the claim that the theorem was used as a technique before it was stated as a theorem needs a history-of-mathematics source
-  - the Volterra example is verified against Volterra’s 1881 memoir in the Giornale di Matematiche (volume 19); a bib entry is proposed and awaits addition
+  - the Volterra example is verified against Volterra’s 1881 memoir in the Giornale di Matematiche (volume 19); a bib entry is recorded (added 2026-11-27)
   - the dates for Leibniz’s integral sign (manuscripts 1675, print 1686) are standard but rest on no recorded source
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:

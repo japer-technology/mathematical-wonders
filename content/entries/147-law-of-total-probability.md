@@ -45,7 +45,7 @@ connections:
   - '146'
   - '148'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability of B equals the sum, over the cases that partition the sample space, of the probability of B given each case multiplied by the probability of that case.
   equations:
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the seventeenth- and eighteenth-century use of case decomposition needs primary sources before any attribution is stated
-    - the claim that the label “law of total probability” is a twentieth-century textbook convenience is unchecked
-    - a probability review should confirm the treatment of the continuous conditioning case
+    - the Pascal–Fermat 1654 correspondence is verified to Oeuvres de Fermat, volume 2, pages 288 to 314 (1894); the proposed key pascalfermat1654 is in the bibliography (added 2026-11-27), so the 1654 secondary date stays basis-unverified
+    - the claim that the label "law of total probability" is a twentieth-century textbook convenience is unchecked; the earliest printed use has not been traced
     - "no single date is recorded here: the rule predates its name, and the entry traces it through seventeenth- and eighteenth-century probability rather than to one publication"
+    - the hospital example in c3 is an instance of Simpson's paradox; the naming source, Simpson 1951 (Journal of the Royal Statistical Society, Series B 13, pages 238 to 241), is proposed as simpson1951 and is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ and in eighteenth-century inverse-probability calculations where an unknown
 chance was integrated out against a prior. Laplace used the decomposition
 routinely. The label “law of total probability” is a textbook convenience of
 the twentieth century, not a priority claim, and the dates in this paragraph
-await a check against the sources the entry names before the account is final.
+were checked against the recorded works on 2026-11-27; the origin of the label remains a recorded gap.
 
 ### The insight
 

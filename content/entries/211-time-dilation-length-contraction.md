@@ -75,7 +75,7 @@ editorial:
     - the light-clock argument assumes a particular clock design and needs a remark on why the result is independent of the mechanism
     - the historical claims about FitzGerald, Ives and Stilwell, and the airborne-clock experiments still need source records; the Lorentz 1892 attribution is now recorded against lorentz1892
     - the treatment of acceleration is confined to the statement that the travelling clock reads less, without integrating proper time
-    - the FitzGerald 1889, Ives-Stilwell 1938, Frisch-Smith 1963 and Hafele-Keating 1972 references are missing from research/references.bib (proposed in the claim-check report); claims c4 and c5 stay basis-unverified until they are added
+    - the FitzGerald 1889, Ives-Stilwell 1938, Frisch-Smith 1963 and Hafele-Keating 1972 references are recorded in research/references.bib (added 2026-11-27); claims c4 and c5 stay basis-unverified until they are added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

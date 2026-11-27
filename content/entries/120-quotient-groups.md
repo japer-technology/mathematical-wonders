@@ -48,7 +48,7 @@ connections:
 - '081'
 - '114'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: G modulo N is the group whose elements are the cosets of the normal subgroup N, added or multiplied by operating on representatives.
   equations:
@@ -74,9 +74,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution to Hölder needs checking against his papers on groups of small order
-  - the claim that Galois used a decomposition into cosets of a distinguished subgroup needs a primary-source check
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the discovery section's setting was corrected on 2026-11-27; the quotient concept first appears clearly in Hölder's 1889 Mathematische Annalen 34 paper (pp. 26-56) on reducing algebraic equations, not in his later groups-of-small-order papers
+  - the Galois claim is supported by the 1831 memoir published in 1846 (galois1846 in the bibliography) per the standard accounts, but the memoir itself has not been read against the claim
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -148,8 +147,9 @@ $g$.
 
 ### The discovery
 
-The construction is usually credited to Otto Hölder, in papers of the 1880s
-and 1890s on groups of small order, where the quotient appears as a tool for
+The construction is usually credited to Otto Hölder, who introduced it in an
+1889 paper on reducing algebraic equations to chains of simpler ones, where
+the quotient appears as a tool for
 building larger groups from smaller ones. A version of the idea is visible
 earlier, in Galois’s decomposition of a permutation group into cosets of a
 distinguished subgroup, though he had no abstract group to quotient.

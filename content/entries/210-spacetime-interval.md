@@ -48,7 +48,7 @@ connections:
   - '211'
   - '218'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The squared interval equals the speed of light squared times the time difference squared, minus the squares of the three spatial differences.
   equations:
@@ -72,10 +72,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that Poincaré used x squared minus c squared t squared in 1905 needs a primary-source check
     - the demonstration covers only boosts along one axis and should be checked for the general case
     - the transition from the constant interval to a metric tensor is asserted rather than derived
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

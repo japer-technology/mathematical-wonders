@@ -74,7 +74,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Cauchy’s remainder form appears in his Leçons sur le calcul différentiel (1829), verified; a bib entry is proposed and awaits addition
+  - Cauchy’s remainder form appears in his Leçons sur le calcul différentiel (1829), verified; a bib entry is recorded (added 2026-11-27)
   - the claim that the series named after Maclaurin was known to earlier writers needs a history-of-mathematics source
   - the demonstration uses two analytic functions, so the non-analytic example in the insight is asserted rather than computed
   - spoken descriptions are machine-authored and need review by a screen-reader user

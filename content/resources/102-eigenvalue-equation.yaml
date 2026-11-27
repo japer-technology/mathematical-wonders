@@ -12,6 +12,7 @@ chronology:
   display: '1829'
   status: attributed
   basis: cauchy1829
+  note: the 1829 paper appeared in Exercices de mathematiques, 4th year, pp. 140-160, and proved that the roots of the symmetric secular equation are real
   region: null
   also: []
 
@@ -25,7 +26,7 @@ people:
     role: author
     work: the term Eigenwert, in work on integral equations
     basis: hilbert1904
-    note: the entry places this at the start of the twentieth century
+    note: the terms Eigenwert and Eigenfunktion first appear in the 1904 Goettingen Nachrichten papers on integral equations
 
 places: []
 

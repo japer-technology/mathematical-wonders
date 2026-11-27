@@ -52,7 +52,7 @@ connections:
 - '122'
 - '125'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Galois theory assigns to a field extension the group of automorphisms fixing the base field, and for a finite Galois extension the intermediate fields correspond one to one with the subgroups of that group.
   equations:
@@ -76,9 +76,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1831 memoir, its rejection and its 1846 publication need checking against the sources
   - the claim that x to the fifth minus x minus one has Galois group the symmetric group is standard but unproved here
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Artin and Noether attribution lacks bibliography entries; recorded as noether1918galois (Mathematische Annalen 78, 221 to 229) and artin1942 (added 2026-11-27)
+  - the abstract formulation is now dated to Noether's 1918 paper (Gleichungen mit vorgeschriebener Gruppe; 1917 in some catalogues) and to Artin's treatment of the 1920s; the body was corrected on 2026-11-27
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -157,7 +157,8 @@ The negative result came earlier: Ruffini argued against the general quintic
 in 1799 and Abel proved it in 1824. Galois supplied the reason, which is
 structural rather than computational. The abstract formulation, with
 automorphisms of arbitrary fields and the correspondence stated as a theorem,
-belongs to the 1920s and to Artin and Noether. The dates here are provisional.
+belongs to Noether’s 1918 paper on equations with prescribed groups and to
+Artin’s abstract treatment of the 1920s. The dates here are provisional.
 
 ### The insight
 

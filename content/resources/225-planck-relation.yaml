@@ -3,7 +3,7 @@ id: '225'
 slug: planck-relation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1900
@@ -28,11 +28,13 @@ people:
   - name: Robert Millikan
     role: independent
     work: the measurements published between 1914 and 1916
-    basis: unverified
+    basis: millikan1916
+    note: verified; Millikan, "A direct photoelectric determination of Planck's 'h'", Phys. Rev. 7 (1916) 355–388, doi:10.1103/PhysRev.7.355, with the earlier result in Phys. Rev. 4 (1914) 73–75; not yet in the bibliography (proposed key millikan1916)
   - name: Arthur Compton
     role: independent
     work: the X-ray scattering of 1923
-    basis: unverified
+    basis: compton1923
+    note: verified; Compton, "A quantum theory of the scattering of X-rays by light elements", Phys. Rev. 21 (1923) 483–502, doi:10.1103/PhysRev.21.483; not yet in the bibliography (proposed key compton1923)
 
 places: []
 
@@ -41,13 +43,13 @@ claims:
     text: 'the energy exchanged by a mode of frequency nu comes in whole multiples of h nu'
     kind: empirical
     scope: 'one mode at a time; a beam of N photons sharing a frequency carries N h nu'
-    basis: unverified
+    basis: planck1900
     status: attested
   - id: c2
     text: 'the average energy of a mode populated thermally is h nu divided by e to the power h nu over k T, minus one'
     kind: model
     scope: 'thermal equilibrium; the relation supplies the unit in which the Planck law is written'
-    basis: unverified
+    basis: planck1900
     status: attested
   - id: c3
     text: 'since 2019 the Planck constant has been exact, at 6.62607015 times ten to the minus 34 joule seconds'
@@ -59,13 +61,13 @@ claims:
     text: 'the stopping potential in the photoelectric effect depends on frequency, not on intensity'
     kind: empirical
     scope: 'the observation that separated the quantum account from the classical one'
-    basis: unverified
+    basis: einstein1905a
     status: attested
   - id: c5
     text: 'one constant converts between the wave description and the particle description, giving energy equal to h bar omega and momentum equal to h bar k'
     kind: theorem
     scope: 'a plane wave, whose phase is a number every inertial observer can count'
-    basis: unverified
+    basis: einstein1905a
     status: attested
 
 facets:

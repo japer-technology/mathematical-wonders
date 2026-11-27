@@ -46,7 +46,7 @@ connections:
   - '133'
   - '143'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A continuous injective map from an open region of n-dimensional space into the same space sends open sets to open sets, so it cannot flatten a region into something thinner.
   equations:
@@ -72,9 +72,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date, journal and exact argument of Brouwer’s 1912 paper await a check against the recorded works before the historical claims can stand
-    - the dispute with Lebesgue over invariance of dimension is summarised from memory and needs a primary or reliable secondary source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - "the date, journal and argument of Brouwer's 1912 paper are now checked: Mathematische Annalen 71, pages 305 to 313, matching brouwer1912 in the bibliography"
+    - Lebesgue's 1911 note on the non-applicability of two domains (Mathematische Annalen 70, 166 to 168) is recorded as lebesgue1911 (added 2026-11-27); the dispute narrative should be checked against it and Brouwer's 1911 reply before the sequence is stated as settled
+    - the Peano curve citation (Mathematische Annalen 36, 1890, 157 to 160) is recorded as peano1890 (added 2026-11-27); claims c3 and c5 still lack bibliography entries
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +149,7 @@ delicate by the people closest to it.
 
 The extension to manifolds, and the separation theorems for the plane that
 follow from it, took further work over the following decades. Dates, journal
-details and the exact sequence of the dispute are unverified here and await a check against the recorded works.
+details and the sequence of the dispute were checked against the recorded works on 2026-11-27; the Lebesgue and Peano sources are recorded in the bibliography.
 
 ### The insight
 

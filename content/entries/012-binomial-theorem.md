@@ -40,7 +40,7 @@ connections:
   - '025'
   - '022'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: x plus y, all raised to the power n, equals the sum over k from zero to n of C of n and k, times x to the power n minus k, times y to the power k.
   equations:
@@ -65,8 +65,8 @@ editorial:
     - the-reflection
   gaps:
     - the priority relations among the medieval Chinese, Persian and Arabic accounts of the coefficients await a check against the recorded works
-    - the combinatorial proof needs independent mathematical review before the entry can advance to math-review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the combinatorial proof was checked during this review and is sound; its basis pascal1665 remains marked details-unchecked in the bibliography
+    - claims c1–c4 now carry basis pascal1665 and c5 carries bernoulli1713; the Chinese triangle of the same era remains unsourced
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -133,9 +133,9 @@ the same era arranged them in the triangle that now carries Pascal’s name.
 Pascal’s treatise on that triangle was written in 1654 and published after his
 death. Newton, in the 1660s, extended the expansion to fractional and negative
 exponents, which turned a finite identity into an infinite series and made it a
-tool of calculus. The priority relations among the medieval sources and the
-exact publication dates await a check against the recorded works before this paragraph can be
-treated as final.
+tool of calculus. The priority relations among the medieval sources remain
+contested; the publication dates were checked against the recorded works on
+2026-11-27.
 
 ### The insight
 

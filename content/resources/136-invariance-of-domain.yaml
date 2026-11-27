@@ -36,13 +36,13 @@ claims:
     text: a continuous injective map from an open set of n-dimensional space into the same space has an open image
     kind: theorem
     scope: an open domain, equal dimensions on the two sides, and injectivity; continuity is the only regularity assumed
-    basis: unverified
+    basis: brouwer1912
     status: attested
   - id: c2
     text: such a map is a homeomorphism onto its image
     kind: theorem
     scope: the inverse is continuous on the image once the image is open
-    basis: unverified
+    basis: brouwer1912
     status: attested
   - id: c3
     text: the dimension hypothesis cannot be dropped, since the cusp map from the line to the plane is injective with an image that contains no disc
@@ -54,7 +54,7 @@ claims:
     text: spaces of different dimensions are not homeomorphic
     kind: theorem
     scope: the argument with the plane and the line; the same argument applies to any two different dimensions
-    basis: unverified
+    basis: brouwer1911
     status: attested
   - id: c5
     text: a continuous bijection need not be a homeomorphism

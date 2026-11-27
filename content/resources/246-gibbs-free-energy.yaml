@@ -16,9 +16,9 @@ chronology:
   also:
     - first: 1880
       who: Hermann von Helmholtz
-      basis: unverified
+      basis: helmholtz1882
       status: attributed
-      note: the constant-volume analogue, the Helmholtz free energy, in the early 1880s
+      note: the constant-volume analogue, the Helmholtz free energy, in the early 1880s; proposed for the bibliography as helmholtz1882 (Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin, 1882, pages 22–39)
 
 people:
   - name: Josiah Willard Gibbs
@@ -28,7 +28,8 @@ people:
   - name: Hermann von Helmholtz
     role: independent
     work: the constant-volume analogue in the early 1880s, which he called free energy because it was the part available for work
-    basis: unverified
+    basis: helmholtz1882
+    note: proposed for the bibliography as helmholtz1882 (Die Thermodynamik chemischer Vorgänge, Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin, 1882, pages 22–39)
   - name: Gilbert N. Lewis
     role: populariser
     work: the textbook of 1923 that made the free energy a working tool of chemistry
@@ -45,25 +46,25 @@ claims:
     text: the Gibbs free energy equals the enthalpy minus temperature times the entropy
     kind: definition
     scope: a closed system, with the enthalpy defined as internal energy plus pressure times volume
-    basis: unverified
+    basis: gibbs1876
     status: attested
   - id: c2
     text: at constant temperature and pressure a spontaneous change has a negative change in free energy, equilibrium has zero, and a positive change does not happen
     kind: theorem
     scope: a closed system at constant temperature and pressure doing only pressure-volume work
-    basis: unverified
+    basis: gibbs1876
     status: attested
   - id: c3
     text: that criterion is the second law rewritten for a system held at fixed temperature and pressure, since minimising the free energy maximises the entropy of system plus surroundings
     kind: theorem
     scope: the reservoir argument, with the heat exchanged at constant pressure equal to the enthalpy change
-    basis: unverified
+    basis: gibbs1876
     status: attested
   - id: c4
     text: the standard free-energy change equals minus the gas constant times temperature times the logarithm of the equilibrium constant
     kind: theorem
     scope: reactions at a stated standard state, with the equilibrium constant a ratio of activities
-    basis: unverified
+    basis: lewis1923
     status: attested
   - id: c5
     text: the crossover between ice and water lies at the enthalpy of fusion divided by the entropy of fusion, 273.2 kelvin, within a tenth of a kelvin of the measured melting point

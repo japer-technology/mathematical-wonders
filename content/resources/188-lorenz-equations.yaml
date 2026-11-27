@@ -3,7 +3,7 @@ id: '188'
 slug: lorenz-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1963
@@ -23,7 +23,8 @@ people:
   - name: Barry Saltzman
     role: independent
     work: the seven-equation model of convection in 1962, of which this is a three-variable truncation
-    basis: unverified
+    basis: saltzman1962
+    note: verified against the AMS record; Saltzman, "Finite amplitude free convection as an initial value problem—I", J. Atmos. Sci. 19 (1962) 329–341, doi:10.1175/1520-0469(1962)019<0329:FAFCAA>2.0.CO;2; not yet in research/references.bib (proposed key saltzman1962)
 
 places: []
 
@@ -32,25 +33,25 @@ claims:
     text: three coupled first-order equations with quadratic nonlinearity determine the motion, and the right side contains no explicit time
     kind: definition
     scope: an autonomous system with three state variables and three fixed parameters
-    basis: unverified
+    basis: lorenz1963
     status: attested
   - id: c2
     text: the system has a pair of nonzero fixed points that exist only when the parameter rho exceeds one
     kind: theorem
     scope: the fixed points found by setting the right sides to zero, with the square root requiring a positive argument
-    basis: unverified
+    basis: lorenz1963
     status: attested
   - id: c3
     text: the divergence of the field is a negative constant, so volumes contract everywhere and the flow is dissipative
     kind: theorem
     scope: the sum of the three diagonal entries of the Jacobian, which is minus sigma minus one minus beta
-    basis: unverified
+    basis: lorenz1963
     status: attested
   - id: c4
     text: near the origin the linearisation is a saddle, with one contracting direction and two expanding ones, and the quadratic terms fold the orbits back into a bounded region
     kind: theorem
     scope: the standard parameters, where the expanding directions would send orbits to infinity without the folding
-    basis: unverified
+    basis: lorenz1963
     status: attested
   - id: c5
     text: two trajectories starting a tiny distance apart separate exponentially, with a largest Lyapunov exponent near zero point eight nine
@@ -62,7 +63,7 @@ claims:
     text: a deterministic system with three variables and no noise can be unpredictable, so unpredictability is not evidence of a complicated cause
     kind: model
     scope: this truncation of the convection equations, not the atmosphere itself
-    basis: unverified
+    basis: lorenz1963
     status: attested
 
 facets:

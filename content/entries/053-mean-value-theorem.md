@@ -39,7 +39,7 @@ connections:
 - '054'
 - '177'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: There is a point c strictly between a and b at which the derivative of f equals the change in f from a to b divided by the length of the interval.
   equations:
@@ -61,10 +61,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates and wording for Rolle, Lagrange and Cauchy await a check against the recorded works before the discovery section can be cited
-  - the claim that Lagrange built his calculus on this theorem needs a source
   - the car in the opening is illustrative, and a measured speed trace would make the connection to enforcement concrete
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Lipschitz bound and the two hypothesis-failure examples are standard textbook material with no bibliography entry yet; a modern real-analysis reference is in the bibliography (added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

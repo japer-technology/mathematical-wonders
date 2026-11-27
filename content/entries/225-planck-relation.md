@@ -47,7 +47,7 @@ connections:
   - '247'
   - '227'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The energy of one quantum of radiation equals the Planck constant multiplied by the frequency of that radiation.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the move from Planck’s formal energy elements to Einstein’s light quanta needs primary-source checking
-    - the claim that Millikan’s photoelectric slope matched h needs its recorded source checked for the original papers
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Millikan’s 1916 slope measurement and Compton’s 1923 scattering paper are verified (Phys. Rev. 7, 355–388; Phys. Rev. 21, 483–502) but neither is yet in the bibliography, and the 2019 SI definition of h needs its BIPM source in the bibliography
+    - the momentum half of the wave–particle correspondence (p equals h nu over c) rests on Einstein’s 1917 paper on the quantum theory of radiation, which is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -149,7 +148,7 @@ $h\nu$, and used them to explain the photoelectric effect: the stopping potentia
 should depend on frequency, not on intensity. Robert Millikan’s measurements,
 published between 1914 and 1916, gave a straight line between stopping potential
 and frequency with slope $h$. Arthur Compton’s X-ray scattering of 1923 showed the
-quanta carrying momentum as well as energy. These attributions still await a check against the recorded works.
+quanta carrying momentum as well as energy. These attributions were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

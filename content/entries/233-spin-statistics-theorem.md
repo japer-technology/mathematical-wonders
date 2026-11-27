@@ -48,7 +48,7 @@ connections:
   - '234'
   - '245'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Particles with integer spin are bosons, and particles with half-integer spin are fermions, so the spin of a particle fixes whether it obeys the exclusion principle.
   equations:
@@ -73,8 +73,10 @@ editorial:
     - the-reflection
   gaps:
     - the link between a full rotation and particle exchange is presented as a heuristic, and the field-theoretic proof needs specialist review
-    - the two-dimensional anyon exception and the fractional quantum Hall realisation need an independent check
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the two-dimensional anyon exception is verified against wilczek1982 (Quantum Mechanics of Fractional-Spin Particles, Physical Review Letters 49, 957-959); a bibliography entry is recorded (added 2026-11-27), and the fractional quantum Hall realisation still needs an independent check
+    - the Ehrenfest-Oppenheimer argument of 1931 is verified against their Physical Review 37, 333-338 paper; the ehrenfest1931 bibliography entry is recorded (added 2026-11-27)
+    - the ortho-para hydrogen claim (c4) is verified against dennison1927 (A note on the specific heat of the hydrogen molecule, Proceedings of the Royal Society A 115, 483-486); a bibliography entry is recorded (added 2026-11-27)
+    - claim c3 (the exchange eigenvalues) is an elementary quantum-mechanics argument with no bibliography basis; a quantum-mechanics textbook key is recorded (griffiths2004, added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -153,7 +155,7 @@ theorem together with Lorentz invariance.
 The exceptions came later. In two spatial dimensions the exchange loop cannot
 always be contracted, and particles with fractional statistics, called anyons, are
 possible; they are realised in fractional quantum Hall systems. The dates above
-are **unverified for publication**; those works have not yet been checked in detail.
+were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

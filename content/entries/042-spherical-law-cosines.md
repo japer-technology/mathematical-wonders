@@ -35,7 +35,7 @@ connections:
   - '041'
   - '131'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The cosine of side c equals cosine a times cosine b plus sine a times sine b times cosine of the angle C, so a spherical triangle is solved from its sides measured as angles.
   equations:
@@ -60,9 +60,9 @@ editorial:
     - the-reflection
   gaps:
     - the attribution of the first statement of the spherical law of cosines is contested and needs primary sources
-    - the haversine rearrangement is described from memory and needs a navigation reference
-    - the numerical examples should be recomputed independently by a reviewer
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the haversine rearrangement is verified against Van Brummelen's Heavenly Mathematics (key vanbrummelen2013, added 2026-11-27); a period navigation manual would complete the sourcing
+    - the numerical examples were recomputed independently and agree with the entry
+    - the formula and the spherical Pythagoras case rest on vanbrummelen2009; the flat-limit expansion, the dot-product derivation and the excess formula were verified by computation
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

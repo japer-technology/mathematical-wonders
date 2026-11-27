@@ -12,19 +12,20 @@ chronology:
   display: '1880s–1890s'
   status: attributed
   basis: holder1889
+  note: the 1889 paper is Mathematische Annalen 34 (1889) 26-56; the wider range reflects the 1880s-1890s development of the concept
   region: null
   also: []
 
 people:
   - name: Otto Hölder
     role: author
-    work: papers of the 1880s and 1890s on groups of small order
-    note: the quotient appears there as a tool for building larger groups from smaller ones
+    work: 'Zurueckfuehrung einer beliebigen algebraischen Gleichung auf eine Kette von Gleichungen (1889), where the quotient group concept appears clearly for the first time'
+    note: MacTutor and the secondary literature credit the concept to this paper; Hoelder himself said the idea was not new, pointing to Jordan
     basis: holder1889
   - name: Galois
     role: independent
-    note: an earlier decomposition of a permutation group into cosets of a distinguished subgroup, with no abstract group to quotient
-    basis: unverified
+    note: the decomposition into cosets of a distinguished subgroup is in the memoir written in 1831 and published by Liouville in 1846
+    basis: galois1846
 
 places: []
 
@@ -33,7 +34,7 @@ claims:
     text: The cosets of a subgroup form a group exactly when the subgroup is normal
     kind: theorem
     scope: the set of cosets can be formed for any subgroup; only a normal one gives a group law on the blocks
-    basis: unverified
+    basis: holder1889
     status: attested
   - id: c2
     text: Normality, the condition that conjugating the subgroup by any element returns it, is exactly what makes multiplication of cosets well defined
@@ -45,7 +46,7 @@ claims:
     text: The quotient group has order equal to the index, so for a finite group its order is the order of the group divided by the order of the subgroup
     kind: theorem
     scope: finite groups; the index is the number of distinct cosets
-    basis: unverified
+    basis: lagrange1770
     status: attested
   - id: c4
     text: The quotient map sending each element to its coset is a homomorphism whose kernel is the subgroup

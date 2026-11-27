@@ -46,7 +46,7 @@ connections:
   - '197'
   - '200'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The net force on a body equals that body’s mass multiplied by the acceleration the force produces.
   equations:
@@ -70,9 +70,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the algebraic form to Euler’s Mechanica of 1736 needs its recorded source checked and a check against the original text
+    - the attribution of the algebraic form to Euler’s Mechanica of 1736 needs a check against the original text; the recorded euler1736 key is Euler’s number-theory memoir, not the Mechanica, and the Mechanica (Euler Archive E015, St Petersburg 1736) is in the bibliography (added 2026-11-27)
     - the paraphrase of Newton’s second law should be compared with the 1687 Latin and a published translation before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Mach’s critique is verified as Die Mechanik in ihrer Entwickelung (Brockhaus, 1883) but the work is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

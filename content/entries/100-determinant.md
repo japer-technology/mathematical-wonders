@@ -76,10 +76,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and proposed for the bibliography (seki1683); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
+  - Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
   - the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch
   - the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
-  - Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is proposed for the bibliography (sylvester1850) but not yet recorded
+  - Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is recorded (sylvester1850, added 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -3,7 +3,7 @@ id: '068'
 slug: polar-representation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1797
@@ -20,11 +20,11 @@ chronology:
       basis: argand1806
       status: attributed
       note: a small book on the geometric representation; the diagram carries his name
-    - first: 1830
+    - first: 1832
       who: Carl Friedrich Gauss
       basis: unverified
       status: attributed
-      note: used the plane interpretation in print in the 1830s, giving it the authority that made it standard
+      note: presented to the Royal Society of Göttingen on 15 April 1831 and published in 1832; the entry's '1830s' matches the publication decade; a bibliography entry is proposed
 
 people:
   - name: Caspar Wessel
@@ -39,7 +39,7 @@ people:
   - name: Carl Friedrich Gauss
     role: independent
     basis: unverified
-    note: used the plane interpretation in print in the 1830s
+    note: the Theoria residuorum biquadraticorum, commentatio secunda (presented 1831, published 1832) gives the plane picture and coins the term complex; a bibliography entry is proposed
 
 places: []
 
@@ -48,19 +48,19 @@ claims:
     text: "every nonzero complex number is a distance times a point of the unit circle"
     kind: definition
     scope: "a parametrisation rather than an equation to be solved; the distance is a non-negative real number"
-    basis: unverified
+    basis: wessel1799
     status: attested
   - id: c2
     text: "multiplying two complex numbers multiplies their distances and adds their angles"
     kind: theorem
     scope: "all nonzero complex numbers; the angle is understood modulo a whole turn"
-    basis: unverified
+    basis: wessel1799
     status: attested
   - id: c3
     text: "every rotation about the origin combined with a scaling is multiplication by a complex number"
     kind: theorem
     scope: "asserted in the entry without proof; the two parameters of the operation are size and turning"
-    basis: unverified
+    basis: wessel1799
     status: attested
   - id: c4
     text: "the angle is fixed only up to a whole number of turns, so a range for it must be chosen"
@@ -72,7 +72,7 @@ claims:
     text: "a rotation by an angle is multiplication by the corresponding point of the unit circle"
     kind: theorem
     scope: "composing two rotations is then multiplying two numbers; phase is an angle in this sense"
-    basis: unverified
+    basis: euler1748
     status: attested
 
 facets:

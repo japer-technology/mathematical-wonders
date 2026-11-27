@@ -3,7 +3,7 @@ id: '220'
 slug: friedmann-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1922
@@ -17,7 +17,7 @@ chronology:
     - first: 1927
       who: Georges Lemaître
       basis: lemaitre1927
-      status: attributed
+      status: attested
       note: found the expanding solutions independently and related them to the redshifts of galaxies
 
 people:
@@ -32,11 +32,11 @@ people:
   - name: Edwin Hubble
     role: independent
     work: the 1929 survey that supplied the observational case
-    basis: unverified
+    basis: hubble1929
   - name: Albert Einstein
     role: author
     work: the cosmological constant added in 1917 to hold a static universe
-    basis: unverified
+    basis: einstein1917
 
 places: []
 
@@ -45,31 +45,31 @@ claims:
     text: the square of the expansion rate equals eight pi G over three times the density, minus the curvature term, plus the vacuum term
     kind: definition
     scope: homogeneity and isotropy assumed; the displayed form takes c equal to one
-    basis: unverified
+    basis: friedmann1922
     status: attested
   - id: c2
     text: the equation is the time-time component of the field equations under homogeneity and isotropy
     kind: model
     scope: ten partial differential equations reduce to ordinary differential equations in one unknown, the scale factor
-    basis: unverified
+    basis: friedmann1922
     status: attested
   - id: c3
     text: differentiating the first equation and using the conservation law recovers the acceleration equation identically
     kind: theorem
     scope: the conservation law is the contracted Bianchi identity, so the pair is not independent
-    basis: unverified
+    basis: friedmann1922
     status: attested
   - id: c4
     text: with the measured expansion rate and matter fraction, the age of the universe comes out at 13.8 billion years
     kind: model
     scope: a flat model with matter at 0.315 of the critical density and the constant at 0.685
-    basis: unverified
+    basis: planck2020
     status: attested
   - id: c5
     text: the cosmic microwave background fixes the curvature term to a few thousandths, so the curvature radius exceeds the Hubble radius many times
     kind: empirical
-    scope: a bound of about 0.002 on the curvature fraction, giving a curvature radius near 99 gigaparsecs
-    basis: unverified
+    scope: a bound of about 0.002 on the curvature fraction, giving a curvature radius near 99 gigaparsecs; the bound is the Planck one-sigma constraint rather than the 95 per cent limit
+    basis: planck2020
     status: attested
 
 facets:

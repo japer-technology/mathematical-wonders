@@ -45,7 +45,7 @@ connections:
   - '081'
   - '095'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The number of partitions of five n plus four is always a multiple of five, and similar statements hold for seven and eleven with their own offsets.
   equations:
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1919 paper, Dyson’s rank and the 1954 proof await a check against the recorded works and independent date checks
-    - the eta-product identity is used as a lemma and needs its own proof checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1919 paper and the 1954 proof are checked (Proc. Camb. Philos. Soc. 19, 207-210; Proc. London Math. Soc. (3) 4, 84-106); Dyson's 1944 Eureka paper, Ono's 2000 Annals paper and Ahlgren and Boylan's 2003 Inventiones paper now recorded (added 2026-11-27)
+    - the eta-product identity and its expansion are verified against computation (the coefficients 5, 30, 135, 490, 1575 match p(4) through p(24)), but the proof of the identity itself is not reproduced in the entry
+    - the discovery section's Dyson sentence was corrected on 2026-11-27; the rank explains the 7 case, and only the 11 case needed the new statistic, the crank
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,8 +144,9 @@ the justification deductive, and the two should not be confused.
 
 The search for the reason became a programme. In 1944 Freeman Dyson, then an
 undergraduate, defined the rank of a partition and observed that for $n=5m+4$
-the ranks fall into five classes of equal size. He conjectured that a similar
-statistic would explain the 7 and 11 cases and called the missing one the crank.
+the ranks fall into five classes of equal size. He conjectured that the rank
+would also explain the 7 case, and that a similar statistic — which he named
+the crank — would explain the 11 case.
 Atkin and Swinnerton-Dyer proved the rank conjecture in 1954; Andrews and Garvan
 found the crank in 1988. In 2000 Ken Ono proved that for every prime $m\geq 5$
 there are infinitely many congruences $p(An+B)\equiv 0\pmod m$.

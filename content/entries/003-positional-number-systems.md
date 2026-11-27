@@ -43,7 +43,7 @@ connections:
   - '005'
   - '081'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A numeral built from digits d nought, d one, d two and onward, written in base b, stands for the sum of each digit multiplied by b raised to the power of that digit’s position, with the rightmost position counted as zero.
   equations:
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Babylonian, Chinese and Mayan accounts of place value need primary-source records and dates before the discovery section can be treated as final
-    - the transmission route through al-Khwarizmi and the Latin translations awaits a check against the sources the entry names, not against summaries
-    - the floating-point example needs a check against a specific binary64 implementation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Babylonian, Chinese and Mayan accounts of place value rest on boyer2011, a general history; primary-source records and dates are still wanted before the discovery section can be treated as final
+    - the Latin transmission of al-Khwarizmi's Indian reckoning is verified against Crossley and Henry 1990, the translation of Cambridge University Library Ms. Ii.vi.5 (key crossleyhenry1990, added 2026-11-27); the Arabic original and the earlier Latin chain remain lost
+    - the floating-point example is checked against binary64 - nought point one is not exactly one tenth and nought point one plus nought point two misses nought point three; a printed reference (key goldberg1991, added 2026-11-27) would complete the sourcing
+    - the claims in the demonstration were recomputed and agree with the entry (base-seven conversion of 2026, the repeating-numeral series, the digit-range argument)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

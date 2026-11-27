@@ -48,7 +48,7 @@ connections:
 - '122'
 - '120'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A ring is a set with an addition making it an abelian group and an associative multiplication distributing over that addition, and an ideal is a subset closed under addition and under multiplication by any element of the ring.
   equations:
@@ -76,9 +76,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1871 date for Dedekind’s ideals and the relation to Kummer’s ideal numbers need checking against the sources
-  - the irreducibility argument in the demonstration is written for one ring only and needs independent review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the demonstration's ideal factorisation of six was corrected on 2026-11-27; the second grouping now reads P Q times P-bar Q-bar, which is what makes the two groupings differ
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -221,7 +219,7 @@ $2+2\sqrt{-5}$ and $-4+2\sqrt{-5}$; the combination
 $(2+2\sqrt{-5})-(-4+2\sqrt{-5})=6$ together with $4$ gives $2$, and every
 generator is a multiple of $2$, so $P^{2}=(2)$. Writing $\overline{P}$ and
 $\overline{Q}$ for the conjugate ideals, the two factorisations of $6$ become
-$P^{2}Q\overline{Q}$ and $PQ\cdot P\overline{Q}$, which is the same list of
+$P^{2}Q\overline{Q}$ and $PQ\cdot\overline{P}\,\overline{Q}$, which is the same list of
 prime ideals grouped two ways.
 
 ### The significance

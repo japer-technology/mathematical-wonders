@@ -3,7 +3,7 @@ id: '218'
 slug: gravitational-time-dilation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1907
@@ -23,11 +23,11 @@ people:
   - name: Pound
     role: independent
     work: the 22.5-metre tower measurement at Harvard in 1959–60
-    basis: unverified
+    basis: poundrebka1960
   - name: Rebka
     role: independent
     work: the 22.5-metre tower measurement at Harvard in 1959–60
-    basis: unverified
+    basis: poundrebka1960
 
 places: []
 
@@ -42,19 +42,19 @@ claims:
     text: in the Schwarzschild geometry a clock at radius r records the square root of one minus the Schwarzschild radius over r times the coordinate time of a distant observer
     kind: theorem
     scope: a clock held at fixed radius, with the time kept by a distant static observer
-    basis: unverified
+    basis: schwarzschild1916
     status: attested
   - id: c3
     text: the local effect is a Doppler shift in an accelerating frame, and the equivalence principle carries it into a gravitational field
     kind: proof-sketch
     scope: a pulse climbing a height h in a frame where the emitter is momentarily at rest
-    basis: unverified
+    basis: einstein1907
     status: attested
   - id: c4
-    text: the Pound–Rebka experiment measured a fractional shift of 2.455 times ten to the minus 15 over a 22.5 metre tower, agreeing to about ten per cent
+    text: the Pound–Rebka experiment compared gamma-ray frequencies over a 22.5 metre tower at Harvard and measured the gravitational shift, agreeing with the prediction of 2.455 times ten to the minus 15 to about ten per cent
     kind: empirical
-    scope: the Mössbauer comparison of gamma-ray frequencies at the top and bottom of the tower
-    basis: unverified
+    scope: the Mössbauer comparison at the top and bottom of the tower; the 1960 result gave the two-way shift as 5.13 plus or minus 0.51 times ten to the minus 15, an agreement of 1.05 plus or minus 0.10 with the prediction
+    basis: poundrebka1960
     status: attested
   - id: c5
     text: a navigation satellite gains 45.7 microseconds a day from its altitude and loses 7.2 from its speed, for a net 38.5

@@ -3,7 +3,7 @@ id: '051'
 slug: chain-rule
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1684
@@ -24,7 +24,7 @@ people:
   - name: l’Hôpital
     role: populariser
     work: the textbook of 1696
-    basis: unverified
+    basis: lhopital1696
     note: works through such expressions routinely
   - name: Cauchy
     role: author
@@ -39,7 +39,7 @@ claims:
     text: the derivative of a composite is the derivative of the outer function at the inner value times the derivative of the inner function
     kind: theorem
     scope: the inner function differentiable at x and the outer differentiable at the inner value
-    basis: unverified
+    basis: leibniz1684
     status: attested
   - id: c2
     text: linear approximations compose, so the multipliers multiply

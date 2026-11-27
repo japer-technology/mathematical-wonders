@@ -18,8 +18,8 @@ chronology:
 people:
   - name: Pythagoras
     role: author
-    basis: unverified
-    note: the traditional attribution only; the entry says the reports are centuries later than his death and no contemporary document connects him with the theorem
+    basis: burkert1972
+    note: the traditional attribution only; the entry says the reports are centuries later than his death and no contemporary document connects him with the theorem; verified against Burkert 1972 (proposed key burkert1972)
   - name: Euclid
     role: author
     work: Elements, Book I, Proposition 47
@@ -33,19 +33,19 @@ claims:
     text: the square on the hypotenuse equals the sum of the squares on the two legs
     kind: theorem
     scope: a triangle in the Euclidean plane with a right angle between the legs
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c2
     text: three lengths that satisfy the equation enclose a right angle
     kind: theorem
     scope: the converse; comparing the sum of two squares with the third sorts every triangle into right, acute or obtuse
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c3
     text: the altitude from the right angle divides the hypotenuse so that each leg squared equals the hypotenuse times its adjacent segment
     kind: theorem
     scope: the projection relations that carry the similarity proof
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c4
     text: the theorem fails on a sphere, where the squares on two sides of the three-right-angled triangle come to twice the square on the third
@@ -56,8 +56,8 @@ claims:
   - id: c5
     text: over Euclid's other axioms the theorem is equivalent to the parallel postulate
     kind: theorem
-    scope: a plane in which one fails is a plane in which the other fails
-    basis: unverified
+    scope: a plane in which one fails is a plane in which the other fails; verified against Hartshorne's account of the theorem's dependence on the parallel postulate (proposed key hartshorne2000)
+    basis: hartshorne2000
     status: attested
   - id: c6
     text: perpendicular displacements do not interfere, so the areas they sweep out add

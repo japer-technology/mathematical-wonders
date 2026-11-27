@@ -45,7 +45,7 @@ connections:
   - '189'
   - '190'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Each generation equals the growth parameter times the previous generation times one minus the previous generation.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the 1976 paper and the earlier enumeration of cycles awaits a check against the recorded works
-    - the numerical Lyapunov exponent was computed here by direct iteration and needs independent reproduction
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Ulam–von Neumann and Metropolis–Stein–Stein attributions are verified against published sources but have no entries in research/references.bib (keys ulam1947, metropolis1973 proposed)
+    - the invariant-interval claim c2 has no bibliography entry (key strogatz2015 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

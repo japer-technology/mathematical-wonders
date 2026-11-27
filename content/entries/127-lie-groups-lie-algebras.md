@@ -46,7 +46,7 @@ connections:
   - '202'
   - '116'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every continuous group of symmetries is determined near its identity by a finite-dimensional vector space of infinitesimal generators, whose bracket records how two flows fail to commute, and the exponential map returns the group from those generators.
   equations:
@@ -74,10 +74,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Lie, Killing and Cartan, and Cartan’s 1894 thesis date, need checking against the recorded works
-    - the collapse of the exponential series for J3 is argued from J3 cubed equals minus J3 and checked at one angle; a reviewer should confirm the series manipulation
+    - the attributions to Lie and Cartan are now checked against lie1888 and cartan1894; Killing's classification paper (Mathematische Annalen 31 to 36, 1888 to 1890) is recorded as killing1888 (added 2026-11-27)
     - the physics statements about gauge fields and the Standard Model are summaries without sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the claims c1 to c5 rest on textbook Lie theory; a citation, proposed as Hall 2003, is in the bibliography (added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

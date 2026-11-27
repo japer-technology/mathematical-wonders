@@ -49,7 +49,7 @@ connections:
   - '187'
   - '189'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The rate of change of x equals sigma times the difference of y and x; the rate of change of y equals x times the difference of rho and z, minus y; the rate of change of z equals x y minus beta z.
   equations:
@@ -74,8 +74,8 @@ editorial:
     - the-reflection
   gaps:
     - Lorenz’s recollection of the rounded printout needs a primary source before it is printed as history
-    - the Lyapunov exponent quoted here was computed by the author and needs independent reproduction
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the demonstration’s linearisation at the origin and the insight section’s saddle account were corrected on 2026-11-27 after verification; the characteristic polynomial has constant term −720 with eigenvalues −22.83, −2.667 and +11.83 (two contracting, one expanding)
+    - the Saltzman 1962 paper that supplies the seven-equation convection model is in the bibliography (added 2026-11-27) (J. Atmos. Sci. 19, 329–341)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -157,10 +157,10 @@ talk. The term strange attractor entered circulation with Ruelle and Takens in
 ### The insight
 
 Two effects combine. The linear part of the system is a saddle: near the
-origin one direction contracts very strongly, at a rate near $24.6$, while two
-directions expand at rates near $4.6$ and $6.4$. Expansion alone would send
+origin two directions contract, at rates near $22.8$ and $2.7$, while one
+direction expands at a rate near $11.8$. Expansion alone would send
 every orbit to infinity. The quadratic terms prevent that by folding the
-expanding directions back into the contracting one, which is why the motion
+expanding direction back into the contracting ones, which is why the motion
 stays inside a bounded region for ever.
 
 The fold is what makes the motion non-repeating. Volumes shrink everywhere,
@@ -193,8 +193,8 @@ so a small volume shrinks like $e^{-13.667t}$ and halves every $0.051$ time
 units. The flow is dissipative in the strict sense.
 
 Linearising at the origin gives the polynomial
-$\lambda^{3}+13.667\lambda^{2} -240.667\lambda+720$, with roots $-24.63$,
-$4.59$ and $6.37$: a saddle. At $C_{\pm}$ the eigenvalues are $-13.85$ and
+$\lambda^{3}+13.667\lambda^{2} -240.667\lambda-720$, with roots $-22.83$,
+$-2.667$ and $11.83$: a saddle. At $C_{\pm}$ the eigenvalues are $-13.85$ and
 $0.094\pm 10.19i$, an unstable spiral, so orbits are pushed out from around
 each fixed point and pulled towards the other.
 
