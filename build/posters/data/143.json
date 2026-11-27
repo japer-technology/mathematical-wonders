@@ -3,9 +3,9 @@
  "title": "Classification of surfaces",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "closed surfaces = sphere with handles or nonorientable analogues",
- "math": "",
+ "math": "Sigma tilde.equiv upright(\"sphere with \") g upright(\" handles or \") k upright(\" crosscaps\")",
  "eq_scale": 0.6,
  "summary": "A teacup and a doughnut are the same object to a topologist. Less often said is that the doughnut exhausts its category: every closed surface with one hole is a torus.",
  "summaryParts": [

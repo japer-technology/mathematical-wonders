@@ -3,9 +3,9 @@
  "title": "Halting problem",
  "part": "XI",
  "partTitle": "Information & Computation",
- "kind": "statement",
+ "kind": "math",
  "display": "No algorithm decides for every program whether it halts",
- "math": "",
+ "math": "exists.not H med upright(\"deciding\") med P\\(x\\)arrow.b med upright(\"for all\") med P\\,med x",
  "eq_scale": 0.6,
  "summary": "Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them.",
  "summaryParts": [

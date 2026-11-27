@@ -3,9 +3,9 @@
  "title": "Equivalence principle",
  "part": "XIV",
  "partTitle": "Relativity, Gravity & Cosmology",
- "kind": "statement",
+ "kind": "math",
  "display": "locally, uniform acceleration ≈ uniform gravity",
- "math": "",
+ "math": "m_i = m_g",
  "eq_scale": 0.6,
  "summary": "Inside a freely falling lift, a released pen hangs where it was released. Gravity has not been switched off; the floor is falling at the same rate as the pen.",
  "summaryParts": [

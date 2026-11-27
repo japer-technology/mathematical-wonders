@@ -3,9 +3,9 @@
  "title": "Picard–Lindelöf theorem",
  "part": "XII",
  "partTitle": "Differential Equations, Nonlinearity & Chaos",
- "kind": "statement",
+ "kind": "math",
  "display": "Lipschitz conditions ⇒ local existence and uniqueness",
- "math": "",
+ "math": "dot(x) = f\\(t\\,x\\)\\,med f med upright(\"Lipschitz\") med arrow.r.double med exists ! x\\(t\\)\\,med x\\(t_0\\)= x_0",
  "eq_scale": 0.6,
  "summary": "Two curves leave the origin at the same instant and obey the same rule. One stays at zero for ever. The other stays at zero until that instant, then rises as $t^{2}/4$.",
  "summaryParts": [

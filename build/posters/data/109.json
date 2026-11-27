@@ -3,9 +3,9 @@
  "title": "Principal component analysis",
  "part": "VII",
  "partTitle": "Linear Algebra",
- "kind": "statement",
+ "kind": "math",
  "display": "principal directions = eigenvectors of covariance",
- "math": "",
+ "math": "v_1 = arg max_(lr(bar.v.double v bar.v.double) = 1) \"Var\"\\(X v\\)",
  "eq_scale": 0.6,
  "summary": "A cloud of points in twenty dimensions cannot be seen, and a table of twenty columns cannot be read.",
  "summaryParts": [

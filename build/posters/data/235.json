@@ -3,9 +3,9 @@
  "title": "Antimatter prediction",
  "part": "XV",
  "partTitle": "Quantum Mechanics & Particle Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "negative-energy solutions ⇒ antiparticles",
- "math": "",
+ "math": "E = plus.minus sqrt(p^2 c^2 + m^2 c^4)",
  "eq_scale": 0.78,
  "summary": "An equation written for the electron turned out to describe a particle that had never been seen. The Dirac equation of 1928 gave the electron its spin and magnetic moment, and it also gave every energy level a partner of the opposite sign.",
  "summaryParts": [

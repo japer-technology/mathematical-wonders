@@ -3,9 +3,9 @@
  "title": "Poincaré conjecture and Ricci flow",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "simply connected closed 3-manifold ⇒ 3-sphere",
- "math": "",
+ "math": "pi_1\\(M\\)= 1\\,med M med upright(\"closed\")\\,med dim M = 3 med arrow.r.double med M tilde.equiv S^3",
  "eq_scale": 0.6,
  "summary": "In two dimensions the question is easy and old: a closed surface on which every loop shrinks to a point is a sphere.",
  "summaryParts": [

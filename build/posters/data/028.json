@@ -3,9 +3,9 @@
  "title": "Pólya enumeration theorem",
  "part": "II",
  "partTitle": "Algebra, Combinatorics & Discrete Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "cycle structure + generating functions ⇒ pattern counts",
- "math": "",
+ "math": "Z_G\\(x_1\\,dots.h\\,x_n\\)= frac(1, \\|G\\|) sum_(g in G) x_1^(c_1\\(g\\)) dots.h.c x_n^(c_n\\(g\\))",
  "eq_scale": 0.6,
  "summary": "Benzene with two chlorine atoms has three isomers. The two chlorines can sit on adjacent carbons, on carbons separated by one, or on opposite carbons. The chemistry is not doing the counting.",
  "summaryParts": [

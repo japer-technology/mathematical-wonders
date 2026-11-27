@@ -3,9 +3,9 @@
  "title": "Lie groups and Lie algebras",
  "part": "VIII",
  "partTitle": "Algebra, Symmetry & Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "continuous symmetries ↔ infinitesimal generators",
- "math": "",
+ "math": "\\[X\\,Y\\]= X Y - Y X",
  "eq_scale": 0.6,
  "summary": "A circle has a symmetry for every angle, and there are as many of those as there are real numbers. A finite group can be written out in a multiplication table; this one cannot be written out at all.",
  "summaryParts": [

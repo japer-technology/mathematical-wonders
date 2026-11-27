@@ -3,9 +3,9 @@
  "title": "Abel–Ruffini theorem",
  "part": "VIII",
  "partTitle": "Algebra, Symmetry & Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "no general radicals formula for degree ≥5",
- "math": "",
+ "math": "upright(\"no solution in radicals for \") n gt.eq 5",
  "eq_scale": 0.78,
  "summary": "For three centuries a formula was the standard of a solved problem. Cubics had one, quartics had one, and the fifth degree was expected to follow. It does not exist. The failure is not a gap in the record like the Riemann hypothesis;",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Nash equilibrium",
  "part": "XVI",
  "partTitle": "Entropy, Emergence, Life & Frontiers",
- "kind": "statement",
+ "kind": "math",
  "display": "no player can improve by unilateral deviation",
- "math": "",
+ "math": "u_i\\(s\\)med gt.eq med u_i\\(s_(- i)\\,s'_i\\)quad forall i\\,med forall s'_i",
  "eq_scale": 0.6,
  "summary": "Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move.",
  "summaryParts": [

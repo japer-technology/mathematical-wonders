@@ -3,9 +3,9 @@
  "title": "Kolmogorov complexity",
  "part": "XI",
  "partTitle": "Information & Computation",
- "kind": "statement",
+ "kind": "math",
  "display": "K(x)=length of shortest program producing x",
- "math": "",
+ "math": "K\\(x\\)= min { ell\\(p\\): U\\(p\\)= x }",
  "eq_scale": 0.78,
  "summary": "Take a thousand zeros. Take the string that a thousand coin tosses produce. They have the same length and nothing else in common. A compressor separates them at once: the first collapses to a few dozen bytes, the second refuses to shrink.",
  "summaryParts": [

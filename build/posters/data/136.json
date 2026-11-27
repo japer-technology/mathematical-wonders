@@ -3,9 +3,9 @@
  "title": "Invariance of domain",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
- "math": "",
+ "math": "U subset.eq bb(R)^n med upright(\"open\")\\,med f : U arrow.r.hook bb(R)^n med upright(\"continuous\") med arrow.r.double med f\\(U\\)med upright(\"open\")",
  "eq_scale": 0.78,
  "summary": "Continuity is cheap. A continuous curve can fill a square: Peano’s construction sends the unit interval onto the whole unit square. Injectivity is expensive.",
  "summaryParts": [

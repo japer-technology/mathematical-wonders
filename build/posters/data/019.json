@@ -3,9 +3,9 @@
  "title": "Fundamental theorem of algebra",
  "part": "II",
  "partTitle": "Algebra, Combinatorics & Discrete Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "Every nonconstant complex polynomial has a complex root",
- "math": "",
+ "math": "p\\(z\\)= sum_(k = 0)^n a_k z^k\\,med a_n eq.not 0 med arrow.r.double med exists z_0 in bb(C) : med p\\(z_0\\)= 0",
  "eq_scale": 0.6,
  "summary": "Add the square root of minus one to the real numbers, and something unexpected happens: every polynomial equation becomes solvable.",
  "summaryParts": [

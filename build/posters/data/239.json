@@ -3,9 +3,9 @@
  "title": "Higgs mechanism",
  "part": "XV",
  "partTitle": "Quantum Mechanics & Particle Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "spontaneous symmetry breaking + Higgs field ⇒ masses",
- "math": "",
+ "math": "M = g chevron.l phi.alt chevron.r",
  "eq_scale": 0.6,
  "summary": "A gauge symmetry forbids mass. The photon is massless because a term $m^2A_\\mu A^\\mu$ is not invariant under $A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\alpha$, and the same prohibition covers the $W$ and $Z$ bosons of the weak interaction.",
  "summaryParts": [

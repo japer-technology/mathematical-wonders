@@ -3,9 +3,9 @@
  "title": "Spin–statistics theorem",
  "part": "XV",
  "partTitle": "Quantum Mechanics & Particle Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
- "math": "",
+ "math": "upright(\"exchange phase\") =\\(- 1\\)^(2 s)",
  "eq_scale": 0.6,
  "summary": "Spin is angular momentum, measured in units of $\\hbar$ and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state.",
  "summaryParts": [

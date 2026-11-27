@@ -3,9 +3,9 @@
  "title": "Pauli exclusion principle",
  "part": "XV",
  "partTitle": "Quantum Mechanics & Particle Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "no two identical fermions share the same complete quantum state",
- "math": "",
+ "math": "Psi\\(dots.h\\,x_i\\,dots.h\\,x_j\\,dots.h\\)= - Psi\\(dots.h\\,x_j\\,dots.h\\,x_i\\,dots.h\\)",
  "eq_scale": 0.6,
  "summary": "Carbon has six electrons. Two fill the lowest orbital, and the remaining four occupy the second shell and give carbon its four bonds. Electrostatics alone does not dictate that arrangement.",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Knot invariants",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "knot → algebraic or polynomial data",
- "math": "",
+ "math": "K tilde.op K' med arrow.r.double med V_K\\(t\\)= V_(K')\\(t\\)",
  "eq_scale": 0.78,
  "summary": "A knot has no marked point and no preferred direction, so nothing about it can be measured directly. Pull here, slacken there, and the tangle rearranges itself. The question is whether it can be rearranged into a plain circle.",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Borsuk–Ulam theorem",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
- "math": "",
+ "math": "f : S^n arrow.r bb(R)^n med upright(\"continuous\") med arrow.r.double med exists x : med f\\(x\\)= f\\(- x\\)",
  "eq_scale": 0.6,
  "summary": "At every point of the earth’s surface record two numbers, temperature and pressure.",
  "summaryParts": [

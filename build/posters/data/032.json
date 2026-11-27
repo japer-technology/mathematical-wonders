@@ -3,9 +3,9 @@
  "title": "Four-colour theorem",
  "part": "II",
  "partTitle": "Algebra, Combinatorics & Discrete Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "Every planar map is 4-colourable",
- "math": "",
+ "math": "chi\\(G\\)lt.eq 4 quad\\(G med upright(\"planar\")\\)",
  "eq_scale": 0.78,
  "summary": "A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour.",
  "summaryParts": [
@@ -34,6 +34,11 @@
   }
  ],
  "symbols": [
+  {
+   "s": "χ(G)",
+   "m": "χ(G)",
+   "d": "the chromatic number of G, the fewest colours a proper colouring needs"
+  },
   {
    "s": "G",
    "m": "G",

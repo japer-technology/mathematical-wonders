@@ -3,9 +3,9 @@
  "title": "Analytic continuation",
  "part": "V",
  "partTitle": "Complex Numbers & Complex Analysis",
- "kind": "statement",
+ "kind": "math",
  "display": "local analytic definition ⇒ potentially larger unique function",
- "math": "",
+ "math": "f\\|_U = g\\|_U\\,med U med upright(\"open\") eq.not diameter med arrow.r.double med f = g",
  "eq_scale": 0.6,
  "summary": "A power series converges inside a disk and diverges outside it. The divergence is a fact about the formula, not about the function the formula names.",
  "summaryParts": [

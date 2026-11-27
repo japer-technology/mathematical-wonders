@@ -267,5 +267,7 @@
  "030:R(s,t)\\le\\binom{s+t-2}{s-1}": "R\\(s\\,t\\)lt.eq binom(s + t - 2, s - 1)",
  "103:A=A^{*}\\ \\Rightarrow\\ A=U D U^{*}": "A = A^(*) med arrow.r.double med A = U D U^(*)",
  "109:v_1=\\arg\\max_{\\lVert v\\rVert=1}\\operatorname{Var}(Xv)": "v_1 = arg max_(lr(bar.v.double v bar.v.double) = 1) \"Var\"\\(X v\\)",
- "239:M=g \\langle\\phi\\rangle": "M = g chevron.l phi.alt chevron.r"
+ "239:M=g \\langle\\phi\\rangle": "M = g chevron.l phi.alt chevron.r",
+ "085:(p-1)!\\equiv-1\\ (\\mathrm{mod}\\ p)\\iff p\\ \\text{prime}\\ (p>1)": "\\(p - 1\\)! equiv - 1 med\\(upright(m o d) med p\\)arrow.l.r.double p med upright(\"prime\") med\\(p > 1\\)",
+ "248:S_x(\\omega)=\\frac{2k_BT}{\\omega}\\operatorname{Im}\\chi(\\omega)": "S_x\\(omega\\)= frac(2 k_B T, omega) \"Im\" chi\\(omega\\)"
 }

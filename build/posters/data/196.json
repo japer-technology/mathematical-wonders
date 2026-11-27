@@ -3,9 +3,9 @@
  "title": "Conservation of energy",
  "part": "XIII",
  "partTitle": "Mechanics, Fields & Classical Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "total energy = constant in an isolated system",
- "math": "",
+ "math": "frac(d E, d t) = 0",
  "eq_scale": 0.6,
  "summary": "A pendulum set swinging in a closed room slows and stops. Nothing has left the room.",
  "summaryParts": [

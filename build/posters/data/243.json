@@ -3,9 +3,9 @@
  "title": "Second law of thermodynamics",
  "part": "XVI",
  "partTitle": "Entropy, Emergence, Life & Frontiers",
- "kind": "statement",
+ "kind": "math",
  "display": "ΔS ≥ 0 for an isolated system",
- "math": "",
+ "math": "Delta S gt.eq 0",
  "eq_scale": 0.78,
  "summary": "Newton’s laws run equally well backwards. A film of two billiard balls colliding looks plausible played in reverse, and so does a film of planets orbiting. Nothing in the microscopic equations distinguishes past from future.",
  "summaryParts": [

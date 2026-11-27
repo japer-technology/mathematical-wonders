@@ -3,9 +3,9 @@
  "title": "KAM theorem",
  "part": "XII",
  "partTitle": "Differential Equations, Nonlinearity & Chaos",
- "kind": "statement",
+ "kind": "math",
  "display": "many invariant tori survive small perturbations",
- "math": "",
+ "math": "H = H_0 + epsilon.alt H_1 med arrow.r.double med upright(\"most invariant tori survive\")",
  "eq_scale": 0.6,
  "summary": "Perturbation theory in celestial mechanics ran into a wall in the nineteenth century.",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Church–Turing thesis",
  "part": "XI",
  "partTitle": "Information & Computation",
- "kind": "statement",
+ "kind": "math",
  "display": "effectively calculable ≈ Turing-computable",
- "math": "",
+ "math": "upright(\"effectively calculable\") med approx med upright(\"Turing computable\")",
  "eq_scale": 0.78,
  "summary": "Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?",
  "summaryParts": [

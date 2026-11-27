@@ -3,9 +3,9 @@
  "title": "Turing machine",
  "part": "XI",
  "partTitle": "Information & Computation",
- "kind": "statement",
+ "kind": "math",
  "display": "finite control + tape + read/write head",
- "math": "",
+ "math": "delta : Q times Gamma arrow.r Q times Gamma times { L\\,R }",
  "eq_scale": 0.78,
  "summary": "The machine has no arithmetic. It reads the symbol under its head, replaces it, moves one square, and changes state. That is the whole repertoire. It cannot add, compare, index an array or store a variable.",
  "summaryParts": [

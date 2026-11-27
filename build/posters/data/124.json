@@ -3,9 +3,9 @@
  "title": "Galois theory",
  "part": "VIII",
  "partTitle": "Algebra, Symmetry & Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "polynomial roots ↔ symmetry group",
- "math": "",
+ "math": "\\|\"Gal\"\\(L\\/K\\)\\|=\\[L : K\\]",
  "eq_scale": 0.78,
  "summary": "The polynomial $x^{3}-2$ has three roots and only one is real. No equation with rational coefficients can single out the real root from the other two: any statement true of one is true of all three.",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Sylow theorems",
  "part": "VIII",
  "partTitle": "Algebra, Symmetry & Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "prime-power divisors ⇒ constrained subgroups",
- "math": "",
+ "math": "n_p equiv 1 med\\(upright(m o d) med p\\)\\,quad n_p divides m",
  "eq_scale": 0.78,
  "summary": "The converse of Lagrange’s theorem is false, and the smallest witness has order 12. The alternating group on four letters has no subgroup of order 6, although 6 divides 12. Divisibility is a filter that lets too much through.",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Noether’s theorem",
  "part": "XIII",
  "partTitle": "Mechanics, Fields & Classical Physics",
- "kind": "statement",
+ "kind": "math",
  "display": "continuous symmetry ⇒ conserved quantity",
- "math": "",
+ "math": "delta S = 0 med upright(\"under a continuous symmetry\") med arrow.r.double med exists J : med frac(d J, d t) = 0",
  "eq_scale": 0.78,
  "summary": "Energy, momentum and angular momentum can look like separate entries in a ledger. One is associated with motion through time, one with motion through space, and one with turning.",
  "summaryParts": [
@@ -38,6 +38,11 @@
   }
  ],
  "symbols": [
+  {
+   "s": "J",
+   "m": "J",
+   "d": "the conserved quantity the symmetry supplies, a current in time"
+  },
   {
    "s": "S",
    "m": "S",

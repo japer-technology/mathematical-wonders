@@ -3,9 +3,9 @@
  "title": "Law of large numbers",
  "part": "X",
  "partTitle": "Probability & Statistics",
- "kind": "statement",
+ "kind": "math",
  "display": "sample mean → expected value",
- "math": "",
+ "math": "P\\(\\|macron(X)_n - mu\\|> epsilon\\)arrow.r 0",
  "eq_scale": 0.78,
  "summary": "Ten thousand tosses of a fair coin should produce about five thousand heads, and a proportion close to one half. Nothing in the coin arranges this.",
  "summaryParts": [

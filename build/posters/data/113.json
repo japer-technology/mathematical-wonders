@@ -3,9 +3,9 @@
  "title": "Group axioms",
  "part": "VIII",
  "partTitle": "Algebra, Symmetry & Structure",
- "kind": "statement",
+ "kind": "math",
  "display": "closure, associativity, identity, inverses",
- "math": "",
+ "math": "\\(a b\\)c = a\\(b c\\)\\,quad exists e : e a = a e = a\\,quad exists a^(- 1) : a a^(- 1) = e",
  "eq_scale": 0.78,
  "summary": "A definition is not usually a discovery. These four clauses look like the least interesting page of an algebra course, yet they are where mathematics stopped treating a symmetry as a picture of one object and started treating it as an…",
  "summaryParts": [

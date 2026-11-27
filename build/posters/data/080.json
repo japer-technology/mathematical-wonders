@@ -3,9 +3,9 @@
  "title": "Picard’s theorem",
  "part": "V",
  "partTitle": "Complex Numbers & Complex Analysis",
- "kind": "statement",
+ "kind": "math",
  "display": "near an essential singularity, almost every complex value occurs infinitely often",
- "math": "",
+ "math": "\\|bb(C)\\\\f\\(bb(C)\\\\{ z_0 }\\)\\|lt.eq 1",
  "eq_scale": 0.6,
  "summary": "Put $z=1/(\\ln 2+2\\pi i k)$ for any integer $k$ and $e^{1/z}$ equals exactly $2$. The points crowd towards the origin, and each is a solution of the same equation. Nothing in the exponential has been arranged for this;",
  "summaryParts": [

@@ -3,9 +3,9 @@
  "title": "Riemann zeta functional equation",
  "part": "VI",
  "partTitle": "Number Theory",
- "kind": "statement",
+ "kind": "math",
  "display": "ζ(s) relates symmetrically to ζ(1-s)",
- "math": "",
+ "math": "xi\\(s\\)= 1 / 2 s\\(s - 1\\)pi^(- s\\/2) Gamma\\(s\\/2\\)zeta\\(s\\)\\,quad xi\\(s\\)= xi\\(1 - s\\)",
  "eq_scale": 0.78,
  "summary": "The zeta function is defined by a series that converges only when the real part of $s$ exceeds $1$. Yet its values on the other side of the plane are not independent of its values on the right.",
  "summaryParts": [

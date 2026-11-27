@@ -3,9 +3,9 @@
  "title": "Gaussian elimination",
  "part": "VII",
  "partTitle": "Linear Algebra",
- "kind": "statement",
+ "kind": "math",
  "display": "row operations ⇒ echelon form",
- "math": "",
+ "math": "U = E_k dots.h.c E_1 A quad\\(U med upright(\"upper triangular\")\\)",
  "eq_scale": 0.78,
  "summary": "Three equations in three unknowns can be solved by adding one equation to another until a variable disappears. That is a schoolroom trick, and it is easy to miss what it guarantees.",
  "summaryParts": [

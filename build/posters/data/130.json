@@ -3,9 +3,9 @@
  "title": "Gauss’s Theorema Egregium",
  "part": "IX",
  "partTitle": "Topology & Deep Geometry",
- "kind": "statement",
+ "kind": "math",
  "display": "Gaussian curvature is intrinsic",
- "math": "",
+ "math": "K med upright(\"determined by\") med E\\,med F\\,med G",
  "eq_scale": 0.78,
  "summary": "A sheet of paper is flat, and it stays flat in the only sense a printer cares about: you can roll it into a cylinder or twist it into a cone without stretching it anywhere. You cannot wrap it smoothly round a ball.",
  "summaryParts": [
