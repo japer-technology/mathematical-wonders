@@ -71,16 +71,21 @@ conversion, or ink-limit compliance.
 - Structural checks in `make validate`: mimetype is the first entry and stored
   uncompressed with the correct value; an OPF package document exists; a NAV
   document exists; more than 100 MathML expressions survive.
-- **Not run:** `epubcheck`. It needs a JVM, which this machine does not have. To
-  close that gap:
+- **EPUBCheck: run and passing.** EPUBCheck 5.2.1 (Temurin JRE 17) reports
+  0 fatals, 0 errors, 0 warnings on the built EPUB. The check surfaced and
+  closed three defects in the builder: the `svg` property is now declared on
+  the manifest items of every XHTML document that carries inline marks or
+  emblems (OPF-014), the empty `dc:publisher` element is omitted until a
+  publisher is chosen (RSC-005), and the package version stays 3.0 (the `svg`
+  property is an item property there, not a spine property). To re-run:
 
   ```bash
   # any machine with Java
-  java -jar epubcheck-5.x/epubcheck.jar build/epub/256-mathematical-wonders.epub
+  java -jar epubcheck-5.2.1/epubcheck.jar build/epub/256-mathematical-wonders.epub
   ```
 
-  Until that command has been run, this repository does not claim EPUBCheck
-  conformance — only that the structure is complete.
+  The builder (`tools/wonders/build.py`, `_decorate_epub`) applies the OPF
+  corrections itself, so a fresh `make epub` produces a passing file.
 
 ## 5. Accessibility
 
@@ -193,7 +198,7 @@ Before submitting anywhere:
 
 1. `make all` — rebuild everything from source.
 2. `make validate` — zero errors.
-3. Run `epubcheck` on a machine with Java.
+3. Run `epubcheck` on a machine with Java (currently passing clean — §4).
 4. Run veraPDF on the PDF/A file if archival deposit matters.
 5. Open the DOCX in Word and confirm the equations are editable and the headings
    appear in the navigation pane.

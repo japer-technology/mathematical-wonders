@@ -55,6 +55,19 @@ jobs:
       - name: Audit records against entries and the bibliography
         run: python wonders.py record-check
 
+      - name: Setup Java for EPUBCheck
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: EPUBCheck the EPUB
+        run: |
+          curl -fsSL -o /tmp/epubcheck.zip \
+            https://github.com/w3c/epubcheck/releases/download/v5.2.1/epubcheck-5.2.1.zip
+          unzip -q /tmp/epubcheck.zip -d /tmp
+          java -jar /tmp/epubcheck-5.2.1/epubcheck.jar build/epub/256-mathematical-wonders.epub
+
       - name: Build the views and the single-file editions
         run: python wonders.py views
 

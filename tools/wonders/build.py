@@ -442,19 +442,61 @@ def _decorate_epub(book: Book, target: Path) -> None:
     is added to the archive and the manifest needs no new entries. Pandoc has
     already wrapped each entry in ``<section id="wNNN">``; the marks go in
     after the heading, before the formula, exactly as in the printed page order.
+
+    Any XHTML document that gains SVG must have the ``svg`` property declared
+    on its spine itemref, or epubcheck reports OPF-014; the OPF is patched here
+    so the archive stays valid.
     """
     import zipfile
 
     part_map = {str(p["numeral"]).lower(): str(p["numeral"]) for p in book.parts}
     staging = target.parent / (target.name + ".tmp")
-    with zipfile.ZipFile(target) as source, zipfile.ZipFile(staging, "w") as out:
-        for item in source.infolist():
-            data = source.read(item.filename)
-            if item.filename.endswith((".xhtml", ".html")):
-                text = data.decode("utf-8")
-                data = marks.decorate_sections(text, part_map).encode("utf-8")
-            out.writestr(item, data)
+    with zipfile.ZipFile(target) as source:
+        files = {item.filename: source.read(item.filename) for item in source.infolist()}
+    svg_files: set[str] = set()
+    for name, data in files.items():
+        if name.endswith((".xhtml", ".html")):
+            text = data.decode("utf-8")
+            decorated = marks.decorate_sections(text, part_map)
+            if "<svg" in decorated:
+                svg_files.add(name)
+            files[name] = decorated.encode("utf-8")
+    opf_name = next(n for n in files if n.endswith(".opf"))
+    opf = _declare_svg_property(files[opf_name].decode("utf-8"), svg_files)
+    files[opf_name] = opf.encode("utf-8")
+    with zipfile.ZipFile(staging, "w") as out:
+        for name, data in files.items():
+            out.writestr(name, data)
     staging.replace(target)
+
+
+def _declare_svg_property(opf: str, svg_files: set[str]) -> str:
+    """Make the package valid with inline SVG content.
+
+    - In the EPUB 3.0 package the ``svg`` property is declared on the
+      manifest ``item`` (OPF-014 fires when it is absent); putting it on
+      the spine ``itemref`` instead is an undefined-property error
+      (OPF-027), so only the manifest items are touched.
+    - ``book.yaml`` keeps ``publisher`` empty until a publisher is chosen;
+      an empty ``dc:publisher`` is invalid (RSC-005), and the element is not
+      required, so it is removed rather than filled with a fiction.
+    """
+    opf = re.sub(r"<dc:publisher>\s*</dc:publisher>\s*", "", opf)
+
+    def patch_item(m: re.Match) -> str:
+        tag = m.group(0)
+        hrefm = re.search(r'\bhref="([^"]+)"', tag)
+        if not hrefm or not any(f.endswith(hrefm.group(1)) for f in svg_files):
+            return tag
+        if "properties=" in tag:
+            return re.sub(r'properties="([^"]*)"',
+                          lambda pm: 'properties="svg ' + pm.group(1) + '"',
+                          tag, count=1)
+        if tag.endswith("/>"):
+            return tag[:-2] + ' properties="svg" />'
+        return tag[:-1] + ' properties="svg">'
+
+    return re.sub(r"<item\b[^>]*>", patch_item, opf)
 
 
 

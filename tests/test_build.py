@@ -79,6 +79,37 @@ class TestAssembly(unittest.TestCase):
         self.assertNotIn("mathbbQ", self.text)
 
 
+class TestEpubOpf(unittest.TestCase):
+    """The OPF post-processing that keeps the EPUB epubcheck-clean."""
+
+    def test_svg_property_declared_on_manifest_items(self):
+        from wonders.build import _declare_svg_property
+        opf = (
+            '<package version="3.0">\n'
+            "<metadata><dc:publisher></dc:publisher></metadata>\n"
+            "<manifest>"
+            '<item id="ch003_xhtml" href="text/ch003.xhtml" media-type="application/xhtml+xml" properties="mathml"/>'
+            '<item id="ch004_xhtml" href="text/ch004.xhtml" media-type="application/xhtml+xml"/>'
+            '<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>'
+            "</manifest>"
+            '<spine><itemref idref="ch003_xhtml"/><itemref idref="ch004_xhtml"/>'
+            '<itemref idref="nav"/></spine>'
+            "</package>"
+        )
+        out = _declare_svg_property(opf, {"EPUB/text/ch003.xhtml",
+                                          "EPUB/text/ch004.xhtml"})
+        self.assertIn('properties="svg mathml"', out)
+        self.assertIn('<item id="ch004_xhtml" href="text/ch004.xhtml" '
+                      'media-type="application/xhtml+xml" properties="svg" />', out)
+        # the nav item is untouched: no svg, its own property intact
+        self.assertIn('<item id="nav" href="nav.xhtml" '
+                      'media-type="application/xhtml+xml" properties="nav"/>', out)
+        # the empty publisher element is dropped, version and spine untouched
+        self.assertNotIn("<dc:publisher>", out)
+        self.assertIn('version="3.0"', out)
+        self.assertIn('<itemref idref="ch003_xhtml"/>', out)
+
+
 class TestProof(unittest.TestCase):
     """The single-wonder proof must contain that wonder and nothing else."""
 

@@ -102,16 +102,16 @@ These figures are a snapshot of the build at the time of writing. `make status` 
 ## What is deliberately unfinished
 
 1. **PDF/UA-1.** Blocked by inline mathematics without alt text; demonstrated and
-   documented rather than faked (`docs/03-publishing.md` §5).
-2. **EPUBCheck.** Not run: no JVM on this machine. The command that closes the gap
-   is in the publishing document.
-3. **The review ladder.** All 256 entries are written to the ten-section
+   documented rather than faked (`docs/03-publishing.md` §5). EPUBCheck, by
+   contrast, has been run against the EPUB and passes clean
+   (`docs/03-publishing.md` §4).
+2. **The review ladder.** All 256 entries are written to the ten-section
    standard (284,286 words), but 253 still carry `draft` until the claim-check
    register, the math and history reviews and the spoken-description hearing
    recorded in `11-closing-the-two-worklists.md` are worked through.
-4. **No index.** Requires human term selection; the searchable catalogue serves
+3. **No index.** Requires human term selection; the searchable catalogue serves
    the same need for the digital editions.
-5. **Poster art direction.** One typographic family exists; expression-specific
+4. **Poster art direction.** One typographic family exists; expression-specific
    variants are designed but not yet commissioned.
 
 ## Reproducing everything
