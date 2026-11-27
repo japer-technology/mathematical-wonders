@@ -52,7 +52,7 @@ connections:
   - '105'
   - '108'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The matrix A equals Q times R, where Q has perpendicular unit columns and R is upper triangular with a positive diagonal.
   equations:
@@ -76,9 +76,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the orthogonalisation to Gram, Schmidt, Laplace and Cauchy needs primary-source checking
-    - the claims about Householder reflexions, the 1961 QR algorithm and floating-point behaviour need independent numerical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the orthogonalisation attribution rests on gram1883 and schmidt1907, both marked details-unchecked in the bibliography; the earlier Laplace and Cauchy uses remain unsourced
+    - Householder 1958, Kublanovskaya 1961 and Francis 1961 are verified against the literature and proposed for the bibliography (householder1958, kublanovskaya1961, francis1961); the floating-point claims (backward stability, operation counts) remain unsourced
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

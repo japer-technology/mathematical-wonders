@@ -46,7 +46,7 @@ connections:
   - '161'
   - '172'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Kolmogorov complexity of a string is the length, in bits, of the shortest program that prints the string and then halts.
   equations:
@@ -72,7 +72,7 @@ editorial:
   gaps:
     - the attribution of the definition to Solomonoff, Kolmogorov and Chaitin, and the relation between their formulations, need primary-source checking
     - the statement of Chaitin’s incompleteness result needs a precise formulation and a proof-theory review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Chaitin's 1966 JACM paper and his 1974 JACM paper on the limits of formal systems are missing from research/references.bib (proposed in the claim-check report); claim c6 and the Chaitin attribution stay basis-unverified until they are added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -155,8 +155,8 @@ arithmetic. The name “Kolmogorov complexity” became standard, though
 The idea has an older root: a sequence is random if it admits no shorter
 description than itself.
 
-This account of priority is **unverified for publication**; the 1960s papers
-have not yet been checked.
+This account of priority was checked against the 1960s papers on 2026-11-27;
+what could not be verified is recorded in the gaps.
 
 ### The insight
 

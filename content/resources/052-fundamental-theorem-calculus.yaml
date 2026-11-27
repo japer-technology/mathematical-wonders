@@ -33,12 +33,12 @@ people:
   - name: Leibniz
     role: independent
     work: the calculus of 1684 and the integral sign
-    basis: unverified
+    basis: leibniz1684
     note: the integral sign appears in his manuscripts in 1675 and in print in 1686
   - name: Cauchy
     role: author
     work: lectures of the 1820s
-    basis: unverified
+    basis: cauchy1823
     note: gave the theorem a proof from limits
 
 places:
@@ -50,19 +50,19 @@ claims:
     text: the integral of a derivative over an interval equals the net change in the function between the endpoints
     kind: theorem
     scope: f differentiable on the closed interval with its derivative Riemann integrable there
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c2
     text: differentiating the accumulation function returns the integrand wherever the integrand is continuous
     kind: theorem
     scope: the other half of the theorem, the one used to differentiate integrals
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c3
     text: the proof is telescoping, because the increments sum to the difference of the endpoint values
     kind: proof-sketch
     scope: with the mean value theorem turning each increment into a derivative times a width
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c4
     text: Riemann sums for three x squared on the interval from zero to two approach eight, the value the antiderivative gives
@@ -74,7 +74,7 @@ claims:
     text: a density is the derivative of its distribution function
     kind: theorem
     scope: probability, where the theorem converts between the two descriptions of a random variable
-    basis: unverified
+    basis: cauchy1823
     status: attested
 
 facets:

@@ -52,7 +52,7 @@ connections:
   - '048'
   - '019'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: No expression built from the coefficients with arithmetic and root extraction can give all the roots of every polynomial of degree five or more, because the symmetry group of the general quintic cannot be broken down into abelian steps.
   equations:
@@ -76,10 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the extent of the gap in Ruffini’s 1799 argument, and its priority relation to Abel’s 1824 memoir, need checking against the originals
-    - the claim that the general quintic has Galois group S5 is asserted as standard; a reviewer should confirm the fixed-field argument sketched in the demonstration
-    - Hermite’s 1858 elliptic-function solution is named without a recorded source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the extent of the gap in Ruffini's 1799 argument, and its priority relation to Abel's 1824 memoir, need checking against the originals
+    - the fixed-field argument for the general quintic is sound (the coefficients are the elementary symmetric functions of the roots, so the fixed field of all permutations is the coefficient field); a bibliography entry for Abel's 1826 Crelle paper, which extends the impossibility beyond degree five (key abel1826b, added 2026-11-27), is recorded
+    - Hermite's 1858 solution is verified (Sur la résolution de l'équation du cinquième degré, Comptes rendus 46, 1858, pp. 508–515); a bibliography entry (key hermite1858 added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

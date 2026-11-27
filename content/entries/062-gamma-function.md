@@ -43,7 +43,7 @@ connections:
   - '063'
   - '091'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Capital gamma of z equals the integral from zero to infinity of t to the power z minus one, times e to the power minus t, with respect to t.
   equations:
@@ -67,10 +67,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates of Euler’s letters to Goldbach and the attribution of the letter gamma to Legendre need primary sources before this history can be published
-    - the uniqueness claim rests on the Bohr–Mollerup theorem, whose original statement and date are not yet checked
+    - the letter gamma and the shift are credited to Legendre on the strength of Cajori's account (Exercices de calcul intégral, 1811, p. 277); the bibliography entry (key legendre1811, added 2026-11-27) is recorded
+    - the Weierstrass product form is verified (Über die Theorie der analytischen Facultäten, Crelle 51, 1856), and the Bohr–Mollerup theorem is verified (Bohr and Mollerup, Lærebog i matematisk Analyse, vol. III, 1922, pp. 149–164); bibliography entries (keys weierstrass1856, bohr1922 added 2026-11-27)
+    - the Euler–Goldbach letters of October 1729 have been checked only through secondary accounts; the published correspondence itself has not been consulted
     - the last step of the half-integer evaluation cites the Gaussian integral without deriving it
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +144,7 @@ integral above. The letter $\Gamma$ and the shift built into it are usually
 credited to Legendre, early in the nineteenth century. Gauss, working at the
 same time, used a function $\Pi$ with $\Pi(n)=n!$ and so avoided the shift, and
 Weierstrass later gave a product that makes the poles explicit. The chronology of
-the notation awaits a check against the recorded works.
+the notation was checked against the recorded works on 2026-11-27 and stands.
 
 ### The insight
 

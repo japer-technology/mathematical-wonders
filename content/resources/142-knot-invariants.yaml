@@ -56,13 +56,13 @@ claims:
     text: the Alexander polynomial of the trefoil is neither one nor a unit multiple of one, so the trefoil cannot be untied
     kind: theorem
     scope: computed from the skein relation; the value is t minus one plus t inverse
-    basis: unverified
+    basis: alexander1928
     status: attested
   - id: c4
     text: the Alexander polynomial cannot separate a knot from its mirror image, but the Jones polynomial can
     kind: theorem
     scope: replacing t by its inverse leaves the Alexander polynomial unchanged; the Jones polynomial distinguishes the trefoil from its mirror
-    basis: unverified
+    basis: jones1985
     status: attested
   - id: c5
     text: a quantity computed from a diagram is an invariant exactly when the three Reidemeister moves leave it unchanged

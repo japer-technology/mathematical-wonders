@@ -42,7 +42,7 @@ connections:
   - '082'
   - '095'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For every whole-number exponent greater than two, no two positive whole-number powers of that exponent can add up to a third power of the same exponent.
   equations:
@@ -66,9 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the descent for n = 4 is a proof sketch; its coprimality and parity steps need independent checking
-    - the sequence of nineteenth-century cases and the 1993–95 publication history need primary sources
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the descent for n = 4 has been checked step by step and is sound; a reviewer should still confirm the parametrisation conventions against Fermat's original account
+    - the nineteenth-century cases (Euler n = 3, Legendre–Dirichlet n = 5, Germain's criterion, Kummer's regular primes) still need primary sources; the 1986–1995 route is verified (Frey 1986, Ribet 1990, Wiles 1995, Taylor–Wiles 1995) with proposed bibliography keys frey1986, ribet1990, taylor1995
+    - Faltings's 1983 finiteness theorem is verified (Invent. Math. 73, 349–366); a bibliography entry (key faltings1983 added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -50,7 +50,7 @@ connections:
   - '153'
   - '148'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The variance of any unbiased estimator of a parameter is at least one divided by the Fisher information that the data carry about that parameter.
   equations:
@@ -78,10 +78,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority claims for Fisher in 1922, Rao in 1945 and Cramér in 1946 await a check against the recorded works before the discovery section can be treated as settled
+    - Cramér's 1946 book is verified as the independent statement of the bound but has no entry in research/references.bib yet (key cramer1946 proposed)
     - the regularity conditions are stated informally and need a precise formulation, including the version of the differentiation condition assumed, before mathematical review
-    - the uniform-distribution counterexample needs checking against the standard treatment of non-regular models
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the uniform-distribution counterexample computes correctly, but a citation for the standard treatment of non-regular models is still missing (key cramer1946 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

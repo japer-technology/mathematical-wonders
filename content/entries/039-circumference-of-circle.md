@@ -44,7 +44,7 @@ connections:
   - '034'
   - '042'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The circumference of a circle equals two times pi times its radius, so every circle has the same ratio of circumference to diameter.
   equations:
@@ -68,10 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the relation between a constant circumference ratio and the parallel postulate needs a reviewed source in the foundations of geometry
-    - the hyperbolic and spherical circumference formulas need a check by a geometer before the demonstration is relied on
-    - the dates for Lambert and Lindemann are textbook values that still await a check against the recorded works
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the hyperbolic and spherical circumference formulas were recomputed in the claim-check pass; a citable differential-geometry source (docarmo1976) (added to the bibliography 2026-11-27)
+    - the Wallis-style link between scale invariance and the fifth postulate rests on standard accounts; a dedicated foundations source is still wanted
+    - Lambert’s 1761 memoir and Jones’s 1706 Synopsis have been verified against published sources, but the bibliography keys (lambert1761, jones1706) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

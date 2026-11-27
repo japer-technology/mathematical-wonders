@@ -22,7 +22,7 @@ people:
     note: the force law emerged from his electron theory of the 1890s
   - name: Oliver Heaviside
     role: independent
-    basis: unverified
+    basis: heaviside1893
     note: the magnetic term had appeared earlier in his work and in the work of others
   - name: Charles-Augustin de Coulomb
     role: independent
@@ -36,7 +36,7 @@ claims:
     text: the force on a point charge is the charge times the electric field plus the cross product of its velocity with the magnetic field
     kind: model
     scope: a point charge with the fields evaluated at its position; radiation reaction is left out; the law is a separate postulate, not derived from Maxwell's equations
-    basis: unverified
+    basis: lorentz1895
     status: attested
   - id: c2
     text: the magnetic force is perpendicular to the velocity, so it does no work and the speed of the particle never changes

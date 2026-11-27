@@ -25,16 +25,17 @@ people:
   - name: Yutaka Taniyama
     role: author
     work: a version of the conjecture, raised in 1955
-    basis: unverified
+    basis: shimura1989
   - name: Goro Shimura
     role: author
     work: the conjecture, credited to him with Taniyama
-    basis: unverified
+    basis: shimura1989
     note: Weil's name is often added for a sharper formulation
   - name: Kenneth Ribet
     role: author
     work: level-lowering, 1986
-    basis: unverified
+    basis: ribet1990
+    note: announced in 1986 and published in 1990; proposed for the bibliography as ribet1990
   - name: Andrew Wiles
     role: author
     work: the semistable case, announced in 1993 and published in 1995
@@ -51,13 +52,13 @@ claims:
     text: every elliptic curve over the rationals has a cusp form of weight two and the same level whose coefficients match the point counts at every prime
     kind: theorem
     scope: a curve with conductor N has a form of level N, with stated conventions at the primes of bad reduction
-    basis: unverified
+    basis: breuil2001
     status: attested
   - id: c2
     text: equivalently there is a non-constant morphism from the modular curve of level N to the curve
     kind: theorem
     scope: the geometric form, which is stronger than the statement about coefficients
-    basis: unverified
+    basis: breuil2001
     status: attested
   - id: c3
     text: the theorem matches isogeny classes of curves with newforms, not curves one for one, since isogenous curves share a form
@@ -75,7 +76,7 @@ claims:
     text: modularity proves Fermat's Last Theorem, because the Frey curve would be semistable and therefore modular
     kind: theorem
     scope: the consequence usually named, though the method is the larger result
-    basis: unverified
+    basis: wiles1995
     status: attested
   - id: c6
     text: the level eleven curve and the eta product agree at five primes, which is evidence and not proof

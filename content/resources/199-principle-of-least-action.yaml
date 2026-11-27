@@ -14,11 +14,11 @@ chronology:
   basis: maupertuis1744
   region: null
   also:
-    - first: 1660
+    - first: 1662
       who: Pierre de Fermat
       basis: unverified
       status: attributed
-      note: the principle of least time for optics, from the 1660s, which the entry presents as the model for the question about matter
+      note: the principle of least time for optics, stated in a letter to Cureau de la Chambre dated 1 January 1662; the entry says the 1660s
 
 people:
   - name: Pierre de Fermat
@@ -31,11 +31,11 @@ people:
     note: proposed a principle of least action for matter in 1744
   - name: Leonhard Euler
     role: author
-    basis: unverified
+    basis: euler1744b
     note: developed the variational calculus needed to use the principle, in the same year
   - name: William Rowan Hamilton
     role: author
-    basis: unverified
+    basis: hamilton1834
     note: the modern form of the principle, from the 1830s
 
 places: []
@@ -45,7 +45,7 @@ claims:
     text: among all paths between two fixed endpoints, the path the system follows makes the first variation of the action vanish
     kind: model
     scope: fixed endpoints in time and configuration, paths smooth enough for the derivatives in L to exist, and L depending on q, q-dot and t only
-    basis: unverified
+    basis: hamilton1834
     status: attested
   - id: c2
     text: the action is a functional, assigning a number to each whole path, and the condition is the infinite-dimensional analogue of setting a derivative to zero
@@ -57,7 +57,7 @@ claims:
     text: varying the path and integrating by parts turns the stationarity condition into a differential equation, because the variation vanishes at both ends
     kind: proof-sketch
     scope: fixed endpoints; free endpoints would leave a boundary condition instead
-    basis: unverified
+    basis: euler1744b
     status: attested
   - id: c4
     text: the straight path is a minimum for a free particle, but for a harmonic oscillator over a long interval the stationary path is a saddle
@@ -69,13 +69,13 @@ claims:
     text: Maupertuis integrated mass times speed with respect to distance, which is a different object from the integral of L over time
     kind: definition
     scope: his quantity was not the modern action, although the name stuck
-    basis: unverified
+    basis: maupertuis1744
     status: attested
   - id: c6
     text: the classical principle is the short-wavelength limit of a quantum statement, where Feynman's path integral sums a phase over every path
     kind: model
     scope: stated as a limit; the entry does not derive it
-    basis: unverified
+    basis: feynman1948
     status: attested
 
 facets:

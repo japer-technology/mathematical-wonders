@@ -3,7 +3,7 @@ id: '064'
 slug: basel-problem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1735
@@ -39,25 +39,25 @@ claims:
     text: the sum of the reciprocals of the squares equals pi squared over six
     kind: theorem
     scope: the series converges, and its value is exactly one point six four four nine three four
-    basis: unverified
+    basis: euler1740
     status: attested
   - id: c2
     text: the same sum equals a product taken over the primes
     kind: theorem
     scope: the Euler product, which is unique factorisation restated as an identity between a series and a product
-    basis: unverified
+    basis: euler1737
     status: attested
   - id: c3
     text: comparing the coefficient of x squared in the sine product with the Taylor series gives the value
     kind: proof-sketch
     scope: Euler's argument; the step from finite to infinite products needs justification he did not supply
-    basis: unverified
+    basis: euler1740
     status: attested
   - id: c4
     text: the next coefficient gives the sum of the fourth powers as pi to the fourth over ninety
     kind: theorem
     scope: one comparison of coefficients settles two series at once
-    basis: unverified
+    basis: euler1740
     status: attested
   - id: c5
     text: ten thousand terms give only four correct decimal places, the error after N terms being about one over N

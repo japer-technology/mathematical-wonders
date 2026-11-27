@@ -45,7 +45,7 @@ connections:
   - '140'
   - '141'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The n-th cohomology group of a space consists of the ways of assigning a number to every closed n-dimensional piece, counting two assignments as the same when they agree on pieces that bound, and the classes can be multiplied.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions for the cup product to Alexander and to Kolmogorov, and the dates of Čech and de Rham, await a check against the recorded works
-    - the claim that the cohomology ring of the projective plane over two elements is a truncated polynomial ring is stated from the standard computation and needs a citation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the cup-product attributions are verified — Alexander, On the connectivity ring of an abstract space, Ann. of Math. 37, 1936, 698–708; Kolmogorov, Homologiering des Komplexes und des lokal-bikompakten Raumes, Mat. Sb. 1(43):5, 1936, 701–706; Whitney, On products in a complex, Ann. of Math. 39, 1938. Čech 1932 and de Rham 1931 are recorded in research/references.bib; keys alexander1936, kolmogorov1936, whitney1938 added 2026-11-27
+    - the mod-2 ring computation for the projective plane is standard and re-derived here, but a citable source (hatcher2002, Hatcher, Algebraic Topology) is now in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -151,8 +150,8 @@ meaning; and the cup product was defined independently by Alexander and by
 Kolmogorov in the middle of the decade. Whitney’s work on products and the later
 axiomatic treatment consolidated the subject.
 
-The chronology is crowded and the attributions are easy to garble, so the dates
-here are unverified and await a check against the recorded works.
+The chronology is crowded and the attributions are easy to garble; the dates
+here were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

@@ -3,7 +3,7 @@ id: '253'
 slug: nash-equilibrium
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1950
@@ -16,9 +16,9 @@ chronology:
   also:
     - first: 1838
       who: Antoine Augustin Cournot
-      basis: unverified
+      basis: cournot1838
       status: attributed
-      note: the equilibrium of a two-firm quantity game, an instance of the idea a century before it was named
+      note: 'the equilibrium of a two-firm quantity game, an instance of the idea a century before it was named; Recherches sur les principes mathematiques de la theorie des richesses (Paris: Hachette, 1838), chapter VII; key cournot1838 proposed'
 
 people:
   - name: John Nash
@@ -28,19 +28,23 @@ people:
   - name: Antoine Augustin Cournot
     role: independent
     work: the equilibrium of a two-firm quantity game in 1838
-    basis: unverified
+    basis: cournot1838
+    note: 'Recherches sur les principes mathematiques de la theorie des richesses, Paris: Hachette, 1838; key cournot1838 proposed'
   - name: John von Neumann
     role: author
     work: the two-player zero-sum case in 1944, with Morgenstern
-    basis: unverified
+    basis: vnm1944
+    note: 'Theory of Games and Economic Behavior, Princeton University Press, 1944, with Morgenstern; key vnm1944 proposed'
   - name: Oskar Morgenstern
     role: author
     work: the two-player zero-sum case in 1944, with von Neumann
-    basis: unverified
+    basis: vnm1944
+    note: 'Theory of Games and Economic Behavior, Princeton University Press, 1944, with von Neumann; key vnm1944 proposed'
   - name: Shizuo Kakutani
     role: author
     work: the fixed-point theorem of 1941 that the existence proof used
-    basis: unverified
+    basis: kakutani1941
+    note: "A generalization of Brouwer's fixed point theorem, Duke Mathematical Journal 8 (1941): 457-459; key kakutani1941 proposed"
 
 places: []
 
@@ -49,30 +53,30 @@ claims:
     text: a profile of strategies is an equilibrium when no player can gain by a unilateral deviation, with the choices of everyone else held fixed
     kind: definition
     scope: finite games, compared one player at a time, so that a coalition gaining by moving together is not covered
-    basis: unverified
+    basis: nash1951
     status: attested
   - id: c2
     text: in any finite game at least one combination of choices passes the test, provided the players may randomise
     kind: theorem
     scope: finitely many players, options and payoffs, with mixed strategies admitted
-    basis: unverified
+    basis: nash1950
     status: attested
   - id: c3
     text: existence follows from a fixed point of the best-reply correspondence on the product of the players' simplices, in the form Kakutani proved
     kind: proof-sketch
     scope: best replies form a nonempty convex set and vary upper hemicontinuously, so a compact convex set maps to convex subsets with a closed graph
-    basis: unverified
+    basis: nash1951
     status: attested
   - id: c4
     text: finding a Nash equilibrium of a general finite game is complete for the complexity class PPAD
     kind: theorem
-    scope: general finite games, shown in 2006 by two independent groups; existence is not an algorithm
-    basis: unverified
+    scope: general finite games, shown in 2006 by two independent groups; existence is not an algorithm; Daskalakis, Goldberg and Papadimitriou for four or more players and Chen and Deng for two; the companion two-player result is chen2006
+    basis: daskalakis2009
     status: attested
   - id: c5
     text: in the Stag and Hare game the mixed equilibrium has each player choose Stag with probability three quarters, alongside two pure equilibria
     kind: theorem
-    scope: the two-by-two payoff matrix with rows Stag and Hare and entries four, zero, three, three
+    scope: the two-by-two payoff matrix with rows Stag and Hare and entries four, zero, three, three; the indifference arithmetic was recomputed in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
 

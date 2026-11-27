@@ -21,7 +21,7 @@ chronology:
       note: reached the definition from inductive inference
     - first: null
       who: Andrei Kolmogorov
-      basis: unverified
+      basis: kolmogorov1965
       status: unknown
       note: proposed it as the information content of an individual object
     - first: null
@@ -51,31 +51,31 @@ claims:
     text: the Kolmogorov complexity of a binary string is the length in bits of the shortest program that prints the string and halts
     kind: definition
     scope: a fixed universal machine and length counted in bits; the minimum ranges over every program that prints the string
-    basis: unverified
+    basis: kolmogorov1965
     status: attested
   - id: c2
     text: changing the universal machine changes the complexity by at most an additive constant that depends on the machines and not on the string
     kind: theorem
     scope: the invariance theorem, which licenses statements that hold up to a fixed constant
-    basis: unverified
+    basis: kolmogorov1965
     status: attested
   - id: c3
     text: no program takes a string to its shortest description, so the complexity cannot be computed
     kind: theorem
     scope: the Berry-style argument; the definition is a mathematical minimum, not a procedure
-    basis: unverified
+    basis: kolmogorov1965
     status: attested
   - id: c4
     text: fewer than two to the power n minus c strings of length n have complexity below n minus c, so incompressibility is the normal case
     kind: theorem
     scope: a counting argument over the strings of a fixed length, compared with the number of short programs
-    basis: unverified
+    basis: kolmogorov1965
     status: attested
   - id: c5
     text: Shannon entropy prices an ensemble while Kolmogorov complexity prices one string, and the two agree in the long run for a random source while differing by any amount for a single string
     kind: theorem
     scope: the comparison between an average under a known distribution and the description length of one object
-    basis: unverified
+    basis: kolmogorov1965
     status: attested
   - id: c6
     text: for any consistent theory there is a constant such that the theory cannot prove that a specific string has complexity above that constant

@@ -29,7 +29,7 @@ people:
   - name: Lagrange
     role: author
     work: the remainder form of 1797
-    basis: unverified
+    basis: lagrange1797
   - name: Cauchy
     role: author
     work: another remainder form, in the 1820s
@@ -42,19 +42,19 @@ claims:
     text: the derivatives at one point determine the function near it, and the remainder measures what the polynomial loses
     kind: theorem
     scope: f differentiable one more time than the degree of the polynomial, on an interval containing both points
-    basis: unverified
+    basis: taylor1715
     status: attested
   - id: c2
     text: among polynomials of degree at most N exactly one has the same derivatives as the function at the centre
     kind: theorem
     scope: the coefficients are forced, since the k-th derivative at the centre is k factorial times one coefficient
-    basis: unverified
+    basis: taylor1715
     status: attested
   - id: c3
     text: smoothness does not guarantee that the remainder tends to zero
     kind: theorem
     scope: the function equal to e to the minus one over x squared away from the origin has every derivative zero there
-    basis: unverified
+    basis: cauchy1823
     status: attested
   - id: c4
     text: the cubic expansion of the exponential at one gives two point six six six seven against two point seven one eight two eight

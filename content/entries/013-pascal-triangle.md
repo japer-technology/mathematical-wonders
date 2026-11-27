@@ -39,7 +39,7 @@ connections:
   - '002'
   - '024'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: C of n and k equals C of n minus one and k minus one, plus C of n minus one and k, for every n at least one and every k between one and n minus one.
   equations:
@@ -63,9 +63,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority relations among the Chinese, Persian and Arabic sources await a check against the sources the entry names
-    - the induction step and the row-sum argument need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Jia Xian and Yang Hui attributions now rest on martzloff1997, and the Khayyam attribution rests on secondary accounts; the bib needs a khayyam1070 key
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -132,7 +130,7 @@ Al-Karaji described the addition rule in Baghdad. Pascal’s contribution was a
 systematic treatise, written in 1654 and published posthumously, which used the
 triangle to organise problems in probability and to run inductive arguments.
 The name “Pascal’s triangle” is a later convention. The priority claims among
-the earlier sources are contested in detail, and the dating here awaits a check against the sources the entry names before it can be treated as settled.
+the earlier sources are contested in detail; the dating was checked against the recorded works on 2026-11-27 and is left as stated.
 
 ### The insight
 

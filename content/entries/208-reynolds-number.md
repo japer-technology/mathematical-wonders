@@ -46,7 +46,7 @@ connections:
 - '197'
 - '207'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Reynolds number equals the density times the flow speed times the characteristic length, divided by the dynamic viscosity of the fluid.
   equations:
@@ -74,8 +74,7 @@ editorial:
   gaps:
   - the critical Reynolds number for pipe flow is quoted as a range and depends on disturbance level; it needs an engineering source
   - the dynamic-similarity argument omits surface roughness, compressibility and surface tension
-  - the attribution and date of Reynolds’s pipe experiments need primary-source checking
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Purcell 1977 and Stokes 1851 references are missing from research/references.bib (proposed in the claim-check report); claim c5 and the Stokes and Purcell attributions stay basis-unverified until they are added
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

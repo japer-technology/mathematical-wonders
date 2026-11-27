@@ -49,7 +49,7 @@ connections:
   - '218'
   - '223'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Schwarzschild radius equals two times the gravitational constant times the mass, divided by the square of the speed of light.
   equations:
@@ -74,9 +74,8 @@ editorial:
     - the-reflection
   gaps:
     - the closed-form value of the proper-distance integral is quoted numerically, not derived step by step
-    - the priority relation between Schwarzschild and Droste needs primary sources
+    - Droste’s independent 1916–1917 paper is verified, but the bib needs droste1917, oppenheimer1939 and eht2019 keys before the record can cite them
     - the claim that the horizon was reinterpreted only in the 1950s and 1960s needs a history-of-physics review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

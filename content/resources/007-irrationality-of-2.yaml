@@ -22,11 +22,11 @@ people:
     note: named in the drowning story only, which the entry treats as legend; no contemporary document survives
   - name: Theodorus
     role: author
-    basis: unverified
+    basis: heath1921
     note: depicted by Plato proving irrationality for the square roots of the non-square numbers up to seventeen
   - name: Eudoxus
     role: author
-    basis: unverified
+    basis: euclid1908
     note: the theory of proportion associated with him works whether or not the magnitudes have a common measure
   - name: Dedekind
     role: author
@@ -41,13 +41,13 @@ claims:
     text: the square root of two is not a rational number, because no fraction of two integers has square exactly two
     kind: theorem
     scope: no pair of integers with nonzero denominator has quotient equal to the positive root of two
-    basis: unverified
+    basis: heath1921
     status: attested
   - id: c2
     text: a square is even only when its root is even, so the assumption of lowest terms is contradicted
     kind: theorem
     scope: positive integers taken with no common factor; the equation forces both to be even
-    basis: unverified
+    basis: heath1921
     status: attested
   - id: c3
     text: counting how often two divides each side of the equation gives an even count on the left and an odd count on the right
@@ -59,7 +59,7 @@ claims:
     text: the square root of every natural number that is not a perfect square is irrational
     kind: theorem
     scope: the same parity argument, generalised beyond two
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c5
     text: neither terminating nor recurring decimals can represent the square root of two, since either behaviour would exhibit a fraction

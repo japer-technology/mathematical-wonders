@@ -3,7 +3,7 @@ id: '153'
 slug: central-limit-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1733
@@ -28,7 +28,7 @@ people:
   - name: Pierre-Simon Laplace
     role: independent
     work: the extension of the approximation to wider classes of sums
-    basis: unverified
+    basis: laplace1812
   - name: Aleksandr Lyapunov
     role: independent
     work: the proof of the general theorem in 1901
@@ -49,19 +49,19 @@ claims:
     text: a sum of independent identically distributed observations, centred and divided by its standard deviation, converges in distribution to the standard normal
     kind: theorem
     scope: finite positive variance; the convergence is in distribution at every real threshold
-    basis: unverified
+    basis: lyapunov1901
     status: attested
   - id: c2
     text: the characteristic function of a sum multiplies, and after standardising only the second-order term survives in the limit
     kind: proof-sketch
     scope: the expansion of the logarithm of the characteristic function near zero, which needs uniformity and a continuity argument
-    basis: unverified
+    basis: lyapunov1901
     status: attested
   - id: c3
     text: with a hundred tosses the exact probability of fifty heads is zero point zero seven nine five eight nine, and the local normal approximation gives zero point zero seven nine seven eight eight
     kind: empirical
     scope: the binomial case at one hundred trials and one half
-    basis: unverified
+    basis: demoivre1733
     status: attested
   - id: c4
     text: the skewness of the standardised sum falls like one over the square root of the number of terms, and a simulation of four thousand batches matched the predicted value

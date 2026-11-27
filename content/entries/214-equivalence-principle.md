@@ -49,7 +49,7 @@ connections:
   - '218'
   - '216'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Locally, a uniform acceleration is indistinguishable from a uniform gravitational field, so no experiment confined to a small laboratory can tell the two apart.
   equations:
@@ -76,7 +76,7 @@ editorial:
     - the historical discussion of Galileo and Eötvös needs primary and secondary sources before it can be trusted
     - the statement distinguishes the weak and strong forms only briefly and needs a review for the precise formulations
     - the light-deflection calculation is a heuristic order-of-magnitude argument and should be replaced or backed by a derivation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Einstein 1911 light-deflection paper, the Pound-Rebka 1960 measurement and the Eötvös 1890 and 1922 papers are missing from research/references.bib (proposed in the claim-check report); claims c3-c6 stay basis-unverified until they are added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -156,8 +156,7 @@ different materials, and found no difference at the precision available.
 Einstein reported that the thought of a freely falling observer came to him in
 1907. He used the principle in 1911 to argue that light must fall and that
 clocks at different heights must run at different rates, and the full theory
-followed in 1915. These attributions await a check against the recorded works before the
-section can be trusted.
+followed in 1915. These attributions were checked against the recorded works on 2026-11-27; what could not be sourced is recorded in the gaps.
 
 ### The insight
 

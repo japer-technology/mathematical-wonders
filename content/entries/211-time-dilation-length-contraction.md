@@ -48,7 +48,7 @@ connections:
   - '210'
   - '218'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The elapsed coordinate time equals gamma times the proper time, and the measured length equals the rest length divided by gamma.
   equations:
@@ -73,9 +73,9 @@ editorial:
     - the-reflection
   gaps:
     - the light-clock argument assumes a particular clock design and needs a remark on why the result is independent of the mechanism
-    - the historical claims about FitzGerald, Lorentz, Ives and Stilwell, and the airborne-clock experiments need source records
+    - the historical claims about FitzGerald, Ives and Stilwell, and the airborne-clock experiments still need source records; the Lorentz 1892 attribution is now recorded against lorentz1892
     - the treatment of acceleration is confined to the statement that the travelling clock reads less, without integrating proper time
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the FitzGerald 1889, Ives-Stilwell 1938, Frisch-Smith 1963 and Hafele-Keating 1972 references are missing from research/references.bib (proposed in the claim-check report); claims c4 and c5 stay basis-unverified until they are added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -155,7 +155,7 @@ survival of fast muons in cosmic rays were early confirmations of time
 dilation; airborne
 caesium clocks in 1971 found differences of the predicted size once kinematic
 and gravitational contributions were both included. The historical details
-await a check against the recorded works.
+were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

@@ -3,7 +3,7 @@ id: '104'
 slug: gram-schmidt-process
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1883
@@ -31,8 +31,8 @@ people:
     basis: schmidt1907
   - name: Pierre-Simon Laplace
     role: author
-    work: the same elimination of components in least-squares work
-    basis: unverified
+    work: orthogonalisation in the least-squares theory of the Théorie analytique des probabilités (1812; the elimination appears in the first supplement of 1816)
+    basis: laplace1812
     note: an earlier appearance the entry records, which is why the attribution is less clean
   - name: Augustin-Louis Cauchy
     role: author
@@ -47,25 +47,25 @@ claims:
     text: given linearly independent vectors, orthonormal vectors exist whose first k span the same subspace as the first k inputs
     kind: theorem
     scope: a space with a positive-definite inner product
-    basis: unverified
+    basis: gram1883
     status: attested
   - id: c2
     text: subtracting the components along the earlier vectors leaves a remainder orthogonal to all of them, because the inner products collapse
     kind: proof-sketch
     scope: the inner product of the remainder with each earlier vector comes out zero
-    basis: unverified
+    basis: gram1883
     status: attested
   - id: c3
     text: independence guarantees the remainder is never zero, and a dependent list fails at the step where it becomes dependent
     kind: theorem
     scope: a zero remainder would express the vector as a combination of its predecessors
-    basis: unverified
+    basis: gram1883
     status: attested
   - id: c4
     text: the change of basis at each stage is triangular, which is what makes the factor R possible
     kind: theorem
     scope: the k-th new vector depends on the first k old ones and no others
-    basis: unverified
+    basis: schmidt1907
     status: attested
   - id: c5
     text: in floating point the modified ordering loses orthogonality far more slowly than the classical one

@@ -3,7 +3,7 @@ id: '039'
 slug: circumference-of-circle
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: -300
@@ -22,16 +22,16 @@ people:
     note: trapped the circle between regular 96-gons and placed the ratio between 223 over 71 and 22 over 7
   - name: William Jones
     role: author
-    basis: unverified
-    note: used the symbol pi for the ratio in 1706
+    basis: jones1706
+    note: 'used the symbol pi for the ratio in 1706; Synopsis palmariorum matheseos (London, 1706), the first standalone use of the symbol; key jones1706 proposed'
   - name: Leonhard Euler
     role: populariser
-    basis: unverified
-    note: his adoption made the symbol standard
+    basis: euler1748
+    note: his adoption made the symbol standard, from 1737 and in the Introductio of 1748
   - name: Johann Heinrich Lambert
     role: author
-    basis: unverified
-    note: proved the ratio irrational in 1761
+    basis: lambert1761
+    note: "proved the ratio irrational in 1761; Memoire sur quelques proprietes remarquables des quantites transcendantes circulaires et logarithmiques, Histoire de l'Academie royale des sciences de Berlin 17 (1761, published 1768): 265-322; key lambert1761 proposed"
   - name: Ferdinand von Lindemann
     role: author
     basis: lindemann1882
@@ -44,7 +44,7 @@ claims:
     text: the ratio of a circle's circumference to its diameter is the same for every circle in the plane
     kind: theorem
     scope: the Euclidean plane; this is the reading of the formula that carries content and can fail
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c2
     text: an arc of radius r subtending an angle at the centre has length r times that angle in radians, so a full turn is two pi radians
@@ -56,24 +56,24 @@ claims:
     text: the ratio survives rescaling because similarity multiplies every length by the same factor
     kind: theorem
     scope: the argument assumes that enlarging a figure preserves its shape, which is tied to Euclid's fifth postulate
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c4
     text: on a sphere of radius R the circumference of a circle of geodesic radius r is two pi R sine of r over R, and in the hyperbolic plane it is two pi sinh r
     kind: theorem
-    scope: curved surfaces, where the ratio to the diameter is not constant
+    scope: curved surfaces, where the ratio to the diameter is not constant; both formulas were recomputed in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
   - id: c5
     text: in the hyperbolic plane the ratio starts above pi and climbs without limit as the radius grows
     kind: theorem
-    scope: curvature minus one, where the ratio is pi times sinh r over r
+    scope: curvature minus one, where the ratio is pi times sinh r over r; recomputed in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
   - id: c6
     text: the circumference is the derivative of the area with respect to the radius
     kind: theorem
-    scope: thickening a disk by a thin ring adds the circumference times the width of the ring
+    scope: thickening a disk by a thin ring adds the circumference times the width of the ring; recomputed in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
 

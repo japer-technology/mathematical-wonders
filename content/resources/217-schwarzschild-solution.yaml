@@ -14,7 +14,7 @@ chronology:
   basis: schwarzschild1916
   region: null
   also:
-    - first: null
+    - first: 1916
       who: Droste
       basis: unverified
       status: attributed
@@ -31,11 +31,11 @@ people:
     basis: unverified
   - name: Oppenheimer
     role: author
-    work: the analysis of collapse with Snyder in the 1930s
+    work: the 1939 analysis of collapse with Snyder
     basis: unverified
   - name: Snyder
     role: author
-    work: the analysis of collapse with Oppenheimer in the 1930s
+    work: the 1939 analysis of collapse with Oppenheimer
     basis: unverified
 
 places: []
@@ -45,13 +45,13 @@ claims:
     text: the Schwarzschild radius is twice the gravitational constant times the mass divided by the speed of light squared
     kind: definition
     scope: the radius at which the time-time coefficient of the solution vanishes
-    basis: unverified
+    basis: schwarzschild1916
     status: attested
   - id: c2
     text: the metric holds for a spherically symmetric vacuum outside the source with a vanishing cosmological constant
     kind: definition
     scope: asymptotically flat, so the mass can be read from the orbits of distant bodies
-    basis: unverified
+    basis: schwarzschild1916
     status: attested
   - id: c3
     text: the surface at the Schwarzschild radius is not a singularity of curvature, because the full contraction of the Riemann tensor is finite there and diverges only at the centre

@@ -28,12 +28,12 @@ people:
     note: gave the rules for calculating with them and the first serious use of them to extract a real root from an irreducible cubic, in 1572
   - name: René Descartes
     role: critic
-    basis: unverified
-    note: gave them the name imaginary in 1637 and meant it as a dismissal
+    basis: cajori1928
+    note: gave them the name imaginary in 1637 and meant it as a dismissal; the primary text, La Géométrie, is proposed for the bibliography as descartes1637
   - name: Leonhard Euler
     role: populariser
-    basis: unverified
-    note: was using the letter i for the unit by the 1770s
+    basis: cajori1928
+    note: was using the letter i for the unit by the 1770s; Cajori records the first use in a memoir presented in 1777 and printed in 1794
   - name: William Rowan Hamilton
     role: author
     basis: unverified
@@ -52,7 +52,7 @@ claims:
     text: "multiplication by i is a quarter turn in the plane"
     kind: theorem
     scope: "a real number on the horizontal axis lands on the vertical axis, and two multiplications give a half turn, which is multiplication by minus one"
-    basis: unverified
+    basis: argand1806
     status: attested
   - id: c3
     text: "the pair rule builds a genuine field in which the new symbol squares to minus one"
@@ -64,7 +64,7 @@ claims:
     text: "Cardano's formula routes the real root of x cubed equals fifteen x plus four through square roots of negative numbers"
     kind: theorem
     scope: "the case with p equal to fifteen and q equal to four, where the radicand is minus one hundred and twenty-one and two imaginary cube roots cancel"
-    basis: unverified
+    basis: bombelli1572
     status: attested
   - id: c5
     text: "a calculation with i that ends at a real number is a theorem about the reals"

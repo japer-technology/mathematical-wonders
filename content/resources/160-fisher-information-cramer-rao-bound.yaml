@@ -3,7 +3,7 @@ id: '160'
 slug: fisher-information-cramer-rao-bound
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1922
@@ -46,19 +46,19 @@ claims:
     text: the Fisher information is the variance of the score, the derivative of the log-likelihood with respect to the parameter
     kind: definition
     scope: a regular model with a real parameter, where the score has mean zero
-    basis: unverified
+    basis: fisher1922
     status: attested
   - id: c2
     text: the variance of any unbiased estimator is at least one divided by the Fisher information that the data carry about the parameter
     kind: theorem
     scope: unbiased estimators only, at every value of the parameter in an open set
-    basis: unverified
+    basis: rao1945
     status: attested
   - id: c3
     text: the bound is Cauchy-Schwarz applied to the score and the estimator, whose covariance with the score is one when the estimator is unbiased
     kind: proof-sketch
     scope: the score has mean zero, and a squared covariance cannot exceed the product of the variances
-    basis: unverified
+    basis: rao1945
     status: attested
   - id: c4
     text: the bound fails where its hypotheses fail, as the uniform law on zero to theta shows when the support depends on the parameter
@@ -70,7 +70,7 @@ claims:
     text: for regular models the maximum likelihood estimator is asymptotically normal with variance one over the information, so the floor is attained in the limit
     kind: theorem
     scope: the asymptotic statement, which makes the bound a description rather than a barrier
-    basis: unverified
+    basis: fisher1922
     status: attested
 
 facets:

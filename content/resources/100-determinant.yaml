@@ -23,8 +23,8 @@ people:
   - name: Seki Takakazu
     role: independent
     work: the same expressions, studied in Japan
-    basis: unverified
-    note: the entry says independently of Leibniz
+    basis: seki1683
+    note: the entry says independently of Leibniz; the 1683 Kai Fukudai no Hō is proposed for the bibliography as seki1683
   - name: Augustin-Louis Cauchy
     role: author
     work: the memoir of 1812 that used the word déterminant
@@ -32,11 +32,12 @@ people:
   - name: Arthur Cayley
     role: author
     work: the matrix as an object in its own right
-    basis: unverified
+    basis: cayley1858
   - name: James Joseph Sylvester
     role: author
     work: the matrix as an object in its own right
-    basis: unverified
+    basis: sylvester1850
+    note: the 1850 coining of the word matrix is proposed for the bibliography as sylvester1850
 
 places: []
 
@@ -45,7 +46,7 @@ claims:
     text: the determinant is a sum over all permutations of the sign of the permutation times a product of entries, one from each row and column
     kind: definition
     scope: square matrices; the sign is plus one for an even permutation and minus one for an odd one
-    basis: unverified
+    basis: leibniz1693
     status: attested
   - id: c2
     text: the determinant is the signed volume of the parallelepiped spanned by the columns

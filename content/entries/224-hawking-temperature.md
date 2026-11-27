@@ -52,7 +52,7 @@ connections:
   - '218'
   - '214'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Hawking temperature equals h bar times the cube of the speed of light, divided by eight pi times Newton’s constant times the black hole mass times Boltzmann’s constant.
   equations:
@@ -80,10 +80,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Hawking’s 1974 and 1975 papers and the Euclidean argument of Gibbons and Hawking are cited from memory and have not been checked against the recorded works
+    - Hawking’s 1975 paper (Communications in Mathematical Physics 43, 199–220) and the Euclidean argument of Gibbons and Hawking (Physical Review D 15, 2738, 1977) have been checked and are proposed for the bibliography but not yet recorded there
+    - the 1974 Nature letter states the temperature with a prefactor that differs by a factor of two from the settled formula; the displayed eight-pi form rests on the 1975 paper
     - no observation of Hawking radiation exists; the entry must not be read as reporting a measured effect
     - the numerical lifetime uses the blackbody approximation and omits greybody factors, which change it by factors of order unity
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -160,8 +160,8 @@ as conceptual. It made the analogy between black hole mechanics and thermodynami
 into an identity, which meant a black hole must have entropy, which Bekenstein
 had already argued. A Euclidean argument by Gibbons and Hawking later reproduced
 the temperature from the periodicity of imaginary time, with no mode counting at
-all. The historical detail in this section is **unverified for publication** and has
-not yet been checked against primary sources.
+all. The historical detail in this section was checked against primary sources
+on 2026-11-27; the 1974–1975 prefactor discrepancy is recorded in the gaps.
 
 ### The insight
 

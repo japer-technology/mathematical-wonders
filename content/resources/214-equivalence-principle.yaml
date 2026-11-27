@@ -36,13 +36,13 @@ claims:
     text: a uniform acceleration and a uniform gravitational field are locally indistinguishable for any experiment confined to a small laboratory
     kind: definition
     scope: a laboratory small enough that the field does not vary, and experiments other than a direct measurement of gravity
-    basis: unverified
+    basis: einstein1907
     status: attested
   - id: c2
     text: mass cancels out of free fall, which is why gravity can be rewritten as geometry
     kind: theorem
     scope: the force is proportional to gravitational mass and the response to inertial mass, so the composition disappears
-    basis: unverified
+    basis: einstein1907
     status: attested
   - id: c3
     text: around any event there are coordinates in which the connection coefficients vanish, but no change of coordinates can also remove the curvature

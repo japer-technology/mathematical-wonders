@@ -55,19 +55,19 @@ claims:
     text: 'a gauge symmetry forbids a mass term for the gauge boson, because such a term is not invariant under a gauge transformation'
     kind: theorem
     scope: 'an unbroken gauge symmetry; the photon is the case in point'
-    basis: unverified
+    basis: higgs1964
     status: attested
   - id: c2
     text: 'with a scalar potential whose minima form a ring away from zero, the vacuum selects one point and the gauge bosons coupled to the broken generators acquire a mass proportional to the expectation value'
     kind: model
     scope: 'a mechanism rather than a theorem about nature; its abelian version can be proved'
-    basis: unverified
+    basis: higgs1964
     status: attested
   - id: c3
     text: 'in the abelian model the kinetic term of the scalar contains half g v squared times A mu A mu, so the gauge boson acquires mass g v'
     kind: theorem
     scope: 'a complex scalar of charge one coupled to a U(1) field'
-    basis: unverified
+    basis: higgs1964
     status: attested
   - id: c4
     text: 'the W and Z bosons were found at CERN in 1983 with the masses the theory required, 80.377 and 91.188 GeV'

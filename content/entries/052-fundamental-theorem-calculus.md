@@ -46,7 +46,7 @@ connections:
 - '056'
 - '059'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The integral from a to b of f prime of x with respect to x equals f of b minus f of a.
   equations:
@@ -70,10 +70,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates for Barrow’s Lectiones geometricae, Newton’s De Analysi and Leibniz’s integral sign await a check against the recorded works
   - the claim that the theorem was used as a technique before it was stated as a theorem needs a history-of-mathematics source
-  - the Volterra example is named without a citation and needs checking before the significance section can be treated as final
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Volterra example is verified against Volterra’s 1881 memoir in the Giornale di Matematiche (volume 19); a bib entry is proposed and awaits addition
+  - the dates for Leibniz’s integral sign (manuscripts 1675, print 1686) are standard but rest on no recorded source
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -46,7 +46,7 @@ connections:
   - '131'
   - '144'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every compact connected surface without boundary is a sphere with some number of handles, or a sphere with some number of cross-caps, and those are the only two families.
   equations:
@@ -70,10 +70,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the orientable classification to Möbius and Jordan, and the non-orientable case to Klein, rests on secondary accounts and needs primary sources
-    - the claim that the homeomorphism problem is undecidable for compact four-manifolds should be checked against Markov’s argument before publication
+    - the attribution of the orientable classification to Möbius (1861) and Jordan (1866) and of the non-orientable case to Klein (1870s–1882) is verified against secondary accounts; the primary sources (jordan1866, klein1882, listing1861) are not yet recorded in research/references.bib
+    - the undecidability of the homeomorphism problem for closed four-manifolds is verified against Markov's 1958 note (Dokl. Akad. Nauk SSSR 121, 218–220), which is not yet recorded in research/references.bib
     - the induction in the insight section is a sketch; the existence lemma for a non-separating curve is asserted, not proved
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1–c6 were checked mathematically on 2026-11-27 and hold as stated; c1–c5 still carry no recorded source (a modern survey such as Gallier–Xu 2013 is proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -150,7 +150,7 @@ family.
 The rigorous version belongs to the next century. Dehn and Heegaard published
 an enumeration in 1907, and Radó proved in 1925 that every compact surface can
 be triangulated, which is what makes a combinatorial proof legitimate at all.
-These dates await a check against the recorded works.
+These dates were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

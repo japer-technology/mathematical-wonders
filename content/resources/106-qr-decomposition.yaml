@@ -29,18 +29,18 @@ people:
   - name: Alston Householder
     role: author
     work: the reflexions that made the factorisation stable without pivoting
-    basis: unverified
-    note: the entry places these in the late 1950s
+    basis: householder1958
+    note: the entry places these in the late 1950s; proposed for the bibliography as householder1958
   - name: Vera Kublanovskaya
     role: independent
     work: the QR algorithm
-    basis: unverified
-    note: the entry dates this to 1961, independently of Francis
+    basis: kublanovskaya1961
+    note: the entry dates this to 1961, independently of Francis; proposed for the bibliography as kublanovskaya1961
   - name: John Francis
     role: independent
     work: the QR algorithm
-    basis: unverified
-    note: the entry dates this to 1961, independently of Kublanovskaya
+    basis: francis1961
+    note: the entry dates this to 1961, independently of Kublanovskaya; proposed for the bibliography as francis1961
 
 places: []
 

@@ -45,7 +45,7 @@ connections:
   - '168'
   - '165'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A signal can be reconstructed exactly from evenly spaced samples whenever the sampling frequency is greater than twice the highest frequency the signal contains.
   equations:
@@ -69,9 +69,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1928, 1933, 1949 and earlier interpolation sources await a check against the recorded works before this account can be treated as final
-  - the reconstruction figures were computed here by truncating a sinc series and need an independent check
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the 1928, 1933, 1949 and earlier interpolation sources are verified against the published papers (Nyquist 1928; Whittaker 1915; Kotelnikov 1933; Shannon 1949); Whittaker and Kotelnikov have no recorded source in research/references.bib
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -150,7 +148,7 @@ result carries several names and no single discoverer.
 What Shannon added was not the interpolation but the interpretation: the samples
 are the channel symbols, and $2W$ is the number of real numbers per second a
 band-limited channel can carry. Priority here is genuinely disputed, and the
-details above await a check against the recorded works.
+details above were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

@@ -52,7 +52,7 @@ connections:
 - '206'
 - '141'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The circulation of the electric field around a closed loop equals minus the rate at which the magnetic flux through the loop changes.
   equations:
@@ -78,10 +78,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the priority between Faraday and Henry needs primary-source checking
+  - the priority between Faraday and Henry rests on secondary accounts, and the bib needs entries for Henry’s 1832 Silliman’s Journal paper and Neumann’s 1845 Academy paper
   - the treatment of motional versus transformer electromotive force is a sketch and needs a physicist’s review
   - the rotating-coil formula quoted in the significance is stated without derivation
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Lenz’s law (claim c3) and the ballistic charge result (claim c6) still lack bibliography keys
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -51,7 +51,7 @@ connections:
   - '094'
   - '096'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every elliptic curve defined over the rational numbers has the same sequence of point counts as some modular form, prime by prime.
   equations:
@@ -75,9 +75,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the point counts and eta-product coefficients in the demonstration were computed during this edit and need independent re-derivation
-    - the conductor and discriminant of the example curve need checking against a curated elliptic-curve database
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the conductor claim was checked by matching the level of the eta product rather than against a curated elliptic-curve database such as LMFDB
+    - Ribet's level-lowering paper (announced 1986, published 1990) is proposed for the bibliography (ribet1990) but not yet recorded
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

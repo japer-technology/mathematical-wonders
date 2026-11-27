@@ -3,7 +3,7 @@ id: '139'
 slug: cohomology
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1930
@@ -62,7 +62,7 @@ claims:
     text: a cohomology class is a way of measuring chains that gives the same answer on chains differing by a boundary
     kind: definition
     scope: the pairing with homology is evaluation
-    basis: unverified
+    basis: cech1932
     status: attested
   - id: c5
     text: the cup product has a geometric reading as intersection of cycles

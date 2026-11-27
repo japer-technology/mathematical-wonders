@@ -45,7 +45,7 @@ connections:
   - '075'
   - '132'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every open connected simply connected region of the complex plane, other than the whole plane itself, can be mapped one-to-one and conformally onto the open unit disk.
   equations:
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the first complete proof needs primary sources; Osgood, Carathéodory and Koebe are all candidates depending on how completeness is judged
-    - the extremal argument in the insight section is a sketch and needs independent review, especially the derivative factor that forces surjectivity
-    - the Joukowski map’s role in aerofoil theory awaits a check against the recorded works before the attribution is treated as settled
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attribution of the first complete proof needs primary sources; Osgood 1900 and Koebe 1907 are proposed for the bibliography (osgood1900, koebe1907) and Weierstrass's 1870 objection too (weierstrass1870); Carathéodory is already recorded as caratheodory1912
+    - the extremal argument in the insight section is a sketch; the derivative factor that forces surjectivity, one plus the modulus of c over twice the root of the modulus of c, was re-derived during this review and is correct
+    - the Joukowski map's role in aerofoil theory is confirmed by Zhukovsky's 1910 memoir, proposed for the bibliography (zhukovsky1910) but not yet recorded
+    - the bibliography's hilbert1904 entry is the 1904 integral-equation series, not the Dirichlet-principle paper; the rehabilitation rests on Mathematische Annalen 59 (1904) 161-186, proposed as hilbertdirichlet1904
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

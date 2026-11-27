@@ -46,13 +46,13 @@ claims:
     text: the gravitational force between two bodies is proportional to the product of their masses and falls as the square of the distance between their centres
     kind: model
     scope: point masses and uniform spheres beyond the sum of their radii, bodies slow compared with light, and no third body
-    basis: unverified
+    basis: newton1687
     status: attested
   - id: c2
     text: an inverse-square force produces elliptical orbits, and the numerical check against the Moon turned a proportionality into a quantitative law
     kind: theorem
     scope: the demonstration and the Moon test of Principia Book III
-    basis: unverified
+    basis: newton1687
     status: attested
   - id: c3
     text: only the inverse square and the linear spring force give closed orbits for every bound set of initial conditions
@@ -64,7 +64,7 @@ claims:
     text: Cavendish's experiment of 1798 measured the attraction between lead spheres and reported the density of the Earth
     kind: empirical
     scope: the constant G itself is a modern reading of his result
-    basis: unverified
+    basis: cavendish1798
     status: attested
   - id: c5
     text: Mercury's perihelion precesses by forty-three arcseconds per century more than the other planets can explain, and general relativity accounted for it in 1915

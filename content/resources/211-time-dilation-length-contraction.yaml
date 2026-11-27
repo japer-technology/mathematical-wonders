@@ -33,7 +33,7 @@ people:
   - name: Hendrik Lorentz
     role: author
     work: the contraction proposed in 1892
-    basis: unverified
+    basis: lorentz1892
   - name: George FitzGerald
     role: independent
     work: the contraction proposed in 1889
@@ -46,19 +46,19 @@ claims:
     text: the coordinate time between two events on a moving clock is the Lorentz factor times the proper time the clock reads
     kind: theorem
     scope: uniform motion in an inertial frame; for an accelerating clock the proper time is an integral along the path
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c2
     text: the measured length of a moving rod is its rest length divided by the Lorentz factor
     kind: theorem
     scope: the rod moves along its length and both ends are marked at the same time in the measuring frame
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c3
     text: both relations follow from the invariance of the interval, with the clock at rest in its own frame and the two ends of the rod marked at one instant
     kind: proof-sketch
     scope: one worldline and two times for the clock; two worldlines and one time for the rod
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c4
     text: fast muons in cosmic rays reach the ground because their laboratory lifetime is about ten times their rest lifetime

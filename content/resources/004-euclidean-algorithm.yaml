@@ -37,19 +37,19 @@ claims:
     text: the greatest common divisor of two integers equals the greatest common divisor of the second and the remainder of the first divided by the second
     kind: theorem
     scope: integers with the second positive, so that the remainder exists; the pair may be taken in either order
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c2
     text: each step transports the problem without altering it, because the two pairs have exactly the same common divisors
     kind: theorem
     scope: a divisor of both inputs divides the remainder, and a divisor of the second and the remainder divides the first
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c3
     text: termination follows because each remainder is a smaller non-negative integer, and a descending sequence of non-negative integers cannot be infinite
     kind: theorem
     scope: the well-ordering of the natural numbers, the principle that also licenses induction
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c4
     text: the last nonzero remainder is the greatest common divisor, and running the divisions backwards gives it as a combination of the two integers

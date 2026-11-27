@@ -3,7 +3,7 @@ id: '087'
 slug: pell-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 600
@@ -14,16 +14,16 @@ chronology:
   basis: brahmagupta628
   region: null
   also:
-    - first: 1100
+    - first: 1150
       who: Bhāskara
       basis: bhaskara1150
       status: attributed
-      note: the chakravala, a systematic method for reaching the fundamental solution, in the twelfth century
+      note: 'the chakravala, a systematic method for reaching the fundamental solution, in the Bijaganita of 1150'
     - first: 1657
       who: Pierre de Fermat
-      basis: unverified
+      basis: fermat1657
       status: attested
-      note: the challenge that brought the problem back to European mathematics; Wallis and Brouncker answered it
+      note: "the challenge that brought the problem back to European mathematics; Wallis and Brouncker answered it; Fermat's letters of February 1657, Oeuvres de Fermat (Tannery and Henry), vol. 2, pp. 333-335; key fermat1657 proposed"
 
 people:
   - name: Brahmagupta
@@ -38,15 +38,18 @@ people:
   - name: Pierre de Fermat
     role: author
     work: the challenge of 1657
-    basis: unverified
+    basis: fermat1657
+    note: 'letters of February 1657 to Frenicle de Bessy and Kenelm Digby; Oeuvres de Fermat vol. 2, pp. 333-335; key fermat1657 proposed'
   - name: Leonhard Euler
     role: author
     work: the correspondence through which the equation took Pell's name
-    basis: unverified
+    basis: euler1765
+    note: "the name follows Euler's misreading of Wallis; first in the letter to Goldbach of 10 August 1732 and in De usu novi algorithmi in problemate Pelliano solvendo (1765, published 1767); key euler1765 proposed"
   - name: Joseph-Louis Lagrange
     role: author
     work: the general existence proof for every positive nonsquare D
-    basis: unverified
+    basis: lagrange1768
+    note: "Solution d'un probleme d'arithmetique, Miscellanea Taurinensia IV (1768-1769), Oeuvres I, pp. 671-731; the first published proof; key lagrange1768 proposed"
 
 places: []
 
@@ -84,7 +87,7 @@ claims:
   - id: c6
     text: for D equal to sixty-one the fundamental solution has ten digits in x, which a naive search over y misses
     kind: empirical
-    scope: the period of the continued fraction has length eleven, and the solution is the twenty-second convergent
+    scope: the period of the continued fraction has length eleven, and the solution is the twenty-second convergent; recomputed independently in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
 

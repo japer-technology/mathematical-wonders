@@ -52,7 +52,7 @@ connections:
   - '193'
   - '201'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The total time derivative of the partial derivative of the Lagrangian with respect to velocity, minus the partial derivative with respect to position, equals zero.
   equations:
@@ -78,9 +78,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the division of credit between Euler’s 1744 treatise and Lagrange’s later work awaits a check against the recorded works and a reading of the originals
-    - the claim that the Mécanique analytique contains no diagrams should be checked against a printed copy
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the division of credit checks against the record (Euler 1744; Lagrange's letter to Euler of 12 August 1755, published 1762; Mécanique analytique 1788), but the Lagrange sources have no entries in research/references.bib yet (keys lagrange1762 and lagrange1788 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

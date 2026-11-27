@@ -55,31 +55,31 @@ claims:
     text: the transformation is a pair of linear equations converting the coordinates of one inertial frame into another
     kind: definition
     scope: frames in standard configuration, one moving at speed v along the positive x axis, with origins coinciding at zero time
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c2
     text: the boost leaves the quantity c squared t squared minus x squared unchanged
     kind: theorem
     scope: boosts along one axis with the perpendicular coordinates untouched; this invariance is what fixes the Lorentz factor
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c3
     text: linearity, the constancy of the speed of light and the requirement that the inverse boost undo the boost force the factor to be the Lorentz factor
     kind: proof-sketch
     scope: empty space offers no distinguished point, so the coordinate map is taken to be linear
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c4
     text: boosts compose as additions of rapidity, so no finite sequence of boosts reaches the speed of light
     kind: theorem
     scope: rapidity defined by tanh eta equal to v over c; the speed of light is an asymptote rather than a wall
-    basis: unverified
+    basis: minkowski1909
     status: attested
   - id: c5
     text: the inverse transformation is the same pair with the velocity negated, so neither frame is privileged
     kind: theorem
     scope: inertial frames only, with relative speed below the speed of light
-    basis: unverified
+    basis: einstein1905c
     status: attested
 
 facets:

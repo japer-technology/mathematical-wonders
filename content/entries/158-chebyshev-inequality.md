@@ -41,7 +41,7 @@ connections:
   - '152'
   - '151'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability that a random variable lies at least k standard deviations from its mean is at most one divided by k squared, whatever its distribution, provided the variance exists.
   equations:
@@ -63,10 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority question between Bienaymé in 1853 and Chebyshev in 1867 needs primary-source checking before the discovery section can be treated as settled
-    - the claim that Chebyshev wrote the 1867 paper to prove a limit theorem for averages needs verification against the original text
-    - the one-sided Cantelli refinement is quoted without a citation to its source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the priority sequence is documented by Seneta's tricentenary history (proposed for the bibliography as seneta2013); the 1853 and 1867 primary texts themselves have not been read for this edition
+    - the purpose of Des valeurs moyennes is confirmed by Chebyshev's own 1874 statement, quoted second-hand from Seneta 2013
+    - the one-sided refinement is Cantelli's, Atti del Congresso Internazionale dei Matematici 6 (1928) 47-59, proposed for the bibliography (cantelli1928) but not yet recorded
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

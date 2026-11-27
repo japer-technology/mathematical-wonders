@@ -45,7 +45,7 @@ connections:
   - '062'
   - '093'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A function defined by a power series on one region can sometimes be extended to a larger region, and wherever the extension exists it is unique.
   equations:
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dating of Weierstrass’s lecture course and the publication history of his notes need primary sources
-    - the natural-boundary argument in the demonstration is a sketch and needs independent review
+    - the 1860s dating of Weierstrass's Berlin lectures is verified against Bottazzini and Gray (2013); the lecture notes themselves and their later publication have not been consulted directly
+    - the natural-boundary argument in the demonstration is a sketch and needs independent review (the root-of-unity argument re-derives correctly; the partial-sum values reproduce with fourteen terms)
     - the claim about analyticity in the S-matrix programme is a heuristic, not a theorem, and needs a source before it is stated more strongly
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the value minus one twelfth for the continued zeta function is verified against Euler's E352; a bibliography entry (key euler1768 added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

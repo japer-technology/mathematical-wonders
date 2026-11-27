@@ -52,7 +52,7 @@ connections:
   - '106'
   - '103'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every linearly independent list of vectors can be converted into an orthonormal basis that spans the same nested subspaces at every step.
   equations:
@@ -76,9 +76,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Gram in 1883 and Schmidt in 1907, and the earlier appearances in Laplace and Cauchy, need primary-source checking
-    - the numerical stability remark about classical and modified Gram–Schmidt needs its recorded source checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Gram 1883 and Schmidt 1907 papers are recorded in research/references.bib (page ranges confirmed as Crelle 94, 41–73 and Math. Ann. 63, 433–476); the primary texts have not been consulted directly
+    - Laplace's earlier orthogonalisation is located in the Théorie analytique des probabilités (1812; the elimination appears in the first supplement of 1816, p. 497ff); Cauchy's earlier use is asserted but no specific memoir has been identified, and it needs checking against Hald (1998) or Cheney–Kincaid
+    - the stability remark about classical versus modified Gram–Schmidt is verified against Björck (1967) and Rice (1966); a bibliography entry (key bjorck1967 added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

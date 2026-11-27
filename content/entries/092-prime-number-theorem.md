@@ -53,7 +53,7 @@ connections:
   - '093'
   - '091'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: pi of x, the number of primes up to x, is asymptotic to x divided by the natural logarithm of x, so their ratio tends to one as x grows.
   equations:
@@ -79,10 +79,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Legendre, Gauss, Chebyshev, Hadamard, de la Vallée Poussin, Erdős and Selberg rest on secondary sources not yet recorded in research/references.bib
-    - the numerical table of prime counts should be recomputed independently of the script used here
-    - the Chebyshev bound is given as a sketch and needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Gauss’s 1849 letter to Encke, Chebyshev’s 1851–1852 memoirs and the 1949 elementary proofs have been verified against published sources, but the bibliography keys (gauss1849, chebyshev1852, erdos1949, selberg1949) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

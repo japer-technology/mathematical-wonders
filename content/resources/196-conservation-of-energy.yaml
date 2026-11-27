@@ -14,11 +14,11 @@ chronology:
   basis: helmholtz1847
   region: null
   also:
-    - first: 1680
+    - first: 1686
       who: Gottfried Wilhelm Leibniz
       basis: unverified
       status: attributed
-      note: argued in the 1680s that m v squared, not m v, was the quantity conserved in collisions
+      note: the published form of the argument, Brevis demonstratio, appeared in the Acta Eruditorum in 1686; the entry says the 1680s
 
 people:
   - name: Gottfried Wilhelm Leibniz
@@ -35,7 +35,7 @@ people:
     note: stated the general principle in 1847
   - name: Emmy Noether
     role: author
-    basis: unverified
+    basis: noether1918
     note: the 1918 theorem explained why the conservation holds
   - name: Wolfgang Pauli
     role: author
@@ -49,7 +49,7 @@ claims:
     text: in an isolated system the total energy at one moment equals the total at any later moment
     kind: model
     scope: no work done on the system and no heat crossing its boundary; every form of energy must be counted; a general curved spacetime has no global conserved energy
-    basis: unverified
+    basis: helmholtz1847
     status: attested
   - id: c2
     text: multiplying Newton's second law by the velocity and integrating along the path gives the work-energy statement
@@ -61,13 +61,13 @@ claims:
     text: a device cannot deliver work without drawing on an equivalent store
     kind: theorem
     scope: the first law of thermodynamics, which energy conservation became once heat was included
-    basis: unverified
+    basis: helmholtz1847
     status: attested
   - id: c4
     text: energy is the quantity associated with invariance under shifts of time
     kind: theorem
     scope: Noether's 1918 theorem; the constancy proved here is an instance of it
-    basis: unverified
+    basis: noether1918
     status: attested
   - id: c5
     text: when beta decay appeared to lose energy around 1930, Pauli proposed an unseen particle, and the neutrino was detected in 1956

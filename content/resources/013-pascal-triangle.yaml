@@ -18,12 +18,12 @@ chronology:
 people:
   - name: Jia Xian
     role: author
-    basis: unverified
+    basis: martzloff1997
     note: the Chinese tradition attributes the earliest surviving account to him, known through the treatise of Yang Hui
   - name: Yang Hui
     role: author
     work: the treatise of the thirteenth century
-    basis: unverified
+    basis: martzloff1997
   - name: Omar Khayyam
     role: author
     basis: unverified
@@ -47,31 +47,31 @@ claims:
     text: each entry of the triangle is the sum of the two entries above it, with ones along the edges
     kind: definition
     scope: interior entries, with the boundary values equal to one for every row
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c2
     text: the recurrence with the boundary values generates the whole array, and the array is unique
     kind: theorem
     scope: each new entry is determined by earlier ones, so the table is pinned down row by row
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c3
     text: a k-element subset either contains n or does not, so the two classes are disjoint and their sizes add
     kind: theorem
     scope: the two-case split applied to subsets of the first n numbers
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c4
     text: the factorial formula for the coefficients follows from the recurrence by induction
     kind: theorem
     scope: base case at row zero, with the two fractions put over a common denominator
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c5
     text: the row sums double at every step, from one at row zero to two to the n at row n
     kind: theorem
     scope: each entry of a row contributes to two entries of the row below
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c6
     text: colouring an entry black when it is odd and white when it is even shows a jagged approximation to a fractal

@@ -45,7 +45,7 @@ connections:
   - '007'
   - '004'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: x squared minus D times y squared equals one, where D is a positive whole number that is not a perfect square and x and y are whole numbers.
   equations:
@@ -69,10 +69,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Brahmagupta, Bhāskara II and the Euler–Pell naming tradition rests on secondary sources that are not yet recorded in research/references.bib
-    - the claim that Lagrange’s proof covers every positive nonsquare D needs checking against the original memoir
-    - the numerical claim about the continued fraction of √61 should be re-derived independently of the script used here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1657 Fermat challenge, the Euler–Pell naming tradition and Lagrange’s 1768 proof have been verified against published sources, but the bibliography keys (fermat1657, euler1765, lagrange1768) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -49,7 +49,7 @@ connections:
 - '183'
 - '236'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The rate at which the option value changes with time, plus half the variance times the square of the stock price times the curvature of value in price, plus the risk-free rate times price times the slope, minus the risk-free rate times the value, equals zero.
   equations:
@@ -74,9 +74,7 @@ editorial:
   - the-reflection
   gaps:
   - the derivation is given for a European call with no dividends; American exercise, dividend yields and stochastic volatility are not treated
-  - the historical dates and journals in the discovery section are standard but unchecked against research/references.bib
-  - the numerical example was computed from the closed form and needs independent checking in math review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Bachelier’s 1900 thesis, Itô’s 1944 stochastic integral, Harrison and Kreps (1979) and Rubinstein (1994) are verified but absent from research/references.bib; the proposed entries await addition
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

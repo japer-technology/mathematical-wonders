@@ -3,7 +3,7 @@ id: '034'
 slug: euclid-parallel-postulate
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1829
@@ -16,25 +16,25 @@ chronology:
   also:
     - first: 1733
       who: Girolamo Saccheri
-      basis: unverified
+      basis: saccheri1733
       status: attested
-      note: assumed the negation, derived a body of hyperbolic geometry, and rejected it on grounds of plausibility
-    - first: 1790
+      note: 'assumed the negation, derived a body of hyperbolic geometry, and rejected it on grounds of plausibility; verified against Saccheri 1733, Euclides ab omni naevo vindicatus (Milan: Paolo Antonio Montani); key saccheri1733 proposed'
+    - first: 1795
       who: John Playfair
-      basis: unverified
+      basis: playfair1795
       status: attested
-      note: the wording recorded here, which the entry dates to the 1790s
+      note: "the wording recorded here, from Playfair's Elements of Geometry (Edinburgh, 1795); key playfair1795 proposed"
 
 people:
   - name: Euclid
     role: author
     work: the five postulates
-    basis: unverified
+    basis: euclid300bce
     note: the fifth postulate is a criterion about angles, not the wording recorded here
   - name: Girolamo Saccheri
     role: author
-    basis: unverified
-    note: the first substantial body of hyperbolic geometry, discarded as implausible
+    basis: saccheri1733
+    note: 'the first substantial body of hyperbolic geometry, discarded as implausible; Euclides ab omni naevo vindicatus, Milan, 1733; key saccheri1733 proposed'
   - name: Nikolai Lobachevsky
     role: independent
     basis: lobachevsky1829
@@ -45,8 +45,8 @@ people:
     note: published in 1832, independently of Lobachevsky
   - name: Carl Friedrich Gauss
     role: independent
-    basis: unverified
-    note: claimed the conviction in letters over decades and published nothing
+    basis: bonola1912
+    note: claimed the conviction in letters over decades and published nothing; see the letters to Gerling of 14 February 1832 and to Farkas Bolyai of 6 March 1832; key bonola1912 proposed
 
 places: []
 
@@ -55,7 +55,7 @@ claims:
     text: through a point off a line, exactly one parallel line passes
     kind: definition
     scope: Playfair's form of the fifth postulate, equivalent to Euclid's angle criterion given the other axioms
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c2
     text: the postulate cannot be proved from the other four, because geometries that deny it are consistent if the Euclidean plane is

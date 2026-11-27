@@ -3,7 +3,7 @@ id: '219'
 slug: gravitational-waves
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1916
@@ -23,19 +23,23 @@ people:
   - name: Rosen
     role: author
     work: the 1936 paper arguing that the waves were a coordinate artefact, later reversed
-    basis: unverified
+    basis: einsteinrosen1937
+    note: "the 1936 draft was rejected by Physical Review after H. P. Robertson's referee report; the revised paper appeared as Einstein and Rosen, On gravitational waves, Journal of the Franklin Institute 223 (1937): 43-54; key einsteinrosen1937 proposed"
   - name: Weber
     role: independent
     work: the resonant bars of 1960, whose claimed detections were not reproduced
-    basis: unverified
+    basis: weber1960
+    note: 'Detection and Generation of Gravitational Waves, Physical Review 117 (1960): 306-313; the contested detections followed from 1969; key weber1960 proposed'
   - name: Hulse
     role: independent
     work: the binary pulsar found in 1974, which supplied indirect evidence
-    basis: unverified
+    basis: hulsetaylor1975
+    note: 'Discovery of a pulsar in a binary system, Astrophysical Journal 195 (1975): L51-L53, with Taylor; key hulsetaylor1975 proposed'
   - name: Taylor
     role: independent
     work: the binary pulsar found in 1974, whose orbit decays at the predicted rate
-    basis: unverified
+    basis: taylorweisberg1982
+    note: 'with Weisberg, A new test of general relativity, Astrophysical Journal 253 (1982): 908; key taylorweisberg1982 proposed'
 
 places: []
 
@@ -44,13 +48,13 @@ claims:
     text: a gravitational wave is a small perturbation of the metric that propagates at the speed of light
     kind: definition
     scope: a weak field about flat spacetime, in the radiation zone, with the physical content in the transverse traceless part
-    basis: unverified
+    basis: einstein1916
     status: attested
   - id: c2
     text: linearising the field equations about flat spacetime in the Lorenz gauge leaves a wave equation whose characteristics move at c
     kind: theorem
     scope: terms quadratic in the perturbation are dropped, and the vacuum equation gives a phase speed and a group speed equal to c
-    basis: unverified
+    basis: einstein1916
     status: attested
   - id: c3
     text: the radiation is quadrupole, because a monopole term would change the total mass and a dipole term would change the centre of mass
@@ -61,19 +65,19 @@ claims:
   - id: c4
     text: the 2015 detection recorded a strain of about ten to the minus 21, with the two detectors three thousand kilometres apart and the signal arriving seven milliseconds apart
     kind: empirical
-    scope: the first direct detection, on 14 September 2015, from a binary black hole merger
+    scope: 'the first direct detection, on 14 September 2015, from a binary black hole merger; checked against Abbott et al. 2016, Physical Review Letters 116: 061102'
     basis: unverified
     status: attested
   - id: c5
     text: the 2017 neutron-star merger was seen in gravitational waves and in light, which constrains the speed of gravity to about one part in ten to the 15
     kind: empirical
-    scope: the waves arrived within about 1.7 seconds of the gamma rays after some 130 million light years
+    scope: 'the waves arrived within about 1.7 seconds of the gamma rays after some 130 million light years; checked against Abbott et al. 2017, Physical Review Letters 119: 161101 and the companion speed-of-gravity paper'
     basis: unverified
     status: attested
   - id: c6
     text: the Hulse–Taylor binary pulsar's orbit decays at the rate the quadrupole formula predicts
     kind: empirical
-    scope: the indirect evidence found in 1974, before any direct detection
+    scope: 'the indirect evidence found in 1974, before any direct detection; checked against Taylor and Weisberg 1982, Astrophysical Journal 253: 908'
     basis: unverified
     status: attested
 

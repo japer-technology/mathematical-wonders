@@ -18,7 +18,7 @@ chronology:
       who: Leonid Levin
       basis: unverified
       status: attributed
-      note: reached the completeness of satisfiability independently of Cook
+      note: announced in 1971 and published in 1973; reached the completeness of satisfiability independently of Cook
 
 people:
   - name: Kurt Gödel
@@ -45,25 +45,25 @@ claims:
     text: it is not known whether every problem whose yes answer can be checked in polynomial time can also be solved in polynomial time
     kind: conjecture
     scope: worst-case and asymptotic decision problems; a proof of equality would give an algorithm for every problem in the class
-    basis: unverified
+    basis: cook1971
     status: attributed
   - id: c2
     text: satisfiability of Boolean formulas is NP-complete, so one problem carries all of the class
     kind: theorem
     scope: the Cook-Levin reduction, which writes a computation history as a Boolean formula of polynomial size
-    basis: unverified
+    basis: cook1971
     status: attested
   - id: c3
     text: a deterministic machine is a special case of a nondeterministic one, so the class of problems solvable in polynomial time is contained in the class with polynomial certificates
     kind: theorem
     scope: the inclusion is immediate; the question is whether it is strict
-    basis: unverified
+    basis: cook1971
     status: attested
   - id: c4
     text: a decision procedure for satisfiability also finds a satisfying assignment by fixing variables one at a time, so search is no harder than decision up to a factor of n
     kind: theorem
     scope: self-reduction, which recovers a witness from a yes-or-no oracle
-    basis: unverified
+    basis: cook1971
     status: attested
   - id: c5
     text: relativising arguments cannot separate the classes, since there are oracles making them equal and oracles making them differ

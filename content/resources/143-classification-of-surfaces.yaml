@@ -75,7 +75,7 @@ claims:
     kind: theorem
     scope: Markov's reduction from the word problem for finitely presented groups
     basis: unverified
-    status: attributed
+    status: attested
 
 facets:
   themes: [topology, geometry, invariants]

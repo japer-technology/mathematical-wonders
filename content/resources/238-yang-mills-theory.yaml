@@ -45,19 +45,19 @@ claims:
     text: 'the field strength is built from the gauge potential as F equals d A plus A wedge A, a Lie-algebra-valued two-form'
     kind: definition
     scope: 'a connection on a bundle, defined patch by patch; for an abelian group the quadratic term vanishes'
-    basis: unverified
+    basis: yang1954
     status: attested
   - id: c2
     text: 'no expression linear in the potential and its first derivative transforms covariantly for a nonabelian group, so the quadratic term is the smallest addition that works'
     kind: theorem
     scope: 'the covariance of the field strength under a gauge transformation'
-    basis: unverified
+    basis: yang1954
     status: attested
   - id: c3
     text: 'the field carries the charge it couples to, so gluons scatter off gluons and the classical equations are nonlinear before any quantum correction'
     kind: theorem
     scope: 'a nonabelian gauge group'
-    basis: unverified
+    basis: yang1954
     status: attested
   - id: c4
     text: 'the strong coupling measured at the Z mass is 0.1179'

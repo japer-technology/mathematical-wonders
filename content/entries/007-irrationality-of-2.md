@@ -42,7 +42,7 @@ connections:
   - '088'
   - '048'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The square root of two is not a rational number; no fraction of two integers has square exactly two.
   equations:
@@ -65,8 +65,8 @@ editorial:
     - the-reflection
   gaps:
     - the Hippasus story is recorded only in late sources and is presented here as legend, not evidence
-    - the claim that Book V of the Elements answers the problem of incommensurables needs checking against a translation and a commentary
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the claim that Book V of the Elements answers the problem of incommensurables now rests on Heath’s translation (euclid1908) as the recorded basis; the commentary itself has not been read page by page
+    - the bib lacks a key for Knorr’s 1975 study of the pre-Euclidean theory of incommensurables, so the Hippasus attribution stays unverified
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

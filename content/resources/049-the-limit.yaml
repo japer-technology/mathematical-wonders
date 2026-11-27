@@ -60,7 +60,7 @@ claims:
     text: a function has at most one limit at a point
     kind: theorem
     scope: follows from the definition by taking a tolerance below half the separation of two candidate limits
-    basis: unverified
+    basis: cauchy1821
     status: attested
   - id: c3
     text: values along every sequence approaching the point tend to the limit

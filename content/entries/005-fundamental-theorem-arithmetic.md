@@ -39,7 +39,7 @@ connections:
   - '004'
   - '006'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every whole number greater than one equals a product of distinct primes, each raised to a positive power, and that list of primes with their exponents is determined by the number itself.
   equations:
@@ -63,10 +63,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the explicit uniqueness statement to Gauss needs its recorded source checked and a check against the Disquisitiones themselves
-    - the Kummer and Dedekind passage is a summary and needs primary or authoritative secondary sources before the discovery section is final
-    - the irreducibility argument for the ring of numbers a plus b root minus five needs independent review of the unit convention
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the uniqueness statement’s location in the Disquisitiones (article 16) is standard but has not been checked against the text itself
+    - Kummer’s 1847 memoir (Journal für die reine und angewandte Mathematik 35, 327–367) is verified and recorded (kummer1847); the Dedekind ideals passage is supported by dedekind1871
+    - the counterexample ring is verified by direct computation; a citable presentation of it (dedekind1871, Dedekind’s later supplement) is now in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

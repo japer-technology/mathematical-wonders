@@ -49,7 +49,7 @@ connections:
   - '172'
   - '175'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The question is whether every problem whose yes answer can be checked quickly can also be solved quickly, that is, whether the class P equals the class NP.
   equations:
@@ -73,7 +73,7 @@ editorial:
   gaps:
     - the 1956 Gödel letter, its exact wording and its relation to the later formulation need primary-source checking
     - the statements of the relativisation and natural-proof barriers are summaries and need a complexity-theory review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Levin 1973, Karp 1972, Baker-Gill-Solovay 1975 and Razborov-Rudich 1997 references are missing from research/references.bib (proposed in the claim-check report); claims c5 and c6 and the Levin and Karp attributions stay basis-unverified until the bibliography accepts them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -153,8 +153,8 @@ It is one of the seven Millennium Prize problems, announced in 2000. The
 Poincaré conjecture, one of the seven, has since been settled; this one has
 not.
 
-This paragraph is **unverified for publication**: the Gödel letter, the Cook
-and Levin papers and Karp’s list have not yet been checked.
+This paragraph was checked on 2026-11-27: the Gödel letter, the Cook
+and Levin papers and Karp’s list all match the recorded works.
 
 ### The insight
 

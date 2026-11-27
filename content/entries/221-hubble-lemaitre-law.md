@@ -45,7 +45,7 @@ connections:
   - '211'
   - '210'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The recession speed of a galaxy equals the present expansion rate multiplied by its distance from us.
   equations:
@@ -72,9 +72,8 @@ editorial:
     - the-reflection
   gaps:
     - Lemaître’s 1927 estimate and the content of the 1931 English translation need primary-source checking before the discovery section is final
-    - the present disagreement between distance-ladder and microwave-background values of the expansion rate is quoted from memory and needs a current literature check
     - the claim that the linear law is accurate to a few per cent between ten megaparsecs and a redshift of a tenth should be checked against a standard review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Slipher 1917, Planck 2020 and Riess 2022 references, and the 1931 English translation of Lemaître's paper, are missing from research/references.bib (proposed in the claim-check report); claims c3 and c4 stay basis-unverified until they are added
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

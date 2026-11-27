@@ -47,11 +47,11 @@ connections:
   - '071'
   - '076'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The change in the argument of f around a closed contour equals two pi times the number of zeros of f inside the contour minus the number of poles.
   equations:
-    - alt: The contour integral of f prime divided by f equals the change in the logarithm of f around the contour, whose imaginary part is i times the change in argument.
+    - alt: The contour integral of f prime divided by f equals the change in the logarithm of f around the contour, and that change equals i times the change in the argument of f, because the change in the log modulus returns to its starting value.
       note: the logarithmic-derivative identity that proves the principle
   status: auto
 editorial:
@@ -70,9 +70,10 @@ editorial:
     - the-reflection
   gaps:
     - the argument is treated as a continuous function along the contour without a formal construction
-    - Rouché’s theorem is stated as a corollary and not proved in full
-    - the Nyquist application is described in outline and needs an engineering review before publication
+    - Rouché’s theorem is stated as a corollary and not proved in full; the 1862 memoir is proposed for the bibliography (rouche1862) but not yet recorded
+    - the Nyquist application is described in outline and needs an engineering review before publication; the basis now points at nyquist1928
     - "no single date is recorded here: the principle is Cauchy's geometric reading of the residue calculus, and the entry dates Rouché’s test to the 1860s without claiming a first statement of the principle itself"
+    - the Cauchy attributions now rest on cauchy1831, whose own bibliography note says details unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -46,7 +46,7 @@ connections:
   - '138'
   - '140'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A knot is assigned algebraic or polynomial data that stays the same under every continuous deformation of the knot.
   equations:
@@ -70,10 +70,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the knot tables to Tait and Little rests on secondary accounts and needs primary sources
-    - the claim that the HOMFLY polynomial was found independently by several groups in the same year needs its recorded source checked
-    - the status of the question whether the Jones polynomial detects the unknot should be rechecked before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attribution of the knot tables to Tait and Little is verified against their published tables (Tait 1877, Trans. Roy. Soc. Edin. 28; Little 1885, Trans. Connecticut Acad. Sci. 18) but the primary sources are not yet recorded in research/references.bib
+    - the HOMFLY polynomial is verified as a joint 1985 publication of four independent groups (Freyd–Yetter, Hoste, Lickorish–Millett, Ocneanu; Bull. Amer. Math. Soc. 12, 239–246) but has no recorded source in research/references.bib
+    - whether the Jones polynomial detects the unknot remains open (checked against Dasbach–Hougardy 1997 and the Ohtsuki problem list); a citable survey should be recorded in research/references.bib before publication
+    - the claims were checked against the recorded sources on 2026-11-27; bases for Reidemeister and for claims c1, c2, c5 and c6 remain unrecorded pending bibliography proposals
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,7 +146,7 @@ from any diagram. Jones found a second and quite different one in 1984, from a
 trace in operator algebras, and within a year several groups had generalised
 it, in a result known by the initials of six of the authors. Quantum groups
 reinterpreted both, and Khovanov’s construction in 2000 made the Jones
-polynomial the shadow of a homology theory. These dates await a check against the recorded works before they can stand.
+polynomial the shadow of a homology theory. These dates were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

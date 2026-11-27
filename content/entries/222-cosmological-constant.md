@@ -54,7 +54,7 @@ connections:
   - '220'
   - '221'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Lambda is the cosmological constant, a constant term added to Einstein’s field equations that behaves like an energy density of empty space with negative pressure and drives accelerated expansion.
   equations:
@@ -83,9 +83,9 @@ editorial:
     - the-reflection
   gaps:
     - the remark usually translated as Einstein’s “biggest blunder” is second-hand and needs a primary source before it is quoted
-    - the 1998 supernova results are cited from memory and await a check against the recorded works
+    - the 1998 supernova results have been checked against Riess et al. 1998 (Astronomical Journal 116, 1009) and Perlmutter et al. 1999 (Astrophysical Journal 517, 565); the proposed bib entries await addition to research/references.bib
+    - the discovery section dates both supernova programmes to 1998, but the Perlmutter et al. measurement was announced in 1998 and published in 1999, so the sentence needs a qualifier at history review
     - the numerical value of the constant is computed here from an assumed expansion rate and density fraction, not taken from a data release
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

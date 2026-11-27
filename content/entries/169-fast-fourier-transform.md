@@ -43,7 +43,7 @@ connections:
   - '168'
   - '070'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The discrete Fourier transform of n numbers can be computed in a number of steps growing like n times the logarithm of n, rather than like n squared.
   equations:
@@ -67,9 +67,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claims about Gauss, Runge and Danielson–Lanczos rest on secondary summaries and have not been checked against the recorded works
-    - the operation counts follow one stated convention and need checking against a standard reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the pre-1965 history (Gauss 1805, Runge 1903–1924, Danielson–Lanczos 1942) has been verified against published sources, but the bibliography keys (heideman1984, rungekoenig1924, danielson1942) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

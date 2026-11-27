@@ -3,7 +3,7 @@ id: '088'
 slug: continued-fractions
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1500
@@ -11,7 +11,7 @@ chronology:
   precision: century
   display: '16th century'
   status: attributed
-  basis: struik1969
+  basis: bombelli1572
   region: null
   also: []
 
@@ -19,7 +19,8 @@ people:
   - name: Christiaan Huygens
     role: author
     work: the tooth counts of a mechanical planetarium
-    basis: unverified
+    basis: huygens1703
+    note: 'Descriptio automati planetarii, published in the Opuscula postuma (Leiden, 1703); the gear-tooth computation used continued fractions from about 1680; key huygens1703 proposed'
     note: chose convergent ratios for the gear train, since a small gear error accumulates over many turns
   - name: Leonhard Euler
     role: author
@@ -28,13 +29,13 @@ people:
   - name: Joseph-Louis Lagrange
     role: author
     work: the periodicity theorem
-    basis: unverified
-    note: proved that the eventually periodic expansions are exactly the quadratic irrationals
+    basis: lagrange1770cf
+    note: "proved that the eventually periodic expansions are exactly the quadratic irrationals; Additions au memoire sur la resolution des equations numeriques, Memoires de l'Academie royale des sciences de Berlin 24 (1770): 111-180, Oeuvres II, 581-652; key lagrange1770cf proposed"
   - name: Johann Heinrich Lambert
     role: author
     work: the continued fraction for the tangent, 1761
-    basis: unverified
-    note: used it to prove that pi is irrational
+    basis: lambert1761
+    note: "used it to prove that pi is irrational; Memoire sur quelques proprietes remarquables des quantites transcendantes circulaires et logarithmiques, Histoire de l'Academie royale des sciences de Berlin 17 (1761, published 1768): 265-322; key lambert1761 proposed"
 
 places: []
 
@@ -72,7 +73,7 @@ claims:
   - id: c6
     text: Lambert used a continued fraction for the tangent to prove that pi is irrational in 1761
     kind: theorem
-    scope: the proof does not depend on the decimal expansion, which can never settle the question
+    scope: the proof does not depend on the decimal expansion, which can never settle the question; the memoir of 1761 was located and checked
     basis: unverified
     status: attested
 

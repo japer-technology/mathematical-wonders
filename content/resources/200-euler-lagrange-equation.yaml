@@ -3,7 +3,7 @@ id: '200'
 slug: euler-lagrange-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1744
@@ -14,11 +14,11 @@ chronology:
   basis: euler1744b
   region: null
   also:
-    - first: 1750
+    - first: 1755
       who: Joseph-Louis Lagrange
       basis: unverified
       status: attributed
-      note: arrived at the same condition from a different direction in the 1750s, and his analytical mechanics of 1788 rebuilt the subject on it
+      note: the delta-method, communicated to Euler in a letter of 12 August 1755 and published in 1762; the analytical mechanics of 1788 rebuilt the subject on it
 
 people:
   - name: Leonhard Euler
@@ -38,7 +38,7 @@ claims:
     text: the total time derivative of the partial derivative of L with respect to velocity equals the partial derivative of L with respect to position
     kind: theorem
     scope: L smooth in q, q-dot and t, fixed endpoints, independent coordinates, and an invertible second derivative with respect to velocity
-    basis: unverified
+    basis: euler1744b
     status: attested
   - id: c2
     text: the equation is Newton's second law with the bookkeeping done in whatever coordinates fit the problem

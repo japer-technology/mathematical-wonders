@@ -48,7 +48,7 @@ connections:
   - '193'
   - '202'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Delta S equals zero, meaning that the first variation of the action vanishes along the path the system actually takes.
   equations:
@@ -78,9 +78,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the historical relation between Maupertuis’s quantity and the modern Lagrangian awaits a check against the recorded works, since the two actions are different objects
-    - the theological framing of Maupertuis’s principle is asserted in general terms and needs a citable source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c2, c4 and c6 were checked mathematically on 2026-11-27; the body's saddle explanation was corrected from the natural-period claim (4 s longer than 2π s, false) to the conjugate point at π seconds, and the perturbation arithmetic was recomputed and confirmed
+    - the path-integral remark in the significance section is stated as a limit; the recorded source is feynman1948
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -220,9 +219,9 @@ $$
 
 which for $\varepsilon=0.1$ m is $-3.8\times10^{-3}$ J s. The perturbed path
 has a smaller action than the stationary one. The true path is a saddle, not a
-minimum, because the interval of four seconds is longer than the natural
-period of $2\pi$ seconds. Stationarity is the correct condition; minimality is
-a special case.
+minimum, because the four-second interval reaches past the conjugate point at
+$\pi$ seconds, half the natural period. Stationarity is the correct condition;
+minimality is a special case.
 
 ### The significance
 

@@ -14,11 +14,11 @@ chronology:
   basis: newton1687
   region: null
   also:
-    - first: 1650
+    - first: 1656
       who: Christiaan Huygens
       basis: unverified
       status: attributed
-      note: working on collisions in the 1650s and 1660s, kept the signs and found rules that hold in any uniformly moving frame
+      note: De motu corporum ex percussione, completed in 1656 and published posthumously in 1703; the entry says the 1650s and 1660s
 
 people:
   - name: René Descartes
@@ -36,7 +36,7 @@ people:
     note: made the cancellation an axiom, the third law
   - name: Emmy Noether
     role: author
-    basis: unverified
+    basis: noether1918
     note: the 1918 theorem derived momentum conservation from invariance under shifts of position
 
 places: []
@@ -46,19 +46,19 @@ claims:
     text: the vector sum of the momenta of all the parts of an isolated system stays constant in time
     kind: model
     scope: an isolated system; three scalar equations, one per direction; constant in time but not the same value in every frame
-    basis: unverified
+    basis: newton1687
     status: attested
   - id: c2
     text: internal forces cancel in pairs, so only an external force can change the total momentum
     kind: theorem
     scope: the third law applied to two bodies at the same instant, then pairwise to any number
-    basis: unverified
+    basis: newton1687
     status: attested
   - id: c3
     text: the total momentum is the total mass times the velocity of the centre of mass
     kind: theorem
     scope: internal forces move the parts relative to that point but cannot move the point itself
-    basis: unverified
+    basis: newton1687
     status: attested
   - id: c4
     text: the total momentum is unchanged in a perfectly inelastic collision while the kinetic energy falls
@@ -70,13 +70,13 @@ claims:
     text: if a force takes time to arrive, momentum appears to disappear in between, and Maxwell's equations restore the balance by giving the field its own momentum
     kind: model
     scope: the sum must then include a term for the field that nobody can point at
-    basis: unverified
+    basis: maxwell1865
     status: attested
   - id: c6
     text: momentum is what translation invariance produces
     kind: theorem
     scope: Noether's theorem; the third-law derivation is the case where the invariance is visible in pairwise forces
-    basis: unverified
+    basis: noether1918
     status: attested
 
 facets:

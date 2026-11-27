@@ -44,7 +44,7 @@ connections:
   - '007'
   - '015'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: x equals a nought plus one divided by the quantity a one plus one divided by the quantity a two, and so on, where a nought is a whole number and every later a is a positive whole number.
   equations:
@@ -70,10 +70,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claims about sixteenth-century root extraction and Huygens’s gear train rest on secondary sources not yet recorded in research/references.bib
-    - the attribution of the periodicity theorem to Lagrange needs checking against the original memoir
-    - the numerical values for the convergents of π and of √2 should be recomputed independently of the script used here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Huygens’s gear train and the Lagrange periodicity memoir have been verified against published sources, but the bibliography keys (huygens1703, lagrange1770cf, lambert1761) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -45,7 +45,7 @@ connections:
   - '152'
   - '149'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A sum of many independent observations, once centred and divided by its standard deviation, has approximately the standard normal distribution.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the characteristic-function argument is a sketch and needs a probabilist’s review before the entry advances
-    - the de Moivre, Laplace, Lyapunov, Lindeberg, Pólya and Berry–Esseen attributions rest on secondary accounts that have not yet been checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the characteristic-function argument is a sketch and needs a probabilist's review before the entry advances
+    - the Lindeberg, Pólya and Berry–Esseen attributions rest on secondary accounts and still need sources in research/references.bib (keys lindeberg1922 and polya1920 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

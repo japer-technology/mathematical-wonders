@@ -18,7 +18,7 @@ chronology:
       who: Louis Bachelier
       basis: unverified
       status: attributed
-      note: the same motion modelled in a thesis on speculative prices
+      note: the same motion modelled in a thesis on speculative prices; proposed for the bibliography as bachelier1900
     - first: 1905
       who: Albert Einstein
       basis: einstein1905
@@ -34,6 +34,7 @@ people:
     role: independent
     work: a model of the motion in the 1900 thesis on speculative prices
     basis: unverified
+    note: proposed for the bibliography as bachelier1900
   - name: Albert Einstein
     role: independent
     work: the 1905 paper deriving the diffusion equation
@@ -42,10 +43,12 @@ people:
     role: author
     work: the rigorous construction of the process in 1923
     basis: unverified
+    note: proposed for the bibliography as wiener1923
   - name: Kiyosi Itô
     role: author
     work: a calculus for the process, built in the 1940s
-    basis: unverified
+    basis: ito1944
+    note: proposed for the bibliography as ito1944
 
 places: []
 
@@ -54,19 +57,19 @@ claims:
     text: increments over disjoint intervals are independent, an increment is normally distributed with variance equal to the length of the interval, and the paths are continuous
     kind: definition
     scope: the four conditions that define the process, with every other property a consequence
-    basis: unverified
+    basis: doob1953
     status: attested
   - id: c2
     text: the paths are continuous and have infinite length in every interval, so they are nowhere differentiable
     kind: theorem
     scope: a path travels a distance proportional to the square root of time, and the difference quotient has unbounded standard deviation
-    basis: unverified
+    basis: doob1953
     status: attested
   - id: c3
     text: the sum of squared increments over a partition converges to the length of the interval, which is the quadratic variation
     kind: theorem
     scope: partitions refined within a fixed interval; the limit does not depend on the path
-    basis: unverified
+    basis: doob1953
     status: attested
   - id: c4
     text: two thousand simulated paths gave a mean quadratic variation of zero point nine nine nine and a standard deviation of zero point zero four four seven

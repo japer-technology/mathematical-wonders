@@ -42,7 +42,7 @@ connections:
   - '139'
   - '140'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The integral of omega over the boundary of M equals the integral of d omega over M; that is, a form integrated over a region’s edge equals its exterior derivative integrated over the whole region.
   equations:
@@ -66,10 +66,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the transmission of the classical theorem through Thomson, Stokes and the 1854 examination needs nineteenth-century journal records before the account is final
-    - the attribution of the general form to Cartan compresses several partial statements and needs a history review
+    - the Thomson–Stokes 1854 transmission is documented in Katz (1979), but that source is now in research/references.bib (key katz1979, added 2026-11-27)
+    - the general form is usually credited to Goursat (1917), building on Volterra (1889) and Poincaré (1899); the entry's attribution to Cartan compresses several partial statements and needs a history review
     - the partition-of-unity step in the proof sketch is asserted rather than carried out
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1 to c4 lack a supporting source; a modern manifolds textbook (key lee2012 proposed) would close them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

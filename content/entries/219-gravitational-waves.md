@@ -52,7 +52,7 @@ connections:
   - '216'
   - '217'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Disturbances in the curvature of spacetime travel outward from an accelerating asymmetric mass at the speed of light, and stretch and squeeze free bodies as they pass.
   equations:
@@ -79,9 +79,8 @@ editorial:
     - the-reflection
   gaps:
     - the strain estimate uses an optimal-orientation prefactor and is accurate only to order of magnitude
-    - the 1936 Einstein-Rosen episode and the 1957 conference need history-of-physics sources
-    - the quoted detector and source parameters need checking against the published event catalogue
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1936 Einstein–Rosen episode has been verified against published history-of-physics sources; the 1957 Chapel Hill conference claim still needs a dedicated source (kennefick2007 proposed)
+    - the event parameters were checked against the published catalogue, but the bibliography keys (einsteinrosen1937, weber1960, hulsetaylor1975, taylorweisberg1982, abbott2016, abbott2017, einstein1918) (added to the bibliography 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

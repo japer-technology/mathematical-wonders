@@ -41,7 +41,7 @@ connections:
   - '066'
   - '068'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: i squared equals minus one, so the square of the imaginary unit is the real number negative one.
   equations:
@@ -63,10 +63,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Cardano, Bombelli, Descartes, Euler and Gauss dates are the conventional account and need primary-source verification
+  - the Cardano 1545 and Bombelli 1572 dates rest on bibliography entries that are themselves marked details-unchecked; the Descartes 1637 name and Euler's first use of i in 1777 now rest on Cajori's history of notations, with the primary editions (La Géométrie; De formulis differentialibus angularibus) proposed for the bibliography; the Gauss 1830s biquadratic-residues claim still has no source recorded
   - the claim that no route through real radicals can solve an irreducible cubic needs a citation to its nineteenth-century proof
-  - the demonstration needs independent checking of the sign convention in Cardano's formula
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Hamilton 1837 pair construction is proposed for the bibliography (hamilton1837) but not yet recorded there
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

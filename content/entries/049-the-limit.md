@@ -45,7 +45,7 @@ connections:
 - '055'
 - '059'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The limit of f of x as x tends to a equals L when every positive tolerance on the output can be met by keeping x within some positive distance of a, without ever requiring x to equal a.
   equations:
@@ -69,10 +69,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the epsilon-delta definition to Weierstrass, and its route into print, awaits a check against the sources the entry names
+  - the Weierstrass attribution is verified against secondary accounts, but the bib needs dugac1973 and heine1872 keys before the record can cite the lectures and the first printed form
   - the claim that Bolzano's 1817 pamphlet went unread needs a source
   - the numerical illustration uses a linear function, so a second example with a non-constant delta would strengthen the demonstration
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the metric-space generalisation (claim c4) and the sequential criterion (claim c3) still lack bibliography keys
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

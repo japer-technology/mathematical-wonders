@@ -55,7 +55,7 @@ claims:
     text: a signal that contains no frequencies above a highest frequency is determined completely by its samples taken faster than twice that frequency
     kind: theorem
     scope: ideal conditions, with the signal observed for all time, exact samples and an ideal low-pass reconstruction
-    basis: unverified
+    basis: shannon1949b
     status: attested
   - id: c2
     text: at or below twice the highest frequency the determination fails, since two different band-limited signals can produce exactly the same samples
@@ -67,7 +67,7 @@ claims:
     text: the reconstruction is a sum of shifted sinc functions
     kind: theorem
     scope: an exactly band-limited signal sampled above its Nyquist rate
-    basis: unverified
+    basis: shannon1949b
     status: attested
   - id: c4
     text: sampling in time multiplies by a train of impulses, which repeats the spectrum at intervals of the sampling frequency, so overlap is permanent and no filter can separate the copies

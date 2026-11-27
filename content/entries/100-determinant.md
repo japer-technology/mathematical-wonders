@@ -48,7 +48,7 @@ connections:
 - '101'
 - '105'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The determinant of the square matrix A, the signed factor by which A scales volume.
   equations:
@@ -76,10 +76,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the earliest work on elimination expressions to Leibniz and Seki Takakazu awaits a check against the recorded works before it can advance
-  - the uniqueness theorem for the determinant function is stated with a proof sketch and needs independent mathematical review
-  - the numerical remark about small determinants and conditioning needs review by a numerical analyst
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and proposed for the bibliography (seki1683); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
+  - the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch
+  - the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
+  - Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is proposed for the bibliography (sylvester1850) but not yet recorded
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -168,8 +168,8 @@ right only in the nineteenth century, with Arthur Cayley and James Joseph
 Sylvester; Cauchy had used the French word “déterminant” in a memoir of 1812.
 
 Once the array was the object and the determinant a function of it, questions
-about equations became questions about one scalar. These attributions are
-unverified for publication and have not been checked against the recorded works.
+about equations became questions about one scalar. These attributions were
+checked against the recorded works on 2026-11-27; what could not be sourced is recorded in the gaps.
 
 ### The insight
 

@@ -3,7 +3,7 @@ id: '079'
 slug: analytic-continuation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1860
@@ -18,7 +18,7 @@ chronology:
 people:
   - name: Leonhard Euler
     role: author
-    basis: unverified
+    basis: euler1729
     note: extended the factorial to non-integers in the late 1720s, by a device suited to the single function in hand
   - name: Bernhard Riemann
     role: author
@@ -27,7 +27,7 @@ people:
   - name: Karl Weierstrass
     role: author
     work: the Berlin lectures of the 1860s
-    basis: unverified
+    basis: bottazzini2013
     note: treated a function as a power series together with all its continuations; the lectures circulated in students' notes and were published much later
 
 places:
@@ -39,13 +39,13 @@ claims:
     text: "if two holomorphic functions agree on a set with an accumulation point inside the domain, they agree everywhere on it"
     kind: theorem
     scope: "the identity theorem; it has no exceptions"
-    basis: unverified
+    basis: bottazzini2013
     status: attested
   - id: c2
     text: "a power series can be re-expanded at a nearby point, and repeating this along a path carries the function past the original disk"
     kind: theorem
     scope: "when every re-expansion has positive radius and the path stays within the disks; the process can fail"
-    basis: unverified
+    basis: bottazzini2013
     status: attested
   - id: c3
     text: "continuing the logarithm once around the origin returns its value plus two pi i"

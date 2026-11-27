@@ -23,16 +23,16 @@ people:
     note: stated the theorem for domains with piecewise smooth boundary, deriving it from a variational principle
   - name: Karl Weierstrass
     role: critic
-    basis: unverified
-    note: objected in 1870 that the existence of the minimiser had been assumed rather than proved
+    basis: weierstrass1870
+    note: objected in 1870 that the existence of the minimiser had been assumed rather than proved; the lecture of 14 July 1870, printed in his Mathematische Werke, is proposed for the bibliography as weierstrass1870
   - name: David Hilbert
     role: author
-    basis: unverified
-    note: the 1904 paper on the Dirichlet principle restored the method
+    basis: hilbertdirichlet1904
+    note: the 1904 paper on the Dirichlet principle restored the method; the rehabilitation is Mathematische Annalen 59 (1904) 161-186, proposed for the bibliography as hilbertdirichlet1904, since the existing hilbert1904 entry is the integral-equation series of the same year
   - name: William Fogg Osgood
     role: author
-    basis: unverified
-    note: treated arbitrary simply connected domains in 1900
+    basis: osgood1900
+    note: treated arbitrary simply connected domains in 1900; proposed for the bibliography as osgood1900
   - name: Constantin Carathéodory
     role: author
     basis: caratheodory1912
@@ -45,7 +45,7 @@ claims:
     text: "every simply connected proper domain of the plane can be mapped one-to-one and conformally onto the unit disk"
     kind: theorem
     scope: "open connected simply connected domains other than the whole plane; the inverse must be holomorphic too"
-    basis: unverified
+    basis: riemann1851
     status: attested
   - id: c2
     text: "the map is unique once a chosen point is sent to zero with a positive derivative there"

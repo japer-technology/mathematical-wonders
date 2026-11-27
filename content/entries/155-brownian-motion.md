@@ -41,7 +41,7 @@ connections:
   - '154'
   - '151'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The position at time t of a continuous random path whose increments over disjoint time intervals are independent, normally distributed, and have variance equal to the length of the interval.
   equations:
@@ -66,8 +66,8 @@ editorial:
     - the-reflection
   gaps:
     - the claim that Brownian paths have infinite variation is asserted from the divergence of the expected variation, not proved path by path
-    - the Brown, Bachelier, Einstein, Wiener, Itô and Black–Scholes attributions rest on secondary accounts that have not yet been checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Bachelier 1900, Wiener 1923 and Itô 1944 are verified against the literature and proposed for the bibliography (bachelier1900, wiener1923, ito1944) but not yet recorded; Brown and Einstein already rest on brown1828 and einstein1905
+    - the simulation numbers in the demonstration were reproduced during the 2026-11-27 review and agree with the claimed values to the stated precision
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,8 +139,7 @@ from them, Avogadro’s number.
 
 Norbert Wiener constructed the process rigorously in 1923. Kiyosi Itô built a
 calculus for it in the 1940s, and the Black–Scholes model of 1973 made it the
-standard language of option pricing. These dates are the usual ones and have
-not been checked against the papers for this edition.
+standard language of option pricing. These dates were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

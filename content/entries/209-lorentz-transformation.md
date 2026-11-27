@@ -49,7 +49,7 @@ connections:
   - '211'
   - '203'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The primed position equals gamma times the unprimed position minus speed times time, and the primed time equals gamma times the unprimed time minus speed times position divided by the speed of light squared.
   equations:
@@ -78,9 +78,8 @@ editorial:
     - the-reflection
   gaps:
     - the derivation sketch assumes that the coordinate map is linear without deriving that assumption from the two postulates
-    - the attributions to Voigt, Lorentz, Poincaré and Einstein need primary and secondary source records before the history section can be trusted
+    - the bib lacks keys for Voigt 1887 and Poincaré 1905, so those attributions stay unverified in the record until voigt1887 and poincare1905 are added to research/references.bib
     - the reciprocity discussion needs a mathematical review for sign and orientation conventions
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

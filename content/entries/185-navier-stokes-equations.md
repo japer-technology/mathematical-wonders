@@ -48,7 +48,7 @@ connections:
   - '188'
   - '193'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Density times the sum of the local acceleration and the convective acceleration equals minus the pressure gradient plus viscosity times the Laplacian of velocity plus a body force.
   equations:
@@ -72,9 +72,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates for Navier’s and Stokes’s derivations await a check against the recorded works before they are published
-    - the claim that smooth three-dimensional solutions are not known to exist should be checked against the current statement of the prize problem
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Navier's and Stokes's derivations check against navier1822 and stokes1845 (read 1822 and 1845, published 1827 and 1849); Euler's 1757 memoir is verified but has no entry in research/references.bib yet (key euler1757 proposed)
+    - the open status of the three-dimensional problem was checked against the official Clay statement (Fefferman), but the record has no bibliography entry for it (key fefferman2006 proposed)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

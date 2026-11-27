@@ -52,7 +52,7 @@ connections:
 - '055'
 - '063'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: f of x equals the sum over n of the n-th derivative of f at a times x minus a to the n, divided by n factorial, plus a remainder.
   equations:
@@ -74,10 +74,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates and publication details for Taylor, Maclaurin, Lagrange and Cauchy await a check against the recorded works
+  - Cauchy’s remainder form appears in his Leçons sur le calcul différentiel (1829), verified; a bib entry is proposed and awaits addition
   - the claim that the series named after Maclaurin was known to earlier writers needs a history-of-mathematics source
   - the demonstration uses two analytic functions, so the non-analytic example in the insight is asserted rather than computed
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

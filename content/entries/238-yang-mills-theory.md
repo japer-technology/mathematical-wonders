@@ -48,7 +48,7 @@ connections:
   - '239'
   - '240'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: F equals d A plus A wedge A, the curvature two-form built from a nonabelian gauge connection, whose quadratic term makes the field carry its own charge.
   equations:
@@ -70,10 +70,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the claim that Pauli reached a similar construction in unpublished work rests on second-hand accounts and needs a primary source
+    - the claim that Pauli reached a similar construction in unpublished work rests on second-hand accounts and needs a primary source; the secondary accounts of Pais (1986) and Enz (2002) are verified and proposed for the bibliography
     - the covariance check in the demonstration is a numerical test on a two-dimensional slice, not a general proof
     - the one-loop running quoted here omits quark-threshold and two-loop corrections
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the strong coupling value 0.1179 and the one-loop running follow the Particle Data Group review (Workman et al., PTEP 2022, 083C01), which is proposed for the bibliography but not yet recorded there
+    - Wilson’s 1974 lattice paper (Physical Review D 10, 2445) and the Clay problem statement of Jaffe and Witten are verified and proposed for the bibliography but not yet recorded there
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

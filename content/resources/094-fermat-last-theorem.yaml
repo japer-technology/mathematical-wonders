@@ -3,7 +3,7 @@ id: '094'
 slug: fermat-last-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1637
@@ -45,13 +45,13 @@ claims:
     text: for every integer n greater than two there are no positive integers x, y and z with x to the n plus y to the n equal to z to the n
     kind: theorem
     scope: a conjecture until 1995 and now a theorem; one counterexample would have refuted it
-    basis: unverified
+    basis: wiles1995
     status: attested
   - id: c2
     text: it is enough to prove the case of the fourth power and the case of an odd prime exponent, because every exponent above two is divisible by four or by an odd prime
     kind: theorem
     scope: a solution for an exponent gives one for each of its divisors
-    basis: unverified
+    basis: wiles1995
     status: attested
   - id: c3
     text: Fermat settled the case of the fourth power by descent
@@ -63,7 +63,7 @@ claims:
     text: a solution would build the Frey curve, whose modularity would force a contradiction, so the theorem follows from modularity for semistable curves
     kind: proof-sketch
     scope: Ribet's level-lowering would make the curve come from a space of weight-two forms of level two, which is empty
-    basis: unverified
+    basis: wiles1995
     status: attested
   - id: c5
     text: Faltings proved in 1983 that the number of primitive solutions is finite, which bounds the count but does not make it zero

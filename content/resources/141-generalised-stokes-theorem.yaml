@@ -3,7 +3,7 @@ id: '141'
 slug: generalised-stokes-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1854
@@ -15,11 +15,11 @@ chronology:
   note: "the basis is a secondary history; the primary source is not yet in the bibliography"
   region: null
   also:
-    - first: 1890
+    - first: 1899
       who: Élie Cartan
       basis: cartan1899
       status: attributed
-      note: the general form, built with the exterior calculus from the 1890s onward
+      note: the exterior calculus, from the memoir of 1899; the general statement in this form is usually credited to Goursat (1917)
 
 people:
   - name: George Gabriel Stokes
@@ -68,7 +68,7 @@ claims:
     text: a closed form whose integral over some cycle is nonzero cannot be exact, so integration detects holes
     kind: theorem
     scope: the bridge to de Rham cohomology
-    basis: unverified
+    basis: derham1931
     status: attested
 
 facets:

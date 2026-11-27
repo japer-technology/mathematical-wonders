@@ -67,7 +67,7 @@ connections:
 - '197'
 - '202'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: "In an isolated system the total energy stays constant, though it may pass between motion, heat, chemical binding and field energy."
   equations:
@@ -91,9 +91,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the remark about energy in a general curved spacetime needs a relativity review before the entry advances
-  - the beta-decay and neutrino dates need checking against a history-of-physics source
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the remark about energy in a general curved spacetime is standard and correct as stated but awaits a dedicated relativity review before the entry advances
+  - the beta-decay and neutrino dates are verified against history-of-physics accounts (Pauli's letter of 4 December 1930; Cowan et al., Science 124 (1956) 103–104); neither source is yet recorded in research/references.bib
+  - the Leibniz, Joule and Pauli attributions are verified but their primary sources (leibniz1686, joule1850, pauli1930) are not yet recorded in research/references.bib
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

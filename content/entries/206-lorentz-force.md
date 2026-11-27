@@ -51,7 +51,7 @@ connections:
 - '196'
 - '203'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The force on a charge equals the charge multiplied by the electric field plus the cross product of its velocity with the magnetic field.
   equations:
@@ -78,7 +78,7 @@ editorial:
   - the attribution of the force law to Lorentz rather than to Heaviside or others needs primary-source checking
   - the statement that the force follows from a Lagrangian is given without deriving the Euler–Lagrange equations
   - relativistic corrections to the circular motion are mentioned but not calculated
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Coulomb 1785 memoir and a standard electrodynamics textbook are missing from research/references.bib (proposed in the claim-check report); claims c2-c6 and the Coulomb attribution stay basis-unverified until then
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

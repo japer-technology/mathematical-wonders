@@ -61,7 +61,7 @@ connections:
 - '198'
 - '202'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: "The vector sum of the momenta of all the parts of an isolated system stays constant."
   equations:
@@ -85,9 +85,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attributions to Descartes and Huygens rest on standard secondary accounts and need primary sources
-  - the claim that field momentum restores the balance needs review by a mathematical physicist
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the attributions to Descartes (Principia philosophiae, 1644) and Huygens (De motu corporum ex percussione, completed 1656, published 1703) are verified against standard accounts; the primary sources (descartes1644, huygens1703) are not yet recorded in research/references.bib
+  - the field-momentum claim matches Maxwell's 1865 paper, now recorded as the basis for claim c5; review by a mathematical physicist remains before publication
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

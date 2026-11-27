@@ -3,7 +3,7 @@ id: '185'
 slug: navier-stokes-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1757
@@ -47,19 +47,19 @@ claims:
     text: for an incompressible Newtonian fluid the density times the acceleration of a parcel equals the pressure gradient plus the viscous term plus the body force
     kind: model
     scope: the momentum balance for an incompressible Newtonian fluid, with the material derivative replacing ordinary acceleration
-    basis: unverified
+    basis: navier1822
     status: attested
   - id: c2
     text: incompressibility requires the velocity field to be divergence-free, and the pressure adjusts itself to keep it so
     kind: definition
     scope: a second condition that does not appear in the displayed line, and a pressure that is not an independent input
-    basis: unverified
+    basis: navier1822
     status: attested
   - id: c3
     text: dividing by density and rescaling leaves a single dimensionless parameter, the Reynolds number, so the behaviour of a given geometry depends on it alone
     kind: theorem
     scope: geometrically similar flows in the same regime, where the rescaled equation has one constant
-    basis: unverified
+    basis: reynolds1883
     status: attested
   - id: c4
     text: at large Reynolds number the nonlinear term transfers energy from large eddies to small ones until the gradients are sharp enough for viscosity to act
@@ -77,7 +77,7 @@ claims:
     text: the steady flow between parallel plates driven by a pressure gradient has a parabolic profile and no nonlinear term
     kind: theorem
     scope: plane Poiseuille flow, where the convective term vanishes identically and the equation reduces to a balance of pressure and viscosity
-    basis: unverified
+    basis: stokes1845
     status: attested
 
 facets:

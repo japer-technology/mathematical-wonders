@@ -45,7 +45,7 @@ connections:
   - '003'
   - '005'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The greatest common divisor of a and b equals the greatest common divisor of b and the remainder left when a is divided by b.
   equations:
@@ -69,10 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the linear combination to Bézout and the date of Lamé’s bound await a check against the sources the entry names before the discovery section can be treated as final
+    - the linear combination a x plus b y equals g is usually attributed to Bézout; his 1779 Théorie générale des équations algébriques is verified and recorded (bezout1779), but earlier appearances such as Bachet’s of 1624 are unchecked
     - the claim that Book X uses a division form of the procedure needs checking against a specific edition of the Elements
-    - the continued-fraction consequence is stated without a worked convergent and needs a reviewer to confirm the indexing
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - a standard number-theory text (Hardy and Wright, recorded as hardywright2008) covers the linear combination, the modular inverse and the continued-fraction consequences
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +143,7 @@ The name is later than the method. The linear combination $ax+by=g$ is usually
 attributed to Bézout, though the coefficients fall out of the algorithm as a
 by-product. Lamé’s theorem, published in 1844, bounds the number of divisions
 by five times the number of decimal digits of the smaller input; date and
-attribution still await a check against the sources the entry names.
+attribution were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 

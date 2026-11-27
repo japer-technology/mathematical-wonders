@@ -32,11 +32,12 @@ people:
   - name: Andrey Markov
     role: author
     work: the extension of the method under wider conditions
-    basis: unverified
+    basis: markov1906
   - name: Francesco Paolo Cantelli
     role: independent
     work: the one-sided refinement
-    basis: unverified
+    basis: cantelli1928
+    note: proposed for the bibliography as cantelli1928
 
 places: []
 
@@ -45,13 +46,13 @@ claims:
     text: the probability that a variable lies at least k standard deviations from its mean is at most one over k squared
     kind: theorem
     scope: every variable with a finite mean and a finite positive variance, and every positive k
-    basis: unverified
+    basis: chebyshev1867
     status: attested
   - id: c2
     text: the inequality is Markov's inequality applied to the squared deviation, so the variance cancels out of the answer
     kind: theorem
     scope: the substitution of the squared deviation for the variable, with threshold k squared times the variance
-    basis: unverified
+    basis: bienayme1853
     status: attested
   - id: c3
     text: the bound is attained exactly by a three-point law with mass one over two k squared at each of the two points

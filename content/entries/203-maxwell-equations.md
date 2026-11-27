@@ -55,10 +55,18 @@ connections:
 - '205'
 - '184'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
-  spoken: First, the divergence of the electric field equals the charge density divided by the vacuum permittivity. Second, the divergence of the magnetic field is zero. Third, the curl of the electric field equals minus the rate of change of the magnetic field. Fourth, the curl of the magnetic field equals the current density times the vacuum permeability plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.
+  spoken: Four local laws couple the electric and magnetic fields to charge and current; together they imply that light is an electromagnetic wave travelling at a speed fixed by two laboratory constants.
   equations:
+  - alt: The divergence of the electric field equals the charge density divided by the vacuum permittivity, so electric field lines begin and end on charge.
+    note: Gauss's law, the first of the four displayed equations
+  - alt: The divergence of the magnetic field is zero, so magnetic field lines have no ends and no magnetic charge exists.
+    note: the no-magnetic-monopoles law, the second of the four displayed equations
+  - alt: The curl of the electric field equals minus the rate of change of the magnetic field, so a changing magnetic field circulates the electric field.
+    note: Faraday's law, the third of the four displayed equations
+  - alt: The curl of the magnetic field equals the vacuum permeability times the current density plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.
+    note: the Ampère–Maxwell law, the fourth of the four displayed equations
   - alt: The rate of change of the electric field equals c squared times the curl of the magnetic field minus the current density divided by epsilon-zero, and the rate of change of the magnetic field equals minus the curl of the electric field.
     note: the two curl equations written as a first-order system
   - alt: The curl of the curl of the electric field equals minus the time derivative of the curl of the magnetic field, which equals minus mu-zero epsilon-zero times the second time derivative of the electric field.
@@ -81,10 +89,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the relation between Maxwell’s original quaternion formulation and the modern vector form needs primary-source checking
-  - the priority of the displacement current and of the four-equation vector form is stated here only in outline
+  - the relation between Maxwell’s original twenty-equation form and the modern vector form is verified in outline; a primary-source comparison remains open
+  - the priority of the displacement current (Maxwell 1861–62, 'On physical lines of force') and of the four-equation vector form (Heaviside 1884–85, collected 1893) is verified in outline; details remain for history review
   - the sign conventions and unit system are stated for SI; Gaussian-unit forms differ
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Hertz's 1887–88 wave experiments and Einstein's 1905 paper are cited in prose but not yet recorded in research/references.bib (hertz1888, einstein1905 proposed)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

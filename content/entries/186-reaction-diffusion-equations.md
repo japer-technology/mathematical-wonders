@@ -51,7 +51,7 @@ connections:
   - '185'
   - '179'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The rate of change of concentration equals the diffusion coefficient times the Laplacian of concentration plus a reaction term that depends on concentration alone.
   equations:
@@ -75,9 +75,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1952 paper’s exact title, journal and the 1990 experimental report await a check against the recorded works
+    - the Kolmogorov–Petrovsky–Piskunov paper of 1937 and the Castets 1990 experiment are verified but have no entries in research/references.bib yet (keys kpp1937 and castets1990 proposed)
     - the two-species demonstration is a linearised calculation and does not show that the nonlinear system settles into a pattern
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

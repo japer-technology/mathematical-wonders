@@ -3,7 +3,7 @@ id: '092'
 slug: prime-number-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1896
@@ -21,24 +21,26 @@ chronology:
       note: a conjectural formula, not a proof
     - first: 1949
       who: Erdős and Selberg
-      basis: unverified
+      basis: selberg1949
       status: attested
-      note: an elementary proof, meaning that complex analysis is avoided, not that the argument is short
+      note: 'an elementary proof, meaning that complex analysis is avoided, not that the argument is short; Selberg, Annals of Mathematics 50 (1949): 305-313, and Erdos, Proceedings of the National Academy of Sciences 35 (1949): 374-384, recorded as erdos1949'
 
 people:
   - name: Carl Friedrich Gauss
     role: author
     work: the logarithmic-integral guess drawn from tables of primes
-    basis: unverified
+    basis: gauss1849
+    note: 'the letter to Encke of 24 December 1849 records the guess and dates its beginnings to 1792 or 1793; key gauss1849 proposed'
     note: reached earlier than Legendre, though he published later
   - name: Adrien-Marie Legendre
     role: author
     work: the conjectural formula of 1798
-    basis: unverified
+    basis: legendre1798
   - name: Pafnuty Chebyshev
     role: author
-    work: the bounds of 1851
-    basis: unverified
+    work: the bounds of 1851-1852
+    basis: chebyshev1852
+    note: 'Sur la totalite des nombres premiers inferieurs a une limite donnee (1851) and Memoire sur les nombres premiers, Journal de mathematiques pures et appliquees 17 (1852): 366-390, read in 1850; key chebyshev1852 proposed'
     note: showed that the ratio, if it has a limit, must equal one
   - name: Jacques Hadamard
     role: independent
@@ -56,30 +58,30 @@ claims:
     text: the number of primes up to x is asymptotic to x divided by the natural logarithm of x
     kind: theorem
     scope: the ratio of the two sides tends to one; the statement gives no bound on the difference at any particular x
-    basis: unverified
+    basis: hadamard1896
     status: attested
   - id: c2
     text: the statement is equivalent to the Chebyshev function theta of x being asymptotic to x
     kind: theorem
-    scope: the same relation written with the sum of the logarithms of the primes up to x
+    scope: the same relation written with the sum of the logarithms of the primes up to x; the equivalence was recomputed in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
   - id: c3
     text: Chebyshev proved that the ratio, if it has a limit, must equal one, and gave explicit bounds trapping the count between constant multiples
     kind: theorem
-    scope: constants rather than the exact limit; the central binomial coefficient supplies both bounds
-    basis: unverified
+    scope: constants rather than the exact limit; the central binomial coefficient supplies both bounds; checked against Chebyshev's memoirs of 1851-1852; key chebyshev1852 proposed
+    basis: chebyshev1852
     status: attested
   - id: c4
     text: the proof turns on the pole of zeta at one and on zeta having no zeros on the line of real part equal to one
     kind: proof-sketch
     scope: no secondary contribution of the same size survives, so a Tauberian argument converts the singularity into a count
-    basis: unverified
+    basis: hadamard1896
     status: attested
   - id: c5
     text: the counts below one million, 78498 against 72382, are evidence and not proof
     kind: empirical
-    scope: four values whose ratios fall slowly; the theorem concerns a limit that no computation reaches
+    scope: four values whose ratios fall slowly; the theorem concerns a limit that no computation reaches; the counts were recomputed independently in the claim-check pass of 2026-11-27
     basis: unverified
     status: attested
 

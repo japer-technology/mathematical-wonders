@@ -43,7 +43,7 @@ connections:
   - '054'
   - '011'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The sum, over all positive integers n, of one divided by n squared equals pi squared divided by six.
   equations:
@@ -69,10 +69,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and publication details for Mengoli, the Bernoulli treatise and Euler’s 1735 announcement need primary sources
+    - the 1644 date for Mengoli's posing of the problem appears in secondary accounts, but his own publication is the Novae quadraturae arithmeticae of 1650; the 1644 source needs checking before publication (proposed key mengoli1650)
+    - Euler's announcement of December 1735 and the 1740 publication are recorded in research/references.bib, as is the Bernoulli treatise, but the primary texts have not been consulted directly
     - the sine product is used without justifying the passage from a finite to an infinite product, which is the step Euler himself did not supply
-    - the coprime-density claim is stated in the sense of natural density and needs that qualification to be reviewed
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the natural-density reading of the coprime claim is stated in the prose; the result is verified (Cesàro 1883; earlier as a density statement by Dirichlet 1849), and a bibliography entry (key cesaro1883 added 2026-11-27)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

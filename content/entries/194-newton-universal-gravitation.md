@@ -49,7 +49,7 @@ connections:
   - '193'
   - '196'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The gravitational force between two bodies equals the gravitational constant times the product of their two masses, divided by the square of the distance between their centres.
   equations:
@@ -79,7 +79,7 @@ editorial:
   gaps:
     - the priority dispute with Hooke needs its recorded source checked and a reading of the relevant correspondence before the discovery section can be treated as settled
     - the claim that Newton delayed publication over a wrong figure for the Earth’s radius is traditional and needs a primary source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Bertrand 1873 closed-orbit theorem, Einstein's 1915 Mercury calculation and the modern CODATA value of G lack entries in research/references.bib (proposed in the claim-check report); claims c3, c5 and c6 stay basis-unverified until then
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

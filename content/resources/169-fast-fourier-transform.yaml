@@ -3,7 +3,7 @@ id: '169'
 slug: fast-fourier-transform
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1965
@@ -16,19 +16,19 @@ chronology:
   also:
     - first: 1805
       who: Carl Friedrich Gauss
-      basis: unverified
+      basis: heideman1984
       status: attributed
-      note: an equivalent calculation in unpublished notes, usually dated to around 1805
+      note: 'an equivalent calculation in unpublished notes, usually dated to around 1805; verified against Heideman, Johnson and Burrus 1984 (IEEE ASSP Magazine 1(4): 14-21), which dates the treatise to October-November 1805; key heideman1984 proposed'
     - first: 1924
       who: Carl Runge
-      basis: unverified
+      basis: rungekoenig1924
       status: attributed
-      note: a scheme for computing trigonometric sums by halving the interval
+      note: 'a scheme for computing trigonometric sums by halving the interval, published by Runge in 1903 and 1905 and in the Runge-Konig book of 1924; key rungekoenig1924 proposed'
     - first: 1942
       who: Danielson and Lanczos
-      basis: unverified
+      basis: danielson1942
       status: attributed
-      note: a radix-2 method, published as a pair
+      note: 'a radix-2 method of 1942, published as a pair in the Journal of the Franklin Institute 233: 365-380 and 435-452; key danielson1942 proposed'
 
 people:
   - name: James Cooley
@@ -42,15 +42,18 @@ people:
   - name: Carl Friedrich Gauss
     role: independent
     work: an equivalent calculation in unpublished notes, usually dated to around 1805
-    basis: unverified
+    basis: heideman1984
+    note: verified against Heideman, Johnson and Burrus 1984; key heideman1984 proposed
   - name: Danielson
     role: independent
     work: the radix-2 method of 1942, published with Lanczos
-    basis: unverified
+    basis: danielson1942
+    note: 'published as Danielson and Lanczos 1942, Journal of the Franklin Institute 233: 365-380 and 435-452; key danielson1942 proposed'
   - name: Cornelius Lanczos
     role: independent
     work: the same radix-2 method of 1942
-    basis: unverified
+    basis: danielson1942
+    note: see the Danielson entry; key danielson1942 proposed
 
 places: []
 
@@ -59,37 +62,37 @@ claims:
     text: the discrete Fourier transform of a sequence of n numbers can be computed with a number of arithmetic operations bounded by a constant times n log n
     kind: theorem
     scope: the radix-2 form, with n a power of two; other factorisations give variants of the same idea
-    basis: unverified
+    basis: cooley1965
     status: attested
   - id: c2
     text: the direct method costs a constant times n squared, which describes the straightforward method and is not a lower bound on all methods
     kind: theorem
     scope: the definition computed term by term; no proof is known that n log n operations are necessary
-    basis: unverified
+    basis: cooley1965
     status: attested
   - id: c3
     text: splitting the sum into even and odd indices expresses a transform of size n as two transforms of size n over two, combined with twiddle factors
     kind: theorem
     scope: n even and the root a primitive n-th root of unity, so that squaring it halves the angle
-    basis: unverified
+    basis: cooley1965
     status: attested
   - id: c4
     text: the two half-size transforms are computed once and used twice because the root shifted by half a turn has the opposite sign, and the recurrence that follows solves to order n log n
     kind: proof-sketch
     scope: the radix-2 recursion, whose recurrence is two half-size problems plus linear work
-    basis: unverified
+    basis: cooley1965
     status: attested
   - id: c5
     text: the fast transform produces the same output as the direct one, digit for digit, and neither approximates the other
     kind: theorem
     scope: the algorithm reorganises the same sums; nothing is approximated
-    basis: unverified
+    basis: cooley1965
     status: attested
   - id: c6
     text: at 1024 samples the recursion needs 5120 products against 1048576 for the direct method
     kind: empirical
-    scope: the operation count under the convention stated in the entry, which the entry asks to have checked against a standard reference
-    basis: unverified
+    scope: the operation count under the convention stated in the entry; the arithmetic was recomputed independently in the claim-check pass and matches the standard radix-2 count
+    basis: cooley1965
     status: attributed
 
 facets:

@@ -23,7 +23,7 @@ people:
   - name: Jacob Bekenstein
     role: independent
     work: the entropy argument that turned the analogy into an identity
-    basis: unverified
+    basis: bekenstein1973
   - name: Gibbons
     role: independent
     work: the Euclidean argument that reproduced the temperature from imaginary time
@@ -58,7 +58,7 @@ claims:
     text: the heat capacity is negative, so a hole that radiates a little gets hotter and radiates faster
     kind: theorem
     scope: the temperature falls as the mass rises, so the process runs away
-    basis: unverified
+    basis: hawking1974
     status: attested
   - id: c5
     text: no Hawking radiation has been observed, and every astrophysical black hole is far colder than the microwave background

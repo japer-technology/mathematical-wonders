@@ -23,11 +23,11 @@ people:
   - name: Friedmann
     role: independent
     work: the expanding solutions that made a static model unnecessary
-    basis: unverified
+    basis: friedmann1922
   - name: Georges Lemaître
     role: independent
     work: the expanding solutions found independently, and the link to the redshifts
-    basis: unverified
+    basis: lemaitre1927
   - name: Lovelock
     role: author
     work: the theorem that leaves exactly one spare constant at second order
@@ -40,7 +40,7 @@ claims:
     text: the constant enters the field equations as a term proportional to the metric and acts as a fluid with density Lambda c squared over eight pi G and negative pressure
     kind: definition
     scope: the equivalent fluid has pressure equal to minus its energy density times c squared
-    basis: unverified
+    basis: einstein1917
     status: attested
   - id: c2
     text: the equation-of-state parameter of the constant is exactly minus one

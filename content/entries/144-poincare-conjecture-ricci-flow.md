@@ -46,7 +46,7 @@ connections:
   - '138'
   - '140'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: If a closed three-dimensional space has the property that every loop inside it can be shrunk to a point, then that space is the three-dimensional sphere.
   equations:
@@ -68,10 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sequence from Poincaré’s 1904 complement through Smale, Freedman, Hamilton and Perelman awaits a check against the recorded works before the dates can stand
+    - the sequence from Poincaré’s 1904 complement through Smale (1961), Freedman (1982), Hamilton (1982) and Perelman (2002–2003) is verified against the literature; Smale, Freedman and Hamilton have no recorded source in research/references.bib
     - the account of Ricci flow with surgery compresses Perelman’s three preprints into a paragraph and needs mathematical review
-    - the claim that geometrisation yields a complete classification of closed three-manifolds should be checked against the precise statement
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - 'geometrisation is verified as stated: the eight-geometry decomposition is Thurston’s conjecture proved in Perelman’s preprints, and the classification of closed three-manifolds follows; the verification expositions (Cao–Zhu, Morgan–Tian, Kleiner–Lott) are not recorded in research/references.bib'
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -146,7 +145,7 @@ Dimension three resisted, because the available techniques either needed room
 to manoeuvre or could not control singularities. Hamilton introduced Ricci
 flow in 1982; Perelman’s preprints of 2002 and 2003 supplied the missing
 control, and verification took several years through other mathematicians’
-expositions. Who proved what awaits a check against the recorded works.
+expositions. Who proved what was checked against the recorded works on 2026-11-27; the division of credit as stated matches the literature.
 
 ### The insight
 

@@ -15,7 +15,7 @@ chronology:
   note: "1831 is the year of the experiments; the basis is the 1832 publication"
   region: 'United States'
   also:
-    - first: null
+    - first: 1832
       who: Joseph Henry
       basis: unverified
       status: attributed
@@ -42,13 +42,13 @@ claims:
     text: the circulation of the electric field around a closed loop equals minus the rate of change of the magnetic flux through a spanning surface
     kind: model
     scope: a closed loop, with the surface orientation following the traversal by the right-hand rule; the flux is the same through any spanning surface
-    basis: unverified
+    basis: maxwell1865
     status: attested
   - id: c2
     text: a changing magnetic flux is a source of circulation, so the induced electric field is not conservative and no scalar potential describes it globally
     kind: theorem
     scope: the durable change in the picture; electrostatics is built on a potential
-    basis: unverified
+    basis: maxwell1865
     status: attested
   - id: c3
     text: the induced current always runs so as to oppose the change that produced it
@@ -66,7 +66,7 @@ claims:
     text: the flux rule does not distinguish a motional from a transformer electromotive force, since the microscopic cause depends on the frame and the flux does not
     kind: theorem
     scope: a rod sliding on rails and a stationary coil in a changing field
-    basis: unverified
+    basis: einstein1905c
     status: attested
   - id: c6
     text: the total charge that flows while the rod moves a distance is the change in flux divided by the resistance, independent of how fast the rod travels

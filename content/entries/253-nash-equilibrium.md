@@ -43,7 +43,7 @@ connections:
 - '251'
 - '252'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A profile of strategies is a Nash equilibrium when, for every player, no alternative strategy available to that player yields a higher payoff once the choices of all the other players are held fixed.
   equations:
@@ -69,8 +69,7 @@ editorial:
   gaps:
   - the existence theorem is discussed only for finite games; infinite strategy spaces and their extra conditions are not treated
   - refinements of the concept are named but not analysed, so the entry does not explain which equilibria survive mistakes or off-path play
-  - the historical dates and journals in the discovery section are standard but unchecked against research/references.bib
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the 1944 von Neumann–Morgenstern book, Cournot 1838, Kakutani 1941 and the 2006 PPAD-completeness results are verified against published sources, but the bibliography keys (vnm1944, cournot1838, kakutani1941, daskalakis2009, chen2006) (added to the bibliography 2026-11-27)
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

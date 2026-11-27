@@ -36,7 +36,7 @@ connections:
   - '042'
   - '131'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Through any point not on a given straight line, exactly one straight line can be drawn that never meets it.
   equations:
@@ -58,10 +58,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the equivalence of the Playfair form with Euclid’s fifth postulate needs a primary-source check
-    - the dates and priority of the independence proofs need bibliography support before the discovery section is final
-    - the hyperbolic count is a model-based argument and needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the model-theoretic independence proofs (Beltrami 1868, Poincaré) still need bibliography keys; beltrami1868 (added to the bibliography 2026-11-27)
+    - the secondary sources for Saccheri 1733, Playfair 1795 and Gauss’s letters are verified but await bibliography keys (saccheri1733, playfair1795, bonola1912)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

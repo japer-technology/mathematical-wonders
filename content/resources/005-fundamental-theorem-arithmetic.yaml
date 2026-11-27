@@ -32,7 +32,7 @@ people:
     note: met the failure of uniqueness while working with cyclotomic integers on the last theorem of Fermat
   - name: Dedekind
     role: author
-    basis: unverified
+    basis: dedekind1871
     note: the repair became the theory of ideals
 
 places: []
@@ -42,13 +42,13 @@ claims:
     text: every integer greater than one is a product of powers of distinct primes, and the primes and exponents are determined by the number
     kind: theorem
     scope: the ordinary integers; listing the primes in order makes the string literally unique
-    basis: unverified
+    basis: gauss1801
     status: attested
   - id: c2
     text: uniqueness follows from the lemma that a prime dividing a product divides one of the factors
     kind: theorem
     scope: the proof runs through the greatest common divisor and the linear combination it produces
-    basis: unverified
+    basis: euclid300bce
     status: attested
   - id: c3
     text: six has two decompositions into irreducibles in the numbers a plus b root minus five, so factorisation there is not unique

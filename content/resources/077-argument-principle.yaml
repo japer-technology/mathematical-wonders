@@ -17,20 +17,20 @@ chronology:
   also:
     - first: 1862
       who: Eugène Rouché
-      basis: unverified
+      basis: rouche1862
       status: attributed
-      note: the 1860s test for counting zeros on a contour
+      note: the 1860s test for counting zeros on a contour; the memoir (Journal de l'École Polytechnique, tome 22) is proposed for the bibliography as rouche1862
 
 people:
   - name: Augustin-Louis Cauchy
     role: author
-    basis: unverified
+    basis: cauchy1831
     note: the principle is his, and it is the geometric reading of his residue calculus
   - name: Eugène Rouché
     role: author
     work: Rouché's theorem
-    basis: unverified
-    note: proved in the 1860s, turning the principle into a practical test for counting zeros by comparing two functions on a contour
+    basis: rouche1862
+    note: proved in the 1860s, turning the principle into a practical test for counting zeros by comparing two functions on a contour; proposed for the bibliography as rouche1862
 
 places: []
 
@@ -39,7 +39,7 @@ claims:
     text: "the total change in the argument of a function around a closed contour equals two pi times the number of zeros minus the number of poles inside"
     kind: theorem
     scope: "meromorphic on and inside the contour, no zeros or poles on it, multiplicities counted"
-    basis: unverified
+    basis: cauchy1831
     status: attested
   - id: c2
     text: "a zero makes the image curve cross the origin in the positive sense and a pole in the negative sense"
@@ -51,7 +51,7 @@ claims:
     text: "the integral of f prime over f around the contour equals two pi i times the number of zeros minus poles"
     kind: theorem
     scope: "the logarithmic derivative; its real part returns to its starting value"
-    basis: unverified
+    basis: cauchy1831
     status: attested
   - id: c4
     text: "if one function is smaller in modulus than another on the contour, their sum has as many zeros inside as the larger"
@@ -63,7 +63,7 @@ claims:
     text: "a frequency-response curve encircling a point gives the number of unstable closed-loop poles"
     kind: model
     scope: "the Nyquist criterion; described in outline and awaiting an engineering review"
-    basis: unverified
+    basis: nyquist1928
     status: attributed
 
 facets:

@@ -51,7 +51,7 @@ connections:
   - '090'
   - '093'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The zeta function at s is related symmetrically to its value at one minus s, once it is multiplied by the completing power and gamma factors that make the relation exact.
   equations:
@@ -77,10 +77,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of an earlier form of the relation to Euler rests on secondary sources not yet recorded in research/references.bib
+    - Euler's earlier form of the relation is verified against E352 (Remarques sur un beau rapport, written 1749, published in the Mémoires de Berlin 17, 1768, pp. 83–106, via the Euler Archive); a bibliography entry (key euler1768 added 2026-11-27)
     - the derivation from the theta function is a sketch and needs independent mathematical review
     - the numerical value of the first zero and the computed size of zeta there should be re-derived independently of the script used here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

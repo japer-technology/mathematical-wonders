@@ -3,7 +3,7 @@ id: '062'
 slug: gamma-function
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1729
@@ -44,19 +44,19 @@ claims:
     text: gamma of z is the integral from zero to infinity of t to the z minus one times e to the minus t
     kind: definition
     scope: complex z with real part positive; elsewhere the function is continued by the recursion
-    basis: unverified
+    basis: euler1729
     status: attested
   - id: c2
     text: gamma of z plus one equals z times gamma of z
     kind: theorem
     scope: integration by parts, with the boundary terms vanishing at both ends
-    basis: unverified
+    basis: euler1729
     status: attested
   - id: c3
     text: gamma of n equals n minus one factorial at every positive integer
     kind: theorem
     scope: follows from the recursion and gamma of one equal to one
-    basis: unverified
+    basis: euler1729
     status: attested
   - id: c4
     text: gamma of one half equals the square root of pi

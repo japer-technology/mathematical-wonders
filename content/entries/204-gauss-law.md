@@ -49,7 +49,7 @@ connections:
 - '141'
 - '194'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The flux of the electric field through any closed surface equals the net charge enclosed by that surface divided by the vacuum permittivity.
   equations:
@@ -73,9 +73,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the priority between Cavendish, Coulomb and Gauss needs primary-source checking
+  - the priority between Cavendish, Coulomb and Gauss rests on secondary accounts, and the bib needs entries for Coulomb’s 1785 memoir and Maxwell’s 1879 edition of Cavendish’s electrical researches
   - the equivalence of the flux law with Coulomb’s law for static fields is asserted, not proved in full
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

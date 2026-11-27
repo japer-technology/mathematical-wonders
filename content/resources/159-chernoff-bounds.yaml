@@ -3,7 +3,7 @@ id: '159'
 slug: chernoff-bounds
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1952
@@ -36,37 +36,37 @@ claims:
     text: the probability that a sum reaches a threshold above its mean is at most the exponential of minus the best exponent that the moment generating function allows
     kind: theorem
     scope: a family of bounds rather than one inequality, one for each distribution or class of distributions
-    basis: unverified
+    basis: chernoff1952
     status: attested
   - id: c2
     text: the argument applies Markov's inequality to the exponential of the sum, which is positive and turns addition into multiplication
     kind: theorem
     scope: independent summands, so that the moment generating function factorises
-    basis: unverified
+    basis: chernoff1952
     status: attested
   - id: c3
     text: for a sum of Bernoulli variables the exponent is the relative entropy between the observed fraction and the success probability, multiplied by the number of terms
     kind: theorem
     scope: the binomial case, with the optimal tilt chosen so that the threshold becomes the centre of the tilted law
-    basis: unverified
+    basis: chernoff1952
     status: attested
   - id: c4
     text: the moment generating function must be finite around zero, and the bound fails for distributions whose tails make every exponential moment infinite
     kind: theorem
     scope: the condition on the summands, which excludes heavy-tailed laws
-    basis: unverified
+    basis: chernoff1952
     status: attested
   - id: c5
     text: at a thousand tosses and six hundred heads the bound is one point eight times ten to the minus nine, while the exact tail is about thirteen times smaller
     kind: empirical
     scope: the binomial case at one half, compared with what Chebyshev gives at the same point
-    basis: unverified
+    basis: chernoff1952
     status: attested
   - id: c6
     text: the exponent rather than the constant fixes how fast the sample size must grow, which is why the scaling is forced by the exponential form
     kind: theorem
     scope: the sample sizes needed for a stated accuracy and failure probability
-    basis: unverified
+    basis: hoeffding1963
     status: attested
 
 facets:

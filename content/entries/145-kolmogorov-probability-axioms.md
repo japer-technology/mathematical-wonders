@@ -44,7 +44,7 @@ connections:
   - '147'
   - '152'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability of the whole sample space is one, every event has probability at least zero, and the probabilities of countably many disjoint events add up to the probability of their union.
   equations:
@@ -68,10 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the relation between Kolmogorov’s 1933 monograph and earlier axiomatisations, including von Mises’s frequency theory, needs primary-source checking
+    - the relation between Kolmogorov's 1933 monograph and earlier axiomatisations, including von Mises's frequency theory, needs primary-source checking (keys bertrand1889 and mises1919 proposed for the people records)
     - the Vitali argument that some subsets of the unit interval cannot be events is cited without its construction
-    - the claim that a finitely additive uniform measure on the integers needs a choice principle should be checked by a set theorist
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the claim that a finitely additive uniform measure on the integers needs a choice principle should be checked by a set theorist (key billingsley1995 proposed for claims c2 and c4)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

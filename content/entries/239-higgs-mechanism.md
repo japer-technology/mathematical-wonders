@@ -54,7 +54,7 @@ connections:
   - '238'
   - '240'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Spontaneous symmetry breaking in a gauge theory with a scalar field gives the gauge bosons mass, because the vacuum chooses a direction and the would-be Goldstone modes become their longitudinal polarisations.
   equations:
@@ -80,8 +80,7 @@ editorial:
   gaps:
     - the numerical values in the demonstration are a reconstruction from measured masses, not a prediction, and scheme dependence of the couplings is not treated
     - the metastability estimate depends on the top quark mass and on higher-order corrections not reviewed here
-    - attribution of the 1964 papers and the naming convention rests on secondary accounts
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the bib needs guralnik1964, anderson1963, pdg2022 and degrassi2012 keys; the naming convention still rests on secondary accounts
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

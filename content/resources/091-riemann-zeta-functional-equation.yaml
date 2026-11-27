@@ -3,7 +3,7 @@ id: '091'
 slug: riemann-zeta-functional-equation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1859
@@ -14,11 +14,11 @@ chronology:
   basis: riemann1859
   region: null
   also:
-    - first: 1740
+    - first: 1749
       who: Leonhard Euler
       basis: unverified
       status: attributed
-      note: an earlier form of the relation, in the 1740s, which presupposed a continuation he could not justify
+      note: an earlier form of the relation, written in 1749 and published in 1768 (E352); the entry says the 1740s, which the 1749 composition date matches
 
 people:
   - name: Bernhard Riemann
@@ -39,31 +39,31 @@ claims:
     text: the completed function xi of s is entire and satisfies xi of s equals xi of one minus s for every complex s
     kind: theorem
     scope: xi is zeta multiplied by one half s times s minus one, pi to the power minus s over two and gamma of s over two
-    basis: unverified
+    basis: riemann1859
     status: attested
   - id: c2
     text: the continuation makes zeta a single function on the whole plane, so a value at a negative integer is defined
     kind: theorem
     scope: without the equation there would be no way to speak of zeta at minus one as a number
-    basis: unverified
+    basis: riemann1859
     status: attested
   - id: c3
     text: the gamma factor forces the trivial zeros at the negative even integers
     kind: theorem
     scope: at each such integer xi is finite while s times s minus one is nonzero, so zeta must vanish to cancel the pole
-    basis: unverified
+    basis: riemann1859
     status: attested
   - id: c4
     text: the zeros pair, so a zero at rho implies a zero at one minus rho and a zero at the conjugate
     kind: theorem
     scope: the reflection across the critical line, which maps the critical strip to itself
-    basis: unverified
+    basis: riemann1859
     status: attested
   - id: c5
     text: the proof runs through Poisson summation applied to a theta function, whose symmetry under t to one over t becomes the reflection of zeta
     kind: proof-sketch
     scope: the integral of theta against a power of t is a Mellin transform, and the substitution turns the integral at s into the integral at one minus s
-    basis: unverified
+    basis: riemann1859
     status: attested
 
 facets:
