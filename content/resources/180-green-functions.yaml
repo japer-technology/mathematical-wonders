@@ -34,31 +34,31 @@ claims:
     text: the Green's function is the response at one point to a unit point source at another, and it satisfies the operator equation with a delta source
     kind: definition
     scope: a linear differential operator with homogeneous boundary conditions imposed in the observation variable
-    basis: unverified
+    basis: evans2010
     status: attested
   - id: c2
     text: the solution for any source is the integral of the Green's function against the source density
     kind: theorem
     scope: sources for which the integral exists, with the boundary conditions already built into the kernel
-    basis: unverified
+    basis: evans2010
     status: attested
   - id: c3
     text: for a self-adjoint operator with the same boundary conditions the Green's function is symmetric in its two arguments
     kind: theorem
     scope: self-adjointness and identical boundary conditions in both slots; the reciprocity fails otherwise
-    basis: unverified
+    basis: evans2010
     status: attested
   - id: c4
     text: the Green's function exists exactly when the operator is invertible, and fails at the eigenvalues of the associated Sturm–Liouville problem
     kind: theorem
     scope: the resolvent has poles at the eigenvalues of the associated Sturm–Liouville problem
-    basis: unverified
+    basis: coddington1955
     status: attested
   - id: c5
     text: in electrostatics the Green's function of the Laplacian in free space falls off as one over four pi times the distance, so Coulomb's law and the method of images become statements about the kernel of a domain
     kind: theorem
     scope: three dimensions, with a grounded boundary replaced by a mirror source
-    basis: unverified
+    basis: evans2010
     status: attested
 
 facets:

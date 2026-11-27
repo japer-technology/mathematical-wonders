@@ -36,13 +36,13 @@ claims:
     text: the probability that a nonnegative variable is at least a is at most its expectation divided by a
     kind: theorem
     scope: a nonnegative variable, a positive threshold and a finite expectation; nothing else is assumed
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c2
     text: the proof is a pointwise comparison, since a times the indicator of the event is at most the variable itself
     kind: theorem
     scope: every outcome, with no further hypothesis used
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c3
     text: the bound is sharp for a two-point law and cannot be improved by any argument that uses only the mean
@@ -54,7 +54,7 @@ claims:
     text: the mean is the integral of the tail probability, so the bound is the sharpest pointwise statement that uses only that integral
     kind: theorem
     scope: the layer-cake identity for a nonnegative variable
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c5
     text: the bound decays like one over the threshold while an exponential tail decays exponentially, so the ratio is unbounded

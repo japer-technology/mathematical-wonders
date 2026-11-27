@@ -39,7 +39,7 @@ claims:
     text: the sum over the positive integers of n to the power minus s equals the product over primes of one minus p to the power minus s, raised to the power minus one
     kind: theorem
     scope: complex s with real part greater than one, where both sides converge absolutely
-    basis: unverified
+    basis: euler1737
     status: attested
   - id: c2
     text: the identity is exact rather than approximate, and absolute convergence makes the order of the factors irrelevant
@@ -57,7 +57,7 @@ claims:
     text: at s equal to one both sides diverge, so the sum of the reciprocals of the primes diverges
     kind: theorem
     scope: a finite product of finite factors would stay finite while the harmonic series does not
-    basis: unverified
+    basis: euler1737
     status: attested
   - id: c5
     text: the product over primes below one hundred at s equal to two is 1.641945, against 1.644934 for the full sum

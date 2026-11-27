@@ -13,7 +13,12 @@ chronology:
   status: attributed
   basis: shannon1948
   region: null
-  also: []
+  also:
+    - first: 1949
+      who: Claude Shannon
+      basis: shannon1949b
+      status: attributed
+      note: the band-limited Gaussian formula from Communication in the Presence of Noise
 
 people:
   - name: Claude Shannon
@@ -28,37 +33,37 @@ claims:
     text: the capacity of a band-limited channel with additive white Gaussian noise is the bandwidth times the base-two logarithm of one plus the ratio of signal power to noise power
     kind: theorem
     scope: a band-limited link with flat Gaussian noise, an average power constraint and a receiver free to filter; the ratio is a power ratio, not decibels
-    basis: unverified
+    basis: shannon1949b
     status: attested
   - id: c2
     text: below capacity a channel carries information with an error probability as small as you like, and above it reliable communication is impossible
     kind: theorem
     scope: the coding theorem for discrete channels; an existence statement, which does not say how to build the codes
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c3
     text: capacity is the largest mutual information between input and output over all input distributions
     kind: definition
     scope: the general definition of capacity, of which the Gaussian formula is one evaluated case
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c4
     text: the Gaussian formula is what the maximisation of mutual information yields for the band-limited channel, since a Gaussian input achieves the maximum
     kind: theorem
     scope: the band-limited channel with Gaussian noise and an average power constraint
-    basis: unverified
+    basis: shannon1949b
     status: attested
   - id: c5
     text: each hertz of bandwidth buys the base-two logarithm of one plus the signal-to-noise ratio in bits per second, so doubling power adds one bit per hertz while doubling bandwidth doubles the rate
     kind: theorem
     scope: the high-ratio reading of the formula; at a low ratio the two become nearly interchangeable
-    basis: unverified
+    basis: shannon1949b
     status: attested
   - id: c6
     text: as the bandwidth grows without limit with the noise power per hertz held fixed, capacity tends to the signal power divided by the noise power per hertz, times the base-two logarithm of e, about one point four four two seven times that ratio
     kind: theorem
     scope: the wideband limit, in which total noise power rather than bandwidth settles the answer
-    basis: unverified
+    basis: shannon1949b
     status: attested
 
 facets:

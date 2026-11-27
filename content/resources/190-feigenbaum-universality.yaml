@@ -32,37 +32,37 @@ claims:
     text: the Feigenbaum constant is the limit of the ratio of successive gaps between the parameter values at which the period doubles
     kind: definition
     scope: a one-parameter family of unimodal maps with a quadratic maximum
-    basis: unverified
+    basis: feigenbaum1978
     status: attested
   - id: c2
     text: the logistic map and the sine map have cascades at unrelated parameter values, yet their ratios converge on the same constant, near four point six six nine two
     kind: empirical
     scope: six doublings in each family, computed by the entry, enough to settle four digits
-    basis: unverified
+    basis: feigenbaum1978
     status: attested
   - id: c3
     text: the constant is fixed by the doubling operator, whose fixed point is the universal shape that every quadratic unimodal map approaches, and the constant is the eigenvalue of the linearisation there
     kind: theorem
     scope: the renormalisation argument, which contains no parameter of any particular family
-    basis: unverified
+    basis: feigenbaum1978
     status: attested
   - id: c4
     text: Lanford's computer-assisted proof of 1982 established the fixed point of the doubling operator and the value of the constant by interval arithmetic
     kind: theorem
     scope: a rigorous computation rather than a closed-form evaluation
-    basis: unverified
+    basis: lanford1982
     status: attested
   - id: c5
     text: measurements on convecting helium in the early 1980s gave ratios near four point six seven
     kind: empirical
     scope: an experimenter measuring three bifurcation parameters and computing two ratios
     basis: unverified
-    status: attested
+    status: disputed
   - id: c6
     text: two doublings are enough to extrapolate the accumulation point, because the gaps fall in a geometric sequence with ratio the constant
     kind: theorem
     scope: the tail of the cascade, where the ratio has settled to its limiting value
-    basis: unverified
+    basis: feigenbaum1978
     status: attested
 
 facets:

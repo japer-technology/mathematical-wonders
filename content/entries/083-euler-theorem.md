@@ -40,8 +40,11 @@ connections:
   - '082'
   - '084'
   - '122'
-sources: []
-status: draft
+sources:
+  - euler1763
+  - lagrange1770
+  - rivest1978
+status: editorial-review
 accessibility:
   spoken: A raised to the power phi of n is congruent to one modulo n, whenever a and n share no common factor greater than one.
   equations:
@@ -65,9 +68,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Euler’s papers of the 1760s on the totient await a check against the recorded works before the dating is kept
-    - the claim that some RSA implementations use the Carmichael exponent rather than phi needs a standards reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - euler1763 is confirmed as E271, Novi Commentarii, volume 8, pages 74 to 104, Theorem 11; the volume and page details should be recorded in references.bib
+    - the Carmichael-exponent claim is verified against RFC 8017 (PKCS number 1 version 2.2), now recorded in references.bib
+    - the Carmichael function itself is documented in Carmichael 1910, Bulletin of the AMS, volume 16, pages 232 to 238, now recorded in references.bib
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

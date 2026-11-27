@@ -45,7 +45,7 @@ connections:
   - '169'
   - '180'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Fourier transform of the convolution of two functions equals the product of their separate Fourier transforms.
   equations:
@@ -69,9 +69,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the theorem is left deliberately unnamed and needs bibliography work to fix a first publication
-    - the variance-addition check in the demonstration needs an independent probability review for its framing
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attribution of the theorem is left deliberately unnamed, and a first-publication source is now recorded in the bibliography (dominguez2015, IEEE Pulse 6(1), 38–49)
+    - the chronology basis boyer2011 is a general history and does not pin the theorem's date; dominguez2015 is now recorded in the bibliography as the better basis
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

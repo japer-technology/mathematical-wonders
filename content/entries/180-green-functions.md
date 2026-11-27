@@ -51,7 +51,7 @@ connections:
   - '181'
   - '182'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'Applying the operator to the Green’s function of two positions gives a spike concentrated at the source point and nothing anywhere else.'
   equations:
@@ -75,9 +75,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Green’s 1828 essay, its printing history and Thomson’s later role await a check against the recorded works
+    - the 1828 essay and Thomson’s revival were checked against the recorded work and external accounts; the Crelle reprint of 1850–1854 is now recorded in the bibliography as green1850
     - the distributional reading of the delta source needs review by a mathematician working with distributions
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

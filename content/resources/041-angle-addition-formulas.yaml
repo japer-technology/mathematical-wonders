@@ -33,7 +33,7 @@ claims:
     text: the cosine of a sum equals the product of the cosines minus the product of the sines
     kind: theorem
     scope: all real angles, in any consistent angular unit; the companion formula for the sine uses the same products with a plus between them
-    basis: unverified
+    basis: euler1748
     status: attested
   - id: c2
     text: adding two angles is composing two rotations, and the formula is the visible arithmetic of that composition
@@ -45,13 +45,13 @@ claims:
     text: rearranged, the formula turns the product of two cosines into half the sum of the cosine of the difference and the cosine of the sum
     kind: theorem
     scope: product-to-sum, which is why a modulated signal occupies a band rather than a single frequency
-    basis: unverified
+    basis: euler1748
     status: attested
   - id: c4
     text: setting one angle equal to the other gives the double-angle formulas, and setting the second to its negative gives the Pythagorean identity
     kind: theorem
     scope: the specialisations that recover the earlier results
-    basis: unverified
+    basis: euler1748
     status: attested
   - id: c5
     text: a combination of a cosine and a sine at one frequency rewrites as a single sinusoid whose amplitude is the square root of the sum of squares

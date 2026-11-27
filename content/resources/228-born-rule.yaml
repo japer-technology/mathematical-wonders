@@ -3,7 +3,7 @@ id: '228'
 slug: born-rule
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1926
@@ -29,6 +29,7 @@ people:
     role: author
     work: the formulation of the theory in 1932
     basis: unverified
+    note: the 1932 book Mathematische Grundlagen der Quantenmechanik (Springer, Berlin); key vonneumann1932 proposed
 
 places: []
 
@@ -37,31 +38,31 @@ claims:
     text: 'the probability of an outcome is the squared modulus of the inner product of its eigenstate with the state'
     kind: definition
     scope: 'a postulate, not a theorem of the formalism; the density integrates to one'
-    basis: unverified
+    basis: born1926
     status: attested
   - id: c2
     text: 'Gleason theorem shows that any probability assignment on the projections of a Hilbert space of dimension three or more, additive on orthogonal families, has this form'
     kind: theorem
-    scope: 'dimension three and above; dimension two is the exception, where extra assumptions are needed'
+    scope: 'dimension three and above; dimension two is the exception, where extra assumptions are needed; checked against Gleason 1957, Journal of Mathematics and Mechanics 6, 885-893, which proves the result for separable Hilbert spaces of dimension at least three; key gleason1957 proposed'
     basis: unverified
     status: attested
   - id: c3
     text: 'the squared lengths of the projections onto a complete orthonormal set sum to the squared length of the vector, which is why the probabilities add to one'
     kind: theorem
     scope: 'Pythagoras in Hilbert space'
-    basis: unverified
+    basis: dirac1930
     status: attested
   - id: c4
     text: 'repeated measurements are multinomial, so a channel predicted at probability 0.1 gives about 100 events in 1000, with a spread near 10'
     kind: empirical
     scope: 'the rule fixes the spread of the counts as well as the mean'
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c5
     text: 'summing the probabilities over the outcomes at one station removes any dependence on the setting chosen at the other, so entanglement cannot carry a message faster than light'
     kind: theorem
     scope: 'the no-signalling consequence of the rule'
-    basis: unverified
+    basis: griffiths2004
     status: attested
 
 facets:

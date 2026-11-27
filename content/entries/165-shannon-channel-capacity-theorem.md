@@ -42,7 +42,7 @@ connections:
   - '164'
   - '166'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The capacity in bits per second equals the bandwidth in hertz multiplied by the base-two logarithm of one plus the ratio of signal power to noise power.
   equations:
@@ -66,9 +66,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 and 1949 papers and the exact provenance of the band-limited formula await a check against the recorded works before this account can be treated as final
-  - the sphere-packing argument is a heuristic sketch and needs an independent check against a rigorous converse
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the sphere-packing argument is a heuristic sketch, checked here for internal consistency, and still needs a check against a rigorous converse
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

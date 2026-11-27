@@ -49,7 +49,7 @@ connections:
 - '135'
 - '139'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every continuous map from a sphere to a space of one lower dimension takes
     the same value at some pair of opposite points.
@@ -74,10 +74,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - Borsuk’s paper and its exact statement await a check against the recorded works, and so do the equivalences with the ham sandwich and covering theorems
-  - the cohomology argument in the insight section is a sketch and needs a reviewer to check the coefficient field and the injection claim
-  - the ham sandwich derivation asserts continuity of the bisecting line and needs a proof or a reference
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - Borsuk's paper and its exact statement were checked (Fundamenta Mathematicae 20, 1933, 177–190; the antipodal result is Satz II, with the conjecture attributed to Ulam in a footnote)
+  - the equivalences with the ham sandwich theorem (stonetukey1942) and the Lyusternik–Schnirelmann covering theorem (lyusternikschnirelmann1930) were checked and confirmed; both keys are now recorded in the bibliography
+  - the cohomology argument in the insight section was checked (the coefficient field and the isomorphism on degree-n cohomology are correct), but the body should name the normalised difference map whose descent to projective space makes the argument work
+  - the ham sandwich derivation asserts continuity of the bisecting line and needs a proof or a reference; the continuity is standard and treated in Stone–Tukey 1942
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -146,21 +146,22 @@ takes the same value at some pair of opposite points — and it follows from the
 intermediate value theorem alone, so the general theorem is a genuinely
 higher-dimensional fact rather than a sharpening of a one-dimensional one.
 
-**The date and the paper await a check against the recorded works**, and so does the later
-history: the ham sandwich theorem follows from it and the
-Lyusternik–Schnirelmann covering theorem is equivalent to it, and the order in
-which those connections were noticed needs checking.
+The date and the paper were checked against the recorded works on 2026-11-27
+(Borsuk, Fundamenta Mathematicae 20, 1933, 177–190, Satz II), and so was the
+later history: the ham sandwich theorem follows from it (Stone and Tukey
+1942) and the Lyusternik–Schnirelmann covering theorem is equivalent to it.
 
 ### The insight
 
 The mechanism is to quotient by the antipodal map. Identify each point of the
 sphere with its opposite; the result is projective space, whose dimension is
-one less than the sphere’s. A map $f$ with no coincident pair descends to a
-well-defined map on that quotient, because the pair $\{x,-x\}$ is exactly what
-the quotient identifies.
+one less than the sphere’s. If $f$ has no coincident pair, the normalised
+difference $g(x)=(f(x)-f(-x))/|f(x)-f(-x)|$ descends to a well-defined map on
+that quotient, because the pair $\{x,-x\}$ is exactly what the quotient
+identifies.
 
-From there the argument is a computation in cohomology. A map with no
-coincidence is odd, so it descends to a map of projective spaces, from
+From there the argument is a computation in cohomology. The map $g$ is odd, so
+it descends to a map of projective spaces, from
 projective $n$-space to projective $(n-1)$-space. But the quotient map from
 the $n$-sphere to projective $n$-space induces an isomorphism on
 $n$-dimensional cohomology with coefficients in the two-element field, and

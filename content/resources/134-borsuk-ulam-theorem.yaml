@@ -19,7 +19,7 @@ people:
   - name: Karol Borsuk
     role: author
     basis: borsuk1933
-    note: proved the theorem in 1933, in a paper whose title announces three statements about the n-dimensional sphere
+    note: proved the theorem in 1933, in a paper whose title announces three statements about the n-dimensional sphere; the antipodal result is Satz II, and Borsuk's footnote attributes the conjecture to Stanisław Ulam
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
     text: every continuous map from the n-dimensional sphere to n-dimensional space takes the same value at some pair of antipodal points
     kind: theorem
     scope: spheres of every dimension, with the target of the same dimension as the sphere
-    basis: unverified
+    basis: borsuk1933
     status: attested
   - id: c2
     text: the conclusion is sharp, since three coordinates on the two-sphere distinguish every antipodal pair
     kind: theorem
-    scope: the number of measurements equals the dimension of the sphere and no more
+    scope: the number of measurements equals the dimension of the sphere and no more; verified directly, the coordinate map is injective so antipodal points always receive distinct triples
     basis: unverified
     status: attested
   - id: c3
     text: a continuous odd map from the sphere to itself has a zero
     kind: theorem
-    scope: equivalently there is no continuous odd map from the n-sphere to the sphere of one lower dimension
-    basis: unverified
+    scope: equivalently there is no continuous odd map from the n-sphere to the sphere of one lower dimension; the reformulation is standard and appears in Borsuk's paper
+    basis: borsuk1933
     status: attested
   - id: c4
     text: two planar regions can be bisected by a single line
     kind: theorem
-    scope: the ham sandwich theorem, derived from the one-dimensional case; continuity of the bisecting line is assumed
+    scope: the ham sandwich theorem, derived from the one-dimensional case; continuity of the bisecting line is assumed; the general theorem is Stone and Tukey 1942, proposed as stonetukey1942
     basis: unverified
     status: attested
   - id: c5
     text: the covering theorem of Lyusternik and Schnirelmann is equivalent to this result
     kind: theorem
-    scope: an equivalence; the order in which the connections were noticed needs checking
-    basis: unverified
+    scope: an equivalence; the covering theorem is Satz III of Borsuk's paper and appeared in Lyusternik and Schnirelmann 1930, proposed as lyusternikschnirelmann1930
+    basis: borsuk1933
     status: attributed
 
 facets:

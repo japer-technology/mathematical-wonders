@@ -12,6 +12,7 @@ chronology:
   display: '1878'
   status: attributed
   basis: frobeniusstickelberger1878
+  note: the paper occupies Journal für die reine und angewandte Mathematik 86 (1878) 217-262; some catalogues date the volume 1879
   region: null
   also: []
 
@@ -27,7 +28,7 @@ people:
     basis: frobeniusstickelberger1878
   - name: Kronecker
     role: independent
-    note: proved related results a few years earlier; the boundary between the contributions is not sharp
+    note: proved the structure theorem in 1870 in Auseinandersetzung einiger Eigenschaften der Klassenzahl idealer complexer Zahlen, Monatsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin (1870) 881-889; proposed for the bibliography as kronecker1870
     basis: unverified
 
 places: []
@@ -37,30 +38,30 @@ claims:
     text: Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the multiset of prime powers depends only on the group
     kind: theorem
     scope: both halves, existence and uniqueness; the uniqueness clause is what makes it a classification
-    basis: unverified
+    basis: frobeniusstickelberger1878
     status: attested
   - id: c2
     text: The elementary divisor form and the invariant factor form are both unique, and each determines the other
     kind: theorem
-    scope: grouping by prime gives elementary divisors; regrouping gives invariant factors where each divides the next
-    basis: unverified
+    scope: grouping by prime gives elementary divisors; regrouping gives invariant factors where each divides the next; the invariant-factor arrangement is Kronecker's 1870 one
+    basis: frobeniusstickelberger1878
     status: attested
   - id: c3
     text: The number of abelian groups of order n is the product, over the primes, of the number of partitions of each exponent
     kind: theorem
-    scope: order 360 gives six groups and order 1024 gives forty-two
+    scope: order 360 gives six groups and order 1024 gives forty-two; verified by recomputation (p(3) p(2) p(1) equals 6 and p(10) equals 42)
     basis: unverified
     status: attested
   - id: c4
     text: An abelian group is a module over the integers, and the theorem is the case of the structure theorem for finitely generated modules over a principal ideal domain
     kind: theorem
-    scope: the general structure theorem, which also classifies quotients of a free abelian group by a lattice
+    scope: the general structure theorem, which also classifies quotients of a free abelian group by a lattice; the module formulation is twentieth-century and vanderwaerden1930 is proposed
     basis: unverified
     status: attested
   - id: c5
     text: Classifying matrices up to similarity and classifying finite abelian groups are the same theorem
     kind: theorem
-    scope: an exact correspondence, not an analogy, obtained by making a vector space a module over the polynomial ring
+    scope: an exact correspondence, not an analogy, obtained by making a vector space a module over the polynomial ring; the matrix side is the rational canonical form of Frobenius and frobenius1879 is proposed
     basis: unverified
     status: attested
 

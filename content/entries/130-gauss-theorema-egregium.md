@@ -49,7 +49,7 @@ connections:
 - '129'
 - '144'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Gaussian curvature of a surface can be determined entirely from measurements
     of distance and angle made within the surface itself.
@@ -81,10 +81,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date and title of Gauss’s memoir, and the transmission of the theorem into Riemannian geometry, await a check against the recorded works
-  - the derivation of the area formula for a geodesic disc is quoted to leading order and needs a reviewer’s check
-  - the worked example omits the Christoffel symbol calculation that produces the curvature formula
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the date and title of Gauss's memoir were checked (presented to the Royal Society of Göttingen on 8 October 1827 and printed in 1828, Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores 6, 99–146)
+  - the derivation of the area formula for a geodesic disc is quoted to leading order; the expansion was checked numerically against the exact spherical value and agrees to six significant figures, but a full formal derivation remains to be shown
+  - the worked example omits the Christoffel symbol calculation that produces the curvature formula; the formula itself was checked and is correct
+  - claim c3 carries no bibliography basis; docarmo1976 is now recorded in the bibliography
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -160,9 +160,10 @@ revolution and $\theta$ the angle around its axis.
 
 ### The discovery
 
-Gauss published the theorem in 1827, in a Latin memoir on the general theory
-of curved surfaces, and the name he gave it is still in use. **The date and
-title await a check against the recorded works**; the attribution to Gauss is not in doubt.
+Gauss presented the theorem in October 1827 and it was printed in 1828, in a
+Latin memoir on the general theory of curved surfaces, and the name he gave it
+is still in use. The date and title were checked against the recorded works on
+2026-11-27; the attribution to Gauss was never in doubt.
 
 What the theorem did to geometry is easier to describe than to date. Curvature
 had been a property of a surface within space; afterwards it was a property of

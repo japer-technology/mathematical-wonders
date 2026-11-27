@@ -35,14 +35,14 @@ claims:
   - id: c1
     text: for every triangle that is not equilateral, the circumcentre, the centroid, the nine-point centre and the orthocentre lie on one straight line
     kind: theorem
-    scope: non-degenerate, non-equilateral triangles in the Euclidean plane; in an equilateral triangle all four coincide and the assertion is vacuous
-    basis: unverified
+    scope: non-degenerate, non-equilateral triangles in the Euclidean plane; in an equilateral triangle all four coincide and the assertion is vacuous; the collinearity of the circumcentre, the centroid and the orthocentre is Euler's 1767 result, and the nine-point centre is covered by c4
+    basis: euler1767
     status: attested
   - id: c2
     text: the centroid is one third of the way from the circumcentre to the orthocentre, and the nine-point centre is the midpoint of that segment
     kind: theorem
     scope: the ratio is fixed for every triangle, whatever its angles and side lengths
-    basis: unverified
+    basis: euler1767
     status: attested
   - id: c3
     text: with the origin at the circumcentre, the sum of the three vertex vectors is the orthocentre
@@ -54,7 +54,7 @@ claims:
     text: the nine-point circle has radius half the circumradius and passes through the side midpoints, the feet of the altitudes and the midpoints of the segments from each vertex to the orthocentre
     kind: theorem
     scope: the circle whose centre the line supplies
-    basis: unverified
+    basis: feuerbach1822
     status: attested
   - id: c5
     text: the circumcentre, the centroid and the orthocentre carry only two independent pieces of information between them

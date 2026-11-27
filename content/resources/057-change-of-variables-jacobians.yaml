@@ -52,7 +52,7 @@ claims:
     text: densities transform by the inverse Jacobian determinant because probability mass is conserved
     kind: theorem
     scope: a random variable pushed through a map, with the same computation underlying sampling
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c5
     text: a linear map of determinant five sends the unit square to a parallelogram of area five

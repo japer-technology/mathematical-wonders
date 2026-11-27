@@ -38,13 +38,13 @@ claims:
     text: the exponential of A t is the sum over n of A t to the power n divided by n factorial, with the zero-th power the identity
     kind: definition
     scope: square matrices with real or complex entries, and a scalar parameter usually read as time
-    basis: unverified
+    basis: hall2003
     status: attested
   - id: c2
     text: the series converges for every matrix and every value of the parameter, absolutely and uniformly on bounded intervals
     kind: theorem
     scope: the norm of the n-th term is bounded by a convergent scalar series
-    basis: unverified
+    basis: hall2003
     status: attested
   - id: c3
     text: the exponential solves the linear system x dot equals A x, and uniqueness makes it the only solution for a given state
@@ -56,7 +56,7 @@ claims:
     text: the family satisfies the exponential at s times the exponential at t equals the exponential at s plus t, since the two matrices commute
     kind: theorem
     scope: moving forward by s and then by t is the same as moving forward by s plus t
-    basis: unverified
+    basis: hall2003
     status: attested
   - id: c5
     text: the determinant of the exponential is e to the power t times the trace, so volume changes at one rate fixed by the trace
@@ -68,7 +68,7 @@ claims:
     text: the additive rule fails when the matrices do not commute, and the discrepancy is measured by commutators
     kind: theorem
     scope: the correct formula is the Baker-Campbell-Hausdorff expansion
-    basis: unverified
+    basis: hall2003
     status: attested
 
 facets:

@@ -3,7 +3,7 @@ id: '061'
 slug: dominated-convergence-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1902
@@ -34,13 +34,13 @@ claims:
     text: if a sequence converges pointwise and every term is bounded by one fixed integrable function, the integrals converge to the integral of the limit
     kind: theorem
     scope: measurable functions on a measure space; convergence may fail on a set of measure zero
-    basis: unverified
+    basis: lebesgue1902
     status: attested
   - id: c2
     text: the proof applies Fatou's lemma to twice the dominating function minus the absolute difference
     kind: proof-sketch
     scope: the inequality points in the safe direction and needs no domination
-    basis: unverified
+    basis: fatou1906
     status: attested
   - id: c3
     text: the hypotheses cannot be dropped, since a spike of height n and width one over n has integral one and limit zero
@@ -52,7 +52,7 @@ claims:
     text: the conclusion is stronger than the display, because the integrals of the absolute differences tend to zero
     kind: theorem
     scope: convergence of the signed integrals then follows from the absolute value inequality
-    basis: unverified
+    basis: lebesgue1902
     status: attested
   - id: c5
     text: the integral from zero to one of one plus x over n to the n, times e to the power minus two x, converges to one minus one over e

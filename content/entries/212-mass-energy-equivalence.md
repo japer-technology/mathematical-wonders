@@ -46,7 +46,7 @@ connections:
   - '210'
   - '202'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Energy equals mass times the speed of light squared, so a body at rest still has an energy proportional to its mass.
   equations:
@@ -72,10 +72,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the emission argument follows Einstein’s 1905 paper in outline but the exact wording and title translation need a source record
+    - an English translation of the September 1905 paper should be recorded before any quotation from it is used, since the entry paraphrases the argument (the original is in the bibliography as einstein1905d)
+    - the 1930s mass-defect confirmations have been checked against Cockcroft and Walton 1932 (Nature 129, 649), which is now recorded in the bibliography (key cockcroftwalton1932)
     - the numerical mass defect uses a round figure of 200 MeV per fission and should be checked against evaluated nuclear data
     - the claim about the proton mass budget needs a particle-physics review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -153,8 +153,8 @@ $c^2$.
 Einstein wrote the conclusion in words, as a body losing energy $L$ losing
 mass $L/c^2$. The compact form $E=mc^2$ belongs to later exposition. Nuclear
 experiments in the 1930s confirmed that reaction products fall short of the
-starting masses by the amount the released energy requires. The
-details of the 1905 paper await a check against the recorded works.
+starting masses by the amount the released energy requires. The details of the
+1905 paper were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

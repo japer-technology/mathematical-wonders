@@ -28,7 +28,7 @@ claims:
     text: for a convex function, the function applied to the expectation is at most the expectation of the function
     kind: theorem
     scope: a convex function on an interval containing the support of the variable, with a finite expectation
-    basis: unverified
+    basis: jensen1906
     status: attested
   - id: c2
     text: the proof is the supporting line at the mean, which touches the graph there and lies below it everywhere, so the linear term averages to zero
@@ -52,13 +52,13 @@ claims:
     text: the Gibbs inequality follows by applying Jensen to minus the logarithm, so a relative entropy is never negative
     kind: theorem
     scope: the Kullback-Leibler divergence between two distributions on the same finite set
-    basis: unverified
+    basis: gibbs1902
     status: attested
   - id: c6
     text: the arithmetic and geometric mean inequality, and the Cauchy-Schwarz inequality, are special cases of the same gap
     kind: theorem
     scope: the logarithm and the square, each read as a convex function
-    basis: unverified
+    basis: jensen1906
     status: attested
 
 facets:

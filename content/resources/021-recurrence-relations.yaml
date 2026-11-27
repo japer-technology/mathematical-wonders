@@ -28,8 +28,8 @@ people:
     note: published in 1843
   - name: de Moivre
     role: independent
-    work: the same result and the same method
-    basis: unverified
+    work: Miscellanea analytica de seriebus et quadraturis (1730)
+    basis: demoivre1730
     note: known to him a century before Binet's publication
 
 places: []
@@ -45,13 +45,13 @@ claims:
     text: a linear recurrence with constant coefficients is solved by powers of the roots of its characteristic equation
     kind: theorem
     scope: distinct roots; a repeated root needs an extra factor of n in the corresponding term
-    basis: unverified
+    basis: binet1843
     status: attested
   - id: c3
     text: the Fibonacci numbers have a closed form, phi to the n minus psi to the n over the square root of five
     kind: theorem
     scope: the roots of r squared equals r plus one; the ratio of consecutive terms tends to phi
-    basis: unverified
+    basis: binet1843
     status: attested
   - id: c4
     text: a merge sort that halves its input obeys a cost recurrence whose solution grows as n log n

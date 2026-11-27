@@ -54,7 +54,7 @@ connections:
   - '255'
   - '217'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The entropy of a black hole equals Boltzmann’s constant times the area of its horizon divided by four times the square of the Planck length.
   equations:
@@ -80,10 +80,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Bekenstein’s and Hawking’s papers are cited from memory; the priority sequence and the wording of Bekenstein’s proposal need primary sources
-    - the account of Hawking’s initial opposition to the entropy proposal rests on secondary reports and must be checked before publication
-    - the claim that Strominger and Vafa reproduced the quarter exactly applies only to a class of extremal black holes and needs a precise statement
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Bekenstein's 1972 letter (Lettere al Nuovo Cimento 4, 737-740) that began the proposal is now recorded in the bibliography (key bekenstein1972)
+    - the account of Hawking's initial opposition to the entropy proposal rests on secondary reports and must be checked before publication
+    - the Strominger-Vafa claim has been checked against the 1996 paper, which applies to five-dimensional extremal holes only (Physics Letters B 379, 99-104), and the paper is now recorded in the bibliography (key stromingervafa1996)
+    - the first law of black hole mechanics and the Bekenstein bound are used in the record but their sources are now recorded in the bibliography (keys bardeen1973 and bekenstein1981)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

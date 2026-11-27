@@ -44,7 +44,7 @@ claims:
     text: every finite planar map can be coloured with four colours so that regions sharing a boundary segment receive different colours
     kind: theorem
     scope: planar and spherical maps; touching at a single point does not count as adjacency
-    basis: unverified
+    basis: appel1976
     status: attested
   - id: c2
     text: four colours are sometimes necessary, because the complete graph on four vertices needs four

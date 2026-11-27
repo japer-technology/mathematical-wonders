@@ -19,7 +19,7 @@ people:
   - name: Luitzen Egbertus Jan Brouwer
     role: author
     basis: brouwer1911
-    note: proved the general theorem in 1911; the priority and the earlier special cases remain unsettled
+    note: proved the general theorem in Mathematische Annalen 71 (1911) 97-115; earlier special cases are due to Poincaré (1886), Bohl (1904) and Hadamard (1910), and the secondary literature differs on exactly which cases each covered
 
 places: []
 
@@ -28,31 +28,31 @@ claims:
     text: every continuous map of a closed ball into itself has at least one fixed point
     kind: theorem
     scope: the closed unit ball in n dimensions; the conclusion is existence only, not location or uniqueness
-    basis: unverified
+    basis: brouwer1911
     status: attested
   - id: c2
     text: there is no continuous retraction of the ball onto its boundary sphere
     kind: theorem
-    scope: equivalent to the fixed-point theorem; the two statements are the same in different clothes
-    basis: unverified
+    scope: equivalent to the fixed-point theorem; the two statements are the same in different clothes; standard in Hatcher, Algebraic Topology, chapter 1
+    basis: hatcher2002
     status: attested
   - id: c3
     text: any compact convex body may replace the ball
     kind: theorem
-    scope: since such a body is homeomorphic to a ball
+    scope: a compact convex body with nonempty interior is homeomorphic to a ball; munkres2000 is proposed
     basis: unverified
     status: attested
   - id: c4
     text: continuity cannot be dropped from the hypothesis
     kind: theorem
-    scope: a self-map of the disc with a quarter turn away from the centre and a jump at the centre has no fixed point
+    scope: a self-map of the disc with a quarter turn away from the centre and a jump at the centre has no fixed point; verified directly, the quarter turn fixes no nonzero point and the centre is sent to (1, 0)
     basis: unverified
     status: attested
   - id: c5
     text: in one dimension the theorem is the intermediate value theorem
     kind: theorem
     scope: continuous self-maps of a closed interval; the argument uses nothing but continuity
-    basis: unverified
+    basis: bolzano1817
     status: attested
 
 facets:

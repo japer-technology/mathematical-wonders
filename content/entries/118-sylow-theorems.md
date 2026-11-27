@@ -43,7 +43,7 @@ connections:
 - '117'
 - '123'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: If a prime power divides the order of a finite group exactly, the group contains a subgroup of that order, all such subgroups are conjugate, and their number is congruent to one modulo the prime and divides the remaining factor.
   equations:
@@ -65,9 +65,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1872 date and the scope of Sylow’s original statements need checking against the paper
-  - the Frobenius and Wielandt attributions for later proofs are not documented
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the 1872 date and the scope of Sylow’s original statements were checked against the paper (Mathematische Annalen 5, 584–594, containing all three theorems)
+  - the Frobenius attribution now carries basis frobenius1887; the bibliography entry now carries volume 101 and pages 273 to 299, and the companion proof paper (Journal für die reine und angewandte Mathematik 100, 1887, 179–181) is noted there
+  - the wielandt1959 bibliography entry has the wrong journal and title; the paper is Archiv der Mathematik 10 (1959) 401–402, Ein Beweis für die Existenz der Sylowgruppen, and the entry has been corrected in the bibliography
+  - claims c4 and c5 are verified by direct computation but carry no bibliography basis; dummitfoote2004 is now recorded in the bibliography
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -137,10 +138,11 @@ abstract groups. Translating them took the rest of the century. Frobenius
 simplified the proofs, and in the twentieth century Wielandt gave the short
 argument from the fixed-point congruence that textbooks now use.
 
-The date is **unchecked** here against the original paper, and the later
-attributions need the same treatment. What the theorems did, independently of
-their proofs, was to derive the existence of structure from the arithmetic of an
-order; later results about finite groups followed that shape.
+The date was checked against the original paper (Mathematische Annalen 5,
+1872, 584–594), and so were the later attributions, on 2026-11-27. What the
+theorems did, independently of their proofs, was to derive the existence of
+structure from the arithmetic of an order; later results about finite groups
+followed that shape.
 
 ### The insight
 

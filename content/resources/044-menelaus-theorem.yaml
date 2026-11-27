@@ -28,7 +28,7 @@ claims:
     text: for any line meeting the three sidelines of a triangle, the product of the three directed ratios equals minus one
     kind: theorem
     scope: a triangle and a line meeting its three sidelines but no vertex
-    basis: unverified
+    basis: hartshorne2000
     status: attested
   - id: c2
     text: no straight line cuts all three sides of a triangle from within, so exactly one crossing lies on an extension
@@ -46,7 +46,7 @@ claims:
     text: the spherical form returns one arc of a spherical triangle from four others
     kind: theorem
     scope: the version astronomy needed, from which the spherical law of cosines can be derived
-    basis: unverified
+    basis: menelaus1758
     status: attested
   - id: c5
     text: three points are collinear exactly when a signed area vanishes, which is how a program tests collinearity

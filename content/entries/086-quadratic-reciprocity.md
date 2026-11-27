@@ -37,8 +37,10 @@ connections:
   - '082'
   - '085'
   - '122'
-sources: []
-status: draft
+sources:
+  - legendre1785
+  - gauss1801
+status: editorial-review
 accessibility:
   spoken: The Legendre symbol of p over q times the Legendre symbol of q over p equals minus one raised to the power p minus one times q minus one, divided by four.
   equations:
@@ -62,9 +64,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates of Legendre’s 1785 statement and Gauss’s 1796 proof await a check against the recorded works
-    - the count of Gauss’s published proofs is usually given as six and should be checked against the collected works
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Legendre's 1785 statement and Gauss's April 1796 proof are confirmed by secondary accounts; page-level details remain unchecked in references.bib
+    - the count of Gauss's published proofs is usually given as six and should be checked against the collected works
+    - Euler's statement of the law (E552, Opuscula analytica 1783, pages 64 to 84) and Euler's criterion (Theoremata circa divisores numerorum, Novi Commentarii, volume 1, 1750, pages 20 to 48) are now recorded in references.bib
+    - the lattice double count follows Eisenstein's 1844 proof (Journal für die reine und angewandte Mathematik, volume 28, pages 246 to 248), now recorded in references.bib
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

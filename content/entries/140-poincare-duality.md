@@ -42,7 +42,7 @@ connections:
   - '139'
   - '141'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: On a closed oriented manifold of dimension n, the holes of dimension k and the holes of dimension n minus k are matched one for one, and the matching is given by intersecting cycles that meet in finitely many points.
   equations:
@@ -66,9 +66,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and the sequence of Poincaré’s papers, the error Heegaard found and the later repair await a check against the recorded works
-    - the attribution of the cap product formulation to Lefschetz is stated without a source and needs checking
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1892/1895 dating was checked on 2026-11-27; no 1893 paper appears in the standard bibliography; the preliminary note is dated 1892 (Comptes rendus 115, 633-636), the memoir 1895
+    - Poul Heegaard's 1898 dissertation, which found the error, is now recorded in research/references.bib as heegaard1898
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,7 +134,8 @@ used when the manifold is not orientable.
 
 ### The discovery
 
-Poincaré stated the duality in his papers on analysis situs in 1893 and 1895, and
+Poincaré stated the duality in his work on analysis situs of the early 1890s,
+announced in a note of 1892 and developed in the memoir of 1895, and
 the first proof was wrong. Heegaard found the error and Poincaré returned to the
 question in later supplements; the corrected treatment is one reason the memoir is
 remembered as the founding document of algebraic topology rather than as a

@@ -47,7 +47,7 @@ connections:
   - '111'
   - '100'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The exponential of A times t equals the sum over n of A t raised to the power n, divided by n factorial.
   equations:
@@ -74,8 +74,8 @@ editorial:
     - the-reflection
   gaps:
     - the priority history of the exponential in Lie theory awaits a check against the recorded works
-    - the account of scaling and squaring, and the claim about which methods fail, need independent numerical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the scaling-and-squaring account is supported by the Moler and Van Loan survey; an independent numerical review remains
+    - claims c1, c2, c4 and c6 are now based on hall2003; claims c3 and c5 await recorded sources; hirsch1974 and hornjohnson2013 are now recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

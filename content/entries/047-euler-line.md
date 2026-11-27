@@ -42,7 +42,7 @@ connections:
   - '035'
   - '033'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For any triangle that is not equilateral, the circumcentre, the centroid, the nine-point centre and the orthocentre all lie on a single straight line, with the centroid one third of the way from the circumcentre to the orthocentre.
   equations:
@@ -66,9 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date and place of Euler’s publication, and the attribution of the nine-point circle, need checking against primary sources
-    - the parallel drawn between the vector argument and the modern catalogue of triangle centres needs an independent check before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the date and place of Euler’s publication are now recorded in euler1767; the nine-point circle attribution still needs checking against Feuerbach’s 1822 text
+    - the parallel drawn between the vector argument and the modern catalogue of triangle centres needs an independent check, now recorded in the bibliography as kimberling1998
+    - claims c1, c2 and c4 now rest on euler1767 and feuerbach1822; claims c3 and c5 lack bibliography sources
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

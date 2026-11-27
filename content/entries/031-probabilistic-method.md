@@ -43,7 +43,7 @@ connections:
   - '157'
   - '165'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: If a randomly chosen object has a positive probability of possessing the required property, then at least one object with that property exists.
   equations:
@@ -67,10 +67,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority between Shannon’s random-coding argument and Erdős’s 1947 application awaits a check against the recorded works before it can be stated as settled
-    - the asymptotic bound is derived in outline and needs a proof check by a combinatorialist
-    - the date and attribution of the local lemma need verification against the published record
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Shannon 1948 and Erdős 1947 applications are checked against the recorded works; no priority claim is asserted
+    - the Erdős and Lovász 1975 paper and the Erdős 1959 paper remain outside the bibliography (now recorded in the bibliography as erdoslovasz1975 and erdos1959)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

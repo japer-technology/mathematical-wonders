@@ -62,7 +62,7 @@ claims:
     text: a random two-colouring gives lower bounds for Ramsey numbers that grow exponentially
     kind: theorem
     scope: the estimate gives Ramsey numbers above two to the power k over two for every k at least four
-    basis: unverified
+    basis: erdos1947
     status: attested
 
 facets:

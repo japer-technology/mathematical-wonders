@@ -3,7 +3,7 @@ id: '076'
 slug: residue-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1820
@@ -28,19 +28,19 @@ claims:
     text: "the integral of a function around a closed contour equals two pi i times the sum of its residues at the singularities inside"
     kind: theorem
     scope: "analytic on and inside the contour except at finitely many isolated points, with the contour taken anticlockwise"
-    basis: unverified
+    basis: cauchy1826
     status: attested
   - id: c2
     text: "for a simple pole the residue is found by multiplying by z minus a and taking the limit"
     kind: theorem
     scope: "for a pole of order m, differentiate m minus one times, divide by the factorial of m minus one, then take the limit"
-    basis: unverified
+    basis: cauchy1826
     status: attested
   - id: c3
     text: "only the coefficient of the reciprocal power survives integration around a loop"
     kind: theorem
     scope: "every other integer power of z minus a integrates to zero around a small circle"
-    basis: unverified
+    basis: cauchy1826
     status: attested
   - id: c4
     text: "the contour integral counts the total strength of the singularities enclosed, as the flux of a field counts the charge inside"
@@ -52,7 +52,7 @@ claims:
     text: "real integrals with no elementary antiderivative can be evaluated by closing a contour and adding residues"
     kind: theorem
     scope: "rational functions of sine and cosine over a full period, and rational functions over the whole real line"
-    basis: unverified
+    basis: cauchy1826
     status: attested
 
 facets:

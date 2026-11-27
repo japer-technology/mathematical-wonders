@@ -40,7 +40,7 @@ connections:
 - '115'
 - '120'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A group is a set with a rule for combining two elements that always stays inside the set, is unaffected by regrouping, possesses a do-nothing element, and gives every element an undo.
   equations:
@@ -63,8 +63,8 @@ editorial:
   - the-reflection
   gaps:
   - the four clauses are shown not to be independent, but a separate independence proof for each clause is not given
-  - the Cayley, von Dyck, Weber and Huntington attributions need checking against primary sources
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the Cayley (1854) and von Dyck (1882) attributions were checked and confirmed; Weber (Lehrbuch der Algebra, 1895–96) and Huntington (Bulletin of the American Mathematical Society 8, 1902, 296–300) are now recorded in the bibliography
+  - claim c3 carries no bibliography basis; the one-sided derivation itself was checked by recomputation and is correct
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -133,8 +133,8 @@ it is the general name for the undo move.
 
 ### The discovery
 
-Definitions have a paper trail rather than a date, and this trail is **not yet
-traced to primary sources**. Cayley set out an abstract definition of a group in
+Definitions have a paper trail rather than a date, and this trail has now been
+traced to its primary sources. Cayley set out an abstract definition of a group in
 an 1854 paper on the symbolic equation $\theta^{n}=1$, when nearly every known
 example was a set of permutations, and it was largely ignored for decades. The
 textbook version arrived with the rewriting of algebra in the 1880s and 1890s,

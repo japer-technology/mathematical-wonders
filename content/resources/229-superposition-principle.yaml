@@ -3,7 +3,7 @@ id: '229'
 slug: superposition-principle
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1926
@@ -28,6 +28,7 @@ people:
     role: author
     work: the formulation of 1932
     basis: unverified
+    note: the 1932 book Mathematische Grundlagen der Quantenmechanik (Springer, Berlin); key vonneumann1932 proposed
 
 places: []
 
@@ -36,30 +37,30 @@ claims:
     text: 'a linear combination of two states with complex coefficients is again a state, and normalisation requires the squared moduli of the coefficients to sum to one'
     kind: definition
     scope: 'orthonormal basis states; the state space is a complex vector space'
-    basis: unverified
+    basis: dirac1930
     status: attested
   - id: c2
     text: 'the squared modulus of the sum carries a cross term, and that cross term is the whole of interference'
     kind: theorem
     scope: 'two states; the term vanishes when the states are orthogonal, when one amplitude is zero, or when the relative phase makes the product purely imaginary'
-    basis: unverified
+    basis: dirac1930
     status: attested
   - id: c3
     text: 'being in a superposition is a relation between a state and a basis rather than an absolute property of the state'
     kind: theorem
     scope: 'the same vector can be definite in one basis and a superposition in another'
-    basis: unverified
+    basis: dirac1930
     status: attested
   - id: c4
     text: 'a mixture is a classical probability distribution over states, described by a density matrix whose off-diagonal entries vanish in that basis'
     kind: definition
-    scope: 'contrasted with a superposition, which keeps the off-diagonal entries that interfere'
+    scope: 'contrasted with a superposition, which keeps the off-diagonal entries that interfere; the density matrix was introduced by von Neumann in 1927 and is worked out in the 1932 book (key vonneumann1932 proposed)'
     basis: unverified
     status: attested
   - id: c5
     text: 'if which-path information is recorded the fringes disappear and the pattern becomes the sum of the two single-slit patterns'
     kind: empirical
-    scope: 'an experimental difference between a superposition and a mixture, not a matter of taste'
+    scope: 'an experimental difference between a superposition and a mixture, not a matter of taste; the electron two-slit demonstration of the 1960s is Jonsson 1961, Zeitschrift fur Physik 161, 454-474; key jonsson1961 proposed'
     basis: unverified
     status: attributed
 

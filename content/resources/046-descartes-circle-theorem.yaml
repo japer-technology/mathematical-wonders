@@ -67,7 +67,7 @@ claims:
     text: every planar graph is the tangency graph of some circle packing
     kind: theorem
     scope: Koebe's theorem, as the entry states it
-    basis: unverified
+    basis: koebe1907
     status: attested
 
 facets:

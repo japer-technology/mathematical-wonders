@@ -43,7 +43,7 @@ connections:
   - '162'
   - '175'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: H of X equals minus the sum, over every outcome x, of the probability of x multiplied by the base-two logarithm of that probability.
   equations:
@@ -69,10 +69,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 paper, Hartley’s earlier proposal and the naming of the quantity await a check against the recorded works before this account can be treated as final
-  - the claim that Shannon’s requirements determine the formula needs an independent check against the appendix in which he argues it
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
-  - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the yes-no question reading (c2) is not in the 1948 paper and is now recorded in the bibliography as coverthomas2006
+    - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
   - history
@@ -116,8 +114,9 @@ may be negative and does not measure the same thing.
 Each term $-\log_2 p(x)$ is the number of yes-or-no questions needed to
 identify an outcome of probability $p$ when the questions are asked in the best
 possible order. An outcome of probability $1/2$ costs one question; probability
-$1/8$ costs three. Entropy averages those costs, so it is the smallest expected
-number of questions that names the outcome.
+$1/8$ costs three. Entropy averages those costs, and the coding theorem places
+the optimal expected number of questions between $H$ and $H+1$; $H$ itself is
+attained in the limit when outcomes are named in long blocks.
 
 That explains the extremes. A certain outcome has entropy zero, because no
 question is needed. A uniform distribution over $n$ outcomes has entropy

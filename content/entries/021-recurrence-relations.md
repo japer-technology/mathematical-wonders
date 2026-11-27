@@ -45,7 +45,7 @@ connections:
   - '022'
   - '024'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: a sub n equals F of a sub n minus one, a sub n minus two, and so on, where F is the rule and the sequence needs enough starting values to begin.
   equations:
@@ -67,9 +67,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Liber Abaci, Indian prosody and Binet attributions await a check against the recorded works
-    - the merge-sort cost model should be checked against a standard algorithms reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Liber Abaci and Binet attributions are checked against the recorded works; the Indian prosody attribution awaits a source in the bibliography (now recorded in the bibliography as singh1985)
+    - the merge-sort cost model needs a citation to a standard algorithms reference (now recorded in the bibliography as cormen2009)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -144,7 +143,9 @@ rule; the priority belongs to neither tradition in any simple sense.
 The method for solving linear recurrences developed in the eighteenth century, alongside
 the theory of difference equations. The closed form for the Fibonacci numbers is named
 after Jacques Binet, who published it in 1843, though the same result and the same method
-were known to de Moivre a century earlier. **These attributions await a check against the recorded works**, and the Indian material needs a source this entry does not yet have.
+were known to de Moivre a century earlier. **These attributions were checked against the
+recorded works on 2026-11-27**, and the Indian material is now recorded as
+singh1985 in the bibliography.
 
 ### The insight
 

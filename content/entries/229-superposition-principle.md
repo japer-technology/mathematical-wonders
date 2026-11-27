@@ -47,7 +47,7 @@ connections:
   - '228'
   - '232'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A quantum state can be formed by adding a complex multiple of one state to a complex multiple of another, and the result is again a possible state.
   equations:
@@ -71,7 +71,8 @@ editorial:
   gaps:
     - the claim that superposition entered as a corollary of linearity rather than as a separate postulate needs a history-of-physics source
     - the two-slit numbers are illustrative and are not tied to a specific published experiment
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1960s electron two-slit demonstrations have been checked against Jonsson 1961 (Zeitschrift fur Physik 161, 454-474), which is now recorded in the bibliography (key jonsson1961)
+    - the density-matrix account of mixtures is attributed to von Neumann's 1932 book, which is now recorded in the bibliography (key vonneumann1932)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

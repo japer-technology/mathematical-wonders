@@ -50,7 +50,7 @@ connections:
   - '049'
   - '061'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The integral from a to b of f of x equals the limit, as the subintervals shrink, of the sum of f at a sample point in each subinterval multiplied by the width of that subinterval.
   equations:
@@ -74,9 +74,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the dates of Cauchy’s 1823 Résumé, Riemann’s 1854 lecture and its 1867 publication, and Darboux’s 1875 memoir await a check against the recorded works
-  - the claim that Riemann integrability is not closed under pointwise limits needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the dates of Cauchy’s 1823 Résumé, Riemann’s 1854 lecture and its 1867 publication, and Darboux’s 1875 memoir are now checked against cauchy1823, riemann1867 and darboux1875
+  - claim c5, the failure of closure under pointwise limits, was rechecked in this pass and is correct; it lacks a bibliography source, now recorded in the bibliography as bartle2011
+  - claims c1, c3 and c4 now rest on spivak1994 and claim c2 on darboux1875
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -210,8 +210,9 @@ The second is a limit on the theory. Riemann’s class is closed under sums and
 products but not under pointwise limits. A sequence of integrable functions
 can converge everywhere to a function that is not integrable, and even when
 the limit is integrable the integrals need not converge to its integral. Thin
-spikes of height $n$ and width $1/n$ give the standard example: each integral
-is $1$, and the limit function is everywhere $0$.
+spikes of height $n$ and width $1/n$ anchored at a fixed endpoint give the
+standard example: each integral is $1$, the pointwise limit is $0$ except at
+the anchor point itself, and yet the integrals do not converge to $0$.
 
 That failure is what Lebesgue’s integral was built to repair.
 

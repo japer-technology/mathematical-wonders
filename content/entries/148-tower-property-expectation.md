@@ -44,7 +44,7 @@ connections:
   - '154'
   - '156'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The expectation of the conditional expectation of X given Y equals the expectation of X.
   equations:
@@ -70,10 +70,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the account of Kolmogorov’s definition of conditional expectation through the Radon–Nikodym theorem needs checking against the 1933 text
-    - the role of Doob’s 1940s papers in establishing the tower property as a standard tool awaits a check against the recorded works
-    - an independent probability review is required for the projection argument in the insight section
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1940s Doob papers themselves are not recorded in the bibliography - only doob1953 is
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

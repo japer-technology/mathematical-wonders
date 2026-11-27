@@ -42,7 +42,7 @@ connections:
   - '160'
   - '161'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: For a convex function phi, phi applied to the expectation of X is at most the expectation of phi applied to X.
   equations:
@@ -68,9 +68,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the equality conditions are stated informally and need a measure-theoretic check, including the case where the expectation is infinite
-    - the 1906 date and the journal for Jensen’s paper rest on a secondary account that is not yet recorded as a bibliography entry
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the supporting-line proof (c2), the second-order gap (c3) and the equality conditions (c4) are now supported by blitzsteinhwang2019 in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

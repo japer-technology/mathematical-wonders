@@ -3,7 +3,7 @@ id: '236'
 slug: feynman-path-integral
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1933
@@ -33,36 +33,36 @@ claims:
     text: 'the amplitude for a particle to travel between two points is the sum over all paths of e to the power i times the action of the path divided by h bar'
     kind: definition
     scope: 'a formal object until a measure is supplied; the probability is the squared modulus of the amplitude'
-    basis: unverified
+    basis: feynman1948
     status: attested
   - id: c2
     text: 'every path passes through exactly one position at an intermediate time, so the propagator composes as an integral over that position of the two half propagators'
     kind: theorem
     scope: 'the composition property, which is also the semigroup property of quantum evolution'
-    basis: unverified
+    basis: feynman1948
     status: attested
   - id: c3
     text: 'differentiating the composition property with respect to time gives the Schrodinger equation'
     kind: theorem
     scope: 'the path integral is the equation written as a convolution of infinitesimal kernels'
-    basis: unverified
+    basis: feynman1948
     status: attested
   - id: c4
     text: 'the stationary-phase approximation reproduces classical mechanics, because far from the classical path the phase winds through many turns and the contributions cancel'
     kind: model
     scope: 'an approximation; the contributing bundle of paths has width of order the square root of h bar'
-    basis: unverified
+    basis: feynman1948
     status: attested
   - id: c5
     text: 'the exact kernel for a free particle is the square root of m over two pi i h bar T times the exponential of i m times the displacement squared over two h bar T'
     kind: theorem
     scope: 'a free particle of mass m; the time-slicing construction reproduces it in one step'
-    basis: unverified
+    basis: feynman1948
     status: attested
   - id: c6
     text: 'continuing to imaginary time turns the weight into a positive weight, and the path integral becomes the partition function of a statistical system'
     kind: theorem
-    scope: 't replaced by minus i tau, which gives the Euclidean action'
+    scope: 't replaced by minus i tau, which gives the Euclidean action; checked against Feynman and Hibbs 1965, chapter 10, which evaluates the partition function as a path integral; key feynmanhibbs1965 proposed'
     basis: unverified
     status: attested
 

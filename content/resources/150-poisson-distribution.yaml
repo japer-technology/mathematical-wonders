@@ -32,13 +32,13 @@ claims:
     text: the probability of a count k is e to the power minus lambda, times lambda to the power k, divided by k factorial
     kind: definition
     scope: counts on the non-negative integers, with lambda the expected count in the interval
-    basis: unverified
+    basis: poisson1837
     status: attested
   - id: c2
     text: the Poisson law is the limit of the binomial when the opportunities multiply without bound while the chance at each shrinks and the product stays fixed
     kind: theorem
     scope: fixed k as the number of trials grows and the product of trials and probability is held at lambda
-    basis: unverified
+    basis: poisson1837
     status: attested
   - id: c3
     text: the mean and the variance both equal lambda, so a dataset whose variance sits well above its mean is overdispersed

@@ -32,31 +32,31 @@ claims:
     text: the difference between two solutions grows approximately as the exponential of the exponent times time
     kind: definition
     scope: an asymptotic law for an infinitesimal difference, while the linearisation still holds
-    basis: unverified
+    basis: strogatz2015
     status: attested
   - id: c2
     text: for a one-dimensional map the exponent is the average of the logarithm of the absolute derivative along the orbit
     kind: definition
     scope: a limit over many iterations, which makes it a time average of logarithmic stretching factors
-    basis: unverified
+    basis: strogatz2015
     status: attested
   - id: c3
     text: at a growth parameter of four the logistic map has exponent log two, exactly, by conjugacy to the doubling map
     kind: theorem
     scope: the substitution x equals sine squared of pi theta turns the map into doubling modulo one
-    basis: unverified
+    basis: strogatz2015
     status: attested
   - id: c4
     text: a positive exponent fixes a forecast horizon, so an error of ten to the minus ten reaches unit size after about thirty-three iterations at the rate log two
     kind: theorem
     scope: the arithmetic of exponential growth, before the two orbits stop being close
-    basis: unverified
+    basis: strogatz2015
     status: attested
   - id: c5
     text: the exponent belongs to an invariant measure rather than to the equation alone, so coexisting attractors carry their own exponents
     kind: theorem
     scope: an ergodic measure, where the time average equals the space average
-    basis: unverified
+    basis: oseledets1968
     status: attested
   - id: c6
     text: the Lorenz system at its classical parameters has a largest exponent near zero point nine per unit time

@@ -38,7 +38,7 @@ connections:
   - '069'
   - '167'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The cosine of a plus b equals cosine a times cosine b minus sine a times sine b, so the cosine of a combined rotation is built from the cosines and sines of the two rotations.
   equations:
@@ -63,9 +63,9 @@ editorial:
     - the-reflection
   gaps:
     - the route from chord tables to the modern function form needs a historian's check before the discovery section leaves draft
-    - the attribution of the first published sine and cosine addition rules is deliberately left vague and awaits a check against the sources the entry names
+    - the attribution of the first published sine and cosine addition rules awaits a check against the sources the entry names; the Ptolemy and Euler ends are now verified against ptolemy1984 and euler1748
     - the claim about amplitude-modulation sidebands should be confirmed against a radio-engineering source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c2 and c5, the rotation-matrix reading and the single-sinusoid rewriting, lack bibliography sources
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

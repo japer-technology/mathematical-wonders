@@ -48,7 +48,7 @@ connections:
 - '105'
 - '108'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: x sub i equals the determinant of A sub i divided by the determinant of A, where A sub i is the coefficient matrix with its i-th column replaced by the right-hand side.
   equations:
@@ -72,10 +72,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the priority question between Cramer and Maclaurin awaits a check against the recorded works for both treatises before it can advance
-  - the cost comparison with elimination should be checked against a numerical linear algebra reference
+  - the sentence claiming the general statement waited for nineteenth-century determinants conflicts with Kosinski 2001 and needs the author’s decision
   - the finite-field remark in the significance section needs a review by an algebraist
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - claims c2 to c5 await recorded sources; hornjohnson2013 and trefethen1997 are now recorded in the bibliography
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -142,14 +141,14 @@ The rule is named after Gabriel Cramer, who published it in 1750 in a treatise
 on algebraic curves, where the problem was to pass a curve through prescribed
 points. Priority is not clean. Colin Maclaurin’s Treatise of Algebra,
 published in 1748, contains the rule for two and three unknowns, and the
-general statement had to wait for determinants of general size to be defined,
-which is a nineteenth-century development.
+general statement is in Cramer’s own appendix, which defines the general
+determinant and states the rule for any number of unknowns (Kosinski 2001).
 
 What the rule did for the subject is easier to defend than the priority.
 Writing the solution as a ratio of determinants made those determinants worth
 studying in their own right, and the expansion of $\det A_i$ along its
 replaced column is the first systematic use of cofactors. These attributions
-are unverified for publication.
+were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

@@ -47,7 +47,7 @@ connections:
   - '145'
   - '103'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability of finding a particle at a point equals the squared magnitude of its wave function at that point.
   equations:
@@ -69,9 +69,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Born’s 1926 paper and the exact wording of the statistical interpretation need primary-source checking
-    - the claim that Gleason’s theorem forces the Born form in dimension three and above needs a mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the bibliographic details of Born's 1926 paper are verified, but the exact wording of the footnote that introduced the statistical interpretation still needs the primary text
+    - Gleason's theorem has been checked against the 1957 paper (Journal of Mathematics and Mechanics 6, 885-893), which is now recorded in the bibliography (key gleason1957)
+    - the entry's account of Gleason's theorem needs a mathematical review
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

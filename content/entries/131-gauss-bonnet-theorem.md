@@ -52,7 +52,7 @@ connections:
 - '130'
 - '141'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The total of Gaussian curvature over a surface, plus the turning of its
     boundary measured within the surface, equals two pi times the Euler characteristic.
@@ -79,10 +79,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the attribution of the geodesic-triangle case to Gauss and of the boundary extension to Bonnet await a check against the recorded works
-  - the derivation of the defect identity from a triangulation is a sketch and needs a reviewer to check the cancellation
-  - the curvature formula for the standard torus is quoted without deriving it from the metric
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the attribution of the geodesic-triangle case to Gauss (Disquisitiones generales, 1827) and of the boundary extension to Bonnet (1848) was checked against the recorded works and confirmed
+  - the curvature formula for the standard torus is quoted without deriving it from the metric; the formula itself was checked and is correct
+  - claims c1 and c5 carry no bibliography basis; dyck1888 and docarmo1976 are now recorded in the bibliography
+  - the corner terms of the triangulation derivation are implicit rather than written out; the derivation itself was checked and the cancellation is correct
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -156,9 +156,9 @@ curvature, on a special region.
 Bonnet extended the account to a boundary curve that is not geodesic, which is
 where the geodesic curvature term enters. The global version, with $\chi$ on
 the right, required the nineteenth century’s slow clarification of what a
-surface is and when two count as the same. **The attributions and dates in
-that sequence await a check against the recorded works**; the theorem’s internal logic does
-not depend on them.
+surface is and when two count as the same. The attributions and dates in that
+sequence were checked against the recorded works on 2026-11-27; the theorem’s
+internal logic does not depend on them.
 
 ### The insight
 

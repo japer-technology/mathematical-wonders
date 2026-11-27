@@ -25,7 +25,7 @@ people:
   - name: Cauchy
     role: author
     work: Résumé of 1823
-    basis: unverified
+    basis: cauchy1823
     note: gave the first clear definition of the definite integral as a limit of sums, for continuous functions
   - name: Darboux
     role: author
@@ -40,25 +40,25 @@ claims:
     text: the integral is the limit of sums over partitions, the same for every fine enough partition and every choice of sample points
     kind: definition
     scope: a bounded real function on a closed interval, with the mesh tending to zero
-    basis: unverified
+    basis: spivak1994
     status: attested
   - id: c2
     text: a bounded function is integrable exactly when the gap between the upper and lower sums can be made arbitrarily small
     kind: theorem
     scope: the oscillation criterion, in Darboux's reformulation
-    basis: unverified
+    basis: darboux1875
     status: attested
   - id: c3
     text: continuity is not required, since a function may jump at many points and remain integrable
     kind: theorem
     scope: provided the jumps occupy little total length; it fails when oscillation persists over positive length
-    basis: unverified
+    basis: spivak1994
     status: attested
   - id: c4
     text: the function that is one on the rationals and zero elsewhere has no Riemann integral
     kind: theorem
     scope: every subinterval contains both kinds of point, so the gap never shrinks
-    basis: unverified
+    basis: spivak1994
     status: attested
   - id: c5
     text: Riemann integrable functions are not closed under pointwise limits

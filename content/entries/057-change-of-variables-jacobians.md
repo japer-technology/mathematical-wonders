@@ -46,7 +46,7 @@ connections:
   - '145'
   - '062'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A small volume element in the new coordinates becomes, in the old coordinates, that volume multiplied by the absolute value of the determinant of the derivative matrix.
   equations:
@@ -72,9 +72,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date of Jacobi’s memoir on functional determinants and the earlier use of substitutions in Euler’s calculus texts await a check against the recorded works
-  - the claim that the absolute value records orientation needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the date of Jacobi’s memoir is now checked against jacobi1841; the earlier use of substitutions in Euler’s calculus texts is now recorded in the bibliography as euler1768calc
+  - claim c4 now rests on billingsley1995; claims c1, c2, c3 and c5 lack a multivariable-calculus source, now recorded in the bibliography as marsden2012
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

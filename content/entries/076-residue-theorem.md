@@ -48,8 +48,9 @@ connections:
   - '073'
   - '071'
   - '077'
-sources: []
-status: draft
+sources:
+  - cauchy1826
+status: editorial-review
 accessibility:
   spoken: The integral of f of z around a closed contour equals two pi i times the sum of the residues of f at the singularities that lie inside the contour.
   equations:
@@ -76,7 +77,7 @@ editorial:
     - the Laurent expansion is used without being derived from the integral formula
     - the deformation argument is described geometrically and needs a formal proof for contours that wind more than once
     - the residue formula for a pole of order m is stated without proof
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the dating of the residue calculus rests on cauchy1826, whose details remain unchecked in references.bib; the full residue theorem also appears in Cauchy's second Turin memoir of November 1831, now recorded in references.bib
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

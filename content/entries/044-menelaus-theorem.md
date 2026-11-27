@@ -39,7 +39,7 @@ connections:
   - '042'
   - '035'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Three points on the three sidelines of a triangle are collinear exactly when the product of their directed side ratios equals minus one.
   equations:
@@ -62,9 +62,8 @@ editorial:
     - the-reflection
   gaps:
     - the relation between the planar and spherical forms in Menelaus's own text needs a source checked against the Greek or Arabic tradition
-    - the sign convention used for directed ratios should be reviewed by a geometer
     - the computational statement about determinant tests is asserted in outline and needs a reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1 and c4 now rest on hartshorne2000 and menelaus1758; claims c2, c3 and c5 lack bibliography sources
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

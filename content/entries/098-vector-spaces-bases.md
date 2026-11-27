@@ -46,7 +46,7 @@ connections:
   - '099'
   - '104'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every vector in a finite-dimensional space equals a sum of scalar multiples of the chosen basis vectors, and those scalars are its coordinates in that basis.
   equations:
@@ -70,9 +70,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the axiomatic definition to Grassmann, Peano and their successors needs primary-source checking
-    - the Hamel basis example needs its recorded source checked before it is treated as settled
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the axiomatic-definition attribution is confirmed by secondary sources, but the primary texts of Grassmann 1844 and Peano 1888 remain unconsulted
+    - claims c1 to c4 await recorded sources; axler2015 is now recorded in the bibliography
+    - claim c5 and the Hamel entry now have hamel1905 recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

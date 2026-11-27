@@ -53,8 +53,9 @@ connections:
   - '081'
   - '090'
   - '006'
-sources: []
-status: draft
+sources:
+  - dirichlet1837
+status: editorial-review
 accessibility:
   spoken: If a and d have no common factor greater than one, then the numbers a, a plus d, a plus two d, and so on, contain infinitely many prime numbers.
   equations:
@@ -78,10 +79,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1837 date and the description of Dirichlet’s introduction of characters rest on secondary sources recorded in research/references.bib (added 2026-11-27)
-    - the statement that the case of modulus four can be settled elementarily needs checking against a standard textbook treatment
-    - the prime counts modulo four at each range should be recomputed independently of the script used here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the elementary modulus-four arguments were checked step by step in the verification wave; a printed textbook treatment is still wanted as a citation
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

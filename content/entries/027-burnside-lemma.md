@@ -43,7 +43,7 @@ connections:
   - '114'
   - '116'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The number of distinct arrangements equals the average, taken over all symmetries, of the number of arrangements that each symmetry leaves unchanged.
   equations:
@@ -65,9 +65,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Burnside, Frobenius and Cauchy attributions need primary-source checking
+  - the Burnside, Frobenius and Cauchy attributions are checked against the secondary literature; the Cauchy 1845 memoir remains outside the bibliography (now recorded in the bibliography as cauchy1845)
   - the conjugation action that yields the class count is described but not worked through
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

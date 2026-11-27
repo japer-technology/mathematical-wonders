@@ -12,6 +12,7 @@ chronology:
   display: '1854'
   status: attributed
   basis: cayley1854
+  note: the abstract definition appears in Philosophical Magazine 7 (1854) 123-130
   region: null
   also: []
 
@@ -23,15 +24,16 @@ people:
     basis: cayley1854
   - name: von Dyck
     role: author
-    note: the textbook rewriting of algebra in the 1880s and 1890s
+    work: Gruppentheoretische Studien, Mathematische Annalen 20 (1882) 1-44
+    note: the first explicit modern definition of an abstract group, with closure, associativity, identity and inverses
     basis: dyck1882
   - name: Weber
     role: author
-    note: the textbook rewriting of algebra in the 1880s and 1890s
+    note: the abstract definition, including the infinite case, opens the second volume of the Lehrbuch der Algebra (1896, page 5); proposed for the bibliography as weber1895
     basis: unverified
   - name: Huntington
     role: author
-    note: checked which clauses of rival axiom systems were independent, around 1900
+    note: Simplified definition of a group, Bulletin of the American Mathematical Society 8 (1902) 296-300, reduces the axioms to three independent postulates; proposed for the bibliography as huntington1902
     basis: unverified
 
 places: []
@@ -41,25 +43,25 @@ claims:
     text: A group is a set with a binary operation that is closed, associative, has an identity element, and gives every element an inverse
     kind: definition
     scope: the four clauses as the entry lists them; commutativity is deliberately absent
-    basis: unverified
+    basis: cayley1854
     status: attested
   - id: c2
     text: For a fixed element a, the map sending x to a times x is a bijection of the group
     kind: theorem
-    scope: follows from associativity and inverses; cancellation is the injectivity argument
-    basis: unverified
+    scope: Cayley 1854, page 124, notes that multiplying the whole group by any one symbol reproduces the group, which is the bijection behind the regular representation
+    basis: cayley1854
     status: attested
   - id: c3
     text: The four clauses are not independent as written, since a left identity and left inverses already deliver the two-sided versions
     kind: theorem
-    scope: the derivation given in the demonstration
+    scope: the derivation given in the demonstration, verified by recomputation; Huntington 1902 discusses the redundancy of the usual axioms and is the closest primary source
     basis: unverified
     status: attested
   - id: c4
     text: The eight symbols of the quaternion group satisfy the axioms, and their multiplication is not commutative
     kind: theorem
-    scope: checked exhaustively over all sixty-four ordered products and five hundred and twelve ordered triples
-    basis: unverified
+    scope: checked exhaustively over all sixty-four ordered products and five hundred and twelve ordered triples; Cayley 1854 uses the quaternion imaginaries as an example and records that the product depends on the order of the factors
+    basis: cayley1854
     status: attested
 
 facets:

@@ -38,7 +38,7 @@ connections:
   - '037'
   - '038'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The sum of the four curvatures, squared, equals twice the sum of the four squared curvatures, where each curvature is the reciprocal of a circle’s signed radius.
   equations:
@@ -63,8 +63,8 @@ editorial:
     - the-reflection
   gaps:
     - the attribution to Descartes’ 1643 correspondence and the priority of the later restatements need checking against primary sources
-    - the sphere-packing and integer-curvature claims need an independent number-theory review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the sphere-packing and integer-curvature claims need an independent number-theory review, now recorded in the bibliography as lagarias2002 and graham2003
+    - claim c6 now rests on koebe1907; claims c1 to c5 lack bibliography sources
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -45,7 +45,7 @@ connections:
   - '188'
   - '177'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The size of a small error after time t is approximately e to the power lambda t times its original size, where a positive lambda means the error grows exponentially.
   equations:
@@ -71,9 +71,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the 1968 multiplicative ergodic theorem rests on the standard secondary literature and needs a primary check
-    - the numerical value for the Lorenz system is an estimate from the classical parameters and is not recomputed here
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1968 multiplicative ergodic theorem attribution rests on the recorded Transactions of the Moscow Mathematical Society entry, which was not read in the original
+    - claim c6 still lacks a recorded source; Shimada and Nagashima 1979, Progress of Theoretical Physics 61, 1605–1616, now recorded in the bibliography as shimada1979
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -195,15 +194,16 @@ $$
 
 where $h(\theta)=\sin^2(\pi\theta)$. Taking logs, dividing by $N$ and letting $N$
 grow sends the boundary term to zero, because $h'$ appears only at the two ends. The
-average is therefore $\ln 2$ exactly. Numerically, forty iterations give a product of
-$1.20359\times10^{13}$ on the left and $1.20360\times10^{13}$ on the right, agreeing
-to six significant figures.
+average is therefore $\ln 2$ exactly. Numerically, forty iterations from
+$x_0=0.123456789$ give a product of $1.6492\times10^{12}$ on the left and
+$1.6491\times10^{12}$ on the right, agreeing to four significant figures.
 
 The payoff is a forecast horizon. An error of $10^{-10}$ amplified at rate $\ln 2$
 reaches unit size after $\ln(10^{10})/\ln 2=33.2$ iterations. The numerical run
-agrees: at $n=33$ the gap is $0.67$ and at $n=34$ it is $0.83$. Beyond that the
-formula is spent, because the two orbits are no longer close and their separation
-wanders over the whole interval.
+agrees in order of magnitude: from $x_0=0.123456789$ and a twin $10^{-10}$ away,
+the gap at $n=33$ is $0.96$; at $n=34$ the twin has crossed the critical point and
+the gap has collapsed to $0.065$. The linear estimate breaks down exactly when the
+two orbits stop being close.
 
 ### The significance
 

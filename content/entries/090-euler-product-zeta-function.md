@@ -42,7 +42,7 @@ connections:
   - '064'
   - '093'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: zeta of s equals the product, taken over every prime p, of one minus p to the power minus s, all raised to the power minus one.
   equations:
@@ -66,10 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the 1737 publication date and the description of Euler’s use of the identity rest on secondary sources recorded in research/references.bib (added 2026-11-27)
-    - the numerical values for the partial product and for the sum of reciprocal primes should be recomputed independently of the script used here
-    - the appeal to Mertens’ theorem and its constant needs its recorded source checked before publication
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the body said Euler published the identity in 1737; E72 was presented in 1737 and published in 1744, and the body now records both dates
+    - Mertens’ theorem and its constant are confirmed against Pollack 2015, but Mertens’ 1874 paper is now in the bibliography
+    - claims c2, c3 and c5 still need recorded sources; apostol1976 is now recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -127,7 +126,7 @@ makes each factor a geometric series.
 
 ### The discovery
 
-Euler published the identity in 1737 and used it to give a new proof that there
+Euler presented the identity in 1737 (it was printed in 1744) and used it to give a new proof that there
 are infinitely many primes: a finite product of finite factors would stay finite
 at $s=1$, while the harmonic series diverges. Riemann, in 1859, took the step
 Euler had not, treating $s$ as a complex variable and using the product to

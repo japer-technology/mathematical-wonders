@@ -42,7 +42,7 @@ connections:
   - '191'
   - '189'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Delta, the ratio of successive gaps between period doublings, is approximately four point six six nine two zero one six, and the digits continue without terminating.
   equations:
@@ -66,9 +66,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the delta values and the comparison between the logistic and sine cascades were computed here, but the claims about convecting helium await a check against the recorded works
-    - the status of Lanford’s proof and the exact scope of Feigenbaum’s 1978 result need primary checks
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the logistic and sine cascade figures were recomputed and match the entry; the convecting-helium ratio claim was corrected on 2026-11-27 to the literature values (mercury 4.4 plus or minus 0.1 in Libchaber, Laroche and Fauve 1982; liquid helium about 3.5 from four doublings)
+    - Lanford’s 1982 proof and the scope of Feigenbaum’s 1978 result are recorded in the bibliography with titles matching the account, though neither paper was read in full
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -196,8 +195,11 @@ four digits, which is why the constant was found numerically before it was expla
 The constant turns a qualitative observation into a test. An experimenter who sees a
 period-doubling sequence can measure three bifurcation parameters, compute two ratios
 and decide whether the system is in the quadratic class without knowing its equations.
-Measurements on convecting helium in the early 1980s were reported to give ratios near
-$4.67$, the kind of check that numerical constants rarely receive.
+Measurements on convecting mercury in the early 1980s gave $4.4\pm0.1$
+(Libchaber, Laroche and Fauve 1982); an earlier liquid-helium experiment
+yielded about $3.5$ from four doublings. Neither experiment pins $\delta$ to
+its numerical value, but both are consistent with universality within
+experimental error.
 
 The second consequence is predictive inside the mathematics. Two doublings are enough
 to extrapolate the accumulation point, because the gaps fall in a geometric sequence

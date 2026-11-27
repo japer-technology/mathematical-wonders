@@ -38,8 +38,10 @@ connections:
   - '062'
   - '161'
   - '244'
-sources: []
-status: draft
+sources:
+  - stirling1730
+  - demoivre1730
+status: editorial-review
 accessibility:
   spoken: n factorial is asymptotic to the square root of two pi n, multiplied by n divided by e, all raised to the power n.
   equations:
@@ -63,10 +65,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dates and publication details of De Moivre’s and Stirling’s treatises need primary sources before the priority discussion can be published
-    - the claim that the constant cannot be reached by Euler–Maclaurin is stated as a sketch and needs a review by an analyst
+    - publication details of the 1730 treatises are checked against a secondary account (Gélinas, arXiv 1701.06689); page-level details in references.bib remain unchecked
+    - the Euler–Maclaurin sketch was checked in the verification wave, which confirms the constant C is genuinely undetermined by the summation; an author-level mathematical review is still not recorded
     - the entropy connection states the multinomial-to-entropy step without deriving the normalisation
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the discovery paragraph attributes the square root of two pi to De Moivre, while the sources credit the factorial constant to Stirling with De Moivre’s own acknowledgment; the body needs the author's attention
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -135,14 +137,18 @@ this reading.
 
 Abraham De Moivre got there first, in the 1730s, while approximating the middle
 binomial coefficient and looking for the constant that makes the normal
-approximation come out right; the $\sqrt{2\pi}$ is his. James Stirling, in the
-Methodus Differentialis of 1730, proved the asymptotic form for $n!$, and the
-name attached itself to him. The priority is not in serious dispute, which is
-why the formula is sometimes called De Moivre–Stirling.
+approximation come out right. The constant itself is Stirling’s: he proved the
+series with the explicit constant $\sqrt{2\pi}$ in the
+Methodus Differentialis of 1730 (Proposition XXIII, via Wallis’s product), and
+De Moivre’s Miscellanea analytica of the same year credits Stirling with the
+series and the constant. The name attached itself to Stirling. The priority is
+not in serious dispute, which is why the formula is sometimes called
+De Moivre–Stirling.
 
 The constant has a second life: it is the normalising constant of the normal
 density, and De Moivre met it in exactly that form, as the limit of a sum of
-binomial probabilities. The publication details of the two treatises await a check against the recorded works.
+binomial probabilities. The publication details of the two treatises were
+checked against the recorded works on 2026-11-27.
 
 ### The insight
 

@@ -43,7 +43,7 @@ connections:
   - '021'
   - '024'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A of x equals the sum of a sub n times x to the power n, over all non-negative integers n.
   equations:
@@ -65,9 +65,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the Euler, Laplace and Flajolet–Sedgewick attributions await a check against the recorded works, including the 1748 and 1812 publication details
-    - the partition asymptotic and the value of p of 100 should be checked against a reference
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Euler 1748 and Laplace 1812 attributions are checked against the recorded works; the Flajolet–Sedgewick 2009 book remains outside the bibliography (now recorded in the bibliography as flajolet2009)
+    - p of 100 equal to 190569292 was verified by direct computation and the asymptotic estimate is within five per cent; a citable table source remains outside the bibliography (now recorded in the bibliography as hardyaramanujan1918)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -140,7 +139,8 @@ generating function $\prod_{k\ge1}(1-x^k)^{-1}$ appears as a tool for proving id
 about partitions. The name is Laplace’s, from the Théorie analytique des probabilités of
 1812, where generating functions organise sums of independent random variables.
 
-**These dates await a check against the recorded works**, and so does the claim about the naming. The
+**These dates were checked against the recorded works on 2026-11-27**, and so
+was the claim about the naming. The
 twentieth century added the formal theory and the asymptotic machinery; Flajolet and
 Sedgewick’s analytic combinatorics, published as a book in 2009, turned the correspondence
 between combinatorial constructions and series operations into a systematic method rather

@@ -33,31 +33,31 @@ claims:
     text: the expectation of the conditional expectation of a variable given another equals the unconditional expectation
     kind: theorem
     scope: an integrable variable and any conditioning variable, discrete, continuous or vector-valued
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c2
     text: conditional expectation is the best guess of the variable given the information, measured by squared error
     kind: theorem
     scope: the projection characterisation, as a statement about information rather than a formula for each case
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c3
     text: the variance of a variable splits into the expectation of the conditional variance plus the variance of the conditional mean
     kind: theorem
     scope: the companion identity for variance, checked on the two-stage uniform example
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c4
     text: the identity holds because the residual is orthogonal to every bounded function of the information, and orthogonality to the constant one gives mean zero
     kind: proof-sketch
     scope: the projection argument, taken as the definition of conditional expectation
-    basis: unverified
+    basis: billingsley1995
     status: attested
   - id: c5
     text: a process is a martingale when the conditional expectation of its next value, given everything observed, equals its present value
     kind: definition
     scope: the definition of a martingale, from which optional stopping and fair pricing follow
-    basis: unverified
+    basis: billingsley1995
     status: attested
 
 facets:

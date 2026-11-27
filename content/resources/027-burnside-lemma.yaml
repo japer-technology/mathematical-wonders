@@ -14,12 +14,12 @@ chronology:
   basis: burnside1897
   region: null
   also:
-    - first: 1840
+    - first: 1845
       who: Cauchy
       basis: unverified
       status: attributed
-      note: a version of the counting argument in the 1840s
-    - first: null
+      note: a version of the counting argument in his 1845 memoir, Comptes Rendus 21, 835-852
+    - first: 1887
       who: Frobenius
       basis: frobenius1887
       status: attributed
@@ -40,7 +40,7 @@ people:
     role: independent
     work: a version of the counting argument
     basis: unverified
-    note: in the 1840s
+    note: in 1845
 
 places: []
 
@@ -49,25 +49,25 @@ claims:
     text: the number of orbits equals the average, over the group, of the number of objects each element fixes
     kind: theorem
     scope: a finite group acting on a finite set; the hypotheses are finiteness and a genuine action
-    basis: unverified
+    basis: burnside1897
     status: attested
   - id: c2
     text: counting the pairs of a group element and an object it fixes by elements and by orbits gives the same total
     kind: theorem
     scope: the double count that proves the lemma; each orbit contributes the order of the group
-    basis: unverified
+    basis: burnside1897
     status: attested
   - id: c3
     text: an orbit is the set of objects that the group carries one object into, and the orbits partition the set
     kind: definition
     scope: the action of a finite group on a finite set
-    basis: unverified
+    basis: burnside1897
     status: attested
   - id: c4
     text: a cube with three colours has fifty-seven genuinely different colourings once rotations are identified
     kind: empirical
     scope: the twenty-four rotations acting on six faces; the average is exact, not rounded in either direction
-    basis: unverified
+    basis: polya1937
     status: attested
 
 facets:

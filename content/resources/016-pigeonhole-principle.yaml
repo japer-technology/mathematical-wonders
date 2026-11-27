@@ -24,7 +24,7 @@ chronology:
 people:
   - name: Dirichlet
     role: author
-    basis: unverified
+    basis: rittaud2014
     note: the principle is named after him, and the German name Schubfachprinzip still records the origin
 
 places: []
@@ -34,7 +34,7 @@ claims:
     text: if n plus one objects are placed in n boxes, at least one box contains at least two objects
     kind: theorem
     scope: finite collections; in set form, a function from a larger finite set to a smaller one takes some value twice
-    basis: unverified
+    basis: rittaud2014
     status: attested
   - id: c2
     text: the general form concludes that some value is taken at least m plus one times when the set is larger than m times the number of boxes

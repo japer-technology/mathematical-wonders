@@ -3,7 +3,7 @@ id: '216'
 slug: einstein-field-equations
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1915
@@ -36,31 +36,31 @@ claims:
   - id: c1
     text: the field equations equate the Einstein tensor plus the cosmological constant term to the stress-energy tensor, with the factor eight pi G over c to the fourth
     kind: definition
-    scope: a symmetric rank-two tensor equation, standing for ten equations for the metric; the connection is the Levi-Civita one
-    basis: unverified
+    scope: a symmetric rank-two tensor equation, standing for ten equations for the metric; the connection is the Levi-Civita one and the cosmological constant term was added by Einstein in 1917 (key einstein1917)
+    basis: einstein1915
     status: attested
   - id: c2
     text: the contracted Bianchi identity makes the left side divergence-free, so conservation of energy and momentum is a consistency condition rather than a separate law
     kind: theorem
     scope: an identity holding for any metric, not an assumption about matter
-    basis: unverified
+    basis: carroll2004
     status: attested
   - id: c3
     text: in a weak, static field with dust at rest the time-time component reduces to Poisson's equation, which fixes the coefficient
     kind: model
     scope: a weak field with the time-time metric coefficient written in terms of the Newtonian potential
-    basis: unverified
+    basis: einstein1916grundlage
     status: attested
   - id: c4
     text: ten equations with four identities leave six independent components, two of which describe the two polarisations of a gravitational wave
     kind: theorem
     scope: four components constrain the initial data and two propagate
-    basis: unverified
+    basis: einstein1918
     status: attested
   - id: c5
     text: binary pulsar timing, black hole shadows and the acoustic peaks in the microwave background are fits of measured data to solutions of this equation
     kind: empirical
-    scope: the comparison of observation with exact and numerical solutions, with the constant and the cosmological parameters as free numbers
+    scope: the comparison of observation with exact and numerical solutions, with the constant and the cosmological parameters as free numbers; the three observations are checked separately against Hulse and Taylor 1975 (key hulsetaylor1975), the Event Horizon Telescope 2019 (key eht2019) and Planck 2020 (key planck2020)
     basis: unverified
     status: attested
 

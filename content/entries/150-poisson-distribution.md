@@ -41,7 +41,7 @@ connections:
   - '151'
   - '063'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability that X equals k is e to the power minus lambda, times lambda to the power k, divided by k factorial.
   equations:
@@ -65,10 +65,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the context of Poisson’s 1837 book and the later naming by Bortkiewicz in 1898 await a check against the recorded works
     - the horse-kick dataset is cited as a standard illustration without its original table
-    - an independent probability review is required for the limit argument in the insight section
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the mean, variance and additivity properties (c3 and c4) and the numeric comparison (c5) are now supported by feller1968 (Feller volume one) in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

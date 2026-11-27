@@ -28,31 +28,31 @@ claims:
     text: the mutual information between two variables equals the entropy of the first plus the entropy of the second minus the entropy of the pair
     kind: theorem
     scope: discrete variables on finite or countable alphabets; the same formula holds for continuous variables with differential entropies
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c2
     text: mutual information is symmetric, so one variable tells you as much about the other as the reverse, even when the two live in different alphabets
     kind: theorem
     scope: the identity obtained by expanding the joint entropy by the chain rule and exchanging the roles of the two variables
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c3
     text: mutual information is zero exactly when the two variables are independent, and it is never negative
     kind: theorem
     scope: the joint distribution compared with the product of its marginals; the departure from a product is what the quantity measures
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c4
     text: the shared quantity cannot exceed either entropy, since knowing one variable cannot resolve more about the other than its own uncertainty allows
     kind: theorem
     scope: both bounds, from the same inequality that makes the quantity non-negative
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c5
     text: a system has perfect secrecy exactly when the mutual information between message and ciphertext is zero
     kind: definition
     scope: Shannon's definition of perfect secrecy in the 1949 paper on secrecy
-    basis: unverified
+    basis: shannon1949a
     status: attested
   - id: c6
     text: the plug-in estimate of mutual information from a finite sample is biased upward, so a positive value from a small table is weak evidence of dependence

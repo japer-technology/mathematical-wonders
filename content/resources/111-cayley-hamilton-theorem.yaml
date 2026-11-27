@@ -38,7 +38,7 @@ claims:
     text: the characteristic polynomial of a matrix, evaluated at the matrix, is the zero matrix
     kind: theorem
     scope: every square matrix over a commutative ring; no eigenvalues need exist
-    basis: unverified
+    basis: frobenius1878
     status: attested
   - id: c2
     text: the theorem is a statement about dimension, since the powers of the matrix must become dependent

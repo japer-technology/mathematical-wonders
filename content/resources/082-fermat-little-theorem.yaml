@@ -3,7 +3,7 @@ id: '082'
 slug: fermat-little-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1640
@@ -29,7 +29,7 @@ people:
     role: independent
     work: an equivalent argument left in manuscript
     basis: unverified
-    note: the entry says priority depends on what counts as publication
+    note: the entry says priority depends on what counts as publication; the manuscript proof is documented in Mahnke, Bibliotheca Mathematica 1912-13, not yet in references.bib
 
 places: []
 
@@ -38,13 +38,13 @@ claims:
     text: if p is prime and does not divide a, then a to the power p minus one is congruent to one modulo p
     kind: theorem
     scope: both hypotheses are needed; if p divides a the left side is zero and the congruence fails
-    basis: unverified
+    basis: fermat1640
     status: attested
   - id: c2
     text: the unrestricted form says a to the power p is congruent to a modulo p for every integer a
     kind: theorem
     scope: an equivalent statement dropping the condition that p does not divide a
-    basis: unverified
+    basis: fermat1640
     status: attested
   - id: c3
     text: the order of a modulo p divides p minus one, so the theorem supplies a ceiling and not the exact period

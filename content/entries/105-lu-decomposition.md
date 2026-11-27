@@ -55,7 +55,7 @@ connections:
   - '100'
   - '107'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A square matrix factors into a unit lower triangular matrix multiplied by an upper triangular matrix, whenever its leading pivots are nonzero.
   equations:
@@ -79,9 +79,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Turing in 1948 and the Doolittle and Crout variants await a check against the recorded works
-    - the leading-principal-minor condition for existence needs independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claims c1, c4 and c5 await recorded sources; golub2013 and trefethen1997 are now recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

@@ -46,7 +46,7 @@ connections:
   - '100'
   - '105'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Any system of linear equations can be reduced, by adding multiples of one equation to another, to a staircase form that is then solved from the bottom upwards.
   equations:
@@ -70,9 +70,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the dating and content of the fang cheng chapter need checking against a scholarly edition of the Nine Chapters
-    - the naming history of Gaussian and Gauss–Jordan elimination awaits a check against the recorded works before it can be treated as settled
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the primary text of the fang cheng chapter remains unconsulted; the check rests on Shen, Crossley and Lun 1999 and Hart 2011
+    - claims c1 to c5 await recorded sources; trefethen1997 is now recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

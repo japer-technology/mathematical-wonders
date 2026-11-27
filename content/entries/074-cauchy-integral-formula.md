@@ -47,8 +47,9 @@ connections:
   - '073'
   - '075'
   - '054'
-sources: []
-status: draft
+sources:
+  - cauchy1831
+status: editorial-review
 accessibility:
   spoken: f of a equals one divided by two pi i, all multiplied by the integral around the contour of f of z divided by z minus a, with respect to z.
   equations:
@@ -74,8 +75,8 @@ editorial:
   gaps:
     - the Taylor expansion is described rather than derived term by term
     - the differentiation-under-the-integral step needs a formal justification that the entry only sketches
-    - the history of the mean value reading needs a source check
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the history of the mean value reading remains unchecked; the reading is a direct corollary of the 1831 formula, but who first drew it out is not established
+    - the maximum modulus principle claim has no source recorded yet and its attribution needs a check
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

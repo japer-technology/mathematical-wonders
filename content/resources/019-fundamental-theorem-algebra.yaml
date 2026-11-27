@@ -44,25 +44,25 @@ claims:
     text: every polynomial with complex coefficients and positive degree has at least one complex root
     kind: theorem
     scope: complex polynomials; the theorem fails over the reals and over finite fields
-    basis: unverified
+    basis: gauss1799
     status: attested
   - id: c2
     text: a degree n polynomial factors into n linear factors and has exactly n roots counted with multiplicity
     kind: theorem
     scope: a consequence of one root, by division
-    basis: unverified
+    basis: girard1629
     status: attested
   - id: c3
     text: the complex numbers are algebraically closed, so no polynomial equation forces a further number system
     kind: theorem
     scope: the complex field, the smallest field in which factorisation terminates
-    basis: unverified
+    basis: gauss1799
     status: attested
   - id: c4
     text: the modulus of a nonconstant polynomial attains a minimum, and a nonzero minimum can always be improved, so the minimum is zero
     kind: proof-sketch
     scope: the minimum principle argument as the entry gives it; the conclusion is existence, not location
-    basis: unverified
+    basis: argand1806
     status: attested
 
 facets:

@@ -53,7 +53,7 @@ connections:
   - '102'
   - '236'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The rate at which a quantum state changes in time, multiplied by the imaginary unit and the reduced Planck constant, equals the energy operator applied to that state.
   equations:
@@ -79,9 +79,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sequence and numbering of Schrödinger’s 1926 papers need checking against the originals
-    - the Hamilton–Jacobi motivation is taken from secondary accounts and needs a primary-source record
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the four 1926 communications have been checked against the originals, but the bibliography records only the first; the time-dependent equation appears in the fourth communication
+    - the Hamilton-Jacobi motivation is taken from secondary accounts and needs a primary-source record
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

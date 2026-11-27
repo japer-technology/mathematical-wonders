@@ -3,7 +3,7 @@ id: '074'
 slug: cauchy-integral-formula
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1830
@@ -28,7 +28,7 @@ claims:
     text: "the value of an analytic function at a point equals one over two pi i times the integral of f of z over z minus a around a contour enclosing the point"
     kind: theorem
     scope: "the function analytic on and inside a simple closed contour, the point inside, the contour taken anticlockwise"
-    basis: unverified
+    basis: cauchy1831
     status: attested
   - id: c2
     text: "the value at the centre of a circle is the average of the values on the circle"
@@ -46,13 +46,13 @@ claims:
     text: "an analytic function equals its Taylor series, with radius of convergence at least the distance to the nearest singularity"
     kind: theorem
     scope: "a property with no real analogue: a smooth real function need not equal its series"
-    basis: unverified
+    basis: cauchy1831
     status: attested
   - id: c5
     text: "the n-th derivative is n factorial over two pi i times the integral of f over z minus a to the power n plus one"
     kind: theorem
     scope: "obtained by carrying the derivative under the integral; the estimate behind Liouville's theorem"
-    basis: unverified
+    basis: cauchy1831
     status: attested
 
 facets:

@@ -45,7 +45,7 @@ connections:
   - '110'
   - '100'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The characteristic polynomial of A, evaluated at A itself, is the zero matrix.
   equations:
@@ -67,9 +67,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Cayley’s 1858 statement and Frobenius’s 1878 proof need primary-source checks
-    - the adjugate proof sketch needs independent mathematical review, especially the coefficient comparison
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Cayley 1858 and Frobenius 1878 attributions are confirmed by secondary sources, but the primary texts remain unconsulted
+    - claims c2 to c5 await recorded sources; hornjohnson2013 is now recorded in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

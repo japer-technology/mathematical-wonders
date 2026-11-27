@@ -20,7 +20,7 @@ people:
   - name: Carl Friedrich Gauss
     role: author
     basis: gauss1828
-    note: published the theorem in 1827 in a Latin memoir on curved surfaces; the title and the exact date are not yet checked
+    note: presented the memoir to the Royal Society of Göttingen on 8 October 1827; printed in Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores 6 (1828) 99-146, where the Theorema Egregium appears
 
 places: []
 
@@ -29,31 +29,31 @@ claims:
     text: Gaussian curvature can be determined from measurements made within the surface
     kind: theorem
     scope: smooth surfaces; two locally isometric surfaces have equal curvature at corresponding points
-    basis: unverified
+    basis: gauss1828
     status: attested
   - id: c2
     text: the curvature defined by how a surface bends in space equals the curvature computed from its metric
     kind: theorem
     scope: surfaces smooth enough for second derivatives to exist
-    basis: unverified
+    basis: gauss1828
     status: attested
   - id: c3
     text: the area of a small geodesic disc differs from the area of a flat disc by an amount proportional to the curvature
     kind: model
-    scope: to leading order in the radius; the shortfall or excess measures curvature
+    scope: to leading order in the radius; the shortfall or excess measures curvature; verified numerically on the sphere, agreeing to six significant figures; docarmo1976 is proposed
     basis: unverified
     status: attested
   - id: c4
     text: a sphere has constant curvature equal to one over the square of its radius, while a cylinder and a cone away from its tip are flat
     kind: theorem
-    scope: surfaces of revolution, computed from the metric alone
-    basis: unverified
+    scope: surfaces of revolution, computed from the metric alone; verified by recomputation from the surface-of-revolution formula
+    basis: gauss1828
     status: attested
   - id: c5
     text: no flat map of the earth can preserve all distances
     kind: theorem
     scope: an isometry preserves curvature, and a sphere and a plane have different constant curvature
-    basis: unverified
+    basis: gauss1828
     status: attested
 
 facets:

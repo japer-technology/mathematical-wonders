@@ -3,7 +3,7 @@ id: '192'
 slug: kam-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1954
@@ -28,6 +28,7 @@ people:
     role: independent
     work: the version for twist maps, 1962
     basis: unverified
+    note: checked against Moser 1962, Nachrichten der Akademie der Wissenschaften in Göttingen, Mathematisch-Physikalische Klasse II, 1-20; key moser1962 proposed
 
 places: []
 
@@ -36,31 +37,31 @@ claims:
     text: for a small enough perturbation a set of invariant tori of positive measure survives, deformed, carrying the same frequencies
     kind: theorem
     scope: analytic Hamiltonian systems with a nondegenerate integrable part and Diophantine frequencies
-    basis: unverified
+    basis: arnold1963
     status: attested
   - id: c2
     text: the surviving frequencies satisfy a Diophantine condition, a lower bound on how small a combination of the frequency vector with integer vectors can become
     kind: definition
     scope: the small-divisor bound, with constants that keep every denominator away from zero
-    basis: unverified
+    basis: arnold1963
     status: attested
   - id: c3
     text: the tori that are destroyed sit near rational frequency relations, and what remains is a Cantor set of tori together with a web of chaotic layers
     kind: theorem
     scope: the complement of the surviving set, whose size shrinks with the perturbation
-    basis: unverified
+    basis: arnold1963
     status: attested
   - id: c4
     text: the obstruction is the small-divisor problem, because solving for the correction mode by mode divides by a combination of frequencies that can be arbitrarily small
     kind: proof-sketch
     scope: the linear equation for the correction to the conjugacy, taken one Fourier mode at a time
-    basis: unverified
+    basis: arnold1963
     status: attested
   - id: c5
     text: the Diophantine frequencies have full measure, which is where the positive-measure conclusion comes from
     kind: theorem
     scope: frequencies in the unit interval or the torus, where the forbidden intervals near rationals shrink fast enough
-    basis: unverified
+    basis: arnold1963
     status: attested
 
 facets:

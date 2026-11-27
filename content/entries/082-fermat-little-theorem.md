@@ -37,8 +37,10 @@ connections:
   - '081'
   - '083'
   - '114'
-sources: []
-status: draft
+sources:
+  - fermat1640
+  - euler1736
+status: editorial-review
 accessibility:
   spoken: A raised to the power p minus one is congruent to one modulo p, for a prime p that does not divide a.
   equations:
@@ -64,9 +66,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Fermat’s 1640 letter to Frénicle de Bessy and Euler’s 1736 proof await a check against the recorded works before the priority account can stand
-    - the claims that 341 is the smallest base-2 pseudoprime and that 561 is the smallest Carmichael number need a checked source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the 1640 letter and Euler's 1736 proof are checked against secondary accounts; the letter should still be read against the Œuvres de Fermat and the 1736 paper against the Euler Archive before publication
+    - 341 as the smallest base-2 pseudoprime and 561 as the smallest Carmichael number are verified against OEIS A001567 and A002997, but no printed source is in references.bib yet (recorded as crandall2005 in the bibliography)
+    - the Leibniz manuscript proof rests on Mahnke, Bibliotheca Mathematica, series 3, volume 13, 1912 to 1913, pages 29 to 61, now recorded in references.bib
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

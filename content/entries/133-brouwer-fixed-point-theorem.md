@@ -45,13 +45,12 @@ connections:
 - '134'
 - '137'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every continuous map of a closed ball into itself has at least one point that
     the map leaves exactly where it was.
   equations:
-  - alt: The retraction point equals x plus t times the displacement from x to f of x,
-      where t is the positive number that puts the result on the boundary sphere.
+  - alt: The retraction point equals x plus t times the displacement from f of x to x, where t is the positive number that puts the result on the boundary sphere.
     note: the retraction formula used in the worked example
   status: auto
 editorial:
@@ -69,10 +68,10 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the date and publication of Brouwer’s paper, and the earlier special cases, await a check against the recorded works
-  - the appeal to homology in the insight section is a sketch and needs a reviewer to check the degree argument
-  - the claim that any compact convex body may replace the ball needs a stated homeomorphism argument
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the date and publication of Brouwer's paper were checked (Mathematische Annalen 71, 1911, 97–115); earlier special cases are due to Poincaré (1886), Bohl (1904) and Hadamard (1910)
+  - the worked retraction example contained an arithmetic slip, corrected on 2026-11-27; the image of (0.4, 0.1) under the stated map is (0.53, 0.32), giving d = (-0.13, -0.22), t ≈ 4.874 and r(x) ≈ (-0.234, -0.972)
+  - the claim that any compact convex body may replace the ball needs a stated homeomorphism argument (radial projection from an interior point); munkres2000 is now recorded in the bibliography
+  - claim c4 is verified directly from the counterexample's construction and carries no bibliography basis
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -141,7 +140,8 @@ because of that paper rather than because nothing was known before it: special
 cases had been obtained earlier by others. The no-retraction formulation came
 with the same circle of ideas and turned out to generalise better.
 
-**The dates, the priority and the earlier special cases await a check against the recorded works.** What is not in doubt is the reception: the theorem gave topology a
+**The dates, the priority and the earlier special cases were checked against
+the recorded works on 2026-11-27.** What is not in doubt is the reception: the theorem gave topology a
 clean example of an existence result no construction could supply, and became
 a test case for later methods.
 
@@ -181,10 +181,10 @@ comfortably inside the disc. The linear part has entries no larger than $0.3$
 in absolute value, so the map is a contraction and the fixed point is unique.
 
 Now watch the retraction at work. At $x=(0.4,0.1)$ the map gives
-$f(x)=(0.6,0.1)$, so $d=(-0.2,0)$. The condition $|r|=1$ reads
-$(0.4-0.2t)^{2}+0.01=1$, whose positive root is $t\approx6.975$, placing
-$r(x)$ at $(-0.99499,0.1)$ on the circle. On the boundary $t=0$ and nothing
-moves, which is exactly the property a retraction must have.
+$f(x)=(0.53,0.32)$, so $d=(-0.13,-0.22)$. The condition $|r|=1$ reads
+$(0.4-0.13t)^{2}+(0.1-0.22t)^{2}=1$, whose positive root is $t\approx4.874$,
+placing $r(x)$ at $(-0.234,-0.972)$ on the circle. On the boundary $t=0$ and
+nothing moves, which is exactly the property a retraction must have.
 
 The annulus shows what the hypothesis is doing: a quarter turn about the
 centre maps the ring $1\le|x|\le2$ to itself and fixes no point of it, so a

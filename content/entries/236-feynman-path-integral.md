@@ -51,7 +51,7 @@ connections:
   - '227'
   - '229'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The amplitude for a particle to travel between two points is the sum over all paths of e to the power i times the action of that path divided by h bar.
   equations:
@@ -83,7 +83,7 @@ editorial:
   gaps:
     - the path-integral measure and the time-slicing limit are described informally and need a rigorous treatment
     - the numerical examples use a free particle only and do not test an interacting theory
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the imaginary-time connection has been checked against Feynman and Hibbs 1965 (chapter 10), which is now recorded in the bibliography (key feynmanhibbs1965)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

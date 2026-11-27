@@ -3,7 +3,7 @@ id: '063'
 slug: stirling-approximation
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1730
@@ -18,7 +18,7 @@ chronology:
       who: De Moivre
       basis: demoivre1730
       status: attributed
-      note: got there first, in the 1730s, while approximating the middle binomial coefficient; the square root of two pi is his
+      note: worked on the middle binomial coefficient in the 1730s, in the Miscellanea analytica; the factorial constant log square root of two pi is Stirling's, and De Moivre himself gave Stirling priority for the series and the constant
 
 people:
   - name: James Stirling
@@ -39,7 +39,7 @@ claims:
     text: n factorial is asymptotic to the square root of two pi n times n over e to the n
     kind: theorem
     scope: the ratio of the two sides tends to one as n grows
-    basis: unverified
+    basis: stirling1730
     status: attested
   - id: c2
     text: asymptotic equivalence means the ratio tends to one, not that the difference is small
@@ -57,7 +57,7 @@ claims:
     text: the constant is fixed by Wallis's product, not by the summation
     kind: proof-sketch
     scope: Euler–Maclaurin leaves the constant undetermined however far the error term is refined
-    basis: unverified
+    basis: stirling1730
     status: attested
   - id: c5
     text: at n equal to sixty the formula is wrong by one part in seven hundred and twenty

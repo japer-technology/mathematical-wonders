@@ -3,7 +3,7 @@ id: '089'
 slug: dirichlet-theorem
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1837
@@ -29,25 +29,25 @@ claims:
     text: for every modulus d and every a coprime to d, the progression a, a plus d, a plus two d contains infinitely many primes
     kind: theorem
     scope: proved in 1837; a statement of infinitude, not an asymptotic formula
-    basis: unverified
+    basis: dirichlet1837
     status: attested
   - id: c2
     text: the hypothesis is exact, since if a and d share a factor then at most one term of the progression can be prime
     kind: theorem
     scope: every term is then divisible by that factor, so the conclusion fails as soon as the condition is dropped
-    basis: unverified
+    basis: dirichlet1837
     status: attested
   - id: c3
     text: each of the phi of d admissible classes carries the same Dirichlet density, one over phi of d
     kind: theorem
     scope: the primes are shared equally among the classes coprime to d when each is weighted by one over p
-    basis: unverified
+    basis: dirichlet1837
     status: attested
   - id: c4
     text: the proof isolates a residue class by averaging Dirichlet characters, and turns on the series at one being nonzero for every non-principal character
     kind: proof-sketch
     scope: the principal term survives while the others stay bounded, so the sum over primes in the class diverges
-    basis: unverified
+    basis: dirichlet1837
     status: attested
   - id: c5
     text: up to one million the counts are 39175 in one class and 39322 in the other, an empirical lead and not a theorem

@@ -20,11 +20,11 @@ people:
   - name: Carl Friedrich Gauss
     role: author
     basis: gauss1828
-    note: proved the local statement for geodesic triangles in the 1827 memoir that also contains the Theorema Egregium
+    note: proved the local statement for geodesic triangles in the 1827 memoir that also contains the Theorema Egregium, as the Theorema Elegantissimum of section 20
   - name: Pierre Ossian Bonnet
     role: author
     basis: bonnet1848
-    note: extended the account to a boundary curve that is not geodesic; the entry gives no date
+    note: the memoir of 1848 (Journal de l'École Polytechnique, cahier 32) introduces geodesic curvature and proves the boundary version of the theorem
 
 places: []
 
@@ -32,31 +32,31 @@ claims:
   - id: c1
     text: the total Gaussian curvature of a closed surface is two pi times its Euler characteristic
     kind: theorem
-    scope: compact orientable smooth surfaces; the sphere gives four pi, the torus zero, a surface with two handles minus four pi
+    scope: compact orientable smooth surfaces; the sphere gives four pi, the torus zero, a surface with two handles minus four pi; the global form is due to von Dyck 1888, and dyck1888 and docarmo1976 are proposed
     basis: unverified
     status: attested
   - id: c2
     text: when the surface has a boundary, the integral of geodesic curvature along it enters as a boundary term
     kind: theorem
     scope: a piecewise smooth boundary, with curvature measured within the surface
-    basis: unverified
+    basis: bonnet1848
     status: attested
   - id: c3
     text: on a polyhedron the curvature sits at the vertices as angle defects that sum to two pi times the characteristic
     kind: theorem
-    scope: a cube has eight defects of pi over two, summing to four pi
-    basis: unverified
+    scope: a cube has eight defects of pi over two, summing to four pi; Descartes' theorem gives the defect total and Euler's polyhedron formula supplies the characteristic
+    basis: descartes1643
     status: attested
   - id: c4
     text: the area of a geodesic triangle on a sphere is the square of the radius times the excess of its angles over pi
     kind: theorem
-    scope: geodesic triangles; an octant of the unit sphere has area pi over two
-    basis: unverified
+    scope: geodesic triangles; an octant of the unit sphere has area pi over two; verified by recomputation
+    basis: gauss1828
     status: attested
   - id: c5
     text: among closed orientable surfaces only the sphere admits positive curvature everywhere
     kind: theorem
-    scope: a surface of genus two or more must bend negatively somewhere
+    scope: a surface of genus two or more must bend negatively somewhere; an immediate consequence of the global theorem, verified by recomputation; dyck1888 is proposed
     basis: unverified
     status: attested
 

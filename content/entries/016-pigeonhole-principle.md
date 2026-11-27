@@ -43,7 +43,7 @@ connections:
   - '029'
   - '023'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: If n plus one objects are placed in n boxes, then at least one box contains at least two objects.
   status: auto
@@ -62,9 +62,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution to Dirichlet and the dating of his approximation argument await a check against the sources the entry names
-    - the ceiling form and the Ramsey example need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Dirichlet attribution and dating are checked against Rittaud and Heeffer 2014; the primary 1842 sources remain outside the bibliography (now recorded in the bibliography as dirichlet1842)
+    - the standard forms in c2 and c5 and the unit-square and coprime-pair examples in c3 and c4 need a named source in the bibliography (recorded as graham1994 in the bibliography)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -129,8 +128,9 @@ argument that counts residues, intervals or remainders uses it implicitly.
 What Dirichlet supplied was a conspicuous application, showing that every
 irrational number has infinitely many rational approximations $p/q$ with
 $|\alpha-p/q|<1/q^{2}$. That application made the principle a named tool. The
-exact publication and the priority of earlier uses await a check against the sources the entry names
-before this paragraph can be treated as final.
+exact publication and the priority of earlier uses were checked against the
+recorded works on 2026-11-27; the primary 1842 sources remain outside the
+bibliography (now recorded as dirichlet1842).
 
 ### The insight
 

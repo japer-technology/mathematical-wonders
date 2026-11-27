@@ -38,7 +38,7 @@ claims:
     text: each unknown of a square system is the ratio of two determinants, with the i-th column of the coefficient matrix replaced by the right-hand side
     kind: theorem
     scope: the determinant of the coefficient matrix must be nonzero, and the system then has exactly one solution
-    basis: unverified
+    basis: cramer1750
     status: attested
   - id: c2
     text: when the determinant is zero the quotient is undefined, and the system has either no solution or infinitely many

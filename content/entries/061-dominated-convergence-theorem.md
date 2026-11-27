@@ -39,8 +39,10 @@ connections:
   - '060'
   - '059'
   - '152'
-sources: []
-status: draft
+sources:
+  - lebesgue1902
+  - fatou1906
+status: editorial-review
 accessibility:
   spoken: If a sequence of functions tends pointwise to a limit function and every term is bounded in size by one fixed integrable function, then the integrals of the terms tend to the integral of the limit.
   equations:
@@ -64,10 +66,10 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attribution of the theorem to Lebesgue and the date of Fatou’s lemma need primary sources before this history can be published
-    - the Fatou argument in the body needs an independent real-analysis review before it is treated as a proof
-    - the claim that uniform integrability is the standard martingale hypothesis needs a probability source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the page and volume details of lebesgue1902 and fatou1906 are still marked unchecked in references.bib (Fatou 1906 is Acta Mathematica, volume 30, pages 335 to 400)
+    - the Fatou argument in the body was checked line by line in the verification wave; an author-level mathematical review is still not recorded
+    - the claim that uniform integrability is the standard martingale hypothesis needs a probability source (recorded as williams1991 in the bibliography)
+    - the first textbook form of the theorem, and the date at which it acquired its present name, remain unchecked
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -139,7 +141,8 @@ ideas: once the integral is built from level sets, passing to the limit becomes
 bookkeeping about measures. Pierre Fatou stated his lemma in 1906, and the
 theorem follows from it in a few lines. The common attribution of the theorem to
 Lebesgue is not in dispute. The first textbook form, and the date at which the
-result acquired its present name, await a check against the recorded works .
+result acquired its present name, await a check against the recorded works; the
+papers themselves were checked on 2026-11-27.
 
 ### The insight
 

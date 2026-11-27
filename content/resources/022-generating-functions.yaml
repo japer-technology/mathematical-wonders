@@ -44,13 +44,13 @@ claims:
     text: a generating function stores a sequence in the coefficients of a formal power series
     kind: definition
     scope: the formal reading, where no convergence is required; the analytic reading adds a radius of convergence
-    basis: unverified
+    basis: euler1748
     status: attested
   - id: c2
     text: multiplying two series convolves their coefficient sequences
     kind: theorem
     scope: formal power series; the exponent records size, so powers add when series multiply
-    basis: unverified
+    basis: euler1748
     status: attested
   - id: c3
     text: a construction that assembles an object from independent parts translates into an algebraic equation for the generating function

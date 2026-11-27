@@ -41,7 +41,7 @@ connections:
   - '148'
   - '155'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability of the next state given the entire past equals the probability of the next state given only the present state.
   equations:
@@ -65,9 +65,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the transition-matrix algebra and the stationary equations need review by a probabilist, and the Perron–Frobenius argument is only named, not proved
-    - the Markov, Metropolis, Hastings and PageRank attributions rest on secondary accounts that have not yet been checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Perron-Frobenius argument is only named, not proved, in the entry
+    - the Hastings 1970 and PageRank 1998 attributions are now recorded in research/references.bib
+    - the convergence, eigenvalue and mixing claims (c2 and c3) are now supported by levinpereswilmer2009 in the bibliography
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

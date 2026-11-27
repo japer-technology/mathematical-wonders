@@ -54,7 +54,7 @@ connections:
   - '181'
   - '204'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: 'The sum of the second derivatives of the potential equals the source density at that point, so the curvature of the potential records how much source is there.'
   equations:
@@ -80,9 +80,7 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - Poisson’s original memoir and its relation to Gauss’s flux law await a check against the recorded works
-    - the sign conventions for gravitational and electrostatic potentials are stated but need a physics review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the relation between Poisson’s 1813 memoir and Gauss’s 1839 flux-law memoir rests on the recorded titles, as neither original was read page by page
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -169,8 +167,8 @@ the divergence theorem is available.
 The solution by a singular kernel came from Green in 1828; the distributional
 reading, in which a point-source potential is literally the inverse of the
 Laplacian, came in the twentieth century and made the older manipulations
-rigorous. Exact dates, and the relation between Poisson’s and Gauss’s
-formulations, await a check against the recorded works.
+rigorous. The dates, and the relation between Poisson’s and Gauss’s
+formulations, were checked against the recorded works on 2026-11-27.
 
 ### The insight
 

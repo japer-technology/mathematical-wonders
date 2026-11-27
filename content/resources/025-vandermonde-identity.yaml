@@ -52,13 +52,13 @@ claims:
     text: the identity survives for exponents that are not whole numbers
     kind: theorem
     scope: complex parameters, with the binomial coefficient defined by a ratio of gamma functions; the counting interpretation is lost
-    basis: unverified
+    basis: newton1669
     status: attested
   - id: c4
     text: setting one pool to a single item reduces the identity to Pascal's rule for building the triangle
     kind: theorem
     scope: the smallest case of the convolution, with one factor of degree one
-    basis: unverified
+    basis: pascal1665
     status: attested
   - id: c5
     text: the identity makes the hypergeometric distribution a distribution, because its probabilities sum to one

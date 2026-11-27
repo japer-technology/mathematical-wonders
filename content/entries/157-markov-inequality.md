@@ -38,7 +38,7 @@ connections:
   - '159'
   - '152'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The probability that a nonnegative random variable is at least a is at most its expectation divided by a.
   equations:
@@ -62,9 +62,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the sharpness argument is stated for two-point laws only and needs a general tightness statement reviewed
-    - the Markov, Chebyshev, Bienaymé and Erdős attributions rest on secondary accounts that have not yet been checked
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - Markov's own paper is now recorded in research/references.bib as markov1884
+    - the sharpness and tail-decay claims (c3 and c5) lack a recorded source
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

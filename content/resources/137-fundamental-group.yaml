@@ -19,11 +19,11 @@ people:
   - name: Henri Poincaré
     role: author
     basis: poincare1895
-    note: introduced the group in his 1895 memoir on analysis situs, and the name is his
+    note: introduced the group in his 1895 memoir on analysis situs, and the name is his; it is defined in section 12 of the memoir
   - name: Bernhard Riemann
     role: independent
     basis: riemann1857
-    note: monodromy, the precursor idea of a permutation group attached to a covering of the sphere
+    note: monodromy, the precursor idea of a permutation group attached to a covering of the sphere; the branch permutations appear in the 1857 memoir (Journal für die reine und angewandte Mathematik 54, 101-155)
 
 places: []
 
@@ -31,38 +31,38 @@ claims:
   - id: c1
     text: the fundamental group assigns to a space with a chosen basepoint the group of loops up to homotopy
     kind: definition
-    scope: loops based at the point; the product is concatenation, the identity is the constant loop
-    basis: unverified
+    scope: loops based at the point; the product is concatenation, the identity is the constant loop; Poincaré defines the group in section 12 of Analysis situs
+    basis: poincare1895
     status: attested
   - id: c2
     text: for a path-connected space the group is determined up to isomorphism without fixing the basepoint
     kind: theorem
-    scope: a path between basepoints conjugates one group to the other
-    basis: unverified
+    scope: a path between basepoints conjugates one group to the other; standard in Hatcher, Algebraic Topology, chapter 1
+    basis: hatcher2002
     status: attested
   - id: c3
     text: the fundamental group of the circle is isomorphic to the integers
     kind: theorem
-    scope: the winding number gives the correspondence
-    basis: unverified
+    scope: the winding number gives the correspondence; computed via the universal cover, the real line
+    basis: hatcher2002
     status: attested
   - id: c4
     text: the fundamental group of the torus is a pair of integers
     kind: theorem
-    scope: a loop is recorded by the two winding numbers it makes around the two circles
-    basis: unverified
+    scope: a loop is recorded by the two winding numbers it makes around the two circles; computed via the plane covering the torus
+    basis: hatcher2002
     status: attested
   - id: c5
     text: the fundamental group of a wedge of two circles is the free group on two generators
     kind: theorem
-    scope: non-abelian, since the two words are different elements; its abelianisation is the same as the torus
-    basis: unverified
+    scope: non-abelian, since the two words are different elements; its abelianisation is the same as the torus; van Kampen's theorem applied to the wedge
+    basis: hatcher2002
     status: attested
   - id: c6
     text: a knot is studied through the fundamental group of its complement
     kind: theorem
-    scope: the knot group separates the trefoil from the unknot
-    basis: unverified
+    scope: the knot group separates the trefoil from the unknot; Wirtinger presentations are standard in Hatcher, Algebraic Topology, chapter 1
+    basis: hatcher2002
     status: attested
 
 facets:

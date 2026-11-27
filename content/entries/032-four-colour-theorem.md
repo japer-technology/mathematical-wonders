@@ -52,7 +52,7 @@ connections:
   - '129'
   - '143'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: >-
     Every planar map can be coloured with four colours so that no two regions
@@ -78,10 +78,11 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - checked historical sources and formal-verification literature have not yet been checked; the authorised pilot changes entries only
+    - the Francis Guthrie attribution of 1852 and the later Robertson-Sanders-Seymour-Thomas proof rest on sources now recorded in the bibliography as may1965 and robertson1997
+    - the formal-verification literature is now recorded in the bibliography as gonthier2008, though its account has not been independently checked
     - an independent combinatorics review is required for the proof outline
     - the display-equation descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - claim c1 now rests on appel1976; claims c2, c3 and c4 still lack bibliography sources
   review_proposed:
     - math
     - history

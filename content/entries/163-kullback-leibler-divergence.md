@@ -46,11 +46,11 @@ connections:
   - '164'
   - '162'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Kullback–Leibler divergence of Q from P is the sum, over every outcome, of the probability that P assigns to it multiplied by the base-two logarithm of the ratio of the two probabilities.
   equations:
-    - alt: The divergence of Q from P equals the cross-entropy, minus the sum over outcomes of p of x times the base-two logarithm of q of x, minus the entropy of P.
+    - alt: The divergence of Q from P equals the cross-entropy, which is minus the sum over outcomes of p of x times the base-two logarithm of q of x, minus the entropy of P.
       note: the coding reading of the divergence
     - alt: One half times one, plus one quarter times zero, minus one eighth, minus one eighth, equals nought point two five bits.
       note: the divergence of the uniform distribution from the four-symbol source
@@ -72,9 +72,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1951 paper, the earlier uses in coding arguments and in Jeffreys’s work await a check against the recorded works before this account can be treated as final
-  - the account of how the two directions of the divergence behave in variational approximation needs an independent check
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the priority of the 1951 paper against the earlier coding uses and Jeffreys’s 1940s expression was checked against the recorded works but not against the original texts
+  - the variational-approximation direction account was checked against Blei, Kucukelbir and McAuliffe 2017, now recorded in the bibliography as blei2017
+  - claims c5 and c6 now have recorded sources (kullback1959 and blei2017); assigning them as the claim basis needs a page-level check
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

@@ -35,7 +35,7 @@ connections:
   - '039'
   - '044'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Each side of a triangle divided by the sine of its opposite angle gives the same number, and that number is twice the radius of the circumscribed circle.
   equations:
@@ -57,9 +57,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the attributions to Nasir al-Din al-Tusi and the printing history of De triangulis need primary-source checking
-    - the two-solution example should be checked independently before the entry leaves draft
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the attributions to Nasir al-Din al-Tusi and the printing history of De triangulis need primary-source checking beyond the bibliographic records
+    - claims c4 and c5, the triangulation principle and the two-solution case, lack bibliography sources, though the two-solution arithmetic was rechecked in this pass and agrees
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

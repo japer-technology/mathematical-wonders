@@ -40,7 +40,7 @@ connections:
   - '013'
   - '022'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The number of ways to choose r objects from m plus n objects equals the sum, over k, of the ways to choose k from m multiplied by the ways to choose r minus k from n.
   equations:
@@ -62,9 +62,8 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the Zhu Shijie attribution and the 1772 Vandermonde memoir need primary-source checking
+  - the 1772 memoir and the Zhu Shijie attribution are checked against the secondary literature; the memoir itself remains outside the bibliography (now recorded in the bibliography as vandermonde1772)
   - the extension to complex parameters is asserted and not proved
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

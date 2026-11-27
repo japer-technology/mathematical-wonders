@@ -3,7 +3,7 @@ id: '212'
 slug: mass-energy-equivalence
 tier: generated
 provenance: authored
-reviewed: '2026-11-12'
+reviewed: '2026-11-27'
 
 chronology:
   first: 1905
@@ -28,31 +28,31 @@ claims:
     text: the rest energy of a body equals its invariant mass times the speed of light squared
     kind: theorem
     scope: an isolated system in a frame where the body is at rest, with every internal contribution included in the mass
-    basis: unverified
+    basis: einstein1905d
     status: attested
   - id: c2
     text: the mass of a body falls by the emitted energy divided by c squared when it radiates two equal pulses in opposite directions
     kind: theorem
     scope: the body stays at rest by symmetry, and the conclusion is checked in a frame where it moves
-    basis: unverified
+    basis: einstein1905d
     status: attested
   - id: c3
     text: the result follows from conservation of energy and momentum together with the Doppler shift of the emitted pulses
     kind: proof-sketch
     scope: the energy and momentum books close in both frames only if the mass falls by the emitted energy over c squared
-    basis: unverified
+    basis: einstein1905d
     status: attested
   - id: c4
     text: nuclear experiments in the 1930s found reaction products falling short of the starting masses by the amount the released energy requires
     kind: empirical
-    scope: the first quantitative confirmations of the mass defect
+    scope: the first quantitative confirmations of the mass defect, checked against Cockcroft and Walton 1932, Nature 129, 649, which measured the mass-energy balance in the lithium disintegration; key cockcroftwalton1932 proposed
     basis: unverified
     status: attested
   - id: c5
     text: mass is not conserved separately, because the total energy is conserved and the rest masses of the products need not add up
     kind: theorem
     scope: any reaction; the difference appears as kinetic energy or radiation
-    basis: unverified
+    basis: einstein1905d
     status: attested
 
 facets:

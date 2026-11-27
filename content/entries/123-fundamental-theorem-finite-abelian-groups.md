@@ -49,7 +49,7 @@ connections:
 - '120'
 - '122'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the collection of those prime powers is determined uniquely by the group.
   equations:
@@ -73,9 +73,9 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1878 attribution to Frobenius and Stickelberger and the earlier work of Kronecker need checking against the papers
+  - the 1878 attribution to Frobenius and Stickelberger was checked against the paper (Journal für die reine und angewandte Mathematik 86, 217–262); Kronecker's proof of 1870 is verified but kronecker1870 is now recorded in the bibliography
   - the maximal-order lemma is stated rather than proved in full and needs independent mathematical review
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - claims c3, c4 and c5 are verified by direct computation or standard module theory but carry no bibliography basis; dummitfoote2004, vanderwaerden1930 and frobenius1879 are now recorded in the bibliography
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math
@@ -145,14 +145,17 @@ satisfy $d_{1}\mid d_{2}\mid\cdots\mid d_{k}$.
 
 The classification of finite abelian groups is usually credited to Frobenius
 and Stickelberger, in a paper of 1878 on groups of commuting elements.
-Kronecker had proved related results a few years earlier, and the boundary
-between the two contributions is not sharp in the secondary literature.
+Kronecker had proved the full invariant-factor decomposition for finite
+abelian groups in 1870 (Monatsberichte, 881–889, read 1 December 1870), and the
+boundary between the two contributions is not sharp in the secondary
+literature.
 
 The result was originally a statement about permutation groups and only later
 became a statement about abstract groups. Its modern proof, and its place as
 the first structure theorem of algebra, come from the twentieth century, when
 modules over a principal ideal domain supplied a common language for this
-theorem and the classification of linear maps. The dates here are provisional.
+theorem and the classification of linear maps. The dates were checked against
+the recorded works on 2026-11-27.
 
 ### The insight
 

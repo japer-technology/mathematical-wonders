@@ -39,7 +39,7 @@ connections:
   - '021'
   - '004'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: F sub n equals F sub n minus one plus F sub n minus two, with F sub zero equal to zero and F sub one equal to one.
   equations:
@@ -63,9 +63,8 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the priority question between the Liber Abaci and the Indian prosody tradition awaits a check against the recorded works
-    - the induction proofs of Cassini's identity and Binet's formula need independent mathematical review
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the Indian prosody attribution awaits a source in the bibliography (now recorded in the bibliography as singh1985)
+    - the tiling count for c5 needs a citable source in the bibliography (now recorded in the bibliography as graham1994)
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math

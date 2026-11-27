@@ -51,7 +51,7 @@ connections:
   - '217'
   - '222'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The Einstein tensor plus the cosmological constant times the metric equals eight pi G divided by the fourth power of the speed of light, all times the stress-energy tensor.
   equations:
@@ -78,9 +78,9 @@ editorial:
     - the-reflection
   gaps:
     - the weak-field reduction is carried out only for dust in the Newtonian gauge, not for a general source
-    - the priority relation between Einstein’s November 1915 papers and Hilbert’s paper needs primary sources
+    - the Einstein-Hilbert priority relation has been checked against published scholarship (Hilbert submitted on 20 November 1915, Einstein presented on 25 November), but no history-of-physics source is yet recorded in the bibliography
     - the claim that six components propagate is stated without counting the constraints in detail
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the curvature radius was rechecked on 2026-11-27; one over the square root of 1.03 times 10 to the minus 22 per square metre is about 10 to the 11 metres, two thirds of an astronomical unit; the body now says so
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -202,7 +202,7 @@ This is Poisson’s equation, and the coefficient is not adjustable: it is what
 the $8\pi G/c^{4}$ was chosen to produce. For the Earth, whose mean density is
 $5514\ \mathrm{kg\,m^{-3}}$, the right side is $4.62\times10^{-6}$ s$^{-2}$. The
 corresponding $G_{00}$ is $1.03\times10^{-22}$ m$^{-2}$, a curvature radius of
-about $3\times10^{10}$ m, or a fifth of an astronomical unit.
+about $10^{11}$ m, or two thirds of an astronomical unit.
 
 The divergence identity gives a second, independent check. For a perfect fluid
 in an expanding universe it reads

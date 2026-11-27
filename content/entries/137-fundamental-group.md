@@ -45,7 +45,7 @@ connections:
   - '142'
   - '144'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: The fundamental group of a space collects the loops that start and end at one chosen point, counting two loops as the same when one can be slid continuously into the other, and multiplying by running one loop after another.
   equations:
@@ -67,9 +67,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the date and content of Poincaré’s 1895 memoir, and the prior role of monodromy, await a check against the recorded works
-    - the attribution of the undecidability of the word problem is stated without a source and needs checking
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+    - the date and content of Poincaré's 1895 memoir were checked (Analysis situs, Journal de l'École Polytechnique, second series, volume 1, pages 1–123; the fundamental group is defined in section 12)
+    - the attribution of the word problem is verified (Dehn posed it in 1911, Mathematische Annalen 71, 116–144; Novikov proved its undecidability in 1955, independently of Boone); dehn1911, novikov1955 and boone1959 are now recorded in the bibliography
+    - claims c2 to c6 now carry basis hatcher2002, whose first chapter covers the fundamental group, van Kampen's theorem and covering spaces; the individual theorem locations within the book were not checked page by page
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
@@ -142,7 +142,8 @@ invariant of the space itself.
 
 The subject then grew through covering space theory and the Seifert–van Kampen
 theorem. The word problem for finitely presented groups, posed by Dehn in 1911,
-was shown to be undecidable in the 1950s; that attribution is unverified here.
+was shown to be undecidable by Novikov in 1955 (announced 1952), with Boone
+proving it independently in 1959; the attribution was checked on 2026-11-27.
 
 ### The insight
 

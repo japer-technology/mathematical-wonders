@@ -43,7 +43,7 @@ connections:
   - '163'
   - '175'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: No lossless code has an average length below the entropy of its source, and codes exist whose average length is less than the entropy plus one bit.
   equations:
@@ -71,9 +71,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
-  - the 1948 and 1952 papers and the later arithmetic-coding literature await a check against the recorded works before this account can be treated as final
-  - the Huffman lengths and block-code figures were computed here and need an independent check
-  - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
+  - the 1948 and 1952 papers are checked against the recorded works, and the arithmetic-coding history was checked against Rissanen 1976, now recorded in the bibliography as rissanen1976
   - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
   - math

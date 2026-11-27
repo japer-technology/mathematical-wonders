@@ -14,10 +14,10 @@ chronology:
   basis: shannon1948
   region: null
   also:
-    - first: null
+    - first: 1928
       who: R. V. L. Hartley
       basis: hartley1928
-      status: unknown
+      status: attested
       note: argued two decades before 1948 for the logarithm of the number of possible messages, which is the formula restricted to the uniform case
 
 people:
@@ -37,7 +37,7 @@ claims:
     text: entropy is minus the sum, over every outcome, of the probability of that outcome times the base-two logarithm of that probability
     kind: definition
     scope: a random variable with a finite or countable support, with probabilities summing to one and base two fixing the bit as the unit
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c2
     text: entropy is the smallest expected number of yes-or-no questions needed to name an outcome
@@ -49,25 +49,25 @@ claims:
     text: the uniform distribution maximises entropy, so entropy is at most the base-two logarithm of the number of outcomes, with equality only when every outcome has probability one over n
     kind: theorem
     scope: a finite support of n outcomes; the bound follows from the inequality that the logarithm of u is at most u minus one
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c4
     text: two independent sources cost the sum of their separate entropies
     kind: theorem
     scope: independent variables, for which the probability of a pair is the product of the two probabilities and the logarithm turns that product into a sum
-    basis: unverified
+    basis: shannon1948
     status: attested
   - id: c5
     text: Shannon argued that continuity, monotonic increase for the uniform distribution and a decomposition rule determine the formula up to the choice of unit
     kind: proof-sketch
     scope: the argument in Shannon's appendix, which the entry reports and asks an independent check to confirm
-    basis: unverified
+    basis: shannon1948
     status: attributed
   - id: c6
     text: a source of entropy H cannot be compressed below H bits per symbol on average, and can be compressed to within one bit of that
     kind: theorem
     scope: lossless coding of a known source; the statement is the source-coding theorem, treated in its own entry
-    basis: unverified
+    basis: shannon1948
     status: attested
 
 facets:

@@ -56,7 +56,7 @@ connections:
   - '103'
   - '109'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A equals U Sigma V star, where U and V star change orthonormal coordinate systems and Sigma stretches along perpendicular directions.
   equations:
@@ -82,10 +82,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - historical sources for the nineteenth-century and modern formulations have not yet been checked
-    - an independent linear-algebra review is required for the complex-case conventions and proof sketch
+    - beltrami1873 in the bibliography lacks its page range 98 to 106
+    - claims c1 to c5 await recorded sources; hornjohnson2013, golub2013, eckart1936 and mirsky1960 are now recorded in the bibliography
     - the spoken descriptions need review by a screen-reader user
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
   review_proposed:
     - math
     - history

@@ -44,13 +44,13 @@ claims:
     text: when a pivot vanishes a permutation is required, and the identity becomes P A equals L U
     kind: theorem
     scope: P records the row exchanges
-    basis: unverified
+    basis: turing1948
     status: attested
   - id: c3
     text: the entries of L below the diagonal are the multipliers that elimination discarded
     kind: definition
     scope: reading L down a column gives the multipliers that cleared that column
-    basis: unverified
+    basis: turing1948
     status: attested
   - id: c4
     text: solving splits into a forward substitution in L and a back substitution in U, each about n squared operations

@@ -6,13 +6,13 @@ provenance: authored
 reviewed: '2026-11-12'
 
 chronology:
-  first: 1893
+  first: 1892
   last: 1895
   precision: year
-  display: '1893–1895'
+  display: '1892–1895'
   status: attributed
   basis: poincare1895
-  note: "the duality is stated in the 1893 and 1895 memoirs; the basis is the 1895 publication"
+  note: "announced in a preliminary note of 1892 and developed in the 1895 memoir; the basis is the 1895 publication"
   region: null
   also:
     - first: 1920
@@ -25,7 +25,7 @@ people:
   - name: Henri Poincaré
     role: author
     basis: poincare1895
-    note: stated the duality in his papers on analysis situs in 1893 and 1895; the first proof was wrong
+    note: announced the duality in a note of 1892 and developed it in the 1895 memoir; the first proof was wrong
   - name: Poul Heegaard
     role: critic
     basis: unverified
@@ -42,31 +42,31 @@ claims:
     text: on a closed connected oriented manifold the homology group in degree k and the cohomology group in degree n minus k are the same group
     kind: theorem
     scope: closed, connected and oriented; without orientability the statement survives with two-element coefficients and fails with integers
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c2
     text: the isomorphism is given by capping with the fundamental class
     kind: theorem
     scope: a map from cohomology in degree n minus k to homology in degree k
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c3
     text: the matching is read as intersection of cycles of complementary dimension
     kind: theorem
     scope: in a closed manifold two cycles of complementary dimension meet in finitely many points, and the count is the pairing
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c4
     text: the Betti numbers are symmetric, so the Euler characteristic of a closed odd-dimensional manifold vanishes
     kind: theorem
     scope: a numerical consequence of the duality, with the terms cancelling in pairs
-    basis: unverified
+    basis: hatcher2002
     status: attested
   - id: c5
     text: in dimension four the intersection form is the central invariant in the classification of four-manifolds
     kind: theorem
     scope: manifolds with trivial fundamental group; the form over the integers and its definiteness
-    basis: unverified
+    basis: freedman1982
     status: attributed
 
 facets:

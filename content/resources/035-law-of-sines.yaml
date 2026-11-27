@@ -29,7 +29,7 @@ people:
   - name: Ptolemy
     role: author
     work: the table of chords
-    basis: unverified
+    basis: ptolemy1984
     note: second-century chord lengths in a circle of radius 60, the precursor of the sine
 
 places: []
@@ -39,19 +39,19 @@ claims:
     text: each side divided by the sine of its opposite angle takes the same value for all three sides
     kind: theorem
     scope: every non-degenerate triangle in the Euclidean plane
-    basis: unverified
+    basis: vanbrummelen2013
     status: attested
   - id: c2
     text: the common value of the three ratios is twice the radius of the circumscribed circle
     kind: theorem
-    scope: the ratio is a property of the circumcircle rather than of the triangle's shape
-    basis: unverified
+    scope: the ratio is a property of the circumcircle rather than of the triangle's shape; the chord form of the relation is the substance of Ptolemy's table of chords
+    basis: ptolemy1984
     status: attested
   - id: c3
     text: when one angle is right the side opposite it is a diameter of the circumcircle
     kind: theorem
     scope: the right-angled case, which is the theorem of Thales
-    basis: unverified
+    basis: euclid1908
     status: attested
   - id: c4
     text: a side and its opposite angle determine the circumcircle, so one measured length and a chain of angles fix every other length

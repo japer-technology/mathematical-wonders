@@ -49,7 +49,7 @@ connections:
   - '195'
   - '188'
 sources: []
-status: draft
+status: editorial-review
 accessibility:
   spoken: A Hamiltonian system that is only slightly perturbed keeps most of its invariant tori, provided their frequencies avoid rational relations, so most of the regular motion survives.
   equations:
@@ -73,9 +73,9 @@ editorial:
     - the-connections
     - the-reflection
   gaps:
-    - the measure estimates for the Diophantine set were computed here, but the historical attributions to Kolmogorov, Arnold and Moser await a check against the recorded works
+    - the historical attributions have been checked against the recorded works, and Moser's 1962 twist-map paper is now recorded in the bibliography (key moser1962)
+    - the claim that the lost tori leave a web of chaotic layers is stated qualitatively and needs a dedicated source
     - the claim about plasma and accelerator applications is stated generally and needs a specific, checkable source
-    - the sources behind the dating and attribution are recorded in research/references.bib, but the claims have not yet been checked against them
     - spoken descriptions are machine-authored and need review by a screen-reader user
   review_proposed:
     - math
