@@ -122,6 +122,14 @@ make posters ID=067
 Never hand-edit files under `build/` or `catalogue/export/`. If an output is
 wrong, the input is wrong.
 
+**No folder may hold more than 1,000 entries.** GitHub will not render a
+directory listing past that limit, and a release zip unpacks into the same
+shape. Anything that multiplies by wonder — sizes, formats, editions — goes
+into subfolders by file type: posters live at `build/posters/<fmt>/<size>/`,
+one file per wonder per folder. `make validate` fails if any folder in the
+repository or its generated tree crosses the limit, so split the output rather
+than letting it accumulate.
+
 ## 10. Non-negotiable safety
 
 - Do not delete, rename or rewrite `archive/original-import/`.

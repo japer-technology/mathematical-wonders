@@ -972,17 +972,20 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
     data_dir = OUT["posters"] / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
 
-    # A folder from the old flat layout would sit beside the new ones and make
-    # the tree ambiguous.  Posters are generated, so nothing here is precious.
-    for stale in OUT["posters"].glob("*"):
-        if stale.is_file() and stale.suffix in POSTER_SUFFIXES:
-            stale.unlink()
-
     figures = []
     for entry in book.entries:
         if ids and entry.id not in ids:
             continue
         figures.append(poster_data(book, entry, math_map.get(entry.id, "")))
+
+    # A wonder rebuilt into the nested layout must not keep its flat copies
+    # from the old layout beside the new folders, so sweep the files this run
+    # replaces — and nothing else: a partial build never touches posters it
+    # was not asked for.
+    for figure in figures:
+        for stale in OUT["posters"].glob(f"{figure['id']}-*"):
+            if stale.is_file() and stale.suffix in POSTER_SUFFIXES:
+                stale.unlink()
 
     # Every converted maths string is checked against Typst before any poster
     # is written; a string it will not accept falls back to the author's own
