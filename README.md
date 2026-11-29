@@ -1,4 +1,4 @@
-# 256 Mathematical Wonders
+# [Mathematical Wonders](https://japer.tools/mw.html) by [Eric Mourant](https://ericmourant.xyz) [+AI](https://plus-artificial-intelligence.org)
 
 [![build](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml/badge.svg)](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml)
 
