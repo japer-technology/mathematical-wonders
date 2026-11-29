@@ -322,8 +322,13 @@ class TestBuiltSite(unittest.TestCase):
         xml = self._read("sitemap.xml")
         locs = re.findall(r"<loc>([^<]+)</loc>", xml)
         self.assertEqual(len(locs), len(self.book.entries) + 16 + 4 + 2)
+        from urllib.parse import urlsplit
+        base_path = urlsplit(views.make_context(self.book).base_url).path.rstrip("/")
         for loc in locs:
-            route = loc.split("/mw/", 1)[1]
+            if base_path:
+                route = loc.split(base_path + "/", 1)[1]
+            else:
+                route = urlsplit(loc).path.lstrip("/")
             if route.startswith("wonders/"):
                 continue           # entry pages are built by a different view, not here
             target = self.out / "html" / route

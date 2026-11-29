@@ -158,7 +158,7 @@ def fam_graph(nodes, edges, loops=(), arrows=False):
                 out.extend(head(xa, ya, xb, yb, 5.0))
             else:
                 out.append(line(xa, ya, xb, yb))
-        for i, (x, y) in enumerate(nodes):
+        for _i, (x, y) in enumerate(nodes):
             out.append(dot(x, y, 4.6))
         for i in loops:
             x, y = nodes[i]
@@ -258,7 +258,6 @@ def fam_slices(name="decay", n=5):
         out = [line(10, 88, 90, 88), line(10, 88, 10, 12)]
         for i in range(k):
             h = 74 * (i + 1) / k
-            w = 80 * (1 - f_inv(f, 1 - h / 74)) if False else 80
             out.append(line(10, 88 - h, 90, 88 - h))
         out.append(poly(plot(f, n=140, y0=88, y1=14), closed=False))
         return out
@@ -526,7 +525,7 @@ def fam_smoothing(peaks=(1.0, 0.62, 0.36)):
 def fam_tree(depth=2, branching=2):
     def draw(detail):
         d = depth if detail == "full" else 1
-        segs, nodes = [], [(50.0, 16.0, 24.0)]
+        segs = []
 
         def rec(x, y, half, level):
             if level == 0:
@@ -1431,7 +1430,7 @@ def main() -> int:
     masters.mkdir(parents=True, exist_ok=True)
 
     cards = []
-    for ident, title, fam, floor, kind in sorted(all_marks):
+    for ident, title, _fam, _floor, kind in sorted(all_marks):
         (masters / f"{ident}.svg").write_text(
             P.svg(kind, "full", 40, title, ident), encoding="utf-8", newline="\n")
         (masters / f"{ident}-small.svg").write_text(
@@ -1471,7 +1470,7 @@ def main() -> int:
     manifest = ["# The image programme: one mark per wonder, and the smallest width",
                 "# at which it still reads. Written by tools/wonders/plate_all.py.",
                 "defaults:", "  min_mm: 25", "  status: undrawn", "marks:"]
-    for ident, title, fam, floor, _kind in sorted(all_marks):
+    for ident, _title, fam, floor, _kind in sorted(all_marks):
         manifest.append(
             '  "' + ident + '": {family: ' + fam + ', min_mm: ' + str(floor) +
             ', form: ' + ('reduced' if floor <= 14 else 'full') +

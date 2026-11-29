@@ -658,8 +658,8 @@ def total_probability(detail):
     out = [f'<rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}" fill="none"/>']
     for cut in (38.0, 62.0):
         out.append(line(cut, y0, cut, y1))
-    out.append(f'<rect x="38" y="44" width="24" height="12" fill="currentColor" '
-               f'opacity="0.22" stroke="none"/>')
+    out.append('<rect x="38" y="44" width="24" height="12" fill="currentColor" '
+               'opacity="0.22" stroke="none"/>')
     if detail == "full":
         out.append(line(38, 44, 62, 44))
         out.append(line(38, 56, 62, 56))
@@ -915,7 +915,7 @@ def svg(kind, detail, size_mm, title, ident=""):
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     cards = []
-    for ident, title, family, _min_mm, kind in MARKS:
+    for ident, title, _family, _min_mm, kind in MARKS:
         for label, size in SIZES:
             svg_text = svg(kind, "reduced" if size <= 14 else "full", size, title, ident)
             (OUT / f"{ident}-{label}.svg").write_text(svg_text, encoding="utf-8", newline="\n")
@@ -978,7 +978,7 @@ document.getElementById("toggle").addEventListener("click", (e) => {{
                 "  min_mm: 25        # assumed for entries not yet drawn",
                 "  status: undrawn",
                 "marks:"]
-    for ident, title, family, min_mm, _kind in MARKS:
+    for ident, _title, family, min_mm, _kind in MARKS:
         manifest.append(
             '  "' + ident + '": {family: ' + family + ', min_mm: ' + str(min_mm) +
             ', form: ' + ('reduced' if min_mm <= 14 else 'full') +

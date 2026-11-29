@@ -107,10 +107,10 @@ def spec_for(item: dict) -> dict:
     inside = item.get("margin_inside")
     outside = item.get("margin_outside")
     if inside is not None and outside is not None:
-        spec["gutter"] = float(str(inside).rstrip("mm"))
-        spec["mout"] = float(str(outside).rstrip("mm"))
-        spec["mtop"] = float(str(item.get("margin_top", outside)).rstrip("mm"))
-        spec["mbot"] = float(str(item.get("margin_bottom", outside)).rstrip("mm"))
+        spec["gutter"] = float(str(inside).removesuffix("mm"))
+        spec["mout"] = float(str(outside).removesuffix("mm"))
+        spec["mtop"] = float(str(item.get("margin_top", outside)).removesuffix("mm"))
+        spec["mbot"] = float(str(item.get("margin_bottom", outside)).removesuffix("mm"))
         spec["maxw"] = round(width - spec["gutter"] - spec["mout"], 1)
         body = spec["maxw"] / (66 * 0.52) * 72 / 25.4
         spec["body"] = round(max(6.5, min(body, 34.0)), 2)
@@ -123,8 +123,8 @@ def specs(book) -> list[dict]:
         item = {
             "name": f"profile-{name}",
             "label": f"{name.title()} {profile['page_width']} × {profile['page_height']}",
-            "width": float(str(profile["page_width"]).rstrip("mm")),
-            "height": float(str(profile["page_height"]).rstrip("mm")),
+            "width": float(str(profile["page_width"]).removesuffix("mm")),
+            "height": float(str(profile["page_height"]).removesuffix("mm")),
             "margin_inside": profile["margin_inside"],
             "margin_outside": profile["margin_outside"],
             "margin_top": profile["margin_top"],
@@ -401,7 +401,7 @@ def summary(records: list[dict]) -> None:
     for name in order:
         rows = by_size[name]
         spec = rows[0]
-        med = lambda key: sorted(r.get(key, 0) for r in rows)[len(rows) // 2]  # noqa: E731
+        med = lambda key, _rows=rows: sorted(r.get(key, 0) for r in _rows)[len(_rows) // 2]  # noqa: E731
         counts = sorted(len(r["plan"].split(";")) if r["plan"] else 0 for r in rows)
         images = [r["plan_image"] for r in rows]
         common = max(set(images), key=images.count)

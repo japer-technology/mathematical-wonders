@@ -50,7 +50,7 @@ class TestAssembly(unittest.TestCase):
         """
         sections = re.split(r"(?m)^## (\d{3})\. ", self.text)[1:]
         missing = []
-        for number, chunk in zip(sections[0::2], sections[1::2]):
+        for number, chunk in zip(sections[0::2], sections[1::2], strict=True):
             opening = chunk.split("### ", 1)[0]
             if "$$" not in opening and "> *" not in opening:
                 missing.append(number)

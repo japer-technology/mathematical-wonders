@@ -381,9 +381,9 @@ def write_report(result: Result, book: Book) -> Path:
         for r in sorted(engage, key=lambda r: r.id):
             A(f"- **{r.id} {r.title}**")
     A("")
-    A(f"Review status: 253 of 256 spoken descriptions are `status: auto` and "
-      f"none is `reviewed`, which is the same worklist the gaps record (family 2 "
-      f"in §3). The mechanical checks above are no substitute for that review.")
+    A("Review status: 253 of 256 spoken descriptions are `status: auto` and "
+      "none is `reviewed`, which is the same worklist the gaps record (family 2 "
+      "in §3). The mechanical checks above are no substitute for that review.")
     A("")
 
     # -- 3 · gaps
@@ -530,7 +530,7 @@ def write_hearing_order(book: Book) -> Path:
         "| Rank | Id | Title | Words | Risk | Flag |",
         "|--:|:--|:--|--:|--:|:--|",
     ]
-    for rank, (_, entry, words, uncommon, score, flag) in enumerate(rows, 1):
+    for rank, (_, entry, words, _uncommon, score, flag) in enumerate(rows, 1):
         flag_cell = flag or ""
         lines.append(f"| {rank} | {entry.id} | {entry.title} | {words} "
                      f"| {score} | {flag_cell} |")
@@ -577,7 +577,7 @@ def write_register(book: Book) -> Path:
         "unverified secondary dates + recorded gaps.",
         "",
     ]
-    for score, entry, rec, chron, open_claims, open_people, open_also in rows:
+    for score, entry, rec, chron, _open_claims, _open_people, _open_also in rows:
         lines.append(f"## {entry.id} {entry.title}  (score {score})")
         lines.append("")
         disp = chron.get("display")

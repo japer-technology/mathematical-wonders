@@ -4,7 +4,7 @@ Surgical text edits only: inserts chronology notes, replaces chronology blocks
 for the five undated entries, and keys the `also` items whose sources exist in
 references.bib.  Prints a change log; refuses anything it cannot match exactly.
 """
-import re, sys
+import re
 from pathlib import Path
 
 RES = Path("content/resources")

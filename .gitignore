@@ -1,11 +1,20 @@
-# Generated artefacts: build/ is tracked deliberately (the published PDFs and
-# editions are part of the repository); regenerate with `make all`.
+# Generated artefacts: build/ is tracked deliberately for the reading formats
+# (the published PDFs, DOCX, EPUB, HTML and text editions); regenerate with
+# `make all`. The gallery outputs are not committed: posters and the art
+# editions are rebuilt and attached to each GitHub Release, and the working
+# intermediates (fit, typst, machine, qr) regenerate on demand.
 dist/
 build/probe/
 build/proof/
 build/lib/
 build/bdist*/
 build/*.png
+build/posters/
+build/editions/
+build/fit/
+build/typst/
+build/machine/
+build/qr/
 
 # Python
 .venv/
