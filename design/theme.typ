@@ -67,6 +67,7 @@
   let edition = meta.at("edition", default: "")
   let year = meta.at("year", default: "")
   let rights = meta.at("rights", default: "")
+  let status_note = meta.at("status-note", default: "")
   let isbn = meta.at("isbn", default: "")
   let publisher = meta.at("publisher", default: "")
   let lang = meta.at("language", default: "en")
@@ -282,6 +283,7 @@
         #book-title \
         #edition, #year \
         © #year #author. #rights
+        #if status_note != "" [\ #status_note ]
 
         #if publisher != "" [Published by #publisher. \ ]
         #if isbn != "" [ISBN #isbn \ ]

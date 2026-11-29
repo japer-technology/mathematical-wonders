@@ -113,6 +113,7 @@ def _front_matter(book: Book) -> dict:
         "lang": c["language"],
         "publisher": c.get("publisher", ""),
         "rights": c.get("rights", ""),
+        "status_note": c.get("status_note", ""),
         "isbn": c.get("isbn", ""),
         "keywords": c.get("keywords", []),
         "description": c.get("description", "").strip(),

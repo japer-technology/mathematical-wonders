@@ -64,11 +64,15 @@ build/docx/      Word edition with native equations and drawings
 build/epub/      EPUB 3 and its cover artwork
 build/html/      the site and its searchable catalogue
 build/text/      portable plain-text edition
-build/posters/   per-wonder posters and their data
-build/editions/  the art editions — one PDF per trim, e.g. build/editions/a4/a4.pdf,
-                 specs/<trim>.json and a manifest.json recording every trim
-build/machine/   the assembled manuscript and catalogue exports
 build/reports/   validation report
+
+# Not committed — generated on demand. Posters and editions are rebuilt and
+# attached to each GitHub Release; the working intermediates regenerate as
+# their commands run.
+build/posters/   per-wonder posters and their data      (make posters-all)
+build/editions/  the art editions, one PDF per trim     (make editions)
+build/machine/   the assembled manuscript and exports   (make all)
+build/fit/       the per-trim measurements              (fit.py)
 ```
 
 ## The three things worth knowing first

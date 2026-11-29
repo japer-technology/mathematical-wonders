@@ -12,6 +12,7 @@
     edition: "$edition$",
     year: "$year$",
     rights: "$rights$",
+    status-note: "$status_note$",
     isbn: "$isbn$",
     publisher: "$publisher$",
     language: "$lang$",

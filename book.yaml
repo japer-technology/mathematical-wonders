@@ -5,7 +5,7 @@
 title: "256 Mathematical Wonders"
 subtitle: "Beautiful connections that reveal how mathematics, information and reality fit together"
 short_title: "256 Mathematical Wonders"
-base_url: "https://ericmourant.xyz/mw"   # every printed code, canonical URL and sitemap entry
+base_url: "https://japer.tools"   # canonical URLs and sitemap entries: the Cloudflare Pages site root
 app_url: "https://japer.tools/mw.html"   # the single-file edition; every QR code addresses this
 edition: "First edition"
 edition_number: 1
@@ -13,7 +13,8 @@ author: "Eric Mourant +AI"
 language: "en-AU"
 year: 2026
 publisher: ""          # intentionally empty until a publisher is chosen
-rights: "All rights reserved."
+rights: "CC BY-NC-ND 4.0"
+status_note: "Review draft: all 256 entries stand at editorial-review, and author approval is pending. Treat every statement of fact and attribution as provisional."
 isbn: ""               # never invented: fill only with a real assigned ISBN
 keywords:
   - mathematics

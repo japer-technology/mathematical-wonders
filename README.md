@@ -43,6 +43,8 @@ make all            # every publication format
 declared in `book.yaml` — 27 of them, from a 60 × 90 mm miniature to a
 500 × 700 mm giant — one PDF per trim under `build/editions/<trim>/`, with the
 typographic spec it solved and a manifest of page counts and spine widths.
+Posters and art editions are not committed: the release workflow rebuilds them
+and attaches them to each GitHub Release.
 
 Typst and Pandoc must be on `PATH` (`winget install Typst.Typst`,
 `winget install JohnMacFarlane.Pandoc`). CI pins Typst 0.15.1 and Pandoc 3.13;
@@ -68,6 +70,19 @@ sources.
 | `archive/original-import/` | the author's manuscripts, byte-identical and never edited |
 | `build/` | generated publications and reports |
 
+## Licence
+
+Two licences, two halves:
+
+- **The publishing system** — `tools/`, `tests/`, `wonders.py`, `Makefile`,
+  `pyproject.toml`, `.github/`, `catalogue/schema/` — is [MIT](LICENSE).
+- **The book** — `content/`, `design/`, `templates/`, `research/`, `archive/`,
+  `docs/`, `book.yaml`, and everything under `build/` — is © Eric Mourant +AI,
+  licensed under
+  [CC BY-NC-ND 4.0](LICENSE-CC-BY-NC-ND-4.0.txt): share it with attribution, but
+  not commercially, and not in adapted form — translations included — without
+  permission.
+
 ## Read next
 
 - [`docs/README.md`](docs/README.md) — the map, and the exact command for every target.
@@ -75,5 +90,6 @@ sources.
 - [`docs/01-architecture.md`](docs/01-architecture.md) — how the pipeline works and why these tools.
 - [`docs/brief.md`](docs/brief.md) — the original brief, preserved verbatim.
 - [`CITATION.cff`](CITATION.cff) — how to cite the book.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to propose a change.
 
-© 2026 Eric Mourant +AI.
+© 2026 Eric Mourant +AI. Licensed as above.

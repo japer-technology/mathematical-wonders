@@ -148,14 +148,20 @@ printer's template.**
 - **No ISBN is assigned or invented.** `book.yaml` has `isbn: ""`; the colophon
   omits the line entirely when it is empty. When an ISBN exists, put it there and
   it will appear in the colophon, the EPUB package and the print cover.
-- **Copyright line** reads "© 2026 Eric Mourant +AI. All rights reserved." — an
+- **Copyright line** reads "© 2026 Eric Mourant +AI. CC BY-NC-ND 4.0." — an
   assertion of authorship, not a registration. Change it in `book.yaml` if a
   publisher or a licence takes precedence.
-- **Text licence is undecided.** Nothing in this repository grants rights to the
-  prose. If an open licence is chosen, it belongs in `book.yaml` and on the
-  colophon.
+- **Licences, decided.** The publishing system (`tools/`, `tests/`, `wonders.py`,
+  `Makefile`, `pyproject.toml`, `.github/`, `catalogue/schema/`) is MIT. The
+  book — `content/`, `design/`, `templates/`, `research/`, `archive/`, `docs/`,
+  `book.yaml` and everything under `build/` — is CC BY-NC-ND 4.0: share it with
+  attribution, do not use it commercially, do not adapt it (no translations
+  without permission). The full texts are `LICENSE` and
+  `LICENSE-CC-BY-NC-ND-4.0.txt`. A `status_note` in `book.yaml` marks this
+  edition a review draft in the colophon.
 - **Fonts**: Libertinus Serif (SIL Open Font License 1.1), New Computer Modern
-  Math (OFL), DejaVu Sans Mono (Bitstream Vera derivative, permissive). All
+  Math (GUST Font License), DejaVu Sans Mono (Bitstream Vera derivative,
+  permissive). All
   permit embedding; the PDFs subset and embed them. Any replacement font must
   carry a licence that permits embedding.
 - **Images**: no third-party images. Every mark and emblem is generated from the
