@@ -4,7 +4,7 @@
   "name": "Shannon channel-capacity theorem",
   "identifier": "165",
   "description": "A telephone line hisses, a radio signal fades, a disk surface has defects. Every channel corrupts what passes through it, so a natural guess is that reliable communication must either slow down until each bit can be repeated, or accept a…",
-  "url": "https://ericmourant.xyz/mw/wonders/165-shannon-channel-capacity-theorem/",
+  "url": "https://japer.tools/wonders/165-shannon-channel-capacity-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

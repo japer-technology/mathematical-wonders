@@ -4,7 +4,7 @@
   "name": "Turing machine",
   "identifier": "170",
   "description": "The machine has no arithmetic. It reads the symbol under its head, replaces it, moves one square, and changes state. That is the whole repertoire. It cannot add, compare, index an array or store a variable.",
-  "url": "https://ericmourant.xyz/mw/wonders/170-turing-machine/",
+  "url": "https://japer.tools/wonders/170-turing-machine/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

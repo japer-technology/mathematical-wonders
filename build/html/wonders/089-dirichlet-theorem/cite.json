@@ -4,7 +4,7 @@
   "name": "Dirichlet’s theorem",
   "identifier": "089",
   "description": "List the primes in two columns according to their remainder on division by four. The first column begins 5, 13, 17, 29, 37, 41; the second begins 3, 7, 11, 19, 23, 31. Neither column empties, and neither thins away to nothing.",
-  "url": "https://ericmourant.xyz/mw/wonders/089-dirichlet-theorem/",
+  "url": "https://japer.tools/wonders/089-dirichlet-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Normal distribution",
   "identifier": "151",
   "description": "The function $e^{-x^{2}}$ has no elementary antiderivative. Every integral of it between finite limits has to be computed numerically.",
-  "url": "https://ericmourant.xyz/mw/wonders/151-normal-distribution/",
+  "url": "https://japer.tools/wonders/151-normal-distribution/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

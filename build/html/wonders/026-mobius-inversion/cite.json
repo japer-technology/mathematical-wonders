@@ -4,7 +4,7 @@
   "name": "Möbius inversion",
   "identifier": "026",
   "description": "The divisors of 12 are 1, 2, 3, 4, 6 and 12. Add the totients of those divisors, the counts of numbers coprime to each, and the total is 1 + 1 + 2 + 2 + 2 + 4 = 12: the number you started from.",
-  "url": "https://ericmourant.xyz/mw/wonders/026-mobius-inversion/",
+  "url": "https://japer.tools/wonders/026-mobius-inversion/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

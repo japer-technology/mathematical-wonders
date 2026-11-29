@@ -4,7 +4,7 @@
   "name": "Shannon source-coding theorem",
   "identifier": "164",
   "description": "Run a compressor over a text file and the size falls. Push harder, with a larger window and a better model, and it falls further, until at some point the gains stop. The floor is not a property of the program.",
-  "url": "https://ericmourant.xyz/mw/wonders/164-shannon-source-coding-theorem/",
+  "url": "https://japer.tools/wonders/164-shannon-source-coding-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Pascal’s triangle",
   "identifier": "013",
   "description": "The triangle is usually drawn as a pyramid, but its rule is local: each entry is the sum of the two entries above it, with ones along the edges.",
-  "url": "https://ericmourant.xyz/mw/wonders/013-pascal-triangle/",
+  "url": "https://japer.tools/wonders/013-pascal-triangle/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Recurrence relations",
   "identifier": "021",
   "description": "One term of memory suffices for a sequence nobody can list to the end. Fibonacci’s rabbits are the oldest European example: each month’s pair count is the sum of the two previous months, and the numbers run $0,1,1,2,3,5,8,13,\\ldots$…",
-  "url": "https://ericmourant.xyz/mw/wonders/021-recurrence-relations/",
+  "url": "https://japer.tools/wonders/021-recurrence-relations/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Kolmogorov complexity",
   "identifier": "175",
   "description": "Take a thousand zeros. Take the string that a thousand coin tosses produce. They have the same length and nothing else in common. A compressor separates them at once: the first collapses to a few dozen bytes, the second refuses to shrink.",
-  "url": "https://ericmourant.xyz/mw/wonders/175-kolmogorov-complexity/",
+  "url": "https://japer.tools/wonders/175-kolmogorov-complexity/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Finite fields",
   "identifier": "122",
   "description": "There is no field with six elements, and the reason is a counting argument rather than an exhaustive search. A finite field must contain a copy of the integers modulo some prime, and must then be a vector space over that copy.",
-  "url": "https://ericmourant.xyz/mw/wonders/122-finite-fields/",
+  "url": "https://japer.tools/wonders/122-finite-fields/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Dominated convergence theorem",
   "identifier": "061",
   "description": "An integral is a limit of sums, and a limit is a process, so the order in which the two are taken matters. On the unit interval, let $f_n$ be a spike of height $n$ and width $1/n$ at the left end.",
-  "url": "https://ericmourant.xyz/mw/wonders/061-dominated-convergence-theorem/",
+  "url": "https://japer.tools/wonders/061-dominated-convergence-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

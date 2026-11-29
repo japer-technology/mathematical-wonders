@@ -4,7 +4,7 @@
   "name": "Ceva’s theorem",
   "identifier": "043",
   "description": "Choose a point on each side of a triangle and join each to the opposite vertex. The three lines usually miss one another and enclose a small triangle in the middle; concurrency looks like a coincidence that ought to be rare.",
-  "url": "https://ericmourant.xyz/mw/wonders/043-ceva-theorem/",
+  "url": "https://japer.tools/wonders/043-ceva-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

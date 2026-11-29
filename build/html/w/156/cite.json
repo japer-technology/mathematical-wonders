@@ -4,7 +4,7 @@
   "name": "Jensen’s inequality",
   "identifier": "156",
   "description": "The numbers 1 and 3 have average 2, and the average of their squares is 5, which is larger than 4. Squaring after averaging and averaging after squaring are different operations, and for the square the order matters in a fixed direction.",
-  "url": "https://ericmourant.xyz/mw/wonders/156-jensen-inequality/",
+  "url": "https://japer.tools/wonders/156-jensen-inequality/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Generating functions",
   "identifier": "022",
   "description": "Counting problems often produce sequences with no obvious formula. The number of ways to write $100$ as a sum of positive integers is $190{,}569{,}292$, and the number for $101$ is not obtained from it by any elementary step.",
-  "url": "https://ericmourant.xyz/mw/wonders/022-generating-functions/",
+  "url": "https://japer.tools/wonders/022-generating-functions/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

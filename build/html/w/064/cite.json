@@ -4,7 +4,7 @@
   "name": "Basel problem",
   "identifier": "064",
   "description": "Add the reciprocals of the squares and something odd happens. The sum creeps upward: $1$ after one term, $1.4636$ after five, $1.5498$ after ten, $1.6350$ after a hundred, and it never passes $1.65$.",
-  "url": "https://ericmourant.xyz/mw/wonders/064-basel-problem/",
+  "url": "https://japer.tools/wonders/064-basel-problem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

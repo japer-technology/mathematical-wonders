@@ -6,7 +6,7 @@
 <title>004 · Euclidean algorithm — 256 Mathematical Wonders</title>
 <meta name="description" content="The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/">
+<link rel="canonical" href="https://japer.tools/wonders/004-euclidean-algorithm/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -78,7 +78,7 @@
 <p>The coefficients matter as much as the divisor. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\gcd(a,b)=1</annotation></semantics></math>, the identity <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ax+by=1</annotation></semantics></math> read modulo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>≡</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">ax\equiv 1</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> is the inverse of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> modulo <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>. That inverse is the private exponent in RSA key generation, and it is what makes division possible in modular arithmetic. Linear Diophantine equations follow the same way: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">ax+by=c</annotation></semantics></math> has integer solutions exactly when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\gcd(a,b)</annotation></semantics></math> divides <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>, and the algorithm produces one.</p>
 <p>Two consequences are less obvious. The quotients along the way are the partial quotients of the continued fraction of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>/</mi><mi>b</mi></mrow><annotation encoding="application/x-tex">a/b</annotation></semantics></math>, so one run of divisions yields the best rational approximations to that ratio. And the recursion is not specific to integers: with polynomial division in place of integer division it computes the greatest common divisor of two polynomials, which is how computer algebra cancels common factors exactly.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="../003/index.html">003</a></strong> describes the division this entry repeats: extracting digits in base <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> is the same operation with the quotient kept and the divisor fixed. <strong><a href="../005/index.html">005</a></strong> turns the algorithm into a theorem about factorisation, since the lemma that a prime dividing a product divides one factor is a short consequence of the linear combination. <strong><a href="../002/index.html">002</a></strong> supplies the principle behind the stopping argument, because termination here is an instance of well-ordering, the same fact that justifies induction.</p>
+<p><strong><a href="/w/003/">003</a></strong> describes the division this entry repeats: extracting digits in base <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> is the same operation with the quotient kept and the divisor fixed. <strong><a href="/w/005/">005</a></strong> turns the algorithm into a theorem about factorisation, since the lemma that a prime dividing a product divides one factor is a short consequence of the linear combination. <strong><a href="/w/002/">002</a></strong> supplies the principle behind the stopping argument, because termination here is an instance of well-ordering, the same fact that justifies induction.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The output is not only a number but the identity <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi><mo>=</mo><mi>g</mi></mrow><annotation encoding="application/x-tex">ax+by=g</annotation></semantics></math>, which says that the greatest common divisor is the smallest positive value of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow><annotation encoding="application/x-tex">ax+by</annotation></semantics></math>. The largest of the common divisors is also the least of the combinations, two descriptions that look unrelated until the algorithm produces both at once.</p>
   </div>
@@ -108,22 +108,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="../002/index.html">002</a> · Mathematical induction</li>
-      <li><a href="../003/index.html">003</a> · Positional number systems</li>
-      <li><a href="../005/index.html">005</a> · Fundamental theorem of arithmetic</li>
+      <li><a href="/w/002/">002</a> · Mathematical induction</li>
+      <li><a href="/w/003/">003</a> · Positional number systems</li>
+      <li><a href="/w/005/">005</a> · Fundamental theorem of arithmetic</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/">https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/004-euclidean-algorithm/">https://japer.tools/wonders/004-euclidean-algorithm/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../003/index.html">← 003 Positional number systems</a><a rel="next" href="../005/index.html">005 Fundamental theorem of arithmetic →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/003/">← 003 Positional number systems</a><a rel="next" href="/w/005/">005 Fundamental theorem of arithmetic →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

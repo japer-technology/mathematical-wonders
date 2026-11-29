@@ -4,7 +4,7 @@
   "name": "Probabilistic method",
   "identifier": "031",
   "description": "Ask for a graph with no short cycles and a chromatic number of a thousand. Every picture you try fails: few short cycles means a sparse graph, sparse graphs are locally tree-like, and a tree is two-colourable.",
-  "url": "https://ericmourant.xyz/mw/wonders/031-probabilistic-method/",
+  "url": "https://japer.tools/wonders/031-probabilistic-method/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "The limit",
   "identifier": "049",
   "description": "Set $x=1$ in $(x^{2}-1)/(x-1)$ and the expression jams: the numerator and the denominator vanish together. Approach 1 without arriving and the difficulty dissolves. At $x=1.001$ the quotient is $2.001$; at $x=0.999$ it is $1.999$.",
-  "url": "https://ericmourant.xyz/mw/wonders/049-the-limit/",
+  "url": "https://japer.tools/wonders/049-the-limit/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

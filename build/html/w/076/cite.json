@@ -4,7 +4,7 @@
   "name": "Residue theorem",
   "identifier": "076",
   "description": "An integral around a closed curve samples a function at infinitely many points. The residue theorem says that for an analytic function the answer depends on finitely many numbers, one for each place where the function blows up, and on…",
-  "url": "https://ericmourant.xyz/mw/wonders/076-residue-theorem/",
+  "url": "https://japer.tools/wonders/076-residue-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

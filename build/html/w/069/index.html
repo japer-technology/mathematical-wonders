@@ -6,7 +6,7 @@
 <title>069 · De Moivre’s theorem — 256 Mathematical Wonders</title>
 <meta name="description" content="Expand (3+i)^6 by the binomial theorem and you face seven terms, four powers of 3 and a good deal of cancellation before the imaginary part disappears.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/">
+<link rel="canonical" href="https://japer.tools/wonders/069-de-moivre-theorem/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -76,7 +76,7 @@
 <p>The multiple-angle formulas are the first harvest. Because the expansion of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>θ</mi><mo>+</mo><mi>i</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>θ</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">(\cos\theta+i\sin\theta)^n</annotation></semantics></math> has real part <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>n</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">\cos n\theta</annotation></semantics></math>, that cosine is a polynomial of degree <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><mi>θ</mi></mrow><annotation encoding="application/x-tex">\cos\theta</annotation></semantics></math> alone: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>3</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">4x^3-3x</annotation></semantics></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">n=3</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><msup><mi>x</mi><mn>5</mn></msup><mo>−</mo><mn>20</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">16x^5-20x^3+5x</annotation></semantics></math> for <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">n=5</annotation></semantics></math>. These are the Chebyshev polynomials, and because they oscillate evenly between <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn></mrow><annotation encoding="application/x-tex">-1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> on that interval, truncating their series spreads the approximation error evenly instead of piling it up at the ends.</p>
 <p>The second harvest is roots. Running the theorem backwards divides an angle by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, which solves <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mi>n</mi></msup><mo>=</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">z^n=w</annotation></semantics></math> for every nonzero <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math> and produces <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> answers rather than one. The third is structural: the functions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>i</mi><mi>n</mi><mi>θ</mi></mrow></msup><annotation encoding="application/x-tex">e^{in\theta}</annotation></semantics></math> for integer <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> are the basis of Fourier series, and the theorem is what makes their products behave predictably.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="../041/index.html">041</a></strong>, the angle-addition formulas, is the case <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n=2</annotation></semantics></math> of this theorem, obtained by expanding a product of two unit complex numbers. <strong><a href="../066/index.html">066</a></strong>, Euler’s formula, contains the theorem as the integer case of the law of exponents. <strong><a href="../070/index.html">070</a></strong>, the roots of unity, is the theorem read backwards: the equation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mi>n</mi></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">z^n=1</annotation></semantics></math> asks which angles survive multiplication by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> and return to a full turn.</p>
+<p><strong><a href="/w/041/">041</a></strong>, the angle-addition formulas, is the case <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n=2</annotation></semantics></math> of this theorem, obtained by expanding a product of two unit complex numbers. <strong><a href="/w/066/">066</a></strong>, Euler’s formula, contains the theorem as the integer case of the law of exponents. <strong><a href="/w/070/">070</a></strong>, the roots of unity, is the theorem read backwards: the equation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>z</mi><mi>n</mi></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">z^n=1</annotation></semantics></math> asks which angles survive multiplication by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> and return to a full turn.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The theorem is a trigonometric identity only in its clothing. Its content is that the unit circle is a group under multiplication and that raising to a power is the integer action on that group. Once that is seen, the multiple-angle formulas stop being facts to remember and become the arithmetic of angles written in the coordinates of the plane.</p>
   </div>
@@ -103,22 +103,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="../041/index.html">041</a> · Angle-addition formulas</li>
-      <li><a href="../066/index.html">066</a> · Euler’s formula</li>
-      <li><a href="../070/index.html">070</a> · Roots of unity</li>
+      <li><a href="/w/041/">041</a> · Angle-addition formulas</li>
+      <li><a href="/w/066/">066</a> · Euler’s formula</li>
+      <li><a href="/w/070/">070</a> · Roots of unity</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/">https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/069-de-moivre-theorem/">https://japer.tools/wonders/069-de-moivre-theorem/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../068/index.html">← 068 Polar representation</a><a rel="next" href="../070/index.html">070 Roots of unity →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/068/">← 068 Polar representation</a><a rel="next" href="/w/070/">070 Roots of unity →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

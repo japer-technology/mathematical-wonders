@@ -4,7 +4,7 @@
   "name": "Halting problem",
   "identifier": "172",
   "description": "Write a program that tests the even numbers above two in order and stops at the first one that is not a sum of two primes. Nobody knows whether it ever stops. Every even number checked so far is such a sum, but no proof covers all of them.",
-  "url": "https://ericmourant.xyz/mw/wonders/172-halting-problem/",
+  "url": "https://japer.tools/wonders/172-halting-problem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

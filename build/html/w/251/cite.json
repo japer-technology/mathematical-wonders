@@ -4,7 +4,7 @@
   "name": "Lotka–Volterra equations",
   "identifier": "251",
   "description": "Two species share a pond. The prey breed, the predators eat them, and the predators starve when the prey run out. Write the simplest two equations that express this and something unexpected appears: the populations do not settle.",
-  "url": "https://ericmourant.xyz/mw/wonders/251-lotka-volterra-equations/",
+  "url": "https://japer.tools/wonders/251-lotka-volterra-equations/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

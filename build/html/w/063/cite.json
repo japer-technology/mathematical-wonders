@@ -4,7 +4,7 @@
   "name": "Stirling’s approximation",
   "identifier": "063",
   "description": "Sixty factorial is an 82-digit number: $8.3209871\\times10^{81}$. Multiplying it out takes sixty steps and produces mostly noise, since only the leading digits are wanted, and those can be had without multiplying anything at all.",
-  "url": "https://ericmourant.xyz/mw/wonders/063-stirling-approximation/",
+  "url": "https://japer.tools/wonders/063-stirling-approximation/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

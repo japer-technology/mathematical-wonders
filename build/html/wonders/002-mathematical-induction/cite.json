@@ -4,7 +4,7 @@
   "name": "Mathematical induction",
   "identifier": "002",
   "description": "A proof about every natural number cannot inspect every natural number. There are too many of them. Induction escapes that impasse by asking a narrower question: can the claim begin, and can it survive one more step?",
-  "url": "https://ericmourant.xyz/mw/wonders/002-mathematical-induction/",
+  "url": "https://japer.tools/wonders/002-mathematical-induction/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

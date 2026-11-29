@@ -28,7 +28,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/001-peano-axioms/"
+      "url": "https://japer.tools/wonders/001-peano-axioms/"
     },
     {
       "id": "002",
@@ -56,7 +56,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/002-mathematical-induction/"
+      "url": "https://japer.tools/wonders/002-mathematical-induction/"
     },
     {
       "id": "003",
@@ -84,7 +84,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/003-positional-number-systems/"
+      "url": "https://japer.tools/wonders/003-positional-number-systems/"
     },
     {
       "id": "004",
@@ -112,7 +112,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/"
+      "url": "https://japer.tools/wonders/004-euclidean-algorithm/"
     },
     {
       "id": "005",
@@ -140,7 +140,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/005-fundamental-theorem-arithmetic/"
+      "url": "https://japer.tools/wonders/005-fundamental-theorem-arithmetic/"
     },
     {
       "id": "006",
@@ -168,7 +168,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/006-euclid-proof-infinitely-many-primes/"
+      "url": "https://japer.tools/wonders/006-euclid-proof-infinitely-many-primes/"
     },
     {
       "id": "007",
@@ -196,7 +196,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/007-irrationality-of-2/"
+      "url": "https://japer.tools/wonders/007-irrationality-of-2/"
     },
     {
       "id": "008",
@@ -224,7 +224,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/008-arithmetic-progressions/"
+      "url": "https://japer.tools/wonders/008-arithmetic-progressions/"
     },
     {
       "id": "009",
@@ -252,7 +252,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/009-geometric-progressions/"
+      "url": "https://japer.tools/wonders/009-geometric-progressions/"
     },
     {
       "id": "010",
@@ -280,7 +280,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/010-infinite-geometric-series/"
+      "url": "https://japer.tools/wonders/010-infinite-geometric-series/"
     },
     {
       "id": "011",
@@ -308,7 +308,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/011-divergence-of-harmonic-series/"
+      "url": "https://japer.tools/wonders/011-divergence-of-harmonic-series/"
     },
     {
       "id": "012",
@@ -336,7 +336,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/012-binomial-theorem/"
+      "url": "https://japer.tools/wonders/012-binomial-theorem/"
     },
     {
       "id": "013",
@@ -364,7 +364,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/013-pascal-triangle/"
+      "url": "https://japer.tools/wonders/013-pascal-triangle/"
     },
     {
       "id": "014",
@@ -392,7 +392,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/014-fibonacci-recurrence/"
+      "url": "https://japer.tools/wonders/014-fibonacci-recurrence/"
     },
     {
       "id": "015",
@@ -420,7 +420,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/015-golden-ratio/"
+      "url": "https://japer.tools/wonders/015-golden-ratio/"
     },
     {
       "id": "016",
@@ -448,7 +448,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/016-pigeonhole-principle/"
+      "url": "https://japer.tools/wonders/016-pigeonhole-principle/"
     },
     {
       "id": "017",
@@ -476,7 +476,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/017-quadratic-formula/"
+      "url": "https://japer.tools/wonders/017-quadratic-formula/"
     },
     {
       "id": "018",
@@ -504,7 +504,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/018-viete-formulas/"
+      "url": "https://japer.tools/wonders/018-viete-formulas/"
     },
     {
       "id": "019",
@@ -532,7 +532,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/019-fundamental-theorem-algebra/"
+      "url": "https://japer.tools/wonders/019-fundamental-theorem-algebra/"
     },
     {
       "id": "020",
@@ -560,7 +560,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/020-lagrange-interpolation/"
+      "url": "https://japer.tools/wonders/020-lagrange-interpolation/"
     },
     {
       "id": "021",
@@ -588,7 +588,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/021-recurrence-relations/"
+      "url": "https://japer.tools/wonders/021-recurrence-relations/"
     },
     {
       "id": "022",
@@ -616,7 +616,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/022-generating-functions/"
+      "url": "https://japer.tools/wonders/022-generating-functions/"
     },
     {
       "id": "023",
@@ -644,7 +644,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/023-inclusion-exclusion-principle/"
+      "url": "https://japer.tools/wonders/023-inclusion-exclusion-principle/"
     },
     {
       "id": "024",
@@ -672,7 +672,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/024-catalan-numbers/"
+      "url": "https://japer.tools/wonders/024-catalan-numbers/"
     },
     {
       "id": "025",
@@ -700,7 +700,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/025-vandermonde-identity/"
+      "url": "https://japer.tools/wonders/025-vandermonde-identity/"
     },
     {
       "id": "026",
@@ -728,7 +728,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/026-mobius-inversion/"
+      "url": "https://japer.tools/wonders/026-mobius-inversion/"
     },
     {
       "id": "027",
@@ -756,7 +756,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/027-burnside-lemma/"
+      "url": "https://japer.tools/wonders/027-burnside-lemma/"
     },
     {
       "id": "028",
@@ -784,7 +784,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/028-polya-enumeration-theorem/"
+      "url": "https://japer.tools/wonders/028-polya-enumeration-theorem/"
     },
     {
       "id": "029",
@@ -812,7 +812,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/029-hall-marriage-theorem/"
+      "url": "https://japer.tools/wonders/029-hall-marriage-theorem/"
     },
     {
       "id": "030",
@@ -840,7 +840,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/030-ramsey-theorem/"
+      "url": "https://japer.tools/wonders/030-ramsey-theorem/"
     },
     {
       "id": "031",
@@ -868,7 +868,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/031-probabilistic-method/"
+      "url": "https://japer.tools/wonders/031-probabilistic-method/"
     },
     {
       "id": "032",
@@ -896,7 +896,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/032-four-colour-theorem/"
+      "url": "https://japer.tools/wonders/032-four-colour-theorem/"
     },
     {
       "id": "033",
@@ -924,7 +924,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/033-pythagorean-theorem/"
+      "url": "https://japer.tools/wonders/033-pythagorean-theorem/"
     },
     {
       "id": "034",
@@ -952,7 +952,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/034-euclid-parallel-postulate/"
+      "url": "https://japer.tools/wonders/034-euclid-parallel-postulate/"
     },
     {
       "id": "035",
@@ -980,7 +980,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/035-law-of-sines/"
+      "url": "https://japer.tools/wonders/035-law-of-sines/"
     },
     {
       "id": "036",
@@ -1008,7 +1008,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/036-law-of-cosines/"
+      "url": "https://japer.tools/wonders/036-law-of-cosines/"
     },
     {
       "id": "037",
@@ -1036,7 +1036,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/037-heron-formula/"
+      "url": "https://japer.tools/wonders/037-heron-formula/"
     },
     {
       "id": "038",
@@ -1064,7 +1064,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/038-area-of-circle/"
+      "url": "https://japer.tools/wonders/038-area-of-circle/"
     },
     {
       "id": "039",
@@ -1092,7 +1092,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/039-circumference-of-circle/"
+      "url": "https://japer.tools/wonders/039-circumference-of-circle/"
     },
     {
       "id": "040",
@@ -1120,7 +1120,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/040-pythagorean-trigonometric-identity/"
+      "url": "https://japer.tools/wonders/040-pythagorean-trigonometric-identity/"
     },
     {
       "id": "041",
@@ -1148,7 +1148,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/041-angle-addition-formulas/"
+      "url": "https://japer.tools/wonders/041-angle-addition-formulas/"
     },
     {
       "id": "042",
@@ -1176,7 +1176,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/042-spherical-law-cosines/"
+      "url": "https://japer.tools/wonders/042-spherical-law-cosines/"
     },
     {
       "id": "043",
@@ -1204,7 +1204,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/043-ceva-theorem/"
+      "url": "https://japer.tools/wonders/043-ceva-theorem/"
     },
     {
       "id": "044",
@@ -1232,7 +1232,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/044-menelaus-theorem/"
+      "url": "https://japer.tools/wonders/044-menelaus-theorem/"
     },
     {
       "id": "045",
@@ -1260,7 +1260,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/045-pick-theorem/"
+      "url": "https://japer.tools/wonders/045-pick-theorem/"
     },
     {
       "id": "046",
@@ -1288,7 +1288,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/046-descartes-circle-theorem/"
+      "url": "https://japer.tools/wonders/046-descartes-circle-theorem/"
     },
     {
       "id": "047",
@@ -1316,7 +1316,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/047-euler-line/"
+      "url": "https://japer.tools/wonders/047-euler-line/"
     },
     {
       "id": "048",
@@ -1344,7 +1344,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/048-constructible-numbers/"
+      "url": "https://japer.tools/wonders/048-constructible-numbers/"
     },
     {
       "id": "049",
@@ -1372,7 +1372,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/049-the-limit/"
+      "url": "https://japer.tools/wonders/049-the-limit/"
     },
     {
       "id": "050",
@@ -1400,7 +1400,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/050-the-derivative/"
+      "url": "https://japer.tools/wonders/050-the-derivative/"
     },
     {
       "id": "051",
@@ -1428,7 +1428,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/051-chain-rule/"
+      "url": "https://japer.tools/wonders/051-chain-rule/"
     },
     {
       "id": "052",
@@ -1456,7 +1456,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/052-fundamental-theorem-calculus/"
+      "url": "https://japer.tools/wonders/052-fundamental-theorem-calculus/"
     },
     {
       "id": "053",
@@ -1484,7 +1484,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/053-mean-value-theorem/"
+      "url": "https://japer.tools/wonders/053-mean-value-theorem/"
     },
     {
       "id": "054",
@@ -1512,7 +1512,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/054-taylor-theorem/"
+      "url": "https://japer.tools/wonders/054-taylor-theorem/"
     },
     {
       "id": "055",
@@ -1540,7 +1540,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/055-newton-method/"
+      "url": "https://japer.tools/wonders/055-newton-method/"
     },
     {
       "id": "056",
@@ -1568,7 +1568,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/056-integration-by-parts/"
+      "url": "https://japer.tools/wonders/056-integration-by-parts/"
     },
     {
       "id": "057",
@@ -1596,7 +1596,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/057-change-of-variables-jacobians/"
+      "url": "https://japer.tools/wonders/057-change-of-variables-jacobians/"
     },
     {
       "id": "058",
@@ -1624,7 +1624,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/058-lhopital-rule/"
+      "url": "https://japer.tools/wonders/058-lhopital-rule/"
     },
     {
       "id": "059",
@@ -1652,7 +1652,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/059-riemann-integral/"
+      "url": "https://japer.tools/wonders/059-riemann-integral/"
     },
     {
       "id": "060",
@@ -1680,7 +1680,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/060-lebesgue-integral/"
+      "url": "https://japer.tools/wonders/060-lebesgue-integral/"
     },
     {
       "id": "061",
@@ -1708,7 +1708,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/061-dominated-convergence-theorem/"
+      "url": "https://japer.tools/wonders/061-dominated-convergence-theorem/"
     },
     {
       "id": "062",
@@ -1736,7 +1736,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/062-gamma-function/"
+      "url": "https://japer.tools/wonders/062-gamma-function/"
     },
     {
       "id": "063",
@@ -1764,7 +1764,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/063-stirling-approximation/"
+      "url": "https://japer.tools/wonders/063-stirling-approximation/"
     },
     {
       "id": "064",
@@ -1792,7 +1792,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/064-basel-problem/"
+      "url": "https://japer.tools/wonders/064-basel-problem/"
     },
     {
       "id": "065",
@@ -1820,7 +1820,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/065-the-imaginary-unit/"
+      "url": "https://japer.tools/wonders/065-the-imaginary-unit/"
     },
     {
       "id": "066",
@@ -1848,7 +1848,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/066-euler-formula/"
+      "url": "https://japer.tools/wonders/066-euler-formula/"
     },
     {
       "id": "067",
@@ -1876,7 +1876,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/067-euler-identity/"
+      "url": "https://japer.tools/wonders/067-euler-identity/"
     },
     {
       "id": "068",
@@ -1904,7 +1904,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/068-polar-representation/"
+      "url": "https://japer.tools/wonders/068-polar-representation/"
     },
     {
       "id": "069",
@@ -1932,7 +1932,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/"
+      "url": "https://japer.tools/wonders/069-de-moivre-theorem/"
     },
     {
       "id": "070",
@@ -1960,7 +1960,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/070-roots-of-unity/"
+      "url": "https://japer.tools/wonders/070-roots-of-unity/"
     },
     {
       "id": "071",
@@ -1988,7 +1988,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/071-complex-logarithm/"
+      "url": "https://japer.tools/wonders/071-complex-logarithm/"
     },
     {
       "id": "072",
@@ -2016,7 +2016,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/072-cauchy-riemann-equations/"
+      "url": "https://japer.tools/wonders/072-cauchy-riemann-equations/"
     },
     {
       "id": "073",
@@ -2044,7 +2044,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/073-cauchy-integral-theorem/"
+      "url": "https://japer.tools/wonders/073-cauchy-integral-theorem/"
     },
     {
       "id": "074",
@@ -2072,7 +2072,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/074-cauchy-integral-formula/"
+      "url": "https://japer.tools/wonders/074-cauchy-integral-formula/"
     },
     {
       "id": "075",
@@ -2100,7 +2100,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/075-liouville-theorem/"
+      "url": "https://japer.tools/wonders/075-liouville-theorem/"
     },
     {
       "id": "076",
@@ -2128,7 +2128,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/076-residue-theorem/"
+      "url": "https://japer.tools/wonders/076-residue-theorem/"
     },
     {
       "id": "077",
@@ -2156,7 +2156,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/077-argument-principle/"
+      "url": "https://japer.tools/wonders/077-argument-principle/"
     },
     {
       "id": "078",
@@ -2184,7 +2184,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/078-riemann-mapping-theorem/"
+      "url": "https://japer.tools/wonders/078-riemann-mapping-theorem/"
     },
     {
       "id": "079",
@@ -2212,7 +2212,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/079-analytic-continuation/"
+      "url": "https://japer.tools/wonders/079-analytic-continuation/"
     },
     {
       "id": "080",
@@ -2240,7 +2240,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/080-picard-theorem/"
+      "url": "https://japer.tools/wonders/080-picard-theorem/"
     },
     {
       "id": "081",
@@ -2268,7 +2268,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/081-modular-arithmetic/"
+      "url": "https://japer.tools/wonders/081-modular-arithmetic/"
     },
     {
       "id": "082",
@@ -2296,7 +2296,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/082-fermat-little-theorem/"
+      "url": "https://japer.tools/wonders/082-fermat-little-theorem/"
     },
     {
       "id": "083",
@@ -2324,7 +2324,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/083-euler-theorem/"
+      "url": "https://japer.tools/wonders/083-euler-theorem/"
     },
     {
       "id": "084",
@@ -2352,7 +2352,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/084-chinese-remainder-theorem/"
+      "url": "https://japer.tools/wonders/084-chinese-remainder-theorem/"
     },
     {
       "id": "085",
@@ -2380,7 +2380,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/085-wilson-theorem/"
+      "url": "https://japer.tools/wonders/085-wilson-theorem/"
     },
     {
       "id": "086",
@@ -2408,7 +2408,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/086-quadratic-reciprocity/"
+      "url": "https://japer.tools/wonders/086-quadratic-reciprocity/"
     },
     {
       "id": "087",
@@ -2436,7 +2436,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/087-pell-equation/"
+      "url": "https://japer.tools/wonders/087-pell-equation/"
     },
     {
       "id": "088",
@@ -2464,7 +2464,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/088-continued-fractions/"
+      "url": "https://japer.tools/wonders/088-continued-fractions/"
     },
     {
       "id": "089",
@@ -2492,7 +2492,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/089-dirichlet-theorem/"
+      "url": "https://japer.tools/wonders/089-dirichlet-theorem/"
     },
     {
       "id": "090",
@@ -2520,7 +2520,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/090-euler-product-zeta-function/"
+      "url": "https://japer.tools/wonders/090-euler-product-zeta-function/"
     },
     {
       "id": "091",
@@ -2548,7 +2548,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/091-riemann-zeta-functional-equation/"
+      "url": "https://japer.tools/wonders/091-riemann-zeta-functional-equation/"
     },
     {
       "id": "092",
@@ -2576,7 +2576,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/092-prime-number-theorem/"
+      "url": "https://japer.tools/wonders/092-prime-number-theorem/"
     },
     {
       "id": "093",
@@ -2604,7 +2604,7 @@
       "theorems": 2,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/093-riemann-hypothesis/"
+      "url": "https://japer.tools/wonders/093-riemann-hypothesis/"
     },
     {
       "id": "094",
@@ -2632,7 +2632,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/094-fermat-last-theorem/"
+      "url": "https://japer.tools/wonders/094-fermat-last-theorem/"
     },
     {
       "id": "095",
@@ -2660,7 +2660,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/095-modularity-theorem/"
+      "url": "https://japer.tools/wonders/095-modularity-theorem/"
     },
     {
       "id": "096",
@@ -2688,7 +2688,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/096-ramanujan-partition-congruences/"
+      "url": "https://japer.tools/wonders/096-ramanujan-partition-congruences/"
     },
     {
       "id": "097",
@@ -2716,7 +2716,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/097-gaussian-elimination/"
+      "url": "https://japer.tools/wonders/097-gaussian-elimination/"
     },
     {
       "id": "098",
@@ -2744,7 +2744,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/098-vector-spaces-bases/"
+      "url": "https://japer.tools/wonders/098-vector-spaces-bases/"
     },
     {
       "id": "099",
@@ -2772,7 +2772,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/099-rank-nullity-theorem/"
+      "url": "https://japer.tools/wonders/099-rank-nullity-theorem/"
     },
     {
       "id": "100",
@@ -2800,7 +2800,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/100-determinant/"
+      "url": "https://japer.tools/wonders/100-determinant/"
     },
     {
       "id": "101",
@@ -2828,7 +2828,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/101-cramer-rule/"
+      "url": "https://japer.tools/wonders/101-cramer-rule/"
     },
     {
       "id": "102",
@@ -2856,7 +2856,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/102-eigenvalue-equation/"
+      "url": "https://japer.tools/wonders/102-eigenvalue-equation/"
     },
     {
       "id": "103",
@@ -2884,7 +2884,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/103-spectral-theorem/"
+      "url": "https://japer.tools/wonders/103-spectral-theorem/"
     },
     {
       "id": "104",
@@ -2912,7 +2912,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/104-gram-schmidt-process/"
+      "url": "https://japer.tools/wonders/104-gram-schmidt-process/"
     },
     {
       "id": "105",
@@ -2940,7 +2940,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/105-lu-decomposition/"
+      "url": "https://japer.tools/wonders/105-lu-decomposition/"
     },
     {
       "id": "106",
@@ -2968,7 +2968,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/106-qr-decomposition/"
+      "url": "https://japer.tools/wonders/106-qr-decomposition/"
     },
     {
       "id": "107",
@@ -2996,7 +2996,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/107-cholesky-decomposition/"
+      "url": "https://japer.tools/wonders/107-cholesky-decomposition/"
     },
     {
       "id": "108",
@@ -3024,7 +3024,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/108-singular-value-decomposition/"
+      "url": "https://japer.tools/wonders/108-singular-value-decomposition/"
     },
     {
       "id": "109",
@@ -3052,7 +3052,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/109-principal-component-analysis/"
+      "url": "https://japer.tools/wonders/109-principal-component-analysis/"
     },
     {
       "id": "110",
@@ -3080,7 +3080,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/110-matrix-exponential/"
+      "url": "https://japer.tools/wonders/110-matrix-exponential/"
     },
     {
       "id": "111",
@@ -3108,7 +3108,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/111-cayley-hamilton-theorem/"
+      "url": "https://japer.tools/wonders/111-cayley-hamilton-theorem/"
     },
     {
       "id": "112",
@@ -3136,7 +3136,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/112-perron-frobenius-theorem/"
+      "url": "https://japer.tools/wonders/112-perron-frobenius-theorem/"
     },
     {
       "id": "113",
@@ -3164,7 +3164,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/113-group-axioms/"
+      "url": "https://japer.tools/wonders/113-group-axioms/"
     },
     {
       "id": "114",
@@ -3192,7 +3192,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/114-lagrange-theorem/"
+      "url": "https://japer.tools/wonders/114-lagrange-theorem/"
     },
     {
       "id": "115",
@@ -3220,7 +3220,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/115-cayley-theorem/"
+      "url": "https://japer.tools/wonders/115-cayley-theorem/"
     },
     {
       "id": "116",
@@ -3248,7 +3248,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/116-orbit-stabiliser-theorem/"
+      "url": "https://japer.tools/wonders/116-orbit-stabiliser-theorem/"
     },
     {
       "id": "117",
@@ -3276,7 +3276,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/117-class-equation/"
+      "url": "https://japer.tools/wonders/117-class-equation/"
     },
     {
       "id": "118",
@@ -3304,7 +3304,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/118-sylow-theorems/"
+      "url": "https://japer.tools/wonders/118-sylow-theorems/"
     },
     {
       "id": "119",
@@ -3332,7 +3332,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/119-first-isomorphism-theorem/"
+      "url": "https://japer.tools/wonders/119-first-isomorphism-theorem/"
     },
     {
       "id": "120",
@@ -3360,7 +3360,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/120-quotient-groups/"
+      "url": "https://japer.tools/wonders/120-quotient-groups/"
     },
     {
       "id": "121",
@@ -3388,7 +3388,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/121-rings-and-ideals/"
+      "url": "https://japer.tools/wonders/121-rings-and-ideals/"
     },
     {
       "id": "122",
@@ -3416,7 +3416,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/122-finite-fields/"
+      "url": "https://japer.tools/wonders/122-finite-fields/"
     },
     {
       "id": "123",
@@ -3444,7 +3444,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/123-fundamental-theorem-finite-abelian-groups/"
+      "url": "https://japer.tools/wonders/123-fundamental-theorem-finite-abelian-groups/"
     },
     {
       "id": "124",
@@ -3472,7 +3472,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/124-galois-theory/"
+      "url": "https://japer.tools/wonders/124-galois-theory/"
     },
     {
       "id": "125",
@@ -3500,7 +3500,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/125-abel-ruffini-theorem/"
+      "url": "https://japer.tools/wonders/125-abel-ruffini-theorem/"
     },
     {
       "id": "126",
@@ -3528,7 +3528,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/126-representation-theory/"
+      "url": "https://japer.tools/wonders/126-representation-theory/"
     },
     {
       "id": "127",
@@ -3556,7 +3556,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/127-lie-groups-lie-algebras/"
+      "url": "https://japer.tools/wonders/127-lie-groups-lie-algebras/"
     },
     {
       "id": "128",
@@ -3584,7 +3584,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/128-yoneda-lemma/"
+      "url": "https://japer.tools/wonders/128-yoneda-lemma/"
     },
     {
       "id": "129",
@@ -3612,7 +3612,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/129-euler-characteristic/"
+      "url": "https://japer.tools/wonders/129-euler-characteristic/"
     },
     {
       "id": "130",
@@ -3640,7 +3640,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/130-gauss-theorema-egregium/"
+      "url": "https://japer.tools/wonders/130-gauss-theorema-egregium/"
     },
     {
       "id": "131",
@@ -3668,7 +3668,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/131-gauss-bonnet-theorem/"
+      "url": "https://japer.tools/wonders/131-gauss-bonnet-theorem/"
     },
     {
       "id": "132",
@@ -3696,7 +3696,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/132-jordan-curve-theorem/"
+      "url": "https://japer.tools/wonders/132-jordan-curve-theorem/"
     },
     {
       "id": "133",
@@ -3724,7 +3724,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/133-brouwer-fixed-point-theorem/"
+      "url": "https://japer.tools/wonders/133-brouwer-fixed-point-theorem/"
     },
     {
       "id": "134",
@@ -3752,7 +3752,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/134-borsuk-ulam-theorem/"
+      "url": "https://japer.tools/wonders/134-borsuk-ulam-theorem/"
     },
     {
       "id": "135",
@@ -3780,7 +3780,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/135-hairy-ball-theorem/"
+      "url": "https://japer.tools/wonders/135-hairy-ball-theorem/"
     },
     {
       "id": "136",
@@ -3808,7 +3808,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/136-invariance-of-domain/"
+      "url": "https://japer.tools/wonders/136-invariance-of-domain/"
     },
     {
       "id": "137",
@@ -3836,7 +3836,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/137-fundamental-group/"
+      "url": "https://japer.tools/wonders/137-fundamental-group/"
     },
     {
       "id": "138",
@@ -3864,7 +3864,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/138-homology/"
+      "url": "https://japer.tools/wonders/138-homology/"
     },
     {
       "id": "139",
@@ -3892,7 +3892,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/139-cohomology/"
+      "url": "https://japer.tools/wonders/139-cohomology/"
     },
     {
       "id": "140",
@@ -3920,7 +3920,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/140-poincare-duality/"
+      "url": "https://japer.tools/wonders/140-poincare-duality/"
     },
     {
       "id": "141",
@@ -3948,7 +3948,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/141-generalised-stokes-theorem/"
+      "url": "https://japer.tools/wonders/141-generalised-stokes-theorem/"
     },
     {
       "id": "142",
@@ -3976,7 +3976,7 @@
       "theorems": 4,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/142-knot-invariants/"
+      "url": "https://japer.tools/wonders/142-knot-invariants/"
     },
     {
       "id": "143",
@@ -4004,7 +4004,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/143-classification-of-surfaces/"
+      "url": "https://japer.tools/wonders/143-classification-of-surfaces/"
     },
     {
       "id": "144",
@@ -4032,7 +4032,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/144-poincare-conjecture-ricci-flow/"
+      "url": "https://japer.tools/wonders/144-poincare-conjecture-ricci-flow/"
     },
     {
       "id": "145",
@@ -4060,7 +4060,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/145-kolmogorov-probability-axioms/"
+      "url": "https://japer.tools/wonders/145-kolmogorov-probability-axioms/"
     },
     {
       "id": "146",
@@ -4088,7 +4088,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/146-bayes-theorem/"
+      "url": "https://japer.tools/wonders/146-bayes-theorem/"
     },
     {
       "id": "147",
@@ -4116,7 +4116,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/147-law-of-total-probability/"
+      "url": "https://japer.tools/wonders/147-law-of-total-probability/"
     },
     {
       "id": "148",
@@ -4144,7 +4144,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/148-tower-property-expectation/"
+      "url": "https://japer.tools/wonders/148-tower-property-expectation/"
     },
     {
       "id": "149",
@@ -4172,7 +4172,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/149-binomial-distribution/"
+      "url": "https://japer.tools/wonders/149-binomial-distribution/"
     },
     {
       "id": "150",
@@ -4200,7 +4200,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/150-poisson-distribution/"
+      "url": "https://japer.tools/wonders/150-poisson-distribution/"
     },
     {
       "id": "151",
@@ -4228,7 +4228,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/151-normal-distribution/"
+      "url": "https://japer.tools/wonders/151-normal-distribution/"
     },
     {
       "id": "152",
@@ -4256,7 +4256,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/152-law-of-large-numbers/"
+      "url": "https://japer.tools/wonders/152-law-of-large-numbers/"
     },
     {
       "id": "153",
@@ -4284,7 +4284,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/153-central-limit-theorem/"
+      "url": "https://japer.tools/wonders/153-central-limit-theorem/"
     },
     {
       "id": "154",
@@ -4312,7 +4312,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/154-markov-chains/"
+      "url": "https://japer.tools/wonders/154-markov-chains/"
     },
     {
       "id": "155",
@@ -4340,7 +4340,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/155-brownian-motion/"
+      "url": "https://japer.tools/wonders/155-brownian-motion/"
     },
     {
       "id": "156",
@@ -4368,7 +4368,7 @@
       "theorems": 6,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/156-jensen-inequality/"
+      "url": "https://japer.tools/wonders/156-jensen-inequality/"
     },
     {
       "id": "157",
@@ -4396,7 +4396,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/157-markov-inequality/"
+      "url": "https://japer.tools/wonders/157-markov-inequality/"
     },
     {
       "id": "158",
@@ -4424,7 +4424,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/"
+      "url": "https://japer.tools/wonders/158-chebyshev-inequality/"
     },
     {
       "id": "159",
@@ -4452,7 +4452,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/159-chernoff-bounds/"
+      "url": "https://japer.tools/wonders/159-chernoff-bounds/"
     },
     {
       "id": "160",
@@ -4480,7 +4480,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/160-fisher-information-cramer-rao-bound/"
+      "url": "https://japer.tools/wonders/160-fisher-information-cramer-rao-bound/"
     },
     {
       "id": "161",
@@ -4508,7 +4508,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/161-shannon-entropy/"
+      "url": "https://japer.tools/wonders/161-shannon-entropy/"
     },
     {
       "id": "162",
@@ -4536,7 +4536,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/162-mutual-information/"
+      "url": "https://japer.tools/wonders/162-mutual-information/"
     },
     {
       "id": "163",
@@ -4564,7 +4564,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/163-kullback-leibler-divergence/"
+      "url": "https://japer.tools/wonders/163-kullback-leibler-divergence/"
     },
     {
       "id": "164",
@@ -4592,7 +4592,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/164-shannon-source-coding-theorem/"
+      "url": "https://japer.tools/wonders/164-shannon-source-coding-theorem/"
     },
     {
       "id": "165",
@@ -4620,7 +4620,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/165-shannon-channel-capacity-theorem/"
+      "url": "https://japer.tools/wonders/165-shannon-channel-capacity-theorem/"
     },
     {
       "id": "166",
@@ -4648,7 +4648,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/166-nyquist-shannon-sampling-theorem/"
+      "url": "https://japer.tools/wonders/166-nyquist-shannon-sampling-theorem/"
     },
     {
       "id": "167",
@@ -4676,7 +4676,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/167-fourier-transform/"
+      "url": "https://japer.tools/wonders/167-fourier-transform/"
     },
     {
       "id": "168",
@@ -4704,7 +4704,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/168-convolution-theorem/"
+      "url": "https://japer.tools/wonders/168-convolution-theorem/"
     },
     {
       "id": "169",
@@ -4732,7 +4732,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/169-fast-fourier-transform/"
+      "url": "https://japer.tools/wonders/169-fast-fourier-transform/"
     },
     {
       "id": "170",
@@ -4760,7 +4760,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/170-turing-machine/"
+      "url": "https://japer.tools/wonders/170-turing-machine/"
     },
     {
       "id": "171",
@@ -4788,7 +4788,7 @@
       "theorems": 1,
       "conjectures": 1,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/171-church-turing-thesis/"
+      "url": "https://japer.tools/wonders/171-church-turing-thesis/"
     },
     {
       "id": "172",
@@ -4816,7 +4816,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/172-halting-problem/"
+      "url": "https://japer.tools/wonders/172-halting-problem/"
     },
     {
       "id": "173",
@@ -4844,7 +4844,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/173-godel-first-incompleteness-theorem/"
+      "url": "https://japer.tools/wonders/173-godel-first-incompleteness-theorem/"
     },
     {
       "id": "174",
@@ -4872,7 +4872,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/174-godel-second-incompleteness-theorem/"
+      "url": "https://japer.tools/wonders/174-godel-second-incompleteness-theorem/"
     },
     {
       "id": "175",
@@ -4900,7 +4900,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/175-kolmogorov-complexity/"
+      "url": "https://japer.tools/wonders/175-kolmogorov-complexity/"
     },
     {
       "id": "176",
@@ -4928,7 +4928,7 @@
       "theorems": 5,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/176-p-versus-np/"
+      "url": "https://japer.tools/wonders/176-p-versus-np/"
     },
     {
       "id": "177",
@@ -4956,7 +4956,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/177-picard-lindelof-theorem/"
+      "url": "https://japer.tools/wonders/177-picard-lindelof-theorem/"
     },
     {
       "id": "178",
@@ -4984,7 +4984,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/178-laplace-transform/"
+      "url": "https://japer.tools/wonders/178-laplace-transform/"
     },
     {
       "id": "179",
@@ -5012,7 +5012,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/179-sturm-liouville-theory/"
+      "url": "https://japer.tools/wonders/179-sturm-liouville-theory/"
     },
     {
       "id": "180",
@@ -5040,7 +5040,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/180-green-functions/"
+      "url": "https://japer.tools/wonders/180-green-functions/"
     },
     {
       "id": "181",
@@ -5068,7 +5068,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/181-laplace-equation/"
+      "url": "https://japer.tools/wonders/181-laplace-equation/"
     },
     {
       "id": "182",
@@ -5096,7 +5096,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/182-poisson-equation/"
+      "url": "https://japer.tools/wonders/182-poisson-equation/"
     },
     {
       "id": "183",
@@ -5124,7 +5124,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/183-heat-equation/"
+      "url": "https://japer.tools/wonders/183-heat-equation/"
     },
     {
       "id": "184",
@@ -5152,7 +5152,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/184-wave-equation/"
+      "url": "https://japer.tools/wonders/184-wave-equation/"
     },
     {
       "id": "185",
@@ -5180,7 +5180,7 @@
       "theorems": 2,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/185-navier-stokes-equations/"
+      "url": "https://japer.tools/wonders/185-navier-stokes-equations/"
     },
     {
       "id": "186",
@@ -5208,7 +5208,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/186-reaction-diffusion-equations/"
+      "url": "https://japer.tools/wonders/186-reaction-diffusion-equations/"
     },
     {
       "id": "187",
@@ -5236,7 +5236,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/187-logistic-map/"
+      "url": "https://japer.tools/wonders/187-logistic-map/"
     },
     {
       "id": "188",
@@ -5264,7 +5264,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/188-lorenz-equations/"
+      "url": "https://japer.tools/wonders/188-lorenz-equations/"
     },
     {
       "id": "189",
@@ -5292,7 +5292,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/189-lyapunov-exponent/"
+      "url": "https://japer.tools/wonders/189-lyapunov-exponent/"
     },
     {
       "id": "190",
@@ -5320,7 +5320,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/190-feigenbaum-universality/"
+      "url": "https://japer.tools/wonders/190-feigenbaum-universality/"
     },
     {
       "id": "191",
@@ -5348,7 +5348,7 @@
       "theorems": 4,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/191-mandelbrot-set/"
+      "url": "https://japer.tools/wonders/191-mandelbrot-set/"
     },
     {
       "id": "192",
@@ -5376,7 +5376,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/192-kam-theorem/"
+      "url": "https://japer.tools/wonders/192-kam-theorem/"
     },
     {
       "id": "193",
@@ -5404,7 +5404,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/193-newton-second-law/"
+      "url": "https://japer.tools/wonders/193-newton-second-law/"
     },
     {
       "id": "194",
@@ -5432,7 +5432,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/194-newton-universal-gravitation/"
+      "url": "https://japer.tools/wonders/194-newton-universal-gravitation/"
     },
     {
       "id": "195",
@@ -5460,7 +5460,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/195-kepler-third-law/"
+      "url": "https://japer.tools/wonders/195-kepler-third-law/"
     },
     {
       "id": "196",
@@ -5488,7 +5488,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/196-conservation-of-energy/"
+      "url": "https://japer.tools/wonders/196-conservation-of-energy/"
     },
     {
       "id": "197",
@@ -5516,7 +5516,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/197-conservation-of-momentum/"
+      "url": "https://japer.tools/wonders/197-conservation-of-momentum/"
     },
     {
       "id": "198",
@@ -5544,7 +5544,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/198-conservation-of-angular-momentum/"
+      "url": "https://japer.tools/wonders/198-conservation-of-angular-momentum/"
     },
     {
       "id": "199",
@@ -5572,7 +5572,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/199-principle-of-least-action/"
+      "url": "https://japer.tools/wonders/199-principle-of-least-action/"
     },
     {
       "id": "200",
@@ -5600,7 +5600,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/200-euler-lagrange-equation/"
+      "url": "https://japer.tools/wonders/200-euler-lagrange-equation/"
     },
     {
       "id": "201",
@@ -5628,7 +5628,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/201-hamilton-equations/"
+      "url": "https://japer.tools/wonders/201-hamilton-equations/"
     },
     {
       "id": "202",
@@ -5656,7 +5656,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/202-noether-theorem/"
+      "url": "https://japer.tools/wonders/202-noether-theorem/"
     },
     {
       "id": "203",
@@ -5684,7 +5684,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/203-maxwell-equations/"
+      "url": "https://japer.tools/wonders/203-maxwell-equations/"
     },
     {
       "id": "204",
@@ -5712,7 +5712,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/204-gauss-law/"
+      "url": "https://japer.tools/wonders/204-gauss-law/"
     },
     {
       "id": "205",
@@ -5740,7 +5740,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/205-faraday-law/"
+      "url": "https://japer.tools/wonders/205-faraday-law/"
     },
     {
       "id": "206",
@@ -5768,7 +5768,7 @@
       "theorems": 5,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/206-lorentz-force/"
+      "url": "https://japer.tools/wonders/206-lorentz-force/"
     },
     {
       "id": "207",
@@ -5796,7 +5796,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/207-bernoulli-equation/"
+      "url": "https://japer.tools/wonders/207-bernoulli-equation/"
     },
     {
       "id": "208",
@@ -5824,7 +5824,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/208-reynolds-number/"
+      "url": "https://japer.tools/wonders/208-reynolds-number/"
     },
     {
       "id": "209",
@@ -5852,7 +5852,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/209-lorentz-transformation/"
+      "url": "https://japer.tools/wonders/209-lorentz-transformation/"
     },
     {
       "id": "210",
@@ -5880,7 +5880,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/210-spacetime-interval/"
+      "url": "https://japer.tools/wonders/210-spacetime-interval/"
     },
     {
       "id": "211",
@@ -5908,7 +5908,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/211-time-dilation-length-contraction/"
+      "url": "https://japer.tools/wonders/211-time-dilation-length-contraction/"
     },
     {
       "id": "212",
@@ -5936,7 +5936,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/212-mass-energy-equivalence/"
+      "url": "https://japer.tools/wonders/212-mass-energy-equivalence/"
     },
     {
       "id": "213",
@@ -5964,7 +5964,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/213-relativistic-energy-momentum-relation/"
+      "url": "https://japer.tools/wonders/213-relativistic-energy-momentum-relation/"
     },
     {
       "id": "214",
@@ -5992,7 +5992,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/214-equivalence-principle/"
+      "url": "https://japer.tools/wonders/214-equivalence-principle/"
     },
     {
       "id": "215",
@@ -6020,7 +6020,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/215-geodesic-equation/"
+      "url": "https://japer.tools/wonders/215-geodesic-equation/"
     },
     {
       "id": "216",
@@ -6048,7 +6048,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/216-einstein-field-equations/"
+      "url": "https://japer.tools/wonders/216-einstein-field-equations/"
     },
     {
       "id": "217",
@@ -6076,7 +6076,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/217-schwarzschild-solution/"
+      "url": "https://japer.tools/wonders/217-schwarzschild-solution/"
     },
     {
       "id": "218",
@@ -6104,7 +6104,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/218-gravitational-time-dilation/"
+      "url": "https://japer.tools/wonders/218-gravitational-time-dilation/"
     },
     {
       "id": "219",
@@ -6132,7 +6132,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/219-gravitational-waves/"
+      "url": "https://japer.tools/wonders/219-gravitational-waves/"
     },
     {
       "id": "220",
@@ -6160,7 +6160,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/220-friedmann-equations/"
+      "url": "https://japer.tools/wonders/220-friedmann-equations/"
     },
     {
       "id": "221",
@@ -6188,7 +6188,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/221-hubble-lemaitre-law/"
+      "url": "https://japer.tools/wonders/221-hubble-lemaitre-law/"
     },
     {
       "id": "222",
@@ -6216,7 +6216,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/222-cosmological-constant/"
+      "url": "https://japer.tools/wonders/222-cosmological-constant/"
     },
     {
       "id": "223",
@@ -6244,7 +6244,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/223-bekenstein-hawking-entropy/"
+      "url": "https://japer.tools/wonders/223-bekenstein-hawking-entropy/"
     },
     {
       "id": "224",
@@ -6272,7 +6272,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/224-hawking-temperature/"
+      "url": "https://japer.tools/wonders/224-hawking-temperature/"
     },
     {
       "id": "225",
@@ -6300,7 +6300,7 @@
       "theorems": 1,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/225-planck-relation/"
+      "url": "https://japer.tools/wonders/225-planck-relation/"
     },
     {
       "id": "226",
@@ -6328,7 +6328,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/226-de-broglie-wavelength/"
+      "url": "https://japer.tools/wonders/226-de-broglie-wavelength/"
     },
     {
       "id": "227",
@@ -6356,7 +6356,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/227-schrodinger-equation/"
+      "url": "https://japer.tools/wonders/227-schrodinger-equation/"
     },
     {
       "id": "228",
@@ -6384,7 +6384,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/228-born-rule/"
+      "url": "https://japer.tools/wonders/228-born-rule/"
     },
     {
       "id": "229",
@@ -6412,7 +6412,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/229-superposition-principle/"
+      "url": "https://japer.tools/wonders/229-superposition-principle/"
     },
     {
       "id": "230",
@@ -6440,7 +6440,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/230-heisenberg-uncertainty-principle/"
+      "url": "https://japer.tools/wonders/230-heisenberg-uncertainty-principle/"
     },
     {
       "id": "231",
@@ -6468,7 +6468,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/231-canonical-commutation-relation/"
+      "url": "https://japer.tools/wonders/231-canonical-commutation-relation/"
     },
     {
       "id": "232",
@@ -6496,7 +6496,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/232-pauli-exclusion-principle/"
+      "url": "https://japer.tools/wonders/232-pauli-exclusion-principle/"
     },
     {
       "id": "233",
@@ -6524,7 +6524,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/233-spin-statistics-theorem/"
+      "url": "https://japer.tools/wonders/233-spin-statistics-theorem/"
     },
     {
       "id": "234",
@@ -6552,7 +6552,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/234-dirac-equation/"
+      "url": "https://japer.tools/wonders/234-dirac-equation/"
     },
     {
       "id": "235",
@@ -6580,7 +6580,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/235-antimatter-prediction/"
+      "url": "https://japer.tools/wonders/235-antimatter-prediction/"
     },
     {
       "id": "236",
@@ -6608,7 +6608,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/236-feynman-path-integral/"
+      "url": "https://japer.tools/wonders/236-feynman-path-integral/"
     },
     {
       "id": "237",
@@ -6636,7 +6636,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/237-bell-theorem/"
+      "url": "https://japer.tools/wonders/237-bell-theorem/"
     },
     {
       "id": "238",
@@ -6664,7 +6664,7 @@
       "theorems": 2,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/238-yang-mills-theory/"
+      "url": "https://japer.tools/wonders/238-yang-mills-theory/"
     },
     {
       "id": "239",
@@ -6692,7 +6692,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/239-higgs-mechanism/"
+      "url": "https://japer.tools/wonders/239-higgs-mechanism/"
     },
     {
       "id": "240",
@@ -6720,7 +6720,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/240-standard-model-lagrangian/"
+      "url": "https://japer.tools/wonders/240-standard-model-lagrangian/"
     },
     {
       "id": "241",
@@ -6748,7 +6748,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/241-ideal-gas-law/"
+      "url": "https://japer.tools/wonders/241-ideal-gas-law/"
     },
     {
       "id": "242",
@@ -6776,7 +6776,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/242-first-law-thermodynamics/"
+      "url": "https://japer.tools/wonders/242-first-law-thermodynamics/"
     },
     {
       "id": "243",
@@ -6804,7 +6804,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/243-second-law-thermodynamics/"
+      "url": "https://japer.tools/wonders/243-second-law-thermodynamics/"
     },
     {
       "id": "244",
@@ -6832,7 +6832,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/244-boltzmann-entropy/"
+      "url": "https://japer.tools/wonders/244-boltzmann-entropy/"
     },
     {
       "id": "245",
@@ -6860,7 +6860,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/245-partition-function/"
+      "url": "https://japer.tools/wonders/245-partition-function/"
     },
     {
       "id": "246",
@@ -6888,7 +6888,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/246-gibbs-free-energy/"
+      "url": "https://japer.tools/wonders/246-gibbs-free-energy/"
     },
     {
       "id": "247",
@@ -6916,7 +6916,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/247-stefan-boltzmann-law/"
+      "url": "https://japer.tools/wonders/247-stefan-boltzmann-law/"
     },
     {
       "id": "248",
@@ -6944,7 +6944,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/248-fluctuation-dissipation-theorem/"
+      "url": "https://japer.tools/wonders/248-fluctuation-dissipation-theorem/"
     },
     {
       "id": "249",
@@ -6972,7 +6972,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/249-jarzynski-equality/"
+      "url": "https://japer.tools/wonders/249-jarzynski-equality/"
     },
     {
       "id": "250",
@@ -7000,7 +7000,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/250-landauer-principle/"
+      "url": "https://japer.tools/wonders/250-landauer-principle/"
     },
     {
       "id": "251",
@@ -7028,7 +7028,7 @@
       "theorems": 4,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/251-lotka-volterra-equations/"
+      "url": "https://japer.tools/wonders/251-lotka-volterra-equations/"
     },
     {
       "id": "252",
@@ -7056,7 +7056,7 @@
       "theorems": 2,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/252-price-equation/"
+      "url": "https://japer.tools/wonders/252-price-equation/"
     },
     {
       "id": "253",
@@ -7084,7 +7084,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/253-nash-equilibrium/"
+      "url": "https://japer.tools/wonders/253-nash-equilibrium/"
     },
     {
       "id": "254",
@@ -7112,7 +7112,7 @@
       "theorems": 3,
       "conjectures": 0,
       "open_problem": false,
-      "url": "https://ericmourant.xyz/mw/wonders/254-black-scholes-equation/"
+      "url": "https://japer.tools/wonders/254-black-scholes-equation/"
     },
     {
       "id": "255",
@@ -7140,7 +7140,7 @@
       "theorems": 1,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/255-holographic-principle/"
+      "url": "https://japer.tools/wonders/255-holographic-principle/"
     },
     {
       "id": "256",
@@ -7168,7 +7168,7 @@
       "theorems": 2,
       "conjectures": 1,
       "open_problem": true,
-      "url": "https://ericmourant.xyz/mw/wonders/256-ads-cft-correspondence/"
+      "url": "https://japer.tools/wonders/256-ads-cft-correspondence/"
     }
   ]
 }

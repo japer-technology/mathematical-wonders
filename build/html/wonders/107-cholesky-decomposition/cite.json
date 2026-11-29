@@ -4,7 +4,7 @@
   "name": "Cholesky decomposition",
   "identifier": "107",
   "description": "Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half.",
-  "url": "https://ericmourant.xyz/mw/wonders/107-cholesky-decomposition/",
+  "url": "https://japer.tools/wonders/107-cholesky-decomposition/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Cramer’s rule",
   "identifier": "101",
   "description": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first.",
-  "url": "https://ericmourant.xyz/mw/wonders/101-cramer-rule/",
+  "url": "https://japer.tools/wonders/101-cramer-rule/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

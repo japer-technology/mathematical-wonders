@@ -4,7 +4,7 @@
   "name": "Euler characteristic",
   "identifier": "129",
   "description": "A box has eight corners, twelve edges and six faces. Add the corners to the faces, subtract the edges, and the answer is two.",
-  "url": "https://ericmourant.xyz/mw/wonders/129-euler-characteristic/",
+  "url": "https://japer.tools/wonders/129-euler-characteristic/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

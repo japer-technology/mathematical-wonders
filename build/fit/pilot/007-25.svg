@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="18.0 18.0 64.0 64.0" width="25mm" height="25.00mm"
-     role="img" aria-label="Irrationality of √2" style="color:#111">
-  <g stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none">
-<polygon points="18.00,82.00 82.00,82.00 82.00,18.00 18.00,18.00" fill="none"/>
-<line x1="18.00" y1="82.00" x2="82.00" y2="18.00"/>
-<circle cx="82.00" cy="18.00" r="3.46" fill="currentColor" stroke="none" opacity="1.0"/>
-  </g>
-</svg>

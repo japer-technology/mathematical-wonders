@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="14.0 22.0 72.0 58.0" width="14mm" height="11.28mm"
-     role="img" aria-label="Law of cosines" style="color:#111">
-  <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
-<polygon points="14.00,80.00 86.00,80.00 38.00,22.00" fill="none"/>
-<line x1="38.00" y1="22.00" x2="38.00" y2="80.00"/>
-<polyline points="38.00,75.00 43.00,75.00 43.00,80.00" fill="none"/>
-  </g>
-</svg>
