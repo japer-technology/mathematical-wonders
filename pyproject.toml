@@ -6,7 +6,14 @@ build-backend = "setuptools.build_meta"
 name = "mathematical-wonders"
 version = "0.1.0"
 description = "Publishing system for 256 Mathematical Wonders: one manuscript, every format."
+readme = "README.md"
+authors = [{ name = "Eric Mourant +AI" }]
 requires-python = ">=3.10"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Text Processing :: Markup",
+]
 # Pinned deliberately: a book that took years to write must build the same way
 # next year. Update these together and rebuild everything before a release.
 dependencies = [
@@ -26,6 +33,12 @@ qa = ["pypdfium2==5.14.0", "pillow==13.0.0"]
 [project.scripts]
 wonders = "wonders.cli:main"
 
+[project.urls]
+Repository = "https://github.com/japer-technology/mathematical-wonders"
+
 [tool.setuptools]
 package-dir = { "" = "tools" }
-packages = ["wonders"]
+
+[tool.setuptools.packages.find]
+where = ["tools"]
+include = ["wonders*"]

@@ -31,6 +31,7 @@ make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~3 s
 make status     # what exists, and how big it is
 make validate   # 1,293 checks: structure, notation, references, records, artefacts
+make test       # 110 unit tests for the build and view layers
 make all        # every publication format
 ```
 
@@ -39,9 +40,10 @@ an exact equivalent if you would rather not install it:
 
 | Target | Equivalent |
 |:--|:--|
-| `make setup` | `uv venv .venv --python python` then `.venv/Scripts/python -m pip install -e ".[qa]"` and `.venv/Scripts/python tools/make_reference_docx.py --force` |
+| `make setup` | `uv venv .venv --python python` then `uv pip install --python .venv/Scripts/python -e ".[qa]"` and `.venv/Scripts/python tools/make_reference_docx.py --force` |
 | `make proof ID=067` | `python wonders.py proof 067` |
 | `make validate` | `python wonders.py validate` |
+| `make test` | `.venv/Scripts/python -m unittest discover -s tests` |
 | `make all` | `python wonders.py build all` |
 | `make book` | `python wonders.py build pdf` |
 | `make web` | `python wonders.py build web` |
@@ -77,6 +79,7 @@ build/reports/   validation report
    A validator check proves the migrated text still matches it paragraph by
    paragraph, and fails the build if it stops.
 3. **Every wonder is now at the intended standard** — 256 entries, 284,286 words,
-   ten sections each, all `draft` pending independent review. What comes next is
-   the record layer described in `brainstorm/plan.md`, which turns those facts
-   into pages, timelines, plates and a dataset without re-authoring them.
+   ten sections each, all at `editorial-review` pending independent review. What
+   comes next is the record layer described in `brainstorm/plan.md`, which turns
+   those facts into pages, timelines, plates and a dataset without re-authoring
+   them.

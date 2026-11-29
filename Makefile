@@ -4,6 +4,7 @@
 # from git-bash, where GNU make behaves as it does on Linux.
 #
 #   make setup      install the toolchain's Python side (once)
+#   make test       run the unit tests
 #   make proof      render one wonder only (ID=001) in seconds
 #   make watch      rebuild that wonder whenever you save it
 #   make validate   run every automated check
@@ -21,7 +22,7 @@ ID ?= 067
 SIZES ?= A4,A3,A2,square
 FORMATS ?= pdf,svg,png
 
-.PHONY: help setup reference status validate catalogue migrate build \
+.PHONY: help setup test reference status validate catalogue migrate build \
         book preview epub word web text pdf proof watch posters posters-all clean all \
         records record-check views views-check app-check qr editions editions-sheet audit
 
@@ -31,10 +32,18 @@ help:
 setup:
 	@echo "python: $(PY)"
 	@if [ ! -x "$(VENV_PY)" ]; then uv venv .venv --python "$(PY)" 2>/dev/null || $(PY) -m venv .venv; fi
-	@$(VENV_PY) -m pip install --quiet --upgrade pip
-	@$(VENV_PY) -m pip install --quiet -e ".[qa]"
+	@if command -v uv >/dev/null 2>&1; then \
+		uv pip install --python "$(VENV_PY)" -q -e ".[qa]"; \
+	else \
+		$(VENV_PY) -m pip --version >/dev/null 2>&1 || $(VENV_PY) -m ensurepip --upgrade; \
+		$(VENV_PY) -m pip install --quiet --upgrade pip; \
+		$(VENV_PY) -m pip install --quiet -e ".[qa]"; \
+	fi
 	@$(VENV_PY) tools/make_reference_docx.py --force
 	@echo "ready. try: make status"
+
+test:
+	@$(VENV_PY) -m unittest discover -s tests
 
 reference:
 	@$(VENV_PY) tools/make_reference_docx.py --force
@@ -113,7 +122,7 @@ editions-sheet:
 	@$(VENV_PY) tools/make_edition_sheet.py
 
 app-check:
-	@$(PY) tools/check_app.py
+	@$(VENV_PY) tools/check_app.py
 
 all:
 	@$(WONDERS) build all $(if $(POSTERS),--posters,)

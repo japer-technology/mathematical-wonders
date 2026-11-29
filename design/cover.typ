@@ -73,12 +73,11 @@
             #text(size: 11pt)[#data.description]
           ]
           #v(1fr)
-          // Printers place the barcode here; keep it clear.
+          // Printers place the barcode here. A barcode needs a light
+          // background, so this area stays white on every stock.
           #place(
             bottom + right,
-            rect(width: 51mm, height: 32mm, stroke: 0.4pt + hair, fill: none)[
-              #align(center + horizon, text(size: 6.5pt, fill: muted)[BARCODE AREA])
-            ],
+            rect(width: 51mm, height: 32mm, fill: white),
           )
         ]
       ],

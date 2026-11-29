@@ -11,6 +11,7 @@ from __future__ import annotations
 import subprocess
 import sys
 import tempfile
+import zipfile
 from pathlib import Path
 
 from docx import Document
@@ -36,6 +37,20 @@ def pandoc() -> str:
     if candidate.exists():
         return str(candidate)
     raise SystemExit("pandoc not found")
+
+
+def _normalise_zip(path: Path) -> None:
+    """Rewrite a DOCX with fixed zip timestamps so rebuilds are byte-stable."""
+    temporary = path.with_name(path.name + ".tmp")
+    with zipfile.ZipFile(path) as source, zipfile.ZipFile(temporary, "w") as target:
+        for info in source.infolist():
+            entry = zipfile.ZipInfo(info.filename, date_time=(1980, 1, 1, 0, 0, 0))
+            entry.compress_type = info.compress_type
+            entry.external_attr = info.external_attr
+            entry.internal_attr = info.internal_attr
+            entry.create_system = info.create_system
+            target.writestr(entry, source.read(info.filename))
+    temporary.replace(path)
 
 
 def build(force: bool = False) -> Path:
@@ -132,6 +147,7 @@ def build(force: bool = False) -> Path:
             section.page_height = Cm(23.4)
 
         document.save(str(TARGET))
+        _normalise_zip(TARGET)
     print(f"wrote {TARGET} ({TARGET.stat().st_size} bytes)")
     return TARGET
 

@@ -11,8 +11,8 @@ something has checked it.**
 | Print PDF (156 × 234 mm) | `build/pdf/256-mathematical-wonders-print.pdf` | Built and inspected page by page. Not PDF/X. |
 | Digital PDF (A5) | `build/pdf/256-mathematical-wonders-digital.pdf` | Built; hyperlinked, bookmarked, searchable text. |
 | Archival PDF | `build/pdf/256-mathematical-wonders-digital-a-2b.pdf` | **PDF/A-2b, enforced by the typesetter at write time**; XMP declares `pdfaid:part = 2`. Not independently verified with veraPDF. |
-| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (667 of them), and 272 drawings — 256 wonder marks and 16 part emblems — rasterised to PNG and placed under their formula or heading. |
-| EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. Not run through epubcheck (no Java on the author's machine). |
+| Word | `build/docx/256-mathematical-wonders.docx` | Real Word styles, native OMML equations (15,962 expressions, 776 of them display equations), and 272 drawings — 256 wonder marks and 16 part emblems — rasterised to PNG and placed under their formula or heading. |
+| EPUB 3 | `build/epub/256-mathematical-wonders.epub` | Mimetype/OPF/NAV checked structurally; MathML present. EPUBCheck 5.2.1 reports 0 fatals, 0 errors, 0 warnings (see §4). |
 | HTML site | `build/html/index.html` + `catalogue.html` | Script-free mathematics, 256 stable anchors, client-side search. |
 | Plain text | `build/text/256-mathematical-wonders.txt` | Portable notation, no engine needed. |
 | Posters | `build/posters/NNN-size.{pdf,svg,png}` | A4/A3/A2 PDF + SVG, square PDF/SVG, 300 ppi PNG. Every poster carries the wonder's expression, summary, symbol glossary, declared connections and hidden connection. |
@@ -46,8 +46,9 @@ conversion, or ink-limit compliance.
 - Headings, quotes, body text and tables are drawn from `templates/reference.docx`,
   so an editor can restyle the entire book from the Word style pane.
 - Mathematics is converted by Pandoc into native Word equations (OMML), which are
-  editable and reflow correctly. 667 equation objects are present in the built
-  file, verified by the validator reading `word/document.xml`.
+  editable and reflow correctly. 15,962 OMML expressions are present in the built
+  file, of which 776 are display equations, verified by reading
+  `word/document.xml`.
 - Every drawing is rasterised by resvg at 600 px (marks) and 900 px (emblems),
   cached in `build/docx/img/`, and inserted by python-docx: a wonder's plate
   under its equation with the authored caption beneath, a part's emblem under
@@ -136,7 +137,7 @@ spine width computed as
 spine_mm ≈ pages × 0.0572    (60# white offset stock)
 ```
 
-For the current 852-page interior that gives 48.73 mm. Cream stock is thicker
+For the current 871-page interior that gives 49.82 mm. Cream stock is thicker
 (≈ 0.0635 mm/page); if the book prints on cream, change the constant. The
 calculation is written to `build/pdf/cover-print.txt` beside the file, and the
 barcode area is left clear as printers require. **Not validated against any
@@ -157,7 +158,9 @@ printer's template.**
   Math (OFL), DejaVu Sans Mono (Bitstream Vera derivative, permissive). All
   permit embedding; the PDFs subset and embed them. Any replacement font must
   carry a licence that permits embedding.
-- **Images**: none yet. Any future figure must record its licence beside it.
+- **Images**: no third-party images. Every mark and emblem is generated from the
+  vector sources in `design/`, so the repository carries no image whose licence
+  needs clearing. Any future figure must record its licence beside it.
 
 ## 8. Metadata
 
@@ -204,5 +207,7 @@ Before submitting anywhere:
    appear in the navigation pane.
 6. Proof the print PDF at 100% on paper, checking running heads, folios and
    equation spacing.
-7. Fill in ISBN, publisher and licence in `book.yaml`; rebuild.
+7. Fill in ISBN, publisher and licence in `book.yaml`; confirm `base_url` and
+   `app_url` resolve; rebuild and regenerate the QR codes after any address
+   change.
 8. Recompute the cover against the printer's current template.

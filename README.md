@@ -1,20 +1,37 @@
 # 256 Mathematical Wonders
 
+[![build](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml/badge.svg)](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml)
+
 A book of 256 mathematical expressions — one per wonder, in sixteen parts — and
 the workshop that produces it. The prose lives in `content/entries/`; every
 edition is generated from there, so no format is ever edited by hand.
 
-**Current state:** 256 entries, 284,286 words, 16 parts. The print edition is
-852 pages at 156 × 234 mm; the digital edition is 1,052 pages at A5. The same
-manuscript produces the print PDF, the digital and archival PDFs, the Word
-edition, EPUB 3, the website, a plain-text edition, posters, a single-file
-offline book, and `mw.html` — the book as one application.
+<img src="build/epub/cover.png" alt="Cover of 256 Mathematical Wonders" width="320">
+
+**Current state:** 256 entries, 284,286 words, 16 parts, all at
+`editorial-review`. The print edition is 871 pages at 156 × 234 mm; the digital
+edition is 1,072 pages at A5. The same manuscript produces the print PDF, the
+digital and archival PDFs, the Word edition, EPUB 3, the website, a plain-text
+edition, posters, a single-file offline book, and `mw.html` — the book as one
+application.
+
+## Read it
+
+| Edition | File |
+|:--|:--|
+| Digital PDF (A5) | [`build/pdf/256-mathematical-wonders-digital.pdf`](build/pdf/256-mathematical-wonders-digital.pdf) |
+| Print PDF (156 × 234 mm) | [`build/pdf/256-mathematical-wonders-print.pdf`](build/pdf/256-mathematical-wonders-print.pdf) |
+| EPUB 3 | [`build/epub/256-mathematical-wonders.epub`](build/epub/256-mathematical-wonders.epub) |
+| HTML site | [`build/html/index.html`](build/html/index.html) |
+| One-file application | [`build/html/mw.html`](build/html/mw.html) |
+| Plain text | [`build/text/256-mathematical-wonders.txt`](build/text/256-mathematical-wonders.txt) |
 
 ## Build it
 
 ```bash
 make setup          # once: Python environment, pinned dependencies, Word styles
 make validate       # 1,293 structural checks — run before you commit
+make test           # 110 unit tests
 make proof ID=067   # one wonder in the real page design, about two seconds
 make all            # every publication format
 ```
@@ -28,7 +45,10 @@ declared in `book.yaml` — 27 of them, from a 60 × 90 mm miniature to a
 typographic spec it solved and a manifest of page counts and spine widths.
 
 Typst and Pandoc must be on `PATH` (`winget install Typst.Typst`,
-`winget install JohnMacFarlane.Pandoc`). On Windows, `make` comes from
+`winget install JohnMacFarlane.Pandoc`). CI pins Typst 0.15.1 and Pandoc 3.13;
+use the same versions when a build must match the published artefacts. Python
+3.10 or newer is required; `make setup` uses `uv` when it is installed and a
+standard virtual environment otherwise. On Windows, `make` comes from
 `winget install ezwinports.make`; every target has a `python wonders.py ...`
 equivalent listed in [`docs/README.md`](docs/README.md).
 
@@ -54,5 +74,6 @@ sources.
 - [`AGENTS.md`](AGENTS.md) — operating rules for anyone, human or machine, editing the book.
 - [`docs/01-architecture.md`](docs/01-architecture.md) — how the pipeline works and why these tools.
 - [`docs/brief.md`](docs/brief.md) — the original brief, preserved verbatim.
+- [`CITATION.cff`](CITATION.cff) — how to cite the book.
 
 © 2026 Eric Mourant +AI.

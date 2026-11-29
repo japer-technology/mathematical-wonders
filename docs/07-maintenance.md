@@ -184,17 +184,19 @@ author-approved → publication-ready`
 
 ## 8. Release checklist
 
-1. `make validate` → zero errors.
+1. `make validate` → zero errors, and `make test` → all tests pass.
 2. `make all` → every format rebuilt from the same source.
 3. Proof the print PDF on paper at 100%: running heads, folios, equation spacing.
 4. `epubcheck` on a machine with Java (`docs/03-publishing.md` §4).
 5. `veraPDF` on `build/pdf/…-a-2b.pdf` if archival deposit matters.
 6. Open the DOCX in Word: headings in the navigation pane, equations editable.
 7. Confirm ISBN, publisher and licence in `book.yaml`; rebuild.
-8. Recompute the cover against the printer's current template (the spine formula
+8. Confirm `base_url` and `app_url` resolve; changing either requires
+   regenerating the QR codes and posters before a print run.
+9. Recompute the cover against the printer's current template (the spine formula
    assumes 0.0572 mm/page for 60# white offset).
-9. Tag the release: `git tag -a v1.0.0 -m "First edition"`.
-10. Keep the tagged commit. It is the only thing that can rebuild this exact book.
+10. Tag the release: `git tag -a v1.0.0 -m "First edition"`.
+11. Keep the tagged commit. It is the only thing that can rebuild this exact book.
 
 ## 9. Troubleshooting
 

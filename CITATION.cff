@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you cite the publishing system, cite this repository; if you cite the book, use the preferred citation."
+title: "256 Mathematical Wonders — publishing system"
+type: software
+abstract: >-
+  The build system, entry corpus and design sources that produce every edition
+  of 256 Mathematical Wonders.
+authors:
+  - family-names: "Mourant"
+    given-names: "Eric"
+    alias: "Eric Mourant +AI"
+repository-code: "https://github.com/japer-technology/mathematical-wonders"
+url: "https://github.com/japer-technology/mathematical-wonders"
+keywords:
+  - mathematics
+  - history of mathematics
+  - popular science
+  - equations
+  - publishing
+preferred-citation:
+  type: book
+  title: "256 Mathematical Wonders"
+  authors:
+    - family-names: "Mourant"
+      given-names: "Eric"
+      alias: "Eric Mourant +AI"
+  year: 2026
+  url: "https://github.com/japer-technology/mathematical-wonders"

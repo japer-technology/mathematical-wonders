@@ -1,6 +1,11 @@
 # Generated artefacts: build/ is tracked deliberately (the published PDFs and
 # editions are part of the repository); regenerate with `make all`.
 dist/
+build/probe/
+build/proof/
+build/lib/
+build/bdist*/
+build/*.png
 
 # Python
 .venv/
@@ -8,6 +13,10 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
 # Editor and OS noise
 .vscode/
