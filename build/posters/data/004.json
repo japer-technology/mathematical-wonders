@@ -1,0 +1,75 @@
+{
+ "id": "004",
+ "title": "Euclidean algorithm",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "gcd(a,b) = gcd(b, a mod b)",
+ "math": "gcd\\(a\\,b\\)= gcd\\(b\\,a med mod med b\\)",
+ "eq_scale": 1.0,
+ "summary": "The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible.",
+ "summaryParts": [
+  {
+   "t": "The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible."
+  }
+ ],
+ "connection": "remainders of division ↔ the common measure of two numbers",
+ "connectionParts": [
+  {
+   "t": "remainders of division ↔ the common measure of two numbers"
+  }
+ ],
+ "connections": [
+  {
+   "id": "002",
+   "title": "Mathematical induction"
+  },
+  {
+   "id": "003",
+   "title": "Positional number systems"
+  },
+  {
+   "id": "005",
+   "title": "Fundamental theorem of arithmetic"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "the two integers whose greatest common divisor is sought"
+  },
+  {
+   "s": "gcd",
+   "m": "gcd",
+   "d": "the greatest common divisor, the largest positive integer dividing both arguments"
+  },
+  {
+   "s": "mod",
+   "m": "mod",
+   "d": "the remainder left after dividing the first argument by the second"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "a generic remainder, equal to a minus q times b"
+  },
+  {
+   "s": "q",
+   "m": "q",
+   "d": "the quotient of one division step, which the algorithm discards"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the final value returned by the algorithm, equal to the last nonzero remainder"
+  },
+  {
+   "s": "d",
+   "m": "d",
+   "d": "a common divisor used in the invariance argument"
+  }
+ ],
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

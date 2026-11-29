@@ -1,0 +1,86 @@
+{
+ "id": "061",
+ "title": "Dominated convergence theorem",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "mixed",
+ "display": "fₙ→f and |fₙ|≤g integrable ⇒ ∫fₙ→∫f",
+ "math": "f_n arrow.r f upright(\"and\")\\|f_n\\|lt.eq g upright(\"integrable\") arrow.r.double integral f_n arrow.r integral f",
+ "eq_scale": 0.78,
+ "summary": "An integral is a limit of sums, and a limit is a process, so the order in which the two are taken matters. On the unit interval, let $f_n$ be a spike of height $n$ and width $1/n$ at the left end.",
+ "summaryParts": [
+  {
+   "t": "An integral is a limit of sums, and a limit is a process, so the order in which the two are taken matters. On the unit interval, let "
+  },
+  {
+   "m": "f_n",
+   "raw": "f_n"
+  },
+  {
+   "t": " be a spike of height "
+  },
+  {
+   "m": "n",
+   "raw": "n"
+  },
+  {
+   "t": " and width "
+  },
+  {
+   "m": "1/n",
+   "raw": "1/n"
+  },
+  {
+   "t": " at the left end."
+  }
+ ],
+ "connection": "a pointwise limit of functions ↔ the limit of their integrals",
+ "connectionParts": [
+  {
+   "t": "a pointwise limit of functions ↔ the limit of their integrals"
+  }
+ ],
+ "connections": [
+  {
+   "id": "060",
+   "title": "Lebesgue integral"
+  },
+  {
+   "id": "059",
+   "title": "Riemann integral"
+  },
+  {
+   "id": "152",
+   "title": "Law of large numbers"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f_n",
+   "m": "f_n",
+   "d": "the nth function of a sequence of measurable functions on a measure space"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the pointwise limit of the sequence, defined almost everywhere"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "a fixed non-negative integrable function that bounds every f_n in absolute value"
+  },
+  {
+   "s": "∫",
+   "m": "∫",
+   "d": "the Lebesgue integral over the whole measure space, taken with respect to the measure"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the index of the sequence, running through the positive integers"
+  }
+ ],
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

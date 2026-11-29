@@ -1,0 +1,80 @@
+{
+ "id": "225",
+ "title": "Planck relation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "E=hν",
+ "math": "E = h nu",
+ "eq_scale": 1.0,
+ "summary": "A dim red lamp and a faint violet lamp can deliver the same power, yet the light from each arrives in portions of different size.",
+ "summaryParts": [
+  {
+   "t": "A dim red lamp and a faint violet lamp can deliver the same power, yet the light from each arrives in portions of different size."
+  }
+ ],
+ "connection": "a photon’s colour ↔ the energy it carries",
+ "connectionParts": [
+  {
+   "t": "a photon’s colour ↔ the energy it carries"
+  }
+ ],
+ "connections": [
+  {
+   "id": "226",
+   "title": "de Broglie wavelength"
+  },
+  {
+   "id": "247",
+   "title": "Stefan–Boltzmann law"
+  },
+  {
+   "id": "227",
+   "title": "Schrödinger equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the energy carried by one quantum of radiation at frequency nu, in joules"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the Planck constant, exactly 6.62607015 times ten to the minus 34 joule seconds in the SI"
+  },
+  {
+   "s": "ν",
+   "m": "ν",
+   "d": "the frequency of the radiation in hertz, counted in cycles per second"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the wavelength of the radiation in metres"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum, 2.99792458 times ten to the eighth metres per second"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, h divided by two pi"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "the angular frequency in radians per second, equal to two pi times nu"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "a number of photons sharing one frequency"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

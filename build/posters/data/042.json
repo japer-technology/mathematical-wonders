@@ -1,0 +1,60 @@
+{
+ "id": "042",
+ "title": "Spherical law of cosines",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "cos c = cos a cos b + sin a sin b cos C",
+ "math": "cos c = cos a cos b + sin a sin b cos C",
+ "eq_scale": 0.78,
+ "summary": "A triangle on a sphere can have three right angles. Cut an octant from a globe with the three coordinate planes: the vertices sit on the three axes, every side is a quarter of a great circle, and every angle is a right angle.",
+ "summaryParts": [
+  {
+   "t": "A triangle on a sphere can have three right angles. Cut an octant from a globe with the three coordinate planes: the vertices sit on the three axes, every side is a quarter of a great circle, and every angle is a right angle."
+  }
+ ],
+ "connection": "the distance between two points on a sphere ↔ the angle at the centre of the sphere",
+ "connectionParts": [
+  {
+   "t": "the distance between two points on a sphere ↔ the angle at the centre of the sphere"
+  }
+ ],
+ "connections": [
+  {
+   "id": "036",
+   "title": "Law of cosines"
+  },
+  {
+   "id": "041",
+   "title": "Angle-addition formulas"
+  },
+  {
+   "id": "131",
+   "title": "Gauss–Bonnet theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b, c",
+   "m": "a, b, c",
+   "d": "the three sides of the spherical triangle, each measured as the angle it subtends at the centre of the sphere"
+  },
+  {
+   "s": "C",
+   "m": "C",
+   "d": "the angle at the vertex opposite side c, measured between the two great-circle arcs that meet there"
+  },
+  {
+   "s": "A, B",
+   "m": "A, B",
+   "d": "the angles at the vertices opposite sides a and b"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the radius of the sphere when it is not the unit sphere"
+  }
+ ],
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

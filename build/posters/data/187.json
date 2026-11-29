@@ -1,0 +1,75 @@
+{
+ "id": "187",
+ "title": "Logistic map",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "xₙ₊₁ = r xₙ(1-xₙ)",
+ "math": "x_(n + 1) = r x_n\\(1 - x_n\\)",
+ "eq_scale": 1.0,
+ "summary": "A population grows until it runs out of room, and the rule for next year’s numbers is two multiplications and a subtraction. Set the growth parameter low and the population settles to a steady value.",
+ "summaryParts": [
+  {
+   "t": "A population grows until it runs out of room, and the rule for next year’s numbers is two multiplications and a subtraction. Set the growth parameter low and the population settles to a steady value."
+  }
+ ],
+ "connection": "one quadratic rule ↔ a cascade of period doublings into chaos",
+ "connectionParts": [
+  {
+   "t": "one quadratic rule ↔ a cascade of period doublings into chaos"
+  }
+ ],
+ "connections": [
+  {
+   "id": "188",
+   "title": "Lorenz equations"
+  },
+  {
+   "id": "189",
+   "title": "Lyapunov exponent"
+  },
+  {
+   "id": "190",
+   "title": "Feigenbaum universality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "xₙ",
+   "m": "x ₙ",
+   "d": "the population in generation n, expressed as a fraction of the largest population the environment supports"
+  },
+  {
+   "s": "xₙ₊₁",
+   "m": "x ₙ₊₁",
+   "d": "the population in the following generation"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the growth parameter, between zero and four, counting the offspring produced at low density"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the generation number, a non-negative integer"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the map taking x sub n to x sub n plus one"
+  },
+  {
+   "s": "x^*",
+   "m": "x^*",
+   "d": "a fixed point of the map, satisfying f of x star equals x star"
+  },
+  {
+   "s": "f′(x*)",
+   "m": "f′(x*)",
+   "d": "the multiplier, the derivative at a fixed point or the product of derivatives around a cycle"
+  }
+ ],
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

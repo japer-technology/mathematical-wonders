@@ -1,0 +1,87 @@
+{
+ "id": "077",
+ "title": "Argument principle",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "Δarg f = 2π(Z-P)",
+ "math": "Delta arg f = 2 pi\\(Z - P\\)",
+ "eq_scale": 1.0,
+ "summary": "Follow a closed curve in the plane and watch its image under $f$. The image is another closed curve, and it may loop around the origin several times, or not at all. The number of loops is an integer, so it cannot change gradually;",
+ "summaryParts": [
+  {
+   "t": "Follow a closed curve in the plane and watch its image under "
+  },
+  {
+   "m": "f",
+   "raw": "f"
+  },
+  {
+   "t": ". The image is another closed curve, and it may loop around the origin several times, or not at all. The number of loops is an integer, so it cannot change gradually;"
+  }
+ ],
+ "connection": "winding around the origin ↔ the count of zeros and poles",
+ "connectionParts": [
+  {
+   "t": "winding around the origin ↔ the count of zeros and poles"
+  }
+ ],
+ "connections": [
+  {
+   "id": "070",
+   "title": "Roots of unity"
+  },
+  {
+   "id": "071",
+   "title": "Complex logarithm"
+  },
+  {
+   "id": "076",
+   "title": "Residue theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a function meromorphic on and inside the contour, with no zeros or poles on it"
+  },
+  {
+   "s": "γ",
+   "m": "γ",
+   "d": "a simple closed contour, traversed anticlockwise"
+  },
+  {
+   "s": "Δarg f",
+   "m": "Δ a r g f",
+   "d": "the total change in the argument of f as z travels once around the contour, measured continuously"
+  },
+  {
+   "s": "Z",
+   "m": "Z",
+   "d": "the number of zeros of f inside the contour, counted with multiplicity"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the number of poles of f inside the contour, counted with multiplicity"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the complex variable that traces the contour"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, with i squared equal to minus one"
+  },
+  {
+   "s": "π",
+   "m": "π",
+   "d": "the ratio of a circle’s circumference to its diameter"
+  }
+ ],
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

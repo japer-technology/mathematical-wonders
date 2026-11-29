@@ -1,0 +1,86 @@
+{
+ "id": "010",
+ "title": "Infinite geometric series",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "1 + r + r² + ··· = 1/(1-r), |r|<1",
+ "math": "1 + r + r^2 + dot.op dot.op dot.op = 1\\/\\(1 - r\\)\\,\\|r\\|< 1",
+ "eq_scale": 0.78,
+ "summary": "Cut a square in half. Keep one piece, cut the other in half, keep one of those, and continue without ever stopping. The pieces never run out, and their areas are $1/2$, $1/4$, $1/8$ and so on.",
+ "summaryParts": [
+  {
+   "t": "Cut a square in half. Keep one piece, cut the other in half, keep one of those, and continue without ever stopping. The pieces never run out, and their areas are "
+  },
+  {
+   "m": "1/2",
+   "raw": "1/2"
+  },
+  {
+   "t": ", "
+  },
+  {
+   "m": "1/4",
+   "raw": "1/4"
+  },
+  {
+   "t": ", "
+  },
+  {
+   "m": "1/8",
+   "raw": "1/8"
+  },
+  {
+   "t": " and so on."
+  }
+ ],
+ "connection": "an endless sum ↔ a finite area",
+ "connectionParts": [
+  {
+   "t": "an endless sum ↔ a finite area"
+  }
+ ],
+ "connections": [
+  {
+   "id": "009",
+   "title": "Geometric progressions"
+  },
+  {
+   "id": "049",
+   "title": "The limit"
+  },
+  {
+   "id": "022",
+   "title": "Generating functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the common ratio of the series, a real number with absolute value less than one"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of terms in the partial sum"
+  },
+  {
+   "s": "Sₙ",
+   "m": "S ₙ",
+   "d": "the partial sum of the first n terms, that is one plus r up to r to the power n minus one"
+  },
+  {
+   "s": "S",
+   "m": "S",
+   "d": "the sum of the infinite series, defined as the limit of the partial sums"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the first term when the series does not begin at one, used in the significance"
+  }
+ ],
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

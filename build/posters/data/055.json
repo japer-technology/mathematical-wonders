@@ -1,0 +1,75 @@
+{
+ "id": "055",
+ "title": "Newton’s method",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "xₙ₊₁=xₙ-f(xₙ)/f′(xₙ)",
+ "math": "x_(n + 1) = x_n - f\\(x_n\\)\\/f'\\(x_n\\)",
+ "eq_scale": 1.0,
+ "summary": "Solving an equation exactly is a rare luxury: most functions do not invert in closed form. Newton’s method turns the difficulty into arithmetic.",
+ "summaryParts": [
+  {
+   "t": "Solving an equation exactly is a rare luxury: most functions do not invert in closed form. Newton’s method turns the difficulty into arithmetic."
+  }
+ ],
+ "connection": "a tangent line ↔ a root of a nonlinear equation",
+ "connectionParts": [
+  {
+   "t": "a tangent line ↔ a root of a nonlinear equation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "050",
+   "title": "The derivative"
+  },
+  {
+   "id": "053",
+   "title": "Mean value theorem"
+  },
+  {
+   "id": "054",
+   "title": "Taylor’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a differentiable function of one real variable whose zero is being sought"
+  },
+  {
+   "s": "x_n",
+   "m": "x_n",
+   "d": "the current estimate, indexed by the step number n starting at 0"
+  },
+  {
+   "s": "x_{n+1}",
+   "m": "x_(n+1)",
+   "d": "the next estimate produced by one application of the rule"
+  },
+  {
+   "s": "f'(x_n)",
+   "m": "f'(x_n)",
+   "d": "the derivative of f evaluated at the current estimate, the slope of the tangent there"
+  },
+  {
+   "s": "x_0",
+   "m": "x_0",
+   "d": "the starting guess supplied before the iteration begins"
+  },
+  {
+   "s": "x^*",
+   "m": "x^*",
+   "d": "a root of f, so that f of x star equals zero, used in the error analysis"
+  },
+  {
+   "s": "e_n",
+   "m": "e_n",
+   "d": "the error x_n minus x star at step n"
+  }
+ ],
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

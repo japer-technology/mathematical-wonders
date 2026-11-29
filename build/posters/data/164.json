@@ -1,0 +1,70 @@
+{
+ "id": "164",
+ "title": "Shannon source-coding theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "best average code length ≈ entropy",
+ "math": "H\\(X\\)lt.eq bb(E) ell\\(X\\)< H\\(X\\)+ 1",
+ "eq_scale": 0.78,
+ "summary": "Run a compressor over a text file and the size falls. Push harder, with a larger window and a better model, and it falls further, until at some point the gains stop. The floor is not a property of the program.",
+ "summaryParts": [
+  {
+   "t": "Run a compressor over a text file and the size falls. Push harder, with a larger window and a better model, and it falls further, until at some point the gains stop. The floor is not a property of the program."
+  }
+ ],
+ "connection": "an ensemble’s uncertainty ↔ the smallest average description length",
+ "connectionParts": [
+  {
+   "t": "an ensemble’s uncertainty ↔ the smallest average description length"
+  }
+ ],
+ "connections": [
+  {
+   "id": "161",
+   "title": "Shannon entropy"
+  },
+  {
+   "id": "163",
+   "title": "Kullback–Leibler divergence"
+  },
+  {
+   "id": "175",
+   "title": "Kolmogorov complexity"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the entropy of the source in bits per symbol"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the expected codeword length in bits, averaged over the source distribution"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a block length, the number of source symbols encoded together"
+  },
+  {
+   "s": "ℓ(x)",
+   "m": "ℓ(x)",
+   "d": "the length in bits of the codeword assigned to the symbol x"
+  },
+  {
+   "s": "p(x)",
+   "m": "p(x)",
+   "d": "the probability that the source emits the symbol x"
+  },
+  {
+   "s": "Kraft sum",
+   "m": "K r a f t sum",
+   "d": "the sum over symbols of two to the power minus the codeword length, which no prefix code can push above one"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

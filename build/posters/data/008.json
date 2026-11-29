@@ -1,0 +1,70 @@
+{
+ "id": "008",
+ "title": "Arithmetic progressions",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "aₙ = a₁ + (n-1)d",
+ "math": "a_n = a_1 +\\(n - 1\\)d",
+ "eq_scale": 1.0,
+ "summary": "Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain.",
+ "summaryParts": [
+  {
+   "t": "Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain."
+  }
+ ],
+ "connection": "a fixed step ↔ a straight line through equally spaced points",
+ "connectionParts": [
+  {
+   "t": "a fixed step ↔ a straight line through equally spaced points"
+  }
+ ],
+ "connections": [
+  {
+   "id": "002",
+   "title": "Mathematical induction"
+  },
+  {
+   "id": "081",
+   "title": "Modular arithmetic"
+  },
+  {
+   "id": "089",
+   "title": "Dirichlet’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "aₙ",
+   "m": "a ₙ",
+   "d": "the term at position n in the progression"
+  },
+  {
+   "s": "a₁",
+   "m": "a ₁",
+   "d": "the first term, the value at position one"
+  },
+  {
+   "s": "d",
+   "m": "d",
+   "d": "the common difference, the fixed amount added at every step; it may be negative or zero"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a positive integer marking position in the sequence, not a value"
+  },
+  {
+   "s": "Sₙ",
+   "m": "S ₙ",
+   "d": "the sum of the first n terms, used in the demonstration"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the running index in the pairing argument, ranging from 1 to n"
+  }
+ ],
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

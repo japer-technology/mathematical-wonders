@@ -1,0 +1,75 @@
+{
+ "id": "221",
+ "title": "Hubble–Lemaître law",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "v=H₀d",
+ "math": "v = H_0 d",
+ "eq_scale": 1.0,
+ "summary": "Every galaxy beyond the Local Group is receding, and the farther one lies, the faster it recedes. Read as a report about motion, that sentence puts the Milky Way at the centre of an explosion.",
+ "summaryParts": [
+  {
+   "t": "Every galaxy beyond the Local Group is receding, and the farther one lies, the faster it recedes. Read as a report about motion, that sentence puts the Milky Way at the centre of an explosion."
+  }
+ ],
+ "connection": "a galaxy’s distance ↔ its recession speed",
+ "connectionParts": [
+  {
+   "t": "a galaxy’s distance ↔ its recession speed"
+  }
+ ],
+ "connections": [
+  {
+   "id": "220",
+   "title": "Friedmann equations"
+  },
+  {
+   "id": "211",
+   "title": "Time dilation and length contraction"
+  },
+  {
+   "id": "210",
+   "title": "Spacetime interval"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "v",
+   "m": "v",
+   "d": "recession speed of a galaxy, the rate of change of its proper distance, in kilometres per second"
+  },
+  {
+   "s": "d",
+   "m": "d",
+   "d": "proper distance to the galaxy at the present epoch, in megaparsecs"
+  },
+  {
+   "s": "H₀",
+   "m": "H ₀",
+   "d": "the present value of the expansion rate, in kilometres per second per megaparsec, which reduces to inverse seconds"
+  },
+  {
+   "s": "a(t)",
+   "m": "a(t)",
+   "d": "the dimensionless scale factor that multiplies comoving separations, conventionally set to one today"
+  },
+  {
+   "s": "H(t)",
+   "m": "H(t)",
+   "d": "the expansion rate at cosmic time t, equal to the derivative of the scale factor divided by the scale factor"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "redshift, the fractional stretch of wavelength; one plus z is the ratio of the scale factor now to its value at emission"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the speed of light in vacuum, 2.998 times ten to the eighth metres per second"
+  }
+ ],
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

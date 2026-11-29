@@ -1,0 +1,80 @@
+{
+ "id": "075",
+ "title": "Liouville’s theorem",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "bounded entire ⇒ constant",
+ "math": "f med upright(\"entire and bounded\") med arrow.r.double med f med upright(\"constant\")",
+ "eq_scale": 1.0,
+ "summary": "The complex plane is crowded with entire functions: every polynomial, the exponential, the sine, the cosine. Every one of them grows without bound.",
+ "summaryParts": [
+  {
+   "t": "The complex plane is crowded with entire functions: every polynomial, the exponential, the sine, the cosine. Every one of them grows without bound."
+  }
+ ],
+ "connection": "a bound on size ↔ the impossibility of variation",
+ "connectionParts": [
+  {
+   "t": "a bound on size ↔ the impossibility of variation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "019",
+   "title": "Fundamental theorem of algebra"
+  },
+  {
+   "id": "074",
+   "title": "Cauchy integral formula"
+  },
+  {
+   "id": "080",
+   "title": "Picard’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a function analytic at every point of the complex plane, that is, entire"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "the complex argument of f"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "a real bound such that the modulus of f never exceeds M anywhere"
+  },
+  {
+   "s": "ℂ",
+   "m": "ℂ",
+   "d": "the complex plane, the domain on which an entire function is defined"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the point at which the derivative is estimated in the proof"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the radius of a circle around a, free to be as large as one likes"
+  },
+  {
+   "s": "M(r)",
+   "m": "M(r)",
+   "d": "the maximum of the modulus of f on the circle of radius r about a"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a polynomial, in the application to the fundamental theorem of algebra"
+  }
+ ],
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

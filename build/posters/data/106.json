@@ -1,0 +1,85 @@
+{
+ "id": "106",
+ "title": "QR decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=QR",
+ "math": "A = Q R",
+ "eq_scale": 1.0,
+ "summary": "A matrix acting on a vector mixes the input coordinates, and the output says nothing about which input directions the matrix treats as independent. Factor the matrix into two pieces and that information becomes explicit.",
+ "summaryParts": [
+  {
+   "t": "A matrix acting on a vector mixes the input coordinates, and the output says nothing about which input directions the matrix treats as independent. Factor the matrix into two pieces and that information becomes explicit."
+  }
+ ],
+ "connection": "a matrix ↔ orthogonal directions plus a triangular record",
+ "connectionParts": [
+  {
+   "t": "a matrix ↔ orthogonal directions plus a triangular record"
+  }
+ ],
+ "connections": [
+  {
+   "id": "104",
+   "title": "Gram–Schmidt process"
+  },
+  {
+   "id": "105",
+   "title": "LU decomposition"
+  },
+  {
+   "id": "108",
+   "title": "Singular value decomposition"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the m by n real matrix being factorised, with m at least n and independent columns"
+  },
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "an m by n matrix whose columns are orthonormal, so that Q transpose Q is the n by n identity"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "an n by n upper triangular matrix, with positive diagonal entries under the standard convention"
+  },
+  {
+   "s": "m, n",
+   "m": "m, n",
+   "d": "the row and column counts of A, with m at least n"
+  },
+  {
+   "s": "q_j",
+   "m": "q_j",
+   "d": "the j-th column of Q, one of the orthonormal directions the factorisation builds"
+  },
+  {
+   "s": "a_k",
+   "m": "a_k",
+   "d": "the k-th column of A, the column being orthogonalised at stage k"
+  },
+  {
+   "s": "r_jk",
+   "m": "r_j k",
+   "d": "the entry in row j and column k of R, the coefficient of q_j in the expansion of the k-th column of A"
+  },
+  {
+   "s": "Qᵀ",
+   "m": "Q ᵀ",
+   "d": "the transpose of Q"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "the identity matrix, of order n in the relation Q transpose Q equals I"
+  }
+ ],
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

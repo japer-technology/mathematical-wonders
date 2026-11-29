@@ -1,0 +1,75 @@
+{
+ "id": "168",
+ "title": "Convolution theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "F{f*g}=F{f}F{g}",
+ "math": "F f * g = F f F g",
+ "eq_scale": 1.0,
+ "summary": "Clap once in an empty hall and the microphone records the clap followed by a smear of reflections. Speak a sentence in the same hall and every sound in it is smeared the same way. The room adds nothing of its own;",
+ "summaryParts": [
+  {
+   "t": "Clap once in an empty hall and the microphone records the clap followed by a smear of reflections. Speak a sentence in the same hall and every sound in it is smeared the same way. The room adds nothing of its own;"
+  }
+ ],
+ "connection": "smearing in time or space ↔ multiplication in frequency",
+ "connectionParts": [
+  {
+   "t": "smearing in time or space ↔ multiplication in frequency"
+  }
+ ],
+ "connections": [
+  {
+   "id": "167",
+   "title": "Fourier transform"
+  },
+  {
+   "id": "169",
+   "title": "Fast Fourier transform"
+  },
+  {
+   "id": "180",
+   "title": "Green’s functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f, g",
+   "m": "f, g",
+   "d": "the two functions being combined, either of which may be a signal and the other a system’s response"
+  },
+  {
+   "s": "*",
+   "m": "*",
+   "d": "the convolution operator, not ordinary multiplication"
+  },
+  {
+   "s": "τ",
+   "m": "τ",
+   "d": "the dummy integration variable that runs over the offsets between the two functions"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "the point at which the convolved function is evaluated"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "angular frequency in radians per second, the variable of the transformed functions"
+  },
+  {
+   "s": "F{·}",
+   "m": "",
+   "d": "the Fourier transform operator applied to a function, producing a function of frequency"
+  },
+  {
+   "s": "h, H",
+   "m": "h, H",
+   "d": "the impulse response of a linear system and its transform, the transfer function"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

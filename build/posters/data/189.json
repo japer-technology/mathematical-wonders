@@ -1,0 +1,82 @@
+{
+ "id": "189",
+ "title": "Lyapunov exponent",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "|δx(t)|≈e^{λt}|δx(0)|",
+ "math": "\\|delta x\\(t\\)\\|approx e^(lambda t)\\|delta x\\(0\\)\\|",
+ "eq_scale": 1.0,
+ "summary": "Two solutions of the same equation, starting $10^{-10}$ apart, can end up doing entirely different things.",
+ "summaryParts": [
+  {
+   "t": "Two solutions of the same equation, starting "
+  },
+  {
+   "m": "10^(-10)",
+   "raw": "10^{-10}"
+  },
+  {
+   "t": " apart, can end up doing entirely different things."
+  }
+ ],
+ "connection": "a measurement error ↔ the date at which a forecast stops working",
+ "connectionParts": [
+  {
+   "t": "a measurement error ↔ the date at which a forecast stops working"
+  }
+ ],
+ "connections": [
+  {
+   "id": "187",
+   "title": "Logistic map"
+  },
+  {
+   "id": "188",
+   "title": "Lorenz equations"
+  },
+  {
+   "id": "177",
+   "title": "Picard–Lindelöf theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "δx(t)",
+   "m": "δ x(t)",
+   "d": "the difference between two solutions at time t, or a tangent vector carried along one reference solution; a scalar for a one-dimensional map, a vector for a system"
+  },
+  {
+   "s": "δx(0)",
+   "m": "δ x(0)",
+   "d": "the same difference at the initial time, small enough for the linear approximation to hold"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the Lyapunov exponent, the average rate of exponential separation; one number per direction, collected into the Lyapunov spectrum"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time for a flow, and an integer count of iterations for a map"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "the number of iterations over which the average defining the exponent is taken"
+  },
+  {
+   "s": "f'(x_n)",
+   "m": "f'(x_n)",
+   "d": "the derivative of the map at the point visited on the nth step, the local stretching factor"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the base of natural logarithms, a convention that fixes the units of the exponent"
+  }
+ ],
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

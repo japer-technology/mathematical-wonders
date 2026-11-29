@@ -1,0 +1,97 @@
+{
+ "id": "240",
+ "title": "Standard Model Lagrangian",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "ℒ_SM",
+ "math": "cal(L)_(S M)",
+ "eq_scale": 1.0,
+ "summary": "One symbol stands for every nongravitational interaction measured in a laboratory. Written out, $\\mathcal{L}_{SM}$ is a sum of dozens of terms; written as a symbol, it is a claim that a short list of symmetries fixes almost everything.",
+ "summaryParts": [
+  {
+   "t": "One symbol stands for every nongravitational interaction measured in a laboratory. Written out, "
+  },
+  {
+   "m": "cal(L)_(S M)",
+   "raw": "\\mathcal{L}_{SM}"
+  },
+  {
+   "t": " is a sum of dozens of terms; written as a symbol, it is a claim that a short list of symmetries fixes almost everything."
+  }
+ ],
+ "connection": "a gauge symmetry ↔ the list of known particles and their couplings",
+ "connectionParts": [
+  {
+   "t": "a gauge symmetry ↔ the list of known particles and their couplings"
+  }
+ ],
+ "connections": [
+  {
+   "id": "236",
+   "title": "Feynman path integral"
+  },
+  {
+   "id": "238",
+   "title": "Yang–Mills theory"
+  },
+  {
+   "id": "239",
+   "title": "Higgs mechanism"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ℒ_SM",
+   "m": "ℒ_S M",
+   "d": "the Lagrangian density of the Standard Model, a sum of gauge, fermion, Higgs, Yukawa and theta terms"
+  },
+  {
+   "s": "G^a_{μν}",
+   "m": "G^a_(μ ν)",
+   "d": "the field strength of the SU(3) colour gauge field, with adjoint index a running over eight gluons"
+  },
+  {
+   "s": "W^i_{μν}",
+   "m": "W^i_(μ ν)",
+   "d": "the field strength of the SU(2) weak gauge field, with index i running over three bosons"
+  },
+  {
+   "s": "B_{μν}",
+   "m": "B_(μ ν)",
+   "d": "the field strength of the U(1) hypercharge gauge field"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "a fermion field, standing for one of the quark or lepton fields in the theory"
+  },
+  {
+   "s": "D_μ",
+   "m": "D_μ",
+   "d": "the gauge-covariant derivative, containing the gauge fields and their couplings"
+  },
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "the Higgs doublet, a complex scalar field with four real components"
+  },
+  {
+   "s": "y",
+   "m": "y",
+   "d": "a Yukawa coupling matrix, giving the strength of a fermion-scalar interaction"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "the QCD vacuum angle, the coefficient of the CP-violating theta term"
+  },
+  {
+   "s": "g_s",
+   "m": "g_s",
+   "d": "the strong coupling constant of SU(3)"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

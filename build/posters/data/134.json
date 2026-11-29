@@ -1,0 +1,80 @@
+{
+ "id": "134",
+ "title": "Borsuk–Ulam theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
+ "math": "f : S^n arrow.r bb(R)^n med upright(\"continuous\") med arrow.r.double med exists x : med f\\(x\\)= f\\(- x\\)",
+ "eq_scale": 0.6,
+ "summary": "At every point of the earth’s surface record two numbers, temperature and pressure.",
+ "summaryParts": [
+  {
+   "t": "At every point of the earth’s surface record two numbers, temperature and pressure."
+  }
+ ],
+ "connection": "an antipodal pair of points on a sphere ↔ one unavoidable coincidence of measurements",
+ "connectionParts": [
+  {
+   "t": "an antipodal pair of points on a sphere ↔ one unavoidable coincidence of measurements"
+  }
+ ],
+ "connections": [
+  {
+   "id": "133",
+   "title": "Brouwer fixed-point theorem"
+  },
+  {
+   "id": "135",
+   "title": "Hairy-ball theorem"
+  },
+  {
+   "id": "139",
+   "title": "Cohomology"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Sⁿ",
+   "m": "S ⁿ",
+   "d": "the unit sphere in n plus one dimensional Euclidean space, of dimension n"
+  },
+  {
+   "s": "ℝⁿ",
+   "m": "ℝ ⁿ",
+   "d": "n-dimensional Euclidean space, the target of the map"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a continuous map from the sphere to n-dimensional space"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a point of the sphere, and the point whose coincidence with its antipode is asserted"
+  },
+  {
+   "s": "−x",
+   "m": "−x",
+   "d": "the antipode of x, the point diametrically opposite it on the sphere"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the dimension of the sphere and of the target at once"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "an angle on the circle in the one-dimensional case"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the auxiliary function measuring the difference between a value and its antipodal value"
+  }
+ ],
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

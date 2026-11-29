@@ -1,0 +1,80 @@
+{
+ "id": "093",
+ "title": "Riemann hypothesis",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "mixed",
+ "display": "nontrivial zeros of ζ(s) have Re(s)=1/2",
+ "math": "upright(\"Every nontrivial zero of \") zeta\\(s\\)upright(\" has \") \"Re\"\\(s\\)= 1 / 2",
+ "eq_scale": 0.78,
+ "summary": "Prime numbers look like interruptions. The gaps between them stretch and contract without a simple repeating pattern, even though every whole number is assembled from primes.",
+ "summaryParts": [
+  {
+   "t": "Prime numbers look like interruptions. The gaps between them stretch and contract without a simple repeating pattern, even though every whole number is assembled from primes."
+  }
+ ],
+ "connection": "complex zeros ↔ the size of fluctuations in prime distribution",
+ "connectionParts": [
+  {
+   "t": "complex zeros ↔ the size of fluctuations in prime distribution"
+  }
+ ],
+ "connections": [
+  {
+   "id": "090",
+   "title": "Euler product for the zeta function"
+  },
+  {
+   "id": "091",
+   "title": "Riemann zeta functional equation"
+  },
+  {
+   "id": "092",
+   "title": "Prime number theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ζ(s)",
+   "m": "ζ(s)",
+   "d": "the Riemann zeta function, initially the sum of n to the power minus s over positive integers n, then analytically continued"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "a complex variable, usually written as σ plus i t"
+  },
+  {
+   "s": "Re(s)",
+   "m": "Re(s)",
+   "d": "the real part of the complex number s"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "a nontrivial zero of the zeta function when used in an explicit formula"
+  },
+  {
+   "s": "n, p",
+   "m": "n, p",
+   "d": "respectively a positive integer in the defining series and a prime in the Euler product"
+  },
+  {
+   "s": "σ, t",
+   "m": "σ, t",
+   "d": "the real and imaginary coordinates when a zero is written as rho equals sigma plus i t"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, with i squared equal to minus one"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a positive real parameter in the schematic explicit-formula terms"
+  }
+ ],
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

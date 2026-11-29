@@ -1,0 +1,75 @@
+{
+ "id": "028",
+ "title": "Pólya enumeration theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "cycle structure + generating functions ⇒ pattern counts",
+ "math": "Z_G\\(x_1\\,dots.h\\,x_n\\)= frac(1, \\|G\\|) sum_(g in G) x_1^(c_1\\(g\\)) dots.h.c x_n^(c_n\\(g\\))",
+ "eq_scale": 0.6,
+ "summary": "Benzene with two chlorine atoms has three isomers. The two chlorines can sit on adjacent carbons, on carbons separated by one, or on opposite carbons. The chemistry is not doing the counting.",
+ "summaryParts": [
+  {
+   "t": "Benzene with two chlorine atoms has three isomers. The two chlorines can sit on adjacent carbons, on carbons separated by one, or on opposite carbons. The chemistry is not doing the counting."
+  }
+ ],
+ "connection": "a molecule’s symmetry ↔ its isomers",
+ "connectionParts": [
+  {
+   "t": "a molecule’s symmetry ↔ its isomers"
+  }
+ ],
+ "connections": [
+  {
+   "id": "022",
+   "title": "Generating functions"
+  },
+  {
+   "id": "027",
+   "title": "Burnside’s lemma"
+  },
+  {
+   "id": "116",
+   "title": "Orbit–stabiliser theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the group acting on the set of positions"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "an element of the group, ranging over all of them in the average"
+  },
+  {
+   "s": "c_k(g)",
+   "m": "c_k(g)",
+   "d": "the number of cycles of length k in the permutation induced by g"
+  },
+  {
+   "s": "a_k",
+   "m": "a_k",
+   "d": "a formal variable standing for one cycle of length k"
+  },
+  {
+   "s": "Z(G)",
+   "m": "Z(G)",
+   "d": "the cycle index, the average of the cycle monomials over the group"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the number of colours in the palette"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "a marker for a distinguished colour in the substituted generating function"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "184",
+ "title": "Wave equation",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∂²u/∂t²=c²∇²u",
+ "math": "partial^2 u\\/partial t^2 = c^2 nabla^2 u",
+ "eq_scale": 1.0,
+ "summary": "Pluck a guitar string and the disturbance reaches the bridge without changing shape. A shout crosses a valley and arrives as a shout, not as a smear of sound.",
+ "summaryParts": [
+  {
+   "t": "Pluck a guitar string and the disturbance reaches the bridge without changing shape. A shout crosses a valley and arrives as a shout, not as a smear of sound."
+  }
+ ],
+ "connection": "a plucked shape ↔ two profiles sliding apart at fixed speed",
+ "connectionParts": [
+  {
+   "t": "a plucked shape ↔ two profiles sliding apart at fixed speed"
+  }
+ ],
+ "connections": [
+  {
+   "id": "183",
+   "title": "Heat equation"
+  },
+  {
+   "id": "179",
+   "title": "Sturm–Liouville theory"
+  },
+  {
+   "id": "180",
+   "title": "Green’s functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the displacement of the medium, or any other quantity carried by the wave, at position x and time t"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time, the variable in which the equation is second order"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "position in space, a single coordinate on a string and a vector in two or three dimensions"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the propagation speed, in metres per second, set by the medium rather than by the initial disturbance"
+  },
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the sum of the second partial derivatives in the spatial variables"
+  },
+  {
+   "s": "f, g",
+   "m": "f, g",
+   "d": "arbitrary profile functions of one variable, one travelling in each direction"
+  },
+  {
+   "s": "ξ, η",
+   "m": "ξ, η",
+   "d": "the characteristic coordinates x minus c t and x plus c t"
+  }
+ ],
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "050",
+ "title": "The derivative",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "f′(x)=lim_{h→0}[f(x+h)-f(x)]/h",
+ "math": "f'\\(x\\)= lim_(h arrow.r 0)\\[f\\(x + h\\)- f\\(x\\)\\]\\/h",
+ "eq_scale": 0.78,
+ "summary": "Draw a curve and the eye supplies a tangent at almost every point. The eye is wrong at a corner.",
+ "summaryParts": [
+  {
+   "t": "Draw a curve and the eye supplies a tangent at almost every point. The eye is wrong at a corner."
+  }
+ ],
+ "connection": "a change over an interval ↔ the rate at a single instant",
+ "connectionParts": [
+  {
+   "t": "a change over an interval ↔ the rate at a single instant"
+  }
+ ],
+ "connections": [
+  {
+   "id": "053",
+   "title": "Mean value theorem"
+  },
+  {
+   "id": "057",
+   "title": "Change of variables and Jacobians"
+  },
+  {
+   "id": "058",
+   "title": "L’Hôpital’s rule"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the function being differentiated, real-valued on an open interval containing x"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the point at which the rate of change is taken"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the step in the input, a real number near zero but never equal to zero"
+  },
+  {
+   "s": "f'(x)",
+   "m": "f'(x)",
+   "d": "the derivative of f at x, the limit of the difference quotient"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the number multiplying h in the linear approximation of f near x"
+  },
+  {
+   "s": "r(h)",
+   "m": "r(h)",
+   "d": "the remainder in the linear approximation, with r(h) divided by h tending to zero"
+  }
+ ],
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "092",
+ "title": "Prime number theorem",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "π(x) ~ x/ln x",
+ "math": "pi\\(x\\)tilde.op x\\/ln x",
+ "eq_scale": 1.0,
+ "summary": "Below one million there are 78,498 primes; below two million, 148,933. The gaps between consecutive primes jump about without a visible pattern, yet the running count stays within a few per cent of a smooth curve.",
+ "summaryParts": [
+  {
+   "t": "Below one million there are 78,498 primes; below two million, 148,933. The gaps between consecutive primes jump about without a visible pattern, yet the running count stays within a few per cent of a smooth curve."
+  }
+ ],
+ "connection": "the count of primes below x ↔ x divided by its logarithm",
+ "connectionParts": [
+  {
+   "t": "the count of primes below x ↔ x divided by its logarithm"
+  }
+ ],
+ "connections": [
+  {
+   "id": "090",
+   "title": "Euler product for the zeta function"
+  },
+  {
+   "id": "093",
+   "title": "Riemann hypothesis"
+  },
+  {
+   "id": "091",
+   "title": "Riemann zeta functional equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "π(x)",
+   "m": "π(x)",
+   "d": "the prime-counting function, the number of primes less than or equal to x"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "a positive real number, the upper limit of the count"
+  },
+  {
+   "s": "ln",
+   "m": "ln",
+   "d": "the natural logarithm, the inverse of the exponential function"
+  },
+  {
+   "s": "∼",
+   "m": "∼",
+   "d": "asymptotic equality, meaning that the ratio of the two sides tends to one"
+  },
+  {
+   "s": "θ(x)",
+   "m": "θ(x)",
+   "d": "the Chebyshev function, the sum of the logarithms of the primes up to x"
+  },
+  {
+   "s": "ψ(x)",
+   "m": "ψ(x)",
+   "d": "the second Chebyshev function, the same sum extended over prime powers"
+  },
+  {
+   "s": "li(x)",
+   "m": "l i(x)",
+   "d": "the logarithmic integral, the integral of one over the logarithm from two to x"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a prime number, the index of the sums defining the Chebyshev functions"
+  },
+  {
+   "s": "ζ(s)",
+   "m": "ζ(s)",
+   "d": "the Riemann zeta function, whose logarithm is expanded in the proof"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the exponent in the prime-power expansion of the logarithm of zeta"
+  }
+ ],
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

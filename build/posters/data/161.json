@@ -1,0 +1,70 @@
+{
+ "id": "161",
+ "title": "Shannon entropy",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "H(X)=-Σ p(x)log₂p(x)",
+ "math": "H\\(X\\)= - sum p\\(x\\)log_2 p\\(x\\)",
+ "eq_scale": 1.0,
+ "summary": "A message that arrives exactly as expected tells its receiver nothing they did not already have. A message that could have been any of a thousand things tells them a great deal.",
+ "summaryParts": [
+  {
+   "t": "A message that arrives exactly as expected tells its receiver nothing they did not already have. A message that could have been any of a thousand things tells them a great deal."
+  }
+ ],
+ "connection": "a message’s field of alternatives ↔ a measurable price in bits",
+ "connectionParts": [
+  {
+   "t": "a message’s field of alternatives ↔ a measurable price in bits"
+  }
+ ],
+ "connections": [
+  {
+   "id": "164",
+   "title": "Shannon source-coding theorem"
+  },
+  {
+   "id": "162",
+   "title": "Mutual information"
+  },
+  {
+   "id": "175",
+   "title": "Kolmogorov complexity"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "H(X)",
+   "m": "H(X)",
+   "d": "the entropy of the random variable X, a non-negative number measured in bits"
+  },
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a random variable with a finite or countable set of outcomes"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "one outcome in the support of X"
+  },
+  {
+   "s": "p(x)",
+   "m": "p(x)",
+   "d": "the probability of the outcome x, with the probabilities summing to one"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "the sum over every outcome in the support of X"
+  },
+  {
+   "s": "log₂",
+   "m": "l o g ₂",
+   "d": "logarithm to base two, so that the result is counted in bits"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

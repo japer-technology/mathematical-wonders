@@ -1,0 +1,75 @@
+{
+ "id": "193",
+ "title": "Newton’s second law",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "F=ma",
+ "math": "F = m a",
+ "eq_scale": 1.0,
+ "summary": "One line connects the push of a hand to the fall of a planet. Put the force on the left, the product of mass and acceleration on the right, and the same arithmetic covers a braking car, a football and a satellite.",
+ "summaryParts": [
+  {
+   "t": "One line connects the push of a hand to the fall of a planet. Put the force on the left, the product of mass and acceleration on the right, and the same arithmetic covers a braking car, a football and a satellite."
+  }
+ ],
+ "connection": "a net force on a body ↔ the acceleration it produces",
+ "connectionParts": [
+  {
+   "t": "a net force on a body ↔ the acceleration it produces"
+  }
+ ],
+ "connections": [
+  {
+   "id": "194",
+   "title": "Newton’s universal gravitation"
+  },
+  {
+   "id": "197",
+   "title": "Conservation of momentum"
+  },
+  {
+   "id": "200",
+   "title": "Euler–Lagrange equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the net force on the body, the vector sum of every force acting on it, measured in newtons"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the inertial mass of the body in kilograms, the quantity that resists acceleration"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the acceleration of the body in metres per second squared, a vector with magnitude and direction"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time in seconds, the independent variable against which the motion is differentiated"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the momentum of the body, mass times velocity, whose rate of change equals the net force"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the local gravitational field strength, about 9.81 metres per second squared near the Earth’s surface"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "the tension in the string of the pulley example, in newtons"
+  }
+ ],
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

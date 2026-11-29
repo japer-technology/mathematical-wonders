@@ -1,0 +1,75 @@
+{
+ "id": "056",
+ "title": "Integration by parts",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "∫u dv = uv - ∫v du",
+ "math": "integral u d v = u v - integral v d u",
+ "eq_scale": 1.0,
+ "summary": "Differentiating a product is mechanical: two terms, no judgement required. Integrating a product is a different matter, and many products of elementary functions have no elementary antiderivative at all.",
+ "summaryParts": [
+  {
+   "t": "Differentiating a product is mechanical: two terms, no judgement required. Integrating a product is a different matter, and many products of elementary functions have no elementary antiderivative at all."
+  }
+ ],
+ "connection": "the product rule ↔ the integral of a product",
+ "connectionParts": [
+  {
+   "t": "the product rule ↔ the integral of a product"
+  }
+ ],
+ "connections": [
+  {
+   "id": "052",
+   "title": "Fundamental theorem of calculus"
+  },
+  {
+   "id": "141",
+   "title": "Generalised Stokes theorem"
+  },
+  {
+   "id": "062",
+   "title": "Gamma function"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the factor whose derivative is taken in the rewritten integral"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the factor whose derivative is integrated in the original integral"
+  },
+  {
+   "s": "du",
+   "m": "d u",
+   "d": "the differential of u, equal to u prime of x times dx"
+  },
+  {
+   "s": "dv",
+   "m": "d v",
+   "d": "the differential of v, so that the integral of dv is v itself"
+  },
+  {
+   "s": "uv",
+   "m": "u v",
+   "d": "the product of the two factors, evaluated at the two endpoints in the definite form"
+  },
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "the lower and upper limits of the definite integral"
+  },
+  {
+   "s": "C",
+   "m": "C",
+   "d": "the additive constant suppressed in the indefinite form"
+  }
+ ],
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

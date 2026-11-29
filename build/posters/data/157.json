@@ -1,0 +1,65 @@
+{
+ "id": "157",
+ "title": "Markov’s inequality",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(X≥a) ≤ E[X]/a",
+ "math": "P\\(X gt.eq a\\)lt.eq E\\[X\\]\\/a",
+ "eq_scale": 1.0,
+ "summary": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten.",
+ "summaryParts": [
+  {
+   "t": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten."
+  }
+ ],
+ "connection": "a mean ↔ a bound on how often a variable exceeds a threshold",
+ "connectionParts": [
+  {
+   "t": "a mean ↔ a bound on how often a variable exceeds a threshold"
+  }
+ ],
+ "connections": [
+  {
+   "id": "158",
+   "title": "Chebyshev’s inequality"
+  },
+  {
+   "id": "159",
+   "title": "Chernoff bounds"
+  },
+  {
+   "id": "152",
+   "title": "Law of large numbers"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a nonnegative random variable with finite expectation"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "a positive threshold, the value whose exceedance is being bounded"
+  },
+  {
+   "s": "E[X]",
+   "m": "E[X]",
+   "d": "the expectation of X, the only feature of the distribution the bound uses"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "probability with respect to the law of X"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the mean of X, written E[X] and used in the centring that produces Chebyshev’s inequality"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "107",
+ "title": "Cholesky decomposition",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "A=LLᵀ",
+ "math": "A = L L^top",
+ "eq_scale": 1.0,
+ "summary": "Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half.",
+ "summaryParts": [
+  {
+   "t": "Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half."
+  }
+ ],
+ "connection": "a symmetric positive-definite matrix ↔ a triangular square root",
+ "connectionParts": [
+  {
+   "t": "a symmetric positive-definite matrix ↔ a triangular square root"
+  }
+ ],
+ "connections": [
+  {
+   "id": "105",
+   "title": "LU decomposition"
+  },
+  {
+   "id": "104",
+   "title": "Gram–Schmidt process"
+  },
+  {
+   "id": "103",
+   "title": "Spectral theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "a real symmetric positive-definite matrix of order n"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the lower triangular factor, with zero entries above the diagonal and positive diagonal entries"
+  },
+  {
+   "s": "Lᵀ",
+   "m": "L ᵀ",
+   "d": "the transpose of L, which is upper triangular"
+  },
+  {
+   "s": "l_jk",
+   "m": "l_j k",
+   "d": "the entry in row j and column k of L, zero when j is less than k"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the order of A and of L"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "an arbitrary nonzero vector in the quadratic form x transpose A x"
+  },
+  {
+   "s": "z",
+   "m": "z",
+   "d": "a vector of independent unit-variance entries in the statistical reading"
+  }
+ ],
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

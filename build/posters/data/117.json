@@ -1,0 +1,70 @@
+{
+ "id": "117",
+ "title": "Class equation",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "|G|=|Z(G)|+Σ [G:C_G(xᵢ)]",
+ "math": "\\|G\\|=\\|Z\\(G\\)\\|+ sum\\[G : C_G\\(x_i\\)\\]",
+ "eq_scale": 1.0,
+ "summary": "A group with 343 elements has a centre of size at least 7. That is a claim about multiplication in a group nobody has written out, and it follows from counting.",
+ "summaryParts": [
+  {
+   "t": "A group with 343 elements has a centre of size at least 7. That is a claim about multiplication in a group nobody has written out, and it follows from counting."
+  }
+ ],
+ "connection": "a partition into conjugacy classes ↔ divisibility of the group order",
+ "connectionParts": [
+  {
+   "t": "a partition into conjugacy classes ↔ divisibility of the group order"
+  }
+ ],
+ "connections": [
+  {
+   "id": "116",
+   "title": "Orbit–stabiliser theorem"
+  },
+  {
+   "id": "118",
+   "title": "Sylow theorems"
+  },
+  {
+   "id": "126",
+   "title": "Representation theory"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "a finite group, with order written |G|"
+  },
+  {
+   "s": "Z(G)",
+   "m": "Z(G)",
+   "d": "the centre of G, the elements that commute with every element"
+  },
+  {
+   "s": "C_{G}(x)",
+   "m": "C_(G)(x)",
+   "d": "the centraliser of x in G, the elements that commute with x"
+  },
+  {
+   "s": "[G:C_{G}(x)]",
+   "m": "[G:C_(G)(x)]",
+   "d": "the index of the centraliser, equal to the size of the conjugacy class of x"
+  },
+  {
+   "s": "x_{i}",
+   "m": "x_(i)",
+   "d": "one chosen representative from each conjugacy class with more than one element"
+  },
+  {
+   "s": "g^{-1}xg",
+   "m": "g^(-1)x g",
+   "d": "the conjugate of x by g, the element x looks like after relabelling by g"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

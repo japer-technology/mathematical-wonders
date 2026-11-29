@@ -1,0 +1,85 @@
+{
+ "id": "200",
+ "title": "Euler–Lagrange equation",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "math",
+ "display": "d/dt(∂L/∂q̇)-∂L/∂q=0",
+ "math": "d\\/d t\\(partial L\\/partial dot(q)\\)- partial L\\/partial q = 0",
+ "eq_scale": 1.0,
+ "summary": "Write down the kinetic energy, subtract the potential energy, and differentiate. That recipe produces the orbit of a planet, the shape of a hanging chain, the path of a light ray and the equations of a field, and it never mentions a force.",
+ "summaryParts": [
+  {
+   "t": "Write down the kinetic energy, subtract the potential energy, and differentiate. That recipe produces the orbit of a planet, the shape of a hanging chain, the path of a light ray and the equations of a field, and it never mentions a force."
+  }
+ ],
+ "connection": "a whole path made stationary ↔ a differential equation obeyed at each instant",
+ "connectionParts": [
+  {
+   "t": "a whole path made stationary ↔ a differential equation obeyed at each instant"
+  }
+ ],
+ "connections": [
+  {
+   "id": "199",
+   "title": "Principle of least action"
+  },
+  {
+   "id": "193",
+   "title": "Newton’s second law"
+  },
+  {
+   "id": "201",
+   "title": "Hamilton’s equations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the Lagrangian, a function of coordinates, velocities and time, usually kinetic minus potential energy"
+  },
+  {
+   "s": "q",
+   "m": "q",
+   "d": "a generalised coordinate, or the vector of all of them, describing the configuration"
+  },
+  {
+   "s": "q̇",
+   "m": "q̇",
+   "d": "the generalised velocity, the time derivative of the coordinate"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time in seconds, the single independent variable of the mechanical problem"
+  },
+  {
+   "s": "∂L/∂q̇",
+   "m": "∂L/∂q̇",
+   "d": "the partial derivative of the Lagrangian with respect to velocity, the conjugate momentum"
+  },
+  {
+   "s": "d/dt",
+   "m": "d/d t",
+   "d": "the total time derivative, taken along the actual path so that q and q̇ vary with time"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the potential energy as a function of position"
+  },
+  {
+   "s": "r, θ",
+   "m": "r, θ",
+   "d": "polar coordinates, radius and angle, used for the central-force example"
+  },
+  {
+   "s": "m",
+   "m": "m",
+   "d": "the mass of the particle or body"
+  }
+ ],
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

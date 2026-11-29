@@ -1,0 +1,76 @@
+{
+ "id": "067",
+ "title": "Euler’s identity",
+ "part": "V",
+ "partTitle": "Complex Numbers & Complex Analysis",
+ "kind": "math",
+ "display": "e^{iπ}+1=0",
+ "math": "e^(i pi) + 1 = 0",
+ "eq_scale": 1.0,
+ "summary": "Five symbols that were discovered separately, centuries apart, in different branches of inquiry, meet in one line and cancel each other out. The number $e$ grew out of compound interest and the calculus of growth.",
+ "summaryParts": [
+  {
+   "t": "Five symbols that were discovered separately, centuries apart, in different branches of inquiry, meet in one line and cancel each other out. The number "
+  },
+  {
+   "m": "e",
+   "raw": "e"
+  },
+  {
+   "t": " grew out of compound interest and the calculus of growth."
+  }
+ ],
+ "connection": "e, i, π, 1 and 0 ↔ one relation",
+ "connectionParts": [
+  {
+   "t": "e, i, π, 1 and 0 ↔ one relation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "066",
+   "title": "Euler’s formula"
+  },
+  {
+   "id": "068",
+   "title": "Polar representation"
+  },
+  {
+   "id": "069",
+   "title": "De Moivre’s theorem"
+  },
+  {
+   "id": "070",
+   "title": "Roots of unity"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "e",
+   "m": "e",
+   "d": "Euler’s number, the base of the natural exponential, about 2.71828"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, defined by i² = −1"
+  },
+  {
+   "s": "π",
+   "m": "π",
+   "d": "the circle constant, the ratio of circumference to diameter"
+  },
+  {
+   "s": "1",
+   "m": "1",
+   "d": "the multiplicative identity"
+  },
+  {
+   "s": "0",
+   "m": "0",
+   "d": "the additive identity"
+  }
+ ],
+ "discipline": "complex analysis",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "014",
+ "title": "Fibonacci recurrence",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "Fₙ = Fₙ₋₁ + Fₙ₋₂",
+ "math": "F_n = F_(n - 1) + F_(n - 2)",
+ "eq_scale": 1.0,
+ "summary": "A rule that looks at only the last two terms can still produce exponential growth. Start with $1$ and $1$, add, and the sequence runs $1,1,2,3,5,8,13$.",
+ "summaryParts": [
+  {
+   "t": "A rule that looks at only the last two terms can still produce exponential growth. Start with "
+  },
+  {
+   "m": "1",
+   "raw": "1"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "1",
+   "raw": "1"
+  },
+  {
+   "t": ", add, and the sequence runs "
+  },
+  {
+   "m": "1,1,2,3,5,8,13",
+   "raw": "1,1,2,3,5,8,13"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "a two-term rule ↔ exponential growth at an irrational rate",
+ "connectionParts": [
+  {
+   "t": "a two-term rule ↔ exponential growth at an irrational rate"
+  }
+ ],
+ "connections": [
+  {
+   "id": "015",
+   "title": "Golden ratio"
+  },
+  {
+   "id": "021",
+   "title": "Recurrence relations"
+  },
+  {
+   "id": "004",
+   "title": "Euclidean algorithm"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Fₙ",
+   "m": "F ₙ",
+   "d": "the nth Fibonacci number"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the index, a non-negative integer"
+  },
+  {
+   "s": "F₀, F₁",
+   "m": "F ₀, F ₁",
+   "d": "the initial values, 0 and 1 in this entry, which the recurrence does not determine"
+  },
+  {
+   "s": "Fₙ₋₁, Fₙ₋₂",
+   "m": "F ₙ₋₁, F ₙ₋₂",
+   "d": "the two preceding terms, read by the rule"
+  },
+  {
+   "s": "φ, ψ",
+   "m": "φ, ψ",
+   "d": "the two roots of r squared equals r plus one, approximately 1.618 and minus 0.618"
+  }
+ ],
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

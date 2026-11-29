@@ -1,0 +1,80 @@
+{
+ "id": "246",
+ "title": "Gibbs free energy",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "G=H-TS",
+ "math": "G = H - T S",
+ "eq_scale": 1.0,
+ "summary": "A reaction flask sits open on a bench in a room. Its temperature is fixed by the room and its pressure is fixed by the atmosphere; nothing else is.",
+ "summaryParts": [
+  {
+   "t": "A reaction flask sits open on a bench in a room. Its temperature is fixed by the room and its pressure is fixed by the atmosphere; nothing else is."
+  }
+ ],
+ "connection": "energy and entropy at fixed temperature and pressure ↔ the direction of chemical change",
+ "connectionParts": [
+  {
+   "t": "energy and entropy at fixed temperature and pressure ↔ the direction of chemical change"
+  }
+ ],
+ "connections": [
+  {
+   "id": "242",
+   "title": "First law of thermodynamics"
+  },
+  {
+   "id": "243",
+   "title": "Second law of thermodynamics"
+  },
+  {
+   "id": "245",
+   "title": "Partition function"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the Gibbs free energy of the system, in joules"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "enthalpy, defined as internal energy plus pressure times volume"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "absolute temperature of the system and of the reservoir it sits in"
+  },
+  {
+   "s": "S",
+   "m": "S",
+   "d": "entropy of the system, in joules per kelvin"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "internal energy, the quantity the first law accounts for"
+  },
+  {
+   "s": "P, V",
+   "m": "P, V",
+   "d": "pressure and volume of the system, whose product carries the work done against the atmosphere"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "chemical potential, the free energy cost of adding one particle of a species"
+  },
+  {
+   "s": "K",
+   "m": "K",
+   "d": "the equilibrium constant of a reaction, a ratio of activities at equilibrium"
+  }
+ ],
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

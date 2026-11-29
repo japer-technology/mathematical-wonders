@@ -1,0 +1,75 @@
+{
+ "id": "102",
+ "title": "Eigenvalue equation",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "Av=λv",
+ "math": "A v = lambda v",
+ "eq_scale": 1.0,
+ "summary": "Push a vector through a typical linear map and both its length and its direction change, because every coordinate is mixed with every other. A few directions escape the mixing: the map sends them to multiples of themselves.",
+ "summaryParts": [
+  {
+   "t": "Push a vector through a typical linear map and both its length and its direction change, because every coordinate is mixed with every other. A few directions escape the mixing: the map sends them to multiples of themselves."
+  }
+ ],
+ "connection": "a direction the map cannot bend ↔ a scalar the map multiplies by",
+ "connectionParts": [
+  {
+   "t": "a direction the map cannot bend ↔ a scalar the map multiplies by"
+  }
+ ],
+ "connections": [
+  {
+   "id": "100",
+   "title": "Determinant"
+  },
+  {
+   "id": "103",
+   "title": "Spectral theorem"
+  },
+  {
+   "id": "111",
+   "title": "Cayley–Hamilton theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "an n by n matrix acting on column vectors"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "a nonzero vector, called an eigenvector, that the map sends to a multiple of itself"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the scalar multiple, called the eigenvalue, allowed to be complex"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "the identity matrix, so that A minus lambda I subtracts lambda from each diagonal entry"
+  },
+  {
+   "s": "det",
+   "m": "det",
+   "d": "the determinant, which turns the singularity condition into a polynomial"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of rows and columns of A, and the degree of the characteristic polynomial"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "a positive integer exponent in expressions for powers of A"
+  }
+ ],
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

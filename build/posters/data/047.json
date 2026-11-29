@@ -1,0 +1,70 @@
+{
+ "id": "047",
+ "title": "Euler line",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "O, G, N, H are collinear",
+ "math": "O\\,med G\\,med H med upright(\"collinear\")",
+ "eq_scale": 1.0,
+ "summary": "Draw the perpendicular bisectors of a triangle’s sides, join each vertex to the opposite midpoint, and drop the three altitudes. The three constructions give three points, and nothing in their definitions suggests a relation. Add a fourth.",
+ "summaryParts": [
+  {
+   "t": "Draw the perpendicular bisectors of a triangle’s sides, join each vertex to the opposite midpoint, and drop the three altitudes. The three constructions give three points, and nothing in their definitions suggests a relation. Add a fourth."
+  }
+ ],
+ "connection": "four different centres ↔ one line with a fixed ratio",
+ "connectionParts": [
+  {
+   "t": "four different centres ↔ one line with a fixed ratio"
+  }
+ ],
+ "connections": [
+  {
+   "id": "043",
+   "title": "Ceva’s theorem"
+  },
+  {
+   "id": "035",
+   "title": "Law of sines"
+  },
+  {
+   "id": "033",
+   "title": "Pythagorean theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "O",
+   "m": "O",
+   "d": "the circumcentre, the point equidistant from the three vertices"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the centroid, the average of the three vertex positions and the meeting point of the medians"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the orthocentre, the common point of the three altitudes"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "the nine-point centre, the midpoint of the segment from O to H"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the circumradius, the common distance from O to each vertex"
+  },
+  {
+   "s": "a, b, c",
+   "m": "a, b, c",
+   "d": "position vectors of the three vertices measured from a chosen origin"
+  }
+ ],
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

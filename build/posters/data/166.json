@@ -1,0 +1,75 @@
+{
+ "id": "166",
+ "title": "Nyquist–Shannon sampling theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "f_s > 2f_max",
+ "math": "f_s > 2 f_(m a x)",
+ "eq_scale": 1.0,
+ "summary": "A compact disc stores 44,100 numbers per second for each channel and is expected to reproduce a symphony.",
+ "summaryParts": [
+  {
+   "t": "A compact disc stores 44,100 numbers per second for each channel and is expected to reproduce a symphony."
+  }
+ ],
+ "connection": "a continuous waveform ↔ a finite list of samples",
+ "connectionParts": [
+  {
+   "t": "a continuous waveform ↔ a finite list of samples"
+  }
+ ],
+ "connections": [
+  {
+   "id": "167",
+   "title": "Fourier transform"
+  },
+  {
+   "id": "168",
+   "title": "Convolution theorem"
+  },
+  {
+   "id": "165",
+   "title": "Shannon channel-capacity theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f_s",
+   "m": "f_s",
+   "d": "the sampling frequency in hertz, the number of samples taken per second"
+  },
+  {
+   "s": "f_max",
+   "m": "f_max",
+   "d": "the highest frequency present in the signal, so that nothing above it has any power"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "the interval between samples in seconds, equal to one over the sampling frequency"
+  },
+  {
+   "s": "x(t)",
+   "m": "x(t)",
+   "d": "the continuous waveform before sampling"
+  },
+  {
+   "s": "x[n]",
+   "m": "x[n]",
+   "d": "the value of the waveform at the sample instant n times T"
+  },
+  {
+   "s": "sinc",
+   "m": "s i n c",
+   "d": "the interpolation function sine of pi u divided by pi u, which is one at zero and zero at every other integer"
+  },
+  {
+   "s": "W",
+   "m": "W",
+   "d": "the bandwidth of a channel in hertz, used in the historical statement of Nyquist’s rate"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

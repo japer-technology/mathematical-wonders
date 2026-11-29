@@ -1,0 +1,70 @@
+{
+ "id": "081",
+ "title": "Modular arithmetic",
+ "part": "VI",
+ "partTitle": "Number Theory",
+ "kind": "math",
+ "display": "a ≡ b (mod n)",
+ "math": "a equiv b\\(med mod med n\\)",
+ "eq_scale": 1.0,
+ "summary": "Eleven and forty-seven are different numbers. For every question about multiples of twelve they answer alike, because both leave remainder eleven.",
+ "summaryParts": [
+  {
+   "t": "Eleven and forty-seven are different numbers. For every question about multiples of twelve they answer alike, because both leave remainder eleven."
+  }
+ ],
+ "connection": "a remainder on division ↔ a finite ring in which arithmetic still works",
+ "connectionParts": [
+  {
+   "t": "a remainder on division ↔ a finite ring in which arithmetic still works"
+  }
+ ],
+ "connections": [
+  {
+   "id": "084",
+   "title": "Chinese remainder theorem"
+  },
+  {
+   "id": "082",
+   "title": "Fermat’s little theorem"
+  },
+  {
+   "id": "096",
+   "title": "Ramanujan partition congruences"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a",
+   "m": "a",
+   "d": "an integer whose residue is under discussion"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "a second integer, congruent to a exactly when n divides a minus b"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the modulus, a positive integer that fixes the congruence"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the integer witness in the equation a minus b equals k times n"
+  },
+  {
+   "s": "u, v",
+   "m": "u, v",
+   "d": "a second pair of integers used to show that congruent inputs give congruent outputs"
+  },
+  {
+   "s": "ℤ/nℤ",
+   "m": "ℤ/n ℤ",
+   "d": "the ring of residue classes modulo n, with addition and multiplication inherited from the integers"
+  }
+ ],
+ "discipline": "number theory",
+ "book": "256 Mathematical Wonders"
+}

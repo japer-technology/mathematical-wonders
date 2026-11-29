@@ -1,0 +1,85 @@
+{
+ "id": "032",
+ "title": "Four-colour theorem",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "Every planar map is 4-colourable",
+ "math": "chi\\(G\\)lt.eq 4 quad\\(G med upright(\"planar\")\\)",
+ "eq_scale": 0.78,
+ "summary": "A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour.",
+ "summaryParts": [
+  {
+   "t": "A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour."
+  }
+ ],
+ "connection": "local adjacency ↔ a universal bound of four colours",
+ "connectionParts": [
+  {
+   "t": "local adjacency ↔ a universal bound of four colours"
+  }
+ ],
+ "connections": [
+  {
+   "id": "027",
+   "title": "Burnside’s lemma"
+  },
+  {
+   "id": "129",
+   "title": "Euler characteristic"
+  },
+  {
+   "id": "143",
+   "title": "Classification of surfaces"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "χ(G)",
+   "m": "χ(G)",
+   "d": "the chromatic number of G, the fewest colours a proper colouring needs"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "a finite planar graph representing the adjacency of map regions"
+  },
+  {
+   "s": "V(G)",
+   "m": "V(G)",
+   "d": "the set of vertices of G"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "a colouring function assigning one colour to each vertex or map region"
+  },
+  {
+   "s": "K₄",
+   "m": "K ₄",
+   "d": "the graph on four vertices with every pair joined by an edge"
+  },
+  {
+   "s": "u, v",
+   "m": "u, v",
+   "d": "arbitrary vertices of G; in the colouring condition they are joined by an edge"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "the number of vertices in the planar triangulation"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "the number of edges in the planar triangulation"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the number of faces in the planar triangulation"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

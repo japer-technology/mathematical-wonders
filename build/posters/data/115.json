@@ -1,0 +1,70 @@
+{
+ "id": "115",
+ "title": "Cayley’s theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "every group ≅ a permutation group",
+ "math": "G arrow.r.hook S_(\\|G\\|)",
+ "eq_scale": 0.78,
+ "summary": "A group of order 6 sits inside a group of order 720. A group of order 1000 sits inside one of order 1000!, a number with 2568 digits.",
+ "summaryParts": [
+  {
+   "t": "A group of order 6 sits inside a group of order 720. A group of order 1000 sits inside one of order 1000!, a number with 2568 digits."
+  }
+ ],
+ "connection": "an abstract group ↔ a concrete group of rearrangements",
+ "connectionParts": [
+  {
+   "t": "an abstract group ↔ a concrete group of rearrangements"
+  }
+ ],
+ "connections": [
+  {
+   "id": "113",
+   "title": "Group axioms"
+  },
+  {
+   "id": "126",
+   "title": "Representation theory"
+  },
+  {
+   "id": "128",
+   "title": "Yoneda lemma"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "an arbitrary group, written multiplicatively"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the identity element of G"
+  },
+  {
+   "s": "|G|",
+   "m": "|G|",
+   "d": "the order of G, written n in the counting argument"
+  },
+  {
+   "s": "L_{g}",
+   "m": "L_(g)",
+   "d": "left multiplication by g, the map sending x to gx"
+  },
+  {
+   "s": "Sym(G)",
+   "m": "S y m(G)",
+   "d": "the group of all bijections of G to itself, with composition as its operation"
+  },
+  {
+   "s": "S_{n}",
+   "m": "S_(n)",
+   "d": "the symmetric group on n symbols, isomorphic to Sym(G) when G has n elements"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

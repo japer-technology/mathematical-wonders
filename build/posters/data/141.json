@@ -1,0 +1,70 @@
+{
+ "id": "141",
+ "title": "Generalised Stokes theorem",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "∫_{∂M} ω = ∫_M dω",
+ "math": "integral_(partial M) omega = integral_M d omega",
+ "eq_scale": 1.0,
+ "summary": "Stretch a soap film across a wire loop and let a fluid flow past. The circulation around the wire equals the total vorticity through the film, and the film’s shape does not enter the answer.",
+ "summaryParts": [
+  {
+   "t": "Stretch a soap film across a wire loop and let a fluid flow past. The circulation around the wire equals the total vorticity through the film, and the film’s shape does not enter the answer."
+  }
+ ],
+ "connection": "an integral over a region ↔ an integral over the region’s boundary",
+ "connectionParts": [
+  {
+   "t": "an integral over a region ↔ an integral over the region’s boundary"
+  }
+ ],
+ "connections": [
+  {
+   "id": "131",
+   "title": "Gauss–Bonnet theorem"
+  },
+  {
+   "id": "139",
+   "title": "Cohomology"
+  },
+  {
+   "id": "140",
+   "title": "Poincaré duality"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the region integrated over, an oriented manifold with boundary of dimension n"
+  },
+  {
+   "s": "∂M",
+   "m": "∂M",
+   "d": "the boundary of M, of dimension n minus one, carrying the orientation induced by an outward normal"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "a smooth differential form of degree n minus one on M, the integrand on the left"
+  },
+  {
+   "s": "dω",
+   "m": "d ω",
+   "d": "the exterior derivative of omega, a form of degree n, the integrand on the right"
+  },
+  {
+   "s": "d",
+   "m": "d",
+   "d": "the exterior derivative operator, which raises the degree of a form by one"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the dimension of the region M"
+  }
+ ],
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

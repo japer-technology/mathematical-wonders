@@ -1,0 +1,75 @@
+{
+ "id": "136",
+ "title": "Invariance of domain",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "continuous injective map U⊂ℝⁿ→ℝⁿ is open",
+ "math": "U subset.eq bb(R)^n med upright(\"open\")\\,med f : U arrow.r.hook bb(R)^n med upright(\"continuous\") med arrow.r.double med f\\(U\\)med upright(\"open\")",
+ "eq_scale": 0.78,
+ "summary": "Continuity is cheap. A continuous curve can fill a square: Peano’s construction sends the unit interval onto the whole unit square. Injectivity is expensive.",
+ "summaryParts": [
+  {
+   "t": "Continuity is cheap. A continuous curve can fill a square: Peano’s construction sends the unit interval onto the whole unit square. Injectivity is expensive."
+  }
+ ],
+ "connection": "a continuous injective map of an open region ↔ an image that is still open",
+ "connectionParts": [
+  {
+   "t": "a continuous injective map of an open region ↔ an image that is still open"
+  }
+ ],
+ "connections": [
+  {
+   "id": "132",
+   "title": "Jordan curve theorem"
+  },
+  {
+   "id": "133",
+   "title": "Brouwer fixed-point theorem"
+  },
+  {
+   "id": "143",
+   "title": "Classification of surfaces"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "U",
+   "m": "U",
+   "d": "an open subset of n-dimensional Euclidean space, the domain of the map"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the ambient dimension, a positive integer, the same on both sides of the map"
+  },
+  {
+   "s": "ℝⁿ",
+   "m": "ℝ ⁿ",
+   "d": "n-dimensional Euclidean space with its ordinary topology and distance"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a continuous injective map from U into n-dimensional Euclidean space"
+  },
+  {
+   "s": "f(U)",
+   "m": "f(U)",
+   "d": "the image of U under f, the set whose openness the theorem asserts"
+  },
+  {
+   "s": "B̄(x,r)",
+   "m": "B̄(x,r)",
+   "d": "the closed ball of radius r about the point x, used in the proof sketch"
+  },
+  {
+   "s": "S^{n-1}",
+   "m": "S^(n-1)",
+   "d": "the boundary sphere of that ball, the set of points at distance exactly r from x"
+  }
+ ],
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

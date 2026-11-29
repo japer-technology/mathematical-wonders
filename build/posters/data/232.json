@@ -1,0 +1,80 @@
+{
+ "id": "232",
+ "title": "Pauli exclusion principle",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "no two identical fermions share the same complete quantum state",
+ "math": "Psi\\(dots.h\\,x_i\\,dots.h\\,x_j\\,dots.h\\)= - Psi\\(dots.h\\,x_j\\,dots.h\\,x_i\\,dots.h\\)",
+ "eq_scale": 0.6,
+ "summary": "Carbon has six electrons. Two fill the lowest orbital, and the remaining four occupy the second shell and give carbon its four bonds. Electrostatics alone does not dictate that arrangement.",
+ "summaryParts": [
+  {
+   "t": "Carbon has six electrons. Two fill the lowest orbital, and the remaining four occupy the second shell and give carbon its four bonds. Electrostatics alone does not dictate that arrangement."
+  }
+ ],
+ "connection": "a sign under particle exchange ↔ the filling of shells and the volume of matter",
+ "connectionParts": [
+  {
+   "t": "a sign under particle exchange ↔ the filling of shells and the volume of matter"
+  }
+ ],
+ "connections": [
+  {
+   "id": "233",
+   "title": "Spin–statistics theorem"
+  },
+  {
+   "id": "227",
+   "title": "Schrödinger equation"
+  },
+  {
+   "id": "245",
+   "title": "Partition function"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the two-particle wavefunction, a function of the coordinates of both particles"
+  },
+  {
+   "s": "x₁, x₂",
+   "m": "x ₁, x ₂",
+   "d": "the position and spin labels of the first and second particle"
+  },
+  {
+   "s": "φ_a, φ_b",
+   "m": "φ_a, φ_b",
+   "d": "one-particle states labelled by the quantum numbers a and b"
+  },
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "complete sets of one-particle quantum numbers, including spin projection"
+  },
+  {
+   "s": "n, ℓ, m_ℓ",
+   "m": "n, ℓ, m_ℓ",
+   "d": "the principal, orbital and magnetic quantum numbers of a one-electron state"
+  },
+  {
+   "s": "m_s",
+   "m": "m_s",
+   "d": "the spin projection quantum number, equal to plus or minus one half for an electron"
+  },
+  {
+   "s": "E_F",
+   "m": "E_F",
+   "d": "the Fermi energy, the energy of the highest occupied one-particle state at zero temperature"
+  },
+  {
+   "s": "n_e",
+   "m": "n_e",
+   "d": "the number density of conduction electrons in a metal"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

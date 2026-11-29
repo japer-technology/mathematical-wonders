@@ -1,0 +1,75 @@
+{
+ "id": "242",
+ "title": "First law of thermodynamics",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "ΔU=Q-W",
+ "math": "Delta U = Q - W",
+ "eq_scale": 1.0,
+ "summary": "A steam engine does work and a kettle does not, yet both receive heat. Something must distinguish them, and the first law says what: work is energy leaving in an ordered way, heat is energy leaving in a disorganised one, and both are…",
+ "summaryParts": [
+  {
+   "t": "A steam engine does work and a kettle does not, yet both receive heat. Something must distinguish them, and the first law says what: work is energy leaving in an ordered way, heat is energy leaving in a disorganised one, and both are…"
+  }
+ ],
+ "connection": "heat and work ↔ two routes for the same change in internal energy",
+ "connectionParts": [
+  {
+   "t": "heat and work ↔ two routes for the same change in internal energy"
+  }
+ ],
+ "connections": [
+  {
+   "id": "196",
+   "title": "Conservation of energy"
+  },
+  {
+   "id": "241",
+   "title": "Ideal gas law"
+  },
+  {
+   "id": "246",
+   "title": "Gibbs free energy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "ΔU",
+   "m": "Δ U",
+   "d": "the change in the internal energy of the system, in joules"
+  },
+  {
+   "s": "Q",
+   "m": "Q",
+   "d": "heat added to the system across its boundary, in joules"
+  },
+  {
+   "s": "W",
+   "m": "W",
+   "d": "work done by the system on its surroundings, in joules"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "pressure, so that P dV is the work of a small expansion"
+  },
+  {
+   "s": "V",
+   "m": "V",
+   "d": "volume of the system"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "enthalpy, defined as U plus PV, the heat exchanged at constant pressure"
+  },
+  {
+   "s": "T, S",
+   "m": "T, S",
+   "d": "absolute temperature and entropy, which enter through the thermodynamic identity"
+  }
+ ],
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

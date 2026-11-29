@@ -1,0 +1,82 @@
+{
+ "id": "017",
+ "title": "Quadratic formula",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "x = (-b ± √(b²-4ac))/(2a)",
+ "math": "x =\\(- b plus.minus sqrt(b^2 - 4 a c)\\)\\/\\(2 a\\)",
+ "eq_scale": 1.0,
+ "summary": "Write down any quadratic — $3x^2-5x+2$, say — and the formula returns both solutions without a search.",
+ "summaryParts": [
+  {
+   "t": "Write down any quadratic — "
+  },
+  {
+   "m": "3x^2-5x+2",
+   "raw": "3x^2-5x+2"
+  },
+  {
+   "t": ", say — and the formula returns both solutions without a search."
+  }
+ ],
+ "connection": "three coefficients ↔ where a parabola crosses its axis",
+ "connectionParts": [
+  {
+   "t": "three coefficients ↔ where a parabola crosses its axis"
+  }
+ ],
+ "connections": [
+  {
+   "id": "018",
+   "title": "Viète’s formulas"
+  },
+  {
+   "id": "019",
+   "title": "Fundamental theorem of algebra"
+  },
+  {
+   "id": "021",
+   "title": "Recurrence relations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the coefficient of x squared, required to be nonzero"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "the coefficient of the linear term"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "the constant term"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the unknown whose two values the formula returns"
+  },
+  {
+   "s": "±",
+   "m": "±",
+   "d": "shorthand for two evaluations of the right-hand side, one with a plus and one with a minus"
+  },
+  {
+   "s": "b²−4ac",
+   "m": "b ²−4a c",
+   "d": "the discriminant, whose sign decides whether the roots are real and distinct, repeated, or a conjugate pair"
+  },
+  {
+   "s": "√",
+   "m": "",
+   "d": "the principal square root, real when the discriminant is non-negative and complex otherwise"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

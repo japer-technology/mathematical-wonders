@@ -1,0 +1,75 @@
+{
+ "id": "020",
+ "title": "Lagrange interpolation",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "P(x)=Σ yᵢ Lᵢ(x)",
+ "math": "P\\(x\\)= sum y_i L_i\\(x\\)",
+ "eq_scale": 1.0,
+ "summary": "Five measurements at five different times determine a curve exactly. Not approximately, and not after a least-squares fit: there is one polynomial of degree at most four through the five points, and it can be written down in closed form.",
+ "summaryParts": [
+  {
+   "t": "Five measurements at five different times determine a curve exactly. Not approximately, and not after a least-squares fit: there is one polynomial of degree at most four through the five points, and it can be written down in closed form."
+  }
+ ],
+ "connection": "a finite table of values ↔ one exact polynomial through it",
+ "connectionParts": [
+  {
+   "t": "a finite table of values ↔ one exact polynomial through it"
+  }
+ ],
+ "connections": [
+  {
+   "id": "022",
+   "title": "Generating functions"
+  },
+  {
+   "id": "054",
+   "title": "Taylor’s theorem"
+  },
+  {
+   "id": "166",
+   "title": "Nyquist–Shannon sampling theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the interpolating polynomial, of degree at most n"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the variable in which P and the basis polynomials are evaluated"
+  },
+  {
+   "s": "y_i",
+   "m": "y_i",
+   "d": "the prescribed value at the node x sub i"
+  },
+  {
+   "s": "L_i",
+   "m": "L_i",
+   "d": "the ith Lagrange basis polynomial, equal to one at its own node and zero at the others"
+  },
+  {
+   "s": "x_i, x_j",
+   "m": "x_i, x_j",
+   "d": "the interpolation nodes, assumed pairwise distinct"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the degree bound, one less than the number of data points"
+  },
+  {
+   "s": "δ_ij",
+   "m": "δ_i j",
+   "d": "the Kronecker delta, one when the indices agree and zero otherwise"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "253",
+ "title": "Nash equilibrium",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "no player can improve by unilateral deviation",
+ "math": "u_i\\(s\\)med gt.eq med u_i\\(s_(- i)\\,s'_i\\)quad forall i\\,med forall s'_i",
+ "eq_scale": 0.6,
+ "summary": "Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move.",
+ "summaryParts": [
+  {
+   "t": "Ask what it would take for a strategic situation to be settled, and the obvious answer is that nobody wants to move."
+  }
+ ],
+ "connection": "a best reply to everyone else ↔ an outcome no one can improve alone",
+ "connectionParts": [
+  {
+   "t": "a best reply to everyone else ↔ an outcome no one can improve alone"
+  }
+ ],
+ "connections": [
+  {
+   "id": "133",
+   "title": "Brouwer fixed-point theorem"
+  },
+  {
+   "id": "251",
+   "title": "Lotka–Volterra equations"
+  },
+  {
+   "id": "252",
+   "title": "Price equation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "N",
+   "m": "N",
+   "d": "the number of players in the game"
+  },
+  {
+   "s": "S_i",
+   "m": "S_i",
+   "d": "the set of pure strategies available to player i"
+  },
+  {
+   "s": "s_i",
+   "m": "s_i",
+   "d": "the strategy actually chosen by player i, an element of S_i"
+  },
+  {
+   "s": "s_{-i}",
+   "m": "s_(-i)",
+   "d": "the strategies chosen by every player except i"
+  },
+  {
+   "s": "u_i",
+   "m": "u_i",
+   "d": "player i’s payoff function, assigning a real number to every profile of strategies"
+  },
+  {
+   "s": "p_i",
+   "m": "p_i",
+   "d": "a mixed strategy for player i, a probability distribution over S_i"
+  }
+ ],
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

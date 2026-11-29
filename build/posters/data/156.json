@@ -1,0 +1,70 @@
+{
+ "id": "156",
+ "title": "Jensen’s inequality",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "φ(E[X]) ≤ E[φ(X)] for convex φ",
+ "math": "phi med upright(\"convex\") med arrow.r.double med phi\\(bb(E) X\\)lt.eq bb(E) phi\\(X\\)",
+ "eq_scale": 0.78,
+ "summary": "The numbers 1 and 3 have average 2, and the average of their squares is 5, which is larger than 4. Squaring after averaging and averaging after squaring are different operations, and for the square the order matters in a fixed direction.",
+ "summaryParts": [
+  {
+   "t": "The numbers 1 and 3 have average 2, and the average of their squares is 5, which is larger than 4. Squaring after averaging and averaging after squaring are different operations, and for the square the order matters in a fixed direction."
+  }
+ ],
+ "connection": "curvature of a function ↔ the gap between two kinds of average",
+ "connectionParts": [
+  {
+   "t": "curvature of a function ↔ the gap between two kinds of average"
+  }
+ ],
+ "connections": [
+  {
+   "id": "148",
+   "title": "Tower property of expectation"
+  },
+  {
+   "id": "160",
+   "title": "Fisher information and Cramér–Rao bound"
+  },
+  {
+   "id": "161",
+   "title": "Shannon entropy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "a convex real-valued function defined on an interval containing the values of X"
+  },
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a random variable whose expectation and whose transformed expectation both exist"
+  },
+  {
+   "s": "E",
+   "m": "E",
+   "d": "expectation with respect to the law of X"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the expectation of X, the point at which the function is evaluated on the left"
+  },
+  {
+   "s": "Var(X)",
+   "m": "V a r(X)",
+   "d": "the variance of X, which sets the size of the gap to second order"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "a sub-sigma-algebra representing information available, used in the conditional form"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

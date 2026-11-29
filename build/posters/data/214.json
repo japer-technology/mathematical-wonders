@@ -1,0 +1,80 @@
+{
+ "id": "214",
+ "title": "Equivalence principle",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "locally, uniform acceleration ≈ uniform gravity",
+ "math": "m_i = m_g",
+ "eq_scale": 0.6,
+ "summary": "Inside a freely falling lift, a released pen hangs where it was released. Gravity has not been switched off; the floor is falling at the same rate as the pen.",
+ "summaryParts": [
+  {
+   "t": "Inside a freely falling lift, a released pen hangs where it was released. Gravity has not been switched off; the floor is falling at the same rate as the pen."
+  }
+ ],
+ "connection": "acceleration ↔ gravity, locally",
+ "connectionParts": [
+  {
+   "t": "acceleration ↔ gravity, locally"
+  }
+ ],
+ "connections": [
+  {
+   "id": "215",
+   "title": "Geodesic equation"
+  },
+  {
+   "id": "218",
+   "title": "Gravitational time dilation"
+  },
+  {
+   "id": "216",
+   "title": "Einstein field equations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the acceleration of a reference frame, as felt by an observer inside it"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the local strength of the gravitational field, about 9.81 metres per second squared at the Earth’s surface"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the height difference between the emission and reception of a photon in the redshift argument"
+  },
+  {
+   "s": "ν, Δν",
+   "m": "ν, Δ ν",
+   "d": "the frequency of a photon and the change in that frequency between emission and reception"
+  },
+  {
+   "s": "Φ",
+   "m": "Φ",
+   "d": "the gravitational potential, with a difference ΔΦ equal to gh in a uniform field"
+  },
+  {
+   "s": "Γ",
+   "m": "Γ",
+   "d": "the connection coefficients, which can be set to zero at a point by a suitable choice of coordinates"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the curvature tensor, which no change of coordinates can remove"
+  },
+  {
+   "s": "mi, mg",
+   "m": "m i, m g",
+   "d": "the inertial and gravitational masses of a body, whose equality is the weak form of the principle"
+  }
+ ],
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

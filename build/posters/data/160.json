@@ -1,0 +1,85 @@
+{
+ "id": "160",
+ "title": "Fisher information and Cramér–Rao bound",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "Var(θ̂) ≥ 1/I(θ)",
+ "math": "\"Var\"\\(hat(theta)\\)gt.eq 1\\/I\\(theta\\)",
+ "eq_scale": 1.0,
+ "summary": "Halving the uncertainty of an average costs four times the observations. Every measurement programme meets this arithmetic, and it is not a property of instruments.",
+ "summaryParts": [
+  {
+   "t": "Halving the uncertainty of an average costs four times the observations. Every measurement programme meets this arithmetic, and it is not a property of instruments."
+  }
+ ],
+ "connection": "the curvature of a likelihood ↔ the smallest variance an unbiased estimator can reach",
+ "connectionParts": [
+  {
+   "t": "the curvature of a likelihood ↔ the smallest variance an unbiased estimator can reach"
+  }
+ ],
+ "connections": [
+  {
+   "id": "151",
+   "title": "Normal distribution"
+  },
+  {
+   "id": "153",
+   "title": "Central limit theorem"
+  },
+  {
+   "id": "148",
+   "title": "Tower property of expectation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "the unknown real parameter of the model, fixed across the sample"
+  },
+  {
+   "s": "θ̂",
+   "m": "θ̂",
+   "d": "an estimator of θ, a statistic computed from the sample alone"
+  },
+  {
+   "s": "I(θ)",
+   "m": "I(θ)",
+   "d": "the Fisher information, the variance of the score under the model with parameter θ"
+  },
+  {
+   "s": "Var",
+   "m": "V a r",
+   "d": "variance, taken under the model with the stated parameter value"
+  },
+  {
+   "s": "E_θ",
+   "m": "E_θ",
+   "d": "expectation under the distribution indexed by θ"
+  },
+  {
+   "s": "ℓ(θ)",
+   "m": "ℓ(θ)",
+   "d": "the log-likelihood of the observed sample, the logarithm of the density at the data"
+  },
+  {
+   "s": "U",
+   "m": "U",
+   "d": "the score, the derivative of the log-likelihood with respect to θ"
+  },
+  {
+   "s": "f(x;θ)",
+   "m": "f(x;θ)",
+   "d": "the density or mass function of one observation at value x, indexed by θ"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of independent observations in the sample"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

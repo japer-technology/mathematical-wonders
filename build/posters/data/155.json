@@ -1,0 +1,70 @@
+{
+ "id": "155",
+ "title": "Brownian motion",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "W_t",
+ "math": "W_t",
+ "eq_scale": 1.0,
+ "summary": "A pollen grain in water moves without pause, and its path is continuous: a photograph with a short enough exposure shows a connected trail. Yet the path has no tangent at any point.",
+ "summaryParts": [
+  {
+   "t": "A pollen grain in water moves without pause, and its path is continuous: a photograph with a short enough exposure shows a connected trail. Yet the path has no tangent at any point."
+  }
+ ],
+ "connection": "continuous but nowhere smooth paths ↔ Gaussian increments",
+ "connectionParts": [
+  {
+   "t": "continuous but nowhere smooth paths ↔ Gaussian increments"
+  }
+ ],
+ "connections": [
+  {
+   "id": "153",
+   "title": "Central limit theorem"
+  },
+  {
+   "id": "154",
+   "title": "Markov chains"
+  },
+  {
+   "id": "151",
+   "title": "Normal distribution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "W_t",
+   "m": "W_t",
+   "d": "the position of the process at time t, a random variable for each fixed t"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "a nonnegative real time, with the process started at time zero"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "an earlier time, with s less than t, used to define an increment"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the length of a small time step, equal to t minus s in the computations"
+  },
+  {
+   "s": "N(0,σ²)",
+   "m": "N(0,σ ²)",
+   "d": "the normal distribution with mean zero and variance sigma squared"
+  },
+  {
+   "s": "Q_n",
+   "m": "Q_n",
+   "d": "the sum of squared increments over a partition with n steps"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

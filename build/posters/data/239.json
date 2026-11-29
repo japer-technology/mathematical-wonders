@@ -1,0 +1,117 @@
+{
+ "id": "239",
+ "title": "Higgs mechanism",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "spontaneous symmetry breaking + Higgs field ⇒ masses",
+ "math": "M = g chevron.l phi.alt chevron.r",
+ "eq_scale": 0.6,
+ "summary": "A gauge symmetry forbids mass. The photon is massless because a term $m^2A_\\mu A^\\mu$ is not invariant under $A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\alpha$, and the same prohibition covers the $W$ and $Z$ bosons of the weak interaction.",
+ "summaryParts": [
+  {
+   "t": "A gauge symmetry forbids mass. The photon is massless because a term "
+  },
+  {
+   "m": "m^2A_ mu A^ mu",
+   "raw": "m^2A_\\mu A^\\mu"
+  },
+  {
+   "t": " is not invariant under "
+  },
+  {
+   "t": "A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\alpha"
+  },
+  {
+   "t": ", and the same prohibition covers the "
+  },
+  {
+   "m": "W",
+   "raw": "W"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "Z",
+   "raw": "Z"
+  },
+  {
+   "t": " bosons of the weak interaction."
+  }
+ ],
+ "connection": "a symmetry of the equations ↔ a property of the vacuum",
+ "connectionParts": [
+  {
+   "t": "a symmetry of the equations ↔ a property of the vacuum"
+  }
+ ],
+ "connections": [
+  {
+   "id": "234",
+   "title": "Dirac equation"
+  },
+  {
+   "id": "238",
+   "title": "Yang–Mills theory"
+  },
+  {
+   "id": "240",
+   "title": "Standard Model Lagrangian"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "the scalar field, a complex doublet with four real components in the electroweak theory"
+  },
+  {
+   "s": "V(φ)",
+   "m": "V(φ)",
+   "d": "the scalar potential, whose shape decides whether the vacuum breaks the symmetry"
+  },
+  {
+   "s": "μ²",
+   "m": "μ ²",
+   "d": "the coefficient of the quadratic term in the potential; negative in the broken vacuum"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the quartic self-coupling of the scalar field"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the vacuum expectation value of the scalar field, 246.22 GeV"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the SU(2) gauge coupling"
+  },
+  {
+   "s": "g′",
+   "m": "g′",
+   "d": "the U(1) hypercharge gauge coupling"
+  },
+  {
+   "s": "W±, Z",
+   "m": "W±, Z",
+   "d": "the massive gauge bosons of the weak interaction"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the physical Higgs boson, the radial excitation of the scalar field"
+  },
+  {
+   "s": "θ_W",
+   "m": "θ_W",
+   "d": "the weak mixing angle, with tangent equal to the ratio of the two gauge couplings"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

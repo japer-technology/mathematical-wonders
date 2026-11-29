@@ -1,0 +1,65 @@
+{
+ "id": "113",
+ "title": "Group axioms",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "closure, associativity, identity, inverses",
+ "math": "\\(a b\\)c = a\\(b c\\)\\,quad exists e : e a = a e = a\\,quad exists a^(- 1) : a a^(- 1) = e",
+ "eq_scale": 0.78,
+ "summary": "A definition is not usually a discovery. These four clauses look like the least interesting page of an algebra course, yet they are where mathematics stopped treating a symmetry as a picture of one object and started treating it as an…",
+ "summaryParts": [
+  {
+   "t": "A definition is not usually a discovery. These four clauses look like the least interesting page of an algebra course, yet they are where mathematics stopped treating a symmetry as a picture of one object and started treating it as an…"
+  }
+ ],
+ "connection": "a set with a reversible rule of combination ↔ every symmetry of every object",
+ "connectionParts": [
+  {
+   "t": "a set with a reversible rule of combination ↔ every symmetry of every object"
+  }
+ ],
+ "connections": [
+  {
+   "id": "114",
+   "title": "Lagrange’s theorem"
+  },
+  {
+   "id": "115",
+   "title": "Cayley’s theorem"
+  },
+  {
+   "id": "120",
+   "title": "Quotient groups"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the set of elements on which the operation is defined"
+  },
+  {
+   "s": "·",
+   "m": "·",
+   "d": "the binary operation; a dot b is the result of combining a with b"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the identity element, which leaves every element unchanged when combined with it"
+  },
+  {
+   "s": "a^{-1}",
+   "m": "a^(-1)",
+   "d": "the inverse of the element a, the element that undoes it"
+  },
+  {
+   "s": "|G|",
+   "m": "|G|",
+   "d": "the order of the group, the number of its elements"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

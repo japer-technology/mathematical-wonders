@@ -1,0 +1,128 @@
+{
+ "id": "041",
+ "title": "Angle-addition formulas",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "cos(a+b)=cos a cos b-sin a sin b",
+ "math": "cos\\(a + b\\)= cos a cos b - sin a sin b",
+ "eq_scale": 0.78,
+ "summary": "Set $a=0.4$ and $b=1.1$ radians. The cosine of $a$ is $0.921061$ and the cosine of $b$ is $0.453596$, so adding the two cosines gives $1.374657$; the cosine of $a+b=1.5$ is $0.070737$.",
+ "summaryParts": [
+  {
+   "t": "Set "
+  },
+  {
+   "m": "a=0.4",
+   "raw": "a=0.4"
+  },
+  {
+   "t": " and "
+  },
+  {
+   "m": "b=1.1",
+   "raw": "b=1.1"
+  },
+  {
+   "t": " radians. The cosine of "
+  },
+  {
+   "m": "a",
+   "raw": "a"
+  },
+  {
+   "t": " is "
+  },
+  {
+   "m": "0.921061",
+   "raw": "0.921061"
+  },
+  {
+   "t": " and the cosine of "
+  },
+  {
+   "m": "b",
+   "raw": "b"
+  },
+  {
+   "t": " is "
+  },
+  {
+   "m": "0.453596",
+   "raw": "0.453596"
+  },
+  {
+   "t": ", so adding the two cosines gives "
+  },
+  {
+   "m": "1.374657",
+   "raw": "1.374657"
+  },
+  {
+   "t": "; the cosine of "
+  },
+  {
+   "m": "a+b=1.5",
+   "raw": "a+b=1.5"
+  },
+  {
+   "t": " is "
+  },
+  {
+   "m": "0.070737",
+   "raw": "0.070737"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "adding two angles ↔ composing two rotations",
+ "connectionParts": [
+  {
+   "t": "adding two angles ↔ composing two rotations"
+  }
+ ],
+ "connections": [
+  {
+   "id": "040",
+   "title": "Pythagorean trigonometric identity"
+  },
+  {
+   "id": "069",
+   "title": "De Moivre’s theorem"
+  },
+  {
+   "id": "167",
+   "title": "Fourier transform"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b",
+   "m": "a, b",
+   "d": "two rotation angles, real numbers, measured in radians in the analytic uses of the formula"
+  },
+  {
+   "s": "cos a",
+   "m": "cos a",
+   "d": "the horizontal coordinate of the unit vector at angle a"
+  },
+  {
+   "s": "sin a",
+   "m": "sin a",
+   "d": "the vertical coordinate of the unit vector at angle a"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "a general rotation angle, used for the rotation matrix R of theta"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, used in the exponential form of the same identity"
+  }
+ ],
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

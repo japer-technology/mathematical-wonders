@@ -1,0 +1,65 @@
+{
+ "id": "025",
+ "title": "Vandermonde’s identity",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
+ "math": "C\\(m + n\\,r\\)= sum C\\(m\\,k\\)C\\(n\\,r - k\\)",
+ "eq_scale": 1.0,
+ "summary": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three.",
+ "summaryParts": [
+  {
+   "t": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three."
+  }
+ ],
+ "connection": "choosing from two pools ↔ the convolution of binomial coefficients",
+ "connectionParts": [
+  {
+   "t": "choosing from two pools ↔ the convolution of binomial coefficients"
+  }
+ ],
+ "connections": [
+  {
+   "id": "012",
+   "title": "Binomial theorem"
+  },
+  {
+   "id": "013",
+   "title": "Pascal’s triangle"
+  },
+  {
+   "id": "022",
+   "title": "Generating functions"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "m, n",
+   "m": "m, n",
+   "d": "the sizes of the two pools being chosen from"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the size of the selection"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the summation index: the number of items taken from the first pool"
+  },
+  {
+   "s": "C(a,b)",
+   "m": "C(a,b)",
+   "d": "the binomial coefficient a choose b, taken as zero outside 0 ≤ b ≤ a"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "a finite sum over integer values of the index"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

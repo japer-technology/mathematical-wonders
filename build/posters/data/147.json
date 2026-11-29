@@ -1,0 +1,75 @@
+{
+ "id": "147",
+ "title": "Law of total probability",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "P(B)=Σ P(B|Aᵢ)P(Aᵢ)",
+ "math": "P\\(B\\)= sum P\\(B\\|A_i\\)P\\(A_i\\)",
+ "eq_scale": 1.0,
+ "summary": "Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a…",
+ "summaryParts": [
+  {
+   "t": "Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a…"
+  }
+ ],
+ "connection": "one overall probability ↔ a weighted average of conditional probabilities",
+ "connectionParts": [
+  {
+   "t": "one overall probability ↔ a weighted average of conditional probabilities"
+  }
+ ],
+ "connections": [
+  {
+   "id": "145",
+   "title": "Kolmogorov probability axioms"
+  },
+  {
+   "id": "146",
+   "title": "Bayes’ theorem"
+  },
+  {
+   "id": "148",
+   "title": "Tower property of expectation"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "B",
+   "m": "B",
+   "d": "the event whose unconditional probability is being computed"
+  },
+  {
+   "s": "Aᵢ",
+   "m": "A ᵢ",
+   "d": "the events of a partition, pairwise disjoint with union the whole sample space"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the probability measure"
+  },
+  {
+   "s": "P(B|Aᵢ)",
+   "m": "P(B|A ᵢ)",
+   "d": "the conditional probability of B given that the case Aᵢ has occurred"
+  },
+  {
+   "s": "P(Aᵢ)",
+   "m": "P(A ᵢ)",
+   "d": "the probability of the case Aᵢ, used as the weight of its conditional probability"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "summation over the index set of the partition, finite or countably infinite"
+  },
+  {
+   "s": "B∩Aᵢ",
+   "m": "B∩A ᵢ",
+   "d": "the part of B that falls inside the case Aᵢ"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

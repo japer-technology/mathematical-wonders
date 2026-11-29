@@ -1,0 +1,80 @@
+{
+ "id": "228",
+ "title": "Born rule",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "P = |ψ|²",
+ "math": "P =\\|psi\\|^2",
+ "eq_scale": 1.0,
+ "summary": "A wave function can be negative where it is real and imaginary everywhere else; a probability can be neither. The Born rule says that the quantity compared with an observed frequency is the squared modulus, a non-negative real number.",
+ "summaryParts": [
+  {
+   "t": "A wave function can be negative where it is real and imaginary everywhere else; a probability can be neither. The Born rule says that the quantity compared with an observed frequency is the squared modulus, a non-negative real number."
+  }
+ ],
+ "connection": "a complex amplitude ↔ the frequency of an observed outcome",
+ "connectionParts": [
+  {
+   "t": "a complex amplitude ↔ the frequency of an observed outcome"
+  }
+ ],
+ "connections": [
+  {
+   "id": "229",
+   "title": "Superposition principle"
+  },
+  {
+   "id": "145",
+   "title": "Kolmogorov probability axioms"
+  },
+  {
+   "id": "103",
+   "title": "Spectral theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "P",
+   "m": "P",
+   "d": "a probability density in the continuous case, or a probability for a discrete outcome"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "the normalised wave function of the system"
+  },
+  {
+   "s": "|ψ|²",
+   "m": "|ψ|²",
+   "d": "the squared modulus of the wave function, equal to psi star times psi"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "position, or the position vector in three dimensions"
+  },
+  {
+   "s": "d³x",
+   "m": "d ³ x",
+   "d": "the volume element in three-dimensional space"
+  },
+  {
+   "s": "⟨a|ψ⟩",
+   "m": "⟨a|ψ⟩",
+   "d": "the inner product of the eigenstate for outcome a with the state, a complex amplitude"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "an eigenvalue of the observable being measured, hence a possible outcome"
+  },
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "a relative phase between two amplitudes"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

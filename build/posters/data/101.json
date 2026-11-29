@@ -1,0 +1,80 @@
+{
+ "id": "101",
+ "title": "Cramer’s rule",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "xᵢ = det Aᵢ / det A",
+ "math": "x_i = det A_i\\/det A",
+ "eq_scale": 1.0,
+ "summary": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first.",
+ "summaryParts": [
+  {
+   "t": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first."
+  }
+ ],
+ "connection": "each unknown of a linear system ↔ a ratio of two signed volumes",
+ "connectionParts": [
+  {
+   "t": "each unknown of a linear system ↔ a ratio of two signed volumes"
+  }
+ ],
+ "connections": [
+  {
+   "id": "100",
+   "title": "Determinant"
+  },
+  {
+   "id": "105",
+   "title": "LU decomposition"
+  },
+  {
+   "id": "108",
+   "title": "Singular value decomposition"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the n by n matrix of coefficients in the system"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "the column of right-hand sides, with n entries"
+  },
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the column of n unknowns solving the system"
+  },
+  {
+   "s": "A_i",
+   "m": "A_i",
+   "d": "the matrix A with its i-th column replaced by b"
+  },
+  {
+   "s": "det",
+   "m": "det",
+   "d": "the determinant, a scalar attached to each square matrix"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of equations and of unknowns"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "a column index running from 1 to n"
+  },
+  {
+   "s": "a_1, a_2, ..., a_n",
+   "m": "a_1, a_2, ..., a_n",
+   "d": "the columns of A, taken in order, each a column vector"
+  }
+ ],
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}

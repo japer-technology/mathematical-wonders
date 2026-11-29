@@ -1,0 +1,85 @@
+{
+ "id": "219",
+ "title": "Gravitational waves",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "ripples in spacetime curvature propagate at c",
+ "math": "square.stroked macron(h)_(mu nu) = - frac(16 pi G, c^4) T_(mu nu)",
+ "eq_scale": 0.6,
+ "summary": "On 14 September 2015 two detectors three thousand kilometres apart recorded the same waveform seven milliseconds apart.",
+ "summaryParts": [
+  {
+   "t": "On 14 September 2015 two detectors three thousand kilometres apart recorded the same waveform seven milliseconds apart."
+  }
+ ],
+ "connection": "an accelerating quadrupole mass ↔ a measurable strain in space",
+ "connectionParts": [
+  {
+   "t": "an accelerating quadrupole mass ↔ a measurable strain in space"
+  }
+ ],
+ "connections": [
+  {
+   "id": "210",
+   "title": "Spacetime interval"
+  },
+  {
+   "id": "216",
+   "title": "Einstein field equations"
+  },
+  {
+   "id": "217",
+   "title": "Schwarzschild solution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "h_μν",
+   "m": "h_μ ν",
+   "d": "the small perturbation of the metric away from flat spacetime"
+  },
+  {
+   "s": "η_μν",
+   "m": "η_μ ν",
+   "d": "the flat Minkowski metric about which the perturbation is defined"
+  },
+  {
+   "s": "h̄_μν",
+   "m": "h̄_μ ν",
+   "d": "the trace-reversed perturbation, h minus one half eta times the trace of h"
+  },
+  {
+   "s": "h₊, h×",
+   "m": "h₊, h×",
+   "d": "the two independent polarisation amplitudes of a transverse traceless wave"
+  },
+  {
+   "s": "T_μν",
+   "m": "T_μ ν",
+   "d": "the stress-energy tensor of the source"
+  },
+  {
+   "s": "M_c",
+   "m": "M_c",
+   "d": "the chirp mass of a binary, (m1 m2) to the three fifths divided by (m1 plus m2) to the one fifth"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the frequency of the gravitational wave, twice the orbital frequency of a circular binary"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the distance from the source to the detector"
+  },
+  {
+   "s": "L",
+   "m": "L",
+   "d": "the length of a detector arm, and the change in it under strain"
+  }
+ ],
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

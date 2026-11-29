@@ -1,0 +1,85 @@
+{
+ "id": "220",
+ "title": "Friedmann equations",
+ "part": "XIV",
+ "partTitle": "Relativity, Gravity & Cosmology",
+ "kind": "math",
+ "display": "H²=(8πG/3)ρ - k/a² + Λ/3",
+ "math": "H^2 =\\(8 pi G\\/3\\)rho - k\\/a^2 + Lambda\\/3",
+ "eq_scale": 1.0,
+ "summary": "Two measured numbers, the expansion rate today and the fraction of the universe that is matter, are enough to compute the age of the universe. Put in the current values and the answer comes out at 13.8 billion years.",
+ "summaryParts": [
+  {
+   "t": "Two measured numbers, the expansion rate today and the fraction of the universe that is matter, are enough to compute the age of the universe. Put in the current values and the answer comes out at 13.8 billion years."
+  }
+ ],
+ "connection": "the expansion rate ↔ the density, curvature and vacuum energy of the universe",
+ "connectionParts": [
+  {
+   "t": "the expansion rate ↔ the density, curvature and vacuum energy of the universe"
+  }
+ ],
+ "connections": [
+  {
+   "id": "216",
+   "title": "Einstein field equations"
+  },
+  {
+   "id": "221",
+   "title": "Hubble–Lemaître law"
+  },
+  {
+   "id": "222",
+   "title": "Cosmological constant"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the Hubble rate, the fractional rate of expansion written as a-dot over a"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the scale factor, the multiplicative factor by which comoving distances have grown"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "the total energy density of the cosmic fluid, in mass equivalent"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the pressure of the cosmic fluid, which enters the acceleration equation"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the curvature signature, conventionally plus one, zero or minus one"
+  },
+  {
+   "s": "Λ",
+   "m": "Λ",
+   "d": "the cosmological constant, with units of inverse length squared"
+  },
+  {
+   "s": "G, c",
+   "m": "G, c",
+   "d": "Newton’s constant and the speed of light"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "cosmic time, the proper time of a comoving observer"
+  },
+  {
+   "s": "Ω",
+   "m": "Ω",
+   "d": "the density of a component divided by the critical density"
+  }
+ ],
+ "discipline": "relativity and gravitation",
+ "book": "256 Mathematical Wonders"
+}

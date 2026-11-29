@@ -1,0 +1,80 @@
+{
+ "id": "119",
+ "title": "First isomorphism theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "G/ker φ ≅ im φ",
+ "math": "G\\/ker phi tilde.equiv i m phi",
+ "eq_scale": 1.0,
+ "summary": "A homomorphism can destroy information, and it does so in a disciplined way. Everything the map cannot see is gathered into one subgroup; everything it can see is its image.",
+ "summaryParts": [
+  {
+   "t": "A homomorphism can destroy information, and it does so in a disciplined way. Everything the map cannot see is gathered into one subgroup; everything it can see is its image."
+  }
+ ],
+ "connection": "a map’s loss of information ↔ the quotient by its kernel",
+ "connectionParts": [
+  {
+   "t": "a map’s loss of information ↔ the quotient by its kernel"
+  }
+ ],
+ "connections": [
+  {
+   "id": "120",
+   "title": "Quotient groups"
+  },
+  {
+   "id": "099",
+   "title": "Rank–nullity theorem"
+  },
+  {
+   "id": "121",
+   "title": "Rings and ideals"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the domain group whose elements are being mapped"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the codomain group that contains the image of the map"
+  },
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "a group homomorphism from G to H, so that the image of a product is the product of the images"
+  },
+  {
+   "s": "ker φ",
+   "m": "ker φ",
+   "d": "the kernel, the set of elements of G that the map sends to the identity of H"
+  },
+  {
+   "s": "im φ",
+   "m": "i m φ",
+   "d": "the image, the set of values the map actually takes in H"
+  },
+  {
+   "s": "G/ker φ",
+   "m": "G/ker φ",
+   "d": "the quotient group whose elements are the cosets of the kernel"
+  },
+  {
+   "s": "1_H",
+   "m": "1_H",
+   "d": "the identity element of the codomain group H"
+  },
+  {
+   "s": "≅",
+   "m": "≅",
+   "d": "isomorphic, meaning related by a bijection that preserves the group operation"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

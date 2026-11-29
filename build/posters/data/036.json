@@ -1,0 +1,60 @@
+{
+ "id": "036",
+ "title": "Law of cosines",
+ "part": "III",
+ "partTitle": "Geometry & Trigonometry",
+ "kind": "math",
+ "display": "c²=a²+b²-2ab cos C",
+ "math": "c^2 = a^2 + b^2 - 2 a b cos C",
+ "eq_scale": 1.0,
+ "summary": "Two sides of a triangle and the angle between them determine the third side completely, but not by adding. With sides 5 and 7 the third side can be anything between 2 and 12, and the angle selects one value from that range.",
+ "summaryParts": [
+  {
+   "t": "Two sides of a triangle and the angle between them determine the third side completely, but not by adding. With sides 5 and 7 the third side can be anything between 2 and 12, and the angle selects one value from that range."
+  }
+ ],
+ "connection": "the angle between two sides ↔ the length of the third",
+ "connectionParts": [
+  {
+   "t": "the angle between two sides ↔ the length of the third"
+  }
+ ],
+ "connections": [
+  {
+   "id": "033",
+   "title": "Pythagorean theorem"
+  },
+  {
+   "id": "035",
+   "title": "Law of sines"
+  },
+  {
+   "id": "042",
+   "title": "Spherical law of cosines"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "a, b, c",
+   "m": "a, b, c",
+   "d": "the side lengths, with c opposite the angle C and a, b the sides that enclose C"
+  },
+  {
+   "s": "C",
+   "m": "C",
+   "d": "the interior angle between the sides of lengths a and b"
+  },
+  {
+   "s": "cos",
+   "m": "cos",
+   "d": "the cosine function, taking an angle and returning the ratio of adjacent side to hypotenuse in a right triangle with that angle"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "a general angle between two vectors, used where no triangle is drawn"
+  }
+ ],
+ "discipline": "geometry",
+ "book": "256 Mathematical Wonders"
+}

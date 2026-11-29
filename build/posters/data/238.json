@@ -1,0 +1,87 @@
+{
+ "id": "238",
+ "title": "Yang–Mills theory",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "F=dA+A∧A",
+ "math": "F = d A + A and A",
+ "eq_scale": 1.0,
+ "summary": "Maxwell’s theory needs one symbol for the field, $F=dA$, and the resulting equations are linear: light passes through light without bending it. Yang–Mills theory adds a single term, and the field becomes its own source.",
+ "summaryParts": [
+  {
+   "t": "Maxwell’s theory needs one symbol for the field, "
+  },
+  {
+   "m": "F=d A",
+   "raw": "F=dA"
+  },
+  {
+   "t": ", and the resulting equations are linear: light passes through light without bending it. Yang–Mills theory adds a single term, and the field becomes its own source."
+  }
+ ],
+ "connection": "local gauge symmetry ↔ self-interacting force fields",
+ "connectionParts": [
+  {
+   "t": "local gauge symmetry ↔ self-interacting force fields"
+  }
+ ],
+ "connections": [
+  {
+   "id": "234",
+   "title": "Dirac equation"
+  },
+  {
+   "id": "239",
+   "title": "Higgs mechanism"
+  },
+  {
+   "id": "240",
+   "title": "Standard Model Lagrangian"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the gauge potential, a connection one-form taking values in the Lie algebra of the gauge group"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "the field strength, a Lie-algebra-valued two-form; the curvature of the connection"
+  },
+  {
+   "s": "d",
+   "m": "d",
+   "d": "the exterior derivative, which raises the degree of a differential form by one"
+  },
+  {
+   "s": "∧",
+   "m": "∧",
+   "d": "the wedge product of differential forms, with the Lie-algebra product taken between the coefficients"
+  },
+  {
+   "s": "T^a",
+   "m": "T^a",
+   "d": "generators of the gauge group, with the adjoint index a running over the dimension of the algebra"
+  },
+  {
+   "s": "f^{abc}",
+   "m": "f^(a b c)",
+   "d": "the structure constants of the group, defined by the commutator of two generators"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the gauge coupling constant, absorbed into the normalisation of the potential in this convention"
+  },
+  {
+   "s": "A_μ^a",
+   "m": "A_μ^a",
+   "d": "the component of the potential along spacetime direction μ and generator a"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

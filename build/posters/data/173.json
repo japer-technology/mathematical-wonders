@@ -1,0 +1,70 @@
+{
+ "id": "173",
+ "title": "Gödel’s first incompleteness theorem",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
+ "math": "T med upright(\"consistent, recursive\") med arrow.r.double med exists phi : med T tack.r.not phi\\,med T tack.r.not not phi",
+ "eq_scale": 0.6,
+ "summary": "“This sentence is not provable.” The liar paradox is old and never troubled mathematics, because a sentence about words is not a sentence about numbers.",
+ "summaryParts": [
+  {
+   "t": "“This sentence is not provable.” The liar paradox is old and never troubled mathematics, because a sentence about words is not a sentence about numbers."
+  }
+ ],
+ "connection": "a system of axioms ↔ a true sentence the system cannot prove",
+ "connectionParts": [
+  {
+   "t": "a system of axioms ↔ a true sentence the system cannot prove"
+  }
+ ],
+ "connections": [
+  {
+   "id": "172",
+   "title": "Halting problem"
+  },
+  {
+   "id": "174",
+   "title": "Gödel’s second incompleteness theorem"
+  },
+  {
+   "id": "001",
+   "title": "Peano axioms"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "S",
+   "m": "S",
+   "d": "a formal system, taken to be consistent, recursively axiomatised and strong enough to represent elementary arithmetic"
+  },
+  {
+   "s": "⌜φ⌝",
+   "m": "⌜φ⌝",
+   "d": "the Gödel number of the formula φ, a natural number coding its syntax, written in the body with ceiling brackets"
+  },
+  {
+   "s": "Prf(x, y)",
+   "m": "P r f(x, y)",
+   "d": "the arithmetic relation asserting that x codes a proof of the formula with code y"
+  },
+  {
+   "s": "Prov(y)",
+   "m": "P r o v(y)",
+   "d": "the provability predicate, defined as the assertion that some number codes a proof of the formula with code y"
+  },
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the Gödel sentence, constructed so that it asserts its own unprovability"
+  },
+  {
+   "s": "⊥",
+   "m": "⊥",
+   "d": "a fixed contradiction, so that inconsistency is provability of the false"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

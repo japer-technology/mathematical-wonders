@@ -1,0 +1,80 @@
+{
+ "id": "231",
+ "title": "Canonical commutation relation",
+ "part": "XV",
+ "partTitle": "Quantum Mechanics & Particle Physics",
+ "kind": "math",
+ "display": "[x,p]=iħ",
+ "math": "\\[x\\,p\\]= i ℏ",
+ "eq_scale": 1.0,
+ "summary": "A classical state is a point in phase space. Give a particle’s position and momentum and, in principle, you have said everything about it.",
+ "summaryParts": [
+  {
+   "t": "A classical state is a point in phase space. Give a particle’s position and momentum and, in principle, you have said everything about it."
+  }
+ ],
+ "connection": "the order of position and momentum ↔ the size of quantum uncertainty",
+ "connectionParts": [
+  {
+   "t": "the order of position and momentum ↔ the size of quantum uncertainty"
+  }
+ ],
+ "connections": [
+  {
+   "id": "230",
+   "title": "Heisenberg uncertainty principle"
+  },
+  {
+   "id": "227",
+   "title": "Schrödinger equation"
+  },
+  {
+   "id": "201",
+   "title": "Hamilton’s equations"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "x",
+   "m": "x",
+   "d": "the position operator for one Cartesian coordinate, acting as multiplication by the coordinate in the position representation"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the momentum conjugate to x, acting as minus i h bar times the derivative with respect to x in the position representation"
+  },
+  {
+   "s": "[A,B]",
+   "m": "[A,B]",
+   "d": "the commutator of two operators, defined as A B minus B A"
+  },
+  {
+   "s": "ħ",
+   "m": "ħ",
+   "d": "the reduced Planck constant, h divided by two pi, equal to 1.054571817 times ten to the minus thirty-four joule seconds"
+  },
+  {
+   "s": "i",
+   "m": "i",
+   "d": "the imaginary unit, whose square is minus one"
+  },
+  {
+   "s": "1",
+   "m": "1",
+   "d": "the identity operator, often left unwritten on the right-hand side of the relation"
+  },
+  {
+   "s": "ψ",
+   "m": "ψ",
+   "d": "a wavefunction in the common domain of the two operator products"
+  },
+  {
+   "s": "Δx, Δp",
+   "m": "Δ x, Δ p",
+   "d": "the standard deviations of position and momentum in a given state"
+  }
+ ],
+ "discipline": "quantum theory",
+ "book": "256 Mathematical Wonders"
+}

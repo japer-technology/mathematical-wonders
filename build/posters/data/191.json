@@ -1,0 +1,70 @@
+{
+ "id": "191",
+ "title": "Mandelbrot set",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "zₙ₊₁=zₙ²+c",
+ "math": "z_(n + 1) = z_n^2 + c",
+ "eq_scale": 1.0,
+ "summary": "Probably the most reproduced image in mathematics is not a picture of one solution. It is a picture of every solution at once.",
+ "summaryParts": [
+  {
+   "t": "Probably the most reproduced image in mathematics is not a picture of one solution. It is a picture of every solution at once."
+  }
+ ],
+ "connection": "one quadratic rule ↔ a parameter plane with borders that never straighten",
+ "connectionParts": [
+  {
+   "t": "one quadratic rule ↔ a parameter plane with borders that never straighten"
+  }
+ ],
+ "connections": [
+  {
+   "id": "187",
+   "title": "Logistic map"
+  },
+  {
+   "id": "190",
+   "title": "Feigenbaum universality"
+  },
+  {
+   "id": "132",
+   "title": "Jordan curve theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "z_n",
+   "m": "z_n",
+   "d": "the nth iterate of the quadratic map, a complex number"
+  },
+  {
+   "s": "c",
+   "m": "c",
+   "d": "a complex parameter, and the point of the parameter plane being classified"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the iteration count, starting at zero"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "the Mandelbrot set, the set of parameters c for which the orbit of zero stays bounded"
+  },
+  {
+   "s": "z^*",
+   "m": "z^*",
+   "d": "a fixed point of the map for a given c, solving z equals z squared plus c"
+  },
+  {
+   "s": "θ",
+   "m": "θ",
+   "d": "the angle parameter tracing the boundary of the main cardioid"
+  }
+ ],
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

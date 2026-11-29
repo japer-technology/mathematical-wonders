@@ -1,0 +1,70 @@
+{
+ "id": "031",
+ "title": "Probabilistic method",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "P(random object has desired property) > 0 ⇒ such an object exists",
+ "math": "P\\(X\\)> 0 med arrow.r.double med exists omega in Omega : med X\\(omega\\)",
+ "eq_scale": 0.6,
+ "summary": "Ask for a graph with no short cycles and a chromatic number of a thousand. Every picture you try fails: few short cycles means a sparse graph, sparse graphs are locally tree-like, and a tree is two-colourable.",
+ "summaryParts": [
+  {
+   "t": "Ask for a graph with no short cycles and a chromatic number of a thousand. Every picture you try fails: few short cycles means a sparse graph, sparse graphs are locally tree-like, and a tree is two-colourable."
+  }
+ ],
+ "connection": "a probability estimate over random candidates ↔ a guarantee that at least one candidate exists",
+ "connectionParts": [
+  {
+   "t": "a probability estimate over random candidates ↔ a guarantee that at least one candidate exists"
+  }
+ ],
+ "connections": [
+  {
+   "id": "030",
+   "title": "Ramsey’s theorem"
+  },
+  {
+   "id": "157",
+   "title": "Markov’s inequality"
+  },
+  {
+   "id": "165",
+   "title": "Shannon channel-capacity theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "Ω",
+   "m": "Ω",
+   "d": "the finite set of candidate objects from which the random draw is made"
+  },
+  {
+   "s": "P",
+   "m": "P",
+   "d": "the probability measure fixed by the random procedure the proof uses"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "an event, a subset of the sample space Ω"
+  },
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a random variable, a numerical function on Ω"
+  },
+  {
+   "s": "E[X]",
+   "m": "E[X]",
+   "d": "the expectation of X, its average over Ω weighted by P"
+  },
+  {
+   "s": "n, k",
+   "m": "n, k",
+   "d": "the number of vertices and the size of the monochromatic pattern in the Ramsey demonstration"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

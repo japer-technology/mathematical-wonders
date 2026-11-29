@@ -1,0 +1,75 @@
+{
+ "id": "137",
+ "title": "Fundamental group",
+ "part": "IX",
+ "partTitle": "Topology & Deep Geometry",
+ "kind": "math",
+ "display": "π₁(X)",
+ "math": "pi_1\\(X\\)",
+ "eq_scale": 1.0,
+ "summary": "Put two loops on a figure-eight, one around each lobe, and traverse them in turn. Going round the left lobe and then the right is not the same as going round the right and then the left: no continuous sliding of the string turns one into…",
+ "summaryParts": [
+  {
+   "t": "Put two loops on a figure-eight, one around each lobe, and traverse them in turn. Going round the left lobe and then the right is not the same as going round the right and then the left: no continuous sliding of the string turns one into…"
+  }
+ ],
+ "connection": "loops in a space ↔ words in a group",
+ "connectionParts": [
+  {
+   "t": "loops in a space ↔ words in a group"
+  }
+ ],
+ "connections": [
+  {
+   "id": "138",
+   "title": "Homology"
+  },
+  {
+   "id": "142",
+   "title": "Knot invariants"
+  },
+  {
+   "id": "144",
+   "title": "Poincaré conjecture and Ricci flow"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X",
+   "m": "X",
+   "d": "a topological space, the space whose loops are being classified"
+  },
+  {
+   "s": "x₀",
+   "m": "x ₀",
+   "d": "the basepoint, the point at which every loop starts and ends"
+  },
+  {
+   "s": "ω",
+   "m": "ω",
+   "d": "a loop, a continuous map from the closed interval into the space with both endpoints at the basepoint"
+  },
+  {
+   "s": "[ω]",
+   "m": "[ω]",
+   "d": "the homotopy class of the loop, its equivalence class under deformation fixing the endpoints"
+  },
+  {
+   "s": "ω₁∗ω₂",
+   "m": "ω ₁∗ω ₂",
+   "d": "the concatenation of two loops, first one then the other, each at double speed"
+  },
+  {
+   "s": "f_{*}",
+   "m": "f_(*)",
+   "d": "the homomorphism of fundamental groups induced by a continuous map f"
+  },
+  {
+   "s": "F₂",
+   "m": "F ₂",
+   "d": "the free group on two generators, the fundamental group of a wedge of two circles"
+  }
+ ],
+ "discipline": "topology",
+ "book": "256 Mathematical Wonders"
+}

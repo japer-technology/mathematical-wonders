@@ -1,0 +1,65 @@
+{
+ "id": "114",
+ "title": "Lagrange’s theorem",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "mixed",
+ "display": "|H| divides |G|",
+ "math": "\\|H\\|upright(\"divides\")\\|G\\|",
+ "eq_scale": 1.0,
+ "summary": "Divisibility is a duller constraint than it looks. A group with fifteen elements can have subgroups of one, three, five or fifteen elements, and of no other size: not two, not four, not six.",
+ "summaryParts": [
+  {
+   "t": "Divisibility is a duller constraint than it looks. A group with fifteen elements can have subgroups of one, three, five or fifteen elements, and of no other size: not two, not four, not six."
+  }
+ ],
+ "connection": "an internal substructure ↔ a divisibility condition on one integer",
+ "connectionParts": [
+  {
+   "t": "an internal substructure ↔ a divisibility condition on one integer"
+  }
+ ],
+ "connections": [
+  {
+   "id": "116",
+   "title": "Orbit–stabiliser theorem"
+  },
+  {
+   "id": "118",
+   "title": "Sylow theorems"
+  },
+  {
+   "id": "082",
+   "title": "Fermat’s little theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "G",
+   "m": "G",
+   "d": "the finite group, with order written |G|"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "a subgroup of G, with order written |H|"
+  },
+  {
+   "s": "[G:H]",
+   "m": "[G:H]",
+   "d": "the index of H in G, the number of left cosets"
+  },
+  {
+   "s": "gH",
+   "m": "g H",
+   "d": "the left coset of H obtained by multiplying every element of H by g on the left"
+  },
+  {
+   "s": "e",
+   "m": "e",
+   "d": "the identity element of G"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

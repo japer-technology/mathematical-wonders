@@ -1,0 +1,77 @@
+{
+ "id": "016",
+ "title": "Pigeonhole principle",
+ "part": "I",
+ "partTitle": "Numbers & Foundations",
+ "kind": "math",
+ "display": "n+1 objects in n boxes ⇒ some box contains at least 2",
+ "math": "\\|A\\|>\\|B\\|med arrow.r.double med exists b in B : med\\|f^(- 1)\\(b\\)\\|gt.eq 2",
+ "eq_scale": 0.6,
+ "summary": "Among any five points placed in a unit square, two are at most $0.7071$ apart. Nothing is assumed about where the points lie, and the argument does not locate the pair; the guarantee comes from counting alone.",
+ "summaryParts": [
+  {
+   "t": "Among any five points placed in a unit square, two are at most "
+  },
+  {
+   "m": "0.7071",
+   "raw": "0.7071"
+  },
+  {
+   "t": " apart. Nothing is assumed about where the points lie, and the argument does not locate the pair; the guarantee comes from counting alone."
+  }
+ ],
+ "connection": "a count of objects ↔ a forced repetition",
+ "connectionParts": [
+  {
+   "t": "a count of objects ↔ a forced repetition"
+  }
+ ],
+ "connections": [
+  {
+   "id": "030",
+   "title": "Ramsey’s theorem"
+  },
+  {
+   "id": "029",
+   "title": "Hall’s marriage theorem"
+  },
+  {
+   "id": "023",
+   "title": "Inclusion–exclusion principle"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of boxes, a positive integer"
+  },
+  {
+   "s": "n+1",
+   "m": "n+1",
+   "d": "the number of objects, one more than the number of boxes"
+  },
+  {
+   "s": "A, B",
+   "m": "A, B",
+   "d": "the finite set of objects and the finite set of boxes"
+  },
+  {
+   "s": "f",
+   "m": "f",
+   "d": "the assignment sending each object to the box that contains it"
+  },
+  {
+   "s": "|A|, |B|",
+   "m": "|A|, |B|",
+   "d": "the cardinalities of the two sets, the number of elements in each"
+  },
+  {
+   "s": "⌈x⌉",
+   "m": "⌈x⌉",
+   "d": "the ceiling of x, the least integer not smaller than x"
+  }
+ ],
+ "discipline": "foundations of mathematics",
+ "book": "256 Mathematical Wonders"
+}

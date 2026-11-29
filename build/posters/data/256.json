@@ -1,0 +1,70 @@
+{
+ "id": "256",
+ "title": "AdS/CFT correspondence",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "gravity in AdS ↔ conformal quantum field theory on its boundary",
+ "math": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]",
+ "eq_scale": 0.6,
+ "summary": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — turn out to be two descriptions of the same thing.",
+ "summaryParts": [
+  {
+   "t": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — turn out to be two descriptions of the same thing."
+  }
+ ],
+ "connection": "gravity ↔ quantum field theory",
+ "connectionParts": [
+  {
+   "t": "gravity ↔ quantum field theory"
+  }
+ ],
+ "connections": [
+  {
+   "id": "223",
+   "title": "Bekenstein–Hawking entropy"
+  },
+  {
+   "id": "236",
+   "title": "Feynman path integral"
+  },
+  {
+   "id": "255",
+   "title": "Holographic principle"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "AdS",
+   "m": "A d S",
+   "d": "anti-de Sitter space, a maximally symmetric spacetime with negative cosmological constant"
+  },
+  {
+   "s": "CFT",
+   "m": "C F T",
+   "d": "conformal field theory, a quantum field theory invariant under changes of scale"
+  },
+  {
+   "s": "J",
+   "m": "J",
+   "d": "a source coupled to the boundary operator O; also the boundary value of the bulk field"
+  },
+  {
+   "s": "𝒪",
+   "m": "𝒪",
+   "d": "an operator in the conformal field theory"
+  },
+  {
+   "s": "φ",
+   "m": "φ",
+   "d": "a field in the bulk whose boundary limit is the source J"
+  },
+  {
+   "s": "Z_AdS",
+   "m": "Z_A d S",
+   "d": "the gravitational partition function with prescribed boundary data"
+  }
+ ],
+ "discipline": "theoretical physics",
+ "book": "256 Mathematical Wonders"
+}

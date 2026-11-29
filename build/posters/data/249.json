@@ -1,0 +1,85 @@
+{
+ "id": "249",
+ "title": "Jarzynski equality",
+ "part": "XVI",
+ "partTitle": "Entropy, Emergence, Life & Frontiers",
+ "kind": "math",
+ "display": "⟨e^{-βW}⟩ = e^{-βΔF}",
+ "math": "chevron.l e^(- beta W) chevron.r = e^(- beta Delta F)",
+ "eq_scale": 1.0,
+ "summary": "Pull a molecule apart with an atomic force microscope, time after time, at the same speed. The work recorded differs on every attempt, by amounts comparable with the total.",
+ "summaryParts": [
+  {
+   "t": "Pull a molecule apart with an atomic force microscope, time after time, at the same speed. The work recorded differs on every attempt, by amounts comparable with the total."
+  }
+ ],
+ "connection": "irreversible work in one run ↔ reversible free energy in the limit",
+ "connectionParts": [
+  {
+   "t": "irreversible work in one run ↔ reversible free energy in the limit"
+  }
+ ],
+ "connections": [
+  {
+   "id": "243",
+   "title": "Second law of thermodynamics"
+  },
+  {
+   "id": "156",
+   "title": "Jensen’s inequality"
+  },
+  {
+   "id": "246",
+   "title": "Gibbs free energy"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "β",
+   "m": "β",
+   "d": "the inverse thermal energy, one divided by k_B times T"
+  },
+  {
+   "s": "W",
+   "m": "W",
+   "d": "the work done on the system along one realisation of the protocol"
+  },
+  {
+   "s": "ΔF",
+   "m": "Δ F",
+   "d": "the free-energy difference between the equilibrium states at the final and initial values of the control parameter"
+  },
+  {
+   "s": "⟨·⟩",
+   "m": "⟨·⟩",
+   "d": "an average over many repetitions of the same protocol, starting from equilibrium each time"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the control parameter changed during the protocol, such as a spring constant or a pulling distance"
+  },
+  {
+   "s": "H",
+   "m": "H",
+   "d": "the Hamiltonian of the system, which depends on the control parameter"
+  },
+  {
+   "s": "k_B",
+   "m": "k_B",
+   "d": "Boltzmann’s constant"
+  },
+  {
+   "s": "T",
+   "m": "T",
+   "d": "temperature of the bath, in kelvin"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "the standard deviation of the work distribution in the Gaussian example"
+  }
+ ],
+ "discipline": "statistical mechanics and complexity",
+ "book": "256 Mathematical Wonders"
+}

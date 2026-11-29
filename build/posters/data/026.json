@@ -1,0 +1,65 @@
+{
+ "id": "026",
+ "title": "Möbius inversion",
+ "part": "II",
+ "partTitle": "Algebra, Combinatorics & Discrete Structure",
+ "kind": "math",
+ "display": "g(n)=Σ_{d|n} f(d) ⇔ f(n)=Σ_{d|n} μ(d)g(n/d)",
+ "math": "g\\(n\\)= sum_(d\\|n) f\\(d\\)arrow.l.r.double f\\(n\\)= sum_(d\\|n) mu\\(d\\)g\\(n\\/d\\)",
+ "eq_scale": 0.78,
+ "summary": "The divisors of 12 are 1, 2, 3, 4, 6 and 12. Add the totients of those divisors, the counts of numbers coprime to each, and the total is 1 + 1 + 2 + 2 + 2 + 4 = 12: the number you started from.",
+ "summaryParts": [
+  {
+   "t": "The divisors of 12 are 1, 2, 3, 4, 6 and 12. Add the totients of those divisors, the counts of numbers coprime to each, and the total is 1 + 1 + 2 + 2 + 2 + 4 = 12: the number you started from."
+  }
+ ],
+ "connection": "divisor sums ↔ the terms they were built from",
+ "connectionParts": [
+  {
+   "t": "divisor sums ↔ the terms they were built from"
+  }
+ ],
+ "connections": [
+  {
+   "id": "022",
+   "title": "Generating functions"
+  },
+  {
+   "id": "023",
+   "title": "Inclusion–exclusion principle"
+  },
+  {
+   "id": "083",
+   "title": "Euler’s theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "n, d",
+   "m": "n, d",
+   "d": "positive integers, with d running over the divisors of n"
+  },
+  {
+   "s": "f, g",
+   "m": "f, g",
+   "d": "functions from the positive integers to a ring of numbers"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the Möbius function, zero on non-squarefree arguments and otherwise minus one to the number of prime factors"
+  },
+  {
+   "s": "d | n",
+   "m": "d | n",
+   "d": "the relation that d divides n without remainder"
+  },
+  {
+   "s": "⇔",
+   "m": "⇔",
+   "d": "the assertion that the two displayed statements are equivalent"
+  }
+ ],
+ "discipline": "algebra and combinatorics",
+ "book": "256 Mathematical Wonders"
+}

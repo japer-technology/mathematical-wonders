@@ -1,0 +1,105 @@
+{
+ "id": "064",
+ "title": "Basel problem",
+ "part": "IV",
+ "partTitle": "Calculus & Real Analysis",
+ "kind": "math",
+ "display": "Σ_{n≥1} 1/n² = π²/6",
+ "math": "sum_(n gt.eq 1) 1\\/n^2 = pi^2\\/6",
+ "eq_scale": 1.0,
+ "summary": "Add the reciprocals of the squares and something odd happens. The sum creeps upward: $1$ after one term, $1.4636$ after five, $1.5498$ after ten, $1.6350$ after a hundred, and it never passes $1.65$.",
+ "summaryParts": [
+  {
+   "t": "Add the reciprocals of the squares and something odd happens. The sum creeps upward: "
+  },
+  {
+   "m": "1",
+   "raw": "1"
+  },
+  {
+   "t": " after one term, "
+  },
+  {
+   "m": "1.4636",
+   "raw": "1.4636"
+  },
+  {
+   "t": " after five, "
+  },
+  {
+   "m": "1.5498",
+   "raw": "1.5498"
+  },
+  {
+   "t": " after ten, "
+  },
+  {
+   "m": "1.6350",
+   "raw": "1.6350"
+  },
+  {
+   "t": " after a hundred, and it never passes "
+  },
+  {
+   "m": "1.65",
+   "raw": "1.65"
+  },
+  {
+   "t": "."
+  }
+ ],
+ "connection": "a sum of reciprocals of squares ↔ the circle constant",
+ "connectionParts": [
+  {
+   "t": "a sum of reciprocals of squares ↔ the circle constant"
+  }
+ ],
+ "connections": [
+  {
+   "id": "090",
+   "title": "Euler product for the zeta function"
+  },
+  {
+   "id": "054",
+   "title": "Taylor’s theorem"
+  },
+  {
+   "id": "011",
+   "title": "Divergence of the harmonic series"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "n",
+   "m": "n",
+   "d": "a positive integer, the index of summation on the left-hand side"
+  },
+  {
+   "s": "Σ",
+   "m": "Σ",
+   "d": "the sum of the terms indexed by n, taken as the limit of partial sums"
+  },
+  {
+   "s": "π",
+   "m": "π",
+   "d": "the ratio of a circle’s circumference to its diameter, approximately 3.14159"
+  },
+  {
+   "s": "p",
+   "m": "p",
+   "d": "a prime number in the Euler product, running over 2, 3, 5, 7 and so on"
+  },
+  {
+   "s": "ζ(2)",
+   "m": "ζ(2)",
+   "d": "the Riemann zeta function evaluated at s equal to 2, which is the sum in the display"
+  },
+  {
+   "s": "N",
+   "m": "N",
+   "d": "a cut-off in the partial sum, used to show how slowly the series converges"
+  }
+ ],
+ "discipline": "analysis",
+ "book": "256 Mathematical Wonders"
+}

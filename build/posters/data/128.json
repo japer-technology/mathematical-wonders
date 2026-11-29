@@ -1,0 +1,70 @@
+{
+ "id": "128",
+ "title": "Yoneda lemma",
+ "part": "VIII",
+ "partTitle": "Algebra, Symmetry & Structure",
+ "kind": "math",
+ "display": "an object is determined by its maps to or from all other objects",
+ "math": "\"Nat\"\\(\"Hom\"\\(A\\,-\\)\\,F\\)tilde.equiv F\\(A\\)",
+ "eq_scale": 0.6,
+ "summary": "Most mathematics identifies an object by its internal ingredients. A group has an operation; a topological space has open sets; a vector space has addition and scalar multiplication. The Yoneda lemma begins elsewhere.",
+ "summaryParts": [
+  {
+   "t": "Most mathematics identifies an object by its internal ingredients. A group has an operation; a topological space has open sets; a vector space has addition and scalar multiplication. The Yoneda lemma begins elsewhere."
+  }
+ ],
+ "connection": "an object’s identity ↔ the pattern of all its morphisms",
+ "connectionParts": [
+  {
+   "t": "an object’s identity ↔ the pattern of all its morphisms"
+  }
+ ],
+ "connections": [
+  {
+   "id": "113",
+   "title": "Group axioms"
+  },
+  {
+   "id": "119",
+   "title": "First isomorphism theorem"
+  },
+  {
+   "id": "126",
+   "title": "Representation theory"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "C",
+   "m": "C",
+   "d": "a locally small category, containing objects and composable morphisms"
+  },
+  {
+   "s": "A",
+   "m": "A",
+   "d": "the fixed object whose relationships are being represented"
+  },
+  {
+   "s": "X",
+   "m": "X",
+   "d": "an arbitrary object of the category"
+  },
+  {
+   "s": "Hom(A,X)",
+   "m": "H o m(A,X)",
+   "d": "the set of morphisms from A to X"
+  },
+  {
+   "s": "F",
+   "m": "F",
+   "d": "a functor from the category to sets"
+  },
+  {
+   "s": "1_A",
+   "m": "1_A",
+   "d": "the identity morphism of A"
+  }
+ ],
+ "discipline": "abstract algebra",
+ "book": "256 Mathematical Wonders"
+}

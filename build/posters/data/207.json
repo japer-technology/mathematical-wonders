@@ -1,0 +1,75 @@
+{
+ "id": "207",
+ "title": "Bernoulli equation",
+ "part": "XIII",
+ "partTitle": "Mechanics, Fields & Classical Physics",
+ "kind": "mixed",
+ "display": "p + ½ρv² + ρgh = constant",
+ "math": "p + 1 / 2 rho v^2 + rho g h = upright(\"constant\")",
+ "eq_scale": 1.0,
+ "summary": "Where a pipe narrows, the water speeds up. The gauge at the narrow section reads a lower pressure, not a higher one.",
+ "summaryParts": [
+  {
+   "t": "Where a pipe narrows, the water speeds up. The gauge at the narrow section reads a lower pressure, not a higher one."
+  }
+ ],
+ "connection": "flow speed ↔ pressure and height along a streamline",
+ "connectionParts": [
+  {
+   "t": "flow speed ↔ pressure and height along a streamline"
+  }
+ ],
+ "connections": [
+  {
+   "id": "196",
+   "title": "Conservation of energy"
+  },
+  {
+   "id": "185",
+   "title": "Navier–Stokes equations"
+  },
+  {
+   "id": "208",
+   "title": "Reynolds number"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "p",
+   "m": "p",
+   "d": "the static pressure of the fluid, in pascals"
+  },
+  {
+   "s": "ρ",
+   "m": "ρ",
+   "d": "the fluid density, in kilograms per cubic metre"
+  },
+  {
+   "s": "v",
+   "m": "v",
+   "d": "the flow speed along the streamline, in metres per second"
+  },
+  {
+   "s": "g",
+   "m": "g",
+   "d": "the gravitational acceleration, about 9.81 metres per second squared near the Earth’s surface"
+  },
+  {
+   "s": "h",
+   "m": "h",
+   "d": "the height above a chosen reference level, in metres"
+  },
+  {
+   "s": "s",
+   "m": "s",
+   "d": "the distance measured along a streamline, in metres"
+  },
+  {
+   "s": "constant",
+   "m": "c o n s t a n t",
+   "d": "a quantity fixed along one streamline, though not necessarily the same on different streamlines"
+  }
+ ],
+ "discipline": "classical physics",
+ "book": "256 Mathematical Wonders"
+}

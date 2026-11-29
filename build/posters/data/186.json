@@ -1,0 +1,85 @@
+{
+ "id": "186",
+ "title": "Reaction–diffusion equations",
+ "part": "XII",
+ "partTitle": "Differential Equations, Nonlinearity & Chaos",
+ "kind": "math",
+ "display": "∂u/∂t = D∇²u + R(u)",
+ "math": "partial u\\/partial t = D nabla^2 u + R\\(u\\)",
+ "eq_scale": 1.0,
+ "summary": "Two chemicals in a shallow dish can settle into stripes. Either one alone would spread until the dish was uniform;",
+ "summaryParts": [
+  {
+   "t": "Two chemicals in a shallow dish can settle into stripes. Either one alone would spread until the dish was uniform;"
+  }
+ ],
+ "connection": "two chemicals spreading at different rates ↔ a fixed pattern with a selected spacing",
+ "connectionParts": [
+  {
+   "t": "two chemicals spreading at different rates ↔ a fixed pattern with a selected spacing"
+  }
+ ],
+ "connections": [
+  {
+   "id": "183",
+   "title": "Heat equation"
+  },
+  {
+   "id": "185",
+   "title": "Navier–Stokes equations"
+  },
+  {
+   "id": "179",
+   "title": "Sturm–Liouville theory"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "u",
+   "m": "u",
+   "d": "the concentration of a chemical species, a scalar in the template and a vector when several species interact"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "time"
+  },
+  {
+   "s": "D",
+   "m": "D",
+   "d": "the diffusion coefficient, a positive constant in this template and a diagonal matrix for several species"
+  },
+  {
+   "s": "∇²",
+   "m": "∇²",
+   "d": "the Laplacian, the sum of the second spatial derivatives"
+  },
+  {
+   "s": "R",
+   "m": "R",
+   "d": "the reaction term, a function of the concentrations alone, usually nonlinear"
+  },
+  {
+   "s": "τ",
+   "m": "τ",
+   "d": "a time interval used to compare the reach of diffusion with the reaction timescale"
+  },
+  {
+   "s": "r",
+   "m": "r",
+   "d": "the ratio of the inhibitor diffusion coefficient to the activator one"
+  },
+  {
+   "s": "k",
+   "m": "k",
+   "d": "the wavenumber of a spatial perturbation, in radians per length unit"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the growth rate of a perturbation of wavenumber k"
+  }
+ ],
+ "discipline": "differential equations",
+ "book": "256 Mathematical Wonders"
+}

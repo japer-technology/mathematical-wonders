@@ -1,0 +1,80 @@
+{
+ "id": "159",
+ "title": "Chernoff bounds",
+ "part": "X",
+ "partTitle": "Probability & Statistics",
+ "kind": "math",
+ "display": "tail probabilities ≤ exponentially small bounds",
+ "math": "P\\(S_n gt.eq a\\)lt.eq exp\\(- sup_(t > 0)\\(t a - log bb(E) e^(t S_n)\\)\\)",
+ "eq_scale": 0.6,
+ "summary": "A thousand fair coins land heads six hundred times with probability about one part in seven billion. Told only the variance, Chebyshev’s inequality can say no more than one part in forty.",
+ "summaryParts": [
+  {
+   "t": "A thousand fair coins land heads six hundred times with probability about one part in seven billion. Told only the variance, Chebyshev’s inequality can say no more than one part in forty."
+  }
+ ],
+ "connection": "a moment generating function ↔ the exponential rate of a large deviation",
+ "connectionParts": [
+  {
+   "t": "a moment generating function ↔ the exponential rate of a large deviation"
+  }
+ ],
+ "connections": [
+  {
+   "id": "157",
+   "title": "Markov’s inequality"
+  },
+  {
+   "id": "153",
+   "title": "Central limit theorem"
+  },
+  {
+   "id": "149",
+   "title": "Binomial distribution"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "X_i",
+   "m": "X_i",
+   "d": "the i-th of n independent real-valued random variables being summed"
+  },
+  {
+   "s": "S_n",
+   "m": "S_n",
+   "d": "the sum of the n random variables, written X one plus up to X n"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of independent terms in the sum"
+  },
+  {
+   "s": "a",
+   "m": "a",
+   "d": "the threshold whose exceedance is the upper tail event"
+  },
+  {
+   "s": "t",
+   "m": "t",
+   "d": "a positive dial chosen by the proof, not a quantity of the problem"
+  },
+  {
+   "s": "M_n(t)",
+   "m": "M_n(t)",
+   "d": "the moment generating function of the sum, the expectation of e to the power t times the sum"
+  },
+  {
+   "s": "D(x‖p)",
+   "m": "D(x‖p)",
+   "d": "the relative entropy in nats between a Bernoulli law with success probability x and one with success probability p"
+  },
+  {
+   "s": "μ",
+   "m": "μ",
+   "d": "the mean of a single summand, or of a single observation"
+  }
+ ],
+ "discipline": "probability and statistics",
+ "book": "256 Mathematical Wonders"
+}

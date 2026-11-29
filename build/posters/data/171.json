@@ -1,0 +1,60 @@
+{
+ "id": "171",
+ "title": "Church–Turing thesis",
+ "part": "XI",
+ "partTitle": "Information & Computation",
+ "kind": "math",
+ "display": "effectively calculable ≈ Turing-computable",
+ "math": "upright(\"effectively calculable\") med approx med upright(\"Turing computable\")",
+ "eq_scale": 0.78,
+ "summary": "Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?",
+ "summaryParts": [
+  {
+   "t": "Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?"
+  }
+ ],
+ "connection": "an informal recipe ↔ a precise model of computability",
+ "connectionParts": [
+  {
+   "t": "an informal recipe ↔ a precise model of computability"
+  }
+ ],
+ "connections": [
+  {
+   "id": "170",
+   "title": "Turing machine"
+  },
+  {
+   "id": "172",
+   "title": "Halting problem"
+  },
+  {
+   "id": "173",
+   "title": "Gödel’s first incompleteness theorem"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "f",
+   "m": "f",
+   "d": "a function whose values are to be computed by a procedure"
+  },
+  {
+   "s": "M",
+   "m": "M",
+   "d": "an effective method or mechanical procedure"
+  },
+  {
+   "s": "λ",
+   "m": "λ",
+   "d": "the notation used in lambda calculus, one formal model of computation"
+  },
+  {
+   "s": "Turing-computable",
+   "m": "T u r i n g-c o m p u t a b l e",
+   "d": "computable by a Turing machine under the standard mathematical model"
+  }
+ ],
+ "discipline": "information and computation",
+ "book": "256 Mathematical Wonders"
+}

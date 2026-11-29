@@ -1,0 +1,80 @@
+{
+ "id": "100",
+ "title": "Determinant",
+ "part": "VII",
+ "partTitle": "Linear Algebra",
+ "kind": "math",
+ "display": "det A",
+ "math": "det A",
+ "eq_scale": 1.0,
+ "summary": "Ask four questions about a square array of numbers. Are its columns independent? Has the system it encodes exactly one solution? Does the transformation preserve orientation or reverse it? By what factor does it multiply volume?",
+ "summaryParts": [
+  {
+   "t": "Ask four questions about a square array of numbers. Are its columns independent? Has the system it encodes exactly one solution? Does the transformation preserve orientation or reverse it? By what factor does it multiply volume?"
+  }
+ ],
+ "connection": "signed volume of a parallelepiped ↔ a sum of signed products of entries",
+ "connectionParts": [
+  {
+   "t": "signed volume of a parallelepiped ↔ a sum of signed products of entries"
+  }
+ ],
+ "connections": [
+  {
+   "id": "099",
+   "title": "Rank–nullity theorem"
+  },
+  {
+   "id": "101",
+   "title": "Cramer’s rule"
+  },
+  {
+   "id": "105",
+   "title": "LU decomposition"
+  }
+ ],
+ "symbols": [
+  {
+   "s": "A",
+   "m": "A",
+   "d": "an n by n matrix of numbers, taken here over the real numbers"
+  },
+  {
+   "s": "n",
+   "m": "n",
+   "d": "the number of rows of A, equal to its number of columns"
+  },
+  {
+   "s": "a_ij",
+   "m": "a_i j",
+   "d": "the entry in row i and column j of A, with indices running from 1 to n"
+  },
+  {
+   "s": "σ",
+   "m": "σ",
+   "d": "a permutation of the indices 1 to n"
+  },
+  {
+   "s": "S_n",
+   "m": "S_n",
+   "d": "the set of all n factorial permutations of n indices"
+  },
+  {
+   "s": "sgn(σ)",
+   "m": "s g n(σ)",
+   "d": "plus one for an even permutation and minus one for an odd one"
+  },
+  {
+   "s": "M_ij",
+   "m": "M_i j",
+   "d": "the minor left after deleting row i and column j of A"
+  },
+  {
+   "s": "I",
+   "m": "I",
+   "d": "the identity matrix, whose determinant is one"
+  }
+ ],
+ "discipline": "linear algebra",
+ "book": "256 Mathematical Wonders"
+}
