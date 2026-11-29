@@ -30,8 +30,8 @@ application.
 
 ```bash
 make setup          # once: Python environment, pinned dependencies, Word styles
-make validate       # 1,293 structural checks — run before you commit
-make test           # 110 unit tests
+make validate       # 1,294 structural checks — run before you commit
+make test           # 115 unit tests
 make proof ID=067   # one wonder in the real page design, about two seconds
 make all            # every publication format
 ```

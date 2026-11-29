@@ -949,6 +949,21 @@ def _compilable(strings: list[str]) -> list[bool]:
     return verdict
 
 
+POSTER_SUFFIXES = {".pdf", ".svg", ".png"}
+
+
+def poster_target(entry_id: str, slug: str, size: str, fmt: str) -> Path:
+    """Where one poster file lives.
+
+    Files are grouped by file type and then by size, so a folder holds at most
+    one file per wonder: GitHub will not render a directory listing with more
+    than a thousand entries, and a flat set of 256 posters in four variants
+    would cross that limit.  The readable slug travels with the number so a
+    release zip can be browsed by name.
+    """
+    return OUT["posters"] / fmt / size / f"{entry_id}-{slug}.{fmt}"
+
+
 def build_posters(book: Book, ids: list[str], sizes: list[str],
                   formats: list[str]) -> list[Path]:
     typst = find_tool("typst")
@@ -956,6 +971,12 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
     math_map = typst_math_map(book)
     data_dir = OUT["posters"] / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
+
+    # A folder from the old flat layout would sit beside the new ones and make
+    # the tree ambiguous.  Posters are generated, so nothing here is precious.
+    for stale in OUT["posters"].glob("*"):
+        if stale.is_file() and stale.suffix in POSTER_SUFFIXES:
+            stale.unlink()
 
     figures = []
     for entry in book.entries:
@@ -987,6 +1008,7 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
     produced: list[Path] = []
     for figure in figures:
         entry_id = figure["id"]
+        slug = book.by_id[entry_id].slug
         (data_dir / f"{entry_id}.json").write_text(
             json.dumps(figure, ensure_ascii=False, indent=1), encoding="utf-8",
             newline="\n")
@@ -999,7 +1021,8 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
                 f'size: "{size}", variant: "{variant}")\n',
                 encoding="utf-8", newline="\n")
             for fmt in formats:
-                target = OUT["posters"] / f"{entry_id}-{size}.{fmt}"
+                target = poster_target(entry_id, slug, size, fmt)
+                target.parent.mkdir(parents=True, exist_ok=True)
                 cmd = [typst, "compile", str(wrapper), str(target), "--root", str(ROOT)]
                 if fmt == "png":
                     cmd += ["--ppi", "300"]

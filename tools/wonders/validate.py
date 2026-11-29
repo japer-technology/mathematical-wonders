@@ -11,6 +11,7 @@ review remain human procedures (see docs/03-publishing.md).
 from __future__ import annotations
 
 import json
+import os
 import re
 import zipfile
 from dataclasses import dataclass, field
@@ -46,6 +47,14 @@ BANNED = {
 }
 
 REQUIRED_FONTS = ("Libertinus Serif", "DejaVu Sans Mono")
+
+# GitHub will not render a directory listing with more than a thousand entries,
+# and a release zip unpacks into the same shape, so no folder in the repository
+# or its generated tree may grow past this.  A generated set that multiplies by
+# entry must be split into subfolders (see build.poster_target).
+DIRECTORY_LIMIT = 1000
+SKIP_DIRS = {".git", ".venv", "__pycache__", "node_modules", ".pytest_cache",
+             ".ruff_cache", ".mypy_cache"}
 
 
 @dataclass
@@ -398,6 +407,32 @@ def check_fonts(report: Report, run_tool) -> None:
     report.note("fonts", f"{len(listed)} fonts available")
 
 
+def check_directories(report: Report, bases: tuple[Path, ...] | None = None,
+                      limit: int = DIRECTORY_LIMIT) -> None:
+    """No folder may hold so many entries that a listing cannot show them.
+
+    The rule covers the sources and every generated artefact: anything that
+    multiplies a per-wonder file by sizes or formats must put each file type in
+    its own subfolder, as the posters now do.
+    """
+    report.checks += 1
+    for base in bases or (ROOT,):
+        if not base.exists():
+            continue
+        for current, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+            entries = len(files) + len(dirs)
+            if entries <= limit:
+                continue
+            try:
+                where = Path(current).relative_to(ROOT).as_posix()
+            except ValueError:  # a test fixture outside the repository
+                where = Path(current).as_posix()
+            report.error("dir.limit",
+                         f"{entries} entries in one folder (the listing limit is "
+                         f"{limit}); group them into subfolders by file type", where)
+
+
 def run_validation(verbose: bool = True) -> Report:
     book = load_book()
     report = Report()
@@ -411,6 +446,7 @@ def run_validation(verbose: bool = True) -> Report:
     check_status(book, report)
     check_records(book, report)
     check_artefacts(book, report)
+    check_directories(report)
 
     from .build import find_tool, run
     check_fonts(report, lambda cmd: run([find_tool(cmd[0])] + cmd[1:]))

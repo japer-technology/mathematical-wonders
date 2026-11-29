@@ -48,9 +48,13 @@ def cmd_status(args: argparse.Namespace) -> int:
             print(f"  present  {path.relative_to(ROOT).as_posix():52s} {size:>10,} bytes")
         else:
             print(f"  missing  {path.relative_to(ROOT).as_posix()}")
-    posters = sorted(OUT["posters"].glob("*.*")) if OUT["posters"].exists() else []
-    if posters:
-        print(f"  posters: {len(posters)} files")
+    # Posters are grouped by file type and size, so count the rendered files
+    # and leave the per-wonder JSON data out of the total.
+    poster_files = ([p for p in OUT["posters"].rglob("*")
+                     if p.is_file() and p.suffix in build.POSTER_SUFFIXES]
+                    if OUT["posters"].exists() else [])
+    if poster_files:
+        print(f"  posters: {len(poster_files)} files")
     return 0
 
 
@@ -116,7 +120,9 @@ def cmd_build(args: argparse.Namespace) -> int:
         sizes = [s.strip() for s in (args.sizes or "A4").split(",")]
         formats = [f.strip() for f in (args.formats or "pdf").split(",")]
         for path in build.build_posters(book, ids, sizes, formats):
-            results[f"poster:{path.name}"] = path
+            # The same wonder appears once per size and format; the relative
+            # path is what tells the four files apart.
+            results[f"poster:{path.relative_to(OUT['posters']).as_posix()}"] = path
     elif "all" in targets:
         print("posters: skipped — `make posters-all`, or `make all POSTERS=1` to include them")
 

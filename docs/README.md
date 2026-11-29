@@ -30,8 +30,8 @@ map; the original brief is [`brief.md`](brief.md).
 make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~3 s
 make status     # what exists, and how big it is
-make validate   # 1,293 checks: structure, notation, references, records, artefacts
-make test       # 110 unit tests for the build and view layers
+make validate   # 1,294 checks: structure, notation, references, records, artefacts, layout
+make test       # 115 unit tests for the build and view layers
 make all        # every publication format
 ```
 
@@ -69,7 +69,7 @@ build/reports/   validation report
 # Not committed — generated on demand. Posters and editions are rebuilt and
 # attached to each GitHub Release; the working intermediates regenerate as
 # their commands run.
-build/posters/   per-wonder posters and their data      (make posters-all)
+build/posters/   posters by file type and size, plus their data   (make posters-all)
 build/editions/  the art editions, one PDF per trim     (make editions)
 build/machine/   the assembled manuscript and exports   (make all)
 build/fit/       the per-trim measurements              (fit.py)
