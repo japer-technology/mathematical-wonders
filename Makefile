@@ -22,6 +22,12 @@ ID ?= 067
 SIZES ?= A4,A3,A2,square
 FORMATS ?= pdf,svg,png
 
+# Every poster, every size. PDF by default: the SVG set at four sizes is ~276 MB
+# on a disk that is already tight. Add SVG when you want it:
+#   make posters-all POSTER_FORMATS=pdf,svg
+POSTER_SIZES ?= A4,A3,A2,square
+POSTER_FORMATS ?= pdf
+
 .PHONY: help setup test reference status validate catalogue migrate build \
         book preview epub word web text pdf proof watch posters posters-all clean all \
         records record-check views views-check app-check qr editions editions-sheet audit
@@ -110,7 +116,7 @@ posters:
 	@$(WONDERS) posters --ids $(ID) --sizes $(SIZES) --formats $(FORMATS)
 
 posters-all:
-	@$(WONDERS) posters --all --sizes A4,square --formats pdf,svg
+	@$(WONDERS) posters --all --sizes $(POSTER_SIZES) --formats $(POSTER_FORMATS)
 
 qr:
 	@$(WONDERS) qr $(if $(filter command line,$(origin ID)),--ids $(ID),)
