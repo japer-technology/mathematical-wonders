@@ -141,9 +141,11 @@ nocturne). Composition, top to bottom: book title and part; a ghost numeral at
 58 mm; the wonder title at 26 pt with an oxblood rule; the expression at 46 pt
 scaled down for long formulae (×0.78 above 26 characters, ×0.6 above 44); the
 summary; the symbol glossary; the declared connections, named; the hidden
-connection in an accent-ruled block; a 48 mm code in the foot's outer corner,
-on a white field in the nocturne register. There is no footer: the mark is the
-last element on the page, and the hidden connection keeps clear of it.
+connection in an accent-ruled block; a code in the foot's outer corner — 34 mm at
+A4, growing with the square root of the page and capped at 60 mm, so a 380 mm
+square carries a 46 mm mark rather than a quarter-page one. In the nocturne
+register it sits on a white field. There is no footer: the mark is the last
+element on the page, and the hidden connection keeps clear of it.
 
 The symbol gloss is set in two columns at 6.4 pt, dropping to 5.8 pt above seven
 symbols and 5.3 pt above ten, so a fourteen-symbol entry still fits its page.

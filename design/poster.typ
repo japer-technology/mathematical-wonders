@@ -68,6 +68,13 @@
   let dims = sizes.at(size)
   let t = themes.at(variant)
   let k = dims.width / 210mm
+
+  // The mark grows with the sheet, but sub-linearly: a code scaled straight by
+  // k reached 87 mm on the 380 mm square poster, a quarter of the page. The
+  // square root keeps it legible at A4 (34 mm, 16 % of the width) and from a
+  // metre away on A2 (48 mm) without letting it take over the composition.
+  let qr-size = calc.min(34mm * calc.sqrt(k), 60mm)
+  let qr-plate = qr-size + 8mm
   let pad = 17mm * k
 
   set page(width: dims.width, height: dims.height, margin: 0pt, fill: t.paper)
@@ -208,13 +215,13 @@
       // must be light even when the page is not.
       if variant == "nocturne" {
         block(
-          width: 56mm * k,
-          height: 56mm * k,
+          width: qr-plate,
+          height: qr-plate,
           fill: white,
-          align(center + horizon, qr-code(data.id, size: 48mm * k)),
+          align(center + horizon, qr-code(data.id, size: qr-size)),
         )
       } else {
-        qr-code(data.id, size: 48mm * k)
+        qr-code(data.id, size: qr-size)
       },
     )
   ]
