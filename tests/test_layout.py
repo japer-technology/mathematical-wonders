@@ -13,9 +13,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
-from wonders.build import poster_target  # noqa: E402
+from wonders.build import poster_target, poster_variant  # noqa: E402
 from wonders.paths import OUT  # noqa: E402
 from wonders.validate import DIRECTORY_LIMIT, Report, check_directories  # noqa: E402
+
+
+class TestPosterVariants(unittest.TestCase):
+    def test_the_register_follows_the_size(self):
+        self.assertEqual(poster_variant("A4"), "paper")
+        self.assertEqual(poster_variant("A3"), "paper")
+        self.assertEqual(poster_variant("square"), "nocturne")
+        self.assertEqual(poster_variant("tshirt"), "tshirt")
+        self.assertEqual(poster_variant("tshirt-white"), "tshirt-white")
 
 
 class TestPosterLayout(unittest.TestCase):

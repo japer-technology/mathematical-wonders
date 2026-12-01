@@ -1,4 +1,4 @@
-# Design specification · version 1.2.0
+# Design specification · version 1.4.0
 
 The visual system for every publication. Content never depends on it: changing
 this document's implementation restyles the book, the site, the posters and the
@@ -12,6 +12,7 @@ covers without touching a sentence of mathematics.
 | 1.1.0 | Poster system: paper and nocturne registers, four sizes, equation scale by formula length |
 | 1.2.0 | Cover system; figure-wrapped equations with alt text; smarter heading text extraction |
 | 1.3.0 | Wonder codes: a 20 mm mark in the heading block, 24 mm at the poster foot; the address is derived, never authored |
+| 1.4.0 | T-shirt registers: black-on-transparent and white-on-transparent chest prints, 280 mm square, plate-first composition |
 
 ## 1. Type
 
@@ -144,7 +145,9 @@ summary; the symbol glossary; the declared connections, named; the hidden
 connection in an accent-ruled block; a code in the foot's outer corner — 34 mm at
 A4, growing with the square root of the page and capped at 60 mm, so a 380 mm
 square carries a 46 mm mark rather than a quarter-page one. In the nocturne
-register it sits on a white field. There is no footer: the mark is the last
+register it sits on a white field. The wonder's plate is laid over the ghost
+numeral at the top right, below the part label, at 36 mm × √k — the number reads
+as the field the mark is drawn on. There is no footer: the mark is the last
 element on the page, and the hidden connection keeps clear of it.
 
 The symbol gloss is set in two columns at 6.4 pt, dropping to 5.8 pt above seven
@@ -157,6 +160,21 @@ rejects falls back to the literal form.
 
 Everything scales from a single factor `k = page width / 210 mm`, so an A2 poster
 is not a stretched A4 — it is the same design at twice the size.
+
+**T-shirt registers** (1.4.0). Two transparent-ground chest prints, 280 mm
+square — the widest a standard adult tee takes. Pure art, one ink: the plate,
+the name, the mathematics, the hidden connection (no label), and the code on a
+white plate — no numeral, no rules, no accent colour. The plate is the measure
+of the shirt: every line of type is set to its width, the mathematics may
+spread to twice it when a long formula needs the room, and the code is half of
+it. The whole block is measured and scaled as one per wonder so it fills the
+square with 4 mm of padding, whatever the title, formula and connection say.
+`tshirt` draws black (`#171512`) for light fabric; `tshirt-white` draws the
+identical composition in white (`#f0ece2`) with the plate's drawing inverted,
+for dark fabric. The ground is transparent — the shirt is the paper — and the
+code's white plate stays white in both colourways so it scans on any fabric.
+Build with `make posters ID=NNN SIZES=tshirt,tshirt-white FORMATS=png,svg`
+(PNG at 300 ppi for DTG, SVG for screen separations).
 
 ## 8. Covers
 

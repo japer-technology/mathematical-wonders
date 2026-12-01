@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Circumference of a circle" style="color:#f0ece2">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="40.00" fill="none"/>
+<polygon points="50.00,10.00 84.64,30.00 84.64,70.00 50.00,90.00 15.36,70.00 15.36,30.00" fill="none"/>
+<line x1="50.00" y1="50.00" x2="50.00" y2="10.00"/>
+<circle cx="50.00" cy="10.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="84.64" cy="30.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="84.64" cy="70.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="90.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.36" cy="70.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.36" cy="30.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

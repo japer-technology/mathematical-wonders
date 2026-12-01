@@ -952,6 +952,19 @@ def _compilable(strings: list[str]) -> list[bool]:
 POSTER_SUFFIXES = {".pdf", ".svg", ".png"}
 
 
+def poster_variant(size: str) -> str:
+    """The register a poster size is drawn in.
+
+    The square poster is nocturne, the t-shirt colourways are their own
+    transparent-ground registers, and everything else is the paper register.
+    """
+    return {
+        "square": "nocturne",
+        "tshirt": "tshirt",
+        "tshirt-white": "tshirt-white",
+    }.get(size, "paper")
+
+
 def poster_target(entry_id: str, slug: str, size: str, fmt: str) -> Path:
     """Where one poster file lives.
 
@@ -971,6 +984,17 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
     math_map = typst_math_map(book)
     data_dir = OUT["posters"] / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
+
+    # The nocturne register needs each plate in light ink. The drawing is the
+    # same file with its colour flipped, derived here rather than drawn twice.
+    light_dir = OUT["posters"] / "plates-light"
+    light_dir.mkdir(parents=True, exist_ok=True)
+    for plate in (DESIGN / "plates").glob("*.svg"):
+        if plate.stem.endswith("-small"):
+            continue
+        light_dir.joinpath(plate.name).write_text(
+            plate.read_text(encoding="utf-8").replace("#111", "#f0ece2"),
+            encoding="utf-8", newline="\n")
 
     figures = []
     for entry in book.entries:
@@ -1016,7 +1040,7 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
             json.dumps(figure, ensure_ascii=False, indent=1), encoding="utf-8",
             newline="\n")
         for size in sizes:
-            variant = "nocturne" if size == "square" else "paper"
+            variant = poster_variant(size)
             wrapper = OUT["posters"] / f"_{entry_id}-{size}.typ"
             wrapper.write_text(
                 '#import "/design/poster.typ": poster\n'

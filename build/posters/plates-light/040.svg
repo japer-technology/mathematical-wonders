@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.0 12.0 76.0 76.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Pythagorean trigonometric identity" style="color:#f0ece2">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="50.00" r="38.00" fill="none"/>
+<line x1="50.00" y1="50.00" x2="79.94" y2="26.60"/>
+<line x1="79.94" y1="26.60" x2="79.94" y2="50.00"/>
+<line x1="79.94" y1="50.00" x2="50.00" y2="50.00"/>
+<polyline points="74.94,50.00 74.94,45.00 79.94,45.00" fill="none"/>
+<circle cx="79.94" cy="26.60" r="2.16" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

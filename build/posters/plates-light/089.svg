@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Dirichlet’s theorem" style="color:#f0ece2">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="10.00" y1="50.00" x2="90.00" y2="50.00"/>
+<circle cx="12.00" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="21.50" cy="50.00" r="2.64" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="31.00" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="40.50" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="50.00" r="2.64" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="59.50" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="69.00" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="78.50" cy="50.00" r="2.64" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="88.00" cy="50.00" r="1.56" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

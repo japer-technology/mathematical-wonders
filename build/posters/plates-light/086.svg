@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Quadratic reciprocity" style="color:#f0ece2">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="26.00" y1="50.00" x2="74.00" y2="50.00"/>
+<polyline points="69.61,52.40 74.00,50.00 69.61,47.60" fill="none"/>
+<line x1="74.00" y1="50.00" x2="26.00" y2="50.00"/>
+<polyline points="30.39,47.60 26.00,50.00 30.39,52.40" fill="none"/>
+<circle cx="26.00" cy="50.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="50.00" r="2.76" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>

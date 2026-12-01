@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="40mm" height="40.00mm"
+     role="img" aria-label="Yang–Mills theory" style="color:#f0ece2">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<line x1="22.00" y1="22.00" x2="30.49" y2="13.51"/>
+<polyline points="29.53,16.78 30.49,13.51 27.22,14.47" fill="none"/>
+<line x1="22.00" y1="50.00" x2="22.00" y2="38.00"/>
+<polyline points="23.63,40.98 22.00,38.00 20.37,40.98" fill="none"/>
+<line x1="22.00" y1="78.00" x2="13.51" y2="69.51"/>
+<polyline points="16.78,70.47 13.51,69.51 14.47,72.78" fill="none"/>
+<line x1="50.00" y1="22.00" x2="62.00" y2="22.00"/>
+<polyline points="59.02,23.63 62.00,22.00 59.02,20.37" fill="none"/>
+<line x1="50.00" y1="50.00" x2="50.00" y2="50.00"/>
+<polyline points="47.02,51.63 50.00,50.00 47.02,48.37" fill="none"/>
+<line x1="50.00" y1="78.00" x2="38.00" y2="78.00"/>
+<polyline points="40.98,76.37 38.00,78.00 40.98,79.63" fill="none"/>
+<line x1="78.00" y1="22.00" x2="86.49" y2="30.49"/>
+<polyline points="83.22,29.53 86.49,30.49 85.53,27.22" fill="none"/>
+<line x1="78.00" y1="50.00" x2="78.00" y2="62.00"/>
+<polyline points="76.37,59.02 78.00,62.00 79.63,59.02" fill="none"/>
+<line x1="78.00" y1="78.00" x2="69.51" y2="86.49"/>
+<polyline points="70.47,83.22 69.51,86.49 72.78,85.53" fill="none"/>
+<circle cx="26.00" cy="50.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="74.00" cy="50.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
