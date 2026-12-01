@@ -162,19 +162,19 @@ Everything scales from a single factor `k = page width / 210 mm`, so an A2 poste
 is not a stretched A4 — it is the same design at twice the size.
 
 **T-shirt registers** (1.4.0). Two transparent-ground chest prints, 280 mm
-square — the widest a standard adult tee takes. Pure art, one ink: the plate,
-the name, the mathematics, the hidden connection (no label), and the code on a
-white plate — no numeral, no rules, no accent colour. The plate is the measure
-of the shirt: every line of type is set to its width, the mathematics may
-spread to twice it when a long formula needs the room, and the code is half of
-it. The whole block is measured and scaled as one per wonder so it fills the
-square with 4 mm of padding, whatever the title, formula and connection say.
-`tshirt` draws black (`#171512`) for light fabric; `tshirt-white` draws the
-identical composition in white (`#f0ece2`) with the plate's drawing inverted,
-for dark fabric. The ground is transparent — the shirt is the paper — and the
-code's white plate stays white in both colourways so it scans on any fabric.
-Build with `make posters ID=NNN SIZES=tshirt,tshirt-white FORMATS=png,svg`
-(PNG at 300 ppi for DTG, SVG for screen separations).
+square. Pure art, one ink: the plate, the name, the mathematics and the hidden
+connection — no numeral, no labels, no rules, no code, no accent colour. Every
+part is set to one measure, the plate's 210 mm: a short name or formula is set
+larger until its ink spans the measure, a long one smaller until it stays
+inside it, so no part can ever run off the image. Each plate fits the same
+210 × 130 mm field (a landscape mark fills the width, a square one the height).
+The spaces between the parts absorb whatever the contents leave, so the block
+always fills the square with 4 mm of padding. `tshirt` draws black (`#171512`)
+for light fabric; `tshirt-white` draws the identical composition in white
+(`#f0ece2`) with the plate's drawing inverted, for dark fabric. The ground is
+transparent — the shirt is the paper. Build with
+`make posters ID=NNN SIZES=tshirt,tshirt-white FORMATS=png,svg` (PNG at 300 ppi
+for DTG, SVG for screen separations).
 
 ## 8. Covers
 

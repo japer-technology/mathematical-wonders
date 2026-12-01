@@ -97,14 +97,32 @@
   }
 }
 
-// The t-shirt: a chest or back print, pure art.  The plate is the measure of
-// the shirt: every line of type is set to its width, the mathematics may
-// spread to twice it when a formula needs the room, and the code is half of
-// it.  No numeral, no labels, no rules, no accent colour — one ink on a
-// transparent ground, the shirt itself as the paper.  The whole block is
-// scaled as one so it fills the square with almost no padding, whatever the
-// wonder.  The white variant draws the identical composition in light ink
-// (with the plate's drawing inverted), for dark fabric.
+// The t-shirt: a chest or back print, pure art.  Every part — the plate, the
+// name, the mathematics, the hidden connection — is set to one width, the
+// plate's.  No numeral, no labels, no rules, no code, no accent colour: one
+// ink on a transparent ground, the shirt itself as the paper.  The block
+// always fills the square with 4 mm of padding, the spaces between the parts
+// taking up whatever the contents leave.  The white variant draws the
+// identical composition in light ink (with the plate's drawing inverted), for
+// dark fabric.
+// A part of the shirt, set to the measure: laid out at its natural size, then
+// scaled so its ink spans the plate's width — a short name set larger, a long
+// formula smaller — so every part reads as the same width and nothing can run
+// off the image.
+#let tee-part(w, cap, body) = context {
+  let m = align(center, body)
+  let mw = measure(m).width
+  let mh = measure(m).height
+  let sf = calc.min(calc.max(w / mw, 0.4), cap)
+  // The box reserves the scaled size in the flow; scale alone is a visual
+  // transform and would let the last part's ink hang past the layout.
+  box(
+    width: mw * sf,
+    height: mh * sf,
+    scale(x: 100% * sf, y: 100% * sf, origin: center + horizon, m),
+  )
+}
+
 #let tee(data, dims, variant, t) = {
   let k = dims.width / 210mm
   let plate-src = if variant == "tshirt-white" {
@@ -113,10 +131,9 @@
     "/design/plates/"
   }
 
-  let plate-w = 162mm
+  let plate-w = 210mm
+  let plate-h = 130mm
   let pad = 4mm
-  let qr-size = plate-w / 2
-  let qr-plate = qr-size + 10mm
   let content-w = dims.width - 2 * pad
   let content-h = dims.height - 2 * pad
 
@@ -125,65 +142,60 @@
   set par(justify: false, leading: 0.6em)
 
   block(width: 100%, height: 100%, inset: pad)[
-    #v(1fr)
+    #align(center)[
+      // Every plate fits the same 210 x 130 mm field, whichever its drawn
+      // aspect: a landscape plate fills the width, a square one the height,
+      // so no wonder's mark can crowd the rest of the shirt off the image.
+      #image(plate-src + data.id + ".svg", width: plate-w, height: plate-h,
+             fit: "contain")
 
-    #context {
-      let art = block(width: content-w)[
-        #align(center)[
-          #image(plate-src + data.id + ".svg", width: plate-w)
+      #v(4mm)
+      #v(1fr)
 
-          #v(8.5mm)
+      #block(width: plate-w)[
+        #tee-part(plate-w, 2.6)[
+          #text(size: 34pt, weight: "regular", tracking: -0.015em)[#data.title]
+        ]
+      ]
 
-          #block(width: plate-w)[
-            #text(size: 28pt, weight: "regular", tracking: -0.015em)[#data.title]
+      #v(4mm)
+      #v(1fr)
+
+      // The mathematics is set to the same measure: a short formula is set
+      // larger to fill the width, a long one smaller to stay inside it, so
+      // nothing can ever run off the image.
+      #block(width: plate-w)[
+        #if (data.kind == "math" or data.kind == "mixed") and data.math != "" [
+          #tee-part(plate-w, 2.2)[
+            #set text(size: 46pt * k * data.at("eq_scale", default: 1), fill: t.ink)
+            #eval("$" + data.math + "$", mode: "markup")
           ]
-
-          #v(8.5mm)
-
-          // Twice the plate's width, taken only when a long formula needs it;
-          // a short one sits centred on the plate's measure.
-          #block(width: calc.min(2 * plate-w, content-w))[
-            #display-block(data, t, k, scale: 1.0, pad: 2mm, ruled: false)
+        ] else [
+          #tee-part(plate-w, 1.6)[
+            #text(size: 26pt, style: "italic")[#data.display]
           ]
+        ]
+      ]
 
-          #v(8.5mm)
+      #v(4mm)
+      #v(1fr)
 
-          #if data.connection != "" [
-            #block(width: plate-w)[
-              #text(size: 12pt * k, style: "italic")[
-                #for part in data.connectionParts [
-                  #if part.at("m", default: "") != "" [
-                    #eval("$" + part.m + "$", mode: "markup")
-                  ] else [
-                    #part.t
-                  ]
+      #if data.connection != "" [
+        #block(width: plate-w)[
+          #tee-part(plate-w, 2.6)[
+            #text(size: 13pt * k, style: "italic")[
+              #for part in data.connectionParts [
+                #if part.at("m", default: "") != "" [
+                  #eval("$" + part.m + "$", mode: "markup")
+                ] else [
+                  #part.t
                 ]
               ]
             ]
           ]
-
-          #v(13mm)
-
-          // Half the plate, on white: it must scan on any fabric, light or
-          // dark, and its quiet zone has to stay quiet.
-          #block(
-            width: qr-plate,
-            height: qr-plate,
-            fill: white,
-            radius: 3mm,
-            align(center + horizon, qr-code(data.id, size: qr-size)),
-          )
         ]
       ]
-      let h = measure(width: content-w, art).height
-      // Shrink tall wonders to fit; never upscale — the base sizes are tuned
-      // so a typical wonder already fills the square, and upscaling would let
-      // wide formulae spill past the canvas.
-      let f = calc.min(content-h / h, 1.0)
-      scale(x: 100% * f, y: 100% * f, origin: center + horizon, art)
-    }
-
-    #v(1fr)
+    ]
   ]
 }
 
