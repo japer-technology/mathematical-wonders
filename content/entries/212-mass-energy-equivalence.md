@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1279
   sections:
     - the-wonder
     - the-expression
@@ -95,7 +95,8 @@ $9.0\times10^{13}\ \mathrm{J}$ — the output of a gigawatt power station runnin
 for a day. The equation behind that number is not a recipe for conversion. It
 is a statement about inertia: a body’s resistance to acceleration is fixed by
 its total energy content, including the energy locked in its internal
-structure.
+structure. A hot brick is heavier than a cold one, and a nucleus is lighter
+than its separated parts.
 
 The factor $c^2$ is the exchange rate, and it is large because the speed of
 light is large. Nothing in the derivation needs nuclear physics. The result
@@ -144,9 +145,9 @@ with the observer and adds nothing that $E$ and $p$ do not carry.
 
 ### The discovery
 
-The equation is a corollary, not a starting point. In June 1905 Einstein
-derived the Lorentz transformation from two postulates. In September he asked
-a narrower question: does the inertia of a body depend on its energy content?
+The equation is a corollary, not a starting point. Einstein had just built
+the kinematics in June 1905; in September he asked a narrower question: does
+the inertia of a body depend on its energy content?
 The argument considered a body emitting two equal pulses in opposite
 directions, and concluded that its mass falls by the emitted energy divided by
 $c^2$.

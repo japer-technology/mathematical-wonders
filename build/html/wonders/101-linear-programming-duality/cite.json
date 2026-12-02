@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Linear programming duality",
+  "identifier": "101",
+  "description": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand.",
+  "url": "https://japer.tools/wonders/101-linear-programming-duality/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant +AI"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Linear programming duality",
+  "keywords": [
+    "linear-algebra"
+  ]
+}

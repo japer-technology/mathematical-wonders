@@ -55,7 +55,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1130
+  word_count: 1280
   sections:
   - the-wonder
   - the-expression
@@ -117,7 +117,10 @@ language of geometry it is a regular polygon with a multiplication.
 That double life is the point. Arithmetic modulo $n$ is usually met as a
 combinatorial curiosity about remainders. Here it is a set of points that can be
 added, rotated and drawn, and every fact about one description can be read in the
-other.
+other. The catalogue is complete: a rotation repeats after finitely many steps
+exactly when it turns through a whole-number fraction of a full circle, and
+every such rotation is a power of one of these roots. All the finite rotational
+symmetry in the plane is on display here.
 
 ### The symbols
 

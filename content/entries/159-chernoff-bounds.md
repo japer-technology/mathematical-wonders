@@ -45,7 +45,6 @@ symbols:
 connection: "a moment generating function ↔ the exponential rate of a large deviation"
 payoff: "The exponential rate at which large deviations die, where Chebyshev's bound only reaches one over n"
 connections:
-  - '157'
   - '153'
   - '149'
 sources: []
@@ -224,7 +223,7 @@ not reach.
 
 ### The connections
 
-**[157](#w157)** supplies the inequality the argument runs on; only the variable
+Markov’s inequality supplies the bound the argument runs on; only the variable
 it is applied to changes. **[153](#w153)** covers the neighbouring regime: the
 central limit theorem describes deviations of order $\sqrt{n}$ and says nothing
 reliable about deviations of order $n$. **[149](#w149)** is the worked case

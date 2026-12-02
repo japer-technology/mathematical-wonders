@@ -61,7 +61,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1318
   sections:
   - the-wonder
   - the-expression
@@ -99,7 +99,7 @@ That is the content of Gauss’s law, and it is stranger than the formula
 suggests. A surface integral normally depends on every detail. Here the detail
 cancels exactly, because the field of a point charge falls as
 the inverse square of distance while the area of a patch grows as the square of
-distance. One factor undoes the other, and what survives is a count of sources.
+distance. One factor undoes the other, and what survives is a count of sources. The pair of factors has a single name: solid angle. Seen from the charge, the surface becomes a shape on the sky, and the law is a statement about that shape.
 
 ### The expression
 
@@ -113,22 +113,22 @@ the units. The surface may be any closed surface, and the charges may move: the 
 holds generally, not only in electrostatics. A charge lying exactly on the
 surface needs a limiting argument.
 
-By the divergence theorem, the same content can be written locally as
+The divergence theorem turns it into the local law entry 203 opens with,
 $\nabla\cdot E=\rho/\varepsilon_0$, provided the field is differentiable. The
 integral form survives where the differential form is awkward, as at an idealised
 point charge.
 
 ### The meaning
 
-Picture the field as a set of lines leaving positive charge and ending on
-negative charge. Flux counts lines crossing the surface, with a sign for the
+Picture the field as a set of lines; where they begin and end is entry 203’s subject.
+Flux counts lines crossing the surface, with a sign for the
 direction. A closed surface containing no net charge has as many lines leaving
 as entering, so the total is zero. A surface containing a net charge has a
 surplus on one side.
 
 The surface is a detector that answers one question. It does not measure the
 field, the distance to the charge or the shape of the arrangement. It counts the
-net source inside.
+net source inside, and each patch’s contribution is set by the solid angle it subtends.
 
 ### The symbols
 

@@ -67,7 +67,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1070
+  word_count: 1199
   sections:
     - the-wonder
     - the-expression
@@ -157,11 +157,10 @@ Society; he was twenty-five when the first appeared. The equation gave the elect
 a spin of one-half and a magnetic moment with $g=2$, neither put in by hand, and it
 gave the hydrogen spectrum its fine structure.
 
-The negative-energy solutions appeared at once and were not welcome. Dirac spent two
-years on them, proposing in 1930 that the filled negative-energy states form a sea
-and that a hole in the sea is a positive particle. Identifying the hole with the
-proton failed on mass grounds, and by 1931 he had predicted a particle with the
-electron’s mass and the opposite charge. The positron was found in 1932. The
+The negative-energy solutions appeared at once and were not welcome. What Dirac
+made of them — the sea of filled states, the false start with the proton, the
+prediction of a new particle, and the confirmation that followed — is the story
+entry 235 tells. The
 publication details above were checked against the recorded works on
 2026-11-27.
 
@@ -226,10 +225,9 @@ four-component structure is why the Standard Model’s fermions are organised in
 spinor representations of the Lorentz group, and its gamma matrices appear in every
 calculation of quantum electrodynamics.
 
-It also changed what prediction means in theoretical physics. The equation was not
-fitted to the positron; the positron was inferred from the equation’s structure, and
-the inference was confirmed four years later. That episode became the model for
-trusting a mathematically forced consequence.
+It also changed what prediction means in theoretical physics: the positron was not
+fitted to the equation but forced by it. That episode is the subject of entry 235,
+which tells it in full.
 
 ### The connections
 
@@ -242,5 +240,6 @@ energy–momentum relation that the plane-wave solutions satisfy.
 
 The equation is often presented as a triumph of ingenuity. It is better read as a
 constraint. Relativity and a positive probability density leave almost no freedom,
-and the little that remains — the dimension of the gamma matrices, the number of
-components, the sign of the energy — is where the new physics lives.
+and the little that remains is the dimension of the gamma matrices and the number
+of components. The dimension is where the new physics lives; the sign of the
+energy is entry 235’s subject.

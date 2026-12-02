@@ -1,0 +1,64 @@
+schema_version: 1
+id: '168'
+slug: error-correcting-codes
+tier: generated
+provenance: authored
+reviewed: '2026-12-02'
+chronology:
+  first: 1948
+  last: 1950
+  precision: year
+  display: '1950'
+  status: attributed
+  basis: hamming1950
+people:
+- name: Richard Hamming
+  role: author
+  work: Error detecting and error correcting codes (1950)
+  basis: hamming1950
+- name: Claude Shannon
+  role: independent
+  work: A Mathematical Theory of Communication (1948)
+  basis: shannon1948
+- name: Marcel Golay
+  role: independent
+  work: a 1949 letter on related codes
+  basis: unverified
+claims:
+- id: c1
+  text: a code of minimum Hamming distance d corrects t errors exactly when d is at
+    least 2t+1
+  kind: theorem
+  scope: balls of radius t around codewords are disjoint exactly under this condition
+  basis: unverified
+  status: attested
+- id: c2
+  text: the Hamming (7,4) code encodes four message bits as seven and corrects any
+    single error, as worked in the demonstration
+  kind: proof-sketch
+  scope: the parity sums identify the damaged position as their binary reading
+  basis: unverified
+  status: attested
+- id: c3
+  text: Hamming devised the code at Bell Labs and published it in 1950; Golay constructed
+    related codes in 1949
+  kind: empirical
+  scope: attributions recorded from standard secondary accounts
+  basis: hamming1950
+  status: attested
+- id: c4
+  text: 'codes approach Shannon''s capacity from below: reliable communication at
+    any rate below capacity is possible in principle'
+  kind: analogy
+  scope: the constructive complement to the channel-capacity theorem
+  basis: shannon1948
+  status: attested
+facets:
+  themes:
+  - information
+  - computation
+  difficulty: 2
+  prerequisites:
+  - 097
+  open_problem: false
+licence: text-default

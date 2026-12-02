@@ -64,7 +64,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1156
+  word_count: 1338
   sections:
     - the-wonder
     - the-expression
@@ -100,7 +100,7 @@ changes coordinates without altering lengths; the other records, column by
 column, how much of each column was already available from its predecessors.
 The diagonal entries of that record are distances, so they measure how nearly
 the columns failed to be independent. That is why the factorisation serves
-diagnosis as much as solution.
+diagnosis first, and solving second.
 
 ### The expression
 
@@ -248,6 +248,6 @@ The factorisation does not say that a matrix is a rotation followed by a stretch
 in the coordinates it was written in. It says that some length-preserving
 change of basis makes the remaining action triangular, and that this basis can
 be built one column at a time. The triangle records order: which direction came
-first, what was already spanned, how much was genuinely new. A procedure that
-answers that question while solving the system does two jobs with one set of
+first, what was already spanned, how much was genuinely new. That question is the factorisation’s real job; solving systems with the
+same
 numbers.

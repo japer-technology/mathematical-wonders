@@ -61,7 +61,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1097
+  word_count: 1166
   sections:
     - the-wonder
     - the-expression
@@ -158,7 +158,7 @@ The chronology above was checked against the recorded works on 2026-11-27 and st
 
 ### The insight
 
-The mechanism is a symmetry of the spectrum. For a free particle the Hamiltonian is
+The mechanism is a symmetry of the spectrum, inherited from the equation entry 234 built. For a free particle the Hamiltonian is
 $H=\alpha\cdot\mathbf{p}+\beta m$, and $H^2=p^2+m^2$ because the matrices $\alpha$
 and $\beta$ square to one and anticommute with each other. Every eigenvalue of $H$
 therefore satisfies $E^2=p^2+m^2$, and because $H$ has trace zero and dimension

@@ -34,7 +34,7 @@
   <url><loc>https://japer.tools/wonders/010-infinite-geometric-series/</loc></url>
   <url><loc>https://japer.tools/wonders/011-divergence-of-harmonic-series/</loc></url>
   <url><loc>https://japer.tools/wonders/012-binomial-theorem/</loc></url>
-  <url><loc>https://japer.tools/wonders/013-pascal-triangle/</loc></url>
+  <url><loc>https://japer.tools/wonders/013-cantor-diagonal-argument/</loc></url>
   <url><loc>https://japer.tools/wonders/014-fibonacci-recurrence/</loc></url>
   <url><loc>https://japer.tools/wonders/015-golden-ratio/</loc></url>
   <url><loc>https://japer.tools/wonders/016-pigeonhole-principle/</loc></url>
@@ -46,7 +46,7 @@
   <url><loc>https://japer.tools/wonders/022-generating-functions/</loc></url>
   <url><loc>https://japer.tools/wonders/023-inclusion-exclusion-principle/</loc></url>
   <url><loc>https://japer.tools/wonders/024-catalan-numbers/</loc></url>
-  <url><loc>https://japer.tools/wonders/025-vandermonde-identity/</loc></url>
+  <url><loc>https://japer.tools/wonders/025-max-flow-min-cut-theorem/</loc></url>
   <url><loc>https://japer.tools/wonders/026-mobius-inversion/</loc></url>
   <url><loc>https://japer.tools/wonders/027-burnside-lemma/</loc></url>
   <url><loc>https://japer.tools/wonders/028-polya-enumeration-theorem/</loc></url>
@@ -122,7 +122,7 @@
   <url><loc>https://japer.tools/wonders/098-vector-spaces-bases/</loc></url>
   <url><loc>https://japer.tools/wonders/099-rank-nullity-theorem/</loc></url>
   <url><loc>https://japer.tools/wonders/100-determinant/</loc></url>
-  <url><loc>https://japer.tools/wonders/101-cramer-rule/</loc></url>
+  <url><loc>https://japer.tools/wonders/101-linear-programming-duality/</loc></url>
   <url><loc>https://japer.tools/wonders/102-eigenvalue-equation/</loc></url>
   <url><loc>https://japer.tools/wonders/103-spectral-theorem/</loc></url>
   <url><loc>https://japer.tools/wonders/104-gram-schmidt-process/</loc></url>
@@ -178,7 +178,7 @@
   <url><loc>https://japer.tools/wonders/154-markov-chains/</loc></url>
   <url><loc>https://japer.tools/wonders/155-brownian-motion/</loc></url>
   <url><loc>https://japer.tools/wonders/156-jensen-inequality/</loc></url>
-  <url><loc>https://japer.tools/wonders/157-markov-inequality/</loc></url>
+  <url><loc>https://japer.tools/wonders/157-least-squares/</loc></url>
   <url><loc>https://japer.tools/wonders/158-chebyshev-inequality/</loc></url>
   <url><loc>https://japer.tools/wonders/159-chernoff-bounds/</loc></url>
   <url><loc>https://japer.tools/wonders/160-fisher-information-cramer-rao-bound/</loc></url>
@@ -189,7 +189,7 @@
   <url><loc>https://japer.tools/wonders/165-shannon-channel-capacity-theorem/</loc></url>
   <url><loc>https://japer.tools/wonders/166-nyquist-shannon-sampling-theorem/</loc></url>
   <url><loc>https://japer.tools/wonders/167-fourier-transform/</loc></url>
-  <url><loc>https://japer.tools/wonders/168-convolution-theorem/</loc></url>
+  <url><loc>https://japer.tools/wonders/168-error-correcting-codes/</loc></url>
   <url><loc>https://japer.tools/wonders/169-fast-fourier-transform/</loc></url>
   <url><loc>https://japer.tools/wonders/170-turing-machine/</loc></url>
   <url><loc>https://japer.tools/wonders/171-church-turing-thesis/</loc></url>

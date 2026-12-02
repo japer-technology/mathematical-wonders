@@ -1,0 +1,64 @@
+schema_version: 1
+id: '101'
+slug: linear-programming-duality
+tier: generated
+provenance: authored
+reviewed: '2026-12-02'
+chronology:
+  first: 1939
+  last: 1951
+  precision: year
+  display: '1951'
+  status: attributed
+  basis: gale1951
+people:
+- name: Leonid Kantorovich
+  role: author
+  work: Mathematical Methods of Organizing and Planning Production (1939)
+  basis: kantorovich1939
+- name: George Dantzig
+  role: author
+  work: the simplex method (1947)
+  basis: gale1951
+- name: John von Neumann
+  role: independent
+  work: connection to game theory and the minimax theorem
+  basis: unverified
+claims:
+- id: c1
+  text: every feasible primal value is bounded by every feasible dual value, and the
+    two optima are equal when both problems are feasible and bounded
+  kind: theorem
+  scope: weak duality by the two non-negativity chains; strong duality as the theorem
+  basis: unverified
+  status: attested
+- id: c2
+  text: the primal optimum of the worked example is 9 at (1,3), certified by the dual
+    solution (1,1) of value 9
+  kind: proof-sketch
+  scope: the two-constraint demonstration, recomputed
+  basis: unverified
+  status: attested
+- id: c3
+  text: Kantorovich formulated such problems in 1939, Dantzig devised the simplex
+    method in 1947, and strong duality was established by Gale, Kuhn and Tucker in
+    1951
+  kind: empirical
+  scope: attributions recorded from standard secondary accounts
+  basis: gale1951
+  status: attested
+- id: c4
+  text: the integer version of the problem has no such certificate, and that absence
+    is one face of the P-versus-NP question
+  kind: analogy
+  scope: the contrast between linear and integer programming, not a theorem
+  basis: unverified
+  status: attributed
+facets:
+  themes:
+  - linear-algebra
+  difficulty: 3
+  prerequisites:
+  - 097
+  open_problem: false
+licence: text-default

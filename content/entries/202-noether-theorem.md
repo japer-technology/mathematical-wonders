@@ -77,7 +77,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 888
+  word_count: 958
   sections:
     - the-wonder
     - the-expression
@@ -108,11 +108,13 @@ provenance:
 
 ### The wonder
 
-Energy, momentum and angular momentum can look like separate entries in a ledger.
-One is associated with motion through time, one with motion through space, and one
-with turning. Noether’s theorem says that their common source is more fundamental:
-the laws of a system do not change when time is shifted, space is shifted or the
-system is rotated. Conservation is the trace left by invariance.
+Energy, momentum and angular momentum can look like three separate facts, each
+announced on its own authority. One belongs to motion through time, one to
+motion through space, and one to turning. Noether’s theorem says there is one
+reason all three hold: the laws of a system do not change when time is
+shifted, space is shifted or the system is rotated. Each refusal to privilege
+a time, a place or a direction leaves a trace, and the trace is the conserved
+quantity.
 
 The statement is not a loose claim that every visual symmetry preserves something.
 It concerns a system described by an action and a continuous family of
@@ -238,7 +240,8 @@ quantity can change with them.
 **[199](#w199)** introduces the stationary-action principle that Noether’s theorem
 requires, and **[200](#w200)** gives the Euler–Lagrange equations used in the
 calculation. **[196](#w196)** and **[197](#w197)** are the energy and momentum
-conservation laws explained by time and space translation symmetry.
+conservation laws explained by time and space translation symmetry; rotation
+symmetry supplies the third, angular momentum, by the same argument.
 
 ### The reflection
 

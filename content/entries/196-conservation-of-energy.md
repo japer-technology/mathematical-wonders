@@ -79,7 +79,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1256
   sections:
   - the-wonder
   - the-expression
@@ -115,7 +115,10 @@ the pivot and the floor, and if those small warmings could be added up the sum
 would equal the energy the bob started with.
 
 That is the claim: not that motion persists, but that a quantity computed from
-motion, height, heat and field can be added up and found unchanged. You cannot
+motion, height, heat and field can be added up and found unchanged. The claim
+earns its keep as a shortcut: two states can be compared directly, because
+the total depends only on the state itself and not on the route that joined
+them. You cannot
 point at energy. You can point at a moving mass or a hot wire, compute a
 number for each, and convert between them at fixed rates.
 
@@ -145,7 +148,10 @@ The practical use is that the ledger turns a question about mechanism into a
 question about endpoints. A bead on a wire, a steam engine, a discharging
 capacitor: for each, the total is fixed, so the difference between two states
 can be computed without following the path between them. Energy is a scalar
-and depends on where a system is, not how it got there.
+and depends on where a system is, not how it got there. No other conserved
+quantity does this work: momentum fixes a direction and
+angular momentum an axis, but only the energy ledger prices one state
+against another without asking what happened in between.
 
 ### The symbols
 
@@ -239,4 +245,5 @@ The statement is exact and nearly empty at once. It says a sum is constant,
 and nothing about which processes occur: a swinging pendulum and a stopped one
 both conserve energy, and no total will tell you which comes next. What it
 does is narrow the possible transitions to those that balance — a constraint
-rather than a prediction.
+rather than a prediction — and to price the final state from the initial one
+without pricing the journey between them.

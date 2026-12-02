@@ -66,7 +66,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1111
+  word_count: 1204
   sections:
   - the-wonder
   - the-expression
@@ -117,7 +117,7 @@ is the rate at which the magnetic flux through a spanning surface changes, with 
 minus sign.
 
 The flux is $\Phi_B=\int B\cdot dA$ over any surface bounded by the loop. The
-surface is not unique and the answer does not depend on the choice, because
+surface is not unique and the answer does not depend on the choice. Entry 203 states why, with
 $\nabla\cdot B=0$: two spanning surfaces together enclose a volume with zero net
 flux.
 

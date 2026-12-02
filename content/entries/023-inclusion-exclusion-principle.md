@@ -36,7 +36,7 @@ symbols:
 connection: overlapping sets ↔ an exact count of their union
 payoff: "The per-element count showing alternating signs force every element to contribute exactly once, the basis of derangement counts"
 connections:
-  - '013'
+  - '012'
   - '022'
   - '026'
 sources: []
@@ -207,7 +207,7 @@ lattice the Möbius function is $(-1)^{|T\setminus S|}$, and the inversion
 formula becomes inclusion–exclusion. **[022](#w022)** reaches the same numbers
 from the other side, since the count of surjections from an $n$-element set
 onto a $k$-element set is an alternating sum equal to $n!$ times the
-coefficient of $x^n$ in $(e^x-1)^k$. **[013](#w013)** contains the identity
+coefficient of $x^n$ in $(e^x-1)^k$. **[012](#w012)** contains the identity
 that does the work: the alternating sum along row $k$ of Pascal’s triangle is
 zero for every $k\ge 1$.
 

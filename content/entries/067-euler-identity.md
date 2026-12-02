@@ -55,7 +55,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 949
+  word_count: 1086
   sections:
     - the-wonder
     - the-expression
@@ -106,10 +106,11 @@ story about turning. As $x$ increases, $e^{ix}$ walks around the unit circle in
 the complex plane, starting at $1$ and moving anticlockwise. At $x=\pi$ it has
 walked exactly halfway round and arrived at $-1$.
 
-So the identity is not a numerical curiosity. It is a statement that exponential
-growth and rotation are the same operation viewed in different directions: the
-real part of the exponent pushes you outward, the imaginary part carries you
-around.
+So the identity is not a numerical curiosity. Its force is concentration: one
+growth constant, one circle constant, one invented unit and the two identities
+of arithmetic, all in one line, meeting at the moment the walk is halfway
+round. That growth and rotation are two faces of one operation is the lesson of
+**[066](#w066)**; here only the meeting of the five matters.
 
 ### The symbols
 
@@ -156,7 +157,8 @@ equation $f'=if$ describes.
 
 Once you see it, the identity is a tautology dressed for a wedding. That is
 precisely why it is worth looking at: the wedding clothes are two thousand years
-of separate mathematics.
+of separate mathematics. The rotation machinery that earns the tautology is
+**[066](#w066)**’s work; on display here is only the guest list.
 
 ### The demonstration
 
@@ -177,8 +179,11 @@ of the plane. The picture is a consequence, not an assumption.
 
 ### The significance
 
-Complex exponentials are the working language of oscillation. An alternating
-current is a rotating phasor; a radio signal is a complex exponential; the
+Complex exponentials are the working language of oscillation, but that working
+life belongs to the general formula rather than its special case; **[066](#w066)**
+is where the machinery is put to work. The catalogue that follows is the
+formula’s achievement. An alternating current is a rotating phasor; a radio
+signal is a complex exponential; the
 stationary states of a quantum system evolve by multiplying by $e^{-iEt/\hbar}$.
 Fourier analysis, control theory, signal processing and quantum mechanics all
 become tractable because differentiation acts on $e^{i\omega t}$ by simple

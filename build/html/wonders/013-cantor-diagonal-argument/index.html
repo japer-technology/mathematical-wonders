@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>013 · Cantor’s diagonal argument — 256 Mathematical Wonders</title>
+<meta name="description" content="A list looks complete. Write the natural numbers one after another, and nothing is missing: every number has its place, and the list never runs out. Cantor asked whether a list could contain every real number.">
+<meta name="author" content="Eric Mourant +AI">
+<link rel="canonical" href="https://japer.tools/wonders/013-cantor-diagonal-argument/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+      <a href="../../mw.html">App</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 013 · Part I · Numbers &amp; Foundations</p>
+  <h1>Cantor’s diagonal argument</h1>
+  <p class="entry-date"><time>1891 · Halle</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="double-struck">ℕ</mi><mo stretchy="false" form="prefix">|</mo><mo>&lt;</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="double-struck">ℝ</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">\mathbb{N}|&lt;|\mathbb{R}|</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="Each row of the triangle is the row above added to itself.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="50.00" cy="16.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="44.10" cy="32.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="55.90" cy="32.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="39.40" cy="49.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="49.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="60.60" cy="49.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="35.90" cy="65.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="45.30" cy="65.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="54.70" cy="65.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="64.10" cy="65.50" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="33.60" cy="82.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="41.80" cy="82.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="50.00" cy="82.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="58.20" cy="82.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="66.40" cy="82.00" r="1.80" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>Each row of the triangle is the row above added to itself.</figcaption>
+  </figure>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>A list looks complete. Write the natural numbers one after another, and nothing is missing: every number has its place, and the list never runs out. Cantor asked whether a list could contain every real number. The answer is no, and the reason is stranger than any counting argument: the failure is forced, and the proof produces the missing number by deliberately disagreeing with every row of the proposed list. The move — build the object that refutes the list, one row at a time — became a pattern in its own right. The same diagonal turn later appears inside the halting problem and Gödel’s incompleteness theorems, where the thing being refuted is a list of programs or of provable statements.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The displayed inequality compares two completed collections. Two sets have the same size when their elements can be paired one to one, with nothing left over on either side; the natural numbers and the even numbers have the same size in this sense, because <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> pairs with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">2n</annotation></semantics></math>. A set is strictly larger than another when a pairing is impossible in one direction. The inequality says the real numbers cannot be paired with the natural numbers: the reals form a strictly larger infinity. It is a statement about completed collections, not about processes, and the entry’s job is the argument that establishes it.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The natural numbers set the scale of the smallest infinity. A set is countable when its elements can be listed, even if the listing never ends. The integers are countable: interleave the negatives with the positives. The rational numbers are countable too, by a walk through a grid of fractions that visits every pair of integers once. Both surprises go in the same direction: enlarging a countable collection in an obvious way keeps it countable. The real numbers break the pattern. They cannot be listed at all, so there are at least two sizes of infinity, and the first question of set theory is how the scale continues above the naturals.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math> is the set of natural numbers. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> is the set of real numbers. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|X|</annotation></semantics></math> denotes the cardinality of a set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>, its size as a completed collection. The strict inequality <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>&lt;</mo><annotation encoding="application/x-tex">&lt;</annotation></semantics></math> between cardinalities means an injection exists in one direction and none exists in the other.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>Georg Cantor established in 1874 that the real numbers cannot be paired with the natural numbers; that argument used nested intervals. In 1891 he published the shorter diagonal argument given below, which is the form the world remembers. The dates and the content of the two papers are recorded in the bibliography, with the details still marked unchecked there. The reception of Cantor’s ideas, and the resistance they met, are deliberately left out of this entry.</p>
+<h3 id="the-insight">The insight</h3>
+<p>The diagonal move is a way of refuting a claim of the form “this list contains everything”. Write the proposed list as a table, one object per row. Build a new object by walking the diagonal, choosing the new object’s <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th component to differ from the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th component of the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th row. The new object disagrees with the first row in its first component, the second row in its second, and so on: it disagrees with every row, so the list omitted it. One subtlety needs care. Some real numbers have two decimal expansions, the famous <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0999</mn><mi>…</mi><mo>=</mo><mn>0.1000</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">0.0999\dots = 0.1000\dots</annotation></semantics></math>, so the constructed number must avoid the ambiguous digits. Choosing each digit from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>8</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{1,8\}</annotation></semantics></math>, never <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>, keeps the disagreement genuine.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Suppose the real numbers between <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> could be listed. The list begins somewhere, and it does not matter where:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>0</mn><mi>.</mi><munder><mn>3</mn><mo accent="true">_</mo></munder><mn>1775</mn><mi>…</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mn>2</mn></msub><mo>=</mo><mn>0.2</mn><munder><mn>0</mn><mo accent="true">_</mo></munder><mn>401</mn><mi>…</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mn>3</mn></msub><mo>=</mo><mn>0.59</mn><munder><mn>2</mn><mo accent="true">_</mo></munder><mn>63</mn><mi>…</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>r</mi><mn>4</mn></msub><mo>=</mo><mn>0.884</mn><munder><mn>1</mn><mo accent="true">_</mo></munder><mn>9</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">r_1 = 0.\underline{3}1775\dots, \qquad r_2 = 0.2\underline{0}401\dots, \qquad
+r_3 = 0.59\underline{2}63\dots, \qquad r_4 = 0.884\underline{1}9\dots</annotation></semantics></math></p>
+<p>Underline the diagonal digits: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">3, 0, 2, 1</annotation></semantics></math>. Build <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> by disagreeing with each in turn, choosing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> when the diagonal digit is not <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>8</mn><annotation encoding="application/x-tex">8</annotation></semantics></math> when it is:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>0.1</mn><mspace width="0.167em"></mspace><mn>1</mn><mspace width="0.167em"></mspace><mn>1</mn><mspace width="0.167em"></mspace><mn>8</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">d = 0.1\,1\,1\,8\dots</annotation></semantics></math></p>
+<p>The first digit of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is not the first digit of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>1</mn></msub><annotation encoding="application/x-tex">r_1</annotation></semantics></math>, the second not the second digit of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>2</mn></msub><annotation encoding="application/x-tex">r_2</annotation></semantics></math>, and so on forever, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> differs from every row of the list. Yet <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math> is a real number between <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>. The list therefore missed one, and since the list was arbitrary, no list can contain all of them. A pairing with the natural numbers would be exactly such a list, so none exists: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi mathvariant="double-struck">ℕ</mi><mo stretchy="false" form="prefix">|</mo><mo>&lt;</mo><mo stretchy="false" form="prefix">|</mo><mi mathvariant="double-struck">ℝ</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|\mathbb{N}|&lt;|\mathbb{R}|</annotation></semantics></math>.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The result established that infinity has structure. More important for this book is the method. The diagonal move reappears in the logic entries that close the computation section: the halting problem builds a machine that disagrees with a hypothetical decider’s table of answers, and Gödel builds an arithmetic sentence that disagrees with any proposed enumeration of provable truths. The proof pattern is the same, and having seen it here with decimals makes the later, harder arguments recognisable.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/w/006/">006</a></strong> proves infinitude by constructing the object a finite list omits; the diagonal is the same gesture against an infinite list. <strong><a href="/w/172/">172</a></strong> turns the diagonal into a machine that refutes any claimed halting decider. <strong><a href="/w/173/">173</a></strong> turns it into an arithmetic sentence that refutes any claimed complete system.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>There is something vertiginous in the argument’s economy. The diagonal number is defined by nothing except the list it refutes, and it costs one digit per row to show that a completed infinity cannot be squeezed into a sequence. The real numbers owe the result to their completeness — the decimals fill in all the gaps — and the argument converts that fullness into a weapon against any attempt to enumerate them.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>ℕ</code></td><td>the set of natural numbers</td></tr>
+      <tr><td><code>ℝ</code></td><td>the set of real numbers</td></tr>
+      <tr><td><code>|X|</code></td><td>the cardinality of a set X, its size as a completed collection</td></tr>
+      <tr><td><code>&lt;</code></td><td>strictly smaller cardinality: an injection exists one way and none the other</td></tr>
+      <tr><td><code>d</code></td><td>the constructed diagonal number</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Cantor, Georg, <em>{\&quot;U}ber eine elementare Frage der Mannigfaltigkeitslehre</em>, 1891.</li>
+      <li>Cantor, Georg, <em>{\&quot;U}ber eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen</em>, 1874.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/w/006/">006</a> · Euclid’s proof of infinitely many primes</li>
+      <li><a href="/w/172/">172</a> · Halting problem</li>
+      <li><a href="/w/173/">173</a> · Gödel’s first incompleteness theorem</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/013-cantor-diagonal-argument/">https://japer.tools/wonders/013-cantor-diagonal-argument/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/012/">← 012 Binomial theorem</a><a rel="next" href="/w/014/">014 Fibonacci recurrence →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
+  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+</footer>
+</body>
+</html>

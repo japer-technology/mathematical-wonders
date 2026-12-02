@@ -41,7 +41,7 @@ connection: "a probability estimate over random candidates ↔ a guarantee that 
 payoff: "The union-bound insight that a chance below one certifies something exists, even when construction is impossible"
 connections:
   - '030'
-  - '157'
+  - '158'
   - '165'
 sources: []
 status: editorial-review
@@ -206,8 +206,8 @@ thresholds all descend from the same move.
 
 **[030](#w030)** states Ramsey’s theorem, whose lower bounds are the method’s
 first triumph: the argument above gives $R(k,k)>2^{k/2}$ where no construction
-does. **[157](#w157)** proves Markov’s inequality, and the first moment argument
-is that inequality applied to a count of bad objects. **[165](#w165)** states
+does. The first moment argument is Markov’s inequality — the one-line bound
+proved in **[158](#w158)** — applied to a count of bad objects. **[165](#w165)** states
 Shannon’s channel-capacity theorem, whose proof chooses a codebook at random and
 is the same argument in a different subject.
 

@@ -136,6 +136,10 @@ than letting it accumulate.
 - Do not run destructive git operations (`reset --hard`, `checkout --`,
   force-push) on the author's work.
 - Do not renumber entries. IDs are permanent and external references use them.
+  Sole recorded exception: on 2026-12-02 the author approved five
+  replace-in-place selection swaps (docs/selection-swaps.md) that reassigned
+  IDs 013, 025, 101, 157 and 168 to new wonders. No further reassignments
+  unless the author approves them explicitly and they are recorded there.
 - Do not bulk-rewrite prose across entries without the author's explicit
   instruction; propose the change instead.
 - If a task would change more than a handful of entries, write the proposal in

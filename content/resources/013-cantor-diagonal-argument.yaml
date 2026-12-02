@@ -1,0 +1,59 @@
+schema_version: 1
+id: '013'
+slug: cantor-diagonal-argument
+tier: generated
+provenance: authored
+reviewed: '2026-12-02'
+chronology:
+  first: 1874
+  last: 1891
+  precision: year
+  display: '1891'
+  status: attributed
+  basis: cantor1891
+  region: Halle
+people:
+- name: Georg Cantor
+  role: author
+  work: Über eine elementare Frage der Mannigfaltigkeitslehre (1891)
+  basis: cantor1891
+places:
+- name: Halle
+  role: written
+claims:
+- id: c1
+  text: the real numbers cannot be paired one to one with the natural numbers
+  kind: theorem
+  scope: completed collections; an injection from N to R exists and none the other
+    way
+  basis: unverified
+  status: attested
+- id: c2
+  text: the diagonal construction produces a real number that differs from every row
+    of any proposed list
+  kind: proof-sketch
+  scope: digits chosen from 1 and 8 to avoid the ambiguity of decimal expansions
+  basis: unverified
+  status: attested
+- id: c3
+  text: Cantor established uncountability in 1874 by nested intervals and gave the
+    diagonal argument in 1891
+  kind: empirical
+  scope: the dates and the content of the two papers
+  basis: cantor1874
+  status: attested
+- id: c4
+  text: the diagonal move reappears in the halting problem and in Gödel's incompleteness
+    theorems
+  kind: analogy
+  scope: the same refute-a-list structure, not a logical equivalence
+  basis: unverified
+  status: attributed
+facets:
+  themes:
+  - foundations
+  - proof
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+licence: text-default

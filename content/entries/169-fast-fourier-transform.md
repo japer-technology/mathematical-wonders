@@ -41,7 +41,6 @@ connection: "a quadratic computation ↔ a divide-and-conquer computation"
 payoff: "An algorithm that turns a million-million-operation computation into about ten million, exactly"
 connections:
   - '167'
-  - '168'
   - '070'
 sources: []
 status: editorial-review
@@ -216,7 +215,8 @@ the entries are powers of one number.
 
 **[167](#w167)** is the continuous transform whose discrete form this
 algorithm computes, and the same exponential basis is at work in both.
-**[168](#w168)** explains why speed matters beyond the spectrum itself:
+The convolution theorem of **[167](#w167)** explains why speed matters beyond
+the spectrum itself:
 convolution can be done by transforming, multiplying and inverting, which
 turns a quadratic operation into an $n\log n$ one. **[070](#w070)** supplies
 the structure the algorithm exploits, since the roots of unity are the powers

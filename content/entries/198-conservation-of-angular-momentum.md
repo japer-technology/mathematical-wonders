@@ -63,7 +63,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1254
   sections:
     - the-wonder
     - the-expression
@@ -97,8 +97,10 @@ touched her, yet her rotation rate rose from two radians per second to five.
 What changed was the arrangement of her mass around the axis. The quantity
 that stayed fixed while everything else changed is angular momentum.
 
-The same quantity keeps a gyroscope pointing at a star, holds the planets in
-nearly one plane, and lets a falling cat land on its feet with nothing to push
+One conserved vector does both jobs. It fixes how fast a body turns as its
+shape changes, and it fixes the direction its axis must keep: a gyroscope
+points at a star, the planets stay in nearly one plane, and a falling cat
+lands on its feet with nothing to push
 against. The statement is one line long; the difficulty is in believing it.
 
 ### The expression

@@ -70,7 +70,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 829
+  word_count: 904
   sections:
     - the-wonder
     - the-expression
@@ -125,7 +125,7 @@ entries lie on the main diagonal.
 A singular value is the amount by which the map stretches one specially chosen
 perpendicular direction. The largest singular value is the greatest stretch applied
 to any unit input vector. A zero singular value records a direction that the map
-sends to zero; the number of nonzero singular values is the rank of the matrix.
+sends to zero; the number of nonzero singular values is the rank of the matrix. The directions are intrinsic to the map: unlike a QR factorisation, nothing in the answer depends on the order in which the columns arrive.
 
 This turns a matrix from a table of coupled coefficients into a geometric machine.
 One orthonormal basis identifies the directions the machine pays attention to.
@@ -200,7 +200,7 @@ Keeping the $k$ largest singular values gives a best rank-$k$ approximation in t
 spectral and Frobenius norms and, more generally, in every unitarily invariant
 norm. In plain terms, it retains the directions that carry most of the action and
 discards directions with small effect. That supports image compression, noise
-reduction and the latent-factor models used in data analysis.
+reduction and low-rank latent-factor models.
 
 The decomposition also diagnoses inverse problems. Dividing by a small singular
 value magnifies errors, so a matrix may have an inverse in principle but behave

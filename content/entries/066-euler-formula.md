@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1142
+  word_count: 1258
   sections:
   - the-wonder
   - the-expression
@@ -113,7 +113,8 @@ That makes the identity a dictionary rather than a curiosity. Adding distances o
 the circle corresponds to multiplying positions: walk $x$, then walk $y$, and you
 stand where a single walk of $x+y$ would have put you. Multiplication of complex
 numbers is addition of angles, and the exponential is the map that turns one into
-the other.
+the other. The general multiplication rule, radii and angles together, is
+**[068](#w068)**'s subject.
 
 ### The symbols
 

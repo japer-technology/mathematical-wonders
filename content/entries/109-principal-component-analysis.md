@@ -56,7 +56,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1120
+  word_count: 1270
   sections:
     - the-wonder
     - the-expression
@@ -91,7 +91,8 @@ the cloud is longest, then the longest direction perpendicular to it, and to
 stop when the remaining directions are short. The procedure sounds as though it
 needs a search over all possible directions. It has a closed answer instead:
 the directions are the eigenvectors of the covariance matrix, and the squared
-lengths are its eigenvalues.
+lengths are its eigenvalues. The singular value decomposition of the data
+matrix carries this answer out; it does not ask the question or change it.
 
 ### The expression
 

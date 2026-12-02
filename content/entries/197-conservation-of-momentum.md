@@ -73,7 +73,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1206
   sections:
   - the-wonder
   - the-expression
@@ -109,7 +109,8 @@ exactly what it was.
 
 A quantity that survives a collision in which motion is visibly destroyed is
 doing something energy cannot, and the reason is direction: equal and opposite
-changes cancel in the sum, while scalar energy changes subtract. Momentum asks
+changes cancel in the sum, while the scalar total of kinetic energy can only
+shrink in such a crash. Momentum asks
 where the motion is going; energy asks how much there is.
 
 ### The expression

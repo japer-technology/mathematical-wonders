@@ -33,7 +33,7 @@ symbols:
 connection: a polygon’s triangulations ↔ a single sequence of counts
 payoff: "The binary split into left and right parts that one recurrence explains across bracketing, tree and path problems"
 connections:
-  - '013'
+  - '012'
   - '021'
   - '022'
 sources: []
@@ -207,7 +207,7 @@ polytope whose vertices are the triangulations of a polygon.
 $C_n=\sum C_iC_{n-1-i}$ is a convolution recurrence, and its solution by
 generating functions is what that entry describes. **[022](#w022)** turns the
 recurrence into the quadratic equation $C(x)=1+xC(x)^2$ and reads the closed
-form off the solution. **[013](#w013)** contains the central binomial
+form off the solution. **[012](#w012)** contains the central binomial
 coefficients $C(2n,n)$ that appear in the formula, and the Catalan number is
 the difference between two neighbouring entries of a single row of that
 triangle.

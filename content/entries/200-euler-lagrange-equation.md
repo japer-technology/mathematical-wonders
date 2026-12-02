@@ -66,7 +66,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1238
   sections:
     - the-wonder
     - the-expression
@@ -100,10 +100,11 @@ hanging chain, the path of a light ray and the equations of a field, and it
 never mentions a force. The quantity it differentiates is a single function of
 position, velocity and time.
 
-The equation that results is ordinary in form and extraordinary in reach: a
+The equation that results is ordinary in form and extraordinary in reach: one
 differential equation for the path, obtained from a statement about the whole
-path, and the same in every one of those cases. What changes between them is
-only the function that is fed in.
+path, and the same in every one of those cases. The physics enters only
+through the single function that is fed in; the machinery that turns it into
+motion is always the same differentiation.
 
 ### The expression
 

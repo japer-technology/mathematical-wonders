@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "LearningResource",
-  "name": "Vandermonde’s identity",
+  "name": "Max-flow/min-cut theorem",
   "identifier": "025",
-  "description": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three.",
-  "url": "https://japer.tools/wonders/025-vandermonde-identity/",
+  "description": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?",
+  "url": "https://japer.tools/wonders/025-max-flow-min-cut-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {
@@ -17,9 +17,8 @@
     "bookEdition": "First edition",
     "datePublished": "2026"
   },
-  "about": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
+  "about": "Max-flow/min-cut theorem",
   "keywords": [
-    "algebra",
     "combinatorics",
     "discrete-mathematics"
   ]

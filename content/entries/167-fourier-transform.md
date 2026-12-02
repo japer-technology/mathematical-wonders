@@ -40,7 +40,6 @@ connection: "a waveform ↔ the list of frequencies it contains"
 payoff: "A lossless translation between a waveform and its frequency list, with energy conserved"
 connections:
   - '166'
-  - '168'
   - '183'
 sources: []
 status: editorial-review
@@ -236,9 +235,11 @@ formats exploit.
 
 **[166](#w166)** says when the transform can be inverted from samples: a
 signal whose spectrum vanishes above a cutoff is fixed by its values at
-uniformly spaced instants. **[168](#w168)** supplies the property that makes
-the transform useful for systems, since convolution in time becomes
-multiplication in frequency. **[183](#w183)** is the problem that produced the
+uniformly spaced instants. The transform’s signature property is the
+convolution theorem: convolution in time becomes multiplication in frequency,
+so a system that applies one fixed response to every input — a hall, a
+circuit, a lens — acts by multiplication on the spectrum, and filtering
+becomes choosing a curve. **[183](#w183)** is the problem that produced the
 method: heat creeping along a bar, solved by separating variables.
 
 ### The reflection

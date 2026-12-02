@@ -65,7 +65,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1093
+  word_count: 1266
   sections:
     - the-wonder
     - the-expression
@@ -225,6 +225,10 @@ relativistic energy–momentum relation has the shape it has. A proton at the
 Large Hadron Collider carries about $7000$ times its rest energy, which puts
 its speed within one part in $10^8$ of $c$: added energy then changes momentum
 rather than speed.
+
+What the map does to clocks and rods is the subject of entry 211. What it
+does to mass is the subject of entry 212, and what it does to energy and
+momentum the subject of entry 213. This entry stops at the map itself.
 
 ### The connections
 

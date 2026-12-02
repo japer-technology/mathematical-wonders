@@ -1708,14 +1708,14 @@ series of calculus.
 
 ### The connections
 
-**[013](#w013)** builds the same coefficients into a triangle, and its addition
-rule is this theorem read one row at a time: each coefficient in row $n$ is the
-sum of the two coefficients above it in row $n-1$. **[025](#w025)** is
-Vandermonde’s identity, which states that the coefficients of
-$(1+x)^{m}(1+x)^{n}$ are the convolutions of the two rows, and it follows from
-multiplying two expansions of this kind. **[022](#w022)** treats $(1+x)^{n}$ as
-the generating function of a row, so the theorem becomes a rule for
-multiplying generating functions.
+Arranged as a triangle, the same coefficients obey an addition rule: each entry
+is the sum of the two above it, with ones along the edges, so the whole table
+can be built with additions alone, and the row sums are $2^{n}$. Multiplying two
+expansions of this kind gives Vandermonde’s identity — the coefficients of
+$(1+x)^{m}(1+x)^{n}$ are the convolutions of the two rows — and that identity is
+what normalises the hypergeometric distribution in **[149](#w149)**.
+**[022](#w022)** treats $(1+x)^{n}$ as the generating function of a row, so the
+theorem becomes a rule for multiplying generating functions.
 
 ### The reflection
 
@@ -1726,142 +1726,125 @@ for finite $n$, and Newton’s extension to infinite series needs convergence
 arguments that the finite identity does not supply. Confusing the two is how
 the binomial theorem gets credited with results that belong to analysis.
 
-## 013. Pascal’s triangle {#w013}
+## 013. Cantor’s diagonal argument {#w013}
 
 $$
-C(n,k)=C(n-1,k-1)+C(n-1,k)
+\mathbb{N}|<|\mathbb{R}|
 $$
 
 ### The wonder
 
-The triangle is usually drawn as a pyramid, but its rule is local: each entry
-is the sum of the two entries above it, with ones along the edges. From that
-rule alone come the binomial coefficients, the row sums and a family of
-identities that look unrelated until each is read as a count. The interesting
-question is not what the triangle contains but why one addition rule can encode
-so much. The answer is that the rule is a decomposition: every object counted
-by an entry splits into two cases, and the two cases are counted by the entries
-above.
+A list looks complete. Write the natural numbers one after another, and nothing
+is missing: every number has its place, and the list never runs out. Cantor
+asked whether a list could contain every real number. The answer is no, and the
+reason is stranger than any counting argument: the failure is forced, and the
+proof produces the missing number by deliberately disagreeing with every row of
+the proposed list. The move — build the object that refutes the list, one row at
+a time — became a pattern in its own right. The same diagonal turn later appears
+inside the halting problem and Gödel’s incompleteness theorems, where the thing
+being refuted is a list of programs or of provable statements.
 
 ### The expression
 
-The display is a recurrence, not an identity between two closed expressions.
-It defines $C(n,k)$ for $1\le k\le n-1$ from the two entries in the row above,
-and it needs boundary values to start: $C(n,0)=C(n,n)=1$ for every $n\ge0$.
-With those values the rule generates the whole array, row by row, and the array
-is unique because each new entry is determined by earlier ones. Read as a
-statement about binomial coefficients already defined by factorials, it is a
-theorem; read as a construction, it is a definition. The two readings agree
-because the boundary values and the recurrence pin down the same table.
+The displayed inequality compares two completed collections. Two sets have the
+same size when their elements can be paired one to one, with nothing left over
+on either side; the natural numbers and the even numbers have the same size in
+this sense, because $n$ pairs with $2n$. A set is strictly larger than another
+when a pairing is impossible in one direction. The inequality says the real
+numbers cannot be paired with the natural numbers: the reals form a strictly
+larger infinity. It is a statement about completed collections, not about
+processes, and the entry’s job is the argument that establishes it.
 
 ### The meaning
 
-Each entry records a number of selections. The two entries above it correspond
-to a split of those selections into two classes: those that include a
-particular element and those that do not. Adding them is not an algebraic trick
-but a partition of a set into two disjoint parts. That is what makes the
-triangle a tool rather than a decoration: it is a picture of a two-case
-argument, repeated at every scale. A row is the record of that argument for
-sets of a fixed size, and the symmetry of a row records that choosing $k$
-elements is the same as choosing which $n-k$ to leave out.
+The natural numbers set the scale of the smallest infinity. A set is countable
+when its elements can be listed, even if the listing never ends. The integers
+are countable: interleave the negatives with the positives. The rational
+numbers are countable too, by a walk through a grid of fractions that visits
+every pair of integers once. Both surprises go in the same direction: enlarging
+a countable collection in an obvious way keeps it countable. The real numbers
+break the pattern. They cannot be listed at all, so there are at least two
+sizes of infinity, and the first question of set theory is how the scale
+continues above the naturals.
 
 ### The symbols
 
-$n$ is the row index, counted from $0$ in this entry, so row $n$ has $n+1$
-entries. $k$ is the position in the row, from $0$ to $n$, and also the number
-of elements chosen. $C(n,k)$ is the entry, the binomial coefficient equal to
-$n!/(k!(n-k)!)$; the source string uses this notation rather than the two-line
-bracket. The right-hand side uses the row above, so the equation is meaningful
-only for $n\ge1$ and $1\le k\le n-1$; at the edges the boundary values
-$C(n,0)=C(n,n)=1$ apply instead. Some accounts number rows from $1$, which
-shifts every index by one; the values are the same.
+$\mathbb{N}$ is the set of natural numbers. $\mathbb{R}$ is the set of real
+numbers. $|X|$ denotes the cardinality of a set $X$, its size as a completed
+collection. The strict inequality $<$ between cardinalities means an injection
+exists in one direction and none exists in the other.
 
 ### The discovery
 
-Rows of the triangle appear in Chinese, Persian and Indian sources centuries
-before Pascal. The Chinese tradition attributes the earliest surviving account
-to Jia Xian in the eleventh century, known through Yang Hui’s treatise of the
-thirteenth, and Omar Khayyam wrote of the array in Persia in the same period.
-Al-Karaji described the addition rule in Baghdad. Pascal’s contribution was a
-systematic treatise, written in 1654 and published posthumously, which used the
-triangle to organise problems in probability and to run inductive arguments.
-The name “Pascal’s triangle” is a later convention. The priority claims among
-the earlier sources are contested in detail; the dating was checked against the recorded works on 2026-11-27 and is left as stated.
+Georg Cantor established in 1874 that the real numbers cannot be paired with the
+natural numbers; that argument used nested intervals. In 1891 he published the
+shorter diagonal argument given below, which is the form the world remembers.
+The dates and the content of the two papers are recorded in the bibliography,
+with the details still marked unchecked there. The reception of Cantor’s ideas, and the resistance they
+met, are deliberately left out of this entry.
 
 ### The insight
 
-The rule is the two-case split applied to subsets. A $k$-element subset of
-$\{1,\dots,n\}$ either contains $n$ or does not. If it does, the remaining
-$k-1$ elements form a subset of $\{1,\dots,n-1\}$; if it does not, the whole
-subset is a $k$-element subset of $\{1,\dots,n-1\}$. The two classes are
-disjoint and exhaustive, so their sizes add. Every identity the triangle
-satisfies can be traced to a choice of how to split a class of objects. The
-hockey-stick identity, for instance, splits $(k+1)$-element subsets of
-$\{1,\dots,m+1\}$ according to their largest element, and the sum falls out.
+The diagonal move is a way of refuting a claim of the form “this list contains
+everything”. Write the proposed list as a table, one object per row. Build a new
+object by walking the diagonal, choosing the new object’s $n$th component to
+differ from the $n$th component of the $n$th row. The new object disagrees with
+the first row in its first component, the second row in its second, and so on:
+it disagrees with every row, so the list omitted it. One subtlety needs care.
+Some real numbers have two decimal expansions, the famous $0.0999\dots = 0.1000\dots$,
+so the constructed number must avoid the ambiguous digits. Choosing each digit
+from $\{1,8\}$, never $0$ or $9$, keeps the disagreement genuine.
 
 ### The demonstration
 
-Build the first rows. Row $0$ is $1$; row $1$ is $1,1$; row $2$ is $1,2,1$;
-and the rule continues to give row $6$ as $1,6,15,20,15,6,1$. Check one
-interior entry: $C(6,3)=C(5,2)+C(5,3)=10+10=20$. The edges are $1$ because
-there is exactly one empty subset and one full subset in every row.
-
-The factorial formula follows from the recurrence by induction. Assume
-$C(n-1,j)=(n-1)!/(j!(n-1-j)!)$ for every $j$. Then
+Suppose the real numbers between $0$ and $1$ could be listed. The list begins
+somewhere, and it does not matter where:
 
 $$
-C(n,k)=\frac{(n-1)!}{(k-1)!(n-k)!}+\frac{(n-1)!}{k!(n-k-1)!}
-=\frac{(n-1)!\bigl((n-k)+k\bigr)}{k!(n-k)!}=\frac{n!}{k!(n-k)!},
+r_1 = 0.\underline{3}1775\dots, \qquad r_2 = 0.2\underline{0}401\dots, \qquad
+r_3 = 0.59\underline{2}63\dots, \qquad r_4 = 0.884\underline{1}9\dots
 $$
 
-because multiplying the first fraction by $k/k$ and the second by
-$(n-k)/(n-k)$ puts both over the common denominator $k!(n-k)!$. The base case
-$n=0$ is $C(0,0)=1=0!/(0!0!)$. That proves the formula for every entry of the
-triangle, not only the ones checked by hand.
-
-Row sums follow the same way. Each entry of row $n-1$ contributes to two
-entries of row $n$, so the sum doubles at every step, from $1$ at row $0$ to
-$2^{n}$ at row $n$; row $6$ sums to $64$. The hockey-stick identity can be
-checked on the same rows:
+Underline the diagonal digits: $3, 0, 2, 1$. Build $d$ by disagreeing with each
+in turn, choosing $1$ when the diagonal digit is not $1$ and $8$ when it is:
 
 $$
-\sum_{i=3}^{6}C(i,3)=1+4+10+20=35=C(7,4).
+d = 0.1\,1\,1\,8\dots
 $$
 
-The displayed identity is the case $k=3$, $m=6$: subsets of $\{1,\dots,7\}$ of
-size $4$, grouped by their largest element. If the largest element is $i+1$,
-the other three are chosen from $\{1,\dots,i\}$, which gives $C(i,3)$; summing
-over $i=3,\dots,6$ counts every such subset once.
+The first digit of $d$ is not the first digit of $r_1$, the second not the
+second digit of $r_2$, and so on forever, so $d$ differs from every row of the
+list. Yet $d$ is a real number between $0$ and $1$. The list therefore missed
+one, and since the list was arbitrary, no list can contain all of them. A
+pairing with the natural numbers would be exactly such a list, so none exists:
+$|\mathbb{N}|<|\mathbb{R}|$.
 
 ### The significance
 
-The recurrence turns a counting problem into a table lookup, and the table is
-built with additions only. That matters when the numbers are large: an
-algorithm that fills the first $n$ rows uses no factorials and no division, and
-its entries are exact integers at every step. The same rule also generates
-structure that is not numerical. Colour an entry black when it is odd and white
-when it is even, and the triangle shows a jagged approximation to a fractal.
-Row $6$ has four odd entries, row $7$ has eight, and in general row $n$ has
-$2^{s}$ odd entries, where $s$ is the number of ones in the binary expansion
-of $n$.
+The result established that infinity has structure. More important for this
+book is the method. The diagonal move reappears in the logic entries that close
+the computation section: the halting problem builds a machine that disagrees
+with a hypothetical decider’s table of answers, and Gödel builds an arithmetic
+sentence that disagrees with any proposed enumeration of provable truths. The
+proof pattern is the same, and having seen it here with decimals makes the
+later, harder arguments recognisable.
 
 ### The connections
 
-**[012](#w012)** states the binomial theorem, whose coefficients are exactly
-this triangle’s rows; the addition rule here is that theorem read row by row.
-**[002](#w002)** is mathematical induction, which supplies the proof method
-used above: the recurrence is the induction step and the boundary values are
-the base case. **[024](#w024)** counts Catalan numbers, and the Catalan number
-of index $n$ is $C(2n,n)-C(2n,n+1)$, a difference of two adjacent entries in
-row $2n$; for $n=3$ that is $20-15=5$.
+**[006](#w006)** proves infinitude by constructing the object a finite list
+omits; the diagonal is the same gesture against an infinite list.
+**[172](#w172)** turns the diagonal into a machine that refutes any claimed
+halting decider. **[173](#w173)** turns it into an arithmetic sentence that
+refutes any claimed complete system.
 
 ### The reflection
 
-The triangle is not evidence that simple rules always generate complexity. It
-is a case where the rule and the objects being counted have the same shape: an
-addition of two disjoint classes. When a recurrence lacks that interpretation,
-it still generates numbers, but its identities have to be proved some other
-way, and the picture stops being an explanation.
+There is something vertiginous in the argument’s economy. The diagonal number
+is defined by nothing except the list it refutes, and it costs one digit per
+row to show that a completed infinity cannot be squeezed into a sequence. The
+real numbers owe the result to their completeness — the decimals fill in all
+the gaps — and the argument converts that fullness into a weapon against any
+attempt to enumerate them.
 
 ## 014. Fibonacci recurrence {#w014}
 
@@ -3287,7 +3270,7 @@ lattice the Möbius function is $(-1)^{|T\setminus S|}$, and the inversion
 formula becomes inclusion–exclusion. **[022](#w022)** reaches the same numbers
 from the other side, since the count of surjections from an $n$-element set
 onto a $k$-element set is an alternating sum equal to $n!$ times the
-coefficient of $x^n$ in $(e^x-1)^k$. **[013](#w013)** contains the identity
+coefficient of $x^n$ in $(e^x-1)^k$. **[012](#w012)** contains the identity
 that does the work: the alternating sum along row $k$ of Pascal’s triangle is
 zero for every $k\ge 1$.
 
@@ -3436,7 +3419,7 @@ polytope whose vertices are the triangulations of a polygon.
 $C_n=\sum C_iC_{n-1-i}$ is a convolution recurrence, and its solution by
 generating functions is what that entry describes. **[022](#w022)** turns the
 recurrence into the quadratic equation $C(x)=1+xC(x)^2$ and reads the closed
-form off the solution. **[013](#w013)** contains the central binomial
+form off the solution. **[012](#w012)** contains the central binomial
 coefficients $C(2n,n)$ that appear in the formula, and the Catalan number is
 the difference between two neighbouring entries of a single row of that
 triangle.
@@ -3449,157 +3432,115 @@ that counting depends on form rather than on subject matter. Two structures
 share a count when they share a decomposition, and the way to prove that they
 do is to exhibit the bijection, not to observe that the first few terms agree.
 
-## 025. Vandermonde’s identity {#w025}
+## 025. Max-flow/min-cut theorem {#w025}
 
 $$
-C(m+n,r)=\sum C(m,k)C(n,r-k)
+\max\mathrm{flow}=\min\mathrm{cut}
 $$
 
 ### The wonder
 
-Nine people sit on a hiring panel, five of them women and four men, and a
-subcommittee of three can be chosen in eighty-four ways. Count instead by how
-many women are on it: none, one, two or three. The four counts are 4, 30, 40
-and 10, and they add to 84. The two computations are not independent
-calculations that happen to agree; they are one count organised in two ways,
-and the identity recording the agreement is the simplest case of a
-convolution.
-
-The identity says that the binomial coefficients of a sum are the convolution
-of the binomial coefficients of the parts, and that statement survives the
-loss of the counting interpretation. It holds for exponents that are not whole
-numbers, where the committee story no longer applies.
+Water enters a network of pipes at one point and leaves at another, and every
+pipe can carry only so much. Two questions present themselves. The practical
+one: how much water can be pushed through? The sceptical one: however much you
+manage to push, how do you know no cleverer routing would push more? The
+max-flow/min-cut theorem answers both at once. It says the best flow you can
+construct always meets, and equals, an obstruction that forbids anything
+better — a cut across the pipes whose combined capacity matches the flow. The
+certificate arrives at the exact moment the construction cannot continue.
 
 ### The expression
 
-$C(m+n,r)=\sum_k C(m,k)C(n,r-k)$ is an identity between two expressions for
-one integer. The left counts the $r$-element subsets of an $(m+n)$-element
-set. The right counts the same subsets by how many elements come from a
-specified $m$-element part: if $k$ come from that part, then $r-k$ come from
-the other part of size $n$, the two choices are independent, so their counts
-multiply, and the sum adds over $k$.
-
-The source omits the limits. Read literally, $k$ runs over all integers with
-the convention $C(a,b)=0$ when $b<0$ or $b>a$, so only $\max(0,r-n)\le
-k\le\min(m,r)$ contributes. The identity requires $m$, $n$ and $r$ to be
-non-negative integers in this reading; the algebraic version below extends it.
+The displayed equality is a statement about a network: a finite collection of
+junctions joined by one-way pipes with capacities, a source where flow enters
+and a sink where it leaves, flow conserved at every other junction. The maximum
+flow is the largest amount that can leave the source under these rules. A cut
+is a splitting of the junctions into two groups, source on one side, sink on
+the other; its capacity is the sum of the capacities of all pipes crossing from
+the source side to the sink side. The theorem says these two numbers — the
+largest possible flow and the smallest possible cut — are equal.
 
 ### The meaning
 
-Two pictures are useful. The first is a split census: a selection has a
-profile, meaning how many items it takes from each pool, and the identity sums
-over profiles. The second is algebraic and travels further. $C(m,k)$ is the
-coefficient of $x^k$ in $(1+x)^m$, so the right-hand side is the coefficient
-of $x^r$ in $(1+x)^m(1+x)^n$, which is $(1+x)^{m+n}$. Comparing coefficients
-gives the identity without counting anything.
-
-The second picture explains the word convolution. Multiplying two series
-replaces the product of their coefficients by a sum over the ways of splitting
-the index. This identity is the case where both series are powers of the same
-binomial, which is why the answer collapses to a single coefficient.
+The inequality in one direction is nearly obvious. Every drop of flow must
+cross the cut somewhere, so the total flow cannot exceed the cut’s capacity:
+maximum flow is at most minimum cut. The content of the theorem is the other
+direction: the minimum cut is never stricter than it has to be. Some cut is
+saturated exactly by some achievable flow, so the bound is tight. Read as an
+algorithm, the theorem says: push flow along any available path until no path
+remains, and the obstruction you stop against is a proof that you are done.
 
 ### The symbols
 
-$m$ and $n$ are the sizes of the two pools, and $r$ is the size of the
-selection. $k$ is the summation index, the number of items taken from the
-first pool; it is a bound variable, so renaming it changes nothing. $C(a,b)$
-is the binomial coefficient $a!/(b!\,(a-b)!)$, defined as zero outside $0\le
-b\le a$, and $\Sigma$ denotes a finite sum whose limits are supplied by that
-convention.
-
-In the general form the two upper parameters may be complex, and the binomial
-coefficient is then defined by a ratio of gamma functions. The counting
-interpretation is lost in that extension, but the identity is not.
+$f$ is the flow value, the amount leaving the source. $s$ and $t$ are the
+source and the sink. $c(e)$ is the capacity of pipe $e$: the flow through a
+pipe is always between zero and its capacity. A cut is written $(S,T)$ with the
+source in $S$ and the sink in $T$; its capacity is the sum of $c(e)$ over pipes
+crossing from $S$ to $T$.
 
 ### The discovery
 
-The name is a convenience rather than a record. Alexandre-Théophile
-Vandermonde’s 1772 memoir is where the nineteenth century found the identity,
-and his name attached to it. The convolution itself is older, and many
-references call it the Chu–Vandermonde identity after Zhu Shijie’s Siyuan
-yujian of 1303, where the corresponding array appears. Both attributions
-describe a transmission rather than a moment of discovery.
-
-An identity of this kind is not discovered once, because it can be proved in
-several ways and written in several notations; it becomes visible whenever
-someone multiplies two expansions of a binomial and compares coefficients. The
-eponym records which table a later reader happened to be using.
+The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who
+also gave the augmenting-path method below; a closely related analysis
+appeared the same year from Elias, Feinstein and Shannon. The combinatorial
+ancestor is Menger’s theorem of 1927, which says the maximum number of
+edge-disjoint paths between two vertices equals the minimum number of edges
+whose removal separates them. All of these attributions are recorded in the bibliography, with the details
+still marked unchecked there.
 
 ### The insight
 
-The mechanism is that a product of polynomials convolves its coefficient
-sequences. The coefficient of $x^k$ in $(1+x)^m$ records a choice of $k$ items
-from the first pool, and the coefficient of $x^{r-k}$ in $(1+x)^n$ records a
-choice of $r-k$ from the second. Their product records a pair of choices, and
-summing over $k$ collects every pair whose sizes total $r$. Since the product
-is $(1+x)^{m+n}$, the coefficient of $x^r$ is $C(m+n,r)$.
-
-Once the identity is seen as coefficient comparison, extensions follow. The
-exponents need not be integers, since the binomial series $(1+x)^{\alpha}$ is
-defined by its coefficients and the same convolution holds wherever it
-converges. And the identity becomes the model for the convolution theorem: a
-product of generating functions adds the indices.
+An augmenting path is a route from source to sink along which every pipe has
+spare capacity: forward pipes can carry more, and used pipes can be partly
+cancelled. Pushing as much as the path allows increases the flow. When no
+augmenting path exists, consider the set $S$ of junctions reachable from the
+source along pipes with spare capacity. The sink is not in $S$. Every pipe
+crossing from $S$ to its complement is saturated, and every pipe the other way
+carries nothing, otherwise a path would exist. The flow through the cut equals
+the cut’s capacity, and since no flow can exceed any cut, this flow is maximal
+and this cut minimal. Termination and proof arrive together.
 
 ### The demonstration
 
-Take $m=5$, $n=4$ and $r=3$. The four contributing terms are $C(5,0)C(4,3)=4$,
-$C(5,1)C(4,2)=30$, $C(5,2)C(4,1)=40$ and $C(5,3)C(4,0)=10$.
+A small network carries the argument. The source feeds junctions $a$ and $b$;
+$a$ feeds $b$ and the sink; $b$ feeds the sink. Capacities: $s→a$: 3, $s→b$:
+2, $a→b$: 1, $a→t$: 2, $b→t$: 3.
 
-$$
-4+30+40+10=84=C(9,3).
-$$
+Push two units along $s→a→t$, leaving one unit of spare capacity on $s→a$.
+Push one unit along $s→a→b→t$, saturating $s→a$ and using the pipe $a→b$. Push
+two units along $s→b→t$. The total flow is five: two arrive via $a$, three via
+$b$.
 
-Terms outside the range vanish by the convention: $k=4$ would need $C(4,-1)$,
-and $k=-1$ would need $C(5,-1)$, both zero. The same sum appears as the
-coefficient of $x^3$ in $(1+x)^5(1+x)^4=(1+x)^9$, where the right-hand side
-gives $C(9,3)=84$ directly.
-
-The boundary values test the convention rather than the arithmetic. At $r=0$
-the sum has one non-zero term, $C(5,0)C(4,0)=1$, matching $C(9,0)$. At $r=9$
-the only term is $C(5,5)C(4,4)=1$, matching $C(9,9)$. At $r=10$ every term
-vanishes, and $C(9,10)=0$.
-
-Setting $m=1$ gives $C(n+1,r)=C(n,r)+C(n,r-1)$, which is Pascal’s rule for
-building the triangle. The triangle’s additive rule is the smallest case of
-the convolution, not a separate fact about binomial coefficients.
-
-A case small enough to list tests the same arithmetic. With $m=n=2$ and $r=2$
-the sum is $1+4+1=6$, and a four-element set has six two-element subsets.
+Is five the best? The cut with $S=\{s\}$ has capacity $3+2=5$, and every
+flow must cross it. The flow of five meets a cut of five, so no flow can
+exceed five: the construction and the obstruction agree, and the theorem is
+visible in one line of arithmetic.
 
 ### The significance
 
-In probability the identity is what makes the hypergeometric distribution a
-distribution. If a population of $m$ marked and $n$ unmarked items is sampled
-$r$ at a time, the probability of exactly $k$ marked items is
-$C(m,k)C(n,r-k)/C(m+n,r)$, and the identity is precisely the statement that
-these probabilities sum to 1. Sampling without replacement and Fisher’s exact
-test rest on that normalisation.
-
-In algebra the same convolution gives the addition formula for binomial
-series, which is how the identity survives where the committee story fails. In
-the theory of generating functions it is the prototype: the coefficient
-sequence of a product is the convolution of the coefficient sequences, which
-is why multiplying generating functions is the standard way to combine
-independent choices.
+The theorem turned connectivity into an optimisation problem with a built-in
+certificate, and the pattern travelled far. Bipartite matching problems — jobs
+to workers, courses to rooms — become flow problems, and Hall’s theorem on
+matchings is the cut argument specialised. The result also comes with a
+bonus: if all capacities are integers, the augmenting method maintains integer
+flows, so a maximum integer flow exists, a fact with consequences throughout
+combinatorics. In computing, flows route traffic, segment images and schedule
+airlines.
 
 ### The connections
 
-**[012](#w012)** is the theorem that produces the coefficients, since the
-binomial theorem identifies $C(m,k)$ as the coefficient of $x^k$ in $(1+x)^m$,
-and the identity is what comparing coefficients in a product looks like.
-**[013](#w013)** contains the smallest case: putting $m=1$ reduces the
-convolution to Pascal’s rule, so the triangle’s construction is this identity
-with one factor of degree one. **[022](#w022)** develops the general principle
-that a product of generating functions convolves coefficients, of which this
-identity is the cleanest example.
+**[029](#w029)** is the matching version: Hall’s theorem is this certificate
+argument on a bipartite graph. **[101](#w101)** is the same pattern — a
+construction meeting a bound — in the arithmetic of linear programmes. The
+duality the two entries share is one of the book’s recurring structures.
 
 ### The reflection
 
-The identity is usually stated as a fact about choosing subsets, and that
-reading is the least general one. Read as coefficient comparison, it is a
-statement about multiplication, and it holds wherever the binomial coefficient
-can be defined: for negative exponents, for real exponents, for complex ones.
-The committee is an illustration of the algebra rather than its foundation.
+The theorem’s charm is that the algorithm and the proof are the same object.
+The augmenting procedure stops precisely when a saturated cut appears, and the
+cut is the certificate that the procedure did not stop early. Most of
+mathematics separates construction from justification; here they are two
+descriptions of one event.
 
 ## 026. Möbius inversion {#w026}
 
@@ -4333,7 +4274,7 @@ turns out to be stronger than the arithmetic of counting.
 
 **[016](#w016)** states the pigeonhole principle, which is the whole engine of
 the proof: the vertex argument splits $n-1$ edges into two classes and asks
-which class is large. **[013](#w013)** builds Pascal’s triangle by the rule that
+which class is large. **[012](#w012)** builds Pascal’s triangle by the rule that
 each entry is the sum of the two above it, and iterating the Ramsey recurrence
 uses exactly that rule, which is where the binomial bound comes from.
 **[031](#w031)** turns the argument around: a random colouring bounds $R(k,k)$
@@ -4477,8 +4418,8 @@ thresholds all descend from the same move.
 
 **[030](#w030)** states Ramsey’s theorem, whose lower bounds are the method’s
 first triumph: the argument above gives $R(k,k)>2^{k/2}$ where no construction
-does. **[157](#w157)** proves Markov’s inequality, and the first moment argument
-is that inequality applied to a count of bad objects. **[165](#w165)** states
+does. The first moment argument is Markov’s inequality — the one-line bound
+proved in **[158](#w158)** — applied to a count of bad objects. **[165](#w165)** states
 Shannon’s channel-capacity theorem, whose proof chooses a codebook at random and
 is the same argument in a different subject.
 
@@ -9584,7 +9525,8 @@ That makes the identity a dictionary rather than a curiosity. Adding distances o
 the circle corresponds to multiplying positions: walk $x$, then walk $y$, and you
 stand where a single walk of $x+y$ would have put you. Multiplication of complex
 numbers is addition of angles, and the exponential is the map that turns one into
-the other.
+the other. The general multiplication rule, radii and angles together, is
+**[068](#w068)**'s subject.
 
 ### The symbols
 
@@ -9724,10 +9666,11 @@ story about turning. As $x$ increases, $e^{ix}$ walks around the unit circle in
 the complex plane, starting at $1$ and moving anticlockwise. At $x=\pi$ it has
 walked exactly halfway round and arrived at $-1$.
 
-So the identity is not a numerical curiosity. It is a statement that exponential
-growth and rotation are the same operation viewed in different directions: the
-real part of the exponent pushes you outward, the imaginary part carries you
-around.
+So the identity is not a numerical curiosity. Its force is concentration: one
+growth constant, one circle constant, one invented unit and the two identities
+of arithmetic, all in one line, meeting at the moment the walk is halfway
+round. That growth and rotation are two faces of one operation is the lesson of
+**[066](#w066)**; here only the meeting of the five matters.
 
 ### The symbols
 
@@ -9774,7 +9717,8 @@ equation $f'=if$ describes.
 
 Once you see it, the identity is a tautology dressed for a wedding. That is
 precisely why it is worth looking at: the wedding clothes are two thousand years
-of separate mathematics.
+of separate mathematics. The rotation machinery that earns the tautology is
+**[066](#w066)**’s work; on display here is only the guest list.
 
 ### The demonstration
 
@@ -9795,8 +9739,11 @@ of the plane. The picture is a consequence, not an assumption.
 
 ### The significance
 
-Complex exponentials are the working language of oscillation. An alternating
-current is a rotating phasor; a radio signal is a complex exponential; the
+Complex exponentials are the working language of oscillation, but that working
+life belongs to the general formula rather than its special case; **[066](#w066)**
+is where the machinery is put to work. The catalogue that follows is the
+formula’s achievement. An alternating current is a rotating phasor; a radio
+signal is a complex exponential; the
 stationary states of a quantum system evolve by multiplying by $e^{-iEt/\hbar}$.
 Fourier analysis, control theory, signal processing and quantum mechanics all
 become tractable because differentiation acts on $e^{i\omega t}$ by simple
@@ -9837,7 +9784,7 @@ about what happened. Neither form of a complex number makes both operations
 transparent. Written as a distance and an angle, multiplication becomes obvious
 and addition becomes the awkward one. The polar form is the representation that
 chooses multiplication, and the choice is what made the complex numbers useful in
-every subject where things rotate.
+every subject where things rotate — the subjects **[066](#w066)** surveys.
 
 ### The expression
 
@@ -9939,8 +9886,9 @@ $\theta$ is multiplication by $e^{i\theta}$; composing two rotations is
 multiplying two numbers. Phase, the quantity that appears wherever waves superpose,
 is an angle in this sense.
 
-Engineering takes the representation literally. In alternating-current analysis a
-sinusoid is drawn as a rotating vector and specified by its amplitude and phase,
+Engineering takes the representation literally, on the rotation picture **[066](#w066)**
+supplies. In alternating-current analysis a sinusoid is drawn as a rotating
+vector and specified by its amplitude and phase,
 which are $r$ and $\theta$; a filter or amplifier is then described by how it
 changes each of the two across frequencies. The same bookkeeping appears in
 optics, in control theory and in the plotting of any transfer function by
@@ -10003,7 +9951,8 @@ multiplication of angles.
 The other reading is exponential. Since the unit circle is $e^{i\theta}$, the
 theorem is the law of exponents restricted to integer powers,
 $(e^{i\theta})^n=e^{in\theta}$. What looks like a trigonometric identity is the
-group law of the circle written out in sine and cosine.
+the group law of the circle written out in sine and cosine — an exponential
+reading that **[066](#w066)** develops in full.
 
 ### The symbols
 
@@ -10025,7 +9974,8 @@ more developed form, in his *Miscellanea Analytica* of 1730. He used it to expre
 $\cos n\theta$ as a polynomial in $\cos\theta$ and to attack equations of high
 degree, which was the practical business of the period.
 
-Euler’s formula of 1748 absorbed the theorem into a larger statement about
+Euler’s formula of 1748 — **[066](#w066)** — absorbed the theorem into a larger
+statement about
 exponentials, from which it follows in one line. The name “De Moivre’s theorem”
 is a later convention, and the publication history is less tidy than the
 textbook version suggests. The dates in this paragraph are the conventional ones
@@ -10088,7 +10038,9 @@ $16x^5-20x^3+5x$ for $n=5$. These are the Chebyshev polynomials, and because
 they oscillate evenly between $-1$ and $1$ on that interval, truncating their
 series spreads the approximation error evenly instead of piling it up at the ends.
 
-The second harvest is roots. Running the theorem backwards divides an angle by
+The second harvest is roots. Set the target to one and you get **[070](#w070)**'s
+roots of unity; keep the target general and the theorem still delivers. Running
+the theorem backwards divides an angle by
 $n$, which solves $z^n=w$ for every nonzero $w$ and produces $n$ answers rather
 than one. The third is structural: the functions $e^{in\theta}$ for integer $n$
 are the basis of Fourier series, and the theorem is what makes their products
@@ -10150,7 +10102,10 @@ language of geometry it is a regular polygon with a multiplication.
 That double life is the point. Arithmetic modulo $n$ is usually met as a
 combinatorial curiosity about remainders. Here it is a set of points that can be
 added, rotated and drawn, and every fact about one description can be read in the
-other.
+other. The catalogue is complete: a rotation repeats after finitely many steps
+exactly when it turns through a whole-number fraction of a full circle, and
+every such rotation is a power of one of these roots. All the finite rotational
+symmetry in the plane is on display here.
 
 ### The symbols
 
@@ -14741,8 +14696,9 @@ the number of columns. A nonzero determinant is exactly full rank with trivial
 null space, so rank–nullity explains why a zero determinant forces a nonzero
 vector into the kernel.
 
-**[101](#w101)**, Cramer’s rule, turns the determinant into an algorithm: each
-unknown of a square system is a ratio of two determinants.
+An explicit solution formula — each unknown of a square system a ratio of two
+determinants — shows the determinant as an algorithm; practical solving uses
+elimination instead.
 
 **[105](#w105)**, LU decomposition, is how the determinant is computed.
 Elimination gives a triangular matrix, and the determinant is the product of
@@ -14756,165 +14712,111 @@ $n$ rows multiplies it by $2^n$; and enormous entries can give determinant
 zero. It measures one specific thing, the signed volume scale, and every other
 use of it restates that measurement in the language of equations.
 
-## 101. Cramer’s rule {#w101}
+## 101. Linear programming duality {#w101}
 
 $$
-x_{i} = \det A_{i} / \det A
+\max\,c^{\top}x\quad\text{subject to}\quad Ax\le b,\ x\ge 0
 $$
 
 ### The wonder
 
-Gaussian elimination solves a linear system by stages: subtract, substitute,
-repeat, until the answer appears at the end of a chain of choices. Cramer’s
-rule writes the answer down first. Each unknown is a quotient of two
-determinants, with no intermediate variables and no decisions about which row
-to use. The formula is a poor way to compute anything large, and a very good
-way to see what a solution is: a ratio of volumes, and a rational function of
-the data.
+Finding a good answer and knowing no better answer exists are different jobs.
+The first is search: try candidates, keep the best. The second needs a
+certificate: a bound that every possible answer must respect, met by the answer
+in hand. Linear programming duality is the cleanest setting where both jobs
+meet. Every linear optimisation problem carries a companion problem, and any
+feasible answer to the companion produces a bound on the original. When the
+bound is met, the search can stop: optimality has been certified, not merely
+claimed.
 
 ### The expression
 
-Cramer’s rule is a proposition about square systems, not a definition. Let $A$
-be an $n\times n$ matrix with $\det A\neq0$, let $b$ be a column of $n$
-numbers, and let $A_i$ be the matrix obtained from $A$ by replacing column $i$
-with $b$. Then the system $Ax=b$ has exactly one solution, and its $i$-th
-entry is $\det A_i/\det A$.
-
-The condition is $\det A\neq0$, equivalently that the columns of $A$ are
-linearly independent. When it fails the quotient is undefined, and the system
-has either no solution or infinitely many. The rule does not distinguish those
-two cases, and does not pretend to.
+The displayed problem is the primal: choose quantities $x$ to maximise a profit
+$c·x$ subject to resource constraints $Ax≤b$ and non-negativity $x≥0$. The
+dual turns the same data around: choose resource prices $y≥0$ to minimise the
+total price $b·y$ subject to $A^{⊤}y≥c$, the condition that every activity is
+priced above its profit. Weak duality is the one-line fact that any feasible
+$x$ and $y$ satisfy $c·x≤b·y$: every primal candidate is bounded by every dual
+candidate. Strong duality, the theorem, says the two optima are equal whenever
+both problems are feasible and bounded.
 
 ### The meaning
 
-In the plane the rule has an immediate picture. Solving $Ax=b$ means writing
-$b$ in the basis formed by the two columns. Both determinants, $\det A_1$ and
-$\det A$, measure parallelograms on the same base $a_2$: one on $b$ and $a_2$,
-one on $a_1$ and $a_2$. The quotient is therefore a ratio of heights, the
-signed distance of $b$ from the line through $a_2$ divided by that of $a_1$.
-That ratio is exactly the coordinate of $b$ along $a_1$ in the frame formed by
-the two columns.
-
-In higher dimensions the same reading survives. Each quotient compares the
-volume of a parallelepiped with one edge replaced by $b$ to the volume of the
-original. The rule turns a coordinate into a fraction of the total volume.
+Geometrically the feasible region is a polyhedron — the intersection of
+half-spaces — and the objective is a direction; the optimum is reached at a
+vertex. The dual variables price the resources, and the dual constraints say
+the prices make no activity profitable at the margin. The equality of the two
+optima then says: at optimality, resources are priced exactly as much as their
+best use earns. A certificate for the primal optimum is simply a dual solution
+with the same value; verifying it is multiplication, not search.
 
 ### The symbols
 
-$A$ is the $n\times n$ matrix of coefficients, $b$ the column of right-hand
-sides, and $x$ the column of unknowns. $A_i$ is the modified matrix, of the
-same size as $A$, with column $i$ replaced by $b$. The index $i$ runs from $1$
-to $n$, and $x_i$ is the $i$-th entry of $x$.
-
-$\det$ is the determinant, a scalar for each square matrix. The quotient
-$\det A_i/\det A$ lies in the same field as the entries, which may be the
-rationals, the reals, the complex numbers, or a finite field.
+$c$ is the profit vector, one entry per activity. $x$ is the decision vector,
+the amounts chosen. $A$ is the constraint matrix and $b$ the resource limits,
+so $Ax≤b$ says the plan respects every resource. $y$ is the dual vector of
+resource prices. $c·x$ is the objective to maximise; $b·y$ the dual objective
+to minimise.
 
 ### The discovery
 
-The rule is named after Gabriel Cramer, who published it in 1750 in a treatise
-on algebraic curves, where the problem was to pass a curve through prescribed
-points. Priority is not clean. Colin Maclaurin’s Treatise of Algebra,
-published in 1748, contains the rule for two and three unknowns, and the
-general statement is in Cramer’s own appendix, which defines the general
-determinant and states the rule for any number of unknowns (Kosinski 2001).
-
-What the rule did for the subject is easier to defend than the priority.
-Writing the solution as a ratio of determinants made those determinants worth
-studying in their own right, and the expansion of $\det A_i$ along its
-replaced column is the first systematic use of cofactors. These attributions
-were checked against the recorded works on 2026-11-27.
+The subject assembled from several directions. Leonid Kantorovich formulated
+production-planning problems of this form in 1939 in the Soviet Union. George
+Dantzig devised the simplex method in 1947, a vertex-walking algorithm that
+made large instances solvable. John von Neumann recognised the connection with
+game theory and the minimax theorem. Strong duality was established by Gale,
+Kuhn and Tucker in 1951. The Kantorovich and Gale–Kuhn–Tucker attributions are recorded in the
+bibliography, with the details still marked unchecked there.
 
 ### The insight
 
-The mechanism is one line of linear algebra. Suppose $Ax=b$ with
-$\det A\neq0$, and write $b$ in terms of the columns of $A$:
-
-$$
-b=x_1a_1+x_2a_2+\cdots+x_na_n.
-$$
-
-Replace column $i$ of $A$ by this expression. The determinant is linear in
-that column, so $\det A_i$ becomes a sum of $n$ determinants. In every term
-except the $i$-th, two columns coincide and the determinant vanishes. What
-remains is $x_i\det A$, and dividing gives the rule.
-
-That is the whole proof, and it explains the shape of the formula as well as
-its condition. No elimination, no pivots. The rule is multilinearity applied
-to the one column that changes.
-
-The matrix form is the adjugate. Since $A^{-1}=\operatorname{adj}(A)/\det A$,
-the solution is $x=\operatorname{adj}(A)b/\det A$, and the $i$-th entry of
-$\operatorname{adj}(A)b$ is exactly the cofactor expansion of $\det A_i$ along
-column $i$. Cramer’s rule is the inverse formula read one coordinate at a
-time.
+Weak duality is a chain of two safe steps. Since $y≥0$, multiplying each
+constraint of $Ax≤b$ by the matching price and adding gives $y^{⊤}Ax≤y^{⊤}b$.
+Since $x≥0$, multiplying each dual constraint $A^{⊤}y≥c$ by the matching
+quantity and adding gives $c^{⊤}x≤y^{⊤}Ax$. Chained together: $c·x≤b·y$. The
+prices and the quantities are the two halves of one sandwich, and the theorem
+says the sandwich can close.
 
 ### The demonstration
 
-The two by two case is $3x+y=5$ with $2x+4y=6$. The coefficient determinant is
-$3\cdot4-1\cdot2=10$. Replacing the first column by $(5,6)$ gives
-$5\cdot4-1\cdot6=14$, so $x=14/10=7/5$. Replacing the second gives
-$3\cdot6-5\cdot2=8$, so $y=8/10=4/5$. Substitution confirms both:
-$3(7/5)+4/5=25/5=5$ and $2(7/5)+4(4/5)=30/5=6$. The quotient also has the
-geometric reading promised above: $14/10$ is the ratio of the heights of
-$(5,6)$ and $(3,2)$ above the line spanned by $(1,4)$.
+Maximise $3x_1+2x_2$ subject to $x_1+x_2≤4$, $2x_1+x_2≤5$, $x_1,x_2≥0$. The
+feasible region is a quadrilateral with vertices $(0,0)$, $(5/2,0)$, $(0,4)$
+and the crossing point of the two lines, $(1,3)$. The objective takes values
+$0$, $7.5$, $8$ and $9$; the best is $9$ at $(1,3)$.
 
-For a three by three case, let
-
-$$
-A=\begin{pmatrix}2&1&0\\1&3&1\\0&1&2\end{pmatrix},
-\qquad b=\begin{pmatrix}1\\2\\3\end{pmatrix}.
-$$
-
-Expanding $\det A$ along the first row gives $2(6-1)-1(2-0)=8$. The three
-replaced matrices have determinants $4$, $0$ and $12$, so $x=4/8=1/2$, $y=0$,
-$z=12/8=3/2$. Checking the second equation: $1/2+0+3/2=2$, as required. Every
-answer is a ratio of integers, and no fraction appears until the final
-division.
-
-The arithmetic also shows the cost. This system needed four determinants of
-size three. For $n=20$ the rule demands twenty-one determinants of size
-twenty, which by the permutation definition is about $5\times10^{19}$
-multiplications, against roughly $3\times10^{3}$ for elimination. The formula
-is exact and, at that size, useless.
+The dual minimises $4y_1+5y_2$ subject to $y_1+2y_2≥3$, $y_1+y_2≥2$,
+$y_1,y_2≥0$. The candidate $y=(1,1)$ is feasible — both constraints hold with
+equality — and has value $9$. Weak duality says every primal value is at most
+every dual value, so no primal plan can exceed $9$; the plan $(1,3)$ achieves
+$9$. Optimality is certified. The certificate is a price vector, and checking
+it took no search at all.
 
 ### The significance
 
-The rule earns its place as a formula rather than an algorithm. It exhibits
-each unknown as a rational function of the entries with the single denominator
-$\det A$, so the dependence on the data is visible without solving anything:
-the solution varies continuously with the coefficients, and when the entries
-and the right-hand side are integers with $\det A=\pm1$, the solution is
-integral.
-
-Because the derivation uses nothing but a field, the same quotients solve a
-square system modulo a prime, provided the determinant is not zero there.
-Numerically, though, the rule is the wrong instrument: the determinant of a
-large, well-conditioned matrix can be tiny, so the quotient is formed from two
-small numbers and cancels badly, while elimination costs $n^3/3$ operations
-and keeps the error under control.
+Duality gave optimisation its notion of proof. The pattern — a bound that
+witnesses optimality — reappears in the network theorem of **[025](#w025)** and
+in the variational principles of mechanics. The economic reading made dual
+variables into shadow prices, the marginal worth of a resource, and the
+algorithmic reading produced a subject: later methods solved linear programmes
+in time polynomial in the input size. The contrast is instructive: the integer
+version of the same problem, where quantities must be whole numbers, has no
+such certificate, and that absence is one face of the P-versus-NP question.
 
 ### The connections
 
-**[100](#w100)** defines the determinant; Cramer’s rule is that function’s
-multilinearity applied to a single column, written out as a quotient.
-
-**[105](#w105)** is the method that replaced it. Elimination factors $A$ into
-triangular matrices and solves by substitution in $O(n^3)$ operations rather
-than in the factorial time the determinants cost.
-
-**[108](#w108)** explains why the rule is numerically fragile. The singular
-values measure distance from singularity, and the determinant does not:
-singular values $10^{-3}$ and $10^{3}$ give determinant $1$ and a badly
-conditioned system.
+**[097](#w097)** is the computational engine underneath: the simplex method
+pivots like elimination, row by row, at each vertex. **[025](#w025)** carries
+the same construction-meets-certificate pattern on networks. **[199](#w199)** is
+the same idea in a different uniform: a global criterion — one number per path —
+equivalent to local laws.
 
 ### The reflection
 
-Cramer’s rule is worth keeping because it answers a different question from
-elimination. Elimination finds the numbers; the rule says what the numbers
-are, as ratios of volumes and as rational functions of the coefficients. Its
-denominator is the single quantity that decides whether the question has an
-answer at all.
+The word “dual” promises symmetry, and the promise is kept: the dual of the
+dual is the primal. But the real prize is the division of labour. Searching
+explores; dualising certifies. A practitioner who can do only the first never
+knows when to stop; one who can do only the second never starts. Linear
+programming is where the two habits learned to speak to each other.
 
 ## 102. Eigenvalue equation {#w102}
 
@@ -15415,10 +15317,11 @@ kept. The surprising fact about LU decomposition is that the discarded numbers
 are the answer. Collected in the right order they form a second triangular
 matrix, and the two together reconstruct the original.
 
-That reconstruction is what makes repeated solving cheap. A bridge frame
-analysed under a hundred load cases has one stiffness matrix and a hundred
-right-hand sides; factorising once and substituting a hundred times costs a
-fraction of a hundred eliminations.
+That reconstruction is what makes repeated solving cheap. One factorisation
+serves a hundred right-hand sides: the reduction, the costly part, is
+performed once, and each new right-hand side pays only two triangular
+substitutions. Running elimination a hundred times would pay the costly part
+a hundred times.
 
 ### The expression
 
@@ -15530,7 +15433,7 @@ It also exposes structure that a bare matrix hides. Symmetry and positive
 definiteness permit the Cholesky form, which halves the storage and the work.
 Sparsity survives a good ordering of rows and columns, and the fill-in created
 by elimination is the central cost in finite-element software. The
-determinant, the inverse and the rank all fall out of the factors.
+factors are a property of the matrix alone, not of any right-hand side, which is what makes them reusable.
 
 ### The connections
 
@@ -15568,7 +15471,7 @@ changes coordinates without altering lengths; the other records, column by
 column, how much of each column was already available from its predecessors.
 The diagonal entries of that record are distances, so they measure how nearly
 the columns failed to be independent. That is why the factorisation serves
-diagnosis as much as solution.
+diagnosis first, and solving second.
 
 ### The expression
 
@@ -15716,8 +15619,8 @@ The factorisation does not say that a matrix is a rotation followed by a stretch
 in the coordinates it was written in. It says that some length-preserving
 change of basis makes the remaining action triangular, and that this basis can
 be built one column at a time. The triangle records order: which direction came
-first, what was already spanned, how much was genuinely new. A procedure that
-answers that question while solving the system does two jobs with one set of
+first, what was already spanned, how much was genuinely new. That question is the factorisation’s real job; solving systems with the
+same
 numbers.
 
 ## 107. Cholesky decomposition {#w107}
@@ -15917,7 +15820,7 @@ entries lie on the main diagonal.
 A singular value is the amount by which the map stretches one specially chosen
 perpendicular direction. The largest singular value is the greatest stretch applied
 to any unit input vector. A zero singular value records a direction that the map
-sends to zero; the number of nonzero singular values is the rank of the matrix.
+sends to zero; the number of nonzero singular values is the rank of the matrix. The directions are intrinsic to the map: unlike a QR factorisation, nothing in the answer depends on the order in which the columns arrive.
 
 This turns a matrix from a table of coupled coefficients into a geometric machine.
 One orthonormal basis identifies the directions the machine pays attention to.
@@ -15992,7 +15895,7 @@ Keeping the $k$ largest singular values gives a best rank-$k$ approximation in t
 spectral and Frobenius norms and, more generally, in every unitarily invariant
 norm. In plain terms, it retains the directions that carry most of the action and
 discards directions with small effect. That supports image compression, noise
-reduction and the latent-factor models used in data analysis.
+reduction and low-rank latent-factor models.
 
 The decomposition also diagnoses inverse problems. Dividing by a small singular
 value magnifies errors, so a matrix may have an inverse in principle but behave
@@ -16028,7 +15931,8 @@ the cloud is longest, then the longest direction perpendicular to it, and to
 stop when the remaining directions are short. The procedure sounds as though it
 needs a search over all possible directions. It has a closed answer instead:
 the directions are the eigenvectors of the covariance matrix, and the squared
-lengths are its eigenvalues.
+lengths are its eigenvalues. The singular value decomposition of the data
+matrix carries this answer out; it does not ask the question or change it.
 
 ### The expression
 
@@ -22261,7 +22165,7 @@ and both start here.
 
 ### The connections
 
-**[013](#w013)** presents the coefficients as a triangle, which is the
+**[012](#w012)** presents the coefficients as a triangle, which is the
 counting half of the formula. **[150](#w150)** takes the limit with n large
 and p small at fixed np and obtains the Poisson law. **[151](#w151)** takes
 the limit with p fixed and obtains the density de Moivre first saw.
@@ -23364,163 +23268,116 @@ function is replaced by the function of the average. To second order that
 error is half the variance times the curvature, so dispersion is not a
 nuisance term. It is the quantity the inequality measures.
 
-## 157. Markov’s inequality {#w157}
+## 157. Least squares {#w157}
 
 $$
-P(X\ge a) \le E[X]/a
+\hat{\beta}=(A^{\top}A)^{-1}A^{\top}y
 $$
 
 ### The wonder
 
-An insurer knows that the average claim is £400. What can it say about the
-chance of a claim above £4000? With no further information, at most one in
-ten. A single number about the centre of a distribution caps a probability far
-out in the tail. Markov’s inequality is that cap, and it is the strongest
-statement a mean alone can support. The proof takes one line, and the
-looseness of the result is part of its content: every sharper bound must
-assume something the mean does not know.
+Three points almost never lie on a line, yet the line is what we want: data
+arrive scattered, and the model must cut through the scatter. The moment a rule
+is demanded, geometry answers. Least squares chooses the line that minimises
+the sum of squared vertical distances, and the surprise is that this choice is
+a projection: the fitted line passes through the point of the data’s plane
+that lies closest to the observations. Estimation, it turns out, is the
+geometric operation of dropping a perpendicular.
 
 ### The expression
 
-This is an inequality between a tail probability and a ratio of two numbers.
-Three conditions are built in: $X$ is nonnegative, $a$ is positive, and $E[X]$
-is finite. Nothing else is assumed, not independence, not a variance, not
-symmetry.
-
-The inequality is one-sided. It bounds $P(X\ge a)$ from above and says nothing
-about $P(X\le-a)$ unless the variable is nonnegative. When $a\le E[X]$ the
-right side is at least one and the statement is true and empty; the content
-lies in the regime $a>E[X]$.
-
-A strict version replaces the event by $X>a$, and both forms hold. The
-difference is a set of probability zero in the continuous case, and matters
-only for discrete laws.
+The displayed formula is the solution of the minimisation in one compact line.
+The model writes the observations $y$ as a combination of the columns of $A$
+— the candidate directions — with coefficients $β$. Least squares chooses the
+$β$ that minimises the squared length of the residual $y-Aβ$, and when the
+columns of $A$ are independent the unique answer is
+$\hat{β}=(A^{⊤}A)^{-1}A^{⊤}y$. The same requirement written as a linear system
+is the normal equations, $A^{⊤}Aβ=A^{⊤}y$, which say the residual is
+perpendicular to every column of $A$.
 
 ### The meaning
 
-The mean is a weighted average, so if a fraction $p$ of the probability sits
-at or above $a$, the mean is at least $pa$. Rearranged, $p\le\mu/a$. A small
-mean forces a thin tail, not because the tail is directly constrained, but
-because a heavy tail would drag the mean upwards.
-
-The same fact has an integral form. The mean is the area under the tail:
-
-$$
-\mathbb{E}[X]=\int_0^\infty P(X\ge t)\,dt.
-$$
-
-Markov’s inequality says the integrand is at most $\mathbb{E}[X]/t$ at every
-$t$, the sharpest pointwise statement that uses only the integral’s value.
-
-The bound is therefore a constraint on a distribution rather than a summary of
-it. It is tight for a two-point law and loose for almost everything else.
+The geometry is the content. The columns of $A$ span a plane inside the space
+of observations, and the fitted values $A\hat{β}$ are the point of that plane
+closest to $y$: the residual $r=y-A\hat{β}$ is the perpendicular dropped from
+$y$ to the plane. Pythagoras in the observation space then separates the
+variation: the squared length of $y$ is the squared length of the fitted part
+plus the squared length of the residual. “Best” is not an aesthetic judgement;
+it is the shortest distance, and orthogonality is the signature that the
+minimum has been reached.
 
 ### The symbols
 
-$X$ is a nonnegative random variable, so $X\ge0$ for every outcome, and $a$ is
-a positive threshold chosen by the user of the bound. $\mu=E[X]$ is its mean,
-the same quantity written $E[X]$ inside the display. $P$ is probability under
-the law of $X$. The indicator $\mathbf{1}\{X\ge a\}$ is the random variable
-that equals one when the event occurs and zero otherwise, and it is what turns
-an event into something that can be averaged.
+$A$ is the design matrix, one row per observation and one column per candidate
+direction. $y$ is the vector of observations. $β$ is the vector of coefficients
+to be chosen, and $\hat{β}$ the fitted choice. $r=y-A\hat{β}$ is the residual
+vector, what the model leaves unexplained. $A^{⊤}$ is the transpose of $A$, and
+$A^{⊤}Aβ=A^{⊤}y$ the normal equations.
 
 ### The discovery
 
-The bound carries Andrey Markov’s name, and it belongs to the method of
-moments that Chebyshev built and his students extended. Chebyshev’s own
-inequality of 1867 is the special case obtained by applying the argument to
-$(X-\mu)^2$, and a version of the same comparison appears in Bienaymé’s work
-of 1853.
-
-Markov used the inequality in the 1880s and 1890s to push limit theorems
-beyond independent sequences, which is how the general first-moment bound
-acquired his name rather than Chebyshev’s. The same comparison became the
-first tool of the probabilistic method, proving that an object with a required
-property exists when the expected number of failures is below one. These
-attributions are standard and have not been checked against the papers for
-this edition.
+The method has two fathers and a dispute. Adrien-Marie Legendre published it in
+1805 as a method for fitting orbits to observations. Carl Friedrich Gauss had
+used the same principle privately in 1801 to recover the asteroid Ceres from a
+handful of observations, and developed the theory in his 1809 treatise, which
+is recorded in the bibliography. The priority argument between the two men is
+a matter of record and is noted here without adjudication. The claim that
+Gauss used the method in 1801 rests on later accounts and is unverified for
+publication.
 
 ### The insight
 
-The proof is one comparison, valid outcome by outcome:
-
-$$
-a\,\mathbf{1}\{X\ge a\}\le X.
-$$
-
-When $X<a$ the left side is zero; when $X\ge a$ it is $a$, which is at most
-$X$ by the definition of the event. Taking expectations and dividing by $a>0$
-gives the inequality, with no further hypothesis used.
-
-That comparison is also a template. Pick any nonnegative function $g$ whose
-expectation can be computed and any set $A$; then
-$P(X\in A)\le E[g(X)]/\inf_{A}g$. Markov takes $g(x)=x$ on $[a,\infty)$,
-Chebyshev takes $g(x)=(x-\mu)^2$ on the two tails, and Chernoff takes
-$g(x)=e^{tx}$. Each is the same inequality with a different choice of what to
-average.
-
-No bound of this kind can be improved without extra assumptions. A two-point
-distribution attains equality, so any claim that uses only the mean is
-defeated by that distribution.
+Why squares? Squaring is differentiable, which turns “minimise” into “solve
+linear equations”, but the deeper reason is Pythagorean. The residual vector
+decomposes the observation into a fitted part in the model’s plane and an
+unexplained part perpendicular to it, and squared lengths then add: the sum of
+squared residuals is the squared distance from $y$ to the plane. No other
+distance behaves this way. Least squares is the Euclidean geometry of
+estimation.
 
 ### The demonstration
 
-Roll a fair die, so $E[X]=3.5$, and ask for the chance of at least $5$. Markov
-gives $3.5/5=0.7$, while the exact probability is $1/3$. The bound is valid
-and useless.
+Fit $β_0+β_1x$ to the three points $(0,1)$, $(1,2)$, $(2,4)$. The design matrix
+has columns $(1,1,1)$ and $(0,1,2)$; the normal equations are $3β_0+3β_1=7$ and
+$3β_0+5β_1=10$, giving $β_0=5/6$ and $β_1=3/2$. The fitted line is
+$y=5/6+3x/2$, and the residuals are $1/6$, $-1/3$, $1/6$.
 
-An exponential variable of rate one shows how the gap behaves. At $a=2$ the
-exact tail is $e^{-2}=0.1353$ and the bound is $0.5$. At $a=10$ the exact tail
-is $4.54\times10^{-5}$ and the bound is $0.1$. The bound decays like $1/a$
-while the truth decays exponentially, so the ratio is unbounded.
-
-Sharpness is easy to see. Let $X=10$ with probability $0.1$ and $X=0$
-otherwise. Then $E[X]=1$, and $P(X\ge10)=0.1=E[X]/10$ exactly. For any $a>\mu$
-a two-point law attains the bound, so no constant below one can appear.
-
-The integral form can be checked on the same die. Summing the tail
-probabilities over the integers gives $(6+5+4+3+2+1)/6=3.5$, which is the
-mean. The identity explains what the bound sees and what it ignores: it knows
-the area under the tail function, not the shape of the tail.
-
-Extra information improves the bound, but not always. Chebyshev applied to the
-exponential at $a=3$ gives $P(X\ge3)\le P(|X-1|\ge2)\le1/4=0.25$, against
-Markov’s $1/3$ and the true $0.0498$. The optimised Chernoff bound at $a=3$ is
-$3e^{-2}=0.406$, worse than Markov. At $a=10$ the same Chernoff bound is
-$1.23\times10^{-3}$, far better than Markov’s $0.1$. Sharper is a property of
-the regime, not of the method.
+Check the orthogonality. Against the first column:
+$1/6-1/3+1/6=0$. Against the second: $0·(1/6)+1·(-1/3)+2·(1/6)=0$. The residual
+is perpendicular to both directions, so no adjustment of the line can reduce
+the sum of squares — moving the fitted point moves the hypotenuse while the
+perpendicular already connects the two. The minimum sum is $1/36+4/36+1/36
+=1/6$.
 
 ### The significance
 
-The weak law of large numbers is a corollary. Apply Chebyshev, which is Markov
-applied to a square, to the sample mean, and the probability of an error
-larger than $\varepsilon$ falls like $1/n$. That was the first general route
-to the law, and it is still the shortest.
-
-In the analysis of algorithms the bound justifies the phrase “expected running
-time”. If the expectation is $T$, the chance of exceeding $10T$ is at most one
-tenth, whatever the distribution of running times. In the probabilistic method
-the same step proves existence: if the expected number of bad objects is below
-one, some object has none.
-
-Every stronger concentration inequality refines this one. Hoeffding, Azuma and
-Bernstein each add structure — boundedness, independence, a variance proxy —
-and each addition buys faster decay than $1/a$.
+Least squares became the hinge between linear algebra and statistics. When
+errors are modelled as independent and identically distributed, the least
+squares estimator has optimality properties that statistical theory names and
+proves — claims recorded here as standard results, unverified against the
+bibliography. Computationally, the method is a job for the factorisations of
+Part VII: the QR decomposition solves the normal equations stably, and the
+singular value decomposition generalises the formula to matrices of any rank.
+The same minimisation over directions, applied to covariance, is principal
+component analysis. Most of applied mathematics — regression, filtering,
+smoothing — is least squares wearing different clothes.
 
 ### The connections
 
-**[158](#w158)** is Markov applied to $(X-\mu)^2$, which converts a first
-moment into a second and produces the $1/k^2$ tail. **[159](#w159)** is Markov
-applied to $e^{tX}$, which turns a tail into a moment-generating function and
-yields exponential decay. **[152](#w152)** uses the first of these to prove
-the weak law, so the limit theorem rests on this one-line comparison.
+**[106](#w106)** is the stable engine: QR solves the normal equations without
+forming the unstable product. **[109](#w109)** asks the same projection
+question of the data’s own directions of spread. **[151](#w151)** supplies the
+probabilistic setting — Gaussian errors — in which least squares is the
+likelihood maximiser, a standard result recorded without a source here.
 
 ### The reflection
 
-A mean constrains a distribution without describing it. The inequality is
-sharp for exactly one shape, the two-point law, which is why any statement
-about a tail that uses only the mean can be matched, and never beaten, by a
-distribution with all its mass at two points.
+The entry sits between two attitudes to data. The algebraic attitude wants an
+answer that fits; the statistical attitude wants to know how much the answer
+can be trusted. Least squares supplies the first in closed form and hands the
+second its geometry: the residual, perpendicular to everything the model can
+say, is precisely the part of the data the model did not explain, and every
+measure of trust begins by measuring that.
 
 ## 158. Chebyshev’s inequality {#w158}
 
@@ -23658,8 +23515,8 @@ conclusion; the mechanism does not change.
 
 ### The connections
 
-**[157](#w157)** is the parent, and the derivation above is Markov’s inequality
-applied to $(X-\mu)^2$; the two entries differ by one substitution.
+The derivation above is Markov’s inequality — the one-line tail bound a mean
+alone supports — applied to $(X-\mu)^2$; the two bounds differ by one substitution.
 **[152](#w152)** takes this inequality as its standard proof, since the variance
 of a sample mean shrinks like $1/n$ and the bound then tends to zero.
 **[151](#w151)** supplies the contrast that measures the price of universality:
@@ -23816,7 +23673,7 @@ not reach.
 
 ### The connections
 
-**[157](#w157)** supplies the inequality the argument runs on; only the variable
+Markov’s inequality supplies the bound the argument runs on; only the variable
 it is applied to changes. **[153](#w153)** covers the neighbouring regime: the
 central limit theorem describes deviations of order $\sqrt{n}$ and says nothing
 reliable about deviations of order $n$. **[149](#w149)** is the worked case
@@ -24927,7 +24784,8 @@ sample rate merely has to be high enough.
 ### The connections
 
 **[167](#w167)** supplies the frequency picture in which sampling is a
-replication of the spectrum. **[168](#w168)** is the convolution theorem that
+replication of the spectrum, and the convolution theorem of **[167](#w167)** is
+what
 makes the replication exact. **[165](#w165)** uses the same bandwidth $B$ as
 $f_{max}$ here, and counts two independent samples per hertz per second for
 exactly this reason.
@@ -25097,9 +24955,11 @@ formats exploit.
 
 **[166](#w166)** says when the transform can be inverted from samples: a
 signal whose spectrum vanishes above a cutoff is fixed by its values at
-uniformly spaced instants. **[168](#w168)** supplies the property that makes
-the transform useful for systems, since convolution in time becomes
-multiplication in frequency. **[183](#w183)** is the problem that produced the
+uniformly spaced instants. The transform’s signature property is the
+convolution theorem: convolution in time becomes multiplication in frequency,
+so a system that applies one fixed response to every input — a hall, a
+circuit, a lens — acts by multiplication on the spectrum, and filtering
+becomes choosing a curve. **[183](#w183)** is the problem that produced the
 method: heat creeping along a bar, solved by separating variables.
 
 ### The reflection
@@ -25110,159 +24970,118 @@ every frequency, and a signal containing one frequency extends over all time.
 Both descriptions cannot be sharp at once. That trade is a theorem about the
 transform, not a shortcoming of instruments.
 
-## 168. Convolution theorem {#w168}
+## 168. Error-correcting codes {#w168}
 
 $$
-F{f*g}=F{f}F{g}
+d\ge 2t+1
 $$
 
 ### The wonder
 
-Clap once in an empty hall and the microphone records the clap followed by a
-smear of reflections. Speak a sentence in the same hall and every sound in it
-is smeared the same way. The room adds nothing of its own; it applies one
-fixed operation to whatever arrives. Recovering the dry signal looks like an
-un-mixing problem, because each echo overlaps its neighbours.
-
-The convolution theorem says it is not un-mixing at all. Change to frequency
-and the hall’s action collapses to one complex number per frequency. Multiply,
-and the whole smear is accounted for; divide, and it is gone.
+A compact disc survives a scratch, a memory chip survives a flipped bit, a
+spacecraft replies across the solar system through a channel full of noise.
+The common trick is redundancy — but not the naive kind that repeats each bit
+three times. Codes add the redundancy as a pattern of relations, so that a
+damaged message can be corrected rather than merely detected, and the reader
+can perform the whole procedure at a desk: encode a short message, damage one
+of its seven bits, and recover the message by arithmetic. The entry shows how.
 
 ### The expression
 
-The identity relates two operations, not two numbers. Convolution combines two
-functions into a third,
-
-$$
-(f*g)(t)=\int_{-\infty}^{\infty} f(\tau)\,g(t-\tau)\,d\tau,
-$$
-
-and the transform of that combination is the ordinary product of the separate
-transforms,
-
-$$
-\mathcal{F}\{f*g\}(\omega)=\mathcal{F}\{f\}(\omega)\,\mathcal{F}\{g\}(\omega).
-$$
-
-Both statements hold when the two transforms exist, which absolute
-integrability of $f$ and $g$ secures. Constants depend on the convention: with
-$1/2\pi$ on the inverse transform, as in the previous entry, the product
-formula needs no extra factor. Move that constant and a $\sqrt{2\pi}$ appears.
-Nothing else changes.
+The displayed inequality is the condition that makes correction possible.
+The Hamming distance between two binary words is the number of positions in
+which they differ. A code of minimum distance $d$ can correct $t$ errors
+exactly when $d≥2t+1$: balls of radius $t$ around the codewords are then
+disjoint, so a word damaged in at most $t$ places sits closer to its original
+codeword than to any other. Distance is the currency, and the inequality
+prices it.
 
 ### The meaning
 
-Convolution is smear and add. Hold $g$ fixed, reverse it, slide it across $f$,
-and at each offset record the total overlap. The value at $t$ mixes a whole
-neighbourhood of $f$, weighted by $g$. That is why the operation is awkward:
-every output depends on many inputs, and the dependence shifts as $t$ moves.
-
-In frequency the mixing stops. Each frequency passes through unchanged in
-shape, scaled by the complex number $\mathcal{F}\{g\}(\omega)$ and delayed by
-its argument. Frequencies do not exchange energy. A convolution is a diagonal
-operator in the Fourier basis, and the theorem states that diagonality. It is
-the same structure as diagonalising a symmetric matrix, with the exponentials
-playing the part of eigenvectors.
+A code is a subset of the binary words of length $n$; the codewords are the
+messages in encoded form. Correcting means mapping every received word to the
+nearest codeword. The inequality organises this: with $d=3$, single errors are
+correctable but double errors can land a word closer to a different codeword,
+so the decoder would silently decode wrongly. Codes trade length for
+protection — $n$ transmitted symbols carry $k$ message symbols — and the
+theorem of **[165](#w165)** says the trade can be arranged so that reliable
+communication is possible at any rate below capacity. Codes are the
+constructive half of that theorem.
 
 ### The symbols
 
-$f$ and $g$ are the two functions being combined; either may be a signal and
-the other a system’s response. $*$ denotes convolution, not multiplication.
-$\tau$ is the integration variable, a dummy offset, and $t$ is the point at
-which the combined function is evaluated. $\omega$ is angular frequency.
-$\mathcal{F}$ is the transform operator, so $\mathcal{F}\{f\}$ is a function
-of $\omega$ while $f$ is a function of $t$. When $g$ is a system’s response to
-a single impulse it is written $h$, and its transform $H(\omega)$ is the
-transfer function.
+$n$ is the block length and $k$ the number of message symbols, so the code
+uses $n-k$ parity symbols. $d$ is the minimum Hamming distance between distinct
+codewords. $t$ is the number of errors the decoder is guaranteed to correct.
+$⊕$ denotes addition modulo two, the arithmetic of parity. $p_1,p_2,p_3$ are
+parity bits in the worked example.
 
 ### The discovery
 
-The operation is older than its name. Sums of independent random variables
-force it: if $X$ and $Y$ have densities $f$ and $g$, the density of $X+Y$ is
-their convolution. Optics meets it as the blurring of an image by a finite
-aperture, and differential equations meet it as the response to a distributed
-source.
-
-The theorem’s attribution is genuinely unsettled. Versions appear in
-nineteenth-century work on the Laplace and Fourier transforms, and the result
-was rediscovered in probability, in optics and in electrical engineering under
-different names. This paragraph is **unverified for publication**: the works that would name a first publication have not yet been examined, and
-the honest statement is that the result has several independent lineages.
-
-What is not in doubt is the twentieth-century consequence. Once the transform
-could be computed quickly, convolution by multiplication became routine, and
-the theorem moved out of analysis and into equipment.
+Richard Hamming devised the code below at Bell Labs, published in 1950, with
+the explicit goal of building a machine that detects its own errors and
+repairs them. Claude Shannon’s 1948 analysis had already proved reliable
+communication possible in principle; Hamming supplied the first practical
+instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, with the details still
+marked unchecked there.
 
 ### The insight
 
-A complex exponential is an eigenfunction of translation. Shift
-$e^{i\omega t}$ in time and it returns scaled by a constant,
-$e^{-i\omega\tau}$, with its shape intact. A convolution is a weighted sum of
-shifts, so it acts on each exponential by multiplying it by the sum of those
-constants. That sum is exactly $\mathcal{F}\{g\}(\omega)$.
-
-The general statement is worth putting plainly: an operator that commutes with
-translation is a convolution, and every such operator is diagonal in the
-Fourier basis. The theorem is therefore not a trick about integrals. It
-identifies the basis in which a whole class of operators becomes arithmetic.
+The geometry of the cube does the thinking. The binary words of length $n$ are
+the corners of an $n$-dimensional cube, and Hamming distance is steps along
+edges. A code of minimum distance $d$ is a packing of balls of radius
+$(d-1)/2$ at some corners; correction is finding which ball the received word
+landed in. The inequality $d≥2t+1$ is exactly the statement that balls of
+radius $t$ do not overlap. Parity checks are the second idea: each check
+selects a subset of positions and requires their sum mod two to be zero, so the
+codewords form the solution set of linear equations — the linear algebra of
+**[097](#w097)** in miniature, over two elements.
 
 ### The demonstration
 
-Take $f=g=1$ on $[0,1]$ and zero elsewhere. The convolution is the overlap
-length of two unit intervals offset by $t$: it equals $t$ for $0\le t\le1$,
-$2-t$ for $1<t\le2$, and zero outside. The result is a triangle of height 1
-and area 1.
+The Hamming $(7,4)$ code sends four message bits as seven, protecting them
+against any single error. Place the message bits $b_1b_2b_3b_4$ in positions
+$3,5,6,7$ and add three parity bits: $p_1$ covers positions $1,3,5,7$,
+$p_2$ covers $2,3,6,7$, $p_3$ covers $4,5,6,7$, each chosen so its set sums to
+zero mod two.
 
-The transform of one rectangle is $(1-e^{-i\omega})/(i\omega)$, whose modulus
-is $2|\sin(\omega/2)|/\omega$. The theorem predicts that the triangle’s
-transform has modulus $(2\sin(\omega/2)/\omega)^2$ and phase $e^{-i\omega}$.
+Encode the message $1011$. The message bits are $b_1=1,b_2=0,b_3=1,b_4=1$, so
+$p_1=1⊕0⊕1=0$, $p_2=1⊕1⊕1=1$, $p_3=0⊕1⊕1=0$, and the codeword in positions
+$1$–$7$ is $0\,1\,1\,0\,0\,1\,1$.
 
-Check at $\omega=1$. Direct quadrature of the triangle gives $0.4968-0.7736i$,
-with modulus $0.9194$. The product formula reproduces the same complex number
-to within the quadrature error, which is of order $10^{-12}$. At $\omega=\pi$
-the predicted modulus is $(2/\pi)^2\approx0.4053$ and the predicted phase is
-$-1$, so the transform should be real and negative; the direct integral
-returns $-0.4053$ with no imaginary part. Both routes agree.
-
-A second check uses Gaussians. Convolving $e^{-at^2}$ with $e^{-bt^2}$ gives a
-Gaussian whose exponent has $c=ab/(a+b)$. For $a=1$ and $b=2$ this gives
-$c=2/3$. The input variances are $1/(2a)=0.5$ and $1/(2b)=0.25$, and
-$1/(2c)=0.75$ is their sum. The product of the two transforms reproduces the
-transform of the convolved Gaussian exactly, so the theorem is what makes
-variances add.
+Damage position $6$: the received word is $0110001$. Recompute the three sums
+over the received word: the first gives $0⊕1⊕0⊕1=0$, the second
+$1⊕1⊕0⊕1=1$, the third $0⊕0⊕0⊕1=1$. The results, read as the binary number
+$110$, equal $6$: the sum that failed identifies the damaged position. Flip
+position $6$ and the message $1011$ is recovered. One error, three sums,
+message restored.
 
 ### The significance
 
-Linear systems are described this way. A circuit, a lens, a loudspeaker or a
-room responds to an impulse with a fixed $h$, and its response to any input is
-$f*h$. In frequency that response is multiplication by $H(\omega)$, so
-designing a filter means choosing a curve: pass these frequencies, attenuate
-those, shift the phase here. The design happens on paper because of this
-identity.
-
-Probability uses the same identity. Densities of independent sums convolve, so
-their characteristic functions multiply, and the central limit theorem follows
-by expanding the logarithm of that product. Computation uses it too:
-convolving two sequences of length $n$ directly costs $n^2$ steps, while
-transforming, multiplying and inverting costs of order $n\log n$, which is why
-the theorem is applied rather than admired.
+Error-correcting codes run the digital world: memory, disks, compact discs,
+QR codes, satellite links. The linear version shown here generalises along two
+axes — longer codes correct more errors, and codes built over larger alphabets
+use the finite fields of **[122](#w122)** — and the subject became a meeting
+point of algebra, geometry and probability. The deep fact remains the one this
+entry exhibits: distance is what makes correction possible, and redundancy
+spent as pattern rather than repetition buys protection at a price repetition
+cannot match.
 
 ### The connections
 
-**[167](#w167)** defines the transform whose behaviour this identity
-describes. **[169](#w169)** is the algorithm that makes the multiplication
-route cheaper than the direct one, turning a statement about integrals into a
-practical method. **[180](#w180)** uses the same structure for differential
-equations: the response to a source is the convolution of that source with a
-Green’s function, and the transform turns the convolution into division.
+**[165](#w165)** is the ceiling: capacity says how much reliable communication
+is possible, and codes approach it from below. **[122](#w122)** supplies the
+arithmetic of the best codes, whose alphabet is a finite field. **[097](#w097)**
+is the machinery: encoding and syndrome decoding are linear equations over two
+elements.
 
 ### The reflection
 
-The theorem says where a problem is simple, and it says so exactly.
-Convolution is not difficult because the operation is deep; it is difficult
-because time is the wrong coordinate for it. Where the transfer function
-vanishes, the loss is real: multiplying by zero destroys information, and no
-inverse transform can restore what the room never recorded.
+Noise is usually the enemy of structure. Here it is the reason for structure:
+the code adds relations precisely so that damage breaks them in a way that
+names itself. A corrupted codeword is not merely wrong; it is wrong in a
+direction that points at the error, and the arithmetic of parity turns that
+direction into an address.
 
 ## 169. Fast Fourier transform {#w169}
 
@@ -25405,7 +25224,8 @@ the entries are powers of one number.
 
 **[167](#w167)** is the continuous transform whose discrete form this
 algorithm computes, and the same exponential basis is at work in both.
-**[168](#w168)** explains why speed matters beyond the spectrum itself:
+The convolution theorem of **[167](#w167)** explains why speed matters beyond
+the spectrum itself:
 convolution can be done by transforming, multiplying and inverting, which
 turns a quadratic operation into an $n\log n$ one. **[070](#w070)** supplies
 the structure the algorithm exploits, since the roots of unity are the powers
@@ -26802,7 +26622,8 @@ space variable becomes an ordinary one in space.
 The real part is the damping that lets a growing signal be transformed at all,
 which is the difference between the two transforms.
 
-**[168](#w168)** is what makes the transform compositional: convolution in
+The convolution theorem of **[167](#w167)** is what makes the transform
+compositional: convolution in
 time becomes multiplication in $s$, and that identity is the mechanism behind
 transfer functions.
 
@@ -29529,7 +29350,10 @@ the pivot and the floor, and if those small warmings could be added up the sum
 would equal the energy the bob started with.
 
 That is the claim: not that motion persists, but that a quantity computed from
-motion, height, heat and field can be added up and found unchanged. You cannot
+motion, height, heat and field can be added up and found unchanged. The claim
+earns its keep as a shortcut: two states can be compared directly, because
+the total depends only on the state itself and not on the route that joined
+them. You cannot
 point at energy. You can point at a moving mass or a hot wire, compute a
 number for each, and convert between them at fixed rates.
 
@@ -29559,7 +29383,10 @@ The practical use is that the ledger turns a question about mechanism into a
 question about endpoints. A bead on a wire, a steam engine, a discharging
 capacitor: for each, the total is fixed, so the difference between two states
 can be computed without following the path between them. Energy is a scalar
-and depends on where a system is, not how it got there.
+and depends on where a system is, not how it got there. No other conserved
+quantity does this work: momentum fixes a direction and
+angular momentum an axis, but only the energy ledger prices one state
+against another without asking what happened in between.
 
 ### The symbols
 
@@ -29653,7 +29480,8 @@ The statement is exact and nearly empty at once. It says a sum is constant,
 and nothing about which processes occur: a swinging pendulum and a stopped one
 both conserve energy, and no total will tell you which comes next. What it
 does is narrow the possible transitions to those that balance — a constraint
-rather than a prediction.
+rather than a prediction — and to price the final state from the initial one
+without pricing the journey between them.
 
 ## 197. Conservation of momentum {#w197}
 
@@ -29670,7 +29498,8 @@ exactly what it was.
 
 A quantity that survives a collision in which motion is visibly destroyed is
 doing something energy cannot, and the reason is direction: equal and opposite
-changes cancel in the sum, while scalar energy changes subtract. Momentum asks
+changes cancel in the sum, while the scalar total of kinetic energy can only
+shrink in such a crash. Momentum asks
 where the motion is going; energy asks how much there is.
 
 ### The expression
@@ -29812,8 +29641,10 @@ touched her, yet her rotation rate rose from two radians per second to five.
 What changed was the arrangement of her mass around the axis. The quantity
 that stayed fixed while everything else changed is angular momentum.
 
-The same quantity keeps a gyroscope pointing at a star, holds the planets in
-nearly one plane, and lets a falling cat land on its feet with nothing to push
+One conserved vector does both jobs. It fixes how fast a body turns as its
+shape changes, and it fixes the direction its axis must keep: a gyroscope
+points at a star, the planets stay in nearly one plane, and a falling cat
+lands on its feet with nothing to push
 against. The statement is one line long; the difficulty is in believing it.
 
 ### The expression
@@ -29970,7 +29801,8 @@ optics; Maupertuis asked whether matter obeys one of the same kind. The answer
 reorganised mechanics.
 
 The reorganised version is stranger than it looks. The rule selects a whole
-trajectory at once, by a number computed over its entire length, and what
+trajectory at once: one number, computed over the path’s entire length, picks
+out the motion, and what
 comes out is a differential equation describing what happens at each instant.
 A global criterion and a local law turn out to carry the same information.
 
@@ -30137,10 +29969,11 @@ hanging chain, the path of a light ray and the equations of a field, and it
 never mentions a force. The quantity it differentiates is a single function of
 position, velocity and time.
 
-The equation that results is ordinary in form and extraordinary in reach: a
+The equation that results is ordinary in form and extraordinary in reach: one
 differential equation for the path, obtained from a statement about the whole
-path, and the same in every one of those cases. What changes between them is
-only the function that is fed in.
+path, and the same in every one of those cases. The physics enters only
+through the single function that is fed in; the machinery that turns it into
+motion is always the same differentiation.
 
 ### The expression
 
@@ -30301,7 +30134,7 @@ In that space the state of a system is a single point, and its history is a
 curve that never crosses itself. The equations say that the velocity of the
 point is fixed by the slope of one function, and that the resulting flow
 preserves area. Almost everything else in the subject is a consequence of
-those two facts.
+that one structure: a single flow that keeps its level and its area.
 
 ### The expression
 
@@ -30327,10 +30160,12 @@ through each point of phase space passes exactly one trajectory.
 
 The Hamiltonian is a height function over that space, and the flow runs along
 its level sets. That is why the energy is constant without any separate
-argument: the motion is constructed to stay on one level. The further fact
-that the flow preserves area — more generally volume, in higher dimensions —
+argument: the motion is constructed to stay on one level. The same flow
+preserves area — more generally volume, in higher dimensions — and that
 is what lets statistical mechanics count states in a region of phase space and
-trust that the count means something.
+trust that the count means something. One geometric structure, the
+Hamiltonian flow, does both jobs: energy constancy and the counting used by
+statistical mechanics are two readings of the same object.
 
 ### The symbols
 
@@ -30439,7 +30274,8 @@ The equations do not add a force law or a conservation principle. They change
 what the subject is about: from bodies responding to forces to a flow on a
 space with a preserved area. Energy conservation then stops being an extra
 fact about the world and becomes a property of the flow, visible in the level
-sets of a single function.
+sets; the counting that statistical mechanics depends on is a property of the
+same flow, visible in its area preservation.
 
 ## 202. Noether’s theorem {#w202}
 
@@ -30449,11 +30285,13 @@ $$
 
 ### The wonder
 
-Energy, momentum and angular momentum can look like separate entries in a ledger.
-One is associated with motion through time, one with motion through space, and one
-with turning. Noether’s theorem says that their common source is more fundamental:
-the laws of a system do not change when time is shifted, space is shifted or the
-system is rotated. Conservation is the trace left by invariance.
+Energy, momentum and angular momentum can look like three separate facts, each
+announced on its own authority. One belongs to motion through time, one to
+motion through space, and one to turning. Noether’s theorem says there is one
+reason all three hold: the laws of a system do not change when time is
+shifted, space is shifted or the system is rotated. Each refusal to privilege
+a time, a place or a direction leaves a trace, and the trace is the conserved
+quantity.
 
 The statement is not a loose claim that every visual symmetry preserves something.
 It concerns a system described by an action and a continuous family of
@@ -30579,7 +30417,8 @@ quantity can change with them.
 **[199](#w199)** introduces the stationary-action principle that Noether’s theorem
 requires, and **[200](#w200)** gives the Euler–Lagrange equations used in the
 calculation. **[196](#w196)** and **[197](#w197)** are the energy and momentum
-conservation laws explained by time and space translation symmetry.
+conservation laws explained by time and space translation symmetry; rotation
+symmetry supplies the third, angular momentum, by the same argument.
 
 ### The reflection
 
@@ -30772,7 +30611,7 @@ That is the content of Gauss’s law, and it is stranger than the formula
 suggests. A surface integral normally depends on every detail. Here the detail
 cancels exactly, because the field of a point charge falls as
 the inverse square of distance while the area of a patch grows as the square of
-distance. One factor undoes the other, and what survives is a count of sources.
+distance. One factor undoes the other, and what survives is a count of sources. The pair of factors has a single name: solid angle. Seen from the charge, the surface becomes a shape on the sky, and the law is a statement about that shape.
 
 ### The expression
 
@@ -30786,22 +30625,22 @@ the units. The surface may be any closed surface, and the charges may move: the 
 holds generally, not only in electrostatics. A charge lying exactly on the
 surface needs a limiting argument.
 
-By the divergence theorem, the same content can be written locally as
+The divergence theorem turns it into the local law entry 203 opens with,
 $\nabla\cdot E=\rho/\varepsilon_0$, provided the field is differentiable. The
 integral form survives where the differential form is awkward, as at an idealised
 point charge.
 
 ### The meaning
 
-Picture the field as a set of lines leaving positive charge and ending on
-negative charge. Flux counts lines crossing the surface, with a sign for the
+Picture the field as a set of lines; where they begin and end is entry 203’s subject.
+Flux counts lines crossing the surface, with a sign for the
 direction. A closed surface containing no net charge has as many lines leaving
 as entering, so the total is zero. A surface containing a net charge has a
 surplus on one side.
 
 The surface is a detector that answers one question. It does not measure the
 field, the distance to the charge or the shape of the arrangement. It counts the
-net source inside.
+net source inside, and each patch’s contribution is set by the solid angle it subtends.
 
 ### The symbols
 
@@ -30938,7 +30777,7 @@ is the rate at which the magnetic flux through a spanning surface changes, with 
 minus sign.
 
 The flux is $\Phi_B=\int B\cdot dA$ over any surface bounded by the loop. The
-surface is not unique and the answer does not depend on the choice, because
+surface is not unique and the answer does not depend on the choice. Entry 203 states why, with
 $\nabla\cdot B=0$: two spanning surfaces together enclose a volume with zero net
 flux.
 
@@ -31659,6 +31498,10 @@ Large Hadron Collider carries about $7000$ times its rest energy, which puts
 its speed within one part in $10^8$ of $c$: added energy then changes momentum
 rather than speed.
 
+What the map does to clocks and rods is the subject of entry 211. What it
+does to mass is the subject of entry 212, and what it does to energy and
+momentum the subject of entry 213. This entry stops at the map itself.
+
 ### The connections
 
 **[210](#w210)** defines the quantity this transformation preserves: the
@@ -31760,14 +31603,14 @@ this repository, so the dates and the priority need checking.
 
 ### The insight
 
-The interval is logically prior to the transformation. If the speed of light
-is the same in all inertial frames, the light cone through an event is fixed:
-the set of events a signal could reach or leave. A linear coordinate change
-that preserves the cone must preserve the quadratic form that defines it, up
-to an overall factor. The factor is pinned to 1 by requiring the inverse
-change to be a transformation of the same kind.
+The classification works because the quantity behind it never changes. Two
+observers may disagree about every coordinate difference that goes into the
+interval. They cannot disagree about the sign of the result, because the
+result is the same number for both. A question about influence becomes a
+check on that sign, done once in any frame, and no other frame can overturn
+the answer.
 
-So the Lorentz transformations are exactly the linear maps that leave
+In the language of entry 209, the Lorentz transformations are exactly the linear maps that leave
 $c^2t^2-x^2-y^2-z^2$ alone, and the boost formula is a corollary. This is why
 the interval, rather than the boost, survives into general relativity. In
 curved spacetime there is no global inertial frame and no boost formula, but
@@ -31854,8 +31697,9 @@ turn breaks it. When the traveller returns, its reading is the smaller one.
 
 The same motion shortens lengths, and the shortening is not a mechanical
 squeeze. It is what the length of a moving object means once simultaneity
-depends on the frame. Both effects are corollaries of one transformation and
-both are measured daily in particle beams.
+depends on the frame. Both effects are projections of the same interval: the
+clock’s proper time onto the time axis of the measuring frame, and the rod’s
+proper length onto its space axis. Both are measured daily in particle beams.
 
 ### The expression
 
@@ -31917,8 +31761,9 @@ were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 
-Both relations follow from the interval, and neither needs a separate
-argument. For a clock the two events are its own ticks, so in its rest frame
+Neither relation needs a new law. Both follow when entry 210’s interval is
+projected onto the time axis or the space axis of the measuring frame. For
+a clock the two events are its own ticks, so in its rest frame
 $\Delta x=0$ and the interval is $c^2\Delta\tau^2$. In the measuring frame the
 clock moves, so $\Delta x=v\Delta t$, and the same interval is $c^2\Delta
 t^2-v^2\Delta t^2$. Equating the two gives $\Delta\tau=\Delta t/\gamma$.
@@ -32007,7 +31852,8 @@ $9.0\times10^{13}\ \mathrm{J}$ — the output of a gigawatt power station runnin
 for a day. The equation behind that number is not a recipe for conversion. It
 is a statement about inertia: a body’s resistance to acceleration is fixed by
 its total energy content, including the energy locked in its internal
-structure.
+structure. A hot brick is heavier than a cold one, and a nucleus is lighter
+than its separated parts.
 
 The factor $c^2$ is the exchange rate, and it is large because the speed of
 light is large. Nothing in the derivation needs nuclear physics. The result
@@ -32056,9 +31902,9 @@ with the observer and adds nothing that $E$ and $p$ do not carry.
 
 ### The discovery
 
-The equation is a corollary, not a starting point. In June 1905 Einstein
-derived the Lorentz transformation from two postulates. In September he asked
-a narrower question: does the inertia of a body depend on its energy content?
+The equation is a corollary, not a starting point. Einstein had just built
+the kinematics in June 1905; in September he asked a narrower question: does
+the inertia of a body depend on its energy content?
 The argument considered a body emitting two equal pulses in opposite
 directions, and concluded that its mass falls by the emitted energy divided by
 $c^2$.
@@ -32174,7 +32020,8 @@ mass can have.
 It is not a law of motion. It does not say how a particle accelerates or what
 forces act on it. It says that out of two frame-dependent quantities, $E$ and
 $p$, one combination is fixed, and the fixed number is what physics means by
-mass.
+mass. The minus sign in that combination is what lets a massless particle
+carry energy and momentum at all.
 
 ### The expression
 
@@ -32230,7 +32077,7 @@ that construction, and the priority questions around it, were checked against th
 
 ### The insight
 
-The relation is the spacetime interval applied to energy and momentum, not a
+The relation is entry 210’s interval applied to energy and momentum, not a
 separate law. In the rest frame $p=0$, so the invariant must equal
 $E^2/c^2=m^2c^4$. Since $E^2-p^2c^2$ is unchanged by boosts, that value holds
 in every frame. Mass is therefore the invariant length of the four-momentum: a
@@ -35448,11 +35295,10 @@ Society; he was twenty-five when the first appeared. The equation gave the elect
 a spin of one-half and a magnetic moment with $g=2$, neither put in by hand, and it
 gave the hydrogen spectrum its fine structure.
 
-The negative-energy solutions appeared at once and were not welcome. Dirac spent two
-years on them, proposing in 1930 that the filled negative-energy states form a sea
-and that a hole in the sea is a positive particle. Identifying the hole with the
-proton failed on mass grounds, and by 1931 he had predicted a particle with the
-electron’s mass and the opposite charge. The positron was found in 1932. The
+The negative-energy solutions appeared at once and were not welcome. What Dirac
+made of them — the sea of filled states, the false start with the proton, the
+prediction of a new particle, and the confirmation that followed — is the story
+entry 235 tells. The
 publication details above were checked against the recorded works on
 2026-11-27.
 
@@ -35517,10 +35363,9 @@ four-component structure is why the Standard Model’s fermions are organised in
 spinor representations of the Lorentz group, and its gamma matrices appear in every
 calculation of quantum electrodynamics.
 
-It also changed what prediction means in theoretical physics. The equation was not
-fitted to the positron; the positron was inferred from the equation’s structure, and
-the inference was confirmed four years later. That episode became the model for
-trusting a mathematically forced consequence.
+It also changed what prediction means in theoretical physics: the positron was not
+fitted to the equation but forced by it. That episode is the subject of entry 235,
+which tells it in full.
 
 ### The connections
 
@@ -35533,8 +35378,9 @@ energy–momentum relation that the plane-wave solutions satisfy.
 
 The equation is often presented as a triumph of ingenuity. It is better read as a
 constraint. Relativity and a positive probability density leave almost no freedom,
-and the little that remains — the dimension of the gamma matrices, the number of
-components, the sign of the energy — is where the new physics lives.
+and the little that remains is the dimension of the gamma matrices and the number
+of components. The dimension is where the new physics lives; the sign of the
+energy is entry 235’s subject.
 
 ## 235. Antimatter prediction {#w235}
 
@@ -35610,7 +35456,7 @@ The chronology above was checked against the recorded works on 2026-11-27 and st
 
 ### The insight
 
-The mechanism is a symmetry of the spectrum. For a free particle the Hamiltonian is
+The mechanism is a symmetry of the spectrum, inherited from the equation entry 234 built. For a free particle the Hamiltonian is
 $H=\alpha\cdot\mathbf{p}+\beta m$, and $H^2=p^2+m^2$ because the matrices $\alpha$
 and $\beta$ square to one and anticommute with each other. Every eigenvalue of $H$
 therefore satisfies $E^2=p^2+m^2$, and because $H$ has trace zero and dimension
@@ -38847,14 +38693,14 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 | ⇒ | implies | 30 |
 | μ | mu | 29 |
 | ∂ | partial | 26 |
-| Σ | the sum of | 24 |
+| Σ | the sum of | 23 |
 | · | times | 21 |
 | π | pi | 20 |
+| ≥ | is greater than or equal to | 14 |
 | ∫ | the integral of | 14 |
 | ≤ | is less than or equal to | 14 |
 | φ | phi | 14 |
 | Δ | Delta | 13 |
-| ≥ | is greater than or equal to | 13 |
 | ∇ | nabla | 13 |
 | ν | nu | 12 |
 | → | tends to | 11 |
@@ -38865,10 +38711,10 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 | γ | gamma | 9 |
 | √ | the square root of | 9 |
 | × | times | 9 |
+| β | beta | 8 |
 | δ | delta | 8 |
 | λ | lambda | 8 |
 | ρ | rho | 8 |
-| β | beta | 7 |
 | ≡ | is congruent to | 7 |
 | σ | sigma | 7 |
 | Ω | Omega | 6 |
@@ -39018,6 +38864,8 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cajori, Florian, *A History of Mathematical Notations*, 1928.
 - Callen, Herbert; Welton, Theodore, *Irreversibility and generalized noise*, 1951.
 - Cantelli, Francesco Paolo, *Sui confini della probabilità*, 1928.
+- Cantor, Georg, *Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen*, 1874.
+- Cantor, Georg, *Über eine elementare Frage der Mannigfaltigkeitslehre*, 1891.
 - Cao, Huai-Dong; Zhu, Xi-Ping, *A complete proof of the Poincaré and geometrization conjectures -- application of the Hamilton-Perelman theory of the Ricci flow*, 2006.
 - Carathéodory, Constantin, *Untersuchungen über die konformen Abbildungen von festen und veränderlichen Gebieten*, 1912.
 - Cardano, Gerolamo, *Artis magnae, sive de regulis algebraicis liber unus*, 1545.
@@ -39206,6 +39054,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Fisher, Ronald Aylmer, *On the mathematical foundations of theoretical statistics*, 1922.
 - FitzGerald, George Francis, *The Ether and the Earth's Atmosphere*, 1889.
 - Flajolet, Philippe; Sedgewick, Robert, *Analytic Combinatorics*, 2009.
+- Ford, L. R., Jr.; Fulkerson, D. R., *Maximal flow through a network*, 1956.
 - Fourier, Joseph, *Théorie analytique de la chaleur*, 1822.
 - fowler1926, 1926.
 - Francis, John G. F., *The QR transformation, I*, 1961.
@@ -39223,6 +39072,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - frobenius1917, 1917.
 - Fréchet, Maurice, *Sur quelques points du calcul fonctionnel*, 1906.
 - G'elinas, Jacques, *Original proofs of Stirling's series for log(n!)*, 2017.
+- Gale, David; Kuhn, Harold W.; Tucker, Albert W., *Linear programming and the theory of games*, 1951.
 - Gallier, Jean; Xu, Dianna, *A Guide to the Classification Theorem for Compact Surfaces*, 2013.
 - Galois, Évariste, *Mémoire sur les conditions de résolubilité des équations par radicaux*, 1846.
 - Galois, Évariste, *Sur la théorie des nombres*, 1830.
@@ -39274,6 +39124,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Hamilton, William Rowan, *Theory of conjugate functions, or algebraic couples; with a preliminary and elementary essay on algebra as the science of pure time*, 1837.
 - Hamilton, William Rowan, title=Lectures on Quaternions, publisher=Hodges; Smith, address=Dublin, year=1853, note=Four-dimensional quaternion case of what became the Cayley-Hamilton theorem, *Lectures on Quaternions, publisher=Hodges and Smith, address=Dublin, year=1853, note=Four-dimensional quaternion case of what became the Cayley-Hamilton theorem*, 1853.
 - hamilton1835, 1835.
+- Hamming, Richard W., *Error detecting and error correcting codes*, 1950.
 - hanneke2008, 2008.
 - Hardy, G. H.; Ramanujan, S., *Asymptotic formulae in combinatory analysis*, 1918.
 - Harman, Oren, *The Price of Altruism: George Price and the Search for the Origins of Kindness*, 2010.
@@ -39340,6 +39191,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Joule, James Prescott, *On the mechanical equivalent of heat*, 1850.
 - Jönsson, Claus, *Elektroneninterferenzen an mehreren künstlich hergestellten Feinspalten*, 1961.
 - kakutani1941, 1941.
+- Kantorovich, Leonid V., *Mathematical Methods of Organizing and Planning Production*, 1939.
 - Karp, Richard M., *Reducibility among Combinatorial Problems*, 1972.
 - Kasner, Edward; Newman, James, *Mathematics and the Imagination*, 1940.
 - Katz, Victor J., *The History of Stokes' Theorem*, 1979.
@@ -39393,6 +39245,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Lefschetz, Solomon, *Intersections and transformations of complexes and manifolds*, 1926.
 - Legendre, Adrien-Marie, *Essai sur la théorie des nombres*, 1798.
 - Legendre, Adrien-Marie, *Exercices de calcul intégral sur divers ordres de transcendantes et sur les quadratures*, 1811.
+- Legendre, Adrien-Marie, *Nouvelles méthodes pour la détermination des orbites des comètes*, 1805.
 - Legendre, Adrien-Marie, *Recherches d'analyse indéterminée*, 1785.
 - lehninger2017, 2017.
 - Leibniz, Gottfried Wilhelm, *Brevis demonstratio erroris memorabilis Cartesii et aliorum circa legem naturae*, 1686.
@@ -39453,6 +39306,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Meijering, Erik, *A Chronology of Interpolation: From Ancient Astronomy to Modern Signal and Image Processing*, 2002.
 - Menelaus of Alexandria, *Sphaericorum libri tres*, 1758.
 - Menezes, Alfred J.; van Oorschot, Paul C.; Vanstone, Scott A., *Handbook of Applied Cryptography*, 1996.
+- Menger, Karl, *Zur allgemeinen Kurventheorie*, 1927.
 - Mengoli, Pietro, *Novae quadraturae arithmeticae, seu de additione fractionum*, 1650.
 - Mertens, Franz, title=Ein Beitrag zur analytischen Zahlentheorie, journal=Journal fuer die reine und angewandte Mathematik, volume=78, pages=46--62, year=1874, note=Constant 0.2614972128... confirmed via Pollack 2015, *Ein Beitrag zur analytischen Zahlentheorie, journal=Journal fuer die reine und angewandte Mathematik, volume=78, pages=46--62, year=1874, note=Constant 0.2614972128... confirmed via Pollack 2015*, 1874.
 - Merton, Robert, *Theory of rational option pricing*, 1973.

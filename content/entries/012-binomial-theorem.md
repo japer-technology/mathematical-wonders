@@ -37,9 +37,8 @@ symbols:
 connection: "a power of a sum ↔ a count of subsets"
 payoff: "The generalisation to fractional exponents that lets one series compute square roots and define the binomial distribution"
 connections:
-  - '013'
-  - '025'
   - '022'
+  - '149'
 sources: []
 status: editorial-review
 accessibility:
@@ -200,14 +199,14 @@ series of calculus.
 
 ### The connections
 
-**[013](#w013)** builds the same coefficients into a triangle, and its addition
-rule is this theorem read one row at a time: each coefficient in row $n$ is the
-sum of the two coefficients above it in row $n-1$. **[025](#w025)** is
-Vandermonde’s identity, which states that the coefficients of
-$(1+x)^{m}(1+x)^{n}$ are the convolutions of the two rows, and it follows from
-multiplying two expansions of this kind. **[022](#w022)** treats $(1+x)^{n}$ as
-the generating function of a row, so the theorem becomes a rule for
-multiplying generating functions.
+Arranged as a triangle, the same coefficients obey an addition rule: each entry
+is the sum of the two above it, with ones along the edges, so the whole table
+can be built with additions alone, and the row sums are $2^{n}$. Multiplying two
+expansions of this kind gives Vandermonde’s identity — the coefficients of
+$(1+x)^{m}(1+x)^{n}$ are the convolutions of the two rows — and that identity is
+what normalises the hypergeometric distribution in **[149](#w149)**.
+**[022](#w022)** treats $(1+x)^{n}$ as the generating function of a row, so the
+theorem becomes a rule for multiplying generating functions.
 
 ### The reflection
 

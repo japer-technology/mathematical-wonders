@@ -66,7 +66,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1245
   sections:
     - the-wonder
     - the-expression
@@ -102,7 +102,8 @@ optics; Maupertuis asked whether matter obeys one of the same kind. The answer
 reorganised mechanics.
 
 The reorganised version is stranger than it looks. The rule selects a whole
-trajectory at once, by a number computed over its entire length, and what
+trajectory at once: one number, computed over the path’s entire length, picks
+out the motion, and what
 comes out is a differential equation describing what happens at each instant.
 A global criterion and a local law turn out to carry the same information.
 

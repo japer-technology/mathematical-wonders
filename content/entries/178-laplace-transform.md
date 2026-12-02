@@ -53,7 +53,6 @@ connection: "a history over all time ↔ a function of a decay rate"
 payoff: "A change of viewpoint that turns solving linear differential equations into polynomial division and table lookup"
 connections:
   - '167'
-  - '168'
   - '180'
 sources:
 - laplace1812
@@ -241,7 +240,8 @@ space variable becomes an ordinary one in space.
 The real part is the damping that lets a growing signal be transformed at all,
 which is the difference between the two transforms.
 
-**[168](#w168)** is what makes the transform compositional: convolution in
+The convolution theorem of **[167](#w167)** is what makes the transform
+compositional: convolution in
 time becomes multiplication in $s$, and that identity is the mechanism behind
 transfer functions.
 

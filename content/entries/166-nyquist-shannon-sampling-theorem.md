@@ -43,7 +43,6 @@ connection: "a continuous waveform ↔ a finite list of samples"
 payoff: "The exact condition, sampling above twice the highest frequency, under which samples determine the whole waveform"
 connections:
   - '167'
-  - '168'
   - '165'
 sources: []
 status: editorial-review
@@ -215,7 +214,8 @@ sample rate merely has to be high enough.
 ### The connections
 
 **[167](#w167)** supplies the frequency picture in which sampling is a
-replication of the spectrum. **[168](#w168)** is the convolution theorem that
+replication of the spectrum, and the convolution theorem of **[167](#w167)** is
+what
 makes the replication exact. **[165](#w165)** uses the same bandwidth $B$ as
 $f_{max}$ here, and counts two independent samples per hertz per second for
 exactly this reason.

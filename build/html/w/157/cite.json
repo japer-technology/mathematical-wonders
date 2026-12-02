@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "LearningResource",
-  "name": "Markov’s inequality",
+  "name": "Least squares",
   "identifier": "157",
-  "description": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten.",
-  "url": "https://japer.tools/wonders/157-markov-inequality/",
+  "description": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.",
+  "url": "https://japer.tools/wonders/157-least-squares/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {
@@ -17,9 +17,8 @@
     "bookEdition": "First edition",
     "datePublished": "2026"
   },
-  "about": "P(X≥a) ≤ E[X]/a",
+  "about": "Least squares",
   "keywords": [
-    "probability",
     "statistics"
   ]
 }

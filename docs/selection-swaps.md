@@ -156,9 +156,32 @@ critique's caution that max-flow and duality must not be given the same
 proof is respected (max-flow is constructive-against-obstruction; LP duality
 is certificate-against-value).
 
-## Next step
+## Decision (recorded 2026-12-02, author-approved)
 
-For each candidate the author is asked: accept, reject, or defer — and, for
-any accepted swap, which removal, and which mechanics (retire-and-add,
-replace-in-place, or growth). Only after that per-swap approval does any
-entry change.
+All five swaps were accepted with the editor's recommended removals and the
+replace-in-place mechanics: the new wonder takes the displaced entry's slot
+and ID, on the author's explicit instruction, because the book is unpublished
+and no external references exist to break. AGENTS.md records this as the one
+authorised exception to ID permanence.
+
+| New wonder | ID | Replaces | Part |
+|:--|:--|:--|:--|
+| Linear programming duality | 101 | Cramer's rule | VII |
+| Max-flow/min-cut theorem | 025 | Vandermonde's identity | II |
+| Least squares | 157 | Markov's inequality | X |
+| Error-correcting codes | 168 | Convolution theorem | XI |
+| Cantor's diagonal argument | 013 | Pascal's triangle | I |
+
+Content absorbed before removal: Pascal's triangle and Vandermonde's identity
+now live in 012 (with the hypergeometric normalisation pointed at 149);
+Markov's inequality remains as the derivation inside 158 and by name in 031
+and 159; the convolution theorem now lives in 167 and is cited from 166, 169
+and 178; Cramer's determinantal formula is described without a dedicated
+entry inside 100. The displaced entries remain in
+`archive/original-import/256_Mathematical_Wonders.md` and in git history.
+
+Status: implemented and validated. Remaining review debt (recorded in each
+new entry's `editorial.gaps`): mathematical and historical review by the
+author, and bibliography records for the new entries' historical claims
+(keys proposed: cantor1874, cantor1891, ford1956, menger1927, legendre1805,
+hamming1950, and the LP lineage).

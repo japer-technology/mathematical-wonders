@@ -52,7 +52,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1091
+  word_count: 1208
   sections:
   - the-wonder
   - the-expression
@@ -88,7 +88,7 @@ about what happened. Neither form of a complex number makes both operations
 transparent. Written as a distance and an angle, multiplication becomes obvious
 and addition becomes the awkward one. The polar form is the representation that
 chooses multiplication, and the choice is what made the complex numbers useful in
-every subject where things rotate.
+every subject where things rotate — the subjects **[066](#w066)** surveys.
 
 ### The expression
 
@@ -190,8 +190,9 @@ $\theta$ is multiplication by $e^{i\theta}$; composing two rotations is
 multiplying two numbers. Phase, the quantity that appears wherever waves superpose,
 is an angle in this sense.
 
-Engineering takes the representation literally. In alternating-current analysis a
-sinusoid is drawn as a rotating vector and specified by its amplitude and phase,
+Engineering takes the representation literally, on the rotation picture **[066](#w066)**
+supplies. In alternating-current analysis a sinusoid is drawn as a rotating
+vector and specified by its amplitude and phase,
 which are $r$ and $\theta$; a filter or amplifier is then described by how it
 changes each of the two across frequencies. The same bookkeeping appears in
 optics, in control theory and in the plotting of any transfer function by

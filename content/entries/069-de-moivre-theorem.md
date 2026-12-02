@@ -52,7 +52,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1142
+  word_count: 1308
   sections:
   - the-wonder
   - the-expression
@@ -114,7 +114,8 @@ multiplication of angles.
 The other reading is exponential. Since the unit circle is $e^{i\theta}$, the
 theorem is the law of exponents restricted to integer powers,
 $(e^{i\theta})^n=e^{in\theta}$. What looks like a trigonometric identity is the
-group law of the circle written out in sine and cosine.
+the group law of the circle written out in sine and cosine — an exponential
+reading that **[066](#w066)** develops in full.
 
 ### The symbols
 
@@ -136,7 +137,8 @@ more developed form, in his *Miscellanea Analytica* of 1730. He used it to expre
 $\cos n\theta$ as a polynomial in $\cos\theta$ and to attack equations of high
 degree, which was the practical business of the period.
 
-Euler’s formula of 1748 absorbed the theorem into a larger statement about
+Euler’s formula of 1748 — **[066](#w066)** — absorbed the theorem into a larger
+statement about
 exponentials, from which it follows in one line. The name “De Moivre’s theorem”
 is a later convention, and the publication history is less tidy than the
 textbook version suggests. The dates in this paragraph are the conventional ones
@@ -199,7 +201,9 @@ $16x^5-20x^3+5x$ for $n=5$. These are the Chebyshev polynomials, and because
 they oscillate evenly between $-1$ and $1$ on that interval, truncating their
 series spreads the approximation error evenly instead of piling it up at the ends.
 
-The second harvest is roots. Running the theorem backwards divides an angle by
+The second harvest is roots. Set the target to one and you get **[070](#w070)**'s
+roots of unity; keep the target general and the theorem still delivers. Running
+the theorem backwards divides an angle by
 $n$, which solves $z^n=w$ for every nonzero $w$ and produces $n$ answers rather
 than one. The third is structural: the functions $e^{in\theta}$ for integer $n$
 are the basis of Fourier series, and the theorem is what makes their products

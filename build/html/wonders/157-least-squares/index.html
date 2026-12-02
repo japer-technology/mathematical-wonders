@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>157 · Least squares — 256 Mathematical Wonders</title>
+<meta name="description" content="Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.">
+<meta name="author" content="Eric Mourant +AI">
+<link rel="canonical" href="https://japer.tools/wonders/157-least-squares/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+      <a href="../../mw.html">App</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 157 · Part X · Probability &amp; Statistics</p>
+  <h1>Least squares</h1>
+  <p class="entry-date"><time>1805</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>A</mi><mi>⊤</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">\hat{\beta}=(A^{\top}A)^{-1}A^{\top}y</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="A tail beyond a threshold.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<polyline points="10.00,50.50 10.53,47.37 11.07,44.19 11.60,40.99 12.13,37.79 12.67,34.63 13.20,31.54 13.73,28.53 14.27,25.66 14.80,22.94 15.33,20.41 15.87,18.10 16.40,16.03 16.93,14.24 17.47,12.74 18.00,11.55 18.53,10.69 19.07,10.17 19.60,10.00 20.13,10.17 20.67,10.69 21.20,11.55 21.73,12.74 22.27,14.24 22.80,16.03 23.33,18.10 23.87,20.41 24.40,22.94 24.93,25.66 25.47,28.53 26.00,31.54 26.53,34.63 27.07,37.79 27.60,40.99 28.13,44.19 28.67,47.37 29.20,50.50 29.73,53.55 30.27,56.52 30.80,59.38 31.33,62.12 31.87,64.72 32.40,67.18 32.93,69.49 33.47,71.65 34.00,73.65 34.53,75.49 35.07,77.19 35.60,78.73 36.13,80.13 36.67,81.40 37.20,82.53 37.73,83.55 38.27,84.45 38.80,85.24 39.33,85.94 39.87,86.55 40.40,87.09 40.93,87.55 41.47,87.94 42.00,88.28 42.53,88.57 43.07,88.82 43.60,89.03 44.13,89.20 44.67,89.35 45.20,89.47 45.73,89.57 46.27,89.65 46.80,89.72 47.33,89.78 47.87,89.82 48.40,89.86 48.93,89.89 49.47,89.91 50.00,89.93 50.53,89.95 51.07,89.96 51.60,89.97 52.13,89.98 52.67,89.98 53.20,89.99 53.73,89.99 54.27,89.99 54.80,89.99 55.33,90.00 55.87,90.00 56.40,90.00 56.93,90.00 57.47,90.00 58.00,90.00 58.53,90.00 59.07,90.00 59.60,90.00 60.13,90.00 60.67,90.00 61.20,90.00 61.73,90.00 62.27,90.00 62.80,90.00 63.33,90.00 63.87,90.00 64.40,90.00 64.93,90.00 65.47,90.00 66.00,90.00 66.53,90.00 67.07,90.00 67.60,90.00 68.13,90.00 68.67,90.00 69.20,90.00 69.73,90.00 70.27,90.00 70.80,90.00 71.33,90.00 71.87,90.00 72.40,90.00 72.93,90.00 73.47,90.00 74.00,90.00 74.53,90.00 75.07,90.00 75.60,90.00 76.13,90.00 76.67,90.00 77.20,90.00 77.73,90.00 78.27,90.00 78.80,90.00 79.33,90.00 79.87,90.00 80.40,90.00 80.93,90.00 81.47,90.00 82.00,90.00 82.53,90.00 83.07,90.00 83.60,90.00 84.13,90.00 84.67,90.00 85.20,90.00 85.73,90.00 86.27,90.00 86.80,90.00 87.33,90.00 87.87,90.00 88.40,90.00 88.93,90.00 89.47,90.00 90.00,90.00" fill="none"/>
+<line x1="6.00" y1="90.00" x2="94.00" y2="90.00"/>
+  </g>
+</svg>
+    <figcaption>A tail beyond a threshold.</figcaption>
+  </figure>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers. Least squares chooses the line that minimises the sum of squared vertical distances, and the surprise is that this choice is a projection: the fitted line passes through the point of the data’s plane that lies closest to the observations. Estimation, it turns out, is the geometric operation of dropping a perpendicular.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The displayed formula is the solution of the minimisation in one compact line. The model writes the observations <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> as a combination of the columns of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> — the candidate directions — with coefficients <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">β</annotation></semantics></math>. Least squares chooses the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">β</annotation></semantics></math> that minimises the squared length of the residual <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>−</mo><mi>A</mi><mi>β</mi></mrow><annotation encoding="application/x-tex">y-Aβ</annotation></semantics></math>, and when the columns of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> are independent the unique answer is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>β</mi><mo accent="true">̂</mo></mover><mo>=</mo><mo stretchy="false" form="prefix">(</mo><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup><msup><mi>A</mi><mi>⊤</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">\hat{β}=(A^{⊤}A)^{-1}A^{⊤}y</annotation></semantics></math>. The same requirement written as a linear system is the normal equations, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><mi>β</mi><mo>=</mo><msup><mi>A</mi><mi>⊤</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">A^{⊤}Aβ=A^{⊤}y</annotation></semantics></math>, which say the residual is perpendicular to every column of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The geometry is the content. The columns of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> span a plane inside the space of observations, and the fitted values <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mover><mi>β</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">A\hat{β}</annotation></semantics></math> are the point of that plane closest to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>: the residual <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>y</mi><mo>−</mo><mi>A</mi><mover><mi>β</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">r=y-A\hat{β}</annotation></semantics></math> is the perpendicular dropped from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> to the plane. Pythagoras in the observation space then separates the variation: the squared length of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> is the squared length of the fitted part plus the squared length of the residual. “Best” is not an aesthetic judgement; it is the shortest distance, and orthogonality is the signature that the minimum has been reached.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> is the design matrix, one row per observation and one column per candidate direction. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> is the vector of observations. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>β</mi><annotation encoding="application/x-tex">β</annotation></semantics></math> is the vector of coefficients to be chosen, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>β</mi><mo accent="true">̂</mo></mover><annotation encoding="application/x-tex">\hat{β}</annotation></semantics></math> the fitted choice. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>y</mi><mo>−</mo><mi>A</mi><mover><mi>β</mi><mo accent="true">̂</mo></mover></mrow><annotation encoding="application/x-tex">r=y-A\hat{β}</annotation></semantics></math> is the residual vector, what the model leaves unexplained. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>A</mi><mi>⊤</mi></msup><annotation encoding="application/x-tex">A^{⊤}</annotation></semantics></math> is the transpose of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>, and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><mi>β</mi><mo>=</mo><msup><mi>A</mi><mi>⊤</mi></msup><mi>y</mi></mrow><annotation encoding="application/x-tex">A^{⊤}Aβ=A^{⊤}y</annotation></semantics></math> the normal equations.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>The method has two fathers and a dispute. Adrien-Marie Legendre published it in 1805 as a method for fitting orbits to observations. Carl Friedrich Gauss had used the same principle privately in 1801 to recover the asteroid Ceres from a handful of observations, and developed the theory in his 1809 treatise, which is recorded in the bibliography. The priority argument between the two men is a matter of record and is noted here without adjudication. The claim that Gauss used the method in 1801 rests on later accounts and is unverified for publication.</p>
+<h3 id="the-insight">The insight</h3>
+<p>Why squares? Squaring is differentiable, which turns “minimise” into “solve linear equations”, but the deeper reason is Pythagorean. The residual vector decomposes the observation into a fitted part in the model’s plane and an unexplained part perpendicular to it, and squared lengths then add: the sum of squared residuals is the squared distance from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math> to the plane. No other distance behaves this way. Least squares is the Euclidean geometry of estimation.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>Fit <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><mi>x</mi></mrow><annotation encoding="application/x-tex">β_0+β_1x</annotation></semantics></math> to the three points <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,2)</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,4)</annotation></semantics></math>. The design matrix has columns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1,1,1)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,1,2)</annotation></semantics></math>; the normal equations are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><mn>3</mn><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>7</mn></mrow><annotation encoding="application/x-tex">3β_0+3β_1=7</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><mn>5</mn><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">3β_0+5β_1=10</annotation></semantics></math>, giving <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>0</mn></msub><mo>=</mo><mn>5</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">β_0=5/6</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>1</mn></msub><mo>=</mo><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">β_1=3/2</annotation></semantics></math>. The fitted line is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>/</mi><mn>6</mn><mo>+</mo><mn>3</mn><mi>x</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">y=5/6+3x/2</annotation></semantics></math>, and the residuals are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">1/6</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">-1/3</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">1/6</annotation></semantics></math>.</p>
+<p>Check the orthogonality. Against the first column: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>6</mn><mo>−</mo><mn>1</mn><mi>/</mi><mn>3</mn><mo>+</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">1/6-1/3+1/6=0</annotation></semantics></math>. Against the second: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>·</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>1</mn><mo>·</mo><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1</mn><mi>/</mi><mn>3</mn><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>2</mn><mo>·</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>6</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0·(1/6)+1·(-1/3)+2·(1/6)=0</annotation></semantics></math>. The residual is perpendicular to both directions, so no adjustment of the line can reduce the sum of squares — moving the fitted point moves the hypotenuse while the perpendicular already connects the two. The minimum sum is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>36</mn><mo>+</mo><mn>4</mn><mi>/</mi><mn>36</mn><mo>+</mo><mn>1</mn><mi>/</mi><mn>36</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>6</mn></mrow><annotation encoding="application/x-tex">1/36+4/36+1/36
+=1/6</annotation></semantics></math>.</p>
+<h3 id="the-significance">The significance</h3>
+<p>Least squares became the hinge between linear algebra and statistics. When errors are modelled as independent and identically distributed, the least squares estimator has optimality properties that statistical theory names and proves — claims recorded here as standard results, unverified against the bibliography. Computationally, the method is a job for the factorisations of Part VII: the QR decomposition solves the normal equations stably, and the singular value decomposition generalises the formula to matrices of any rank. The same minimisation over directions, applied to covariance, is principal component analysis. Most of applied mathematics — regression, filtering, smoothing — is least squares wearing different clothes.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/w/106/">106</a></strong> is the stable engine: QR solves the normal equations without forming the unstable product. <strong><a href="/w/109/">109</a></strong> asks the same projection question of the data’s own directions of spread. <strong><a href="/w/151/">151</a></strong> supplies the probabilistic setting — Gaussian errors — in which least squares is the likelihood maximiser, a standard result recorded without a source here.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The entry sits between two attitudes to data. The algebraic attitude wants an answer that fits; the statistical attitude wants to know how much the answer can be trusted. Least squares supplies the first in closed form and hands the second its geometry: the residual, perpendicular to everything the model can say, is precisely the part of the data the model did not explain, and every measure of trust begins by measuring that.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>A</code></td><td>the design matrix, one row per observation and one column per candidate direction</td></tr>
+      <tr><td><code>y</code></td><td>the vector of observations</td></tr>
+      <tr><td><code>β</code></td><td>the vector of coefficients to be chosen</td></tr>
+      <tr><td><code>β̂</code></td><td>the fitted coefficients, the least squares solution</td></tr>
+      <tr><td><code>r</code></td><td>the residual vector y minus A beta-hat, what the model leaves unexplained</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Legendre, Adrien-Marie, <em>Nouvelles m{\&#x27;e}thodes pour la d{\&#x27;e}termination des orbites des com{\`e}tes</em>, 1805.</li>
+      <li>Gauss, Carl Friedrich, <em>Theoria motus corporum coelestium in sectionibus conicis solem ambientium</em>, 1809.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/w/106/">106</a> · QR decomposition</li>
+      <li><a href="/w/109/">109</a> · Principal component analysis</li>
+      <li><a href="/w/151/">151</a> · Normal distribution</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/157-least-squares/">https://japer.tools/wonders/157-least-squares/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/156/">← 156 Jensen’s inequality</a><a rel="next" href="/w/158/">158 Chebyshev’s inequality →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
+  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+</footer>
+</body>
+</html>

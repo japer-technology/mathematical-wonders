@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>025 · Max-flow/min-cut theorem — 256 Mathematical Wonders</title>
+<meta name="description" content="Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?">
+<meta name="author" content="Eric Mourant +AI">
+<link rel="canonical" href="https://japer.tools/wonders/025-max-flow-min-cut-theorem/">
+<link rel="stylesheet" href="../../assets/book.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="wordmark" href="../../index.html">256 Mathematical Wonders</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../../index.html">Read</a>
+      <a href="../../catalogue.html">Catalogue</a>
+      <a href="../../timeline/index.html">Timeline</a>
+      <a href="../../people/index.html">People</a>
+      <a href="../../graph/index.html">Graph</a>
+      <a href="../../paths/index.html">Paths</a>
+      <a href="../../mw.html">App</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="book">
+<article class="entry">
+  <p class="entry-number">Wonder 025 · Part II · Algebra, Combinatorics &amp; Discrete Structure</p>
+  <h1>Max-flow/min-cut theorem</h1>
+  <p class="entry-date"><time>1956</time></p>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">max</mi><mo>&#8289;</mo></mrow><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">w</mi></mrow><mo>=</mo><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></mrow><annotation encoding="application/x-tex">\max\mathrm{flow}=\min\mathrm{cut}</annotation></semantics></math></p></div>
+  <figure class="entry-plate">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
+     role="img" aria-label="A choice of four from eight, read as a corner of the grid.">
+  <g stroke="currentColor" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<circle cx="15.00" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="15.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="38.33" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="38.33" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="61.67" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="61.67" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="15.00" cy="85.00" r="2.04" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="38.33" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="61.67" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+<circle cx="85.00" cy="85.00" r="1.32" fill="currentColor" stroke="none" opacity="1.0"/>
+  </g>
+</svg>
+    <figcaption>A choice of four from eight, read as a corner of the grid.</figcaption>
+  </figure>
+  <div class="entry-body">
+<h3 id="the-wonder">The wonder</h3>
+<p>Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through? The sceptical one: however much you manage to push, how do you know no cleverer routing would push more? The max-flow/min-cut theorem answers both at once. It says the best flow you can construct always meets, and equals, an obstruction that forbids anything better — a cut across the pipes whose combined capacity matches the flow. The certificate arrives at the exact moment the construction cannot continue.</p>
+<h3 id="the-expression">The expression</h3>
+<p>The displayed equality is a statement about a network: a finite collection of junctions joined by one-way pipes with capacities, a source where flow enters and a sink where it leaves, flow conserved at every other junction. The maximum flow is the largest amount that can leave the source under these rules. A cut is a splitting of the junctions into two groups, source on one side, sink on the other; its capacity is the sum of the capacities of all pipes crossing from the source side to the sink side. The theorem says these two numbers — the largest possible flow and the smallest possible cut — are equal.</p>
+<h3 id="the-meaning">The meaning</h3>
+<p>The inequality in one direction is nearly obvious. Every drop of flow must cross the cut somewhere, so the total flow cannot exceed the cut’s capacity: maximum flow is at most minimum cut. The content of the theorem is the other direction: the minimum cut is never stricter than it has to be. Some cut is saturated exactly by some achievable flow, so the bound is tight. Read as an algorithm, the theorem says: push flow along any available path until no path remains, and the obstruction you stop against is a proof that you are done.</p>
+<h3 id="the-symbols">The symbols</h3>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> is the flow value, the amount leaving the source. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> are the source and the sink. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(e)</annotation></semantics></math> is the capacity of pipe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>: the flow through a pipe is always between zero and its capacity. A cut is written <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>,</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(S,T)</annotation></semantics></math> with the source in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> and the sink in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>; its capacity is the sum of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(e)</annotation></semantics></math> over pipes crossing from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>.</p>
+<h3 id="the-discovery">The discovery</h3>
+<p>The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who also gave the augmenting-path method below; a closely related analysis appeared the same year from Elias, Feinstein and Shannon. The combinatorial ancestor is Menger’s theorem of 1927, which says the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal separates them. All of these attributions are recorded in the bibliography, with the details still marked unchecked there.</p>
+<h3 id="the-insight">The insight</h3>
+<p>An augmenting path is a route from source to sink along which every pipe has spare capacity: forward pipes can carry more, and used pipes can be partly cancelled. Pushing as much as the path allows increases the flow. When no augmenting path exists, consider the set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> of junctions reachable from the source along pipes with spare capacity. The sink is not in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>. Every pipe crossing from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> to its complement is saturated, and every pipe the other way carries nothing, otherwise a path would exist. The flow through the cut equals the cut’s capacity, and since no flow can exceed any cut, this flow is maximal and this cut minimal. Termination and proof arrive together.</p>
+<h3 id="the-demonstration">The demonstration</h3>
+<p>A small network carries the argument. The source feeds junctions <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> feeds <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> and the sink; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math> feeds the sink. Capacities: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s→a</annotation></semantics></math>: 3, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">s→b</annotation></semantics></math>: 2, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>→</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a→b</annotation></semantics></math>: 1, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>→</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">a→t</annotation></semantics></math>: 2, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>→</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">b→t</annotation></semantics></math>: 3.</p>
+<p>Push two units along <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>a</mi><mo>→</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s→a→t</annotation></semantics></math>, leaving one unit of spare capacity on <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s→a</annotation></semantics></math>. Push one unit along <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>a</mi><mo>→</mo><mi>b</mi><mo>→</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s→a→b→t</annotation></semantics></math>, saturating <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s→a</annotation></semantics></math> and using the pipe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>→</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a→b</annotation></semantics></math>. Push two units along <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>→</mo><mi>b</mi><mo>→</mo><mi>t</mi></mrow><annotation encoding="application/x-tex">s→b→t</annotation></semantics></math>. The total flow is five: two arrive via <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>, three via <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.</p>
+<p>Is five the best? The cut with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>s</mi><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">S=\{s\}</annotation></semantics></math> has capacity <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">3+2=5</annotation></semantics></math>, and every flow must cross it. The flow of five meets a cut of five, so no flow can exceed five: the construction and the obstruction agree, and the theorem is visible in one line of arithmetic.</p>
+<h3 id="the-significance">The significance</h3>
+<p>The theorem turned connectivity into an optimisation problem with a built-in certificate, and the pattern travelled far. Bipartite matching problems — jobs to workers, courses to rooms — become flow problems, and Hall’s theorem on matchings is the cut argument specialised. The result also comes with a bonus: if all capacities are integers, the augmenting method maintains integer flows, so a maximum integer flow exists, a fact with consequences throughout combinatorics. In computing, flows route traffic, segment images and schedule airlines.</p>
+<h3 id="the-connections">The connections</h3>
+<p><strong><a href="/w/029/">029</a></strong> is the matching version: Hall’s theorem is this certificate argument on a bipartite graph. <strong><a href="/w/101/">101</a></strong> is the same pattern — a construction meeting a bound — in the arithmetic of linear programmes. The duality the two entries share is one of the book’s recurring structures.</p>
+<h3 id="the-reflection">The reflection</h3>
+<p>The theorem’s charm is that the algorithm and the proof are the same object. The augmenting procedure stops precisely when a saturated cut appears, and the cut is the certificate that the procedure did not stop early. Most of mathematics separates construction from justification; here they are two descriptions of one event.</p>
+  </div>
+  <section class="entry-symbols">
+    <h2>Symbols at a glance</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Meaning</th></tr></thead>
+      <tbody>
+      <tr><td><code>f</code></td><td>the flow value, the amount leaving the source</td></tr>
+      <tr><td><code>s, t</code></td><td>the source and the sink of the network</td></tr>
+      <tr><td><code>c(e)</code></td><td>the capacity of pipe e; flow through a pipe lies between zero and its capacity</td></tr>
+      <tr><td><code>(S, T)</code></td><td>a cut: the source lies in S, the sink in T; capacity is the sum of capacities crossing from S to T</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="entry-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Ford, L. R., Jr.; Fulkerson, D. R., <em>Maximal flow through a network</em>, 1956.</li>
+      <li>Menger, Karl, <em>Zur allgemeinen Kurventheorie</em>, 1927.</li>
+    </ul>
+  </section>
+  <section class="entry-next">
+    <h2>Connected wonders</h2>
+    <ul>
+      <li><a href="/w/029/">029</a> · Hall’s marriage theorem</li>
+      <li><a href="/w/101/">101</a> · Linear programming duality</li>
+    </ul>
+  </section>
+  <section class="entry-cite">
+    <h2>Cite this entry</h2>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/025-max-flow-min-cut-theorem/">https://japer.tools/wonders/025-max-flow-min-cut-theorem/</a></p>
+  </section>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/024/">← 024 Catalan numbers</a><a rel="next" href="/w/026/">026 Möbius inversion →</a></nav>
+</article>
+</main>
+<footer class="colophon">
+  <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
+  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+</footer>
+</body>
+</html>

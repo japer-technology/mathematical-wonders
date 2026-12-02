@@ -64,7 +64,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1095
+  word_count: 1248
   sections:
     - the-wonder
     - the-expression
@@ -103,7 +103,7 @@ In that space the state of a system is a single point, and its history is a
 curve that never crosses itself. The equations say that the velocity of the
 point is fixed by the slope of one function, and that the resulting flow
 preserves area. Almost everything else in the subject is a consequence of
-those two facts.
+that one structure: a single flow that keeps its level and its area.
 
 ### The expression
 
@@ -129,10 +129,12 @@ through each point of phase space passes exactly one trajectory.
 
 The Hamiltonian is a height function over that space, and the flow runs along
 its level sets. That is why the energy is constant without any separate
-argument: the motion is constructed to stay on one level. The further fact
-that the flow preserves area — more generally volume, in higher dimensions —
+argument: the motion is constructed to stay on one level. The same flow
+preserves area — more generally volume, in higher dimensions — and that
 is what lets statistical mechanics count states in a region of phase space and
-trust that the count means something.
+trust that the count means something. One geometric structure, the
+Hamiltonian flow, does both jobs: energy constancy and the counting used by
+statistical mechanics are two readings of the same object.
 
 ### The symbols
 
@@ -241,4 +243,5 @@ The equations do not add a force law or a conservation principle. They change
 what the subject is about: from bodies responding to forces to a flow on a
 space with a preserved area. Energy conservation then stops being an extra
 fact about the world and becomes a property of the flow, visible in the level
-sets of a single function.
+sets; the counting that statistical mechanics depends on is a property of the
+same flow, visible in its area preservation.

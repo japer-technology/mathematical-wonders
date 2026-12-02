@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1153
+  word_count: 1281
   sections:
     - the-wonder
     - the-expression
@@ -97,8 +97,9 @@ turn breaks it. When the traveller returns, its reading is the smaller one.
 
 The same motion shortens lengths, and the shortening is not a mechanical
 squeeze. It is what the length of a moving object means once simultaneity
-depends on the frame. Both effects are corollaries of one transformation and
-both are measured daily in particle beams.
+depends on the frame. Both effects are projections of the same interval: the
+clock’s proper time onto the time axis of the measuring frame, and the rod’s
+proper length onto its space axis. Both are measured daily in particle beams.
 
 ### The expression
 
@@ -160,8 +161,9 @@ were checked against the recorded works on 2026-11-27 and stand.
 
 ### The insight
 
-Both relations follow from the interval, and neither needs a separate
-argument. For a clock the two events are its own ticks, so in its rest frame
+Neither relation needs a new law. Both follow when entry 210’s interval is
+projected onto the time axis or the space axis of the measuring frame. For
+a clock the two events are its own ticks, so in its rest frame
 $\Delta x=0$ and the interval is $c^2\Delta\tau^2$. In the measuring frame the
 clock moves, so $\Delta x=v\Delta t$, and the same interval is $c^2\Delta
 t^2-v^2\Delta t^2$. Equating the two gives $\Delta\tau=\Delta t/\gamma$.

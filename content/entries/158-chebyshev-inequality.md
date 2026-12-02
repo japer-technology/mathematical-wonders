@@ -38,7 +38,6 @@ symbols:
 connection: "variance ↔ a distribution-free ceiling on tail probability"
 payoff: "A distribution-free ceiling on tail probabilities using variance alone, valid for every variable with one"
 connections:
-  - '157'
   - '152'
   - '151'
 sources: []
@@ -209,8 +208,8 @@ conclusion; the mechanism does not change.
 
 ### The connections
 
-**[157](#w157)** is the parent, and the derivation above is Markov’s inequality
-applied to $(X-\mu)^2$; the two entries differ by one substitution.
+The derivation above is Markov’s inequality — the one-line tail bound a mean
+alone supports — applied to $(X-\mu)^2$; the two bounds differ by one substitution.
 **[152](#w152)** takes this inequality as its standard proof, since the variance
 of a sample mean shrinks like $1/n$ and the bound then tends to zero.
 **[151](#w151)** supplies the contrast that measures the price of universality:

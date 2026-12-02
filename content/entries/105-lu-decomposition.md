@@ -67,7 +67,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1013
+  word_count: 1156
   sections:
     - the-wonder
     - the-expression
@@ -100,10 +100,11 @@ kept. The surprising fact about LU decomposition is that the discarded numbers
 are the answer. Collected in the right order they form a second triangular
 matrix, and the two together reconstruct the original.
 
-That reconstruction is what makes repeated solving cheap. A bridge frame
-analysed under a hundred load cases has one stiffness matrix and a hundred
-right-hand sides; factorising once and substituting a hundred times costs a
-fraction of a hundred eliminations.
+That reconstruction is what makes repeated solving cheap. One factorisation
+serves a hundred right-hand sides: the reduction, the costly part, is
+performed once, and each new right-hand side pays only two triangular
+substitutions. Running elimination a hundred times would pay the costly part
+a hundred times.
 
 ### The expression
 
@@ -215,7 +216,7 @@ It also exposes structure that a bare matrix hides. Symmetry and positive
 definiteness permit the Cholesky form, which halves the storage and the work.
 Sparsity survives a good ordering of rows and columns, and the fill-in created
 by elimination is the central cost in finite-element software. The
-determinant, the inverse and the rank all fall out of the factors.
+factors are a property of the matrix alone, not of any right-hand side, which is what makes them reusable.
 
 ### The connections
 

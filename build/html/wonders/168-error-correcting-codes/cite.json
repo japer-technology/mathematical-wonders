@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Error-correcting codes",
+  "identifier": "168",
+  "description": "A compact disc survives a scratch, a memory chip survives a flipped bit, a spacecraft replies across the solar system through a channel full of noise.",
+  "url": "https://japer.tools/wonders/168-error-correcting-codes/",
+  "inLanguage": "en-AU",
+  "learningResourceType": "entry",
+  "isPartOf": {
+    "@type": "Book",
+    "name": "256 Mathematical Wonders",
+    "author": {
+      "@type": "Person",
+      "name": "Eric Mourant +AI"
+    },
+    "bookEdition": "First edition",
+    "datePublished": "2026"
+  },
+  "about": "Error-correcting codes",
+  "keywords": [
+    "information",
+    "computation"
+  ]
+}

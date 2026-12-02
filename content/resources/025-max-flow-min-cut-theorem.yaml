@@ -1,0 +1,58 @@
+schema_version: 1
+id: '025'
+slug: max-flow-min-cut-theorem
+tier: generated
+provenance: authored
+reviewed: '2026-12-02'
+chronology:
+  first: 1927
+  last: 1956
+  precision: year
+  display: '1956'
+  status: attributed
+  basis: ford1956
+people:
+- name: L. R. Ford, Jr and D. R. Fulkerson
+  role: author
+  work: Maximal flow through a network (1956)
+  basis: ford1956
+- name: Karl Menger
+  role: independent
+  work: Zur allgemeinen Kurventheorie (1927)
+  basis: menger1927
+claims:
+- id: c1
+  text: the maximum flow value equals the minimum cut capacity in a network with a
+    source and a sink
+  kind: theorem
+  scope: finite networks; integral capacities give integral maximum flows
+  basis: unverified
+  status: attested
+- id: c2
+  text: when no augmenting path exists, the reachable set forms a cut whose capacity
+    equals the current flow
+  kind: proof-sketch
+  scope: the termination certificate of the augmenting-path method
+  basis: unverified
+  status: attested
+- id: c3
+  text: the theorem was published by Ford and Fulkerson in 1956, with a related analysis
+    the same year by Elias, Feinstein and Shannon
+  kind: empirical
+  scope: attribution recorded from secondary accounts
+  basis: ford1956
+  status: attested
+- id: c4
+  text: Hall's marriage theorem is the bipartite specialisation of the cut argument
+  kind: theorem
+  scope: matchings as flows in a bipartite network
+  basis: unverified
+  status: attested
+facets:
+  themes:
+  - combinatorics
+  - discrete-mathematics
+  difficulty: 3
+  prerequisites: []
+  open_problem: false
+licence: text-default

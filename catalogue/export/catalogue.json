@@ -1443,9 +1443,8 @@
         }
       ],
       "connections": [
-        "013",
-        "025",
-        "022"
+        "022",
+        "149"
       ],
       "sources": [],
       "status": "editorial-review",
@@ -1498,8 +1497,8 @@
     },
     {
       "id": "013",
-      "slug": "pascal-triangle",
-      "title": "Pascal’s triangle",
+      "slug": "cantor-diagonal-argument",
+      "title": "Cantor’s diagonal argument",
       "part": {
         "numeral": "I",
         "slug": "numbers-foundations",
@@ -1507,68 +1506,68 @@
       },
       "discipline": "foundations of mathematics",
       "themes": [
-        "numbers",
         "proof",
         "infinity"
       ],
       "expression": {
         "kind": "math",
-        "latex": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
-        "source": "C(n,k)=C(n-1,k-1)+C(n-1,k)",
+        "latex": "\\mathbb{N}|<|\\mathbb{R}|",
+        "source": null,
         "confidence": "high",
-        "notes": []
+        "notes": [
+          "authored display; this entry replaces the wonder formerly at this ID under the author-approved selection swap recorded in docs/selection-swaps.md (2026-12-02); no imported source string exists"
+        ]
       },
       "symbols": [
         {
-          "symbol": "n",
-          "meaning": "the row index, counted from 0, so that row n has n+1 entries",
+          "symbol": "ℕ",
+          "meaning": "the set of natural numbers",
           "status": "unverified"
         },
         {
-          "symbol": "k",
-          "meaning": "the position in the row, from 0 to n, and the number of elements chosen",
+          "symbol": "ℝ",
+          "meaning": "the set of real numbers",
           "status": "unverified"
         },
         {
-          "symbol": "C(n,k)",
-          "meaning": "the entry in row n at position k, the binomial coefficient n!/(k!(n−k)!)",
+          "symbol": "|X|",
+          "meaning": "the cardinality of a set X, its size as a completed collection",
           "status": "unverified"
         },
         {
-          "symbol": "C(n−1,k−1), C(n−1,k)",
-          "meaning": "the two adjacent entries in the row above, whose sum gives C(n,k)",
+          "symbol": "<",
+          "meaning": "strictly smaller cardinality: an injection exists one way and none the other",
           "status": "unverified"
         },
         {
-          "symbol": "C(n,0), C(n,n)",
-          "meaning": "the boundary values along the edges, both equal to 1",
+          "symbol": "d",
+          "meaning": "the constructed diagonal number",
           "status": "unverified"
         }
       ],
       "connections": [
-        "012",
-        "002",
-        "024"
+        "006",
+        "172",
+        "173"
       ],
-      "sources": [],
+      "sources": [
+        "cantor1874",
+        "cantor1891"
+      ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "C of n and k equals C of n minus one and k minus one, plus C of n minus one and k, for every n at least one and every k between one and n minus one.",
+        "spoken": "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers.",
         "equations": [
           {
-            "alt": "C of n and k equals n minus one factorial divided by k minus one factorial times n minus k factorial, plus n minus one factorial divided by k factorial times n minus k minus one factorial, which equals n factorial divided by k factorial times n minus k factorial.",
-            "note": "the induction step proving the factorial formula"
-          },
-          {
-            "alt": "The sum of C of i and three, for i from three to six, equals one plus four plus ten plus twenty, which equals thirty-five, and that is C of seven and four.",
-            "note": "the hockey-stick identity checked on rows 3 to 6"
+            "alt": "A decimal number whose nth digit is chosen to differ from the nth digit of the nth row of the table, so that the number differs from every row.",
+            "note": "the diagonal construction"
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1117,
+        "word_count": 978,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1582,7 +1581,9 @@
           "the-reflection"
         ],
         "gaps": [
-          "the Jia Xian and Yang Hui attributions now rest on martzloff1997, and the Khayyam attribution rests on secondary accounts; the bib needs a khayyam1070 key",
+          "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
+          "mathematical review by the author not yet recorded",
+          "the historical account is recorded in the bibliography (cantor1874, cantor1891) with details unchecked; a claim-by-claim check against the printed texts is still required",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -1592,10 +1593,10 @@
         ],
         "review_confirmed": []
       },
-      "summary": "The triangle is usually drawn as a pyramid, but its rule is local: each entry is the sum of the two entries above it, with ones along the edges.",
-      "connection": "an addition rule ↔ a table of binomial coefficients",
-      "payoff": "The two-case splitting perspective that derives every identity in the triangle from one decomposition principle",
-      "path": "content/entries/013-pascal-triangle.md"
+      "summary": "A list looks complete. Write the natural numbers one after another, and nothing is missing: every number has its place, and the list never runs out. Cantor asked whether a list could contain every real number.",
+      "connection": "any proposed list of real numbers ↔ a real number the list omits",
+      "payoff": "The diagonal move itself: a table that claims to list everything is shown to miss a row built against it",
+      "path": "content/entries/013-cantor-diagonal-argument.md"
     },
     {
       "id": "014",
@@ -2611,7 +2612,7 @@
         }
       ],
       "connections": [
-        "013",
+        "012",
         "022",
         "026"
       ],
@@ -2709,7 +2710,7 @@
         }
       ],
       "connections": [
-        "013",
+        "012",
         "021",
         "022"
       ],
@@ -2764,8 +2765,8 @@
     },
     {
       "id": "025",
-      "slug": "vandermonde-identity",
-      "title": "Vandermonde’s identity",
+      "slug": "max-flow-min-cut-theorem",
+      "title": "Max-flow/min-cut theorem",
       "part": {
         "numeral": "II",
         "slug": "algebra-combinatorics",
@@ -2773,66 +2774,62 @@
       },
       "discipline": "algebra and combinatorics",
       "themes": [
-        "algebra",
         "combinatorics",
         "discrete-mathematics"
       ],
       "expression": {
         "kind": "math",
-        "latex": "C(m+n,r)=\\sum C(m,k)C(n,r-k)",
-        "source": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
-        "confidence": "medium",
+        "latex": "\\max\\mathrm{flow}=\\min\\mathrm{cut}",
+        "source": null,
+        "confidence": "high",
         "notes": [
-          "capital sigma/pi read as an operator; confirm it is not a named matrix"
+          "authored display; this entry replaces the wonder formerly at this ID under the author-approved selection swap recorded in docs/selection-swaps.md (2026-12-02); no imported source string exists"
         ]
       },
       "symbols": [
         {
-          "symbol": "m, n",
-          "meaning": "the sizes of the two pools being chosen from",
+          "symbol": "f",
+          "meaning": "the flow value, the amount leaving the source",
           "status": "unverified"
         },
         {
-          "symbol": "r",
-          "meaning": "the size of the selection",
+          "symbol": "s, t",
+          "meaning": "the source and the sink of the network",
           "status": "unverified"
         },
         {
-          "symbol": "k",
-          "meaning": "the summation index: the number of items taken from the first pool",
+          "symbol": "c(e)",
+          "meaning": "the capacity of pipe e; flow through a pipe lies between zero and its capacity",
           "status": "unverified"
         },
         {
-          "symbol": "C(a,b)",
-          "meaning": "the binomial coefficient a choose b, taken as zero outside 0 ≤ b ≤ a",
-          "status": "unverified"
-        },
-        {
-          "symbol": "Σ",
-          "meaning": "a finite sum over integer values of the index",
+          "symbol": "(S, T)",
+          "meaning": "a cut: the source lies in S, the sink in T; capacity is the sum of capacities crossing from S to T",
           "status": "unverified"
         }
       ],
       "connections": [
-        "012",
-        "013",
-        "022"
+        "029",
+        "101"
       ],
-      "sources": [],
+      "sources": [
+        "ford1956",
+        "menger1927"
+      ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The number of ways to choose r objects from m plus n objects equals the sum, over k, of the ways to choose k from m multiplied by the ways to choose r minus k from n.",
+        "spoken": "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from source to sink equals the smallest total capacity of pipes that any cut must cross.",
         "equations": [
           {
-            "alt": "Four plus thirty plus forty plus ten equals eighty-four, which equals C of nine choose three.",
-            "note": "the four-term expansion at m equals five, n equals four, r equals three"
+            "alt": "The maximum flow equals the minimum cut, written in words.",
+            "note": "the theorem restated"
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1140,
+        "word_count": 918,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2846,8 +2843,9 @@
           "the-reflection"
         ],
         "gaps": [
-          "the 1772 memoir and the Zhu Shijie attribution are checked against the secondary literature; the memoir itself remains outside the bibliography (now recorded in the bibliography as vandermonde1772)",
-          "the extension to complex parameters is asserted and not proved",
+          "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
+          "mathematical review by the author not yet recorded",
+          "the historical account is recorded in the bibliography (ford1956, menger1927) with details unchecked; a claim-by-claim check against the printed texts is still required",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -2857,10 +2855,10 @@
         ],
         "review_confirmed": []
       },
-      "summary": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three.",
-      "connection": "choosing from two pools ↔ the convolution of binomial coefficients",
-      "payoff": "The product-of-polynomials view that explains why the hypergeometric distribution's probabilities sum to one",
-      "path": "content/entries/025-vandermonde-identity.md"
+      "summary": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?",
+      "connection": "a flow pushed to its limit ↔ a cut that saturates at the same value",
+      "payoff": "The pattern in which a construction meets an obstruction and the two agree: a saturated cut proves a flow cannot grow",
+      "path": "content/entries/025-max-flow-min-cut-theorem.md"
     },
     {
       "id": "026",
@@ -3344,7 +3342,7 @@
         }
       ],
       "connections": [
-        "013",
+        "012",
         "016",
         "031"
       ],
@@ -3455,7 +3453,7 @@
       ],
       "connections": [
         "030",
-        "157",
+        "158",
         "165"
       ],
       "sources": [],
@@ -7197,7 +7195,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1258,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7304,7 +7302,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 949,
+        "word_count": 1086,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7409,7 +7407,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1091,
+        "word_count": 1208,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7513,7 +7511,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1308,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7623,7 +7621,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1130,
+        "word_count": 1280,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11123,8 +11121,8 @@
     },
     {
       "id": "101",
-      "slug": "cramer-rule",
-      "title": "Cramer’s rule",
+      "slug": "linear-programming-duality",
+      "title": "Linear programming duality",
       "part": {
         "numeral": "VII",
         "slug": "linear-algebra",
@@ -11132,83 +11130,67 @@
       },
       "discipline": "linear algebra",
       "themes": [
-        "linear-algebra",
-        "matrices",
-        "eigenvalues"
+        "linear-algebra"
       ],
       "expression": {
         "kind": "math",
-        "latex": "x_{i} = \\det A_{i} / \\det A",
-        "source": "xᵢ = det Aᵢ / det A",
+        "latex": "\\max\\,c^{\\top}x\\quad\\text{subject to}\\quad Ax\\le b,\\ x\\ge 0",
+        "source": null,
         "confidence": "high",
-        "notes": []
+        "notes": [
+          "authored display; this entry replaces the wonder formerly at this ID under the author-approved selection swap recorded in docs/selection-swaps.md (2026-12-02); no imported source string exists"
+        ]
       },
       "symbols": [
         {
-          "symbol": "A",
-          "meaning": "the n by n matrix of coefficients in the system",
-          "status": "unverified"
-        },
-        {
-          "symbol": "b",
-          "meaning": "the column of right-hand sides, with n entries",
+          "symbol": "c",
+          "meaning": "the profit vector, one entry per activity",
           "status": "unverified"
         },
         {
           "symbol": "x",
-          "meaning": "the column of n unknowns solving the system",
+          "meaning": "the decision vector, the amounts chosen",
           "status": "unverified"
         },
         {
-          "symbol": "A_i",
-          "meaning": "the matrix A with its i-th column replaced by b",
+          "symbol": "A",
+          "meaning": "the constraint matrix; b the resource limits, so that Ax ≤ b says the plan respects every resource",
           "status": "unverified"
         },
         {
-          "symbol": "det",
-          "meaning": "the determinant, a scalar attached to each square matrix",
+          "symbol": "y",
+          "meaning": "the dual vector of resource prices",
           "status": "unverified"
         },
         {
-          "symbol": "n",
-          "meaning": "the number of equations and of unknowns",
-          "status": "unverified"
-        },
-        {
-          "symbol": "i",
-          "meaning": "a column index running from 1 to n",
-          "status": "unverified"
-        },
-        {
-          "symbol": "a_1, a_2, ..., a_n",
-          "meaning": "the columns of A, taken in order, each a column vector",
+          "symbol": "c·x",
+          "meaning": "the objective to maximise; b·y the dual objective to minimise",
           "status": "unverified"
         }
       ],
       "connections": [
-        "100",
-        "105",
-        "108"
+        "097",
+        "025",
+        "199"
       ],
-      "sources": [],
+      "sources": [
+        "kantorovich1939",
+        "gale1951"
+      ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "x sub i equals the determinant of A sub i divided by the determinant of A, where A sub i is the coefficient matrix with its i-th column replaced by the right-hand side.",
+        "spoken": "Maximise c transpose x subject to A x less than or equal to b and x greater than or equal to zero. The dual minimises b transpose y subject to A transpose y greater than or equal to c and y nonnegative, and the two optima are equal.",
         "equations": [
           {
-            "alt": "The right-hand side b equals x one times the first column of A, plus x two times the second column, and so on up to x n times the last column.",
-            "note": "writing the right-hand side in the columns of A"
-          },
-          {
-            "alt": "The three by three coefficient matrix has rows two, one, zero; one, three, one; zero, one, two, and the right-hand side is the column one, two, three.",
-            "note": "the three by three worked example"
+            "alt": "The dual problem: minimise b transpose y subject to A transpose y greater than or equal to c, with y nonnegative.",
+            "note": "the dual of the displayed problem"
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1134,
+        "word_count": 869,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11222,9 +11204,9 @@
           "the-reflection"
         ],
         "gaps": [
-          "the sentence claiming the general statement waited for nineteenth-century determinants conflicts with Kosinski 2001 and needs the author’s decision",
-          "the finite-field remark in the significance section needs a review by an algebraist",
-          "claims c2 to c5 await recorded sources; hornjohnson2013 and trefethen1997 are now recorded in the bibliography",
+          "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
+          "mathematical review by the author not yet recorded",
+          "the historical account is partly recorded in the bibliography (kantorovich1939, gale1951) with details unchecked; the Dantzig 1947 and von Neumann attributions still need keys",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -11234,10 +11216,10 @@
         ],
         "review_confirmed": []
       },
-      "summary": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first.",
-      "connection": "each unknown of a linear system ↔ a ratio of two signed volumes",
-      "payoff": "The answer written down first, with no intermediate variables and no decisions about rows",
-      "path": "content/entries/101-cramer-rule.md"
+      "summary": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand.",
+      "connection": "a proposed solution ↔ a bound that certifies it cannot be improved",
+      "payoff": "The distinction between finding a good answer and proving that no better one exists, via a bound any feasible certificate supplies",
+      "path": "content/entries/101-linear-programming-duality.md"
     },
     {
       "id": "102",
@@ -11703,7 +11685,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1013,
+        "word_count": 1156,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11826,7 +11808,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1156,
+        "word_count": 1338,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12078,7 +12060,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 829,
+        "word_count": 904,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12187,7 +12169,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1120,
+        "word_count": 1270,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16764,7 +16746,7 @@
         }
       ],
       "connections": [
-        "013",
+        "012",
         "150",
         "151"
       ],
@@ -17587,8 +17569,8 @@
     },
     {
       "id": "157",
-      "slug": "markov-inequality",
-      "title": "Markov’s inequality",
+      "slug": "least-squares",
+      "title": "Least squares",
       "part": {
         "numeral": "X",
         "slug": "probability-statistics",
@@ -17596,67 +17578,67 @@
       },
       "discipline": "probability and statistics",
       "themes": [
-        "probability",
         "statistics"
       ],
       "expression": {
         "kind": "math",
-        "latex": "P(X\\ge a) \\le E[X]/a",
-        "source": "P(X≥a) ≤ E[X]/a",
+        "latex": "\\hat{\\beta}=(A^{\\top}A)^{-1}A^{\\top}y",
+        "source": null,
         "confidence": "high",
-        "notes": []
+        "notes": [
+          "authored display; this entry replaces the wonder formerly at this ID under the author-approved selection swap recorded in docs/selection-swaps.md (2026-12-02); no imported source string exists"
+        ]
       },
       "symbols": [
         {
-          "symbol": "X",
-          "meaning": "a nonnegative random variable with finite expectation",
+          "symbol": "A",
+          "meaning": "the design matrix, one row per observation and one column per candidate direction",
           "status": "unverified"
         },
         {
-          "symbol": "a",
-          "meaning": "a positive threshold, the value whose exceedance is being bounded",
+          "symbol": "y",
+          "meaning": "the vector of observations",
           "status": "unverified"
         },
         {
-          "symbol": "E[X]",
-          "meaning": "the expectation of X, the only feature of the distribution the bound uses",
+          "symbol": "β",
+          "meaning": "the vector of coefficients to be chosen",
           "status": "unverified"
         },
         {
-          "symbol": "P",
-          "meaning": "probability with respect to the law of X",
+          "symbol": "β̂",
+          "meaning": "the fitted coefficients, the least squares solution",
           "status": "unverified"
         },
         {
-          "symbol": "μ",
-          "meaning": "the mean of X, written E[X] and used in the centring that produces Chebyshev’s inequality",
+          "symbol": "r",
+          "meaning": "the residual vector y minus A beta-hat, what the model leaves unexplained",
           "status": "unverified"
         }
       ],
       "connections": [
-        "158",
-        "159",
-        "152"
+        "106",
+        "109",
+        "151"
       ],
-      "sources": [],
+      "sources": [
+        "legendre1805",
+        "gauss1809"
+      ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The probability that a nonnegative random variable is at least a is at most its expectation divided by a.",
+        "spoken": "Beta hat equals A transpose A inverse times A transpose y: the coefficient vector making the fitted values the closest point of the model's plane to the observations.",
         "equations": [
           {
-            "alt": "The expectation of X equals the integral from zero to infinity of the probability that X is at least t.",
-            "note": "the layer-cake identity used to show what the bound sees"
-          },
-          {
-            "alt": "a times the indicator of the event that X is at least a is at most X, for every outcome.",
-            "note": "the pointwise comparison that proves the inequality"
+            "alt": "The normal equations: A transpose A beta equals A transpose y, which state that the residual is perpendicular to every column of A.",
+            "note": "the same requirement as a linear system"
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 883,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17670,8 +17652,9 @@
           "the-reflection"
         ],
         "gaps": [
-          "Markov's own paper is now recorded in research/references.bib as markov1884",
-          "the sharpness and tail-decay claims (c3 and c5) lack a recorded source",
+          "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
+          "mathematical review by the author not yet recorded",
+          "legendre1805 and gauss1809 are recorded with details unchecked; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -17681,10 +17664,10 @@
         ],
         "review_confirmed": []
       },
-      "summary": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten.",
-      "connection": "a mean ↔ a bound on how often a variable exceeds a threshold",
-      "payoff": "The sharpest tail bound that a mean alone can support",
-      "path": "content/entries/157-markov-inequality.md"
+      "summary": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.",
+      "connection": "noisy observations ↔ the closest point in the subspace the model allows",
+      "payoff": "The geometric picture of estimation as projection: the fitted model is the closest point in the plane the data columns span",
+      "path": "content/entries/157-least-squares.md"
     },
     {
       "id": "158",
@@ -17740,7 +17723,6 @@
         }
       ],
       "connections": [
-        "157",
         "152",
         "151"
       ],
@@ -17855,7 +17837,6 @@
         }
       ],
       "connections": [
-        "157",
         "153",
         "149"
       ],
@@ -18672,7 +18653,6 @@
       ],
       "connections": [
         "167",
-        "168",
         "165"
       ],
       "sources": [],
@@ -18778,7 +18758,6 @@
       ],
       "connections": [
         "166",
-        "168",
         "183"
       ],
       "sources": [],
@@ -18839,8 +18818,8 @@
     },
     {
       "id": "168",
-      "slug": "convolution-theorem",
-      "title": "Convolution theorem",
+      "slug": "error-correcting-codes",
+      "title": "Error-correcting codes",
       "part": {
         "numeral": "XI",
         "slug": "information-computation",
@@ -18849,77 +18828,67 @@
       "discipline": "information and computation",
       "themes": [
         "information",
-        "computation",
-        "complexity"
+        "computation"
       ],
       "expression": {
         "kind": "math",
-        "latex": "F{f*g}=F{f}F{g}",
-        "source": "F{f*g}=F{f}F{g}",
+        "latex": "d\\ge 2t+1",
+        "source": null,
         "confidence": "high",
-        "notes": []
+        "notes": [
+          "authored display; this entry replaces the wonder formerly at this ID under the author-approved selection swap recorded in docs/selection-swaps.md (2026-12-02); no imported source string exists"
+        ]
       },
       "symbols": [
         {
-          "symbol": "f, g",
-          "meaning": "the two functions being combined, either of which may be a signal and the other a system’s response",
+          "symbol": "n",
+          "meaning": "the block length; k the number of message symbols, so the code uses n minus k parity symbols",
           "status": "unverified"
         },
         {
-          "symbol": "*",
-          "meaning": "the convolution operator, not ordinary multiplication",
-          "status": "unverified"
-        },
-        {
-          "symbol": "τ",
-          "meaning": "the dummy integration variable that runs over the offsets between the two functions",
+          "symbol": "d",
+          "meaning": "the minimum Hamming distance between distinct codewords",
           "status": "unverified"
         },
         {
           "symbol": "t",
-          "meaning": "the point at which the convolved function is evaluated",
+          "meaning": "the number of errors the decoder is guaranteed to correct",
           "status": "unverified"
         },
         {
-          "symbol": "ω",
-          "meaning": "angular frequency in radians per second, the variable of the transformed functions",
+          "symbol": "⊕",
+          "meaning": "addition modulo two, the arithmetic of parity",
           "status": "unverified"
         },
         {
-          "symbol": "F{·}",
-          "meaning": "the Fourier transform operator applied to a function, producing a function of frequency",
-          "status": "unverified"
-        },
-        {
-          "symbol": "h, H",
-          "meaning": "the impulse response of a linear system and its transform, the transfer function",
+          "symbol": "p₁, p₂, p₃",
+          "meaning": "parity bits in the worked example",
           "status": "unverified"
         }
       ],
       "connections": [
-        "167",
-        "169",
-        "180"
+        "165",
+        "122",
+        "097"
       ],
-      "sources": [],
+      "sources": [
+        "hamming1950",
+        "shannon1948"
+      ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The Fourier transform of the convolution of two functions equals the product of their separate Fourier transforms.",
+        "spoken": "The minimum Hamming distance of a code is at least two t plus one if and only if the code can correct t errors: balls of radius t around the codewords are disjoint.",
         "equations": [
           {
-            "alt": "The convolution of f with g at t equals the integral over the whole line of f of tau times g of t minus tau, with respect to tau.",
-            "note": "definition of convolution"
-          },
-          {
-            "alt": "The Fourier transform of f convolved with g at angular frequency omega equals the transform of f at omega multiplied by the transform of g at omega.",
-            "note": "the convolution theorem"
+            "alt": "The codeword zero one one zero zero one one, followed by the three parity sums and their interpretation as the address of the damaged position.",
+            "note": "the worked encode–damage–recover sequence"
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1111,
+        "word_count": 938,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18933,8 +18902,9 @@
           "the-reflection"
         ],
         "gaps": [
-          "the attribution of the theorem is left deliberately unnamed, and a first-publication source is now recorded in the bibliography (dominguez2015, IEEE Pulse 6(1), 38–49)",
-          "the chronology basis boyer2011 is a general history and does not pin the theorem's date; dominguez2015 is now recorded in the bibliography as the better basis",
+          "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
+          "mathematical review by the author not yet recorded",
+          "the historical account is partly recorded in the bibliography (hamming1950, shannon1948) with details unchecked; the Golay 1949 attribution still needs a key",
           "spoken descriptions are machine-authored and need review by a screen-reader user"
         ],
         "review_proposed": [
@@ -18944,10 +18914,10 @@
         ],
         "review_confirmed": []
       },
-      "summary": "Clap once in an empty hall and the microphone records the clap followed by a smear of reflections. Speak a sentence in the same hall and every sound in it is smeared the same way. The room adds nothing of its own;",
-      "connection": "smearing in time or space ↔ multiplication in frequency",
-      "payoff": "The trick of replacing messy smearing with one multiplication per frequency",
-      "path": "content/entries/168-convolution-theorem.md"
+      "summary": "A compact disc survives a scratch, a memory chip survives a flipped bit, a spacecraft replies across the solar system through a channel full of noise.",
+      "connection": "deliberate redundancy ↔ the recovery of a damaged message",
+      "payoff": "The one error-correcting procedure the reader can perform at a desk, and the distance bound that says why it works",
+      "path": "content/entries/168-error-correcting-codes.md"
     },
     {
       "id": "169",
@@ -19007,7 +18977,6 @@
       ],
       "connections": [
         "167",
-        "168",
         "070"
       ],
       "sources": [],
@@ -20018,7 +19987,6 @@
       ],
       "connections": [
         "167",
-        "168",
         "180"
       ],
       "sources": [
@@ -22236,7 +22204,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1256,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22376,7 +22344,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1206,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22499,7 +22467,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1254,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22628,7 +22596,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1245,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22756,7 +22724,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1238,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22880,7 +22848,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1095,
+        "word_count": 1248,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23025,7 +22993,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 888,
+        "word_count": 958,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23052,7 +23020,7 @@
         ],
         "review_confirmed": []
       },
-      "summary": "Energy, momentum and angular momentum can look like separate entries in a ledger. One is associated with motion through time, one with motion through space, and one with turning.",
+      "summary": "Energy, momentum and angular momentum can look like three separate facts, each announced on its own authority. One belongs to motion through time, one to motion through space, and one to turning.",
       "connection": "continuous invariance of an action ↔ a conservation law",
       "payoff": "Why conservation is a consequence of laws that refuse to privilege a place, time or direction, predicted before any motion is solved",
       "path": "content/entries/202-noether-theorem.md"
@@ -23297,7 +23265,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1318,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23425,7 +23393,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1111,
+        "word_count": 1204,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23917,7 +23885,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1093,
+        "word_count": 1266,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24035,7 +24003,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1285,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24152,7 +24120,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1281,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24272,7 +24240,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1279,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24386,7 +24354,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1073,
+        "word_count": 1242,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26961,7 +26929,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1070,
+        "word_count": 1199,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27083,7 +27051,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1097,
+        "word_count": 1166,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29722,7 +29690,7 @@
   "stats": {
     "entries": 256,
     "parts": 16,
-    "words": 284286,
+    "words": 286347,
     "by_kind": {
       "mixed": 19,
       "math": 237
@@ -29730,6 +29698,6 @@
     "by_status": {
       "editorial-review": 256
     },
-    "gaps": 988
+    "gaps": 993
   }
 }

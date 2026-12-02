@@ -37,7 +37,7 @@ symbols:
 connection: "an arbitrary two-colouring of a large complete graph ↔ a monochromatic copy of a demanded pattern"
 payoff: "The one-vertex pigeonhole argument showing complete disorder is impossible beyond a finite, unknown threshold"
 connections:
-  - '013'
+  - '012'
   - '016'
   - '031'
 sources: []
@@ -208,7 +208,7 @@ turns out to be stronger than the arithmetic of counting.
 
 **[016](#w016)** states the pigeonhole principle, which is the whole engine of
 the proof: the vertex argument splits $n-1$ edges into two classes and asks
-which class is large. **[013](#w013)** builds Pascal’s triangle by the rule that
+which class is large. **[012](#w012)** builds Pascal’s triangle by the rule that
 each entry is the sum of the two above it, and iterating the Ramsey recurrence
 uses exactly that rule, which is where the binomial bound comes from.
 **[031](#w031)** turns the argument around: a random colouring bounds $R(k,k)$

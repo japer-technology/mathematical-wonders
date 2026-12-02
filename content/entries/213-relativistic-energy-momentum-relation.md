@@ -57,7 +57,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1073
+  word_count: 1242
   sections:
     - the-wonder
     - the-expression
@@ -95,7 +95,8 @@ mass can have.
 It is not a law of motion. It does not say how a particle accelerates or what
 forces act on it. It says that out of two frame-dependent quantities, $E$ and
 $p$, one combination is fixed, and the fixed number is what physics means by
-mass.
+mass. The minus sign in that combination is what lets a massless particle
+carry energy and momentum at all.
 
 ### The expression
 
@@ -151,7 +152,7 @@ that construction, and the priority questions around it, were checked against th
 
 ### The insight
 
-The relation is the spacetime interval applied to energy and momentum, not a
+The relation is entry 210’s interval applied to energy and momentum, not a
 separate law. In the rest frame $p=0$, so the invariant must equal
 $E^2/c^2=m^2c^4$. Since $E^2-p^2c^2$ is unchanged by boosts, that value holds
 in every frame. Mass is therefore the invariant length of the four-momentum: a

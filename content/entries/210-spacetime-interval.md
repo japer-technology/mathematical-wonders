@@ -60,7 +60,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1285
   sections:
     - the-wonder
     - the-expression
@@ -163,14 +163,14 @@ this repository, so the dates and the priority need checking.
 
 ### The insight
 
-The interval is logically prior to the transformation. If the speed of light
-is the same in all inertial frames, the light cone through an event is fixed:
-the set of events a signal could reach or leave. A linear coordinate change
-that preserves the cone must preserve the quadratic form that defines it, up
-to an overall factor. The factor is pinned to 1 by requiring the inverse
-change to be a transformation of the same kind.
+The classification works because the quantity behind it never changes. Two
+observers may disagree about every coordinate difference that goes into the
+interval. They cannot disagree about the sign of the result, because the
+result is the same number for both. A question about influence becomes a
+check on that sign, done once in any frame, and no other frame can overturn
+the answer.
 
-So the Lorentz transformations are exactly the linear maps that leave
+In the language of entry 209, the Lorentz transformations are exactly the linear maps that leave
 $c^2t^2-x^2-y^2-z^2$ alone, and the boost formula is a corollary. This is why
 the interval, rather than the boost, survives into general relativity. In
 curved spacetime there is no global inertial frame and no boost formula, but

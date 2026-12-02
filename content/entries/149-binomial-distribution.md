@@ -38,7 +38,7 @@ symbols:
 connection: "a repeated yes-or-no trial ↔ a count with a fixed distribution"
 payoff: "The machinery to assign exact probabilities to every count in a fixed run of independent trials"
 connections:
-  - '013'
+  - '012'
   - '150'
   - '151'
 sources: []
@@ -207,7 +207,7 @@ and both start here.
 
 ### The connections
 
-**[013](#w013)** presents the coefficients as a triangle, which is the
+**[012](#w012)** presents the coefficients as a triangle, which is the
 counting half of the formula. **[150](#w150)** takes the limit with n large
 and p small at fixed np and obtains the Poisson law. **[151](#w151)** takes
 the limit with p fixed and obtains the density de Moivre first saw.

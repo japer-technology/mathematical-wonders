@@ -1,0 +1,59 @@
+schema_version: 1
+id: '157'
+slug: least-squares
+tier: generated
+provenance: authored
+reviewed: '2026-12-02'
+chronology:
+  first: 1805
+  last: 1809
+  precision: year
+  display: '1805'
+  status: disputed
+  basis: legendre1805
+people:
+- name: Adrien-Marie Legendre
+  role: author
+  work: Nouvelles méthodes pour la détermination des orbites des comètes (1805)
+  basis: legendre1805
+- name: Carl Friedrich Gauss
+  role: independent
+  work: Theoria motus corporum coelestium (1809)
+  basis: gauss1809
+claims:
+- id: c1
+  text: the coefficient vector minimising the squared residual is beta hat equals
+    A transpose A inverse times A transpose y when the columns of A are independent
+  kind: theorem
+  scope: the normal equations; orthogonality of the residual to every column
+  basis: unverified
+  status: attested
+- id: c2
+  text: the fitted line for the three points is y equals five sixths plus three halves
+    x, with residuals one sixth, minus one third, one sixth
+  kind: proof-sketch
+  scope: the worked example, recomputed with the orthogonality check
+  basis: unverified
+  status: attested
+- id: c3
+  text: Legendre published the method in 1805 and Gauss developed the theory in the
+    1809 treatise; the priority dispute is a matter of record
+  kind: empirical
+  scope: Gauss 1809 recorded in the bibliography; Legendre 1805 unverified
+  basis: legendre1805
+  status: disputed
+- id: c4
+  text: with independent Gaussian errors, least squares is the maximum likelihood
+    estimator
+  kind: theorem
+  scope: standard result recorded without a source
+  basis: unverified
+  status: attributed
+facets:
+  themes:
+  - statistics
+  difficulty: 2
+  prerequisites:
+  - 097
+  open_problem: false
+licence: text-default

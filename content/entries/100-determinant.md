@@ -249,8 +249,9 @@ the number of columns. A nonzero determinant is exactly full rank with trivial
 null space, so rank–nullity explains why a zero determinant forces a nonzero
 vector into the kernel.
 
-**[101](#w101)**, Cramer’s rule, turns the determinant into an algorithm: each
-unknown of a square system is a ratio of two determinants.
+An explicit solution formula — each unknown of a square system a ratio of two
+determinants — shows the determinant as an algorithm; practical solving uses
+elimination instead.
 
 **[105](#w105)**, LU decomposition, is how the determinant is computed.
 Elimination gives a triangular matrix, and the determinant is the product of
