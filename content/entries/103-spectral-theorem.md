@@ -47,6 +47,7 @@ symbols:
     meaning: the Kronecker delta, one when i equals j and zero otherwise
     status: unverified
 connection: "symmetry of an operator ↔ perpendicular directions it cannot mix"
+payoff: "The consequence that symmetry alone forces perpendicular eigenvectors and real eigenvalues, no matter how unpleasant the entries"
 connections:
   - '102'
   - '108'

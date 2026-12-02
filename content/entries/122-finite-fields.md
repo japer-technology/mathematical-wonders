@@ -44,6 +44,7 @@ symbols:
   meaning: the Frobenius map sending each element to its p-th power
   status: unverified
 connection: "a finite set of elements ↔ full field arithmetic"
+payoff: "The counting argument that a finite field's size must be a prime power, ruling out six elements without a search"
 connections:
 - '121'
 - '123'

@@ -34,6 +34,7 @@ symbols:
     meaning: the sets of a finite family, indexed from 1 to n
     status: unverified
 connection: overlapping sets ↔ an exact count of their union
+payoff: "The per-element count showing alternating signs force every element to contribute exactly once, the basis of derangement counts"
 connections:
   - '013'
   - '022'

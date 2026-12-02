@@ -43,6 +43,7 @@ symbols:
   meaning: the normality condition, holding for every g in G exactly when N is normal
   status: unverified
 connection: "ignoring a subgroup ↔ a smaller group with the same operation"
+payoff: "The exact condition that clock arithmetic needs: the ignored subgroup must be normal, or the operation does not survive"
 connections:
 - '119'
 - '081'

@@ -13,10 +13,11 @@ themes:
 - complexity
 expression:
   kind: math
-  latex: C=B \log _{2}(1+S/N)
+  latex: C=\max_{p(x)} I(X;Y),\qquad C_{\text{Gaussian}}=B \log _{2}(1+S/N)
   source: C=B log₂(1+S/N)
   confidence: high
-  notes: []
+  notes:
+    - the display has been extended editorially with the general capacity definition; the source string records the Gaussian-channel formula alone
 symbols:
   - symbol: C
     meaning: the channel capacity in bits per second, the largest rate at which error can be made arbitrarily small
@@ -36,7 +37,14 @@ symbols:
   - symbol: N₀
     meaning: the noise power per hertz, so that N equals N₀ times B when the noise is flat
     status: unverified
+  - symbol: I(X;Y)
+    meaning: the mutual information between channel input and output, the quantity the capacity definition maximises
+    status: unverified
+  - symbol: p(x)
+    meaning: a distribution over channel inputs, the object the maximisation runs over
+    status: unverified
 connection: "noise and bandwidth ↔ a hard ceiling on reliable bits per second"
+payoff: "The formula saying how many reliable bits per second a noisy band-limited channel can carry"
 connections:
   - '162'
   - '164'
@@ -44,7 +52,7 @@ connections:
 sources: []
 status: editorial-review
 accessibility:
-  spoken: The capacity in bits per second equals the bandwidth in hertz multiplied by the base-two logarithm of one plus the ratio of signal power to noise power.
+  spoken: Capacity is the largest mutual information between channel input and output over all input distributions; for the band-limited Gaussian channel it equals the bandwidth in hertz times the base-two logarithm of one plus the signal-to-noise power ratio.
   equations:
     - alt: "Three thousand hertz times the base-two logarithm of one thousand and one is about twenty-nine thousand nine hundred and two bits per second."
       note: evaluation for a voice-grade line at thirty decibels

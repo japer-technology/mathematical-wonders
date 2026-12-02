@@ -43,6 +43,7 @@ symbols:
   meaning: the quotient ring whose elements are the cosets a plus I
   status: unverified
 connection: "setting a subset to zero ↔ a new ring with the same operations"
+payoff: "The arithmetic parallel to normal subgroups: collapsing an ideal builds a smaller ring, and factorisation changes with the ring"
 connections:
 - '119'
 - '122'

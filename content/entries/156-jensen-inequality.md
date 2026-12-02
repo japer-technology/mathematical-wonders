@@ -37,6 +37,7 @@ symbols:
     meaning: a sub-sigma-algebra representing information available, used in the conditional form
     status: unverified
 connection: "curvature of a function ↔ the gap between two kinds of average"
+payoff: "The direction and size of the bias whenever a nonlinear function meets an average"
 connections:
   - '148'
   - '160'

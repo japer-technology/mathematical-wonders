@@ -33,6 +33,7 @@ symbols:
     meaning: the exponent that records the sign, an integer because both factors are even
     status: unverified
 connection: "squares modulo one prime ↔ squares modulo another"
+payoff: "The rule that two squareness questions about distinct primes answer alike, with a correction visible in the residues modulo four"
 connections:
   - '082'
   - '085'

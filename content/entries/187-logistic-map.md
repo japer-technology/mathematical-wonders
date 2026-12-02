@@ -40,6 +40,7 @@ symbols:
     meaning: the multiplier, the derivative at a fixed point or the product of derivatives around a cycle
     status: unverified
 connection: "one quadratic rule ↔ a cascade of period doublings into chaos"
+payoff: "The cascade mechanism, period doubling with shrinking parameter gaps, that generates chaos from one quadratic rule"
 connections:
   - '188'
   - '189'

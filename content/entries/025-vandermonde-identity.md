@@ -35,6 +35,7 @@ symbols:
     meaning: a finite sum over integer values of the index
     status: unverified
 connection: choosing from two pools ↔ the convolution of binomial coefficients
+payoff: "The product-of-polynomials view that explains why the hypergeometric distribution's probabilities sum to one"
 connections:
   - '012'
   - '013'

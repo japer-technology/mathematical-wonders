@@ -44,6 +44,7 @@ symbols:
     meaning: the rapidity, defined by tanh η equal to v/c, which boosts add
     status: unverified
 connection: "relative motion ↔ a mixing of space and time coordinates"
+payoff: "Why keeping light's speed fixed forces simultaneity to become frame-dependent, a boost being a hyperbolic rotation"
 connections:
   - '210'
   - '211'

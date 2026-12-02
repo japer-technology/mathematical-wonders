@@ -38,6 +38,7 @@ symbols:
     meaning: the diagonal machine built from D, which halts exactly when D says it does not
     status: verified
 connection: "every program ↔ a question about programs that no program answers"
+payoff: "A proved impossibility: no single program decides for every program whether it halts"
 connections:
   - '170'
   - '171'

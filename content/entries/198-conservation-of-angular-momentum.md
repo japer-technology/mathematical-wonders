@@ -44,6 +44,7 @@ symbols:
     meaning: the specific angular momentum, angular momentum per unit mass, equal to twice the area swept per unit time
     status: unverified
 connection: "a skater drawing in her arms ↔ a planet sweeping equal areas"
+payoff: "Why one conserved vector fixes both how fast a body spins and the direction its axis must keep, from shape changes alone"
 connections:
   - '197'
   - '195'

@@ -41,6 +41,7 @@ symbols:
     meaning: the Kronecker delta, one when the indices agree and zero otherwise
     status: unverified
 connection: "a finite table of values ↔ one exact polynomial through it"
+payoff: "The dimension-count proof that evaluation is an isomorphism, the engine of Shamir secret sharing"
 connections:
   - '022'
   - '054'

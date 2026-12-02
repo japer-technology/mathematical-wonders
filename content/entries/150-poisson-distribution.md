@@ -36,6 +36,7 @@ symbols:
     meaning: the non-negative integers, the support of the distribution
     status: unverified
 connection: "a rate of rare events ↔ a distribution of counts"
+payoff: "A one-parameter law for counting rare events with no fixed number of trials"
 connections:
   - '149'
   - '151'

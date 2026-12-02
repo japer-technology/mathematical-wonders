@@ -37,6 +37,7 @@ symbols:
   meaning: the point reached from x by applying the group element g
   status: unverified
 connection: "motion available to a point ↔ symmetry left over at that point"
+payoff: "The trade-off: symmetry spent moving a point is symmetry no longer holding it still, and the two multiply to the group's size"
 connections:
 - '114'
 - '117'

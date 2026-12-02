@@ -40,6 +40,7 @@ symbols:
     meaning: an eigenvalue, used when the formulas are applied to a characteristic polynomial
     status: unverified
 connection: "visible coefficients ↔ the hidden roots, up to their order"
+payoff: "The matching of coefficients after factorisation, which explains why eigenvalues sum to the trace and multiply to the determinant"
 connections:
   - '017'
   - '019'

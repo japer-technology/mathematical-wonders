@@ -40,6 +40,7 @@ symbols:
     meaning: the rank of a partition, its largest part minus its number of parts
     status: unverified
 connection: "partition counts ↔ vanishing residues modulo 5, 7 and 11"
+payoff: "Three exact divisibility laws for partition counts, discovered by Ramanujan where no pattern was visible"
 connections:
   - '022'
   - '081'

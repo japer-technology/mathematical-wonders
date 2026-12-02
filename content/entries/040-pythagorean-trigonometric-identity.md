@@ -33,6 +33,7 @@ symbols:
     meaning: a real parameter in the hyperbolic analogue, where the difference of squares replaces the sum
     status: unverified
 connection: "the two coordinates of a point on a circle ↔ the legs of a right triangle with hypotenuse one"
+payoff: "The reading that sine squared plus cosine squared is rotation preserving length, a fingerprint distinguishing Euclidean from hyperbolic geometry"
 connections:
   - '033'
   - '041'

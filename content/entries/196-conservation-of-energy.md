@@ -62,6 +62,7 @@ symbols:
   meaning: the time in seconds
   status: unverified
 connection: "motion, heat and field energy ↔ one conserved total"
+payoff: "The endpoint trick energy makes possible: comparing two states of a system without reconstructing the path between them"
 connections:
 - '195'
 - '197'

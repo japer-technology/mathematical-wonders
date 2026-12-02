@@ -38,6 +38,7 @@ symbols:
     meaning: a real number introduced in the demonstration of the repeating-numeral boundary case
     status: unverified
 connection: "a digit’s position ↔ the power of the base it carries"
+payoff: "An explanation of why ten signs can name numbers of any size and why 0.1 is inexact in binary"
 connections:
   - '004'
   - '005'

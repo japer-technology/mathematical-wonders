@@ -38,6 +38,7 @@ symbols:
   meaning: the conjugate of x by g, the element x looks like after relabelling by g
   status: unverified
 connection: "a partition into conjugacy classes ↔ divisibility of the group order"
+payoff: "Counting as a weapon: splitting the group order by conjugacy classes forces every prime-power group to have a centre"
 connections:
 - '116'
 - '118'

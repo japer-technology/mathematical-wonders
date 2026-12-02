@@ -34,6 +34,7 @@ symbols:
   meaning: the average rate of change, the slope of the chord joining the endpoints of the graph
   status: unverified
 connection: "an average over an interval ↔ a derivative at one instant inside it"
+payoff: "The chord-tilting reduction to Rolle that converts interval averages into pointwise derivative facts, licensing monotonicity arguments"
 connections:
 - '052'
 - '054'

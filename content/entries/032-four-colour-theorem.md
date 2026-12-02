@@ -47,6 +47,7 @@ symbols:
     meaning: the number of faces in the planar triangulation
     status: unverified
 connection: "local adjacency ↔ a universal bound of four colours"
+payoff: "The discharging method that turns a global colouring question into local bookkeeping of charges on vertices and faces"
 connections:
   - '027'
   - '129'

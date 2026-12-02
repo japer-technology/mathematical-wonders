@@ -43,6 +43,7 @@ symbols:
     meaning: the event that both A and B occur
     status: unverified
 connection: "evidence ↔ a normalised update of prior probabilities"
+payoff: "The exact conversion between a test's reliability and the probability of disease given a positive result"
 connections:
   - '145'
   - '147'

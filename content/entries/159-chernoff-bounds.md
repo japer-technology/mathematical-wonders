@@ -43,6 +43,7 @@ symbols:
     meaning: the mean of a single summand, or of a single observation
     status: unverified
 connection: "a moment generating function ↔ the exponential rate of a large deviation"
+payoff: "The exponential rate at which large deviations die, where Chebyshev's bound only reaches one over n"
 connections:
   - '157'
   - '153'

@@ -41,6 +41,7 @@ symbols:
     meaning: the additive constant suppressed in the indefinite form
     status: unverified
 connection: "the product rule ↔ the integral of a product"
+payoff: "The skew-adjointness view that shifts derivatives between factors, defining weak derivatives and linking smoothness to Fourier decay"
 connections:
   - '052'
   - '141'

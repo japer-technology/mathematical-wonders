@@ -12,10 +12,11 @@ themes:
 - particle-physics
 expression:
   kind: math
-  latex: \mathcal{L} _{SM}
+  latex: \mathcal{L}_{SM}=-\frac{1}{4}G^a_{\mu\nu}G^{a\mu\nu}-\frac{1}{4}W^i_{\mu\nu}W^{i\mu\nu}-\frac{1}{4}B_{\mu\nu}B^{\mu\nu}+\bar\psi\,i\gamma^\mu D_\mu\psi+|D_\mu\phi|^2-V(\phi)+\text{(Yukawa)}+\theta\text{-term}
   source: ℒ_SM
   confidence: high
-  notes: []
+  notes:
+    - the imported line displayed only the symbol naming the Lagrangian; the editor displays the schematic decomposition given in the body
 symbols:
   - symbol: ℒ_SM
     meaning: the Lagrangian density of the Standard Model, a sum of gauge, fermion, Higgs, Yukawa and theta terms
@@ -47,7 +48,14 @@ symbols:
   - symbol: g_s
     meaning: the strong coupling constant of SU(3)
     status: unverified
+  - symbol: γ^μ
+    meaning: the Dirac gamma matrices, contracting with the covariant derivative in the fermion kinetic term
+    status: unverified
+  - symbol: V(φ)
+    meaning: the Higgs potential, whose minimum sets the vacuum state
+    status: unverified
 connection: "a gauge symmetry ↔ the list of known particles and their couplings"
+payoff: "How far symmetry can take a theory: every interaction's form fixed, while nineteen numbers remain unexplained"
 connections:
   - '236'
   - '238'

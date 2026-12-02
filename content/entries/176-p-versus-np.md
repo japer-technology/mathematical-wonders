@@ -44,6 +44,7 @@ symbols:
     meaning: a problem in NP to which every problem in NP reduces in polynomial time
     status: unverified
 connection: "checking an answer ↔ finding one"
+payoff: "The proof that satisfiability stands for every efficiently checkable problem at once"
 connections:
   - '170'
   - '172'

@@ -49,6 +49,7 @@ symbols:
     meaning: the present expansion rate, the Hubble constant
     status: unverified
 connection: "the energy of empty space ↔ the acceleration of cosmic expansion"
+payoff: "Why the framework admits exactly one extra constant, and why its measured size defies every vacuum-energy estimate"
 connections:
   - '216'
   - '220'

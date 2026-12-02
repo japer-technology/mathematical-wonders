@@ -40,6 +40,7 @@ symbols:
   meaning: the connected sum, made by removing a disc from each surface and gluing the two boundary circles
   status: unverified
 connection: "a count of vertices, edges and faces ↔ a number that no deformation can change"
+payoff: "A single integer that measures how a shape is assembled rather than its size or curvature"
 connections:
 - '131'
 - '138'

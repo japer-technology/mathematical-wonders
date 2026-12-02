@@ -38,6 +38,7 @@ symbols:
     meaning: an upper bound on growth up to a constant factor as n becomes large
     status: unverified
 connection: "a quadratic computation ↔ a divide-and-conquer computation"
+payoff: "An algorithm that turns a million-million-operation computation into about ten million, exactly"
 connections:
   - '167'
   - '168'

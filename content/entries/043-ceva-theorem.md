@@ -37,6 +37,7 @@ symbols:
     meaning: masses placed at A, B and C whose balance points give the three ratios
     status: unverified
 connection: "three lines through a point ↔ one product of side ratios"
+payoff: "The mass-point balance that unifies medians, altitudes and bisectors as cases of one product condition"
 connections:
   - '044'
   - '047'

@@ -40,6 +40,7 @@ symbols:
     meaning: the complex variable in which the series and the continued function are evaluated
     status: unverified
 connection: "a power series on a small disk ↔ the unique function it forces wherever it can reach"
+payoff: "The lesson that divergence of a series is a fact about the formula, not about the function the formula names"
 connections:
   - '071'
   - '062'

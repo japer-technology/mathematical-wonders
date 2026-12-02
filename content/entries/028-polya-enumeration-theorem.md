@@ -41,6 +41,7 @@ symbols:
     meaning: a marker for a distinguished colour in the substituted generating function
     status: unverified
 connection: a molecule’s symmetry ↔ its isomers
+payoff: "The separation of symmetry from palette that lets one cycle index answer many colouring questions by substitution"
 connections:
   - '022'
   - '027'

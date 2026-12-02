@@ -47,6 +47,7 @@ symbols:
     meaning: direct sum, the operation by which a representation is built from smaller invariant pieces
     status: unverified
 connection: "an abstract group ↔ a family of matrices that multiplies the same way"
+payoff: "The linear stage on which an abstract group acts, decomposing into irreducible pieces with traces as shadows"
 connections:
   - '113'
   - '115'

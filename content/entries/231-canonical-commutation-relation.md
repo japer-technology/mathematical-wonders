@@ -42,6 +42,7 @@ symbols:
     meaning: the standard deviations of position and momentum in a given state
     status: verified
 connection: "the order of position and momentum ↔ the size of quantum uncertainty"
+payoff: "Why the Hilbert space must be infinite-dimensional, one trace argument ruling out any finite version of the relation"
 connections:
   - '230'
   - '227'

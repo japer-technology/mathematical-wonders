@@ -37,6 +37,7 @@ symbols:
     meaning: the golden ratio, the positive root of r squared equals r plus one, used in the connections
     status: unverified
 connection: "a fixed ratio ↔ growth that compounds on itself"
+payoff: "The logarithm view of geometric growth, which explains doubling times, half-lives and binary search in one move"
 connections:
   - '010'
   - '014'

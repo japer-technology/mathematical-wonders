@@ -39,6 +39,7 @@ symbols:
     meaning: the radius of a sphere on whose surface a circumference is measured
     status: unverified
 connection: "the distance around a circle ↔ the distance across it"
+payoff: "The similarity argument that the ratio is constant, and the warning that it presupposes the parallel postulate"
 connections:
   - '038'
   - '034'

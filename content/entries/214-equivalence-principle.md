@@ -44,6 +44,7 @@ symbols:
     meaning: the inertial and gravitational masses of a body, whose equality is the weak form of the principle
     status: unverified
 connection: "acceleration ↔ gravity, locally"
+payoff: "What survives the identification of gravity with acceleration: only tidal variation, which becomes curvature"
 connections:
   - '215'
   - '218'

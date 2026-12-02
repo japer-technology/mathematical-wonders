@@ -40,6 +40,7 @@ symbols:
     meaning: the n-th Betti number, the rank of the free part of the n-th homology group
     status: unverified
 connection: "closed loops that do not bound ↔ integer linear algebra"
+payoff: "A recipe that computes hole counts from integer matrices, independent of any chosen triangulation"
 connections:
   - '129'
   - '137'

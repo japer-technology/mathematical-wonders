@@ -36,6 +36,7 @@ symbols:
     meaning: the Carmichael function, the least exponent valid for every unit at once
     status: unverified
 connection: "a count of coprime residues ↔ the period of every unit"
+payoff: "The exact price of generalising from primes to composite moduli: the exponent becomes the count of coprime residues"
 connections:
   - '082'
   - '084'

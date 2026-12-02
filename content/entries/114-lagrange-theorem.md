@@ -34,6 +34,7 @@ symbols:
   meaning: the identity element of G
   status: verified
 connection: "an internal substructure ↔ a divisibility condition on one integer"
+payoff: "A filter, not a converse: subgroup sizes divide the group order, yet divisibility alone guarantees nothing"
 connections:
 - '116'
 - '118'

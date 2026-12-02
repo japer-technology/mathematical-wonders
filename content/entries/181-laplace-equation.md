@@ -43,6 +43,7 @@ symbols:
     meaning: the outward unit normal to a surface, used in flux statements
     status: unverified
 connection: "a fixed rim ↔ a surface with no interior peak"
+payoff: "The prediction that a harmonic surface's highest and lowest points lie on its rim"
 connections:
   - '072'
   - '182'

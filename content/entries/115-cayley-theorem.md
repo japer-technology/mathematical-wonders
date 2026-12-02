@@ -38,6 +38,7 @@ symbols:
   meaning: the symmetric group on n symbols, isomorphic to Sym(G) when G has n elements
   status: unverified
 connection: "an abstract group ↔ a concrete group of rearrangements"
+payoff: "The collapse of the abstract and the concrete: every group is permutations, with the group itself as the set permuted"
 connections:
 - '113'
 - '126'

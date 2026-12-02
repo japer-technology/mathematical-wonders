@@ -36,6 +36,7 @@ symbols:
     meaning: the ordered pair of reals that represents a + bi in the construction
     status: unverified
 connection: "the square root of minus one ↔ a quarter turn in the plane"
+payoff: "The guarantee that the stipulation is consistent, so a symbol with no real square becomes ordinary arithmetic"
 connections:
   - '019'
   - '066'

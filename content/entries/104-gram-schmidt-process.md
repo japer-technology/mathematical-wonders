@@ -47,6 +47,7 @@ symbols:
     meaning: the orthogonal and upper triangular factors in the matrix form
     status: unverified
 connection: "skew directions ↔ perpendicular rulers"
+payoff: "The trade: one square root per vector buys perpendicular rulers, after which every coordinate is a single inner product"
 connections:
   - '098'
   - '106'

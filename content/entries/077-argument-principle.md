@@ -42,6 +42,7 @@ symbols:
     meaning: the ratio of a circle’s circumference to its diameter
     status: unverified
 connection: "winding around the origin ↔ the count of zeros and poles"
+payoff: "The mechanism behind the count: a winding number cannot change gradually, so it must jump exactly when zeros or poles are crossed"
 connections:
   - '070'
   - '071'

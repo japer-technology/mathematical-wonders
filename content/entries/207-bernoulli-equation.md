@@ -41,6 +41,7 @@ symbols:
   meaning: a quantity fixed along one streamline, though not necessarily the same on different streamlines
   status: unverified
 connection: "flow speed ↔ pressure and height along a streamline"
+payoff: "The budget reading of pressure, speed and height along a streamline, and exactly which assumptions the trade needs"
 connections:
 - '196'
 - '185'

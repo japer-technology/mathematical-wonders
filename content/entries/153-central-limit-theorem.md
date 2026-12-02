@@ -40,6 +40,7 @@ symbols:
     meaning: the number of observations in the sum
     status: unverified
 connection: "many small independent contributions ↔ one bell-shaped limit"
+payoff: "The exact scale on which random fluctuations decay: deviations shrink like one over the square root of n"
 connections:
   - '151'
   - '152'

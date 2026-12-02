@@ -38,6 +38,7 @@ symbols:
     meaning: a fixed contradiction, so that inconsistency is provability of the false
     status: verified
 connection: "a system of axioms ↔ a true sentence the system cannot prove"
+payoff: "The construction that turns the liar paradox into an arithmetic sentence no consistent system can decide"
 connections:
   - '172'
   - '174'

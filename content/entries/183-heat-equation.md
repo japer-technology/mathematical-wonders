@@ -40,6 +40,7 @@ symbols:
     meaning: the length of the insulated rod in the worked example
     status: verified
 connection: "local imbalance ↔ smoothing at a rate fixed by wavelength"
+payoff: "The rule that smoothing rate is fixed by wavelength, so fine detail vanishes first"
 connections:
   - '181'
   - '184'

@@ -37,6 +37,7 @@ symbols:
     meaning: the angle parameter tracing the boundary of the main cardioid
     status: unverified
 connection: "one quadratic rule ↔ a parameter plane with borders that never straighten"
+payoff: "A finite escape test that classifies every quadratic map's fate from one orbit of zero"
 connections:
   - '187'
   - '190'

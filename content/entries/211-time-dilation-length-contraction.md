@@ -43,6 +43,7 @@ symbols:
     meaning: the separation of the mirrors in the light-clock example
     status: unverified
 connection: "relative motion ↔ the rate of a clock and the length of a rod"
+payoff: "Why a moving clock and rod are neither slow nor compressed, but projected differently onto time and space by the same interval"
 connections:
   - '209'
   - '210'

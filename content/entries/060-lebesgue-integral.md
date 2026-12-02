@@ -38,6 +38,7 @@ symbols:
     meaning: the space of integrable functions, with functions equal almost everywhere identified
     status: verified
 connection: "the size of a level set ↔ the value of an integral"
+payoff: "The range-slicing viewpoint that buys closure under countable limits, the completeness probability theory is built on"
 connections:
   - '059'
   - '061'

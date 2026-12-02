@@ -44,6 +44,7 @@ symbols:
     meaning: the angular momentum of an orbiting body, constant because gravity is a central force
     status: unverified
 connection: "a falling apple ↔ the orbit of the Moon"
+payoff: "The effective-potential trick that turns any central-force orbit into a one-dimensional problem, and why only two force laws close every orbit"
 connections:
   - '195'
   - '193'

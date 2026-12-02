@@ -42,6 +42,7 @@ symbols:
     meaning: the wavenumber of the interfering waves, two pi divided by the wavelength
     status: unverified
 connection: "two possible states ↔ one state that interferes"
+payoff: "Why states add as vectors rather than as probabilities, so removing one path can raise a count"
 connections:
   - '227'
   - '228'

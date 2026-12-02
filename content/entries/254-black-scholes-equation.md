@@ -44,6 +44,7 @@ symbols:
   meaning: the strike price at which the option may be exercised
   status: unverified
 connection: "random price motion ↔ a deterministic price equation"
+payoff: "Why an option's price follows from hedging rather than forecasting, expected return dropping out of the equation entirely"
 connections:
 - '155'
 - '183'

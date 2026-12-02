@@ -687,7 +687,7 @@
     {
       "level": "note",
       "rule": "notation.review",
-      "message": "notation conversion is medium: left in math mode as variables: GM",
+      "message": "notation conversion is medium: the imported line displayed the Schwarzschild radius alone; the editor displays the metric, the object the entry treats; the radius formula is defined in the bo",
       "where": "217"
     },
     {

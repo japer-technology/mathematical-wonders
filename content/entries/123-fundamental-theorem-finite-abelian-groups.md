@@ -44,6 +44,7 @@ symbols:
   meaning: an invariant factor, with each dividing the next
   status: unverified
 connection: "an abelian group ↔ a unique list of cyclic prime-power factors"
+payoff: "The hard half of classification: not just a decomposition into cyclic pieces, but proof that no other list gives the same group"
 connections:
 - '118'
 - '120'

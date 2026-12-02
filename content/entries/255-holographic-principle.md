@@ -44,6 +44,7 @@ symbols:
   meaning: a count of independent binary degrees of freedom in a region
   status: unverified
 connection: "the information inside a region ↔ the area of its boundary"
+payoff: "Why a region's information is capped by its boundary area, a conjecture whose only general evidence is consistency"
 connections:
 - '223'
 - '256'
@@ -97,7 +98,8 @@ holographic principle says the answer grows with the wallpaper. A cubic metre
 has room for some $10^{104}$ Planck-sized cells, and a physics that assigned one
 degree of freedom to each would allow that many; the principle allows about
 $10^{69}$ bits, a factor of $10^{35}$ fewer. The claim is not about how much we
-could ever know. It is about how much there is to know.
+could ever know. It is about how much there is to know — and it is a conjecture,
+supported by consistency rather than proof.
 
 ### The expression
 

@@ -49,6 +49,7 @@ symbols:
     meaning: the weak mixing angle, with tangent equal to the ratio of the two gauge couplings
     status: unverified
 connection: "a symmetry of the equations ↔ a property of the vacuum"
+payoff: "How mass can arise from the vacuum choosing a direction, with Goldstone modes becoming polarisations in exact bookkeeping"
 connections:
   - '234'
   - '238'

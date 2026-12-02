@@ -31,6 +31,7 @@ symbols:
     meaning: the radius of that orthogonal circle, which is the geodesic through P
     status: unverified
 connection: "a choice of axiom ↔ the curvature of space"
+payoff: "The discovery that consistent geometries exist without the fifth postulate, turning axioms from evident truths into structural rules"
 connections:
   - '033'
   - '042'

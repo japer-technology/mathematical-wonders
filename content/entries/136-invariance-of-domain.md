@@ -41,6 +41,7 @@ symbols:
     meaning: the boundary sphere of that ball, the set of points at distance exactly r from x
     status: unverified
 connection: "a continuous injective map of an open region ↔ an image that is still open"
+payoff: "The proof that dimension is a topological invariant, so different dimensions can never be homeomorphic"
 connections:
   - '132'
   - '133'

@@ -44,6 +44,7 @@ symbols:
     meaning: a conserved quantity whose level curves are the orbits
     status: unverified
 connection: "two coupled populations ↔ a closed orbit in the phase plane"
+payoff: "The division the model forces: period belongs to parameters, amplitude to history, so the cycle explains less than it appears to"
 connections:
   - '186'
   - '201'

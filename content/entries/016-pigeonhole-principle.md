@@ -38,6 +38,7 @@ symbols:
     meaning: the ceiling of x, the least integer not smaller than x
     status: unverified
 connection: "a count of objects ↔ a forced repetition"
+payoff: "The skill of choosing boxes so that a forced collision proves an existence guarantee without construction"
 connections:
   - '030'
   - '029'

@@ -37,6 +37,7 @@ symbols:
   meaning: the remainder in the linear approximation, with r(h) divided by h tending to zero
   status: unverified
 connection: "a change over an interval ↔ the rate at a single instant"
+payoff: "The linear-approximation definition that measures error size, generalising to matrices and operators in higher dimensions"
 connections:
 - '053'
 - '057'

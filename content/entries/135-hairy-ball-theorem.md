@@ -38,6 +38,7 @@ symbols:
     meaning: a point of the three-sphere, written with four coordinates
     status: unverified
 connection: "a continuous field of arrows lying flat on a sphere ↔ a forced point where the arrows vanish"
+payoff: "The accounting rule that turns a field's zero count into the surface's own Euler characteristic"
 connections:
   - '129'
   - '134'

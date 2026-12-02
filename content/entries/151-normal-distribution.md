@@ -42,6 +42,7 @@ symbols:
     meaning: the standardised variable, X minus μ divided by σ, which has mean zero and variance one
     status: unverified
 connection: "a sum of small independent effects ↔ a bell-shaped density"
+payoff: "The reason measurement errors share one bell-shaped curve despite unrelated causes"
 connections:
   - '062'
   - '149'

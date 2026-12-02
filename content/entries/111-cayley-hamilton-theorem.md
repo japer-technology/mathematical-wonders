@@ -40,6 +40,7 @@ symbols:
     meaning: the minimal polynomial of A, the monic polynomial of least degree that annihilates A
     status: unverified
 connection: "a matrix ↔ the polynomial that annihilates it"
+payoff: "The resolution of an apparent category error: substituting the matrix into its own characteristic polynomial always gives zero"
 connections:
   - '102'
   - '110'

@@ -12,12 +12,12 @@ themes:
   - induction
   - foundations
 expression:
-  kind: math
-  latex: '\bigl(P(0)\wedge\forall n\,(P(n)\Rightarrow P(n+1))\bigr)\Rightarrow\forall n\,P(n)'
+  kind: mixed
+  latex: 0\in\mathbb{N},\quad S(n)\neq 0,\quad S(m)=S(n)\Rightarrow m=n,\quad\text{and induction}
   source: '0 ∈ ℕ, S(n) ≠ 0, S(m)=S(n) ⇒ m=n, and induction'
   confidence: high
   notes:
-    - the imported text listed the axioms in words; the editor has rendered the induction schema in formal notation
+    - the imported text listed the axioms in words; the editor has rendered the axiom list in formal notation
     - the canonical formula for this entry is an editorial reconstruction, not the author’s original line
 symbols:
   - symbol: ℕ
@@ -41,7 +41,11 @@ symbols:
   - symbol: ∧
     meaning: and
     status: verified
+  - symbol: ≠
+    meaning: is not equal to
+    status: unverified
 connection: "ordinary counting ↔ formal logic"
+payoff: "The realisation that five axioms generate all of arithmetic while no finite axiom list captures every truth about numbers"
 connections:
   - '002'
   - '173'
@@ -54,8 +58,8 @@ sources:
 status: editorial-review
 accessibility:
   spoken: >-
-    If P holds of zero, and P holds of n plus one whenever it holds of n, then P
-    holds of every natural number.
+    Zero is a natural number; every natural number has a successor; zero is
+    nobody's successor; succession never repeats; and induction holds.
   status: auto
 editorial:
   imported: false

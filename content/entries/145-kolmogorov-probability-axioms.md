@@ -39,6 +39,7 @@ symbols:
     meaning: the empty event, the subset of Ω containing no outcome
     status: unverified
 connection: "an intuitive notion of chance ↔ a normalised countably additive measure"
+payoff: "The one condition, countable additivity, that makes probability compatible with limits"
 connections:
   - '146'
   - '147'

@@ -43,6 +43,7 @@ symbols:
     meaning: the numerical value of the Hamiltonian for a particular orbit, the energy of that orbit
     status: unverified
 connection: "a mechanical state ↔ a point moving in phase space"
+payoff: "Why area-preserving flow explains both energy constancy and the counting used by statistical mechanics, from one geometric structure"
 connections:
   - '200'
   - '199'

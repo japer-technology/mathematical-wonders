@@ -40,6 +40,7 @@ symbols:
   meaning: the absolute distance between x and a on the real line
   status: unverified
 connection: "the values a function takes near a point ↔ the single number they are pinned to"
+payoff: "The quantifier-order discipline that makes continuity, derivative and integral definable, and separates uniform from pointwise"
 connections:
 - '050'
 - '055'

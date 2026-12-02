@@ -48,6 +48,7 @@ symbols:
     meaning: the operator that carries the state from time zero to time t
     status: unverified
 connection: "the rate of change of a quantum state ↔ its energy operator"
+payoff: "How a postulated equation governs a complex amplitude, the imaginary unit keeping probability conserved as states rotate"
 connections:
   - '225'
   - '102'

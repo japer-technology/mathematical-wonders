@@ -43,6 +43,7 @@ symbols:
     meaning: the component of the potential along spacetime direction μ and generator a
     status: unverified
 connection: "local gauge symmetry ↔ self-interacting force fields"
+payoff: "Why the quadratic term is compulsory: no linear expression can transform covariantly for a nonabelian group"
 connections:
   - '234'
   - '239'

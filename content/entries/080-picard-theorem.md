@@ -40,6 +40,7 @@ symbols:
     meaning: the complex plane, the set of values the theorem says is almost fully attained
     status: unverified
 connection: "an arbitrarily small punctured disk ↔ almost the whole plane of values"
+payoff: "The picture of an essential singularity: every punctured neighbourhood, however small, hits almost every value infinitely often"
 connections:
   - '075'
   - '076'

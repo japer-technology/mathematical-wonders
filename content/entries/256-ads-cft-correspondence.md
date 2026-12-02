@@ -39,6 +39,7 @@ symbols:
     meaning: the gravitational partition function with prescribed boundary data
     status: unverified
 connection: "gravity ↔ quantum field theory"
+payoff: "How a conjectured equivalence between gravity and a boundary field theory becomes a calculable laboratory, though not one describing our universe"
 connections:
   - '223'
   - '236'
@@ -93,10 +94,12 @@ editorial:
 
 Two theories that appear to share nothing — a theory of gravity in a curved
 space of one higher dimension, and a quantum field theory with no gravity at all
-living on its edge — turn out to be two descriptions of the same thing. Change
-the question in one and the answer arrives in the other, translated by a
-dictionary. If the correspondence is right, space itself is not fundamental. It
-is what a certain kind of quantum entanglement looks like from far away.
+living on its edge — are conjectured to be two descriptions of the same thing.
+Change the question in one and, if the conjecture holds, the answer arrives in
+the other, translated by a dictionary. The correspondence is not proved: it has
+passed many checks and has no known counterexample, but it remains a conjecture.
+If it is right, space itself is not fundamental. It is what a certain kind of
+quantum entanglement looks like from far away.
 
 ### The expression
 

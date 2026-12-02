@@ -539,6 +539,7 @@ def write_catalogue_html(book: Book, site: Path) -> Path:
             "discipline": entry.meta.get("discipline", ""),
             "summary": entry.summary,
             "connection": entry.connection or "",
+            "payoff": entry.payoff or "",
             "kind": entry.kind,
             "status": entry.status,
             "url": f"index.html#w{entry.id}",

@@ -47,6 +47,7 @@ symbols:
     meaning: the mass of the particle or body
     status: unverified
 connection: "a whole path made stationary ↔ a differential equation obeyed at each instant"
+payoff: "How a single scalar function plus differentiation replaces forces, with constraints handled by the choice of coordinates alone"
 connections:
   - '199'
   - '193'

@@ -40,6 +40,7 @@ symbols:
     meaning: the imaginary unit, with i squared equal to minus one
     status: verified
 connection: "a closed loop in the plane ↔ a vanishing integral"
+payoff: "The law that circulation in the plane is created exactly at points where differentiability fails, and nowhere else"
 connections:
   - '052'
   - '074'

@@ -41,6 +41,7 @@ symbols:
     meaning: the tension in the string of the pulley example, in newtons
     status: unverified
 connection: "a net force on a body ↔ the acceleration it produces"
+payoff: "How a force law plus Newton's second law becomes a differential equation whose solution is the entire future path"
 connections:
   - '194'
   - '197'

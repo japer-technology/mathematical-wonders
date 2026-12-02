@@ -30,6 +30,8 @@ This book is a guided tour of 256 such wonders. The number is deliberate: 256 = 
 
 The selection is not a ranking. There is no defensible way to say that the Pythagorean theorem is exactly more important than the central limit theorem, or that Noether's theorem deserves a particular numerical position above the Fourier transform. Instead, the order is a journey: from counting and proof, through geometry and infinity, into symmetry, probability, information, computation, dynamics, relativity, quantum theory and the modern frontier where information and physics increasingly meet.
 
+Two further choices shape the contents. The first is emphasis: classical physics, relativity, quantum theory and statistical physics occupy roughly a quarter of the collection, because the journey is designed to end where information and physical theory meet. The second is omission: optimisation, networks and statistical inference each receive less space than a survey of mathematics would give them. This is a particular atlas of the subject — the author's — not a representative miniature, and the admission rule above, not a claim of balance, is what holds the contents together.
+
 Some entries are equations. Others are theorems, principles, constructions or open problems. They share one admission rule: each must possess at least two of three qualities—fundamental importance, a surprising connection, and intellectual beauty.
 
 The recurring message is simple: mathematics contains fewer separate ideas than it first appears to. The same structures return again and again. Rotation becomes exponentiation. Symmetry becomes conservation. Randomness becomes predictability. Curvature becomes topology. Information becomes physical. The deepest moments come when two things that seemed unrelated turn out to be two views of the same underlying object.
@@ -49,7 +51,7 @@ Mathematics begins with counting, but very quickly it asks questions that counti
 ## 001. Peano axioms {#w001}
 
 $$
-\bigl(P(0)\wedge\forall n\,(P(n)\Rightarrow P(n+1))\bigr)\Rightarrow\forall n\,P(n)
+0\in\mathbb{N},\quad S(n)\neq 0,\quad S(m)=S(n)\Rightarrow m=n,\quad\text{and induction}
 $$
 
 ### The wonder
@@ -8787,7 +8789,7 @@ separate hypothesis of uniform convergence.
 ## 061. Dominated convergence theorem {#w061}
 
 $$
-f_{n}\to f \text{and} |f_{n}|\le g \text{integrable} \Rightarrow \int f_{n}\to \int f
+f_{n}\to f \text{ a.e.},\quad |f_{n}|\le g,\quad \int g<\infty \quad\Rightarrow\quad \int |f_{n}-f|\to 0
 $$
 
 ### The wonder
@@ -24636,7 +24638,7 @@ compression means for one file.
 ## 165. Shannon channel-capacity theorem {#w165}
 
 $$
-C=B \log _{2}(1+S/N)
+C=\max_{p(x)} I(X;Y),\qquad C_{\text{Gaussian}}=B \log _{2}(1+S/N)
 $$
 
 ### The wonder
@@ -27826,7 +27828,7 @@ than $c$, and no ingenuity in the source changes that.
 ## 185. Navier–Stokes equations {#w185}
 
 $$
-\rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f
+\rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f,\qquad \nabla \cdot v=0
 $$
 
 ### The wonder
@@ -32795,7 +32797,7 @@ strange.
 ## 217. Schwarzschild solution {#w217}
 
 $$
-r_{s}=2GM/c^{2}
+ds^{2}=-\left(1-\frac{r_{s}}{r}\right)c^{2}dt^{2}+\frac{dr^{2}}{1-r_{s}/r}+r^{2}\left(d\theta^{2}+\sin^{2}\theta\,d\varphi^{2}\right)
 $$
 
 ### The wonder
@@ -33750,7 +33752,10 @@ holes with the same three numbers are the same hole. Yet the same object carries
 more entropy than anything else of comparable size, roughly $10^{19}$ times a
 crude estimate for the Sun. The formula that resolves the tension is strange in
 one specific way. If entropy counts arrangements, the arrangements are not
-distributed through the interior. They scale with the area of the horizon.
+distributed through the interior. They scale with the area of the horizon. The
+identification is theoretical rather than observational: its support comes from
+thermodynamic consistency and one string-theoretic counting in a restricted
+case, not from a measurement.
 
 ### The expression
 
@@ -33904,7 +33909,10 @@ construction, and yet the object has a temperature and radiates. The temperature
 belongs to no material: it is fixed by the mass alone, and inversely. A hole of
 one solar mass sits at $6\times10^{-8}$ kelvin, far below the microwave
 background, so it absorbs more than it emits and grows. A hole of $10^{11}$
-kilograms is at $10^{12}$ kelvin and vanishes in a few billion years.
+kilograms is at $10^{12}$ kelvin and vanishes in a few billion years. The
+temperature is a prediction of quantum field theory on a fixed curved
+background, resting on assumptions about physics at energies never probed, and
+no black hole has been observed to radiate.
 
 ### The expression
 
@@ -34502,7 +34510,7 @@ equation leaves open.
 ## 228. Born rule {#w228}
 
 $$
-P = |\psi |^{2}
+P(x)=|\psi (x)|^{2},\qquad P(a)=|\langle a|\psi \rangle |^{2}
 $$
 
 ### The wonder
@@ -36265,7 +36273,7 @@ inhabit.
 ## 240. Standard Model Lagrangian {#w240}
 
 $$
-\mathcal{L} _{SM}
+\mathcal{L}_{SM}=-\frac{1}{4}G^a_{\mu\nu}G^{a\mu\nu}-\frac{1}{4}W^i_{\mu\nu}W^{i\mu\nu}-\frac{1}{4}B_{\mu\nu}B^{\mu\nu}+\bar\psi\,i\gamma^\mu D_\mu\psi+|D_\mu\phi|^2-V(\phi)+\text{(Yukawa)}+\theta\text{-term}
 $$
 
 ### The wonder
@@ -37800,7 +37808,7 @@ practice.
 ## 250. Landauer’s principle {#w250}
 
 $$
-E \ge k_{BT} \ln 2 \text{per erased bit}
+E \ge k_{B}T \ln 2 \text{ per erased bit}
 $$
 
 ### The wonder
@@ -38544,7 +38552,8 @@ holographic principle says the answer grows with the wallpaper. A cubic metre
 has room for some $10^{104}$ Planck-sized cells, and a physics that assigned one
 degree of freedom to each would allow that many; the principle allows about
 $10^{69}$ bits, a factor of $10^{35}$ fewer. The claim is not about how much we
-could ever know. It is about how much there is to know.
+could ever know. It is about how much there is to know — and it is a conjecture,
+supported by consistency rather than proof.
 
 ### The expression
 
@@ -38689,10 +38698,12 @@ $$
 
 Two theories that appear to share nothing — a theory of gravity in a curved
 space of one higher dimension, and a quantum field theory with no gravity at all
-living on its edge — turn out to be two descriptions of the same thing. Change
-the question in one and the answer arrives in the other, translated by a
-dictionary. If the correspondence is right, space itself is not fundamental. It
-is what a certain kind of quantum entanglement looks like from far away.
+living on its edge — are conjectured to be two descriptions of the same thing.
+Change the question in one and, if the conjecture holds, the answer arrives in
+the other, translated by a dictionary. The correspondence is not proved: it has
+passed many checks and has no known counterexample, but it remains a conjecture.
+If it is right, space itself is not fundamental. It is what a certain kind of
+quantum entanglement looks like from far away.
 
 ### The expression
 
@@ -38833,48 +38844,48 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 
 | Symbol | Read as | Uses |
 |:------:|:--------|-----:|
-| ⇒ | implies | 31 |
+| ⇒ | implies | 30 |
+| μ | mu | 29 |
 | ∂ | partial | 26 |
 | Σ | the sum of | 24 |
-| · | times | 20 |
-| μ | mu | 20 |
+| · | times | 21 |
 | π | pi | 20 |
 | ∫ | the integral of | 14 |
 | ≤ | is less than or equal to | 14 |
+| φ | phi | 14 |
 | Δ | Delta | 13 |
 | ≥ | is greater than or equal to | 13 |
-| φ | phi | 13 |
-| ∇ | nabla | 12 |
+| ∇ | nabla | 13 |
+| ν | nu | 12 |
 | → | tends to | 11 |
 | ω | omega | 10 |
+| ψ | psi | 10 |
+| θ | theta | 10 |
 | ℓ | ell | 9 |
+| γ | gamma | 9 |
 | √ | the square root of | 9 |
 | × | times | 9 |
 | δ | delta | 8 |
-| γ | gamma | 8 |
 | λ | lambda | 8 |
 | ρ | rho | 8 |
 | β | beta | 7 |
 | ≡ | is congruent to | 7 |
-| ψ | psi | 7 |
 | σ | sigma | 7 |
-| θ | theta | 7 |
 | Ω | Omega | 6 |
-| ν | nu | 6 |
+| ∈ | is an element of | 6 |
 | Γ | Gamma | 5 |
 | ℏ | h bar | 5 |
-| ∈ | is an element of | 5 |
 | ∮ | the contour integral of | 5 |
 | τ | tau | 5 |
 | α | alpha | 4 |
 | mod | modulo | 4 |
 | χ | chi | 4 |
+| ∞ | infinity | 4 |
 | ε | epsilon | 4 |
 | Λ | Lambda | 3 |
 | ≈ | is approximately | 3 |
 | … | and so on | 3 |
 | ⇔ | if and only if | 3 |
-| ∞ | infinity | 3 |
 | ξ | xi | 3 |
 | ζ | zeta | 3 |
 | Ψ | Psi | 2 |

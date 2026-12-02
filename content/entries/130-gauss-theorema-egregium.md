@@ -44,6 +44,7 @@ symbols:
   meaning: the radius of a sphere or of the generating circle of a torus
   status: unverified
 connection: "how a surface bends in space ↔ what a ruler laid on the surface can measure"
+payoff: "The reason a flat map of the earth cannot preserve every distance"
 connections:
 - '131'
 - '129'

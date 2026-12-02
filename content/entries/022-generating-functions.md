@@ -38,6 +38,7 @@ symbols:
     meaning: the coefficient extraction operator, applied to a series to return a sub n
     status: unverified
 connection: "a sequence of counts ↔ one algebraic object"
+payoff: "The dictionary from combinatorial constructions to algebraic equations, and the singularity analysis that yields asymptotic counts"
 connections:
   - '012'
   - '021'

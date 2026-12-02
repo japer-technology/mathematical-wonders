@@ -42,6 +42,7 @@ symbols:
     meaning: a number of photons sharing one frequency
     status: unverified
 connection: "a photon’s colour ↔ the energy it carries"
+payoff: "Why the same constant prices a quantum of light, an electron's wavelength and a clock's oscillation, as one exchange rate"
 connections:
   - '226'
   - '247'

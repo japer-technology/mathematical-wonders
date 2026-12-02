@@ -31,6 +31,7 @@ symbols:
     meaning: the horizontal and vertical integer coordinates of lattice points in the rectangle example
     status: verified
 connection: "continuous area ↔ a count of interior and boundary points"
+payoff: "The gluing argument that makes the point count additive, and the warning that no such count works in three dimensions"
 connections:
   - '038'
   - '129'

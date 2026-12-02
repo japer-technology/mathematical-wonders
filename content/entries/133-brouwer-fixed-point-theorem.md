@@ -40,6 +40,7 @@ symbols:
   meaning: the displacement x minus f of x, the direction of the ray in the retraction construction
   status: unverified
 connection: "continuity of a self-map ↔ the unavoidable stationary point"
+payoff: "A tool that proves equilibria exist without ever constructing one"
 connections:
 - '132'
 - '134'

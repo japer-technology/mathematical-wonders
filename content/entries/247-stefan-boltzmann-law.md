@@ -52,6 +52,7 @@ symbols:
     meaning: energy density of the radiation field inside a cavity at temperature T
     status: verified
 connection: "surface temperature ↔ the power a surface radiates"
+payoff: "Why a fourth power emerges from a spectrum with no scale of its own, its constant assembled from fundamental constants"
 connections:
   - '245'
   - '225'

@@ -50,6 +50,7 @@ symbols:
     meaning: the endpoints of the interval, where the boundary conditions are imposed
     status: verified
 connection: "two boundary conditions ↔ a discrete set of allowed frequencies"
+payoff: "The reason boundary conditions select a discrete, orthogonal set of allowed frequencies"
 connections:
   - '103'
   - '183'

@@ -41,6 +41,7 @@ symbols:
   meaning: the operator that differentiates the expression following it with respect to x
   status: unverified
 connection: "a chain of dependent rates ↔ one multiplied rate"
+payoff: "The proof that linearisations compose, avoiding the division-by-zero trap, the engine of automatic differentiation"
 connections:
 - '050'
 - '054'

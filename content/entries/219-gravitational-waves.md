@@ -47,6 +47,7 @@ symbols:
     meaning: the length of a detector arm, and the change in it under strain
     status: unverified
 connection: "an accelerating quadrupole mass ↔ a measurable strain in space"
+payoff: "Why gravity's waves must be quadrupole, since conservation forbids monopole and dipole radiation"
 connections:
   - '210'
   - '216'

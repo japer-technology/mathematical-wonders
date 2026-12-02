@@ -50,6 +50,7 @@ symbols:
     meaning: the intermediate vector in the forward solve, equal to U x
     status: unverified
 connection: "elimination ↔ a reusable pair of triangular matrices"
+payoff: "The recovery of the discarded multipliers, so one factorisation serves a hundred right-hand sides"
 connections:
   - '097'
   - '100'

@@ -40,6 +40,7 @@ symbols:
     meaning: a common divisor used in the invariance argument
     status: unverified
 connection: "remainders of division ↔ the common measure of two numbers"
+payoff: "The invariance that makes remainders preserve the common divisors, yielding gcds too large to factor and the coefficients behind modular inverses"
 connections:
   - '002'
   - '003'

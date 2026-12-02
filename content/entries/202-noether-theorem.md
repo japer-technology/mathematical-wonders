@@ -50,6 +50,7 @@ symbols:
     meaning: respectively the mass, spring stiffness, displacement from equilibrium and mechanical energy in the ideal oscillator example
     status: verified
 connection: "continuous invariance of an action ↔ a conservation law"
+payoff: "Why conservation is a consequence of laws that refuse to privilege a place, time or direction, predicted before any motion is solved"
 connections:
   - '196'
   - '197'

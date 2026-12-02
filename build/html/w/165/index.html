@@ -30,7 +30,7 @@
   <p class="entry-number">Wonder 165 · Part XI · Information &amp; Computation</p>
   <h1>Shannon channel-capacity theorem</h1>
   <p class="entry-date"><time>1948–1949</time></p>
-  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>B</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>S</mi><mi>/</mi><mi>N</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C=B \log _{2}(1+S/N)</annotation></semantics></math></p></div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><munder><mi mathvariant="normal">max</mi><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow></munder><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>;</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>C</mi><mtext mathvariant="normal">Gaussian</mtext></msub><mo>=</mo><mi>B</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>S</mi><mi>/</mi><mi>N</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C=\max_{p(x)} I(X;Y),\qquad C_{\text{Gaussian}}=B \log _{2}(1+S/N)</annotation></semantics></math></p></div>
   <figure class="entry-plate">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A channel, its noise, and the rate it can carry.">
@@ -91,6 +91,8 @@
       <tr><td><code>N</code></td><td>the noise power falling within the same band, in the same units as S</td></tr>
       <tr><td><code>S/N</code></td><td>the signal-to-noise power ratio, a dimensionless number, not a decibel figure</td></tr>
       <tr><td><code>N₀</code></td><td>the noise power per hertz, so that N equals N₀ times B when the noise is flat</td></tr>
+      <tr><td><code>I(X;Y)</code></td><td>the mutual information between channel input and output, the quantity the capacity definition maximises</td></tr>
+      <tr><td><code>p(x)</code></td><td>a distribution over channel inputs, the object the maximisation runs over</td></tr>
       </tbody>
     </table>
   </section>

@@ -37,6 +37,7 @@ symbols:
     meaning: the exponent of two in the prime factorisation of a positive integer x
     status: unverified
 connection: "the diagonal of a unit square ↔ no ratio of whole numbers"
+payoff: "The method of deriving an integer equation that forces a contradiction, reusable against other impossibility claims"
 connections:
   - '033'
   - '088'

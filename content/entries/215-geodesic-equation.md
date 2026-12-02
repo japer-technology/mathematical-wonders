@@ -38,6 +38,7 @@ symbols:
     meaning: an affine parameter used in place of proper time along a null path
     status: unverified
 connection: "free fall ↔ the straightest available path in a curved geometry"
+payoff: "How the Christoffel term cancels the bending that coordinates introduce, making free fall mean zero acceleration in the geometry itself"
 connections:
   - '210'
   - '214'

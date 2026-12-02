@@ -46,6 +46,7 @@ symbols:
     meaning: the charge-conjugate spinor, which solves the equation with the opposite coupling to the potential
     status: unverified
 connection: "negative-energy solutions ↔ a particle with reversed charge"
+payoff: "The pattern of trusting a forced mathematical consequence: a particle predicted from structure, confirmed four years later"
 connections:
   - '234'
   - '213'

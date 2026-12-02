@@ -13,11 +13,11 @@ themes:
 - limits
 expression:
   kind: mixed
-  latex: f_{n}\to f \text{and} |f_{n}|\le g \text{integrable} \Rightarrow \int f_{n}\to \int
-    f
+  latex: f_{n}\to f \text{ a.e.},\quad |f_{n}|\le g,\quad \int g<\infty \quad\Rightarrow\quad \int |f_{n}-f|\to 0
   source: fₙ→f and |fₙ|≤g integrable ⇒ ∫fₙ→∫f
   confidence: high
-  notes: []
+  notes:
+    - the canonical conclusion has been completed editorially to the theorem's stronger L-one form; the source string is unchanged
 symbols:
   - symbol: f_n
     meaning: the nth function of a sequence of measurable functions on a measure space
@@ -34,7 +34,11 @@ symbols:
   - symbol: n
     meaning: the index of the sequence, running through the positive integers
     status: unverified
+  - symbol: '|fₙ−f|'
+    meaning: the absolute difference between the nth function and the limit; its integral tending to zero is the theorem's conclusion
+    status: unverified
 connection: "a pointwise limit of functions ↔ the limit of their integrals"
+payoff: "The licence to exchange limit and integral whenever one dominating integrable function bounds every term"
 connections:
   - '060'
   - '059'
@@ -44,7 +48,7 @@ sources:
   - fatou1906
 status: editorial-review
 accessibility:
-  spoken: If a sequence of functions tends pointwise to a limit function and every term is bounded in size by one fixed integrable function, then the integrals of the terms tend to the integral of the limit.
+  spoken: If a sequence of measurable functions converges to a limit almost everywhere and every term is bounded in size by one fixed integrable function, then the integral of the absolute difference between the terms and the limit tends to zero.
   equations:
     - alt: The integral of twice g is at most the limit inferior, as n tends to infinity, of the integral of twice g minus the absolute difference between f sub n and f, and that equals the integral of twice g minus the limit superior of the integral of the absolute difference.
       note: the Fatou argument that proves the theorem

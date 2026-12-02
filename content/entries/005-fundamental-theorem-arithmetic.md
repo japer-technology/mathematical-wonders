@@ -34,6 +34,7 @@ symbols:
     meaning: the norm on the ring of numbers a plus b root minus five, equal to a squared plus five b squared
     status: unverified
 connection: "a whole number ↔ a list of prime powers"
+payoff: "The understanding that unique factorisation is a theorem about division, not multiplication, and fails in some number systems"
 connections:
   - '003'
   - '004'

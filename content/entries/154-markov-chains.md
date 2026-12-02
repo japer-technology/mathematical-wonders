@@ -36,6 +36,7 @@ symbols:
     meaning: the eigenvalue of the transition matrix with second largest modulus, which sets the mixing rate
     status: unverified
 connection: "a state that summarises the past ↔ long-run probabilities"
+payoff: "The ability to compute long-run state probabilities from one transition matrix"
 connections:
   - '147'
   - '148'

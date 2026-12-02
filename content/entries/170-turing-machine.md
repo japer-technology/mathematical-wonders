@@ -41,6 +41,7 @@ symbols:
     meaning: the complete instantaneous description of the machine, namely its state, its tape contents and the head position
     status: verified
 connection: "a finite rule table ↔ any effective computation"
+payoff: "A precise substitute for the word procedure, made of one tape, states and local rewriting"
 connections:
   - '171'
   - '172'

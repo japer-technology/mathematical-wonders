@@ -41,6 +41,7 @@ symbols:
     meaning: the flow parameter, not a spatial coordinate
     status: unverified
 connection: "a loop-shrinking condition ↔ the whole shape of a three-dimensional space"
+payoff: "A procedure, run-cut-cap-repeat on Ricci flow, that settles a century-old shape question"
 connections:
   - '137'
   - '138'

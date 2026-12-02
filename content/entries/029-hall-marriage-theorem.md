@@ -37,6 +37,7 @@ symbols:
     meaning: a matching, a set of edges no two of which share a vertex
     status: unverified
 connection: "a count of neighbours for each group ↔ a complete assignment with nothing left over"
+payoff: "The certification that any failed matching exhibits a bottleneck group, the criterion behind efficient assignment algorithms"
 connections:
   - '016'
   - '023'

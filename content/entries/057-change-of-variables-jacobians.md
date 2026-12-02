@@ -41,6 +41,7 @@ symbols:
     meaning: the volume element in the new coordinates, equal to du one through du n
     status: unverified
 connection: "a coordinate change ↔ the stretching of volume"
+payoff: "The local-linearisation proof that the determinant is the volume scale, underlying density transformations and sampling methods"
 connections:
   - '100'
   - '145'

@@ -37,6 +37,7 @@ symbols:
     meaning: the map from a residue modulo M to the tuple of its residues modulo each m_i
     status: verified
 connection: "several remainders ↔ one integer modulo the product"
+payoff: "The assurance that separate remainders, gathered one modulus at a time, reconstruct a unique integer with nothing left over"
 connections:
   - '081'
   - '083'

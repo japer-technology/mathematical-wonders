@@ -44,6 +44,7 @@ symbols:
   meaning: the divergence operator, the flux out of a small closed surface per unit volume
   status: unverified
 connection: "charge inside a closed surface ↔ flux of the field through that surface"
+payoff: "The solid-angle mechanism behind shape independence, so any closed surface counts enclosed sources exactly"
 connections:
 - '203'
 - '141'

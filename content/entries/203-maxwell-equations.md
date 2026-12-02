@@ -50,6 +50,7 @@ symbols:
   meaning: the speed of the waves the equations permit in vacuum, 2.998 × 10⁸ metres per second
   status: unverified
 connection: "four local field laws ↔ light as a self-propagating electromagnetic wave"
+payoff: "The unification of radio, light and X-rays as one field theory whose wave speed is set by two laboratory constants"
 connections:
 - '204'
 - '205'

@@ -47,6 +47,7 @@ symbols:
   meaning: an unspecified point between a and x at which the highest derivative in the remainder is evaluated
   status: unverified
 connection: "derivatives at one point ↔ the shape of the function nearby"
+payoff: "The repeated-Rolle argument that attaches a provable error bound to every truncated polynomial approximation"
 connections:
 - '052'
 - '055'

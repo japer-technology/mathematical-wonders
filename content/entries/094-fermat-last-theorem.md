@@ -37,6 +37,7 @@ symbols:
     meaning: the conductor of an elliptic curve, the integer recording the primes of bad reduction
     status: unverified
 connection: "a schoolroom equation ↔ the modularity of elliptic curves"
+payoff: "The scale of the problem: a claim a schoolchild can state whose proof required the modularity of elliptic curves"
 connections:
   - '033'
   - '082'

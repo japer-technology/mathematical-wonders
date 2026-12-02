@@ -40,6 +40,7 @@ symbols:
     meaning: absolute temperature and entropy, which enter through the thermodynamic identity
     status: verified
 connection: "heat and work ↔ two routes for the same change in internal energy"
+payoff: "Why a machine returning to its starting state must balance heat and work exactly, bookkeeping excluding the first perpetual motion"
 connections:
   - '196'
   - '241'

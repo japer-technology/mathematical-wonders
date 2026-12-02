@@ -41,6 +41,7 @@ symbols:
   meaning: a point of the plane that does not lie on the curve
   status: unverified
 connection: "a non-self-intersecting loop ↔ a definite inside and a definite outside"
+payoff: "An integral formula that tells whether a point lies inside a wiggly closed curve"
 connections:
 - '136'
 - '133'

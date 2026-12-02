@@ -49,6 +49,7 @@ symbols:
     meaning: the number of microscopic states compatible with the macroscopic description
     status: unverified
 connection: "information content ↔ horizon area"
+payoff: "Why a semi-classical argument ties a black hole's information to horizon area, a formula tested only in special cases, not derived generally"
 connections:
   - '224'
   - '255'
@@ -104,7 +105,10 @@ holes with the same three numbers are the same hole. Yet the same object carries
 more entropy than anything else of comparable size, roughly $10^{19}$ times a
 crude estimate for the Sun. The formula that resolves the tension is strange in
 one specific way. If entropy counts arrangements, the arrangements are not
-distributed through the interior. They scale with the area of the horizon.
+distributed through the interior. They scale with the area of the horizon. The
+identification is theoretical rather than observational: its support comes from
+thermodynamic consistency and one string-theoretic counting in a restricted
+case, not from a measurement.
 
 ### The expression
 

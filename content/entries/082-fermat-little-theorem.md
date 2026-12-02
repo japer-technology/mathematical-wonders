@@ -33,6 +33,7 @@ symbols:
     meaning: the product of the nonzero residues, used in the permutation proof
     status: unverified
 connection: "a prime modulus ↔ a fixed period in the powers of every base"
+payoff: "The view that the theorem is a fact about the size of a finite group, not about powers"
 connections:
   - '081'
   - '083'

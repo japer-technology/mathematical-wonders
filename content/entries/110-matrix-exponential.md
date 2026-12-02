@@ -42,6 +42,7 @@ symbols:
     meaning: a state vector evolving under the differential equation x dot equals A x
     status: unverified
 connection: "a linear differential equation ↔ a matrix power series"
+payoff: "One power series that contains the entire continuous-time behaviour of every linear system, decay and oscillation included"
 connections:
   - '102'
   - '111'

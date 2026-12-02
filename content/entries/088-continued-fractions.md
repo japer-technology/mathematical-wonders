@@ -39,6 +39,7 @@ symbols:
     meaning: a positive integer that is not a perfect square, whose continued fraction supplies the solutions of Pell’s equation
     status: unverified
 connection: "an irrational number ↔ its best rational approximations"
+payoff: "The contrast with decimals: truncations of a continued fraction beat cut-off decimals at the same cost"
 connections:
   - '087'
   - '007'

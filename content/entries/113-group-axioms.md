@@ -35,6 +35,7 @@ symbols:
   meaning: the order of the group, the number of its elements
   status: unverified
 connection: "a set with a reversible rule of combination ↔ every symmetry of every object"
+payoff: "The omission that makes the definition powerful: saying nothing about what the elements are lets one theorem cover many objects"
 connections:
 - '114'
 - '115'

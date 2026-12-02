@@ -40,6 +40,7 @@ symbols:
     meaning: the common limiting value, when it exists
     status: verified
 connection: "two vanishing quantities ↔ the ratio of their rates"
+payoff: "The Cauchy mean value argument behind the rule, and the growth hierarchy it reveals among powers, logarithms and exponentials"
 connections:
   - '049'
   - '053'

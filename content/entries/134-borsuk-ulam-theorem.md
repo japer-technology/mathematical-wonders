@@ -44,6 +44,7 @@ symbols:
   meaning: the auxiliary function measuring the difference between a value and its antipodal value
   status: unverified
 connection: "an antipodal pair of points on a sphere ↔ one unavoidable coincidence of measurements"
+payoff: "The ham sandwich conclusion that two planar regions can always be halved by one straight line"
 connections:
 - '133'
 - '135'

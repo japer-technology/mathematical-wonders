@@ -133,6 +133,13 @@ class Entry:
             "The hidden connection", "Hidden connection")
 
     @property
+    def payoff(self) -> str | None:
+        """The editor's one-sentence completion of 'this entry earns a separate
+        place because the reader gains ...'. Written in the editorial pass; not
+        part of the author's original manuscript."""
+        return self.meta.get("payoff")
+
+    @property
     def summary(self) -> str:
         stated = self.section("What it says", "The meaning")
         if stated:
@@ -256,6 +263,7 @@ def catalogue(book: Book, include_body: bool = False) -> dict:
             "editorial": entry.meta.get("editorial", {}),
             "summary": entry.summary,
             "connection": entry.connection,
+            "payoff": entry.payoff,
             "path": entry.path.relative_to(entry.path.parents[2]).as_posix(),
         }
         if include_body:

@@ -44,6 +44,7 @@ symbols:
     meaning: the equilibrium constant of a reaction, a ratio of activities at equilibrium
     status: unverified
 connection: "energy and entropy at fixed temperature and pressure ↔ the direction of chemical change"
+payoff: "Why one arithmetic combination reproduces a melting point from two tabulated quantities, locating the crossover temperature exactly"
 connections:
   - '242'
   - '243'

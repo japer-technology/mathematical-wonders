@@ -42,6 +42,7 @@ symbols:
     meaning: the reduced wavelength, the wavelength divided by two pi, equal to h bar over p
     status: unverified
 connection: "a particle’s momentum ↔ the wavelength of its matter wave"
+payoff: "Why a wavelength belongs to a momentum state rather than to a particle, arising from position–momentum conjugacy alone"
 connections:
   - '225'
   - '167'

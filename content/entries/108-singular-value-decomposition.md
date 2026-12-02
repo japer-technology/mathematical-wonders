@@ -51,6 +51,7 @@ symbols:
     meaning: the identity matrix in the worked decomposition
     status: unverified
 connection: "an arbitrary linear map ↔ independent orthogonal stretches"
+payoff: "The reduction of any linear map, however rectangular or singular, to independent orthogonal stretches"
 connections:
   - '102'
   - '103'

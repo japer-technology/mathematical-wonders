@@ -46,6 +46,7 @@ symbols:
   meaning: the period of that circular orbit, in seconds
   status: unverified
 connection: "electric and magnetic fields ↔ the trajectory of a charged particle"
+payoff: "How a force that does no work still fixes every charged-particle path, bending without changing speed"
 connections:
 - '193'
 - '196'

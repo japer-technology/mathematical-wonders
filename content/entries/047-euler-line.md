@@ -37,6 +37,7 @@ symbols:
     meaning: position vectors of the three vertices measured from a chosen origin
     status: unverified
 connection: "four different centres ↔ one line with a fixed ratio"
+payoff: "The coordinate choice that makes the orthocentre, centroid and nine-point centre fall out of one vector equation"
 connections:
   - '043'
   - '035'

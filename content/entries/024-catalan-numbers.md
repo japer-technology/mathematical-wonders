@@ -31,6 +31,7 @@ symbols:
     meaning: the generating function of the sequence, used in the insight and the demonstration
     status: unverified
 connection: a polygon’s triangulations ↔ a single sequence of counts
+payoff: "The binary split into left and right parts that one recurrence explains across bracketing, tree and path problems"
 connections:
   - '013'
   - '021'

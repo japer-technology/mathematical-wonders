@@ -46,6 +46,7 @@ symbols:
     meaning: the growth rate of a perturbation of wavenumber k
     status: unverified
 connection: "two chemicals spreading at different rates ↔ a fixed pattern with a selected spacing"
+payoff: "The mechanism by which a faster-diffusing inhibitor locks chemical patterns to one wavelength"
 connections:
   - '183'
   - '185'

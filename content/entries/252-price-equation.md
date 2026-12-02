@@ -43,6 +43,7 @@ symbols:
     meaning: the mean trait of the offspring of one individual, used in the derivation
     status: unverified
 connection: "the covariance between trait and fitness ↔ the change in the mean trait"
+payoff: "Why the identity cannot be wrong and therefore cannot predict, needing a model of fitness and transmission to say anything"
 connections:
   - '148'
   - '251'

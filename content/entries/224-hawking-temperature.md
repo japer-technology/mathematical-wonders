@@ -47,6 +47,7 @@ symbols:
     meaning: the Schwarzschild radius, twice G M divided by c squared
     status: unverified
 connection: "a horizon ↔ a temperature"
+payoff: "How quantum fields on a fixed classical background give a horizon a temperature, an unobserved prediction resting on untested high-energy assumptions"
 connections:
   - '223'
   - '218'
@@ -103,7 +104,10 @@ construction, and yet the object has a temperature and radiates. The temperature
 belongs to no material: it is fixed by the mass alone, and inversely. A hole of
 one solar mass sits at $6\times10^{-8}$ kelvin, far below the microwave
 background, so it absorbs more than it emits and grows. A hole of $10^{11}$
-kilograms is at $10^{12}$ kelvin and vanishes in a few billion years.
+kilograms is at $10^{12}$ kelvin and vanishes in a few billion years. The
+temperature is a prediction of quantum field theory on a fixed curved
+background, resting on assumptions about physics at energies never probed, and
+no black hole has been observed to radiate.
 
 ### The expression
 

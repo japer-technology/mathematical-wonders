@@ -41,6 +41,7 @@ symbols:
     meaning: the boundary of a surface, a union of circles for a compact surface
     status: unverified
 connection: "every closed surface ↔ one point on a two-entry list"
+payoff: "The cut-and-cap procedure that reduces any surface, step by step, to a sphere with handles or cross-caps"
 connections:
   - '129'
   - '131'

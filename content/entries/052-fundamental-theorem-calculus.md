@@ -41,6 +41,7 @@ symbols:
   meaning: the accumulation function, the integral of f from a to x
   status: unverified
 connection: "an accumulated rate ↔ the net change between two endpoints"
+payoff: "The telescoping observation that sums of differences collapse, making differentiation and integration inverses and computation possible"
 connections:
 - '053'
 - '056'

@@ -41,6 +41,7 @@ symbols:
     meaning: a positive integer exponent in expressions for powers of A
     status: unverified
 connection: "a direction the map cannot bend ↔ a scalar the map multiplies by"
+payoff: "The reduction of a whole matrix to one scalar on the directions it cannot bend"
 connections:
 - '100'
 - '103'

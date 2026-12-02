@@ -47,6 +47,7 @@ symbols:
   meaning: the radius of the sphere in the geodesic-triangle example
   status: unverified
 connection: "curvature spread over a surface ↔ the number of holes it encloses"
+payoff: "A way to predict a closed surface's total curvature from its hole count alone"
 connections:
 - '129'
 - '130'

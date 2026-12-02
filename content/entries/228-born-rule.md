@@ -12,10 +12,11 @@ themes:
   - particle-physics
 expression:
   kind: math
-  latex: P = |\psi |^{2}
+  latex: P(x)=|\psi (x)|^{2},\qquad P(a)=|\langle a|\psi \rangle |^{2}
   source: P = |ψ|²
   confidence: high
-  notes: []
+  notes:
+    - the display has been extended editorially to show the continuous density and discrete-outcome forms side by side; the source string records the compact form alone
 symbols:
   - symbol: P
     meaning: a probability density in the continuous case, or a probability for a discrete outcome
@@ -42,6 +43,7 @@ symbols:
     meaning: a relative phase between two amplitudes
     status: unverified
 connection: "a complex amplitude ↔ the frequency of an observed outcome"
+payoff: "Why probability is the squared length of a projection, phases dropping out of results while still directing interference"
 connections:
   - '229'
   - '145'
@@ -49,7 +51,7 @@ connections:
 sources: []
 status: editorial-review
 accessibility:
-  spoken: The probability of finding a particle at a point equals the squared magnitude of its wave function at that point.
+  spoken: The probability density of finding the particle at a point is the squared modulus of the wave function there, and the probability of a discrete outcome a is the squared modulus of the inner product of its eigenstate with the state.
   equations:
     - alt: The probability of outcome a equals the squared modulus of the inner product of the eigenstate a with the state psi.
       note: discrete form of the rule used in the demonstration

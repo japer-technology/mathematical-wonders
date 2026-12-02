@@ -40,6 +40,7 @@ symbols:
     meaning: the speed of the particle relative to the observer
     status: unverified
 connection: "energy and momentum ↔ one invariant length"
+payoff: "Why the relation's minus sign is what lets massless particles carry energy and momentum at all"
 connections:
   - '212'
   - '210'

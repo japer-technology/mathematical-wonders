@@ -46,6 +46,7 @@ symbols:
     meaning: the modular curve parametrising elliptic curves with a cyclic subgroup of order N
     status: unverified
 connection: "point counts on a cubic ↔ Fourier coefficients of a modular form"
+payoff: "The surprise that two recipes which never mention each other produce identical lists of numbers"
 connections:
   - '091'
   - '094'

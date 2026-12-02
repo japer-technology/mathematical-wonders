@@ -40,6 +40,7 @@ symbols:
     meaning: the error x_n minus x star at step n
     status: unverified
 connection: "a tangent line ↔ a root of a nonlinear equation"
+payoff: "The realisation that quadratic convergence and spectacular failure both follow from truncating Taylor after one term"
 connections:
   - '050'
   - '053'

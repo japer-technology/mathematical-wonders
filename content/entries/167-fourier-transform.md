@@ -37,6 +37,7 @@ symbols:
     meaning: the Dirac delta, a distribution concentrated at zero rather than an ordinary function
     status: unverified
 connection: "a waveform ↔ the list of frequencies it contains"
+payoff: "A lossless translation between a waveform and its frequency list, with energy conserved"
 connections:
   - '166'
   - '168'

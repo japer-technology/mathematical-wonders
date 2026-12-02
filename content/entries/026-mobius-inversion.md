@@ -35,6 +35,7 @@ symbols:
     meaning: the assertion that the two displayed statements are equivalent
     status: unverified
 connection: divisor sums ↔ the terms they were built from
+payoff: "The one-identity cancellation that lets a sum over divisors be reversed, extending to any finite poset"
 connections:
   - '022'
   - '023'

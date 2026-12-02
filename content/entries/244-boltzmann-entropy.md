@@ -40,6 +40,7 @@ symbols:
     meaning: the energy of a macrostate and the absolute temperature of the system or its reservoir
     status: verified
 connection: "a count of microscopic arrangements ↔ a measurable entropy in joules per kelvin"
+payoff: "Why the logarithm is forced: only it turns products of independent arrangements into sums"
 connections:
   - '161'
   - '243'

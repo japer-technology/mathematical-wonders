@@ -40,6 +40,7 @@ symbols:
     meaning: the free group on two generators, the fundamental group of a wedge of two circles
     status: unverified
 connection: "loops in a space ↔ words in a group"
+payoff: "The ability to distinguish spaces by testing whether loops round different holes commute"
 connections:
   - '138'
   - '142'

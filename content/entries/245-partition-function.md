@@ -44,6 +44,7 @@ symbols:
     meaning: the energy gap between the two states of the two-level model
     status: unverified
 connection: "one weighted sum over states ↔ the whole of equilibrium thermodynamics"
+payoff: "Why the exponential weight is forced: independent systems must factorise, and temperature must match a thermometer"
 connections:
   - '241'
   - '244'

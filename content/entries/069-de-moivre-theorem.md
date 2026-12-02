@@ -33,6 +33,7 @@ symbols:
     meaning: those coordinates after the angle has been multiplied by n
     status: verified
 connection: "raising to a power ↔ multiplying an angle"
+payoff: "A rule that turns integer powers into angle multiplication, reducing n multiplications to one"
 connections:
   - '041'
   - '066'

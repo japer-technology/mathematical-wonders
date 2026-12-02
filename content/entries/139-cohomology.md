@@ -40,6 +40,7 @@ symbols:
     meaning: the two functors appearing in the universal coefficient theorem
     status: unverified
 connection: "measuring holes ↔ multiplying the measurements"
+payoff: "A multiplication on hole measurements that separates spaces which share identical hole counts"
 connections:
   - '138'
   - '140'

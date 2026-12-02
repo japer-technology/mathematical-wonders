@@ -41,6 +41,7 @@ symbols:
     meaning: the Gödel sentence of the first theorem, constructed to assert its own unprovability
     status: verified
 connection: "a system’s own axioms ↔ the one sentence they cannot certify"
+payoff: "The precise limit that a consistent system cannot certify its own consistency"
 connections:
   - '173'
   - '172'

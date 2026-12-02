@@ -43,6 +43,7 @@ symbols:
     meaning: the dimension of V, equal to the number of columns of a matrix for T
     status: verified
 connection: "what a map preserves ↔ what it collapses"
+payoff: "The accounting that predicts solution sets: none, one, or a family whose size is fixed in advance"
 connections:
   - '097'
   - '098'

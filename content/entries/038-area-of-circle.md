@@ -33,6 +33,7 @@ symbols:
     meaning: the number of sides of the regular polygon used to bound the disk
     status: unverified
 connection: "a length scale ↔ the area it sweeps out"
+payoff: "The derivative link that area grows at rate equal to circumference, explaining why one constant serves both formulas"
 connections:
   - '039'
   - '045'

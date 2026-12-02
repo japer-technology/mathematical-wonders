@@ -49,6 +49,7 @@ symbols:
     meaning: the Dirac delta, a distribution describing a source concentrated at a point
     status: unverified
 connection: "a distribution of source ↔ the curvature of a potential"
+payoff: "The rule that a potential's curvature is read off locally from the source density at each point"
 connections:
   - '180'
   - '181'

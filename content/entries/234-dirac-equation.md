@@ -45,6 +45,7 @@ symbols:
     meaning: the gyromagnetic ratio, equal to two for the Dirac equation at lowest order
     status: verified
 connection: "a first-order wave equation ↔ spin and antimatter"
+payoff: "How little freedom relativity leaves an equation: the matrix dimension is where the new physics has to live"
 connections:
   - '235'
   - '233'

@@ -46,6 +46,7 @@ symbols:
     meaning: the partition function, obtained from the path integral by continuing to imaginary time
     status: unverified
 connection: "a sum over all paths ↔ the classical path of least action"
+payoff: "Why the classical path is selected by interference alone, neighbouring phases agreeing while all others cancel"
 connections:
   - '199'
   - '227'

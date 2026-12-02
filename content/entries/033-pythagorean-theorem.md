@@ -30,6 +30,7 @@ symbols:
     meaning: the lengths of the two segments into which that altitude divides the hypotenuse
     status: unverified
 connection: "a square corner ↔ an equation between three areas"
+payoff: "The decomposition of a right triangle into two scaled copies of itself, the engine behind every distance formula"
 connections:
   - '034'
   - '036'

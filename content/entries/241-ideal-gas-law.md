@@ -47,6 +47,7 @@ symbols:
     meaning: the internal energy of the gas
     status: unverified
 connection: "a count of molecules ↔ the pressure, volume and temperature of a dilute gas"
+payoff: "The mechanical reading of pressure as momentum delivered per unit area, from which the whole law follows"
 connections:
   - '242'
   - '244'

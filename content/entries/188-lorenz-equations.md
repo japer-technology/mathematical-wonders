@@ -44,6 +44,7 @@ symbols:
     meaning: the pair of nonzero fixed points, which exist only when rho exceeds one
     status: unverified
 connection: "three deterministic equations ↔ error growth that destroys prediction"
+payoff: "The explanation of how a deterministic system can still destroy predictions from rounding-level error"
 connections:
   - '185'
   - '187'

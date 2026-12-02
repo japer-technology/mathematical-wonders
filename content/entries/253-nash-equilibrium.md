@@ -38,6 +38,7 @@ symbols:
   meaning: a mixed strategy for player i, a probability distribution over S_i
   status: unverified
 connection: "a best reply to everyone else ↔ an outcome no one can improve alone"
+payoff: "Why randomisation guarantees an equilibrium exists, supplying the convexity a fixed-point argument requires"
 connections:
 - '133'
 - '251'

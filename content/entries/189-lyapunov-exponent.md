@@ -40,6 +40,7 @@ symbols:
     meaning: the base of natural logarithms, a convention that fixes the units of the exponent
     status: unverified
 connection: "a measurement error ↔ the date at which a forecast stops working"
+payoff: "The number that converts an error's growth rate into the date a forecast stops working"
 connections:
   - '187'
   - '188'

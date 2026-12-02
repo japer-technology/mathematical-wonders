@@ -41,6 +41,7 @@ symbols:
     meaning: the mass of a radiating body before and after it emits energy E
     status: unverified
 connection: "inertia ↔ energy content"
+payoff: "Why mass is a measure of confined energy, so a hot brick is heavier and a nucleus lighter than its parts"
 connections:
   - '213'
   - '210'

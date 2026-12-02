@@ -40,6 +40,7 @@ symbols:
     meaning: the bandwidth of a channel in hertz, used in the historical statement of Nyquist’s rate
     status: unverified
 connection: "a continuous waveform ↔ a finite list of samples"
+payoff: "The exact condition, sampling above twice the highest frequency, under which samples determine the whole waveform"
 connections:
   - '167'
   - '168'

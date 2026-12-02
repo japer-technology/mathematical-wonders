@@ -43,6 +43,7 @@ symbols:
     meaning: the metric tensor, which replaces the constant coefficients when spacetime is curved
     status: unverified
 connection: "disagreement about space and time ↔ one agreed number"
+payoff: "The causal classification that one invariant supplies, turning questions about influence into sign checks on a single number"
 connections:
   - '209'
   - '211'

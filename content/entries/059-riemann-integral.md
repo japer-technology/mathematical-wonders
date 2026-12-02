@@ -45,6 +45,7 @@ symbols:
     meaning: the notation left behind by the widths as the mesh tends to zero
     status: unverified
 connection: "finite rectangle sums ↔ the area under a curve"
+payoff: "The understanding that integrability is squeezing total oscillation, and why pointwise limits can escape the Riemann class"
 connections:
   - '052'
   - '049'

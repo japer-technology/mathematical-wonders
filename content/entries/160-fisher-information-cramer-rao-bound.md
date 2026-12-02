@@ -45,6 +45,7 @@ symbols:
     meaning: the number of independent observations in the sample
     status: unverified
 connection: "the curvature of a likelihood ↔ the smallest variance an unbiased estimator can reach"
+payoff: "A floor on estimator variance showing that halving uncertainty costs four times the observations"
 connections:
   - '151'
   - '153'

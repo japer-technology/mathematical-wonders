@@ -43,6 +43,7 @@ symbols:
     meaning: the number density of conduction electrons in a metal
     status: unverified
 connection: "a sign under particle exchange ↔ the filling of shells and the volume of matter"
+payoff: "Why exclusion is a fact about determinants: two identical rows make the wavefunction vanish, no dynamics needed"
 connections:
   - '233'
   - '227'

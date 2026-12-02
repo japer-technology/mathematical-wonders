@@ -43,6 +43,7 @@ symbols:
     meaning: a positive real parameter in the schematic explicit-formula terms
     status: verified
 connection: "complex zeros ↔ the size of fluctuations in prime distribution"
+payoff: "An exact statement of an unproved claim: nontrivial zeros on one line would cap the fluctuation of the primes"
 connections:
   - '090'
   - '091'

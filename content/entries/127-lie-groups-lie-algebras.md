@@ -41,6 +41,7 @@ symbols:
     meaning: an angle in radians, the parameter of a one-parameter rotation subgroup
     status: unverified
 connection: "a continuous family of symmetries ↔ a finite-dimensional algebra of generators"
+payoff: "The correspondence between a curved symmetry group and the linear algebra at its identity, where brackets measure non-commutation"
 connections:
   - '110'
   - '202'

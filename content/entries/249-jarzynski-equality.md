@@ -46,6 +46,7 @@ symbols:
     meaning: the standard deviation of the work distribution in the Gaussian example
     status: unverified
 connection: "irreversible work in one run ↔ reversible free energy in the limit"
+payoff: "Why an exact free-energy measurement can come from violent driving, the answer living in the rarest trajectories"
 connections:
   - '243'
   - '156'

@@ -34,6 +34,7 @@ symbols:
     meaning: the two roots of r squared equals r plus one, approximately 1.618 and minus 0.618
     status: unverified
 connection: "a two-term rule ↔ exponential growth at an irrational rate"
+payoff: "The closed form that turns the recurrence into a nearest-integer formula and reveals its hidden characteristic equation"
 connections:
   - '015'
   - '021'

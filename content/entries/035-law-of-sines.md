@@ -30,6 +30,7 @@ symbols:
     meaning: the sine function, applied to an angle
     status: unverified
 connection: "an angle ↔ the chord it cuts from a circle"
+payoff: "The circumcircle reading that lets one angle and one length fix a whole triangle, enabling measurement across uncrossable distances"
 connections:
   - '036'
   - '039'

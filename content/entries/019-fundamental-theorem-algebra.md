@@ -44,6 +44,7 @@ symbols:
     meaning: the eighth root of unity used to write the four roots of z to the fourth plus one
     status: unverified
 connection: "one imaginary unit ↔ every polynomial equation solved at once"
+payoff: "The minimum-modulus argument that locates a root for every polynomial, the reason eigenvalues and partial fractions always exist"
 connections:
   - '018'
   - '075'

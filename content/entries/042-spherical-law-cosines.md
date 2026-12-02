@@ -30,6 +30,7 @@ symbols:
     meaning: the radius of the sphere when it is not the unit sphere
     status: unverified
 connection: "the distance between two points on a sphere ↔ the angle at the centre of the sphere"
+payoff: "The dot-product derivation that makes great-circle distances a one-line computation for navigation"
 connections:
   - '036'
   - '041'

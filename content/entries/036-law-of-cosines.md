@@ -31,6 +31,7 @@ symbols:
     meaning: a general angle between two vectors, used where no triangle is drawn
     status: unverified
 connection: "the angle between two sides ↔ the length of the third"
+payoff: "The dimensional insight that the correction term is an area, generalising to covariance and the metric tensor"
 connections:
   - '033'
   - '035'

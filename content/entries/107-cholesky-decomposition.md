@@ -41,6 +41,7 @@ symbols:
     meaning: a vector of independent unit-variance entries in the statistical reading
     status: verified
 connection: "a symmetric positive-definite matrix ↔ a triangular square root"
+payoff: "The half-cost square root of a symmetric positive definite matrix, whose failure at a specific entry doubles as a test"
 connections:
   - '105'
   - '104'

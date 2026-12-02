@@ -47,6 +47,7 @@ symbols:
   meaning: the length of the moving conductor that cuts the field, in metres
   status: unverified
 connection: "rate of change of magnetic flux ↔ circulation of an electric field"
+payoff: "Why induction responds to rate of change alone, the minus sign being the energy balance that keeps generators honest"
 connections:
 - '203'
 - '206'

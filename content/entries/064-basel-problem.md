@@ -38,6 +38,7 @@ symbols:
     meaning: a cut-off in the partial sum, used to show how slowly the series converges
     status: unverified
 connection: "a sum of reciprocals of squares ↔ the circle constant"
+payoff: "The coefficient-comparison technique that finds circles hiding in an integer sum, the seed of analytic number theory"
 connections:
   - '090'
   - '054'

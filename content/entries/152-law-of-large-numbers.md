@@ -40,6 +40,7 @@ symbols:
     meaning: probability, assigned by the underlying probability space
     status: unverified
 connection: "a random average ↔ a fixed expectation"
+payoff: "The guarantee that a sample average settles near the expectation while the sum itself keeps wandering"
 connections:
   - '158'
   - '153'

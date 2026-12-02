@@ -37,6 +37,7 @@ symbols:
     meaning: the running index in the pairing argument, ranging from 1 to n
     status: unverified
 connection: "a fixed step ↔ a straight line through equally spaced points"
+payoff: "The forward-backward pairing that turns a sum of equally spaced terms into one multiplication"
 connections:
   - '002'
   - '081'

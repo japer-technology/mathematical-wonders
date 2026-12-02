@@ -48,6 +48,7 @@ symbols:
     meaning: the exponent in the prime-power expansion of the logarithm of zeta
     status: unverified
 connection: "the count of primes below x ↔ x divided by its logarithm"
+payoff: "The precise sense in which primes are regular: unpredictable singly, their running count follows x divided by its logarithm"
 connections:
   - '090'
   - '093'

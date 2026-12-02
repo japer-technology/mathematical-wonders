@@ -38,6 +38,7 @@ symbols:
     meaning: logarithm to base two, so that the result is counted in bits
     status: unverified
 connection: "a message’s field of alternatives ↔ a measurable price in bits"
+payoff: "The number of yes-or-no questions that optimally names an outcome, in bits"
 connections:
   - '164'
   - '162'

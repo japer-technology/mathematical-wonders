@@ -47,6 +47,7 @@ symbols:
     meaning: a positive integer exponent in the iteration by powers of A
     status: unverified
 connection: "entrywise positivity ↔ a unique dominant growth rate"
+payoff: "The single restriction — positivity, no cancellation — that forces a unique dominant growth rate and a positive direction"
 connections:
   - '102'
   - '103'

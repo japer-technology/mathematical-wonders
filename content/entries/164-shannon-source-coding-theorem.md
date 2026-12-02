@@ -38,6 +38,7 @@ symbols:
     meaning: the sum over symbols of two to the power minus the codeword length, which no prefix code can push above one
     status: unverified
 connection: "an ensemble’s uncertainty ↔ the smallest average description length"
+payoff: "The proof that no compressor beats the entropy floor, plus codes that approach it within one bit"
 connections:
   - '161'
   - '163'

@@ -46,6 +46,7 @@ symbols:
     meaning: the real and imaginary parts of s, so that s equals sigma plus i t
     status: unverified
 connection: "the value at s ↔ the value at 1 − s"
+payoff: "The exact correction — a power of pi and a gamma factor — that makes the zeta function mirror-symmetric"
 connections:
   - '079'
   - '090'

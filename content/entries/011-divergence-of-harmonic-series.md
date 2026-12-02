@@ -37,6 +37,7 @@ symbols:
     meaning: the Euler–Mascheroni constant, about 0.5772, in the asymptotic estimate for the partial sums
     status: unverified
 connection: "terms that vanish ↔ a total without bound"
+payoff: "The doubling-block grouping in which each block contributes at least a half, however small its terms become"
 connections:
   - '010'
   - '006'

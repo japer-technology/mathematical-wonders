@@ -36,6 +36,7 @@ symbols:
     meaning: the imaginary unit, with i squared equal to minus one
     status: unverified
 connection: "a rotation-and-scale map ↔ two partial differential equations"
+payoff: "The link between two partial differential equations and a geometric rigidity no real function of two variables needs to respect"
 connections:
   - '050'
   - '068'

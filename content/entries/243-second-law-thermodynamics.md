@@ -41,6 +41,7 @@ symbols:
     meaning: the number of particles, or of independent two-state units, in a counting argument
     status: unverified
 connection: "a count of microscopic arrangements ↔ the direction of spontaneous change"
+payoff: "Why reversible mechanics plus enormous numbers produces irreversible thermodynamics, direction living in the arithmetic, not the laws"
 connections:
   - '244'
   - '246'

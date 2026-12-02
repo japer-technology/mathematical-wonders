@@ -34,6 +34,7 @@ symbols:
     meaning: a nonzero residue, in the pairing argument
     status: unverified
 connection: "a factorial modulo p ↔ the definition of primality"
+payoff: "An exact characterisation: the congruence holds for primes and fails for every composite, so primality is a property of the residue system"
 connections:
   - '082'
   - '081'

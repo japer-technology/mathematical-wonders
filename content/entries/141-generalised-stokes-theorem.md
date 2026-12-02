@@ -37,6 +37,7 @@ symbols:
     meaning: the dimension of the region M
     status: unverified
 connection: "an integral over a region ↔ an integral over the region’s boundary"
+payoff: "The reason four classical theorems are one, and a way to trade region integrals for rim integrals"
 connections:
   - '131'
   - '139'

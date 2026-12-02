@@ -35,6 +35,7 @@ symbols:
     meaning: the additive identity
     status: verified
 connection: "e, i, π, 1 and 0 ↔ one relation"
+payoff: "The concentrated special case: one line where five foundational constants meet"
 connections:
   - '066'
   - '068'

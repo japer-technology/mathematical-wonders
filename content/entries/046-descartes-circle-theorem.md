@@ -33,6 +33,7 @@ symbols:
     meaning: the semiperimeter of the triangle formed by the centres of three mutually tangent circles
     status: unverified
 connection: "tangency ↔ a quadratic in reciprocal radii"
+payoff: "The move to curvatures that makes four-circle tangency an exact quadratic, generating exactly listable Apollonian packings"
 connections:
   - '033'
   - '037'

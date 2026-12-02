@@ -35,6 +35,7 @@ symbols:
     meaning: summation over the integer index k from 0 to n
     status: unverified
 connection: "a power of a sum ↔ a count of subsets"
+payoff: "The generalisation to fractional exponents that lets one series compute square roots and define the binomial distribution"
 connections:
   - '013'
   - '025'

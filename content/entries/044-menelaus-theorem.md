@@ -34,6 +34,7 @@ symbols:
     meaning: the perpendicular distances from the three vertices to the transversal
     status: unverified
 connection: "three points on one line ↔ a product of directed side ratios"
+payoff: "The distance-projection proof showing a straight line cannot cut all three sides internally, recorded in the minus sign"
 connections:
   - '043'
   - '042'

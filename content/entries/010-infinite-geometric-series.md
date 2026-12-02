@@ -34,6 +34,7 @@ symbols:
     meaning: the first term when the series does not begin at one, used in the significance
     status: unverified
 connection: "an endless sum ↔ a finite area"
+payoff: "The insight that infinitely many terms reduce to the behaviour of one shrinking monomial"
 connections:
   - '009'
   - '049'

@@ -50,6 +50,7 @@ symbols:
     meaning: the unknown of the worked example and its transform
     status: verified
 connection: "a history over all time ↔ a function of a decay rate"
+payoff: "A change of viewpoint that turns solving linear differential equations into polynomial division and table lookup"
 connections:
   - '167'
   - '168'

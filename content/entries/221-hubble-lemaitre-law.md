@@ -40,6 +40,7 @@ symbols:
     meaning: the speed of light in vacuum, 2.998 times ten to the eighth metres per second
     status: unverified
 connection: "a galaxy’s distance ↔ its recession speed"
+payoff: "Why the relation must be linear: any other law would single out a centre that homogeneity forbids"
 connections:
   - '220'
   - '211'

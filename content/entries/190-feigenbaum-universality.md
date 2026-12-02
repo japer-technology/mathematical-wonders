@@ -37,6 +37,7 @@ symbols:
     meaning: the doubling operator on functions, whose fixed point organises the whole cascade
     status: unverified
 connection: "a one-line difference equation ↔ a measured constant in a convection experiment"
+payoff: "The reason one constant, 4.6692, appears in every quadratic-map period-doubling cascade"
 connections:
   - '187'
   - '191'

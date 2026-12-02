@@ -38,6 +38,7 @@ symbols:
     meaning: the number of vertices and the size of the monochromatic pattern in the Ramsey demonstration
     status: unverified
 connection: "a probability estimate over random candidates ↔ a guarantee that at least one candidate exists"
+payoff: "The union-bound insight that a chance below one certifies something exists, even when construction is impossible"
 connections:
   - '030'
   - '157'

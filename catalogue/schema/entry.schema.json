@@ -76,6 +76,10 @@
       "type": "string",
       "description": "The single sentence naming what this wonder connects, used by posters and the catalogue."
     },
+    "payoff": {
+      "type": "string",
+      "description": "One sentence completing 'this entry earns a separate place because the reader gains ...'. Written in the editorial pass; not part of the author's manuscript."
+    },
     "connections": {
       "type": "array",
       "items": { "type": "string", "pattern": "^[0-9]{3}$" },

@@ -13,11 +13,11 @@ themes:
   - cosmology
 expression:
   kind: math
-  latex: r_{s}=2GM/c^{2}
+  latex: ds^{2}=-\left(1-\frac{r_{s}}{r}\right)c^{2}dt^{2}+\frac{dr^{2}}{1-r_{s}/r}+r^{2}\left(d\theta^{2}+\sin^{2}\theta\,d\varphi^{2}\right)
   source: r_s=2GM/c²
   confidence: medium
   notes:
-    - 'left in math mode as variables: GM'
+    - 'the imported line displayed the Schwarzschild radius alone; the editor displays the metric, the object the entry treats; the radius formula is defined in the body'
 symbols:
   - symbol: rₛ
     meaning: the Schwarzschild radius, a coordinate radius associated with a mass
@@ -43,7 +43,11 @@ symbols:
   - symbol: θ, φ
     meaning: the usual angular coordinates on the sphere
     status: unverified
+  - symbol: ds²
+    meaning: the squared line element, the spacetime distance between nearby events
+    status: unverified
 connection: "a spherical mass ↔ the radius at which its escape velocity reaches the speed of light"
+payoff: "Why the horizon is a coordinate breakdown rather than a singularity, a vacuum solution fixed entirely by mass"
 connections:
   - '216'
   - '218'
@@ -51,7 +55,7 @@ connections:
 sources: []
 status: editorial-review
 accessibility:
-  spoken: The Schwarzschild radius equals two times the gravitational constant times the mass, divided by the square of the speed of light.
+  spoken: The squared spacetime distance equals minus, one minus r sub s over r, times c squared d t squared, plus d r squared over one minus r sub s over r, plus r squared times d theta squared plus sine squared theta d phi squared.
   equations:
     - alt: The line element equals minus one minus r sub s over r, times c squared d t squared, plus d r squared divided by one minus r sub s over r, plus r squared times the angular part.
       note: the Schwarzschild metric written in Schwarzschild coordinates

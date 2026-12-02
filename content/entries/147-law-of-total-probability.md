@@ -40,6 +40,7 @@ symbols:
     meaning: the part of B that falls inside the case Aᵢ
     status: unverified
 connection: "one overall probability ↔ a weighted average of conditional probabilities"
+payoff: "The explanation of how aggregate rates can reverse the ordering seen in every subgroup"
 connections:
   - '145'
   - '146'

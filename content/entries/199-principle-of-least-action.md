@@ -43,6 +43,7 @@ symbols:
     meaning: the mass and spring stiffness of the harmonic oscillator used to test stationarity
     status: unverified
 connection: "a light ray’s quickest route ↔ a planet’s orbit"
+payoff: "How one number assigned to a whole path selects the motion at each instant, a global criterion equivalent to local laws"
 connections:
   - '200'
   - '193'

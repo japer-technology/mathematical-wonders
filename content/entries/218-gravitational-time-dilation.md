@@ -47,6 +47,7 @@ symbols:
     meaning: a small height difference and the local gravitational acceleration in the laboratory example
     status: unverified
 connection: "depth in a gravitational well ↔ the rate of a clock"
+payoff: "Why no clock design can escape the effect: the rate difference is a geometric fact, not a mechanism"
 connections:
   - '211'
   - '214'

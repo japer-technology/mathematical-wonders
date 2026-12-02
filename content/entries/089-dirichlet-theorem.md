@@ -49,6 +49,7 @@ symbols:
     meaning: the number of primes in that supposed finite list
     status: unverified
 connection: "a residue class modulo d ↔ infinitely many primes inside it"
+payoff: "The proved guarantee that no admissible arithmetic progression runs out of primes, however uneven the short-range counts"
 connections:
   - '081'
   - '090'

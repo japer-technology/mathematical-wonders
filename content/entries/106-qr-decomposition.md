@@ -47,6 +47,7 @@ symbols:
     meaning: the identity matrix, of order n in the relation Q transpose Q equals I
     status: unverified
 connection: "a matrix ↔ orthogonal directions plus a triangular record"
+payoff: "A factorisation that names the independent directions and records how nearly each column was already spanned"
 connections:
   - '104'
   - '105'

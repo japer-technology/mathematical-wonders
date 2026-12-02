@@ -40,6 +40,7 @@ symbols:
     meaning: a real angle and a point of the disk, the parameters in an automorphism of the disk
     status: unverified
 connection: "an arbitrary simply connected region ↔ one canonical round disk"
+payoff: "The insight that preserving angles never smooths a corner, yet a canonical map to the disk still always exists"
 connections:
   - '071'
   - '075'

@@ -44,6 +44,7 @@ symbols:
     meaning: the ratio of a circle’s circumference to its diameter
     status: unverified
 connection: "a contour integral ↔ a finite sum of local residues"
+payoff: "The guarantee that everything between singularities is irrelevant, so the whole integral reduces to finitely many local numbers"
 connections:
   - '073'
   - '071'

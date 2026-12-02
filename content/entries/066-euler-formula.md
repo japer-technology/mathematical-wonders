@@ -33,6 +33,7 @@ symbols:
     meaning: the auxiliary product of e to the power i x with cosine x minus i sine x, used to prove the identity
     status: verified
 connection: "growth at its own rate ↔ uniform motion round a circle"
+payoff: "The exponential reread as continuous rotation: distance travelled along the circle becomes a point, with cosine and sine as coordinates"
 connections:
   - '067'
   - '068'

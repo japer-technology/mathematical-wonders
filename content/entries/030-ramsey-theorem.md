@@ -35,6 +35,7 @@ symbols:
     meaning: a chosen vertex and three of its neighbours used in the proof of the six-vertex case
     status: unverified
 connection: "an arbitrary two-colouring of a large complete graph ↔ a monochromatic copy of a demanded pattern"
+payoff: "The one-vertex pigeonhole argument showing complete disorder is impossible beyond a finite, unknown threshold"
 connections:
   - '013'
   - '016'

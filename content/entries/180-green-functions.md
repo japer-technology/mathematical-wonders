@@ -46,6 +46,7 @@ symbols:
     meaning: the source point in the one-dimensional demonstration
     status: unverified
 connection: "one point source ↔ the solution for every source"
+payoff: "A two-point function that solves an equation for every source with one integral"
 connections:
   - '178'
   - '181'

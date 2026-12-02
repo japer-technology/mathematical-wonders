@@ -30,7 +30,7 @@
   <p class="entry-number">Wonder 061 · Part IV · Calculus &amp; Real Analysis</p>
   <h1>Dominated convergence theorem</h1>
   <p class="entry-date"><time>1902–1906</time></p>
-  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mi>f</mi><mtext mathvariant="normal">and</mtext><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false" form="prefix">|</mo><mo>≤</mo><mi>g</mi><mtext mathvariant="normal">integrable</mtext><mo>⇒</mo><mo>∫</mo><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mo>∫</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">f_{n}\to f \text{and} |f_{n}|\le g \text{integrable} \Rightarrow \int f_{n}\to \int f</annotation></semantics></math></p></div>
+  <div class="entry-expression"><p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mi>f</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> a.e.</mtext></mrow><mo>,</mo><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false" form="prefix">|</mo><mo>≤</mo><mi>g</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>∫</mo><mi>g</mi><mo>&lt;</mo><mi>∞</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mo>∫</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo>−</mo><mi>f</mi><mo stretchy="false" form="prefix">|</mo><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_{n}\to f \text{ a.e.},\quad |f_{n}|\le g,\quad \int g&lt;\infty \quad\Rightarrow\quad \int |f_{n}-f|\to 0</annotation></semantics></math></p></div>
   <figure class="entry-plate">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A sequence of curves held inside one that dominates them.">
@@ -84,6 +84,7 @@
       <tr><td><code>g</code></td><td>a fixed non-negative integrable function that bounds every f_n in absolute value</td></tr>
       <tr><td><code>∫</code></td><td>the Lebesgue integral over the whole measure space, taken with respect to the measure</td></tr>
       <tr><td><code>n</code></td><td>the index of the sequence, running through the positive integers</td></tr>
+      <tr><td><code>|fₙ−f|</code></td><td>the absolute difference between the nth function and the limit; its integral tending to zero is the theorem&#x27;s conclusion</td></tr>
       </tbody>
     </table>
   </section>

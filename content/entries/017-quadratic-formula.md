@@ -40,6 +40,7 @@ symbols:
     meaning: the principal square root, real when the discriminant is non-negative and complex otherwise
     status: unverified
 connection: "three coefficients ↔ where a parabola crosses its axis"
+payoff: "The shift that removes the linear term, plus the warning that the formula cancels digits when roots differ wildly"
 connections:
   - '018'
   - '019'

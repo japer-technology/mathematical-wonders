@@ -13,10 +13,11 @@ themes:
   - information
 expression:
   kind: mixed
-  latex: E \ge k_{BT} \ln 2 \text{per erased bit}
+  latex: E \ge k_{B}T \ln 2 \text{ per erased bit}
   source: E ≥ k_BT ln 2 per erased bit
   confidence: high
-  notes: []
+  notes:
+    - the canonical temperature factor is rendered as the product of Boltzmann's constant and the temperature; the source string is unchanged
 symbols:
   - symbol: E
     meaning: the energy that must be dissipated as heat when one bit is erased
@@ -43,6 +44,7 @@ symbols:
     meaning: free energy of the memory, whose change sets the minimum work at fixed temperature
     status: unverified
 connection: "one erased bit ↔ a quantum of heat in the bath"
+payoff: "Why erasure alone, among logical operations, must cost energy, since it is the one that cannot be undone"
 connections:
   - '244'
   - '161'

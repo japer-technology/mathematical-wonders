@@ -36,6 +36,7 @@ symbols:
     meaning: the auxiliary quantity z plus one over z used to solve the fifth-degree case
     status: verified
 connection: "the solutions of one polynomial ↔ the vertices of a regular polygon"
+payoff: "The full catalogue of finite rotational symmetry from a single elementary equation, since every cyclic group appears among these polygons"
 connections:
   - '069'
   - '081'

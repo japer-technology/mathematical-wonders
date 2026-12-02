@@ -34,6 +34,7 @@ symbols:
     meaning: the boundary values along the edges, both equal to 1
     status: unverified
 connection: "an addition rule ↔ a table of binomial coefficients"
+payoff: "The two-case splitting perspective that derives every identity in the triangle from one decomposition principle"
 connections:
   - '012'
   - '002'

@@ -30,6 +30,7 @@
   .title { font-size: 1.05rem; }
   .meta { font-size: .78rem; color: var(--muted); margin: .25rem 0 0 3.4rem; }
   .conn { font-style: italic; }
+  .payoff-meta { display: block; }
   .empty { color: var(--muted); padding: 2rem 0; display: none; }
 </style>
 </head>
@@ -87,7 +88,9 @@
         '<span class="title">' + escapeHtml(e.title) + '</span></span>' +
         '<span class="meta">' + escapeHtml(e.partTitle) +
         (e.connection ? ' · <span class="conn">' + escapeHtml(e.connection) + '</span>' : '') +
-        '</span></a></li>';
+        '</span>' +
+        (e.payoff ? '<span class="meta payoff-meta">' + escapeHtml(e.payoff) + '</span>' : '') +
+        '</a></li>';
     }
     list.innerHTML = html;
     empty.style.display = items.length ? "none" : "block";
@@ -105,7 +108,7 @@
     if (!q) { render(entries); return; }
     render(entries.filter(function (e) {
       return (e.id + " " + e.title + " " + e.discipline + " " + e.partTitle +
-              " " + e.summary + " " + e.connection).toLowerCase().indexOf(q) !== -1;
+              " " + e.summary + " " + e.connection + " " + (e.payoff || "")).toLowerCase().indexOf(q) !== -1;
     }));
   }
 

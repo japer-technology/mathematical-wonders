@@ -43,6 +43,7 @@ symbols:
   meaning: a dimensionless factor multiplying every length in a family of similar orbits
   status: verified
 connection: "an orbital period ↔ the size of the orbit"
+payoff: "Why the exponent three is a fingerprint of an inverse-square force, letting orbits weigh unseen masses"
 connections:
 - '194'
 - '196'

@@ -44,6 +44,7 @@ symbols:
     meaning: the constants fixing the Diophantine class of frequencies, with tau greater than n minus one
     status: unverified
 connection: "a slight perturbation ↔ most of the regular motion surviving it"
+payoff: "The condition, badly approximable frequencies, under which invariant tori survive small perturbations"
 connections:
   - '201'
   - '195'

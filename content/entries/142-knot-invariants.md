@@ -41,6 +41,7 @@ symbols:
     meaning: the three Reidemeister moves, the local diagram changes that generate knot equivalence
     status: unverified
 connection: "a tangled loop ↔ a polynomial that no deformation can alter"
+payoff: "A polynomial that certifies two knots as different whenever their values disagree"
 connections:
   - '137'
   - '138'

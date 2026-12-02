@@ -40,6 +40,7 @@ symbols:
     meaning: the characteristic coordinates x minus c t and x plus c t
     status: unverified
 connection: "a plucked shape ↔ two profiles sliding apart at fixed speed"
+payoff: "The prediction that wave profiles travel at a fixed speed without changing shape"
 connections:
   - '183'
   - '179'

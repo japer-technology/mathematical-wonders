@@ -37,6 +37,7 @@ symbols:
     meaning: the k-th Betti number, the rank of the free part of the k-th homology group
     status: unverified
 connection: "holes of dimension k ↔ holes of dimension n minus k"
+payoff: "The ability to predict one half of a manifold's hole structure from the other half"
 connections:
   - '129'
   - '139'

@@ -36,6 +36,7 @@ symbols:
     meaning: the ring of residue classes modulo n, with addition and multiplication inherited from the integers
     status: verified
 connection: "a remainder on division ↔ a finite ring in which arithmetic still works"
+payoff: "The exact boundary of the quotient trick: addition and multiplication survive discarding quotients, division works only for divisors coprime to the modulus"
 connections:
   - '084'
   - '082'

@@ -36,6 +36,7 @@ symbols:
     meaning: probability, evaluated under the distribution of X
     status: unverified
 connection: "variance ↔ a distribution-free ceiling on tail probability"
+payoff: "A distribution-free ceiling on tail probabilities using variance alone, valid for every variable with one"
 connections:
   - '157'
   - '152'

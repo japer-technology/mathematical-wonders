@@ -41,6 +41,7 @@ symbols:
     meaning: the tuple of coordinates of v relative to the ordered basis B
     status: unverified
 connection: "arrows, polynomials and signals ↔ one list of coordinates"
+payoff: "The deal that makes abstraction pay: choose a basis freely, but its size is fixed by the space alone"
 connections:
   - '097'
   - '099'

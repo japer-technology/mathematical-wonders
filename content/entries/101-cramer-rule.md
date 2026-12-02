@@ -43,6 +43,7 @@ symbols:
     meaning: the columns of A, taken in order, each a column vector
     status: unverified
 connection: "each unknown of a linear system ↔ a ratio of two signed volumes"
+payoff: "The answer written down first, with no intermediate variables and no decisions about rows"
 connections:
 - '100'
 - '105'

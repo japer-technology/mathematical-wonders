@@ -41,6 +41,7 @@ symbols:
     meaning: the Shannon entropy of P, the smallest average code length for a source distributed as P
     status: unverified
 connection: "a wrong model ↔ the average excess cost in bits"
+payoff: "The exact per-symbol cost, in bits, of encoding data with the wrong distribution"
 connections:
   - '161'
   - '164'

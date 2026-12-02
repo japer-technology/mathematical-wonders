@@ -43,6 +43,7 @@ symbols:
     meaning: the identity matrix, whose determinant is one
     status: unverified
 connection: "signed volume of a parallelepiped ↔ a sum of signed products of entries"
+payoff: "One scalar that answers four questions at once: independence, unique solution, orientation, volume scale"
 connections:
 - '099'
 - '101'

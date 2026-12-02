@@ -495,6 +495,15 @@ from counting and proof, through geometry and infinity, into symmetry,
 probability, information, computation, dynamics, relativity, quantum
 theory and the modern frontier where information and physics
 increasingly meet.</p>
+<p>Two further choices shape the contents. The first is emphasis:
+classical physics, relativity, quantum theory and statistical physics
+occupy roughly a quarter of the collection, because the journey is
+designed to end where information and physical theory meet. The second
+is omission: optimisation, networks and statistical inference each
+receive less space than a survey of mathematics would give them. This is
+a particular atlas of the subject — the author’s — not a representative
+miniature, and the admission rule above, not a claim of balance, is what
+holds the contents together.</p>
 <p>Some entries are equations. Others are theorems, principles,
 constructions or open problems. They share one admission rule: each must
 possess at least two of three qualities—fundamental importance, a
@@ -691,7 +700,7 @@ sources before relying on it.</p>
 that counting alone cannot answer. These first sixteen wonders show how
 arithmetic grows into proof, infinity, recursion and inevitability.</p>
 <h2 id="w001">001. Peano axioms</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo minsize="120%" maxsize="120%" stretchy="true" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo><mo>∧</mo><mo>∀</mo><mi>n</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>⇒</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo minsize="120%" maxsize="120%" stretchy="true" form="postfix">)</mo><mo>⇒</mo><mo>∀</mo><mi>n</mi><mspace width="0.167em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\bigl(P(0)\wedge\forall n\,(P(n)\Rightarrow P(n+1))\bigr)\Rightarrow\forall n\,P(n)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>∈</mo><mi mathvariant="double-struck">ℕ</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mn>0</mn><mo>,</mo><mspace width="1.0em"></mspace><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>S</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo stretchy="false" form="postfix">)</mo><mo>⇒</mo><mi>m</mi><mo>=</mo><mi>n</mi><mo>,</mo><mspace width="1.0em"></mspace><mtext mathvariant="normal">and induction</mtext></mrow><annotation encoding="application/x-tex">0\in\mathbb{N},\quad S(n)\neq 0,\quad S(m)=S(n)\Rightarrow m=n,\quad\text{and induction}</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="Each number has a successor; the chain of them runs on without end.">
@@ -14722,7 +14731,7 @@ The cost is that integrability now means measurability rather than
 continuity, and the gain is that almost every theorem about limits can
 be stated without a separate hypothesis of uniform convergence.</p>
 <h2 id="w061">061. Dominated convergence theorem</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mi>f</mi><mtext mathvariant="normal">and</mtext><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false" form="prefix">|</mo><mo>≤</mo><mi>g</mi><mtext mathvariant="normal">integrable</mtext><mo>⇒</mo><mo>∫</mo><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mo>∫</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">f_{n}\to f \text{and} |f_{n}|\le g \text{integrable} \Rightarrow \int f_{n}\to \int f</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>→</mo><mi>f</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> a.e.</mtext></mrow><mo>,</mo><mspace width="1.0em"></mspace><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false" form="prefix">|</mo><mo>≤</mo><mi>g</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>∫</mo><mi>g</mi><mo>&lt;</mo><mi>∞</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mo>∫</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>f</mi><mi>n</mi></msub><mo>−</mo><mi>f</mi><mo stretchy="false" form="prefix">|</mo><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">f_{n}\to f \text{ a.e.},\quad |f_{n}|\le g,\quad \int g&lt;\infty \quad\Rightarrow\quad \int |f_{n}-f|\to 0</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A sequence of curves held inside one that dominates them.">
@@ -40351,7 +40360,7 @@ there are strings that no shorter description fits. The guarantee is
 statistical, which is why a second theory, about individual strings, was
 needed to say what compression means for one file.</p>
 <h2 id="w165">165. Shannon channel-capacity theorem</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mi>B</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>S</mi><mi>/</mi><mi>N</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C=B \log _{2}(1+S/N)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><munder><mi mathvariant="normal">max</mi><mrow><mi>p</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow></munder><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>;</mo><mi>Y</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>C</mi><mtext mathvariant="normal">Gaussian</mtext></msub><mo>=</mo><mi>B</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>S</mi><mi>/</mi><mi>N</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">C=\max_{p(x)} I(X;Y),\qquad C_{\text{Gaussian}}=B \log _{2}(1+S/N)</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A channel, its noise, and the rate it can carry.">
@@ -45113,7 +45122,7 @@ transmit a disturbance faster than
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>,
 and no ingenuity in the source changes that.</p>
 <h2 id="w185">185. Navier–Stokes equations</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>∂</mi><mi>v</mi><mi>/</mi><mi>∂</mi><mi>t</mi><mo>+</mo><mi>v</mi><mo>⋅</mo><mi>∇</mi><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi>∇</mi><mi>p</mi><mo>+</mo><mi>μ</mi><msup><mi>∇</mi><mn>2</mn></msup><mi>v</mi><mo>+</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">\rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo stretchy="false" form="prefix">(</mo><mi>∂</mi><mi>v</mi><mi>/</mi><mi>∂</mi><mi>t</mi><mo>+</mo><mi>v</mi><mo>⋅</mo><mi>∇</mi><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>−</mi><mi>∇</mi><mi>p</mi><mo>+</mo><mi>μ</mi><msup><mi>∇</mi><mn>2</mn></msup><mi>v</mi><mo>+</mo><mi>f</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>∇</mi><mo>⋅</mo><mi>v</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f,\qquad \nabla \cdot v=0</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="Streamlines, bending.">
@@ -51895,7 +51904,7 @@ an interpretation placed on the equations afterwards; it is what the
 left side measures, and the smallness of the constant is the only reason
 the word sounds strange.</p>
 <h2 id="w217">217. Schwarzschild solution</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>s</mi></msub><mo>=</mo><mn>2</mn><mi>G</mi><mi>M</mi><mi>/</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">r_{s}=2GM/c^{2}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mi>−</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><msub><mi>r</mi><mi>s</mi></msub><mi>r</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>c</mi><mn>2</mn></msup><mi>d</mi><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mfrac><mrow><mi>d</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><mrow><mn>1</mn><mo>−</mo><msub><mi>r</mi><mi>s</mi></msub><mi>/</mi><mi>r</mi></mrow></mfrac><mo>+</mo><msup><mi>r</mi><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>d</mi><msup><mi>θ</mi><mn>2</mn></msup><mo>+</mo><msup><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>2</mn></msup><mi>θ</mi><mspace width="0.167em"></mspace><mi>d</mi><msup><mi>φ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">ds^{2}=-\left(1-\frac{r_{s}}{r}\right)c^{2}dt^{2}+\frac{dr^{2}}{1-r_{s}/r}+r^{2}\left(d\theta^{2}+\sin^{2}\theta\,d\varphi^{2}\right)</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A funnel: the geometry around a mass.">
@@ -53207,7 +53216,10 @@ comparable size, roughly
 times a crude estimate for the Sun. The formula that resolves the
 tension is strange in one specific way. If entropy counts arrangements,
 the arrangements are not distributed through the interior. They scale
-with the area of the horizon.</p>
+with the area of the horizon. The identification is theoretical rather
+than observational: its support comes from thermodynamic consistency and
+one string-theoretic counting in a restricted case, not from a
+measurement.</p>
 <h3 id="the-expression-222">The expression</h3>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><msub><mi>k</mi><mi>B</mi></msub><mi>A</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>4</mn><msubsup><mi>ℓ</mi><mi>P</mi><mn>2</mn></msubsup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">S=k_{B}A/(4\ell_{P}^{2})</annotation></semantics></math>
 is an identification rather than a derivation from a complete theory. It
@@ -53395,7 +53407,10 @@ emits and grows. A hole of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>11</mn></msup><annotation encoding="application/x-tex">10^{11}</annotation></semantics></math>
 kilograms is at
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>12</mn></msup><annotation encoding="application/x-tex">10^{12}</annotation></semantics></math>
-kelvin and vanishes in a few billion years.</p>
+kelvin and vanishes in a few billion years. The temperature is a
+prediction of quantum field theory on a fixed curved background, resting
+on assumptions about physics at energies never probed, and no black hole
+has been observed to radiate.</p>
 <h3 id="the-expression-223">The expression</h3>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>H</mi></msub><mo>=</mo><mi>ℏ</mi><msup><mi>c</mi><mn>3</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mn>8</mn><mi>π</mi><mi>G</mi><mi>M</mi><msub><mi>k</mi><mi>B</mi></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T_{H}=\hbar c^{3}/(8\pi GMk_{B})</annotation></semantics></math>
 is a derived result, not a definition, and it is stated for the simplest
@@ -54375,7 +54390,7 @@ measurements, and it makes the energy of the system the thing that moves
 that amplitude along. Whether the amplitude describes a physical field
 or a state of knowledge is a question the equation leaves open.</p>
 <h2 id="w228">228. Born rule</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>ψ</mi><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">P = |\psi |^{2}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mi>ψ</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="prefix">⟨</mo><mi>a</mi><mo stretchy="false" form="prefix">|</mo><mi>ψ</mi><mo stretchy="false" form="postfix">⟩</mo><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">P(x)=|\psi (x)|^{2},\qquad P(a)=|\langle a|\psi \rangle |^{2}</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="Chances across a row of outcomes.">
@@ -56847,7 +56862,7 @@ why one Lagrangian can describe a world of massless gauge bosons and a
 world of heavy ones: the difference lies not in the equations but in
 which of their solutions we inhabit.</p>
 <h2 id="w240">240. Standard Model Lagrangian</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi mathvariant="script">ℒ</mi><mrow><mi>S</mi><mi>M</mi></mrow></msub><annotation encoding="application/x-tex">\mathcal{L} _{SM}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi mathvariant="script">ℒ</mi><mrow><mi>S</mi><mi>M</mi></mrow></msub><mo>=</mo><mi>−</mi><mfrac><mn>1</mn><mn>4</mn></mfrac><msubsup><mi>G</mi><mrow><mi>μ</mi><mi>ν</mi></mrow><mi>a</mi></msubsup><msup><mi>G</mi><mrow><mi>a</mi><mi>μ</mi><mi>ν</mi></mrow></msup><mo>−</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><msubsup><mi>W</mi><mrow><mi>μ</mi><mi>ν</mi></mrow><mi>i</mi></msubsup><msup><mi>W</mi><mrow><mi>i</mi><mi>μ</mi><mi>ν</mi></mrow></msup><mo>−</mo><mfrac><mn>1</mn><mn>4</mn></mfrac><msub><mi>B</mi><mrow><mi>μ</mi><mi>ν</mi></mrow></msub><msup><mi>B</mi><mrow><mi>μ</mi><mi>ν</mi></mrow></msup><mo>+</mo><mover><mi>ψ</mi><mo accent="true">‾</mo></mover><mspace width="0.167em"></mspace><mi>i</mi><msup><mi>γ</mi><mi>μ</mi></msup><msub><mi>D</mi><mi>μ</mi></msub><mi>ψ</mi><mo>+</mo><mo stretchy="false" form="prefix">|</mo><msub><mi>D</mi><mi>μ</mi></msub><mi>ϕ</mi><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup><mo>−</mo><mi>V</mi><mo stretchy="false" form="prefix">(</mo><mi>ϕ</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mtext mathvariant="normal">(Yukawa)</mtext><mo>+</mo><mi>θ</mi><mtext mathvariant="normal">-term</mtext></mrow><annotation encoding="application/x-tex">\mathcal{L}_{SM}=-\frac{1}{4}G^a_{\mu\nu}G^{a\mu\nu}-\frac{1}{4}W^i_{\mu\nu}W^{i\mu\nu}-\frac{1}{4}B_{\mu\nu}B^{\mu\nu}+\bar\psi\,i\gamma^\mu D_\mu\psi+|D_\mu\phi|^2-V(\phi)+\text{(Yukawa)}+\theta\text{-term}</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="A table of fields and their couplings.">
@@ -59080,7 +59095,7 @@ adds the exact size of the correction. The price of that exactness is an
 average dominated by the runs least likely to be seen, which is why a
 formula that is exact in principle still needs care in practice.</p>
 <h2 id="w250">250. Landauer’s principle</h2>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>≥</mo><msub><mi>k</mi><mrow><mi>B</mi><mi>T</mi></mrow></msub><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mtext mathvariant="normal">per erased bit</mtext></mrow><annotation encoding="application/x-tex">E \ge k_{BT} \ln 2 \text{per erased bit}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>≥</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi><mrow><mi mathvariant="normal">ln</mi><mo>&#8289;</mo></mrow><mn>2</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> per erased bit</mtext></mrow></mrow><annotation encoding="application/x-tex">E \ge k_{B}T \ln 2 \text{ per erased bit}</annotation></semantics></math></p>
 <figure class="entry-plate">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0"
      role="img" aria-label="Two states erased into one.">
@@ -60099,7 +60114,8 @@ each would allow that many; the principle allows about
 bits, a factor of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>10</mn><mn>35</mn></msup><annotation encoding="application/x-tex">10^{35}</annotation></semantics></math>
 fewer. The claim is not about how much we could ever know. It is about
-how much there is to know.</p>
+how much there is to know — and it is a conjecture, supported by
+consistency rather than proof.</p>
 <h3 id="the-expression-254">The expression</h3>
 <p>The source is a proposition with a modal verb in it: information
 <em>may</em> scale with boundary area. That “may” carries real weight,
@@ -60276,11 +60292,13 @@ which is not a proof but is more than an analogy.</p>
 <h3 id="the-wonder-255">The wonder</h3>
 <p>Two theories that appear to share nothing — a theory of gravity in a
 curved space of one higher dimension, and a quantum field theory with no
-gravity at all living on its edge — turn out to be two descriptions of
-the same thing. Change the question in one and the answer arrives in the
-other, translated by a dictionary. If the correspondence is right, space
-itself is not fundamental. It is what a certain kind of quantum
-entanglement looks like from far away.</p>
+gravity at all living on its edge — are conjectured to be two
+descriptions of the same thing. Change the question in one and, if the
+conjecture holds, the answer arrives in the other, translated by a
+dictionary. The correspondence is not proved: it has passed many checks
+and has no known counterexample, but it remains a conjecture. If it is
+right, space itself is not fundamental. It is what a certain kind of
+quantum entanglement looks like from far away.</p>
 <h3 id="the-expression-255">The expression</h3>
 <p>The left side is a quantum field theory calculation: the generating
 functional of correlation functions, with a source
@@ -60448,7 +60466,12 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">⇒</td>
 <td style="text-align: left;">implies</td>
-<td style="text-align: right;">31</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr>
+<td style="text-align: center;">μ</td>
+<td style="text-align: left;">mu</td>
+<td style="text-align: right;">29</td>
 </tr>
 <tr>
 <td style="text-align: center;">∂</td>
@@ -60463,12 +60486,7 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">·</td>
 <td style="text-align: left;">times</td>
-<td style="text-align: right;">20</td>
-</tr>
-<tr>
-<td style="text-align: center;">μ</td>
-<td style="text-align: left;">mu</td>
-<td style="text-align: right;">20</td>
+<td style="text-align: right;">21</td>
 </tr>
 <tr>
 <td style="text-align: center;">π</td>
@@ -60486,6 +60504,11 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">14</td>
 </tr>
 <tr>
+<td style="text-align: center;">φ</td>
+<td style="text-align: left;">phi</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
 <td style="text-align: center;">Δ</td>
 <td style="text-align: left;">Delta</td>
 <td style="text-align: right;">13</td>
@@ -60496,13 +60519,13 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">13</td>
 </tr>
 <tr>
-<td style="text-align: center;">φ</td>
-<td style="text-align: left;">phi</td>
+<td style="text-align: center;">∇</td>
+<td style="text-align: left;">nabla</td>
 <td style="text-align: right;">13</td>
 </tr>
 <tr>
-<td style="text-align: center;">∇</td>
-<td style="text-align: left;">nabla</td>
+<td style="text-align: center;">ν</td>
+<td style="text-align: left;">nu</td>
 <td style="text-align: right;">12</td>
 </tr>
 <tr>
@@ -60516,8 +60539,23 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">10</td>
 </tr>
 <tr>
+<td style="text-align: center;">ψ</td>
+<td style="text-align: left;">psi</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td style="text-align: center;">θ</td>
+<td style="text-align: left;">theta</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
 <td style="text-align: center;">ℓ</td>
 <td style="text-align: left;">ell</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">γ</td>
+<td style="text-align: left;">gamma</td>
 <td style="text-align: right;">9</td>
 </tr>
 <tr>
@@ -60533,11 +60571,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">δ</td>
 <td style="text-align: left;">delta</td>
-<td style="text-align: right;">8</td>
-</tr>
-<tr>
-<td style="text-align: center;">γ</td>
-<td style="text-align: left;">gamma</td>
 <td style="text-align: right;">8</td>
 </tr>
 <tr>
@@ -60561,18 +60594,8 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
-<td style="text-align: center;">ψ</td>
-<td style="text-align: left;">psi</td>
-<td style="text-align: right;">7</td>
-</tr>
-<tr>
 <td style="text-align: center;">σ</td>
 <td style="text-align: left;">sigma</td>
-<td style="text-align: right;">7</td>
-</tr>
-<tr>
-<td style="text-align: center;">θ</td>
-<td style="text-align: left;">theta</td>
 <td style="text-align: right;">7</td>
 </tr>
 <tr>
@@ -60581,8 +60604,8 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">6</td>
 </tr>
 <tr>
-<td style="text-align: center;">ν</td>
-<td style="text-align: left;">nu</td>
+<td style="text-align: center;">∈</td>
+<td style="text-align: left;">is an element of</td>
 <td style="text-align: right;">6</td>
 </tr>
 <tr>
@@ -60593,11 +60616,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">ℏ</td>
 <td style="text-align: left;">h bar</td>
-<td style="text-align: right;">5</td>
-</tr>
-<tr>
-<td style="text-align: center;">∈</td>
-<td style="text-align: left;">is an element of</td>
 <td style="text-align: right;">5</td>
 </tr>
 <tr>
@@ -60626,6 +60644,11 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <td style="text-align: right;">4</td>
 </tr>
 <tr>
+<td style="text-align: center;">∞</td>
+<td style="text-align: left;">infinity</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
 <td style="text-align: center;">ε</td>
 <td style="text-align: left;">epsilon</td>
 <td style="text-align: right;">4</td>
@@ -60648,11 +60671,6 @@ symbol, how it is read aloud, and the number of wonders that use it.</p>
 <tr>
 <td style="text-align: center;">⇔</td>
 <td style="text-align: left;">if and only if</td>
-<td style="text-align: right;">3</td>
-</tr>
-<tr>
-<td style="text-align: center;">∞</td>
-<td style="text-align: left;">infinity</td>
 <td style="text-align: right;">3</td>
 </tr>
 <tr>

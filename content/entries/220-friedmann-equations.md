@@ -46,6 +46,7 @@ symbols:
     meaning: the density of a component divided by the critical density
     status: unverified
 connection: "the expansion rate ↔ the density, curvature and vacuum energy of the universe"
+payoff: "How homogeneity and isotropy shrink ten field equations to one, letting two measured numbers yield the universe's age"
 connections:
   - '216'
   - '221'

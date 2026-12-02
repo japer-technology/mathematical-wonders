@@ -37,6 +37,7 @@ symbols:
     meaning: the modulus r and the angle θ, written as functions of z when the representation is being set up
     status: unverified
 connection: "a point in the plane ↔ a distance and a turn"
+payoff: "The reading of multiplication as composing distance with turn, so coordinates and products share one compact form"
 connections:
   - '066'
   - '069'

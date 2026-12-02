@@ -37,6 +37,7 @@ symbols:
     meaning: the real part of the complex number s, the quantity that decides convergence
     status: unverified
 connection: "a sum over all integers ↔ a product over primes"
+payoff: "The exact bridge between a sum over integers and a product over primes, so prime questions become questions about one analytic function"
 connections:
   - '005'
   - '064'

@@ -38,6 +38,7 @@ symbols:
     meaning: the finite set of objects on which the group acts
     status: unverified
 connection: symmetry operations ↔ genuinely distinct arrangements
+payoff: "The double-count showing why the average number of fixed points counts orbits, making 'essentially different' computable"
 connections:
   - 028
   - '114'

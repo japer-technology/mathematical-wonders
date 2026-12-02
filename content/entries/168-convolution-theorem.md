@@ -40,6 +40,7 @@ symbols:
     meaning: the impulse response of a linear system and its transform, the transfer function
     status: unverified
 connection: "smearing in time or space ↔ multiplication in frequency"
+payoff: "The trick of replacing messy smearing with one multiplication per frequency"
 connections:
   - '167'
   - '169'

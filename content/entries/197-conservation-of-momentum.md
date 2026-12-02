@@ -56,6 +56,7 @@ symbols:
   meaning: the time in seconds
   status: unverified
 connection: "internal forces ↔ an unchanging total motion"
+payoff: "Why direction makes the difference: a vector sum survives collisions that destroy scalar energy, fixed by what internal forces cannot do"
 connections:
 - '196'
 - '198'

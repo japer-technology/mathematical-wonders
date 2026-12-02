@@ -46,6 +46,7 @@ symbols:
     meaning: coordinate indices running from 0 to 3
     status: unverified
 connection: "energy and momentum ↔ the curvature of spacetime"
+payoff: "Why energy conservation is forced by a curvature identity, leaving only one constant that the Newtonian limit fixes"
 connections:
   - '215'
   - '217'

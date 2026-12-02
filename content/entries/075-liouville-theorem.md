@@ -43,6 +43,7 @@ symbols:
     meaning: a polynomial, in the application to the fundamental theorem of algebra
     status: verified
 connection: "a bound on size ↔ the impossibility of variation"
+payoff: "The contrast with the real line: the bounded sine has no analytic counterpart in the plane, so bounded variation is impossible there"
 connections:
   - '019'
   - '074'

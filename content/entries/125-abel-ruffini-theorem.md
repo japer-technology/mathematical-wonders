@@ -47,6 +47,7 @@ symbols:
     meaning: a primitive fifth root of unity, used in the radical solution of x⁵ − 2
     status: unverified
 connection: "an unsolvable equation ↔ a symmetry group that cannot be broken into abelian steps"
+payoff: "The negative theorem: from degree five upwards no radical formula exists, because the root symmetry is too tightly knit"
 connections:
   - '124'
   - '048'

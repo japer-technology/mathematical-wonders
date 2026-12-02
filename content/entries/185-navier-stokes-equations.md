@@ -13,10 +13,11 @@ themes:
   - chaos
 expression:
   kind: math
-  latex: '\rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f'
+  latex: \rho (\partial v/\partial t+v\cdot \nabla v)=-\nabla p+\mu \nabla ^{2}v+f,\qquad \nabla \cdot v=0
   source: ρ(∂v/∂t+v·∇v)=-∇p+μ∇²v+f
   confidence: high
-  notes: []
+  notes:
+    - the display has been completed editorially with the incompressibility condition; the source string records the momentum equation alone
 symbols:
   - symbol: v
     meaning: the fluid velocity, a vector with one component per spatial dimension
@@ -42,7 +43,11 @@ symbols:
   - symbol: Re
     meaning: the Reynolds number, the dimensionless ratio of inertial to viscous effects
     status: unverified
+  - symbol: ∇·v
+    meaning: the divergence of the velocity field; zero for an incompressible flow
+    status: unverified
 connection: "Newton’s law for a fluid parcel ↔ a nonlinearity that moves energy between scales"
+payoff: "The one term, self-transport, that explains turbulence and keeps a Millennium Problem open"
 connections:
   - '183'
   - '188'
@@ -50,7 +55,7 @@ connections:
 sources: []
 status: editorial-review
 accessibility:
-  spoken: Density times the sum of the local acceleration and the convective acceleration equals minus the pressure gradient plus viscosity times the Laplacian of velocity plus a body force.
+  spoken: Density times the sum of the local acceleration and the convective acceleration equals minus the pressure gradient plus viscosity times the Laplacian of velocity plus a body force, and the divergence of the velocity is zero.
   equations:
     - alt: After dividing by density, the acceleration of a fluid parcel plus its convective term equals minus the pressure gradient plus one over the Reynolds number times the Laplacian of velocity.
       note: the dimensionless form that isolates the Reynolds number

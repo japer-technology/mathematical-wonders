@@ -47,6 +47,7 @@ symbols:
   meaning: a primitive cube root of unity, satisfying omega squared plus omega plus one equals zero
   status: unverified
 connection: "the roots of a polynomial ↔ the group of their admissible permutations"
+payoff: "The dictionary between intermediate fields and subgroups that turns polynomial questions into computable group questions"
 connections:
 - '116'
 - '122'

@@ -41,6 +41,7 @@ symbols:
     meaning: the length of the string x in bits
     status: unverified
 connection: "the length of a string ↔ the length of its shortest description"
+payoff: "A definition of random as incompressible, plus the proof that no program computes this measure"
 connections:
   - '170'
   - '161'

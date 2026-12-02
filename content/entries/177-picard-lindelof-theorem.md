@@ -41,6 +41,7 @@ symbols:
     meaning: the Picard operator that integrates f and adds the initial value, whose fixed points are solutions
     status: unverified
 connection: "a bounded slope rule ↔ exactly one trajectory through a point"
+payoff: "The checkable condition, bounded slope, under which an equation's future from a point is unique"
 connections:
   - '179'
   - '185'

@@ -32,6 +32,7 @@ symbols:
     meaning: computable by a Turing machine under the standard mathematical model
     status: verified
 connection: "an informal recipe ↔ a precise model of computability"
+payoff: "The honest status of the claim that everything calculable is Turing-computable: a thesis, not a theorem"
 connections:
   - '170'
   - '172'

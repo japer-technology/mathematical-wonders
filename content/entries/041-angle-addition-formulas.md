@@ -33,6 +33,7 @@ symbols:
     meaning: the imaginary unit, used in the exponential form of the same identity
     status: unverified
 connection: "adding two angles ↔ composing two rotations"
+payoff: "The identity that combines two sinusoids into one with a phase shift, explaining why circuits answer at the driving frequency"
 connections:
   - '040'
   - '069'

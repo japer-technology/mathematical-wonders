@@ -30,6 +30,7 @@ symbols:
     meaning: the inradius, the radius of the circle inscribed in the triangle
     status: unverified
 connection: "three edge lengths ↔ the enclosed area"
+payoff: "The recognition that squared area is a symmetric polynomial in squared sides, generalising to simplex volumes in any dimension"
 connections:
   - '033'
   - '036'

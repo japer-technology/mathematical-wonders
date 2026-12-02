@@ -51,6 +51,7 @@ symbols:
     meaning: viscous drag coefficient of the probe in its surroundings
     status: unverified
 connection: "the jitter of a system ↔ the drag it feels"
+payoff: "Why both sides of the theorem are the same derivative of one generating function, so the identity cannot fail"
 connections:
   - '155'
   - '244'

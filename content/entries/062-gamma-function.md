@@ -38,6 +38,7 @@ symbols:
     meaning: the real part of the complex number z, which must exceed zero for the integral to converge
     status: unverified
 connection: "a count of arrangements ↔ a smooth function of a continuous argument"
+payoff: "The proof that factorial has a unique smooth extension, whose values already sit inside probability and the zeta function"
 connections:
   - '056'
   - '063'

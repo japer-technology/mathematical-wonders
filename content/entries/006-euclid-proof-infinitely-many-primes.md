@@ -37,6 +37,7 @@ symbols:
     meaning: a prime divisor of N, which the argument shows lies outside S
     status: unverified
 connection: "a finite list of primes ↔ a prime that the list omits"
+payoff: "The realisation that a congruence trick about remainders doubles as the template for Cantor's diagonal argument"
 connections:
   - '005'
   - '004'

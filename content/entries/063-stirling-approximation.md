@@ -34,6 +34,7 @@ symbols:
     meaning: the circle constant, approximately 3.14159, entering through the factor square root of two pi n
     status: unverified
 connection: "a product of n integers ↔ a smooth function built from e and π"
+payoff: "The lesson that the square root of two pi comes from Wallis's product, a whole-sum property no finite stretch of factorials reveals"
 connections:
   - '062'
   - '161'

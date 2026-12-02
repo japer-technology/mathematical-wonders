@@ -36,6 +36,7 @@ symbols:
     meaning: the probability of failure on a single trial, often written q
     status: unverified
 connection: "a repeated yes-or-no trial ↔ a count with a fixed distribution"
+payoff: "The machinery to assign exact probabilities to every count in a fixed run of independent trials"
 connections:
   - '013'
   - '150'

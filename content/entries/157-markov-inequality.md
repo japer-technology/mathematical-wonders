@@ -33,6 +33,7 @@ symbols:
     meaning: the mean of X, written E[X] and used in the centring that produces Chebyshev’s inequality
     status: unverified
 connection: "a mean ↔ a bound on how often a variable exceeds a threshold"
+payoff: "The sharpest tail bound that a mean alone can support"
 connections:
   - '158'
   - '159'

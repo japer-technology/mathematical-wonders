@@ -34,6 +34,7 @@ symbols:
     meaning: the abbreviation for the cosine of twenty degrees in the trisection argument
     status: unverified
 connection: "ruler-and-compass drawing ↔ a tower of square roots"
+payoff: "The degree-of-extension test that converts ancient impossibility questions into one-line algebraic criteria"
 connections:
   - '033'
   - '041'

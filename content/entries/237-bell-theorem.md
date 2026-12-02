@@ -43,6 +43,7 @@ symbols:
     meaning: the CHSH combination for a fixed hidden-variable value
     status: verified
 connection: "entangled quantum predictions ↔ limits on local hidden-variable explanations"
+payoff: "Why hidden variables are cornered by arithmetic: a four-term combination can never exceed two, yet nature reaches two root two"
 connections:
   - '227'
   - '228'

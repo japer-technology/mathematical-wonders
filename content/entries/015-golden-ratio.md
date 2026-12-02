@@ -34,6 +34,7 @@ symbols:
     meaning: the variable of the map x maps to one plus one over x
     status: unverified
 connection: "self-similarity of a length ↔ the growth rate of a recurrence"
+payoff: "The fixed-point reading of x equals one plus one over x, and a clear separation of its mathematics from cultural claims"
 connections:
   - '014'
   - '007'

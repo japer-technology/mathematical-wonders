@@ -41,6 +41,7 @@ symbols:
     meaning: implies
     status: unverified
 connection: "a base case and a general successor step ↔ every natural-number case"
+payoff: "The technique of certifying claims about infinitely many cases with a finite argument that rules out any first failure"
 connections:
   - '001'
   - '005'

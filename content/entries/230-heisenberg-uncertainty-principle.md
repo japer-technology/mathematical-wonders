@@ -42,6 +42,7 @@ symbols:
     meaning: a time scale for change, not an operator standard deviation
     status: unverified
 connection: "sharpness in position ↔ spread in momentum"
+payoff: "Why the uncertainty bound is a limit on possession rather than on measurement, set by the commutator alone"
 connections:
   - '231'
   - '167'

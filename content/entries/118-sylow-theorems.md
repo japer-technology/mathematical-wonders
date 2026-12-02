@@ -38,6 +38,7 @@ symbols:
   meaning: the normaliser of P in G, the elements that conjugate P to itself
   status: unverified
 connection: "the prime factorisation of a group order ↔ guaranteed subgroups and their count"
+payoff: "The repair of Lagrange's converse where the arithmetic is strongest: top prime-power subgroups exist, and their count obeys a congruence"
 connections:
 - '114'
 - '117'

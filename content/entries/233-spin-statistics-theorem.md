@@ -43,6 +43,7 @@ symbols:
     meaning: the rotational quantum number of the hydrogen molecule, restricted to odd or even values by the nuclear spin state
     status: unverified
 connection: "a particle’s spin ↔ whether it may share a quantum state"
+payoff: "Why quantising a field with the wrong statistics cannot be patched: energy becomes unbounded or causality fails"
 connections:
   - '232'
   - '234'

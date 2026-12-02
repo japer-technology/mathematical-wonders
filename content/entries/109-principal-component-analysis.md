@@ -38,6 +38,7 @@ symbols:
     meaning: the score vector X v_k, holding the coordinates of the observations along the k-th direction
     status: verified
 connection: "a cloud of data points ↔ the eigenvectors of its covariance matrix"
+payoff: "The closed answer to a search problem: eigenvectors of the covariance matrix are the directions of greatest spread"
 connections:
   - '103'
   - '108'

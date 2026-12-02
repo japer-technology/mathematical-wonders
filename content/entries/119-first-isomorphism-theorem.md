@@ -44,6 +44,7 @@ symbols:
   meaning: isomorphic, meaning related by a bijection that preserves the group operation
   status: unverified
 connection: "a map’s loss of information ↔ the quotient by its kernel"
+payoff: "The reversal of a construction: every quotient is the image of some map, and every normal subgroup someone's kernel"
 connections:
 - '120'
 - '099'

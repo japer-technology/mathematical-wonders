@@ -43,6 +43,7 @@ symbols:
     meaning: the order of the derivative in Cauchy’s differentiation formula
     status: unverified
 connection: "values on a boundary circle ↔ the value at its centre"
+payoff: "The boundary-to-interior principle: average values on a circle determine an analytic function everywhere inside"
 connections:
   - '073'
   - '075'

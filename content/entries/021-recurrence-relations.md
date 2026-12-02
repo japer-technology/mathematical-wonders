@@ -40,6 +40,7 @@ symbols:
     meaning: the running time of a recursive algorithm on an input of size n
     status: unverified
 connection: "a rule with finite memory ↔ an infinite sequence"
+payoff: "The general framework connecting a recurrence's solution space dimension to its number of initial values, the basis of algorithm analysis"
 connections:
   - '017'
   - '022'

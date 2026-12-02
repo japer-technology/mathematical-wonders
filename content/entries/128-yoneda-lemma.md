@@ -38,6 +38,7 @@ symbols:
     meaning: the identity morphism of A
     status: unverified
 connection: "an object’s identity ↔ the pattern of all its morphisms"
+payoff: "The upgrade from slogan to theorem: with naturality imposed, the pattern of maps determines the object up to isomorphism"
 connections:
   - '113'
   - '119'

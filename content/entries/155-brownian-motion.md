@@ -36,6 +36,7 @@ symbols:
     meaning: the sum of squared increments over a partition with n steps
     status: unverified
 connection: "continuous but nowhere smooth paths ↔ Gaussian increments"
+payoff: "The rule that a Brownian path's displacement grows like the square root of elapsed time"
 connections:
   - '153'
   - '154'

@@ -41,6 +41,7 @@ symbols:
     meaning: the column vector of unknowns
     status: unverified
 connection: "simultaneous constraints ↔ a staircase read from the bottom up"
+payoff: "The guarantee that a fixed sequence of moves always reduces any linear system to a staircase, whatever the coefficients"
 connections:
   - '099'
   - '100'

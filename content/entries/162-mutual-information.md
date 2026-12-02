@@ -37,6 +37,7 @@ symbols:
     meaning: the entropy in bits of a two-outcome distribution with probabilities ε and 1 minus ε
     status: unverified
 connection: "how much one variable says about another ↔ a count of shared bits"
+payoff: "A symmetric bit count that is zero exactly when two variables are independent"
 connections:
   - '161'
   - '163'

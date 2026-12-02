@@ -41,6 +41,7 @@ symbols:
   meaning: a representative speed used in the scaling argument, in metres per second
   status: unverified
 connection: "size and speed of a flow ↔ the relative weight of inertia and viscosity"
+payoff: "How one dimensionless ratio places a bacterium and a wing on a single scale, licensing wind-tunnel models"
 connections:
 - '185'
 - '197'

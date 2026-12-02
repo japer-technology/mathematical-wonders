@@ -36,6 +36,7 @@ symbols:
     meaning: the imaginary unit, with square equal to minus one
     status: verified
 connection: "the inverse of the exponential ↔ an angle counted only up to whole turns"
+payoff: "A precise view of ambiguity: infinitely many logarithms, evenly spaced, measuring the hole that forces branch cuts"
 connections:
   - '068'
   - '077'

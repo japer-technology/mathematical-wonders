@@ -40,6 +40,7 @@ symbols:
     meaning: a convergent of the continued fraction of √D, whose numerator and denominator solve the equation when the period has the right parity
     status: unverified
 connection: "integer points on a hyperbola ↔ units of the ring Z[√D]"
+payoff: "The explanation of unbounded growth in integer solutions: they multiply through the units of a ring of square-root numbers"
 connections:
   - '088'
   - '007'
