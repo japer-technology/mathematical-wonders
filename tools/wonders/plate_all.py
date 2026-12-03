@@ -135,6 +135,22 @@ def fam_tri_dots(rows=5):
     return draw
 
 
+def fam_diag(rows=5, cols=8):
+    # The diagonal argument's object: a proposed list of digit strings, read
+    # down the diagonal. The digits the argument disagrees with are drawn
+    # larger than the rest.
+    def draw(detail):
+        r, c = (rows, cols) if detail == "full" else (4, 6)
+        out = []
+        for j in range(r):
+            for i in range(c):
+                x = 50 + (i - (c - 1) / 2) * (72 / max(c - 1, 1))
+                y = 50 + (j - (r - 1) / 2) * (72 / max(r - 1, 1))
+                out.append(dot(x, y, 3.6 if i == j else 2.2))
+        return out
+    return draw
+
+
 def fam_grid(cols=4, rows=4, filled=(), boxed=False):
     def draw(detail):
         c, r = cols, rows
@@ -862,7 +878,7 @@ FAMILIES = {
     "orbit": fam_orbit, "knot": fam_knot, "wave": fam_wave, "matrix": fam_matrix,
     "stack": fam_stack, "tape": fam_tape, "loop": fam_loop, "cone": fam_cone,
     "spacetime": fam_spacetime, "lens": fam_lens, "tree": fam_tree, "blob": fam_blob,
-    "scatter": fam_scatter, "seal": fam_seal, "dipole": fam_dipole,
+    "scatter": fam_scatter, "seal": fam_seal, "dipole": fam_dipole, "diag": fam_diag,
     "smoothing": fam_smoothing,
 }
 
@@ -918,7 +934,7 @@ SPEC: list = [
     ("008", "Arithmetic progressions", "chain", dict(n=6), 14),
     ("009", "Geometric progressions", "chain", dict(n=6, geom=0.62), 25),
     ("012", "Binomial theorem", "dotsrow", dict(n=7, filled=(0, 1, 2)), 14),
-    ("013", "Pascal’s triangle", "tri", dict(rows=5), 25),
+    ("013", "Cantor’s diagonal argument", "diag", dict(rows=5, cols=8), 25),
     ("014", "Fibonacci recurrence", "fib", dict(), 25),
 
     ("018", "Viète’s formulas", "split", dict(), 25),
@@ -928,8 +944,9 @@ SPEC: list = [
     ("022", "Generating functions", "bars",
      dict(heights=[1.0, 0.5, 0.25, 0.125, 0.0625], curve="decay"), 25),
     ("023", "Inclusion–exclusion principle", "venn", dict(k=3), 14),
-    ("025", "Vandermonde’s identity", "grid",
-     dict(cols=4, rows=4, filled=((0, 0), (1, 0), (2, 0), (3, 0), (0, 1), (0, 2), (0, 3))), 25),
+    ("025", "Max-flow/min-cut theorem", "graph",
+     dict(nodes=[(18, 50), (45, 25), (45, 75), (85, 50)],
+          edges=[(0, 1), (0, 2), (1, 2), (1, 3), (2, 3)]), 25),
     ("026", "Möbius inversion", "graph",
      dict(nodes=[(50, 14), (26, 50), (50, 50), (74, 50), (50, 86)],
           edges=[(0, 1), (0, 3), (1, 2), (3, 2), (2, 4)]), 14),
@@ -998,7 +1015,7 @@ SPEC: list = [
           edges=[(0, 1), (0, 2), (0, 3)], arrows=True), 25),
     ("099", "Rank–nullity theorem", "seal", dict(n=99), 25),
     ("100", "Determinant", "seal", dict(n=100), 25),
-    ("101", "Cramer’s rule", "graph",
+    ("101", "Linear programming duality", "graph",
      dict(nodes=[(14, 20), (86, 80), (14, 80), (86, 20)],
           edges=[(0, 1), (2, 3)]), 25),
     ("102", "Eigenvalue equation", "graph",
@@ -1071,7 +1088,7 @@ SPEC: list = [
      dict(heights=[0.05, 0.18, 0.35, 0.44, 0.35, 0.18, 0.05], curve="bell"), 25),
     ("154", "Markov chains", "graph",
      dict(nodes=_hex(30, 3), edges=[(0, 1), (1, 2), (2, 0)], arrows=True, loops=(0,)), 14),
-    ("157", "Markov’s inequality", "curve", dict(name="gauss_tail"), 25),
+    ("157", "Least squares", "scatter", dict(n=3, seed=7), 25),
     ("158", "Chebyshev’s inequality", "band", dict(name="bell", width=0.06), 25),
     ("159", "Chernoff bounds", "curves", dict(names=("decay", "funnel")), 25),
     ("160", "Fisher information and Cramér–Rao bound", "curves",
@@ -1086,7 +1103,7 @@ SPEC: list = [
      dict(nodes=[(26, 50), (74, 50)], edges=[(0, 1)], arrows=True), 14),
     ("166", "Nyquist–Shannon sampling theorem", "wave", dict(kind="packet"), 25),
     ("167", "Fourier transform", "wave", dict(kind="harmonics"), 25),
-    ("168", "Convolution theorem", "curves", dict(names=("step", "sigmoid")), 25),
+    ("168", "Error-correcting codes", "dotsrow", dict(n=7, filled=(1, 2, 5, 6)), 25),
     ("169", "Fast Fourier transform", "graph",
      dict(nodes=[(18, 24), (38, 24), (62, 24), (82, 24),
                  (18, 76), (38, 76), (62, 76), (82, 76)],
@@ -1211,7 +1228,7 @@ CAPTIONS = {
     "008": "Numbers stepping at a fixed distance along the line.",
     "009": "Numbers stepping by a fixed ratio, crowding towards the end.",
     "012": "Seven places, three of them chosen.",
-    "013": "Each row of the triangle is the row above added to itself.",
+    "013": "Rows of a proposed list, with the diagonal digits emphasised.",
     "014": "Squares growing by Fibonacci's rule, each the sum of the two before it.",
     "018": "A segment cut in two, with the rectangle its two parts make.",
     "019": "A curve of odd degree, crossing the axis an odd number of times.",
@@ -1219,7 +1236,7 @@ CAPTIONS = {
     "021": "A recurrence drawn as a cobweb: across to the curve, down to the diagonal, again.",
     "022": "The terms of a series, each half the one before.",
     "023": "Three sets, and the region they share.",
-    "025": "A choice of four from eight, read as a corner of the grid.",
+    "025": "Source and sink, joined through two middle nodes.",
     "026": "A lattice of divisors, each edge a step down.",
     "027": "A hexagon unchanged by six rotations.",
     "028": "Eight beads in two colours, counted up to rotation.",
@@ -1269,7 +1286,7 @@ CAPTIONS = {
     "098": "Two basis vectors, and a third written as their combination.",
     "099": "A mark from the entry's number; it claims nothing about the theorem.",
     "100": "A mark from the entry's number; it claims nothing about the theorem.",
-    "101": "Two lines crossing at the solution.",
+    "101": "Two constraint lines crossing at the optimum.",
     "102": "A vector carried by a map into a multiple of itself.",
     "103": "An ellipse: the shape a symmetric matrix makes of a circle.",
     "104": "A vector, its projection, and the part perpendicular to it.",
@@ -1319,7 +1336,7 @@ CAPTIONS = {
     "152": "A running average settling onto its limit.",
     "153": "Sums of many small parts, piling up into a bell.",
     "154": "Three states, with arrows between them.",
-    "157": "A tail beyond a threshold.",
+    "157": "Three points and the line fitted to them.",
     "158": "A distribution inside the band its variance allows.",
     "159": "A tail, and the bound that sits above it.",
     "160": "A peak sharpened: more information, a narrower estimate.",
@@ -1330,7 +1347,7 @@ CAPTIONS = {
     "165": "A channel, its noise, and the rate it can carry.",
     "166": "A wave and the samples that reconstruct it.",
     "167": "A wave and its first harmonic.",
-    "168": "A curve and a box, and the smoothed result.",
+    "168": "A codeword of seven bits, the ones filled.",
     "169": "Eight inputs, paired and re-paired.",
     "170": "A tape divided into cells, with a head over one of them.",
     "171": "Two machines, each able to do the other's work.",

@@ -1,3 +1,3 @@
 $$
-\langle\exp(\int J \mathcal{O})\rangle_{\text{CFT}} = Z_{\text{AdS}}[ \phi\to J ]
+E \ge k_{B}T \ln 2 \text{ per erased bit}
 $$

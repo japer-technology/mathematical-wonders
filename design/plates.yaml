@@ -16,7 +16,7 @@ marks:
   "010": {family: rendering, min_mm: 25, form: full, status: drawn}
   "011": {family: rendering, min_mm: 25, form: full, status: drawn}
   "012": {family: dotsrow, min_mm: 14, form: reduced, status: drawn}
-  "013": {family: tri, min_mm: 25, form: full, status: drawn}
+  "013": {family: diag, min_mm: 25, form: full, status: drawn}
   "014": {family: fib, min_mm: 25, form: full, status: drawn}
   "015": {family: construction, min_mm: 25, form: full, status: drawn}
   "016": {family: schema, min_mm: 25, form: full, status: drawn}
@@ -28,7 +28,7 @@ marks:
   "022": {family: bars, min_mm: 25, form: full, status: drawn}
   "023": {family: venn, min_mm: 14, form: reduced, status: drawn}
   "024": {family: schema, min_mm: 14, form: reduced, status: drawn}
-  "025": {family: grid, min_mm: 25, form: full, status: drawn}
+  "025": {family: graph, min_mm: 25, form: full, status: drawn}
   "026": {family: graph, min_mm: 14, form: reduced, status: drawn}
   "027": {family: clock, min_mm: 14, form: reduced, status: drawn}
   "028": {family: clock, min_mm: 25, form: full, status: drawn}
@@ -160,7 +160,7 @@ marks:
   "154": {family: graph, min_mm: 14, form: reduced, status: drawn}
   "155": {family: rendering, min_mm: 14, form: reduced, status: drawn}
   "156": {family: rendering, min_mm: 14, form: reduced, status: drawn}
-  "157": {family: curve, min_mm: 25, form: full, status: drawn}
+  "157": {family: scatter, min_mm: 25, form: full, status: drawn}
   "158": {family: band, min_mm: 25, form: full, status: drawn}
   "159": {family: curves, min_mm: 25, form: full, status: drawn}
   "160": {family: curves, min_mm: 25, form: full, status: drawn}
@@ -171,7 +171,7 @@ marks:
   "165": {family: graph, min_mm: 14, form: reduced, status: drawn}
   "166": {family: wave, min_mm: 25, form: full, status: drawn}
   "167": {family: wave, min_mm: 25, form: full, status: drawn}
-  "168": {family: curves, min_mm: 25, form: full, status: drawn}
+  "168": {family: dotsrow, min_mm: 25, form: full, status: drawn}
   "169": {family: graph, min_mm: 25, form: full, status: drawn}
   "170": {family: tape, min_mm: 14, form: reduced, status: drawn}
   "171": {family: graph, min_mm: 14, form: reduced, status: drawn}

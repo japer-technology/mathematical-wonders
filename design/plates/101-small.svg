@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0.0 0.0 100.0 100.0" width="14mm" height="14.00mm"
-     role="img" aria-label="Cramer’s rule" style="color:#111">
+     role="img" aria-label="Linear programming duality" style="color:#111">
   <g stroke="currentColor" stroke-width="2.4285714285714284" stroke-linejoin="round" stroke-linecap="round" fill="none">
 <line x1="14.00" y1="20.00" x2="86.00" y2="80.00"/>
 <line x1="14.00" y1="80.00" x2="86.00" y2="20.00"/>

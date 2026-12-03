@@ -1,63 +1,54 @@
 {
  "id": "025",
- "title": "Vandermonde’s identity",
+ "title": "Max-flow/min-cut theorem",
  "part": "II",
  "partTitle": "Algebra, Combinatorics & Discrete Structure",
  "kind": "math",
- "display": "C(m+n,r)=Σ C(m,k)C(n,r-k)",
- "math": "C\\(m + n\\,r\\)= sum C\\(m\\,k\\)C\\(n\\,r - k\\)",
- "eq_scale": 1.0,
- "summary": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three.",
+ "display": "",
+ "math": "max upright(f l o w) = min upright(c u t)",
+ "eq_scale": 0.78,
+ "summary": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?",
  "summaryParts": [
   {
-   "t": "Nine people sit on a hiring panel, five of them women and four men, and a subcommittee of three can be chosen in eighty-four ways. Count instead by how many women are on it: none, one, two or three."
+   "t": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?"
   }
  ],
- "connection": "choosing from two pools ↔ the convolution of binomial coefficients",
+ "connection": "a flow pushed to its limit ↔ a cut that saturates at the same value",
  "connectionParts": [
   {
-   "t": "choosing from two pools ↔ the convolution of binomial coefficients"
+   "t": "a flow pushed to its limit ↔ a cut that saturates at the same value"
   }
  ],
  "connections": [
   {
-   "id": "012",
-   "title": "Binomial theorem"
+   "id": "029",
+   "title": "Hall’s marriage theorem"
   },
   {
-   "id": "013",
-   "title": "Pascal’s triangle"
-  },
-  {
-   "id": "022",
-   "title": "Generating functions"
+   "id": "101",
+   "title": "Linear programming duality"
   }
  ],
  "symbols": [
   {
-   "s": "m, n",
-   "m": "m, n",
-   "d": "the sizes of the two pools being chosen from"
+   "s": "f",
+   "m": "f",
+   "d": "the flow value, the amount leaving the source"
   },
   {
-   "s": "r",
-   "m": "r",
-   "d": "the size of the selection"
+   "s": "s, t",
+   "m": "s, t",
+   "d": "the source and the sink of the network"
   },
   {
-   "s": "k",
-   "m": "k",
-   "d": "the summation index: the number of items taken from the first pool"
+   "s": "c(e)",
+   "m": "c(e)",
+   "d": "the capacity of pipe e; flow through a pipe lies between zero and its capacity"
   },
   {
-   "s": "C(a,b)",
-   "m": "C(a,b)",
-   "d": "the binomial coefficient a choose b, taken as zero outside 0 ≤ b ≤ a"
-  },
-  {
-   "s": "Σ",
-   "m": "Σ",
-   "d": "a finite sum over integer values of the index"
+   "s": "(S, T)",
+   "m": "(S, T)",
+   "d": "a cut: the source lies in S, the sink in T; capacity is the sum of capacities crossing from S to T"
   }
  ],
  "discipline": "algebra and combinatorics",

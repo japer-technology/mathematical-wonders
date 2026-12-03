@@ -1,63 +1,63 @@
 {
  "id": "157",
- "title": "Markov’s inequality",
+ "title": "Least squares",
  "part": "X",
  "partTitle": "Probability & Statistics",
  "kind": "math",
- "display": "P(X≥a) ≤ E[X]/a",
- "math": "P\\(X gt.eq a\\)lt.eq E\\[X\\]\\/a",
- "eq_scale": 1.0,
- "summary": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten.",
+ "display": "",
+ "math": "hat(beta) =\\(A^top A\\)^(- 1) A^top y",
+ "eq_scale": 0.78,
+ "summary": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.",
  "summaryParts": [
   {
-   "t": "An insurer knows that the average claim is £400. What can it say about the chance of a claim above £4000? With no further information, at most one in ten."
+   "t": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers."
   }
  ],
- "connection": "a mean ↔ a bound on how often a variable exceeds a threshold",
+ "connection": "noisy observations ↔ the closest point in the subspace the model allows",
  "connectionParts": [
   {
-   "t": "a mean ↔ a bound on how often a variable exceeds a threshold"
+   "t": "noisy observations ↔ the closest point in the subspace the model allows"
   }
  ],
  "connections": [
   {
-   "id": "158",
-   "title": "Chebyshev’s inequality"
+   "id": "106",
+   "title": "QR decomposition"
   },
   {
-   "id": "159",
-   "title": "Chernoff bounds"
+   "id": "109",
+   "title": "Principal component analysis"
   },
   {
-   "id": "152",
-   "title": "Law of large numbers"
+   "id": "151",
+   "title": "Normal distribution"
   }
  ],
  "symbols": [
   {
-   "s": "X",
-   "m": "X",
-   "d": "a nonnegative random variable with finite expectation"
+   "s": "A",
+   "m": "A",
+   "d": "the design matrix, one row per observation and one column per candidate direction"
   },
   {
-   "s": "a",
-   "m": "a",
-   "d": "a positive threshold, the value whose exceedance is being bounded"
+   "s": "y",
+   "m": "y",
+   "d": "the vector of observations"
   },
   {
-   "s": "E[X]",
-   "m": "E[X]",
-   "d": "the expectation of X, the only feature of the distribution the bound uses"
+   "s": "β",
+   "m": "β",
+   "d": "the vector of coefficients to be chosen"
   },
   {
-   "s": "P",
-   "m": "P",
-   "d": "probability with respect to the law of X"
+   "s": "β̂",
+   "m": "β̂",
+   "d": "the fitted coefficients, the least squares solution"
   },
   {
-   "s": "μ",
-   "m": "μ",
-   "d": "the mean of X, written E[X] and used in the centring that produces Chebyshev’s inequality"
+   "s": "r",
+   "m": "r",
+   "d": "the residual vector y minus A beta-hat, what the model leaves unexplained"
   }
  ],
  "discipline": "probability and statistics",

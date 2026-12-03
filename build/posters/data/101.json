@@ -1,78 +1,63 @@
 {
  "id": "101",
- "title": "Cramer’s rule",
+ "title": "Linear programming duality",
  "part": "VII",
  "partTitle": "Linear Algebra",
  "kind": "math",
- "display": "xᵢ = det Aᵢ / det A",
- "math": "x_i = det A_i\\/det A",
- "eq_scale": 1.0,
- "summary": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first.",
+ "display": "",
+ "math": "max c^top x quad upright(\"subject to\") quad A x lt.eq b\\,med x gt.eq 0",
+ "eq_scale": 0.6,
+ "summary": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand.",
  "summaryParts": [
   {
-   "t": "Gaussian elimination solves a linear system by stages: subtract, substitute, repeat, until the answer appears at the end of a chain of choices. Cramer’s rule writes the answer down first."
+   "t": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand."
   }
  ],
- "connection": "each unknown of a linear system ↔ a ratio of two signed volumes",
+ "connection": "a proposed solution ↔ a bound that certifies it cannot be improved",
  "connectionParts": [
   {
-   "t": "each unknown of a linear system ↔ a ratio of two signed volumes"
+   "t": "a proposed solution ↔ a bound that certifies it cannot be improved"
   }
  ],
  "connections": [
   {
-   "id": "100",
-   "title": "Determinant"
+   "id": "097",
+   "title": "Gaussian elimination"
   },
   {
-   "id": "105",
-   "title": "LU decomposition"
+   "id": "025",
+   "title": "Max-flow/min-cut theorem"
   },
   {
-   "id": "108",
-   "title": "Singular value decomposition"
+   "id": "199",
+   "title": "Principle of least action"
   }
  ],
  "symbols": [
   {
-   "s": "A",
-   "m": "A",
-   "d": "the n by n matrix of coefficients in the system"
-  },
-  {
-   "s": "b",
-   "m": "b",
-   "d": "the column of right-hand sides, with n entries"
+   "s": "c",
+   "m": "c",
+   "d": "the profit vector, one entry per activity"
   },
   {
    "s": "x",
    "m": "x",
-   "d": "the column of n unknowns solving the system"
+   "d": "the decision vector, the amounts chosen"
   },
   {
-   "s": "A_i",
-   "m": "A_i",
-   "d": "the matrix A with its i-th column replaced by b"
+   "s": "A",
+   "m": "A",
+   "d": "the constraint matrix; b the resource limits, so that Ax ≤ b says the plan respects every resource"
   },
   {
-   "s": "det",
-   "m": "det",
-   "d": "the determinant, a scalar attached to each square matrix"
+   "s": "y",
+   "m": "y",
+   "d": "the dual vector of resource prices"
   },
   {
-   "s": "n",
-   "m": "n",
-   "d": "the number of equations and of unknowns"
-  },
-  {
-   "s": "i",
-   "m": "i",
-   "d": "a column index running from 1 to n"
-  },
-  {
-   "s": "a_1, a_2, ..., a_n",
-   "m": "a_1, a_2, ..., a_n",
-   "d": "the columns of A, taken in order, each a column vector"
+   "s": "c·x",
+   "m": "",
+   "d": "the objective to maximise; b·y the dual objective to minimise"
   }
  ],
  "discipline": "linear algebra",

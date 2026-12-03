@@ -254,5 +254,18 @@
  "253:u_i(s)\\ \\ge\\ u_i(s_{-i}, s_i')\\quad\\forall i,\\ \\forall s_i'": "u_i\\(s\\)med gt.eq med u_i\\(s_(- i)\\,s'_i\\)quad forall i\\,med forall s'_i",
  "254:\\partial V/\\partial t + \\tfrac{1}{2} \\sigma ^{2}S^{2}V_{SS}+rSV_{S}-rV=0": "partial V\\/partial t + 1 / 2 sigma^2 S^2 V_(S S) + r S V_S - r V = 0",
  "255:S\\le\\frac{k_B A}{4\\ell_P^{2}}": "S lt.eq frac(k_B A, 4 ell_P^2)",
- "256:\\langle\\exp(\\int J \\mathcal{O})\\rangle_{\\text{CFT}} = Z_{\\text{AdS}}[ \\phi\\to J ]": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]"
+ "256:\\langle\\exp(\\int J \\mathcal{O})\\rangle_{\\text{CFT}} = Z_{\\text{AdS}}[ \\phi\\to J ]": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]",
+ "001:0\\in\\mathbb{N},\\quad S(n)\\neq 0,\\quad S(m)=S(n)\\Rightarrow m=n,\\quad\\text{and induction}": "0 in bb(N)\\,quad S\\(n\\)eq.not 0\\,quad S\\(m\\)= S\\(n\\)arrow.r.double m = n\\,quad upright(\"and induction\")",
+ "013:\\mathbb{N}|<|\\mathbb{R}|": "bb(N)\\|<\\|bb(R)\\|",
+ "025:\\max\\mathrm{flow}=\\min\\mathrm{cut}": "max upright(f l o w) = min upright(c u t)",
+ "061:f_{n}\\to f \\text{ a.e.},\\quad |f_{n}|\\le g,\\quad \\int g<\\infty \\quad\\Rightarrow\\quad \\int |f_{n}-f|\\to 0": "f_n arrow.r f upright(\" a.e.\")\\,quad\\|f_n\\|lt.eq g\\,quad integral g < oo quad arrow.r.double quad integral\\|f_n - f\\|arrow.r 0",
+ "101:\\max c^{\\top}x\\quad\\text{subject to}\\quad Ax\\le b,\\ x\\ge 0": "max c^top x quad upright(\"subject to\") quad A x lt.eq b\\,med x gt.eq 0",
+ "157:\\hat{\\beta}=(A^{\\top}A)^{-1}A^{\\top}y": "hat(beta) =\\(A^top A\\)^(- 1) A^top y",
+ "165:C=\\max_{p(x)} I(X;Y),\\qquad C_{\\text{Gaussian}}=B \\log _{2}(1+S/N)": "C = max_(p\\(x\\)) I\\(X\\;Y\\)\\,#h(2em) C_(upright(\"Gaussian\")) = B log_2\\(1 + S\\/N\\)",
+ "168:d\\ge 2t+1": "d gt.eq 2 t + 1",
+ "185:\\rho (\\partial v/\\partial t+v\\cdot \\nabla v)=-\\nabla p+\\mu \\nabla ^{2}v+f,\\qquad \\nabla \\cdot v=0": "rho\\(partial v\\/partial t + v dot.op nabla v\\)= - nabla p + mu nabla^2 v + f\\,#h(2em) nabla dot.op v = 0",
+ "217:ds^{2}=-(1-\\frac{r_{s}}{r})c^{2}dt^{2}+\\frac{dr^{2}}{1-r_{s}/r}+r^{2}(d\\theta^{2}+\\sin^{2}\\theta d\\varphi^{2})": "d s^2 = -\\(1 - r_s / r\\)c^2 d t^2 + frac(d r^2, 1 - r_s\\/r) + r^2\\(d theta^2 + sin^2 theta d phi^2\\)",
+ "228:P(x)=|\\psi (x)|^{2},\\qquad P(a)=|\\langle a|\\psi \\rangle |^{2}": "P\\(x\\)=\\|psi\\(x\\)\\|^2\\,#h(2em) P\\(a\\)=\\|chevron.l a\\|psi chevron.r\\|^2",
+ "240:\\mathcal{L}_{SM}=-\\frac{1}{4}G^a_{\\mu\\nu}G^{a\\mu\\nu}-\\frac{1}{4}W^i_{\\mu\\nu}W^{i\\mu\\nu}-\\frac{1}{4}B_{\\mu\\nu}B^{\\mu\\nu}+\\bar\\psi i\\gamma^\\mu D_\\mu\\psi+|D_\\mu\\phi|^2-V(\\phi)+\\text{(Yukawa)}+\\theta\\text{-term}": "cal(L)_(S M) = - 1 / 4 G_(mu nu)^a G^(a mu nu) - 1 / 4 W_(mu nu)^i W^(i mu nu) - 1 / 4 B_(mu nu) B^(mu nu) + macron(psi) i gamma^mu D_mu psi +\\|D_mu phi.alt\\|^2 - V\\(phi.alt\\)+ upright(\"(Yukawa)\") + theta upright(\"-term\")",
+ "250:E \\ge k_{B}T \\ln 2 \\text{ per erased bit}": "E gt.eq k_B T ln 2 upright(\" per erased bit\")"
 }

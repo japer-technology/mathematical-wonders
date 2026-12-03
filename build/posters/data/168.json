@@ -1,73 +1,63 @@
 {
  "id": "168",
- "title": "Convolution theorem",
+ "title": "Error-correcting codes",
  "part": "XI",
  "partTitle": "Information & Computation",
  "kind": "math",
- "display": "F{f*g}=F{f}F{g}",
- "math": "F f * g = F f F g",
+ "display": "",
+ "math": "d gt.eq 2 t + 1",
  "eq_scale": 1.0,
- "summary": "Clap once in an empty hall and the microphone records the clap followed by a smear of reflections. Speak a sentence in the same hall and every sound in it is smeared the same way. The room adds nothing of its own;",
+ "summary": "A compact disc survives a scratch, a memory chip survives a flipped bit, a spacecraft replies across the solar system through a channel full of noise.",
  "summaryParts": [
   {
-   "t": "Clap once in an empty hall and the microphone records the clap followed by a smear of reflections. Speak a sentence in the same hall and every sound in it is smeared the same way. The room adds nothing of its own;"
+   "t": "A compact disc survives a scratch, a memory chip survives a flipped bit, a spacecraft replies across the solar system through a channel full of noise."
   }
  ],
- "connection": "smearing in time or space ↔ multiplication in frequency",
+ "connection": "deliberate redundancy ↔ the recovery of a damaged message",
  "connectionParts": [
   {
-   "t": "smearing in time or space ↔ multiplication in frequency"
+   "t": "deliberate redundancy ↔ the recovery of a damaged message"
   }
  ],
  "connections": [
   {
-   "id": "167",
-   "title": "Fourier transform"
+   "id": "165",
+   "title": "Shannon channel-capacity theorem"
   },
   {
-   "id": "169",
-   "title": "Fast Fourier transform"
+   "id": "122",
+   "title": "Finite fields"
   },
   {
-   "id": "180",
-   "title": "Green’s functions"
+   "id": "097",
+   "title": "Gaussian elimination"
   }
  ],
  "symbols": [
   {
-   "s": "f, g",
-   "m": "f, g",
-   "d": "the two functions being combined, either of which may be a signal and the other a system’s response"
+   "s": "n",
+   "m": "n",
+   "d": "the block length; k the number of message symbols, so the code uses n minus k parity symbols"
   },
   {
-   "s": "*",
-   "m": "*",
-   "d": "the convolution operator, not ordinary multiplication"
-  },
-  {
-   "s": "τ",
-   "m": "τ",
-   "d": "the dummy integration variable that runs over the offsets between the two functions"
+   "s": "d",
+   "m": "d",
+   "d": "the minimum Hamming distance between distinct codewords"
   },
   {
    "s": "t",
    "m": "t",
-   "d": "the point at which the convolved function is evaluated"
+   "d": "the number of errors the decoder is guaranteed to correct"
   },
   {
-   "s": "ω",
-   "m": "ω",
-   "d": "angular frequency in radians per second, the variable of the transformed functions"
+   "s": "⊕",
+   "m": "⊕",
+   "d": "addition modulo two, the arithmetic of parity"
   },
   {
-   "s": "F{·}",
-   "m": "",
-   "d": "the Fourier transform operator applied to a function, producing a function of frequency"
-  },
-  {
-   "s": "h, H",
-   "m": "h, H",
-   "d": "the impulse response of a linear system and its transform, the transfer function"
+   "s": "p₁, p₂, p₃",
+   "m": "p ₁, p ₂, p ₃",
+   "d": "parity bits in the worked example"
   }
  ],
  "discipline": "information and computation",
