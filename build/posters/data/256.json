@@ -7,10 +7,10 @@
  "display": "gravity in AdS ↔ conformal quantum field theory on its boundary",
  "math": "chevron.l exp\\(integral J cal(O)\\)chevron.r_(upright(\"CFT\")) = Z_(upright(\"AdS\"))\\[phi.alt arrow.r J\\]",
  "eq_scale": 0.6,
- "summary": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — turn out to be two descriptions of the same thing.",
+ "summary": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — are conjectured to be two descriptions of the same thing.",
  "summaryParts": [
   {
-   "t": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — turn out to be two descriptions of the same thing."
+   "t": "Two theories that appear to share nothing — a theory of gravity in a curved space of one higher dimension, and a quantum field theory with no gravity at all living on its edge — are conjectured to be two descriptions of the same thing."
   }
  ],
  "connection": "gravity ↔ quantum field theory",

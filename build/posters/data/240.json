@@ -5,7 +5,7 @@
  "partTitle": "Quantum Mechanics & Particle Physics",
  "kind": "math",
  "display": "ℒ_SM",
- "math": "cal(L)_(S M)",
+ "math": "cal(L)_(S M) = - 1 / 4 G_(mu nu)^a G^(a mu nu) - 1 / 4 W_(mu nu)^i W^(i mu nu) - 1 / 4 B_(mu nu) B^(mu nu) + macron(psi) i gamma^mu D_mu psi +\\|D_mu phi.alt\\|^2 - V\\(phi.alt\\)+ upright(\"(Yukawa)\") + theta upright(\"-term\")",
  "eq_scale": 1.0,
  "summary": "One symbol stands for every nongravitational interaction measured in a laboratory. Written out, $\\mathcal{L}_{SM}$ is a sum of dozens of terms; written as a symbol, it is a claim that a short list of symmetries fixes almost everything.",
  "summaryParts": [
@@ -90,6 +90,16 @@
    "s": "g_s",
    "m": "g_s",
    "d": "the strong coupling constant of SU(3)"
+  },
+  {
+   "s": "γ^μ",
+   "m": "γ^μ",
+   "d": "the Dirac gamma matrices, contracting with the covariant derivative in the fermion kinetic term"
+  },
+  {
+   "s": "V(φ)",
+   "m": "V(φ)",
+   "d": "the Higgs potential, whose minimum sets the vacuum state"
   }
  ],
  "discipline": "quantum theory",

@@ -5,7 +5,7 @@
  "partTitle": "Information & Computation",
  "kind": "math",
  "display": "C=B log₂(1+S/N)",
- "math": "C = B log_2\\(1 + S\\/N\\)",
+ "math": "C = max_(p\\(x\\)) I\\(X\\;Y\\)\\,#h(2em) C_(upright(\"Gaussian\")) = B log_2\\(1 + S\\/N\\)",
  "eq_scale": 1.0,
  "summary": "A telephone line hisses, a radio signal fades, a disk surface has defects. Every channel corrupts what passes through it, so a natural guess is that reliable communication must either slow down until each bit can be repeated, or accept a…",
  "summaryParts": [
@@ -63,6 +63,16 @@
    "s": "N₀",
    "m": "N ₀",
    "d": "the noise power per hertz, so that N equals N₀ times B when the noise is flat"
+  },
+  {
+   "s": "I(X;Y)",
+   "m": "I(X;Y)",
+   "d": "the mutual information between channel input and output, the quantity the capacity definition maximises"
+  },
+  {
+   "s": "p(x)",
+   "m": "p(x)",
+   "d": "a distribution over channel inputs, the object the maximisation runs over"
   }
  ],
  "discipline": "information and computation",

@@ -5,7 +5,7 @@
  "partTitle": "Calculus & Real Analysis",
  "kind": "mixed",
  "display": "fₙ→f and |fₙ|≤g integrable ⇒ ∫fₙ→∫f",
- "math": "f_n arrow.r f upright(\"and\")\\|f_n\\|lt.eq g upright(\"integrable\") arrow.r.double integral f_n arrow.r integral f",
+ "math": "f_n arrow.r f upright(\" a.e.\")\\,quad\\|f_n\\|lt.eq g\\,quad integral g < oo quad arrow.r.double quad integral\\|f_n - f\\|arrow.r 0",
  "eq_scale": 0.78,
  "summary": "An integral is a limit of sums, and a limit is a process, so the order in which the two are taken matters. On the unit interval, let $f_n$ be a spike of height $n$ and width $1/n$ at the left end.",
  "summaryParts": [
@@ -79,6 +79,11 @@
    "s": "n",
    "m": "n",
    "d": "the index of the sequence, running through the positive integers"
+  },
+  {
+   "s": "|fₙ−f|",
+   "m": "|f ₙ−f|",
+   "d": "the absolute difference between the nth function and the limit; its integral tending to zero is the theorem's conclusion"
   }
  ],
  "discipline": "analysis",

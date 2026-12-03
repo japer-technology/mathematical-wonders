@@ -21,10 +21,6 @@
  ],
  "connections": [
   {
-   "id": "157",
-   "title": "Markov’s inequality"
-  },
-  {
    "id": "153",
    "title": "Central limit theorem"
   },

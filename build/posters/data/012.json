@@ -42,16 +42,12 @@
  ],
  "connections": [
   {
-   "id": "013",
-   "title": "Pascal’s triangle"
-  },
-  {
-   "id": "025",
-   "title": "Vandermonde’s identity"
-  },
-  {
    "id": "022",
    "title": "Generating functions"
+  },
+  {
+   "id": "149",
+   "title": "Binomial distribution"
   }
  ],
  "symbols": [

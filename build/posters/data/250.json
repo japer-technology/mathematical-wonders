@@ -5,7 +5,7 @@
  "partTitle": "Entropy, Emergence, Life & Frontiers",
  "kind": "mixed",
  "display": "E ≥ k_BT ln 2 per erased bit",
- "math": "E gt.eq k_(B T) ln 2 upright(\"per erased bit\")",
+ "math": "E gt.eq k_B T ln 2 upright(\" per erased bit\")",
  "eq_scale": 0.78,
  "summary": "A bit is a distinction, not a substance. Overwrite a file, reset a register, flip a switch back: the distinction vanishes and nothing visible happens. Landauer’s claim is that the vanishing is never free.",
  "summaryParts": [

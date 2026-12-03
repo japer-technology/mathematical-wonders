@@ -21,10 +21,6 @@
  ],
  "connections": [
   {
-   "id": "157",
-   "title": "Markov’s inequality"
-  },
-  {
    "id": "152",
    "title": "Law of large numbers"
   },

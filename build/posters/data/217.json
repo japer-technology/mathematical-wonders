@@ -5,7 +5,7 @@
  "partTitle": "Relativity, Gravity & Cosmology",
  "kind": "math",
  "display": "r_s=2GM/c²",
- "math": "r_s = 2 G M\\/c^2",
+ "math": "d s^2 = -\\(1 - r_s / r\\)c^2 d t^2 + frac(d r^2, 1 - r_s\\/r) + r^2\\(d theta^2 + sin^2 theta d phi^2\\)",
  "eq_scale": 1.0,
  "summary": "Compress the Sun to a ball 5.9 kilometres across and light can no longer leave its surface. The formula that says so is four symbols long, and it was found within weeks of the field equations themselves.",
  "summaryParts": [
@@ -73,6 +73,11 @@
    "s": "θ, φ",
    "m": "θ, φ",
    "d": "the usual angular coordinates on the sphere"
+  },
+  {
+   "s": "ds²",
+   "m": "d s ²",
+   "d": "the squared line element, the spacetime distance between nearby events"
   }
  ],
  "discipline": "relativity and gravitation",

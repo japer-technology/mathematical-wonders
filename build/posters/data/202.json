@@ -7,10 +7,10 @@
  "display": "continuous symmetry ⇒ conserved quantity",
  "math": "delta S = 0 med upright(\"under a continuous symmetry\") med arrow.r.double med exists J : med frac(d J, d t) = 0",
  "eq_scale": 0.78,
- "summary": "Energy, momentum and angular momentum can look like separate entries in a ledger. One is associated with motion through time, one with motion through space, and one with turning.",
+ "summary": "Energy, momentum and angular momentum can look like three separate facts, each announced on its own authority. One belongs to motion through time, one to motion through space, and one to turning.",
  "summaryParts": [
   {
-   "t": "Energy, momentum and angular momentum can look like separate entries in a ledger. One is associated with motion through time, one with motion through space, and one with turning."
+   "t": "Energy, momentum and angular momentum can look like three separate facts, each announced on its own authority. One belongs to motion through time, one to motion through space, and one to turning."
   }
  ],
  "connection": "continuous invariance of an action ↔ a conservation law",

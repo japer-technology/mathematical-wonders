@@ -3885,19 +3885,19 @@
     {
       "level": "note",
       "rule": "artefact.pdf",
-      "message": "871 pages, title '256 Mathematical Wonders'",
+      "message": "872 pages, title '256 Mathematical Wonders'",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.docx",
-      "message": "17514 native equations, 256 level-2 headings",
+      "message": "17308 native equations, 256 level-2 headings",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.epub",
-      "message": "31 files, 15962 MathML expressions",
+      "message": "31 files, 15770 MathML expressions",
       "where": ""
     },
     {
