@@ -458,6 +458,25 @@ def check_directories(report: Report, bases: tuple[Path, ...] | None = None,
                          f"{limit}); group them into subfolders by file type", where)
 
 
+def check_word_counts(book: Book, report: Report) -> None:
+    """Recorded word_count must equal the canonical prose count.
+
+    Words are words, maths is maths: the canonical method is
+    ``loader.count_words`` (prose over ``plain_body``, mathematics
+    excluded). Any edit that adds or removes prose must refresh the field;
+    this check makes the drift visible instead of silent.
+    """
+    from .loader import count_words
+    for entry in book.entries:
+        recorded = entry.words
+        actual = count_words(entry.body)
+        report.checks += 1
+        if recorded != actual:
+            report.error("words.count",
+                         f"word_count is {recorded}, prose count is {actual}",
+                         entry.id)
+
+
 def run_validation(verbose: bool = True) -> Report:
     book = load_book()
     report = Report()
@@ -465,6 +484,7 @@ def run_validation(verbose: bool = True) -> Report:
     check_catalogue(book, report, schema)
     check_expressions(book, report)
     check_accessibility(book, report)
+    check_word_counts(book, report)
     check_references(book, report)
     check_bibliography_syntax(report)
     check_manuscript_hygiene(book, report)

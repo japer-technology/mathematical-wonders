@@ -1,8 +1,8 @@
 # Validation report
 
-Checks run: 1294 · errors: 0 · warnings: 0 · notes: 651
+Checks run: 1550 · errors: 0 · warnings: 0 · notes: 651
 
-Entries: 256 · words: 309,361
+Entries: 256 · words: 262,155
 
 ## Errors (block a release)
 

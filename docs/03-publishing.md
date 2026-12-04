@@ -241,3 +241,8 @@ Before submitting anywhere:
 - **Deployment is pending.** The domain resolves and is owned; the built site
   (`build/html/`, including `mw.html`) is uploaded as a release step on the
   author's own infrastructure, not as part of `make all`.
+- **Decision recorded 2026-12-04 (evening):** the Cloudflare Pages deploy
+  workflow (`.github/workflows/deploy.yml`) was deleted. Deployment is a
+  manual upload of `build/html/` to the author's infrastructure; the
+  workflow's wrangler steps described a Cloudflare project that is not the
+  deployment path. Nothing in `make all` depended on it.

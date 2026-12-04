@@ -90,7 +90,7 @@ build/fit/       the per-trim measurements              (fit.py)
 2. **`archive/original-import/` is the author's manuscripts, byte-identical.**
    A validator check proves the migrated text still matches it paragraph by
    paragraph, and fails the build if it stops.
-3. **Every wonder is now at the intended standard** — 256 entries, 309,361 words,
+3. **Every wonder is now at the intended standard** — 256 entries, 262,155 words,
    ten sections each, all at `editorial-review` pending independent review. What
    comes next is the record layer described in `brainstorm/plan.md`, which turns
    those facts into pages, timelines, plates and a dataset without re-authoring

@@ -64,7 +64,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1233
+  word_count: 896
   sections:
     - the-wonder
     - the-expression

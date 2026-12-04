@@ -21,8 +21,8 @@ says what to build, in what order, and what to decline.
 
 ## 1. The diagnosis in one page
 
-The corpus is finished. 256 entries, 16 parts, 309,361 words, 872 printed pages,
-1,294 automated checks, 15,770 MathML expressions, 256 stable ids. Nothing in
+The corpus is finished. 256 entries, 16 parts, 262,155 words, 872 printed pages,
+1,550 automated checks, 15,770 MathML expressions, 256 stable ids. Nothing in
 this plan rewrites a word of it.
 
 The brainstorm adds nine products: a code, a page, a menu of destinations, an

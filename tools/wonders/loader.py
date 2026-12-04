@@ -61,6 +61,17 @@ def plain_body(text: str) -> str:
     return strip_inline_markdown(text)
 
 
+def count_words(text: str) -> int:
+    """The canonical word count: prose words, maths excluded.
+
+    "Words are words, maths is maths": the count runs over ``plain_body``,
+    so inline and display mathematics, markup and link syntax contribute
+    nothing. The migrator's historical count included math tokens; that
+    method is retired.
+    """
+    return len(re.findall(r"[A-Za-z0-9\u2019'\-]+", plain_body(text)))
+
+
 def first_sentences(text: str, limit: int = 240) -> str:
     text = strip_inline_markdown(text)
     if len(text) <= limit:

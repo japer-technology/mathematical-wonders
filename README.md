@@ -8,7 +8,7 @@ edition is generated from there, so no format is ever edited by hand.
 
 <img src="build/epub/cover.png" alt="Cover of 256 Mathematical Wonders" width="320">
 
-**Current state:** 256 entries, 309,361 words, 16 parts, all at
+**Current state:** 256 entries, 262,155 words, 16 parts, all at
 `editorial-review`. The print edition is 872 pages at 156 × 234 mm; the digital
 edition is 1,069 pages at A5. The same manuscript produces the print PDF, the
 digital and archival PDFs, the Word edition, EPUB 3, the website, a plain-text
@@ -30,7 +30,7 @@ application.
 
 ```bash
 make setup          # once: Python environment, pinned dependencies, Word styles
-make validate       # 1,294 structural checks — run before you commit
+make validate       # 1,550 structural checks — run before you commit
 make test           # 117 unit tests
 make proof ID=067   # one wonder in the real page design, about two seconds
 make all            # every publication format
