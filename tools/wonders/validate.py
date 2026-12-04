@@ -200,6 +200,31 @@ def check_references(book: Book, report: Report) -> None:
                 report.error("ref.source", f"citation key {key} not in references.bib", entry.id)
 
 
+def check_bibliography_syntax(report: Report) -> None:
+    """The bibliography must be real BibTeX: unique keys, comma-separated fields.
+
+    A verification pass that appends a note after a field without a separator
+    comma, or a duplicate key introduced by a merge, breaks every BibTeX
+    parser while a validator that only greps keys stays green.
+    """
+    bib = ROOT / "research" / "references.bib"
+    report.checks += 1
+    if not bib.exists():
+        report.error("bib.missing", "references.bib is missing")
+        return
+    text = bib.read_text(encoding="utf-8")
+    keys = re.findall(r"@\w+\{([^,\s]+)", text)
+    for key in sorted({k for k in keys if keys.count(k) > 1}):
+        report.error("bib.duplicate", f"duplicate bibliography key {key}")
+    # A field assignment on a new line directly after a closing brace: the
+    # separator comma between the two fields is missing.
+    for hit in re.findall(r"\}[ \t]*\r?\n[ \t]*[A-Za-z][A-Za-z0-9_\-]*"
+                          r"[ \t]*=[ \t]*[\{][^\n]{0,48}", text):
+        report.error("bib.separator",
+                     f"bibliography field missing its separator comma near: "
+                     f"{' '.join(hit.split())[:64]}")
+
+
 def check_manuscript_hygiene(book: Book, report: Report) -> None:
     for entry in book.entries:
         body = entry.body
@@ -441,6 +466,7 @@ def run_validation(verbose: bool = True) -> Report:
     check_expressions(book, report)
     check_accessibility(book, report)
     check_references(book, report)
+    check_bibliography_syntax(report)
     check_manuscript_hygiene(book, report)
     check_preservation(book, report)
     check_status(book, report)

@@ -54,7 +54,9 @@ def plain_body(text: str) -> str:
     two searches cannot drift apart.
     """
     text = re.sub(r"\$\$.*?\$\$", " ", text, flags=re.S)
-    text = re.sub(r"\$[^$\n]*\$", " ", text)
+    # Inline spans may wrap across lines; the corpus keeps $ pairs balanced
+    # (checked), so a non-greedy newline-tolerant match is safe.
+    text = re.sub(r"\$[^$]*?\$", " ", text, flags=re.S)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
     return strip_inline_markdown(text)
 

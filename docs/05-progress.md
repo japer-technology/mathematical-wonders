@@ -165,8 +165,9 @@ Fixes applied against `docs/critique-deepseek-4-pro.md`, finding by finding:
   rewriting history is the author's call. The standard going forward: commit
   messages name the entries changed and the decisions taken.
 - **M2 (byte-stability):** the EPUB and DOCX writers now stamp fixed dates and
-  zip timestamps; the Typst templates compile with `date: none`. Verified by
-  two consecutive builds hashing equal.
+  zip timestamps; the Typst templates compile with a fixed edition-year date
+  (the archival PDF/A profile requires a document date). Verified by two
+  consecutive builds hashing equal.
 - **M3 (search):** the search index and the catalogue page now index the full
   plain body text, so the displaced titles are findable again.
 - **L1-L4:** the empty A1 poster directories are deleted; the two content nits
