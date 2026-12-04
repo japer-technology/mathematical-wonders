@@ -1,5 +1,11 @@
 # 04 · Editorial status and gap register
 
+> **Retired as the live register on 4 December 2026.** The figures below
+> describe the catalogue as it stood on 29 October 2026, before the writing
+> programme. Today's figures come from `make status` and
+> `build/reports/validation.md`; the current backlog is recorded in
+> `docs/05-progress.md`.
+
 > **Snapshot, 29 October 2026.** These figures describe the catalogue before the
 > writing programme: 253 summaries of about 48 words each. Every entry has since
 > been written to the full ten-section standard (284,286 words, 1,117 recorded

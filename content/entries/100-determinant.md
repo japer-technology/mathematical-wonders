@@ -39,6 +39,12 @@ symbols:
   - symbol: M_ij
     meaning: the minor left after deleting row i and column j of A
     status: unverified
+  - symbol: b
+    meaning: the right-hand side vector of a square system A x equals b
+    status: verified
+  - symbol: A_j
+    meaning: the matrix A with column j replaced by b, in Cramer’s rule
+    status: verified
   - symbol: I
     meaning: the identity matrix, whose determinant is one
     status: unverified
@@ -48,7 +54,8 @@ connections:
 - '099'
 - '101'
 - '105'
-sources: []
+sources:
+- cramer1750
 status: editorial-review
 accessibility:
   spoken: The determinant of the square matrix A, the signed factor by which A scales volume.
@@ -77,6 +84,7 @@ editorial:
   - the-connections
   - the-reflection
   gaps:
+  - Cramer’s rule, the determinantal formula displaced from the former 101, is named and stated here with its 1750 attribution (cramer1750, record details checked 2026-12-04); no worked example is given, matching the displaced entry's practical caution
   - Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
   - the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch
   - the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
@@ -249,9 +257,13 @@ the number of columns. A nonzero determinant is exactly full rank with trivial
 null space, so rank–nullity explains why a zero determinant forces a nonzero
 vector into the kernel.
 
-An explicit solution formula — each unknown of a square system a ratio of two
-determinants — shows the determinant as an algorithm; practical solving uses
-elimination instead.
+An explicit solution formula, Cramer’s rule, shows the determinant as an
+algorithm. For a square system $Ax=b$ with $\det A\neq 0$, the $j$th unknown
+is $\det(A_j)/\det(A)$, where $A_j$ is $A$ with column $j$ replaced by $b$ —
+each unknown is a ratio of two determinants. Gabriel Cramer published the
+rule in 1750 in an appendix to his treatise on algebraic curves; practical
+solving uses elimination instead, because the formula costs far more work
+than it saves once the system grows beyond a handful of unknowns.
 
 **[105](#w105)**, LU decomposition, is how the determinant is computed.
 Elimination gives a triangular matrix, and the determinant is the product of

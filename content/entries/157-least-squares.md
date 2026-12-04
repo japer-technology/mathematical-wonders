@@ -19,19 +19,19 @@ expression:
 symbols:
   - symbol: A
     meaning: the design matrix, one row per observation and one column per candidate direction
-    status: unverified
+    status: verified
   - symbol: y
     meaning: the vector of observations
-    status: unverified
+    status: verified
   - symbol: β
     meaning: the vector of coefficients to be chosen
-    status: unverified
+    status: verified
   - symbol: β̂
     meaning: the fitted coefficients, the least squares solution
-    status: unverified
+    status: verified
   - symbol: r
     meaning: the residual vector y minus A beta-hat, what the model leaves unexplained
-    status: unverified
+    status: verified
 connection: "noisy observations ↔ the closest point in the subspace the model allows"
 payoff: "The geometric picture of estimation as projection: the fitted model is the closest point in the plane the data columns span"
 connections:
@@ -43,14 +43,14 @@ sources:
   - gauss1809
 status: editorial-review
 accessibility:
-  spoken: "Beta hat equals A transpose A inverse times A transpose y: the coefficient vector making the fitted values the closest point of the model's plane to the observations."
+  spoken: "Beta hat equals A transpose A, inverse, times A transpose y: the coefficients for which the fitted values form the closest point of the model's column space to the observed vector y."
   equations:
     - alt: "The normal equations: A transpose A beta equals A transpose y, which state that the residual is perpendicular to every column of A."
       note: the same requirement as a linear system
   status: auto
 editorial:
   imported: false
-  word_count: 883
+  word_count: 890
   sections:
     - the-wonder
     - the-expression
@@ -65,8 +65,8 @@ editorial:
   gaps:
     - new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
     - mathematical review by the author not yet recorded
-    - legendre1805 and gauss1809 are recorded with details unchecked; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source
-    - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the legendre1805 and gauss1809 record details were checked against published records on 2026-12-04; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source
+    - spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
   review_proposed:
     - math
     - history
@@ -130,9 +130,9 @@ Why squares? Squaring is differentiable, which turns “minimise” into “solv
 linear equations”, but the deeper reason is Pythagorean. The residual vector
 decomposes the observation into a fitted part in the model’s plane and an
 unexplained part perpendicular to it, and squared lengths then add: the sum of
-squared residuals is the squared distance from $y$ to the plane. No other
-distance behaves this way. Least squares is the Euclidean geometry of
-estimation.
+squared residuals is the squared distance from $y$ to the plane. Among the usual
+distances on vectors, only the Euclidean one behaves this way. Least squares
+is the Euclidean geometry of estimation.
 
 ### The demonstration
 

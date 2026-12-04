@@ -2,7 +2,7 @@
 
 The printed mark carries the single-file edition's address and one parameter::
 
-    https://japer.tools/mw.html?w=067
+    https://ericmourant.xyz/mw/mw.html?w=067
 
 Nothing else.  The generator takes values — an id, a base address, a folder —
 and derives what it writes; no caller passes a path it could have computed.
@@ -13,11 +13,12 @@ is the failure a filled square cannot have.  The SVG carries a viewBox, so the
 same file scales to the printed box in Typst, in an inline ``<svg>``, or on a
 proof sheet.
 
-The size is a consequence of the address, not of taste::
+The size is a consequence of the address, not of taste; the real figures for
+the current address live in the generated manifest (build/qr/manifest.json)::
 
-    https://japer.tools/mw.html?w=067   33 bytes  version 4  41 modules
-    minimum box at 0.40 mm per module   16.4 mm
-    printed box in the book             20 mm    0.488 mm per module
+    https://ericmourant.xyz/mw/mw.html?w=067
+    minimum box at 0.40 mm per module
+    printed box in the book             20 mm
 """
 from __future__ import annotations
 
@@ -27,11 +28,26 @@ from pathlib import Path
 
 import segno
 
-DEFAULT_BASE = "https://japer.tools/mw.html"
+DEFAULT_BASE = "https://ericmourant.xyz/mw/mw.html"
 LEVEL = "q"           # 25% recovery; pinned, never boosted
 BORDER = 4            # the ISO quiet zone, in modules
 PRINT_MM = 20.0       # the printed width, including the quiet zone
 PITCH_FLOOR_MM = 0.40
+
+
+def _write(path: Path, text: str) -> None:
+    """Write with a short retry: the build tree lives in a OneDrive-synced
+    folder, and a write landing in the syncer's window dies with EINVAL."""
+    import time
+
+    for attempt in range(5):
+        try:
+            path.write_text(text, encoding="utf-8", newline="\n")
+            return
+        except OSError:
+            if attempt == 4:
+                raise
+            time.sleep(0.25)
 
 
 def base_address(book) -> str:
@@ -89,7 +105,7 @@ def write_codes(book, folder: Path, ids: list[str] | None = None) -> dict[str, P
         url = resolver_url(entry.id, base)
         svg, version, modules = svg_text(url)
         target = folder / f"{entry.id}.svg"
-        target.write_text(svg, encoding="utf-8", newline="\n")
+        _write(target, svg)
         written[entry.id] = target
         rows.append({
             "id": entry.id,
@@ -103,9 +119,8 @@ def write_codes(book, folder: Path, ids: list[str] | None = None) -> dict[str, P
         })
     if wanted is None:
         manifest = folder / "manifest.json"
-        manifest.write_text(
-            json.dumps({"base": base, "level": LEVEL, "border": BORDER,
-                        "print_mm": PRINT_MM, "codes": rows},
-                       indent=1, sort_keys=True) + "\n",
-            encoding="utf-8", newline="\n")
+        _write(manifest,
+               json.dumps({"base": base, "level": LEVEL, "border": BORDER,
+                           "print_mm": PRINT_MM, "codes": rows},
+                          indent=1, sort_keys=True) + "\n")
     return written

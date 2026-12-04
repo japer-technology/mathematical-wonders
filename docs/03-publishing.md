@@ -217,3 +217,20 @@ Before submitting anywhere:
    `app_url` resolve; rebuild and regenerate the QR codes after any address
    change.
 8. Recompute the cover against the printer's current template.
+
+## 12. Hosting and addresses
+
+- **Where the book lives:** `https://ericmourant.xyz/mw` — the base address
+  for canonical URLs and sitemap entries, chosen for ten-year ownership
+  (`docs/brainstorm/plan.md`). The single-file edition is `mw.html` under the
+  same prefix; every printed QR code addresses
+  `https://ericmourant.xyz/mw/mw.html?w=NNN`.
+- **Decision recorded 2026-12-04:** `book.yaml` had been pointed at
+  `https://japer.tools` by a December commit; that domain is unregistered (an
+  RDAP query returned no record), so the documented address was restored. If
+  a dedicated domain is wanted later, register it and change `base_url` and
+  `app_url` in `book.yaml` — one field each — then rebuild the web site, the
+  QR codes and the citation export.
+- **Deployment is pending.** The domain resolves and is owned; the built site
+  (`build/html/`, including `mw.html`) is uploaded as a release step on the
+  author's own infrastructure, not as part of `make all`.

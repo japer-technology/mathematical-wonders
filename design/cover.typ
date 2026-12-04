@@ -8,6 +8,9 @@
 // Version: 1.0.0 — see design/DESIGN.md.
 
 #let cover(data, mode: "ebook", spine: 0mm, bleed: 3mm, paper-cream: false) = {
+  // Fixed, not the compile time: deterministic PDFs, and the date comes from
+  // book.yaml through the cover data.
+  set document(date: datetime(year: int(data.year), month: 1, day: 1))
   let ink = rgb("#101317")
   let paper = if paper-cream { rgb("#f4eee1") } else { ink }
   let fg = if paper-cream { rgb("#171512") } else { rgb("#f0ece2") }

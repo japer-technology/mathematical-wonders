@@ -11,7 +11,7 @@ map; the original brief is [`brief.md`](brief.md).
 | [`01-architecture.md`](01-architecture.md) | How the system works and why these tools were chosen |
 | [`02-style-guide.md`](02-style-guide.md) | The editorial standard: voice, structure, accuracy, citation |
 | [`03-publishing.md`](03-publishing.md) | What each output is, which standards are actually met, printer profiles |
-| [`04-editorial-status.md`](04-editorial-status.md) | The gap register as it stood before the writing programme (snapshot, 29 October 2026) |
+| [`04-editorial-status.md`](04-editorial-status.md) | The gap register as it stood before the writing programme — retired snapshot (29 October 2026); live figures: `make status` |
 | [`05-progress.md`](05-progress.md) | What was built, phase by phase, and what is deliberately unfinished |
 | [`06-migration-map.md`](06-migration-map.md) | Where every delivered file went, and what changed on the way |
 | [`07-maintenance.md`](07-maintenance.md) | **How to work on the book now**: edit, proof, rebuild, release, troubleshoot |

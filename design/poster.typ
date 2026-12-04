@@ -200,6 +200,9 @@
 }
 
 #let poster(data, size: "A4", variant: "paper") = {
+  // Fixed, not the compile time: deterministic PDFs, and the date comes from
+  // book.yaml through the poster data.
+  set document(date: datetime(year: int(data.year), month: 1, day: 1))
   let dims = sizes.at(size)
   let t = themes.at(variant)
   let k = dims.width / 210mm

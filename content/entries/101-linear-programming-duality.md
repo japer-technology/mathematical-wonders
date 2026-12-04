@@ -19,19 +19,19 @@ expression:
 symbols:
   - symbol: c
     meaning: the profit vector, one entry per activity
-    status: unverified
+    status: verified
   - symbol: x
     meaning: the decision vector, the amounts chosen
-    status: unverified
+    status: verified
   - symbol: A
     meaning: the constraint matrix; b the resource limits, so that Ax ≤ b says the plan respects every resource
-    status: unverified
+    status: verified
   - symbol: y
     meaning: the dual vector of resource prices
-    status: unverified
+    status: verified
   - symbol: c·x
     meaning: the objective to maximise; b·y the dual objective to minimise
-    status: unverified
+    status: verified
 connection: "a proposed solution ↔ a bound that certifies it cannot be improved"
 payoff: "The distinction between finding a good answer and proving that no better one exists, via a bound any feasible certificate supplies"
 connections:
@@ -43,14 +43,14 @@ sources:
   - gale1951
 status: editorial-review
 accessibility:
-  spoken: Maximise c transpose x subject to A x less than or equal to b and x greater than or equal to zero. The dual minimises b transpose y subject to A transpose y greater than or equal to c and y nonnegative, and the two optima are equal.
+  spoken: Maximise the profit c dot x by choosing nonnegative quantities x subject to the resource constraints A x at most b. The dual problem minimises the total resource price b dot y with nonnegative prices y, subject to each activity being priced at or above its profit; when both problems are feasible and bounded, the two optimal values are equal.
   equations:
     - alt: "The dual problem: minimise b transpose y subject to A transpose y greater than or equal to c, with y nonnegative."
       note: the dual of the displayed problem
   status: auto
 editorial:
   imported: false
-  word_count: 869
+  word_count: 866
   sections:
     - the-wonder
     - the-expression
@@ -65,8 +65,8 @@ editorial:
   gaps:
     - new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
     - mathematical review by the author not yet recorded
-    - the historical account is partly recorded in the bibliography (kantorovich1939, gale1951) with details unchecked; the Dantzig 1947 and von Neumann attributions still need keys
-    - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the historical account is partly recorded in the bibliography (kantorovich1939, gale1951), whose record details were checked against published records on 2026-12-04; the Dantzig 1947 and von Neumann attributions still need keys
+    - spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
   review_proposed:
     - math
     - history
@@ -121,7 +121,7 @@ Dantzig devised the simplex method in 1947, a vertex-walking algorithm that
 made large instances solvable. John von Neumann recognised the connection with
 game theory and the minimax theorem. Strong duality was established by Gale,
 Kuhn and Tucker in 1951. The Kantorovich and Gale–Kuhn–Tucker attributions are recorded in the
-bibliography, with the details still marked unchecked there.
+bibliography, and the record details were checked on 2026-12-04.
 
 ### The insight
 

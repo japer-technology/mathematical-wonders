@@ -20,16 +20,16 @@ expression:
 symbols:
   - symbol: f
     meaning: the flow value, the amount leaving the source
-    status: unverified
+    status: verified
   - symbol: s, t
     meaning: the source and the sink of the network
-    status: unverified
+    status: verified
   - symbol: c(e)
     meaning: the capacity of pipe e; flow through a pipe lies between zero and its capacity
-    status: unverified
+    status: verified
   - symbol: (S, T)
     meaning: "a cut: the source lies in S, the sink in T; capacity is the sum of capacities crossing from S to T"
-    status: unverified
+    status: verified
 connection: "a flow pushed to its limit ↔ a cut that saturates at the same value"
 payoff: "The pattern in which a construction meets an obstruction and the two agree: a saturated cut proves a flow cannot grow"
 connections:
@@ -38,16 +38,17 @@ connections:
 sources:
   - ford1956
   - menger1927
+  - elias1956
 status: editorial-review
 accessibility:
-  spoken: "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from source to sink equals the smallest total capacity of pipes that any cut must cross."
+  spoken: "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from the source to the sink, respecting every pipe capacity and conserving flow at every junction, equals the smallest total capacity of any cut that separates source from sink."
   equations:
     - alt: The maximum flow equals the minimum cut, written in words.
       note: the theorem restated
   status: auto
 editorial:
   imported: false
-  word_count: 918
+  word_count: 912
   sections:
     - the-wonder
     - the-expression
@@ -62,8 +63,8 @@ editorial:
   gaps:
     - new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
     - mathematical review by the author not yet recorded
-    - the historical account is recorded in the bibliography (ford1956, menger1927) with details unchecked; a claim-by-claim check against the printed texts is still required
-    - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the historical account is recorded in the bibliography (ford1956, menger1927, elias1956); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author
+    - spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
   review_proposed:
     - math
     - history
@@ -117,8 +118,8 @@ also gave the augmenting-path method below; a closely related analysis
 appeared the same year from Elias, Feinstein and Shannon. The combinatorial
 ancestor is Menger’s theorem of 1927, which says the maximum number of
 edge-disjoint paths between two vertices equals the minimum number of edges
-whose removal separates them. All of these attributions are recorded in the bibliography, with the details
-still marked unchecked there.
+whose removal separates them. All of these attributions are recorded in the bibliography, and the record
+details were checked on 2026-12-04.
 
 ### The insight
 

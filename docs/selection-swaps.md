@@ -176,12 +176,14 @@ Content absorbed before removal: Pascal's triangle and Vandermonde's identity
 now live in 012 (with the hypergeometric normalisation pointed at 149);
 Markov's inequality remains as the derivation inside 158 and by name in 031
 and 159; the convolution theorem now lives in 167 and is cited from 166, 169
-and 178; Cramer's determinantal formula is described without a dedicated
-entry inside 100. The displaced entries remain in
+and 178; Cramer's rule is named and stated, with its 1750 attribution and a
+bibliography record (cramer1750), in the connections section of 100. The displaced entries remain in
 `archive/original-import/256_Mathematical_Wonders.md` and in git history.
 
 Status: implemented and validated. Remaining review debt (recorded in each
 new entry's `editorial.gaps`): mathematical and historical review by the
-author, and bibliography records for the new entries' historical claims
-(keys proposed: cantor1874, cantor1891, ford1956, menger1927, legendre1805,
-hamming1950, and the LP lineage).
+author. The bibliography records for the new entries' historical claims were
+added and their details checked against published records on 2026-12-04
+(cantor1874, cantor1891, ford1956, menger1927, elias1956, legendre1805,
+gauss1809, hamming1950, kantorovich1939, gale1951); the Dantzig 1947, von
+Neumann and Golay 1949 attributions still need keys.

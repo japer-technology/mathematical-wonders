@@ -203,6 +203,9 @@
 }
 
 #let edition(data, s) = {
+  // Fixed, not the compile time: deterministic PDFs, and the date comes from
+  // book.yaml through the edition data.
+  set document(date: datetime(year: int(data.book.year), month: 1, day: 1))
   set page(
     width: s.w * 1mm,
     height: s.h * 1mm,

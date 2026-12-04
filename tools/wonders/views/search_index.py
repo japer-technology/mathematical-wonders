@@ -4,6 +4,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from ..loader import plain_body
+
 SPEC = {
     "id": "search-index",
     "grain": "corpus",
@@ -11,7 +13,7 @@ SPEC = {
     "inputs": ("facets.themes",),
     "outputs": ("html/search.json",),
     "cost": "generated",
-    "gate": "under 400 KB; every entry present",
+    "gate": "under 2.5 MB; every entry present",
 }
 
 
@@ -34,6 +36,7 @@ def render(ctx) -> list[Path]:
             "text": " ".join(filter(None, [
                 entry.title, entry.summary, " ".join(entry.meta.get("themes") or []),
                 entry.expression.get("source") or "",
+                plain_body(entry.body),
             ])),
         })
     payload = {"schema_version": 1, "count": len(rows), "entries": rows}

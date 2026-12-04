@@ -47,6 +47,18 @@ def strip_inline_markdown(text: str) -> str:
     return squash(text)
 
 
+def plain_body(text: str) -> str:
+    """An entry body as searchable plain text: maths and markup removed.
+
+    One function serves both the search index and the catalogue page, so the
+    two searches cannot drift apart.
+    """
+    text = re.sub(r"\$\$.*?\$\$", " ", text, flags=re.S)
+    text = re.sub(r"\$[^$\n]*\$", " ", text)
+    text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
+    return strip_inline_markdown(text)
+
+
 def first_sentences(text: str, limit: int = 240) -> str:
     text = strip_inline_markdown(text)
     if len(text) <= limit:

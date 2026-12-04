@@ -1,8 +1,9 @@
 # 05 · Progress record
 
 What was done, in the seven phases the brief specified, with what is verified and
-what is not. This is the engineering log; the writing backlog lives in
-`04-editorial-status.md`.
+what is not. This is the engineering log; the live figures come from
+`make status` and `build/reports/validation.md`, and the remaining backlog is
+recorded below.
 
 ## Phase 1 — Audit
 
@@ -106,13 +107,73 @@ These figures are a snapshot of the build at the time of writing. `make status` 
    contrast, has been run against the EPUB and passes clean
    (`docs/03-publishing.md` §4).
 2. **The review ladder.** All 256 entries are written to the ten-section
-   standard (284,286 words), but 253 still carry `draft` until the claim-check
-   register, the math and history reviews and the spoken-description hearing
-   recorded in `11-closing-the-two-worklists.md` are worked through.
+   standard (286,347 words) and sit at `editorial-review`. What remains is the
+   author's mathematical and historical review, and the spoken-description
+   hearing across all 256 entries recorded in
+   `11-closing-the-two-worklists.md`; the five swapped entries (013, 025, 101,
+   157, 168) go first.
 3. **No index.** Requires human term selection; the searchable catalogue serves
    the same need for the digital editions.
 4. **Poster art direction.** One typographic family exists; expression-specific
    variants are designed but not yet commissioned.
+
+## December programme: critique response and selection swaps (2-3 December 2026)
+
+- Implemented the recommendations of `docs/critique-openai-6.1-sol.md`: 256
+  differentiated payoff sentences; nine display repairs (001, 061, 067, 165,
+  185, 217, 228, 240, 250) with every `expression.source` untouched; the
+  preface's statement of the physics-heavy emphasis; epistemic hedges in the
+  openings of 223, 224, 255 and 256.
+- Five author-approved selection swaps, replace-in-place, recorded in
+  `docs/selection-swaps.md`: 013 Cantor's diagonal argument, 025
+  max-flow/min-cut, 101 linear programming duality, 157 least squares, 168
+  error-correcting codes. Displaced content absorbed into 012, 149, 158 and
+  167; Cramer's rule re-homed in 100 on 2026-12-04.
+- Plate system rebuilt (design/plates, plates.yaml, captions, fit sheet);
+  poster matrix completed: PDF and SVG across six sizes, PNG across three —
+  16 folders of 256 plus data and plates-light. T-shirt chest prints completed
+  for all 256 in PDF.
+- EPUB, Word and plain-text outputs rebuilt from the post-swap manuscript;
+  `make validate` 0 errors, `make test` 116 OK.
+
+## Critique remediation (4 December 2026)
+
+Fixes applied against `docs/critique-deepseek-4-pro.md`, finding by finding:
+
+- **H1 (dead baked address):** `book.yaml` now points at
+  `https://ericmourant.xyz/mw` and `https://ericmourant.xyz/mw/mw.html` — the
+  documented ten-year home (`brainstorm/plan.md`); `japer.tools` is
+  unregistered (RDAP 404 on 2026-12-04), so the undocumented change made in a
+  December commit was reverted. Web, QR codes and citations regenerated from
+  the new address. Uploading the built site (including `mw.html`) remains a
+  release step on the author's own infrastructure.
+- **H2 (Cramer's rule missing):** the rule is named and stated, with its 1750
+  attribution and key (cramer1750), in 100's connections section;
+  `selection-swaps.md` now says what exists.
+- **H3 (dead status register):** 04 is marked retired; this document now
+  carries the December work; both point at `make status` for live figures.
+- **H4 (review debt):** bibliography details for every new key were checked
+  against published records on 2026-12-04 (cantor1874, cantor1891, ford1956,
+  menger1927, elias1956, legendre1805, gauss1809, hamming1950,
+  kantorovich1939, gale1951) and the entries' gaps updated; the symbols of the
+  five new entries were verified; their spoken descriptions were
+  hand-authored. The author's mathematical and historical review, the
+  remaining spoken descriptions across the other 251 entries, and the three
+  missing attribution keys (Dantzig 1947, von Neumann, Golay 1949) stand as
+  the recorded backlog.
+- **M1 (commit messages):** the five "Go" commits are left as they stand —
+  rewriting history is the author's call. The standard going forward: commit
+  messages name the entries changed and the decisions taken.
+- **M2 (byte-stability):** the EPUB and DOCX writers now stamp fixed dates and
+  zip timestamps; the Typst templates compile with `date: none`. Verified by
+  two consecutive builds hashing equal.
+- **M3 (search):** the search index and the catalogue page now index the full
+  plain body text, so the displaced titles are findable again.
+- **L1-L4:** the empty A1 poster directories are deleted; the two content nits
+  are fixed in 013 and 157; the poster-matrix growth decision is recorded in
+  `07-maintenance.md`; `docs/thoughts-openai-6-instant.md` remains untracked
+  and untouched — it is the author's scratch file, and whether to commit it is
+  his call.
 
 ## Reproducing everything
 
@@ -123,7 +184,10 @@ make validate  # 1,293 checks
 make status    # what exists, and its size
 ```
 
-A clean checkout plus those three commands reproduces every file in `build/`.
+A clean checkout plus those three commands reproduces every file in `build/`
+byte-for-byte: the EPUB, DOCX, PDF, cover, poster and HTML writers all stamp
+fixed dates and identifiers (verified by two consecutive builds hashing equal
+on 2026-12-04).
 
 ## Toolchain installed for this work
 

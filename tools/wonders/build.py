@@ -24,7 +24,7 @@ from pathlib import Path
 
 from . import docx_marks, marks, notation
 from .loader import (Book, EPILOGUE, HOW_TO_READ, PREFACE,
-                     load_book, load_fragment, write_catalogue)
+                     load_book, load_fragment, plain_body, write_catalogue)
 from .poster_text import parts as text_parts, to_math
 from .paths import DESIGN, OUT, RESEARCH, ROOT, TEMPLATES
 from .qr import write_codes
@@ -414,7 +414,41 @@ def build_docx(book: Book, source: Path) -> Path:
     # Word gets rasterised drawings: python-docx cannot carry SVG.
     added = docx_marks.add_marks(target, book, OUT["docx"] / "img")
     print(f"   {added} marks drawn into the Word edition")
+    _stabilise_docx(target, int(book.config.get("year", 2026)))
     return target
+
+
+def _stabilise_docx(target: Path, year: int) -> None:
+    """Fixed zip timestamps and core-property dates: two builds must hash equal.
+
+    Pandoc and python-docx both stamp the current time into the archive (zip
+    entry timestamps, ``dcterms:created`` and ``dcterms:modified``).  The
+    published document is the edition, not the build run, so the dates are the
+    edition year and the entries carry the fixed SOX timestamp.
+    """
+    import zipfile
+
+    edition_date = f"{year}-01-01T00:00:00Z"
+    staging = target.parent / (target.name + ".tmp")
+    with zipfile.ZipFile(target) as source:
+        names = [item.filename for item in source.infolist()]
+        files = {item.filename: source.read(item.filename) for item in source.infolist()}
+    core = "docProps/core.xml"
+    if core in files:
+        xml = files[core].decode("utf-8")
+        xml = re.sub(r"<dcterms:created[^>]*>[^<]*</dcterms:created>",
+                     f'<dcterms:created xsi:type="dcterms:W3CDTF">{edition_date}'
+                     f"</dcterms:created>", xml)
+        xml = re.sub(r"<dcterms:modified[^>]*>[^<]*</dcterms:modified>",
+                     f'<dcterms:modified xsi:type="dcterms:W3CDTF">{edition_date}'
+                     f"</dcterms:modified>", xml)
+        files[core] = xml.encode("utf-8")
+    with zipfile.ZipFile(staging, "w") as out:
+        for name in names:
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            out.writestr(info, files[name])
+    staging.replace(target)
 
 
 def build_epub(book: Book, source: Path, cover: Path | None) -> Path:
@@ -464,10 +498,36 @@ def _decorate_epub(book: Book, target: Path) -> None:
             files[name] = decorated.encode("utf-8")
     opf_name = next(n for n in files if n.endswith(".opf"))
     opf = _declare_svg_property(files[opf_name].decode("utf-8"), svg_files)
+    # Deterministic package: the publication date is the edition year, never the
+    # build time, every zip entry carries the fixed SOX timestamp, and the
+    # package identifier is a UUID5 over title and edition — pandoc mints a new
+    # random UUID on every run, which would make two builds of one edition
+    # differ.
+    import uuid
+
+    edition_date = f"{int(book.config.get('year', 2026))}-01-01T00:00:00Z"
+    ident = str(uuid.uuid5(uuid.NAMESPACE_DNS,
+                           f"{book.config.get('title', 'book')}."
+                           f"{book.config.get('edition_number', 1)}"))
+    opf = re.sub(r"(<dc:date[^>]*>)[^<]*(</dc:date>)",
+                 rf"\g<1>{edition_date}\g<2>", opf)
+    opf = re.sub(r"(<meta property=\"dcterms:modified\">)[^<]*(</meta>)",
+                 rf"\g<1>{edition_date}\g<2>", opf)
+    opf = re.sub(r"(<dc:identifier[^>]*>)urn:uuid:[0-9a-fA-F-]*(</dc:identifier>)",
+                 rf"\g<1>urn:uuid:{ident}\g<2>", opf)
     files[opf_name] = opf.encode("utf-8")
+    for name, data in files.items():
+        if name.endswith(".ncx"):
+            ncx = data.decode("utf-8")
+            ncx = re.sub(r'(<meta name="dtb:uid" content=")urn:uuid:[0-9a-fA-F-]*(")',
+                         rf"\g<1>urn:uuid:{ident}\g<2>", ncx)
+            files[name] = ncx.encode("utf-8")
     with zipfile.ZipFile(staging, "w") as out:
         for name, data in files.items():
-            out.writestr(name, data)
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = (zipfile.ZIP_STORED if name == "mimetype"
+                                  else zipfile.ZIP_DEFLATED)
+            out.writestr(info, data)
     staging.replace(target)
 
 
@@ -542,6 +602,7 @@ def write_catalogue_html(book: Book, site: Path) -> Path:
             "payoff": entry.payoff or "",
             "kind": entry.kind,
             "status": entry.status,
+            "text": plain_body(entry.body),
             "url": f"index.html#w{entry.id}",
             "svg": marks.mark(entry.id, small=True),
         })
@@ -895,6 +956,7 @@ def poster_data(book: Book, entry, math: str) -> dict:
                         "d": str(item.get("meaning", "")).strip()})
     return {
         "id": entry.id,
+        "year": int(book.config.get("year", 2026)),
         "title": entry.title,
         "part": entry.part["numeral"],
         "partTitle": entry.part["title"],
@@ -1070,6 +1132,7 @@ def cover_data(book: Book) -> dict:
         "title": config["title"],
         "subtitle": config["subtitle"],
         "author": config["author"],
+        "year": int(config.get("year", 2026)),
         "edition": config["edition"],
         "book": config["title"],
         "description": re.sub(r"\s+", " ", config.get("description", "")).strip(),

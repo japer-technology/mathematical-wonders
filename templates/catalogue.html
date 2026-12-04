@@ -61,7 +61,7 @@
   </p>
 
   <div class="controls">
-    <input id="q" type="search" placeholder="Search titles, disciplines, connections…" aria-label="Search the catalogue" autocomplete="off">
+    <input id="q" type="search" placeholder="Search titles, disciplines, connections, full text…" aria-label="Search the catalogue" autocomplete="off">
     <span class="count" id="count" aria-live="polite"></span>
   </div>
 
@@ -108,7 +108,8 @@
     if (!q) { render(entries); return; }
     render(entries.filter(function (e) {
       return (e.id + " " + e.title + " " + e.discipline + " " + e.partTitle +
-              " " + e.summary + " " + e.connection + " " + (e.payoff || "")).toLowerCase().indexOf(q) !== -1;
+              " " + e.summary + " " + e.connection + " " + (e.payoff || "") +
+              " " + (e.text || "")).toLowerCase().indexOf(q) !== -1;
     }));
   }
 

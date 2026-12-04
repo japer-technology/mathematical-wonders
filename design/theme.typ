@@ -77,6 +77,9 @@
     author: author,
     keywords: meta.at("keywords", default: ()),
     description: meta.at("description", default: ""),
+    // Fixed, not the compile time: the archival PDF/A profile requires a date,
+    // and a deterministic build requires it not to move.
+    date: datetime(year: int(meta.at("year", default: 2026)), month: 1, day: 1),
   )
 
   set page(

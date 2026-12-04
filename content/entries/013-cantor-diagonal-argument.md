@@ -20,19 +20,19 @@ expression:
 symbols:
   - symbol: ℕ
     meaning: the set of natural numbers
-    status: unverified
+    status: verified
   - symbol: ℝ
     meaning: the set of real numbers
-    status: unverified
+    status: verified
   - symbol: '|X|'
     meaning: the cardinality of a set X, its size as a completed collection
-    status: unverified
+    status: verified
   - symbol: <
     meaning: "strictly smaller cardinality: an injection exists one way and none the other"
-    status: unverified
+    status: verified
   - symbol: d
     meaning: the constructed diagonal number
-    status: unverified
+    status: verified
 connection: "any proposed list of real numbers ↔ a real number the list omits"
 payoff: "The diagonal move itself: a table that claims to list everything is shown to miss a row built against it"
 connections:
@@ -44,14 +44,16 @@ sources:
   - cantor1891
 status: editorial-review
 accessibility:
-  spoken: The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers.
+  spoken: "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers: the naturals can be paired one to one with part of the reals, but no pairing in the other direction exists, so the reals form a strictly larger infinity."
   equations:
+    - alt: "A proposed list of four real numbers between zero and one: r one equals zero point three one seven seven five and so on, r two equals zero point two zero four zero one and so on, r three equals zero point five nine two six three and so on, r four equals zero point eight eight four one nine and so on, with the diagonal digits underlined."
+      note: a proposed list of the reals between zero and one
     - alt: A decimal number whose nth digit is chosen to differ from the nth digit of the nth row of the table, so that the number differs from every row.
       note: the diagonal construction
   status: auto
 editorial:
   imported: false
-  word_count: 978
+  word_count: 990
   sections:
     - the-wonder
     - the-expression
@@ -66,8 +68,8 @@ editorial:
   gaps:
     - new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
     - mathematical review by the author not yet recorded
-    - the historical account is recorded in the bibliography (cantor1874, cantor1891) with details unchecked; a claim-by-claim check against the printed texts is still required
-    - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the historical account is recorded in the bibliography (cantor1874, cantor1891); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author
+    - spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
   review_proposed:
     - math
     - history
@@ -122,7 +124,7 @@ Georg Cantor established in 1874 that the real numbers cannot be paired with the
 natural numbers; that argument used nested intervals. In 1891 he published the
 shorter diagonal argument given below, which is the form the world remembers.
 The dates and the content of the two papers are recorded in the bibliography,
-with the details still marked unchecked there. The reception of Cantor’s ideas, and the resistance they
+and the record details were checked on 2026-12-04. The reception of Cantor’s ideas, and the resistance they
 met, are deliberately left out of this entry.
 
 ### The insight
@@ -184,6 +186,7 @@ refutes any claimed complete system.
 There is something vertiginous in the argument’s economy. The diagonal number
 is defined by nothing except the list it refutes, and it costs one digit per
 row to show that a completed infinity cannot be squeezed into a sequence. The
-real numbers owe the result to their completeness — the decimals fill in all
-the gaps — and the argument converts that fullness into a weapon against any
-attempt to enumerate them.
+decimal argument leans on the completeness of the reals — the decimals fill
+in all the gaps — and converts that fullness into a weapon against any
+attempt to enumerate them; the diagonal move itself, however, needs nothing
+beyond the table it refutes.

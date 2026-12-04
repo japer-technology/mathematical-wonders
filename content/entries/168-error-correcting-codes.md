@@ -20,19 +20,19 @@ expression:
 symbols:
   - symbol: n
     meaning: the block length; k the number of message symbols, so the code uses n minus k parity symbols
-    status: unverified
+    status: verified
   - symbol: d
     meaning: the minimum Hamming distance between distinct codewords
-    status: unverified
+    status: verified
   - symbol: t
     meaning: the number of errors the decoder is guaranteed to correct
-    status: unverified
+    status: verified
   - symbol: ⊕
     meaning: addition modulo two, the arithmetic of parity
-    status: unverified
+    status: verified
   - symbol: p₁, p₂, p₃
     meaning: parity bits in the worked example
-    status: unverified
+    status: verified
 connection: "deliberate redundancy ↔ the recovery of a damaged message"
 payoff: "The one error-correcting procedure the reader can perform at a desk, and the distance bound that says why it works"
 connections:
@@ -44,14 +44,14 @@ sources:
   - shannon1948
 status: editorial-review
 accessibility:
-  spoken: "The minimum Hamming distance of a code is at least two t plus one if and only if the code can correct t errors: balls of radius t around the codewords are disjoint."
+  spoken: "The minimum Hamming distance d of a code satisfies d at least two t plus one exactly when the code corrects t errors: the balls of radius t around distinct codewords are then disjoint, so a word damaged in at most t places sits nearer its own codeword than any other."
   equations:
     - alt: The codeword zero one one zero zero one one, followed by the three parity sums and their interpretation as the address of the damaged position.
       note: the worked encode–damage–recover sequence
   status: auto
 editorial:
   imported: false
-  word_count: 938
+  word_count: 931
   sections:
     - the-wonder
     - the-expression
@@ -66,8 +66,8 @@ editorial:
   gaps:
     - new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
     - mathematical review by the author not yet recorded
-    - the historical account is partly recorded in the bibliography (hamming1950, shannon1948) with details unchecked; the Golay 1949 attribution still needs a key
-    - spoken descriptions are machine-authored and need review by a screen-reader user
+    - the historical account is partly recorded in the bibliography (hamming1950, shannon1948); the hamming1950 record details were checked against published records on 2026-12-04; the Golay 1949 attribution still needs a key
+    - spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
   review_proposed:
     - math
     - history
@@ -120,8 +120,8 @@ Richard Hamming devised the code below at Bell Labs, published in 1950, with
 the explicit goal of building a machine that detects its own errors and
 repairs them. Claude Shannon’s 1948 analysis had already proved reliable
 communication possible in principle; Hamming supplied the first practical
-instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, with the details still
-marked unchecked there.
+instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, and the record details were
+checked on 2026-12-04.
 
 ### The insight
 

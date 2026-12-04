@@ -228,7 +228,16 @@ Errors met during this build, with the cause:
 - **No proofreading.** The validator checks structure, references and
   notation — never whether a mathematical claim is true.
 
-## 11. Handover
+## 11. Committed binary growth
+
+Decision recorded 2026-12-04: the poster matrix (`build/posters`, about
+640 MB) is committed in full. It is affordable at this size, and the matrix
+is a product of the book. The threshold to revisit is the next doubling —
+another size, another format, or the edition programme filling
+`build/editions/` — at which point the matrix should move to a release
+artefact regenerated from the plate masters rather than a committed tree.
+
+## 12. Handover
 
 - A human editor starts at `docs/README.md`, then `02-style-guide.md`.
 - An AI assistant starts at `AGENTS.md`. It is tool-agnostic and states the

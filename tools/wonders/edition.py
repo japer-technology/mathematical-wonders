@@ -209,7 +209,8 @@ def _project(book) -> dict:
     emblems = Path(B.ROOT) / "design" / "emblems"
 
     return {
-        "book": {"title": book.title, "author": book.config.get("author", "")},
+        "book": {"title": book.title, "author": book.config.get("author", ""),
+                 "year": int(book.config.get("year", 2026))},
         "plans": _plans(),
         "parts": [
             {"numeral": part["numeral"], "title": part["title"],
