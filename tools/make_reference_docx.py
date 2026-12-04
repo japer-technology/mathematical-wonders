@@ -112,12 +112,14 @@ def build(force: bool = False) -> Path:
         h1.paragraph_format.space_before = Pt(28)
         h1.paragraph_format.space_after = Pt(12)
         h1.paragraph_format.keep_with_next = True
+        h1.paragraph_format.page_break_before = True
 
         h2 = styles["Heading 2"]
         set_font(h2, size=15, bold=False, color=INK)
         h2.paragraph_format.space_before = Pt(20)
         h2.paragraph_format.space_after = Pt(6)
         h2.paragraph_format.keep_with_next = True
+        h2.paragraph_format.page_break_before = True
 
         h3 = styles["Heading 3"]
         set_font(h3, size=9, bold=False, color=ACCENT, caps=True)

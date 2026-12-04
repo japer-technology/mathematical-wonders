@@ -175,6 +175,36 @@ Fixes applied against `docs/critique-deepseek-4-pro.md`, finding by finding:
   and untouched — it is the author's scratch file, and whether to commit it is
   his call.
 
+## Deep-review fixes (4 December 2026)
+
+A deep post-commit audit of the remediation found and fixed three further
+defects:
+
+- **Word edition ran every heading on.** The reference styles lacked page
+  breaks, so part and wonder headings flowed after the previous chapter's last
+  entry. `make_reference_docx.py` now sets page-break-before on Heading 1 and
+  Heading 2; the reference document and the Word edition are rebuilt.
+- **The print book's part openers carried no emblem.** The image system
+  (09-image-system.md §9) assigns each part a wreath printed at 52 % of the
+  text width; the Typst theme never drew it. The level-1 show rule now places
+  the part's emblem under the accent rule, matching the HTML, EPUB and Word
+  editions.
+- **references.bib was structurally broken in 106 records.** The verification
+  waves had inserted their notes after the record's closing brace, leaving a
+  stray `},` and an orphaned note; no parser check caught it because the
+  validator only greps keys. All 106 records are repaired, the brace balance
+  now closes at zero, and the duplicate cramer1750 key introduced in the
+  remediation is removed (the original record, details checked, stands).
+  Verified: 785 records, unique keys, balanced braces, and the Sources
+  sections of the text edition render the repaired records correctly.
+
+Also verified in this pass: the catalogue search finds the displaced material
+in a real browser (Pascal 8 hits, Cramer 1, Vandermonde 2); the PDF part
+openers sit alone at the top of fresh pages; the EPUB archive is structurally
+valid (mimetype first and stored, manifest hrefs resolve, fixed identifier and
+dates); the DOCX carries 272 drawn marks; and the archival PDF declares
+PDF/A-2b (pdfaid part 2, conformance B).
+
 ## Reproducing everything
 
 ```bash

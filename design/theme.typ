@@ -156,6 +156,15 @@
         block[#text(size: 26pt, weight: "regular")[#title]]
       }
       #block(above: 1.2em)[#hairline(width: 26mm, color: palette.accent, weight: 0.9pt)]
+      #if label != "" {
+        // The part's wreath: its sixteen marks on a ring, at 52 % of the text
+        // width, exactly as docs/09-image-system.md specifies.  The same
+        // drawing opens the part in the HTML, EPUB and Word editions.
+        align(center, block(above: 3.2em, below: 2em)[
+          #image("/design/emblems/part-" + label + ".svg",
+                 width: (paper-size.width - margins.inside - margins.outside) * 0.52)
+        ])
+      }
     ]
   }
 
