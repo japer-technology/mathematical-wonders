@@ -1494,7 +1494,7 @@ What the nineteenth and twentieth centuries added was not the identity but its r
 <the-insight-22>
 The mechanism is a computation about one element. Suppose $x$ belongs to exactly $k$ of the sets. It is counted $C\(k\,1\)$ times in the first layer, $C\(k\,2\)$ times in the second, and so on, so its total contribution is
 
-#figure($ sum_(j = 1)^k\(- 1\)^(j + 1) C\(k\,j\). $, alt: "The sum from j equals one to k of minus one raised to the power j plus one, times the binomial coefficient k choose j.", supplement: none)
+#figure($ sum_(j = 1)^k\(- 1\)^(j + 1) C\(k\,j\). $, alt: "The inclusion-exclusion coefficient sum: for j from one to k, add minus one to the j plus one times C of k choose j.", supplement: none)
 
 For $k gt.eq 1$ the binomial theorem gives $\(1 - 1\)^k = 0$, so the same sum with the $j = 0$ term included vanishes; removing that term leaves 1. When $k = 0$ the sum is empty and contributes 0. Everything else follows: the signs must alternate because the binomial expansion does, and the sum must run to the full intersection because a point in all $n$ sets needs all $n$ layers.
 
@@ -1504,7 +1504,7 @@ The count of numbers up to a hundred divisible by two or by three can be checked
 
 For three sets there is one more layer. Take the same range and add multiples of five.
 
-#figure($ \|A union B union C\|= 50 + 33 + 20 - 16 - 10 - 6 + 3 = 74 . $, alt: "The size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which equals seventy-four.", supplement: none)
+#figure($ \|A union B union C\|= 50 + 33 + 20 - 16 - 10 - 6 + 3 = 74 . $, alt: "The worked union: the size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which is seventy-four.", supplement: none)
 
 Each pairwise subtraction removes a double count, and the final addition repairs the three multiples of 30, removed once too often.
 
@@ -1564,7 +1564,7 @@ A sequence that answers several counting problems is found several times, once p
 <the-insight-23>
 The reason one sequence serves so many structures is a decomposition every Catalan object admits. Take a balanced string of $n$ pairs of brackets. Its first symbol is an opening bracket with a unique partner. The material between the pair is itself a balanced string, and so is the material after it; if the inner string has $i$ pairs, the outer material has $n - 1 - i$. Hence
 
-#figure($ C_n = sum_(i = 0)^(n - 1) C_i C_(n - 1 - i) . $, alt: "C sub n equals the sum from i equals zero to n minus one of C sub i times C sub n minus one minus i.", supplement: none)
+#figure($ C_n = sum_(i = 0)^(n - 1) C_i C_(n - 1 - i) . $, alt: "The Catalan recurrence: C sub n equals the sum from i equals zero to n minus one of C sub i times C sub n minus one minus i.", supplement: none)
 
 Triangulations decompose the same way, at the triangle sitting on a fixed edge; lattice paths at their first return to the diagonal; binary trees at the root. The decomposition is not an analogy between the structures but a shared grammar, and any structure with that grammar is counted by the same sequence. The closed form comes separately, from solving $C\(x\)= 1 + x C\(x\)^2$, whose solution is $\(1 - sqrt(1 - 4 x)\)\/\(2 x\)$.
 
@@ -1572,7 +1572,7 @@ Triangulations decompose the same way, at the triangle sitting on a fixed edge; 
 <the-demonstration-23>
 The formula can be tested at $n = 3$, the smallest case where the arithmetic is not trivial. All routes from $\(0\,0\)$ to $\(3\,3\)$ number $C\(6\,3\)= 20$. A route is bad if it touches the line one step above the diagonal. Reflect the part of a bad route after its first touch in that line: the endpoint $\(3\,3\)$ becomes $\(2\,4\)$, and the reflected path is a route from $\(0\,0\)$ to $\(2\,4\)$, of which there are $C\(6\,2\)= 15$. The correspondence is a bijection, so the good routes number $20 - 15 = 5$.
 
-#figure($ C\(6\,3\)- C\(6\,2\)= 20 - 15 = 5 = 1 / 4 C\(6\,3\). $, alt: "C of six choose three minus C of six choose two equals twenty minus fifteen, which equals five, and also equals one quarter of C of six choose three.", supplement: none)
+#figure($ C\(6\,3\)- C\(6\,2\)= 20 - 15 = 5 = 1 / 4 C\(6\,3\). $, alt: "The worked check: C of six choose three minus C of six choose two equals twenty minus fifteen, which is five, equal to one quarter of C of six choose three.", supplement: none)
 
 At $n = 4$ the formula gives $C\(8\,4\)\/5 = 70\/5 = 14$. The recurrence gives $C_0 C_3 + C_1 C_2 + C_2 C_1 + C_3 C_0 = 5 + 2 + 2 + 5 = 14$, and the hexagon has fourteen triangulations, so the three counts agree.
 
@@ -1686,7 +1686,7 @@ The same computation run backwards proves the other direction. The shape recurs 
 <the-demonstration-25>
 Take $n = 12$ and $f\(d\)= phi\(d\)$. The divisors are 1, 2, 3, 4, 6 and 12, and their totients are 1, 1, 2, 2, 2 and 4, summing to 12. The inversion formula predicts $phi\(12\)= sum_(d\|12) mu\(d\)\(12\/d\)$. Since $mu$ takes the values $1\,- 1\,- 1\,0\,1\,0$ on those divisors, the terms are $12\,- 6\,- 4\,0\,2\,0$.
 
-#figure($ 12 - 6 - 4 + 0 + 2 + 0 = 4 . $, alt: "Twelve minus six minus four plus zero plus two plus zero equals four.", supplement: none)
+#figure($ 12 - 6 - 4 + 0 + 2 + 0 = 4 . $, alt: "The worked Möbius sum: twelve minus six minus four plus zero plus two plus zero equals four.", supplement: none)
 
 The value agrees with the product formula $phi\(12\)= 12\(1 - 1\/2\)\(1 - 1\/3\)= 4$, which is computed without any divisor sum. The two routes share no arithmetic step, so the agreement tests the inversion rather than restating it.
 
@@ -1752,7 +1752,7 @@ What makes orbits contribute equally is the relation $\|"Orb"\(x\)\|dot.op\|"Sta
 <the-demonstration-26>
 The cube with three colours makes the average concrete. The rotation group has 24 elements and acts on the six faces. The identity fixes all $3^6 = 729$ colourings. Each of the six quarter-turns about an axis through a pair of opposite faces fixes $3^3 = 27$: the two faces on the axis are fixed, and the other four form one cycle. Each of the three half-turns about such an axis fixes $3^4 = 81$, since the four side faces then form two pairs. Each of the eight third-turns about a space diagonal fixes $3^2 = 9$, since the faces form two cycles of three. Each of the six half-turns about an axis through opposite edges fixes $3^3 = 27$, since the faces form three pairs. The class sizes $1 + 6 + 3 + 8 + 6$ account for all 24 rotations.
 
-#figure($ frac(729 + 6 dot.op 27 + 3 dot.op 81 + 8 dot.op 9 + 6 dot.op 27, 24) = 1368 / 24 = 57 . $, alt: "Seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all divided by twenty-four, equals one thousand three hundred and sixty-eight divided by twenty-four, which equals fifty-seven.", supplement: none)
+#figure($ frac(729 + 6 dot.op 27 + 3 dot.op 81 + 8 dot.op 9 + 6 dot.op 27, 24) = 1368 / 24 = 57 . $, alt: "The worked Burnside count: seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all over twenty-four, equals thirteen sixty-eight over twenty-four, which is fifty-seven.", supplement: none)
 
 So there are 57 distinct cubes. The answer is not 729/24 rounded in either direction; the average is exact, and its exactness is the content of the theorem. An exhaustive listing of the 729 colourings, each reduced to its orbit, produces the same 57 classes.
 
@@ -1814,13 +1814,13 @@ That is why one computation serves many questions. The cycle index is a property
 <the-demonstration-27>
 The hexagon with two substituents makes the mechanism visible. The dihedral group of the hexagon has 12 elements: the identity; two rotations by 60 and 300 degrees, each a single 6-cycle; two rotations by 120 and 240 degrees, each two 3-cycles; one half-turn, which is three 2-cycles; three reflections through opposite vertices, each fixing two positions and swapping two pairs; and three reflections through opposite edges, each three 2-cycles. The cycle index is
 
-#figure($ Z\(D_6\)= 1 / 12 (a_1^6 + 3 a_1^2 a_2^2 + 4 a_2^3 + 2 a_3^2 + 2 a_6) . $, alt: "Z of D six equals one twelfth of the sum of a one to the sixth, plus three a one squared a two squared, plus four a two cubed, plus two a three squared, plus two a six.", supplement: none)
+#figure($ Z\(D_6\)= 1 / 12 (a_1^6 + 3 a_1^2 a_2^2 + 4 a_2^3 + 2 a_3^2 + 2 a_6) . $, alt: "The cycle-index polynomial of the dihedral group D six: one twelfth of a one to the sixth plus three a one squared a two squared plus four a two cubed plus two a three squared plus two a six.", supplement: none)
 
 The census checks: $1 + 3 + 4 + 2 + 2 = 12$ elements.
 
 To count patterns with two substituents, put $a_k = 1 + t^k$, where $t$ marks a chlorine. A cycle of length $k$ contributes 1 when it is empty and $t^k$ when it is filled. The average becomes
 
-#figure($ Z\(D_6\;1 + t\)= 1 + t + 3 t^2 + 3 t^3 + 3 t^4 + t^5 + t^6 . $, alt: "Z of D six with each a sub k replaced by one plus t to the k equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth.", supplement: none)
+#figure($ Z\(D_6\;1 + t\)= 1 + t + 3 t^2 + 3 t^3 + 3 t^4 + t^5 + t^6 . $, alt: "The substituted generating function: the cycle index evaluated at one plus t equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth.", supplement: none)
 
 The coefficient of $t^2$ is 3, the number of dichlorobenzenes. The constant term counts the unsubstituted ring, and the coefficients are symmetric because a pattern and its complement are exchanged by the same group.
 
@@ -3184,7 +3184,7 @@ Set $x = 1$ in $\(x^2 - 1\)\/\(x - 1\)$ and the expression jams: the numerator a
 <the-expression-48>
 The expression is a definition wearing the clothes of an equation. It asserts both that $f$ has a limit at $a$ and that the limit is $L$\; a function can fail either half, and then the displayed equality is false rather than undefined. Unpacked into inequalities, it reads:
 
-#figure($ forall epsilon > 0 med exists delta > 0 : med 0 <\|x - a\|< delta med arrow.r.double med\|f\(x\)- L\|< epsilon . $, alt: "For every positive epsilon there is a positive delta such that every x whose distance from a is positive and less than delta satisfies the condition that the distance from f of x to L is less than epsilon.", supplement: none)
+#figure($ forall epsilon > 0 med exists delta > 0 : med 0 <\|x - a\|< delta med arrow.r.double med\|f\(x\)- L\|< epsilon . $, alt: "For every epsilon greater than zero there exists delta greater than zero such that whenever zero is less than the absolute value of x minus a, and that is less than delta, the absolute value of f of x minus L is less than epsilon.", supplement: none)
 
 Three conditions are built into that line. The function must be defined on both sides of $a$, since the quantifier ranges over points near $a$. The inequality $0 <\|x - a\|$ removes $a$ itself, so $f\(a\)$ plays no part. And one $delta$ must serve every $x$ in its interval.
 
@@ -3214,7 +3214,7 @@ The second idea is that the definition turns a statement about infinitely many p
 <the-demonstration-48>
 Claim: $lim_(x arrow.r 2)\(3 x + 1\)= 7$. Let $epsilon > 0$ and take $delta = epsilon\/3$. If $0 <\|x - 2\|< delta$, then
 
-#figure($ \|\(3 x + 1\)- 7\|=\|3 x - 6\|= 3\|x - 2\|< 3 delta = epsilon\, $, alt: "The distance from three x plus one to seven equals the distance from three x to six, which is three times the distance from x to two, and that is less than three delta, which equals epsilon.", supplement: none)
+#figure($ \|\(3 x + 1\)- 7\|=\|3 x - 6\|= 3\|x - 2\|< 3 delta = epsilon\, $, alt: "The worked estimate: the absolute value of three x plus one minus seven equals three times the absolute value of x minus two, which is less than three delta, set equal to epsilon.", supplement: none)
 
 which is the definition. The choice of $delta$ is found by solving $3 delta = epsilon$\; nothing in the proof refers to a picture.
 
@@ -3278,7 +3278,7 @@ That formulation does what the quotient cannot. It separates the first-order par
 <the-demonstration-49>
 Differentiate $f\(x\)= x^3$ at $x = 2$ from the definition. The quotient is
 
-#figure($ frac(\(2 + h\)^3 - 8, h) = frac(8 + 12 h + 6 h^2 + h^3 - 8, h) = 12 + 6 h + h^2\, $, alt: "The quantity two plus h cubed minus eight, all divided by h, equals twelve plus six h plus h squared.", supplement: none)
+#figure($ frac(\(2 + h\)^3 - 8, h) = frac(8 + 12 h + 6 h^2 + h^3 - 8, h) = 12 + 6 h + h^2\, $, alt: "The worked difference quotient: the quantity two plus h cubed minus eight, all over h, equals twelve h plus six h squared plus h cubed, all over h, which simplifies to twelve plus six h plus h squared.", supplement: none)
 
 and as $h$ tends to zero this tends to $12$. Numerically the quotient is $12.61$ at $h = 0.1$, $12.0601$ at $h = 0.01$ and $12.006001$ at $h = 0.001$. The excess over $12$ is $6 h + h^2$, which is exactly the error the linearisation makes and which shrinks with the step.
 
@@ -3346,7 +3346,7 @@ The technical trap is division by $Delta u$. The difference quotient for the com
 <the-demonstration-50>
 Take $y =\(3 x^2 + 1\)^5$, whose inner function is $u = 3 x^2 + 1$ and whose outer function is $u^5$. Then $g'\(x\)= 6 x$ and $f'\(u\)= 5 u^4$, and the rule gives
 
-#figure($ frac(d, d x)\(3 x^2 + 1\)^5 = 5\(3 x^2 + 1\)^4 dot.op 6 x = 30 x\(3 x^2 + 1\)^4\, $, alt: "The derivative of three x squared plus one, all raised to the fifth power, equals five times three x squared plus one to the fourth power, times six x, which is thirty x times three x squared plus one to the fourth power.", supplement: none)
+#figure($ frac(d, d x)\(3 x^2 + 1\)^5 = 5\(3 x^2 + 1\)^4 dot.op 6 x = 30 x\(3 x^2 + 1\)^4\, $, alt: "The worked chain rule: the derivative of three x squared plus one, all to the fifth, is five times three x squared plus one to the fourth, times six x, which is thirty x times three x squared plus one to the fourth.", supplement: none)
 
 which is $30 dot.op 4^4 = 7680$ at $x = 1$. A symmetric difference quotient with step $10^(- 6)$ returns $7679.9999997$, the small deficit being rounding.
 
@@ -3412,13 +3412,13 @@ Compute $integral_0^2 3 x^2 thin d x$ twice.
 
 By Riemann sums, with $n$ equal subintervals and sample points at the right endpoints,
 
-#figure($ sum_(i = 1)^n 3 (frac(2 i, n))^2 2 / n = 24 / n^3 sum_(i = 1)^n i^2 = frac(4\(n + 1\)\(2 n + 1\), n^2)\, $, alt: "The sum from i equals one to n of three times two i over n, squared, times two over n, equals twenty-four over n cubed times the sum of the first n squares, which equals four times n plus one times two n plus one, divided by n squared.", supplement: none)
+#figure($ sum_(i = 1)^n 3 (frac(2 i, n))^2 2 / n = 24 / n^3 sum_(i = 1)^n i^2 = frac(4\(n + 1\)\(2 n + 1\), n^2)\, $, alt: "The Riemann-sum approximation: the sum from i equals one to n of three times two i over n, all squared, times two over n, equals twenty-four over n cubed times the sum of i squared, which equals four times n plus one times two n plus one, over n squared.", supplement: none)
 
 which is $9.24$ at $n = 10$, $8.1204$ at $n = 100$ and $8.012004$ at $n = 1000$. The limit is $8$.
 
 By the theorem, an antiderivative of $3 x^2$ is $x^3$, so
 
-#figure($ integral_0^2 3 x^2 thin d x = [x^3]_0^2 = 8 - 0 = 8 . $, alt: "The integral from zero to two of three x squared with respect to x equals x cubed evaluated between zero and two, which is eight minus zero, which is eight.", supplement: none)
+#figure($ integral_0^2 3 x^2 thin d x = [x^3]_0^2 = 8 - 0 = 8 . $, alt: "The exact integral: the integral from zero to two of three x squared equals x cubed evaluated between zero and two, which is eight.", supplement: none)
 
 The routes agree and the second takes one line. The first is not wasted, because it shows why they agree. Choose the sample point in each subinterval at the mean-value point $c_i$\; then each term $3 c_i^2\(x_i - x_(i - 1)\)$ is exactly $x_i^3 - x_(i - 1)^3$, and the sum equals $8$ for every $n$, not merely in the limit. Any other choice of sample points converges to the same number, which is what the integrability of $f'$ supplies.
 
@@ -3472,7 +3472,7 @@ The order is worth noticing: the result was used as a foundation before its hypo
 <the-insight-52>
 Subtract the chord. Define
 
-#figure($ g\(x\)= f\(x\)- (f \( a \) + frac(f\(b\)- f\(a\), b - a) \( x - a \)) . $, alt: "g of x equals f of x minus the chord, that is, minus f of a plus the fraction f of b minus f of a over b minus a, times x minus a.", supplement: none)
+#figure($ g\(x\)= f\(x\)- (f \( a \) + frac(f\(b\)- f\(a\), b - a) \( x - a \)) . $, alt: "The auxiliary function g of x equals f of x minus the secant line f of a plus the quotient f of b minus f of a over b minus a, times x minus a.", supplement: none)
 
 Then $g\(a\)= g\(b\)= 0$, and $g'\(x\)= f'\(x\)- m$ where $m$ is the chord slope. Rolle's theorem applied to $g$ gives a point $c$ with $g'\(c\)= 0$, which is exactly $f'\(c\)= m$. The arbitrary chord has been tilted to the horizontal, and the general case has become the special case.
 
@@ -3542,7 +3542,7 @@ Smoothness does not guarantee that the remainder tends to zero. The function tha
 <the-demonstration-53>
 Expand $e^x$ at $a = 0$ and stop at degree three. At $x = 1$ the polynomial gives $1 + 1 + 1\/2 + 1\/6 = 8\/3 = 2.6667$, against $e = 2.71828$, an error of $0.0516$. The Lagrange remainder bounds it by $e^xi\/4 !$ with $xi$ between $0$ and $1$, so
 
-#figure($ e = 1 + 1 + 1 / 2 + 1 / 6 + R_3\,#h(2em)\|R_3\|lt.eq e / 24 = 0.1133 . $, alt: "e equals one plus one plus one half plus one sixth plus the remainder after the cubic polynomial, and the size of that remainder is at most e divided by twenty-four.", supplement: none)
+#figure($ e = 1 + 1 + 1 / 2 + 1 / 6 + R_3\,#h(2em)\|R_3\|lt.eq e / 24 = 0.1133 . $, alt: "The worked Taylor estimate: e equals one plus one plus one half plus one sixth plus the remainder R three, and the absolute value of R three is at most e over twenty-four, about zero point one one three three.", supplement: none)
 
 The bound is loose by a factor of two, as worst-case bounds are. At $x = 0.5$ the same cubic gives $1.6458333$ against $e^0.5 = 1.6487213$, an error of $0.002888$, with the bound $0.004294$\; halving the distance cut the error eighteenfold, close to the fourth power the degree predicts.
 
@@ -7573,7 +7573,7 @@ The check proves the axioms for one group, but it shows what prose hides. Multip
 
 The four clauses are also not independent as written. Suppose only that $e$ is a left identity, $e a = a$ for every $a$, and that every $a$ has a left inverse $b$ with $b a = e$. Choose such a $b$ and choose $c$ with $c b = e$. Then
 
-#figure($ a b = e\(a b\)=\(c b\)\(a b\)= c #scale(x: 120%, y: 120%)[$\($] b\(a b\)#scale(x: 120%, y: 120%)[$\)$] = c #scale(x: 120%, y: 120%)[$\($]\(b a\)b #scale(x: 120%, y: 120%)[$\)$] = c\(e b\)= c b = e\, $, alt: "The product a b is rewritten as the product c b times a b, regrouped twice using associativity, reduced to c b using the one-sided inverse of b, and so equals e. A second line shows a e equals a, so e is also a right identity.", supplement: none)
+#figure($ a b = e\(a b\)=\(c b\)\(a b\)= c #scale(x: 120%, y: 120%)[$\($] b\(a b\)#scale(x: 120%, y: 120%)[$\)$] = c #scale(x: 120%, y: 120%)[$\($]\(b a\)b #scale(x: 120%, y: 120%)[$\)$] = c\(e b\)= c b = e\, $, alt: "The uniqueness chain: a b equals e times a b, which equals c b times a b, then c times b a b, then c times b a times b, and finally c e b, which is c b, which is e.", supplement: none)
 
 so $b$ is a right inverse of $a$ as well. Then $a e = a\(b a\)=\(a b\)a = e a = a$, so $e$ is a right identity too. Two one-sided clauses deliver the two-sided versions.
 
@@ -7635,7 +7635,7 @@ The equivalence classes are the left cosets. If $b = a h$ with $h$ in $H$ then $
 <the-demonstration-113>
 In $S_3$, the six permutations of three letters, let $H$ be the two-element subgroup fixing the third letter, $H = { e\,\(12\)}$. Multiplying on the left by each element of $G$ and collecting the results gives
 
-#figure($ S_3 = { e\,\(12\)} union {\(13\)\,\(123\)} union {\(23\)\,\(132\)} . $, alt: "The six permutations of three letters split into three disjoint pairs, the subgroup fixing one letter, the pair consisting of the transposition swapping one and three together with the three-cycle, and the pair consisting of the other transposition together with the other three-cycle.", supplement: none)
+#figure($ S_3 = { e\,\(12\)} union {\(13\)\,\(123\)} union {\(23\)\,\(132\)} . $, alt: "The left-coset partition of S three: the set e and the transposition one two, together with the coset one three and one two three, together with the coset two three and one three two.", supplement: none)
 
 The three blocks are disjoint, each has two elements, and together they account for all six. The index is $3$ and $6 = 2 dot.op 3$, which is the theorem in this case. Right multiplication gives a different partition, since $H\(13\)= {\(13\)\,\(132\)}$ rather than ${\(13\)\,\(123\)}$, so the cosets in the theorem must be consistently left or consistently right. The count is the same either way.
 
@@ -7701,7 +7701,7 @@ That is the whole proof. The group acts on itself, and the action is faithful: t
 <the-demonstration-114>
 Written additively, $G = bb(Z)\/4$ has elements $0\,1\,2\,3$\; let $L_g\(x\)= g + x$ modulo $4$. The four translations are
 
-#figure($ L_0 = upright(i d)\,quad L_1 =\(0 thin 1 thin 2 thin 3\)\,quad L_2 =\(0 thin 2\)\(1 thin 3\)\,quad L_3 =\(0 thin 3 thin 2 thin 1\). $, alt: "The four left translations of the integers modulo four are the identity, the four-cycle, the double transposition and the reversed four-cycle.", supplement: none)
+#figure($ L_0 = upright(i d)\,quad L_1 =\(0 thin 1 thin 2 thin 3\)\,quad L_2 =\(0 thin 2\)\(1 thin 3\)\,quad L_3 =\(0 thin 3 thin 2 thin 1\). $, alt: "The four left multiplications in the cyclic group of order four: L zero is the identity, L one is the cycle zero one two three, L two swaps zero with two and one with three, L three is the cycle zero three two one.", supplement: none)
 
 Composing them reproduces the addition table, $L_g compose L_h = L_(g + h)$, and the four permutations are distinct. The image is a cyclic subgroup of order 4 inside $S_4$, which has order 24, so the embedding is far from surjective. No smaller degree would work: $S_1$ and $S_2$ have fewer than four elements, and Lagrange's theorem rules out a subgroup of order 4 inside $S_3$ of order 6.
 
@@ -7771,7 +7771,7 @@ Take the 24 rotations of the cube and let them act on five different sets of fea
 
 A chosen vertex has orbit 8, and the rotations fixing it are the identity and the two 120-degree turns about the body diagonal through it, so $8 dot.op 3 = 24$. A chosen face has orbit 6 and stabiliser 4, the rotations about its axis. A chosen edge has orbit 12 and stabiliser 2, the identity and the half-turn about the axis through that edge and its opposite. A pair of opposite faces has orbit 3 and stabiliser 8. A body diagonal has orbit 4 and stabiliser 6.
 
-#figure($ 24 = 8 dot.op 3 = 6 dot.op 4 = 12 dot.op 2 = 4 dot.op 6 = 3 dot.op 8 $, alt: "Twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight, the five ways the twenty-four rotations of a cube split into an orbit size and a stabiliser size.", supplement: none)
+#figure($ 24 = 8 dot.op 3 = 6 dot.op 4 = 12 dot.op 2 = 4 dot.op 6 = 3 dot.op 8 $, alt: "The worked orbit-stabiliser count: twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight.", supplement: none)
 
 The body-diagonal case is the one that catches people out. Only three rotations fix a diagonal by turning about it; three more, the half-turns about axes perpendicular to it, exchange its two ends and so preserve the diagonal as a set. Those three supply the six, and without them the product would be 12 rather than 24.
 
@@ -7841,7 +7841,7 @@ For the symmetries of the square the class sizes are $1\,1\,2\,2\,2$, the two si
 
 Now the argument that makes the equation useful. Let $\|G\|= p^2$. Every non-central class has size divisible by $p$, so
 
-#figure($ \|Z\(G\)\|equiv\|G\|equiv 0 med\(mod med p\)\, $, alt: "The size of the centre is congruent to the order of the group modulo p, so for a group whose order is a power of p the centre has size divisible by p.", supplement: none)
+#figure($ \|Z\(G\)\|equiv\|G\|equiv 0 med\(mod med p\)\, $, alt: "The congruence from the class equation: the size of the centre of G is congruent to the size of G, which is congruent to zero modulo p.", supplement: none)
 
 and the centre is non-trivial. If $\|Z\(G\)\|= p^2$ then $G$ is abelian. If $\|Z\(G\)\|= p$, then $G\/Z\(G\)$ has order $p$ and is cyclic, say generated by the coset of $a$. Every element is then $a^k z$ with $z$ central, and two such elements commute, since $a^m z_1 dot.op a^n z_2 = a^(m + n) z_1 z_2 = a^n z_2 dot.op a^m z_1$. That makes $G$ abelian, contradicting $\|Z\(G\)\|= p$. The only possibility left is $\|Z\(G\)\|= p^2$, so $G$ is abelian.
 
@@ -7873,7 +7873,7 @@ Sylow's theorems repair the converse exactly where the arithmetic is strongest. 
 <the-expression-117>
 Three theorems, usually stated together. Let $\|G\|= p^a m$ with $p$ prime and $p$ not dividing $m$. Then $G$ has a subgroup of order $p^a$, called a Sylow $p$-subgroup; any two Sylow $p$-subgroups are conjugate; and their number $n_p$ satisfies
 
-#figure($ n_p equiv 1 med\(mod med p\) #h(2em) upright("and") #h(2em) n_p divides m . $, alt: "The number of Sylow p-subgroups is congruent to one modulo p and divides m, the part of the group order coprime to p.", supplement: none)
+#figure($ n_p equiv 1 med\(mod med p\) #h(2em) upright("and") #h(2em) n_p divides m . $, alt: "The Sylow count conditions: n sub p is congruent to one modulo p, and n sub p divides m.", supplement: none)
 
 These are theorems, proved for all finite groups. The first is an existence claim where Lagrange gives only a necessary condition. The second says the Sylow subgroups form a single conjugacy class. The third turns a count into arithmetic.
 
@@ -7943,7 +7943,7 @@ The relation is an isomorphism of groups, not a bijection of underlying sets. It
 
 $G$ and $H$ may be any groups, finite or infinite, abelian or not. The map must be a homomorphism, so $phi\(g h\)= phi\(g\)phi\(h\)$ for all $g$ and $h$ in $G$. The kernel,
 
-#figure($ ker phi = { g in G : phi\(g\)= 1_H }\, $, alt: "The kernel of phi is the set of elements g of G whose image under phi is the identity of H.", supplement: none)
+#figure($ ker phi = { g in G : phi\(g\)= 1_H }\, $, alt: "The kernel of phi: the set of group elements g with phi of g equal to the identity of H.", supplement: none)
 
 is then automatically a normal subgroup, and that automatic normality is what makes the quotient available at all. The image is a subgroup of $H$, but it need not be normal in $H$.
 
@@ -7969,7 +7969,7 @@ The content could not be stated earlier in this form, because the quotient group
 <the-insight-118>
 The mechanism is that $phi$ is constant on cosets. If $g' = g k$ with $k$ in the kernel, then
 
-#figure($ phi\(g'\)= phi\(g\)phi\(k\)= phi\(g\)\, $, alt: "Phi of g prime equals phi of g times phi of k, which equals phi of g, when g prime is g times an element k of the kernel.", supplement: none)
+#figure($ phi\(g'\)= phi\(g\)phi\(k\)= phi\(g\)\, $, alt: "The coset independence check: phi of g prime equals phi of g times phi of k, which equals phi of g.", supplement: none)
 
 so every element of the coset $g ker phi$ has the same image, and the rule $g ker phi mapsto phi\(g\)$ is a function rather than a relation with choices.
 
@@ -7979,13 +7979,13 @@ It is a homomorphism because $phi$ is. It is injective because a coset that land
 <the-demonstration-118>
 Take the additive group of real numbers and the circle of complex numbers of modulus one under multiplication. The map
 
-#figure($ phi\(t\)= e^(2 pi i t) $, alt: "Phi of t equals e to the power two pi i t, a map from the real line onto the unit circle.", supplement: none)
+#figure($ phi\(t\)= e^(2 pi i t) $, alt: "The example homomorphism from the real line to the circle: phi of t equals e to the two pi i t.", supplement: none)
 
 is a homomorphism, since $e^(2 pi i\(s + t\)) = e^(2 pi i s) e^(2 pi i t)$. Its kernel is the set of $t$ with $e^(2 pi i t) = 1$, exactly the integers, and its image is the whole circle. The theorem therefore reads $bb(R)\/bb(Z) tilde.equiv S^1$: the line modulo the integers is the circle.
 
 The arithmetic is easy to check. The numbers $2.7$ and $0.7$ differ by $2$, an integer, so they lie in the same coset, and
 
-#figure($ e^(2 pi i dot.op 2.7) = e^(2 pi i\(0.7 + 2\)) = e^(2 pi i dot.op 0.7) . $, alt: "e to the power two pi i times two point seven equals e to the power two pi i times zero point seven, because the two inputs differ by the integer two.", supplement: none)
+#figure($ e^(2 pi i dot.op 2.7) = e^(2 pi i\(0.7 + 2\)) = e^(2 pi i dot.op 0.7) . $, alt: "The worked wrap-around: e to the two pi i times two point seven equals e to the two pi i times zero point seven plus two, which equals e to the two pi i times zero point seven.", supplement: none)
 
 A numerical evaluation agrees to about $10^(- 15)$, the floating-point form of an exact identity. Two numbers in different cosets, say $0.3$ and $0.8$, give different points of the circle.
 
@@ -8021,7 +8021,7 @@ A quotient group is that move made general and exact. Something is declared equi
 <the-expression-119>
 $G\/N$ denotes the set of left cosets of $N$ in $G$, equipped with the multiplication
 
-#figure($ \(g N\)\(k N\)= g k N\, $, alt: "The product of the coset g N with the coset k N is the coset of the product g k.", supplement: none)
+#figure($ \(g N\)\(k N\)= g k N\, $, alt: "The product rule for cosets: g N times k N equals g k N.", supplement: none)
 
 in which representatives are multiplied in $G$ and the result is read as a coset. The set of cosets can be formed for any subgroup. It carries a group structure exactly when $N$ is normal, meaning $g N g^(- 1) = N$ for every $g$ in $G$.
 
@@ -8049,7 +8049,7 @@ The modern formulation, with normality stated once and the quotient defined as a
 <the-insight-119>
 Everything rests on one line of algebra. Take $g$ and $k$ in $G$, and elements $n_1$ and $n_2$ of $N$. Then
 
-#figure($ \(g n_1\)\(k n_2\)= g k thin\(k^(- 1) n_1 k\)thin n_2 . $, alt: "g times n one times k times n two equals g k times k inverse times n one times k, times n two.", supplement: none)
+#figure($ \(g n_1\)\(k n_2\)= g k thin\(k^(- 1) n_1 k\)thin n_2 . $, alt: "The well-definedness check: g n one times k n two equals g k times k inverse n one k times n two, which lies in the coset g k N.", supplement: none)
 
 The right-hand side lies in the coset $g k N$ for every choice of $n_1$ and $n_2$ exactly when $k^(- 1) n_1 k$ lies in $N$ for every $k$. That is the normality condition, and it is forced by the single requirement that the product of two blocks be a block.
 
@@ -8061,7 +8061,7 @@ The six permutations of three letters give the smallest instructive case. Let $A
 
 Now take the two-element subgroup $H = { e\,\(12\)}$, which is not normal. Its left cosets are
 
-#figure($ H = { e\,\(12\)}\,quad\(13\)H = {\(13\)\,\(123\)}\,quad\(23\)H = {\(23\)\,\(132\)}\, $, alt: "The left cosets of the two-element subgroup are the subgroup itself, the pair containing the transposition swapping one and three together with the three-cycle, and the pair containing the other transposition together with the other three-cycle.", supplement: none)
+#figure($ H = { e\,\(12\)}\,quad\(13\)H = {\(13\)\,\(123\)}\,quad\(23\)H = {\(23\)\,\(132\)}\, $, alt: "The worked example with H equal to e and the transposition one two: the coset one three H is one three and one two three; the coset two three H is two three and one three two.", supplement: none)
 
 while its right cosets are $H$, $H\(13\)= {\(13\)\,\(132\)}$ and $H\(23\)= {\(23\)\,\(123\)}$. The two partitions differ, which already shows that something has gone wrong.
 
@@ -8101,7 +8101,7 @@ $\(R\,+\,times\)$ is a structure, not an equation: a set with two operations. $\
 
 The two operations are tied by distributivity, $a\(b + c\)= a b + a c$ and $\(a + b\)c = a c + b c$, and by nothing else. An ideal is an additive subgroup $I$ of $R$ satisfying
 
-#figure($ r I subset.eq I #h(2em) upright("and") #h(2em) I r subset.eq I $, alt: "For every r in R and every i in I, the products r i and i r both lie in I.", supplement: none)
+#figure($ r I subset.eq I #h(2em) upright("and") #h(2em) I r subset.eq I $, alt: "The absorption property: r times I is contained in I, and I times r is contained in I.", supplement: none)
 
 for every $r$ in $R$. When only the first holds, $I$ is a left ideal; when both hold it is two-sided, and $R\/I$ is then a ring with the operations inherited from $R$.
 
@@ -8127,7 +8127,7 @@ The abstract definition of a ring, and the general theory of ideals in it, dates
 <the-insight-120>
 Suppose $I$ is an additive subgroup and the cosets are to be multiplied by the rule $\(a + I\)\(b + I\)= a b + I$. Expanding the left side by distributivity gives
 
-#figure($ \(a + I\)\(b + I\)= a b + a I + I b + I . $, alt: "The product of the cosets a plus I and b plus I expands to a b plus a I plus I b plus I.", supplement: none)
+#figure($ \(a + I\)\(b + I\)= a b + a I + I b + I . $, alt: "The quotient-ring product: a plus I times b plus I equals a b plus a I plus I b plus I.", supplement: none)
 
 The answer is the coset $a b + I$ exactly when the two middle terms lie inside $I$, that is, when $a I subset.eq I$ and $I b subset.eq I$. Distribution puts a term with $a$ on the left of $b$ and a term with $b$ on the right of $a$, so both conditions appear whether or not the ring commutes.
 
@@ -8137,13 +8137,13 @@ That is why ideals carry two absorption laws. An additive subgroup alone is enou
 <the-demonstration-120>
 The ring of $2 times 2$ matrices over the rationals supplies the counterexample. Let $L$ be the set of matrices whose second column is zero. It is an additive subgroup, and left multiplication keeps that column zero, so $L$ is a left ideal; right multiplication does not. With
 
-#figure($ A = mat(delim: "(", 1, 0; 0, 0)\,#h(2em) B = mat(delim: "(", 1, 1; 0, 1)\, $, alt: "A is the matrix with rows one zero and zero zero; B is the matrix with rows one one and zero one.", supplement: none)
+#figure($ A = mat(delim: "(", 1, 0; 0, 0)\,#h(2em) B = mat(delim: "(", 1, 1; 0, 1)\, $, alt: "The two example matrices: A with first row one, zero and second row zero, zero; B with first row one, one and second row zero, one.", supplement: none)
 
 the product $B A$ has second column zero and lies in $L$, while $A B = mat(delim: "(", 1, 1; 0, 0)$ does not. So $L$ is a left ideal that is not two-sided, and the additive quotient is not a ring.
 
 In $bb(Z)\[sqrt(- 5)\]$ define the norm $N\(a + b sqrt(- 5)\)= a^2 + 5 b^2$, which is multiplicative. Then $N\(2\)= 4$, $N\(3\)= 9$ and $N\(1 plus.minus sqrt(- 5)\)= 6$. If $2$ factored as a product of two non-units, their norms would multiply to $4$ and one of them would have norm $2$\; but $a^2 + 5 b^2 = 2$ has no integer solution. The same argument rules out norm $3$, so $2$, $3$ and $1 plus.minus sqrt(- 5)$ are all irreducible, and
 
-#figure($ 6 = 2 dot.op 3 =\(1 + sqrt(- 5)\)\(1 - sqrt(- 5)\) $, alt: "Six equals two times three, and also equals one plus the square root of minus five times one minus the square root of minus five.", supplement: none)
+#figure($ 6 = 2 dot.op 3 =\(1 + sqrt(- 5)\)\(1 - sqrt(- 5)\) $, alt: "The non-unique factorisation: six equals two times three, and also equals one plus square root of minus five times one minus square root of minus five.", supplement: none)
 
 is a genuine failure of unique factorisation.
 
@@ -8203,7 +8203,7 @@ The converse question, whether every finite field arises this way and whether th
 <the-insight-121>
 The characteristic gives finite fields a special map. In a field of characteristic $p$, the binomial coefficients in the expansion of $\(a + b\)^p$ are all divisible by $p$ except the two ends, so
 
-#figure($ \(a + b\)^p = a^p + b^p . $, alt: "In characteristic p, the p-th power of a sum equals the sum of the p-th powers.", supplement: none)
+#figure($ \(a + b\)^p = a^p + b^p . $, alt: "The freshman's dream: a plus b, all to the p, equals a to the p plus b to the p.", supplement: none)
 
 The rule $a mapsto a^p$ therefore preserves sums as well as products: it is a field homomorphism, and on a finite field an injective homomorphism is automatically bijective. Its fixed points are the roots of $x^p - x$, of which there are at most $p$, and all of $bb(F)_p$ qualifies, so the fixed field is the prime field.
 
@@ -8213,7 +8213,7 @@ Iterating gives $sigma^n\(a\)= a^(p^n) = a$ for every $a$ in $G F\(p^n\)$, and n
 <the-demonstration-121>
 Build the field with four elements as $bb(F)_2\[x\]\/\(x^2 + x + 1\)$. The polynomial has no root in $bb(F)_2$, since $0$ and $1$ both give $1$, so it is irreducible. Write $omega$ for the class of $x$, so that
 
-#figure($ omega^2 = omega + 1 . $, alt: "Omega squared equals omega plus one, the relation that defines multiplication in the field with four elements.", supplement: none)
+#figure($ omega^2 = omega + 1 . $, alt: "The relation in the four-element field: omega squared equals omega plus one.", supplement: none)
 
 The four elements are $0$, $1$, $omega$ and $omega + 1$. Multiplying, using $omega^2 = omega + 1$ and the fact that $1 + 1 = 0$:
 
@@ -8223,7 +8223,7 @@ The Frobenius map sends $omega$ to $omega^2 = omega + 1$ and fixes $0$ and $1$. 
 
 That is the factorisation
 
-#figure($ x^4 - x = x\(x + 1\)\(x^2 + x + 1\) $, alt: "x to the fourth minus x equals x times x plus one times x squared plus x plus one, over the field with two elements.", supplement: none)
+#figure($ x^4 - x = x\(x + 1\)\(x^2 + x + 1\) $, alt: "The factorisation over the two-element field: x to the fourth minus x equals x times x plus one times x squared plus x plus one.", supplement: none)
 
 over $bb(F)_2$, whose four roots are exactly the four elements. The general statement is the same: $x^q - x$ is the product of $x - a$ over all $a$ in $G F\(q\)$.
 
@@ -8259,7 +8259,7 @@ What makes the result a classification rather than a recipe is the word unique. 
 <the-expression-122>
 The statement is verbal and has two halves. Existence: every finite abelian group $G$ is isomorphic to a direct product
 
-#figure($ G tilde.equiv C_(n_1) times C_(n_2) times dots.h.c times C_(n_k)\, $, alt: "G is isomorphic to the direct product of cyclic groups of orders n one up to n k, where each n i is a power of a prime.", supplement: none)
+#figure($ G tilde.equiv C_(n_1) times C_(n_2) times dots.h.c times C_(n_k)\, $, alt: "The decomposition: G is isomorphic to the direct product of cyclic groups of orders n one, n two, and so on up to n k.", supplement: none)
 
 where each $n_i$ is a power of a prime. Uniqueness: the multiset of prime powers $n_i$ depends only on $G$, not on the decomposition chosen.
 
@@ -8297,7 +8297,7 @@ They are not isomorphic, and the proof is a count. In $C_12$ the only element of
 
 Now take order $360$:
 
-#figure($ 360 = 2^3 dot.op 3^2 dot.op 5 . $, alt: "Three hundred and sixty equals two cubed times three squared times five.", supplement: none)
+#figure($ 360 = 2^3 dot.op 3^2 dot.op 5 . $, alt: "The worked prime factorisation: three hundred and sixty equals two cubed times three squared times five.", supplement: none)
 
 The $2$-part can be $C_8$, $C_4 times C_2$ or $C_2 times C_2 times C_2$, three choices corresponding to the ways of writing $3$ as a sum. The $3$-part can be $C_9$ or $C_3 times C_3$, two choices, and the $5$-part is forced. So the number of abelian groups of order $360$ is $3 dot.op 2 dot.op 1 = 6$.
 
@@ -8361,7 +8361,7 @@ Automorphisms are rigid. An automorphism of $L$ fixing $K$ is determined by what
 
 That gives the inequality $\|"Gal"\(L\/K\)\|lt.eq\[L : K\]$, since a degree $n$ extension has at most $n$ embeddings into an algebraic closure. Galois extensions are exactly those for which the bound is attained, and then
 
-#figure($ \|"Gal"\(L\/K\)\|=\[L : K\]. $, alt: "The order of the Galois group of a finite Galois extension equals the degree of the extension.", supplement: none)
+#figure($ \|"Gal"\(L\/K\)\|=\[L : K\]. $, alt: "The degree equality: the size of the Galois group of L over K equals the degree of the extension L over K.", supplement: none)
 
 The two constructions, subgroup to fixed field and field to group, are inverse on that class. The inverse direction is a counting argument: for a finite group $H$ of automorphisms, the degree of $L$ over $L^H$ is at least $\|H\|$, with equality in the Galois case. Degrees and orders match because both count the same thing.
 
@@ -8371,7 +8371,7 @@ Take $x^3 - 2$ over $bb(Q)$. It is Eisenstein at $2$, hence irreducible and $\[b
 
 The roots are
 
-#figure($ root(3, 2)\,#h(2em) omega root(3, 2)\,#h(2em) omega^2 root(3, 2)\, $, alt: "x cubed minus two equals x minus the cube root of two, times x minus omega times the cube root of two, times x minus omega squared times the cube root of two.", supplement: none)
+#figure($ root(3, 2)\,#h(2em) omega root(3, 2)\,#h(2em) omega^2 root(3, 2)\, $, alt: "The three conjugate roots: cube root of two, omega times cube root of two, and omega squared times cube root of two.", supplement: none)
 
 and every permutation of the three occurs as an automorphism, so $"Gal"\(L\/bb(Q)\)$ is the symmetric group on three letters, of order six, matching the degree.
 
@@ -8739,7 +8739,7 @@ The projective plane uses the square differently. Identify each boundary point w
 
 The genus formula agrees with these values: $2 - 2 g$ is 2 at $g = 0$ and 0 at $g = 1$. Connected sums obey
 
-#figure($ chi\(M\#N\)= chi\(M\)+ chi\(N\)- 2\, $, alt: "Chi of the connected sum of M and N equals chi of M plus chi of N minus two.", supplement: none)
+#figure($ chi\(M\#N\)= chi\(M\)+ chi\(N\)- 2\, $, alt: "The connect-sum formula: the Euler characteristic of M connected sum N equals chi of M plus chi of N minus two.", supplement: none)
 
 so two tori give $0 + 0 - 2 = - 2$, which is $2 - 2 dot.op 2$, the double torus.
 
@@ -8787,7 +8787,7 @@ Curvature becomes a local measurement of area. On a sphere both principal curvat
 
 The measurement that makes this operational is a disc. Draw a circle of geodesic radius $r$ and measure the area $A$ it encloses. To leading order
 
-#figure($ A = pi r^2 (1 - frac(K r^2, 12)) . $, alt: "The area of a small geodesic disc equals pi times the square of its radius, multiplied by one minus the curvature times the square of the radius divided by twelve.", supplement: none)
+#figure($ A = pi r^2 (1 - frac(K r^2, 12)) . $, alt: "The small-disc area: A equals pi r squared times one minus K r squared over twelve.", supplement: none)
 
 The shortfall or excess is proportional to curvature, so a two-dimensional surveyor with a tape measure can determine the curvature of its world and needs nothing outside it.
 
@@ -8811,11 +8811,11 @@ In geodesic normal coordinates the metric is Euclidean to first order at the cho
 <the-demonstration-129>
 Parametrise a surface of revolution by arc length $s$ along a meridian and angle $theta$ around the axis. If $r\(s\)$ is the radius of the circle of latitude at height $s$, the metric is
 
-#figure($ d s^2 + r\(s\)^2 thin d theta^2 . $, alt: "The metric of a surface of revolution equals the square of the arc length element plus the square of the radius of the circle of latitude times the square of the angle element.", supplement: none)
+#figure($ d s^2 + r\(s\)^2 thin d theta^2 . $, alt: "The line element of the surface of revolution: d s squared plus r of s squared times d theta squared.", supplement: none)
 
 Nothing in it refers to the axis. For a metric of this shape the Gaussian curvature is
 
-#figure($ K = - 1 / r frac(d^2 r, d s^2) . $, alt: "The Gaussian curvature equals minus one over the radius of latitude, multiplied by the second derivative of that radius with respect to arc length.", supplement: none)
+#figure($ K = - 1 / r frac(d^2 r, d s^2) . $, alt: "The curvature formula: K equals minus one over r times the second derivative of r with respect to s.", supplement: none)
 
 Three checks. A sphere of radius $R$ has $r\(s\)= R cos\(s\/R\)$, so $r'' = - r\/R^2$ and $K = 1\/R^2$. A cylinder has $r$ constant, so $K = 0$. A cone has $r$ falling linearly with $s$, so $r'' = 0$ and again $K = 0$, which is why a flat sheet becomes a cone without stretching.
 
@@ -8881,7 +8881,7 @@ The mechanism is that curvature is a derivative. The quantity $K thin d A$ is th
 
 The elementary version is more convincing. Triangulate into $F$ triangles, $E$ edges and $V$ vertices, and add all the angles. Each triangle contributes $pi$ plus the curvature inside it, so the sum is $pi F + integral_M K thin d A$. Each vertex contributes a full turn minus its defect, so the same sum is $2 pi V - sum_v delta_v$. Two relations close the argument: every edge belongs to two triangles, so $3 F = 2 E$, and Euler gives $V - E + F = chi$, hence $F = 2 V - 2 chi$. Substituting turns $pi F$ into $2 pi V - 2 pi chi$, and the vertex terms cancel:
 
-#figure($ integral_M K thin d A = 2 pi chi - sum_v delta_v . $, alt: "The integral of Gaussian curvature over the surface equals two pi times the Euler characteristic minus the sum of the angle defects at the vertices.", supplement: none)
+#figure($ integral_M K thin d A = 2 pi chi - sum_v delta_v . $, alt: "The Gauss-Bonnet equality: the integral of the Gaussian curvature over the surface equals two pi times the Euler characteristic, minus the sum of the angle defects.", supplement: none)
 
 For a polyhedron the smooth curvature vanishes and the defects carry the whole total.
 
@@ -8889,7 +8889,7 @@ For a polyhedron the smooth curvature vanishes and the defects carry the whole t
 <the-demonstration-130>
 Take a sphere of radius $R$ and three geodesic arcs meeting at interior angles $alpha$, $beta$, $gamma$. The region is a disc, so $chi = 1$ and the boundary is geodesic, which kills the $k_g$ term. Gauss--Bonnet then reads
 
-#figure($ A = R^2 (alpha + beta + gamma - pi) . $, alt: "The area of a geodesic triangle equals the square of the sphere’s radius multiplied by the amount by which its three angles exceed pi.", supplement: none)
+#figure($ A = R^2 (alpha + beta + gamma - pi) . $, alt: "The triangle-area form: the area A equals R squared times alpha plus beta plus gamma minus pi.", supplement: none)
 
 The octant of the unit sphere is bounded by three great circles meeting at right angles, so the bracket is $pi\/2$ and the predicted area is $pi\/2$, one eighth of $4 pi$. With $R = 2$ the same triangle has area $4 dot.op pi\/2 = 2 pi$, one eighth of $16 pi$.
 
@@ -8959,7 +8959,7 @@ That gives separation. The hard half is the upper bound: proving that any two po
 <the-demonstration-131>
 For a closed curve and a point $p$ not on it, the winding number is
 
-#figure($ n\(gamma\,p\)= frac(1, 2 pi) integral.cont_gamma d arg\(z - p\). $, alt: "The winding number of the curve about the point p equals one over two pi times the integral along the curve of the change in the argument of z minus p.", supplement: none)
+#figure($ n\(gamma\,p\)= frac(1, 2 pi) integral.cont_gamma d arg\(z - p\). $, alt: "The winding number: n of gamma at p equals one over two pi times the contour integral around gamma of the differential of the argument of z minus p.", supplement: none)
 
 Take $gamma$ to be the unit circle traversed anticlockwise. At the centre the integral accumulates a full turn and returns 1. At $p =\(2\,0\)$, outside the curve, the argument rises and falls but returns to its starting value, so the integral returns 0. At $p =\(0.5\,0.5\)$ it returns 1; at $p =\(0\,1.4\)$ it returns 0. Numerically, with two hundred thousand sample points, the four values come out as 1.000000, 0.000000, 1.000000 and 0.000000.
 
@@ -9029,7 +9029,7 @@ In one dimension the theorem is the intermediate value theorem. Let $f$ map $\[0
 
 The retraction formula can be written down explicitly. For $x$ with $f\(x\)eq.not x$, put $d = x - f\(x\)$ and
 
-#figure($ r\(x\)= x + t thin d\,#h(2em) t > 0 med upright("chosen so that") med\|r\(x\)\|= 1 . $, alt: "The retraction point equals x plus t times the displacement from f of x to x, where t is the positive number that puts the result on the boundary sphere.", supplement: none)
+#figure($ r\(x\)= x + t thin d\,#h(2em) t > 0 med upright("chosen so that") med\|r\(x\)\|= 1 . $, alt: "The retraction construction: r of x equals x plus t times d, with t greater than zero chosen so that the absolute value of r of x equals one.", supplement: none)
 
 Take $f\(x\,y\)=\(1\/2 + 3 y\/10\,med 2\/5 - x\/5\)$, a map of the disc into itself: the largest value of $\|f\|$ on the unit circle is about $0.911$. Its fixed point solves two linear equations, $x = 1\/2 + 3 y\/10$ and $y = 2\/5 - x\/5$, which give $x = 31\/53$ and $y = 15\/53$. Then $x^2 + y^2 = 1186\/2809 approx 0.4222$, comfortably inside the disc. The linear part has entries no larger than $0.3$ in absolute value, so the map is a contraction and the fixed point is unique.
 
@@ -9097,7 +9097,7 @@ From there the argument is a computation in cohomology. The map $g$ is odd, so i
 <the-demonstration-133>
 In one dimension the theorem is a proof, not a sketch. Let $f$ be continuous on the circle, write the angle as $theta$, and define
 
-#figure($ g\(theta\)= f\(theta\)- f\(theta + pi\)\,#h(2em) g\(theta + pi\)= - g\(theta\). $, alt: "The auxiliary function g at an angle equals the value of f there minus the value of f half a turn away, and it changes sign when the angle is shifted by half a turn.", supplement: none)
+#figure($ g\(theta\)= f\(theta\)- f\(theta + pi\)\,#h(2em) g\(theta + pi\)= - g\(theta\). $, alt: "The antipodal helper: g of theta equals f of theta minus f of theta plus pi, so g of theta plus pi equals minus g of theta.", supplement: none)
 
 If $g$ vanishes anywhere, that angle gives the required pair. Otherwise $g$ takes one sign at $theta = 0$ and the opposite sign half a turn later, so by the intermediate value theorem it has a zero in between, contrary to the assumption. Hence a zero exists and $f\(theta\)= f\(theta + pi\)$.
 
@@ -13445,23 +13445,23 @@ That is what lifts the law above a curve fit, and it runs backwards too: fix the
 <the-demonstration-194>
 Take a planet of mass m in a circular orbit of radius r about a star of mass M. Gravity points to the centre and supplies the whole centripetal acceleration:
 
-#figure($ frac(G M m, r^2) = frac(m v^2, r) . $, alt: "The gravitational force on a planet of mass m at distance r, G M m over r squared, equals the centripetal force m v squared over r.", supplement: none)
+#figure($ frac(G M m, r^2) = frac(m v^2, r) . $, alt: "The circular-orbit balance: G M m over r squared equals m v squared over r.", supplement: none)
 
 Cancelling m and multiplying by r gives v² = GM/r, so the orbital speed falls as the inverse square root of the radius. One circuit covers 2πr at that speed:
 
-#figure($ T = frac(2 pi r, v) = 2 pi sqrt(frac(r^3, G M)) . $, alt: "The period equals two pi r divided by v, which equals two pi times the square root of r cubed divided by G M.", supplement: none)
+#figure($ T = frac(2 pi r, v) = 2 pi sqrt(frac(r^3, G M)) . $, alt: "The period formula: T equals two pi r over v, which equals two pi times the square root of r cubed over G M.", supplement: none)
 
 Squaring gives T² = 4π²a³/(GM) with a = r. The ellipse case holds with a the semi-major axis, though this argument fixes only the exponent, not the independence from eccentricity.
 
 For the Sun, GM = 1.327 × 10²⁰ m³ s⁻²; Earth's semi-major axis is 1.496 × 10¹¹ m and its sidereal year 3.156 × 10⁷ s:
 
-#figure($ T^2 / a^3 = frac(\(3.156 times 10^7\)^2, \(1.496 times 10^11\)^3) = 2.97 times 10^(- 19) med upright(s^2 thin m^(- 3)) . $, alt: "T squared over a cubed for the Earth equals three point one five six times ten to the seventh, squared, divided by one point four nine six times ten to the eleventh, cubed, which equals two point nine seven times ten to the minus nineteenth seconds squared per cubic metre.", supplement: none)
+#figure($ T^2 / a^3 = frac(\(3.156 times 10^7\)^2, \(1.496 times 10^11\)^3) = 2.97 times 10^(- 19) med upright(s^2 thin m^(- 3)) . $, alt: "The Earth check: T squared over a cubed equals three point one five six times ten to the seventh, squared, over one point four nine six times ten to the eleventh, cubed, which is two point nine seven times ten to the minus nineteen seconds squared per metre cubed.", supplement: none)
 
 Mars, with a = 2.279 × 10¹¹ m and T = 5.935 × 10⁷ s, gives the same 2.97 × 10⁻¹⁹, and 4π²/(GM) = 39.48/(1.327 × 10²⁰) = 2.97 × 10⁻¹⁹. The units agree by construction: GM carries m³ s⁻², its reciprocal s² m⁻³.
 
 The one-body form is an approximation:
 
-#figure($ T^2 = frac(4 pi^2 a^3, G\(M + m\)) $, alt: "T squared equals four pi squared a cubed divided by G times the sum of M and m.", supplement: none)
+#figure($ T^2 = frac(4 pi^2 a^3, G\(M + m\)) $, alt: "The two-body refinement: T squared equals four pi squared a cubed over G times M plus m.", supplement: none)
 
 for two comparable masses, with a the semi-major axis of the relative orbit. The Moon shows the size of the correction. Treating the Earth as fixed gives 6.03 × 10²⁴ kg; dividing by 1 + 1/81.3 gives 5.96 × 10²⁴, against an accepted 5.97 × 10²⁴. The error was the Moon's own mass.
 
@@ -13515,11 +13515,11 @@ The dates are standard and not yet checked against the recorded works.
 <the-insight-195>
 The mechanism is a multiplication. Take Newton's second law for one particle in one dimension, $m dot.double(x) = F\(x\)$, and multiply both sides by the velocity:
 
-#figure($ m dot(x) dot.double(x) = F\(x\)dot(x) . $, alt: "The mass times the velocity times the acceleration equals the force at that position times the velocity.", supplement: none)
+#figure($ m dot(x) dot.double(x) = F\(x\)dot(x) . $, alt: "The one-line derivation: m x-dot x-double-dot equals F of x times x-dot.", supplement: none)
 
 The left side is a total derivative, $d\(1 / 2 m dot(x)^2\)\/d t$. That is where kinetic energy comes from: the derivative of ½v² is v times the acceleration. Integrate in time:
 
-#figure($ 1 / 2 m dot(x)^2 - 1 / 2 m dot(x)_0^2 = integral_(x_0)^x F\(s\)thin d s . $, alt: "One half m x-dot squared minus one half m x-dot-nought squared equals the integral of the force from x-nought to x.", supplement: none)
+#figure($ 1 / 2 m dot(x)^2 - 1 / 2 m dot(x)_0^2 = integral_(x_0)^x F\(s\)thin d s . $, alt: "The integrated form: one half m x-dot squared minus one half m x-dot-zero squared equals the integral from x-zero to x of F of s d s.", supplement: none)
 
 If F is minus the gradient of a potential U, the integral is U(x₀) − U(x), and ½mẋ² + U(x) takes the same value at both ends. Two ideas do the work: the inertial term integrates to a function of speed, the force to a function of position. Where no such function exists --- friction, say --- the derivation stops: the energy has gone into microscopic motion the one-particle description left out.
 
@@ -13579,7 +13579,7 @@ The sequence is often flattened: the conservation law came first as an empirical
 <the-insight-196>
 The cancellation is the whole mechanism. For two bodies the third law says the force of 1 on 2 is minus the force of 2 on 1, at the same instant, so
 
-#figure($ frac(d upright(bold(p))_1, d t) = upright(bold(F))_21\,#h(2em) frac(d upright(bold(p))_2, d t) = upright(bold(F))_12 = - upright(bold(F))_21\, $, alt: "The rate of change of the first momentum equals the force of body two on body one, and the rate of change of the second momentum equals the force of body one on body two, which is its negative.", supplement: none)
+#figure($ frac(d upright(bold(p))_1, d t) = upright(bold(F))_21\,#h(2em) frac(d upright(bold(p))_2, d t) = upright(bold(F))_12 = - upright(bold(F))_21\, $, alt: "The pair of third laws: the derivative of p one is the force F two one, and the derivative of p two is F one two, equal to minus F two one.", supplement: none)
 
 and the derivative of the sum vanishes. Add bodies and the argument repeats pair by pair, each internal force appearing twice with opposite signs, so that $d\(sum_i upright(bold(p))_i\)\/d t = sum_i upright(bold(F))_i^(upright("ext"))$.
 
@@ -13589,7 +13589,7 @@ What matters is how little the cancellation needs: not the magnitude of the forc
 <the-demonstration-196>
 Take the pucks: masses 0.30 kg and 0.20 kg, velocities +4.0 m/s and −3.0 m/s along a line. Before the collision
 
-#figure($ P =\(0.30\)\(4.0\)+\(0.20\)\(- 3.0\)= 1.20 - 0.60 = + 0.60 med upright(k g thin m thin s^(- 1)) . $, alt: "The total momentum equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which equals one point two zero minus zero point six zero, or plus zero point six zero kilogram metres per second.", supplement: none)
+#figure($ P =\(0.30\)\(4.0\)+\(0.20\)\(- 3.0\)= 1.20 - 0.60 = + 0.60 med upright(k g thin m thin s^(- 1)) . $, alt: "The worked momentum: P equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which is one point two zero minus zero point six zero, giving plus zero point six zero kilogram metres per second.", supplement: none)
 
 They stick, so the mass is 0.50 kg and the pair moves at 0.60/0.50 = +1.20 m/s, giving 0.50 × 1.20 = +0.60 again. The kinetic energy is not conserved: it falls from 3.30 J to 0.36 J, and the missing 2.94 J is the heat and sound of the impact.
 
@@ -14019,7 +14019,7 @@ The four-line form is later. Heaviside, using Gibbs's vector notation, rewrote M
 <the-insight-202>
 The two curl equations are a coupled first-order system. Written out,
 
-#figure($ frac(partial E, partial t) = frac(1, mu_0 epsilon_0) nabla times B - J / epsilon_0\,#h(2em) frac(partial B, partial t) = - nabla times E . $, alt: "The divergence of the electric field equals the charge density divided by the vacuum permittivity, so electric field lines begin and end on charge.", supplement: none)
+#figure($ frac(partial E, partial t) = frac(1, mu_0 epsilon_0) nabla times B - J / epsilon_0\,#h(2em) frac(partial B, partial t) = - nabla times E . $, alt: "The two dynamical Maxwell equations: the time derivative of E equals one over mu-zero epsilon-zero times the curl of B minus J over epsilon-zero, and the time derivative of B equals minus the curl of E.", supplement: none)
 
 The time derivative of each field is a spatial operator applied to the other. Differentiate once more: a changing magnetic field produces a curling electric field, a curling electric field is a changing electric field, and the cycle closes. The disturbance cannot stay where it is.
 
@@ -14029,11 +14029,11 @@ There is a compact way to say why it travels rather than growing or fading. In v
 <the-demonstration-202>
 Work in free space, so that $rho = 0$ and $J = 0$. Take the curl of Faraday's law and substitute the Ampère--Maxwell law on the right:
 
-#figure($ nabla times\(nabla times E\)= - frac(partial, partial t)\(nabla times B\)= - mu_0 epsilon_0 frac(partial^2 E, partial t^2) . $, alt: "The divergence of the magnetic field is zero, so magnetic field lines have no ends and no magnetic charge exists.", supplement: none)
+#figure($ nabla times\(nabla times E\)= - frac(partial, partial t)\(nabla times B\)= - mu_0 epsilon_0 frac(partial^2 E, partial t^2) . $, alt: "The double-curl identity: curl of curl of E equals minus the time derivative of the curl of B, which is minus mu-zero epsilon-zero times the second time derivative of E.", supplement: none)
 
 The identity $nabla times\(nabla times E\)= nabla\(nabla dot.op E\)- nabla^2 E$, together with $nabla dot.op E = 0$, turns the left side into $- nabla^2 E$. Hence
 
-#figure($ nabla^2 E = mu_0 epsilon_0 frac(partial^2 E, partial t^2)\, $, alt: "The curl of the electric field equals minus the rate of change of the magnetic field, so a changing magnetic field circulates the electric field.", supplement: none)
+#figure($ nabla^2 E = mu_0 epsilon_0 frac(partial^2 E, partial t^2)\, $, alt: "The wave equation: the Laplacian of E equals mu-zero epsilon-zero times the second time derivative of E.", supplement: none)
 
 the wave equation with speed $c = 1\/sqrt(mu_0 epsilon_0)$. The product of the vacuum constants is $1.1127 times 10^(- 17)$ s²/m², whose reciprocal square root is $2.998 times 10^8$ m/s. That is the measured speed of light, and the agreement is why the two subjects merged.
 
@@ -14103,13 +14103,13 @@ So the flux through any patch depends only on how much of the sky it covers. A c
 <the-demonstration-203>
 A charge $Q = 1.0 med mu$C sits at the centre of a sphere of radius $0.10$ m. The field at the surface is
 
-#figure($ E = frac(Q, 4 pi epsilon_0 r^2) = 8.99 times 10^5 med upright("N/C")\, $, alt: "The flux through a sphere of radius r equals Q divided by four pi epsilon-zero r squared, multiplied by four pi r squared, which equals Q divided by epsilon-zero.", supplement: none)
+#figure($ E = frac(Q, 4 pi epsilon_0 r^2) = 8.99 times 10^5 med upright("N/C")\, $, alt: "The worked field: E equals Q over four pi epsilon-zero r squared, which is eight point nine nine times ten to the fifth newtons per coulomb.", supplement: none)
 
 and the area is $4 pi r^2 = 0.1257$ m². The flux is therefore $8.99 times 10^5 times 0.1257 = 1.13 times 10^5$ N m²/C. The law predicts $Q\/epsilon_0 = 1.0 times 10^(- 6)\/8.854 times 10^(- 12) = 1.13 times 10^5$, in agreement.
 
 Now put the same charge at a corner of a cube of side $a$. Through each of the three faces meeting at that corner the field is parallel to the face, so the flux is zero. Eight such cubes, stacked around the corner, fill all of space; by symmetry each takes one eighth of the total flux, $Q\/\(8 epsilon_0\)$. Inside one cube the three remaining faces are related by a rotation that fixes the charge and the cube, so each takes a third of that eighth:
 
-#figure($ Phi_(upright("one face")) = frac(Q, 24 epsilon_0) = 4.7 times 10^3 med upright("N m")^2\/upright("C") . $, alt: "The flux through one of the three far faces of a cube with a charge at a corner is Q divided by twenty-four epsilon-zero, which is four point seven times ten to the third newton metre squared per coulomb.", supplement: none)
+#figure($ Phi_(upright("one face")) = frac(Q, 24 epsilon_0) = 4.7 times 10^3 med upright("N m")^2\/upright("C") . $, alt: "The cube-symmetry flux: the flux through one face equals Q over twenty-four epsilon-zero, about four point seven times ten cubed newton metres squared per coulomb.", supplement: none)
 
 The cube encloses the same charge and returns the same total flux, $Q\/epsilon_0$, although no two points of the two surfaces see the same field. A charge at the centre of the cube would instead give $Q\/\(6 epsilon_0\)$ per face, four times larger; position inside the surface matters for the distribution but not for the total.
 
@@ -14175,15 +14175,15 @@ A rod of length $ell = 0.20$ m slides at $v = 3.0$ m/s along two parallel rails 
 
 The area grows at rate $ell v$, so the flux grows at rate $B ell v$:
 
-#figure($ cal(E) = - frac(d Phi_B, d t) = - B ell v = -\(0.50\)\(0.20\)\(3.0\)= - 0.30 med upright("V") . $, alt: "The electromotive force equals minus the rate of change of magnetic flux, which equals minus B times ell times v, which is minus zero point three zero volts.", supplement: none)
+#figure($ cal(E) = - frac(d Phi_B, d t) = - B ell v = -\(0.50\)\(0.20\)\(3.0\)= - 0.30 med upright("V") . $, alt: "The worked emf: the induced emf equals minus d Phi B over d t, equal to minus B times length times v, which is minus zero point five zero times zero point two zero times three point zero, giving minus zero point three zero volts.", supplement: none)
 
 The magnitude drives a current through the resistor:
 
-#figure($ I = frac(\|cal(E)\|, R) = 0.30 / 0.15 = 2.0 med upright("A")\,#h(2em) F = B I ell =\(0.50\)\(2.0\)\(0.20\)= 0.20 med upright("N") . $, alt: "The current equals the magnitude of the electromotive force divided by the resistance, which is two point zero amperes, and the magnetic force on the rod is B times that current times ell, which is zero point two zero newtons.", supplement: none)
+#figure($ I = frac(\|cal(E)\|, R) = 0.30 / 0.15 = 2.0 med upright("A")\,#h(2em) F = B I ell =\(0.50\)\(2.0\)\(0.20\)= 0.20 med upright("N") . $, alt: "The induced current and force: the current is zero point three zero over zero point one five, which is two point zero amperes, and the magnetic force is B times I times length, zero point five zero times two point zero times zero point two zero, giving zero point two zero newtons.", supplement: none)
 
 The force opposes the motion, as Lenz's law requires. Now check the energy. The mechanical power needed to keep the rod moving is
 
-#figure($ F v =\(0.20\)\(3.0\)= 0.60 med upright("W")\,#h(2em) I^2 R =\(2.0\)^2\(0.15\)= 0.60 med upright("W")\, $, alt: "The mechanical power supplied, force times speed, equals zero point six zero watts, which equals the current squared times the resistance.", supplement: none)
+#figure($ F v =\(0.20\)\(3.0\)= 0.60 med upright("W")\,#h(2em) I^2 R =\(2.0\)^2\(0.15\)= 0.60 med upright("W")\, $, alt: "The energy balance: the mechanical power F v equals zero point two zero times three point zero, which is zero point six zero watts, and the heating I squared R equals two point zero squared times zero point one five, also zero point six zero watts.", supplement: none)
 
 so the work done against the magnetic force appears exactly as heat in the resistor. Nothing is lost or created; the generator transforms mechanical into electrical energy, and the minus sign makes the balance close.
 
@@ -14245,11 +14245,11 @@ That constraint has a stiffness proportional to the field. For motion perpendicu
 <the-demonstration-205>
 A proton of mass $m = 1.673 times 10^(- 27)$ kg and charge $q = 1.602 times 10^(- 19)$ C moves at $v = 1.0 times 10^6$ m/s perpendicular to a uniform field $B = 1.00$ T. The magnetic force provides the centripetal force:
 
-#figure($ \|q\|v B = frac(m v^2, r) quad arrow.r.double quad r = frac(m v, \|q\|B) = frac(\(1.673 times 10^(- 27)\)\(1.0 times 10^6\), \(1.602 times 10^(- 19)\)\(1.00\)) = 1.04 times 10^(- 2) med upright("m") . $, alt: "The magnitude of the magnetic force, q v B, equals m v squared divided by r, so the radius r equals m v divided by q B; for a proton at one million metres per second in one tesla this is one point zero four times ten to the minus two metres.", supplement: none)
+#figure($ \|q\|v B = frac(m v^2, r) quad arrow.r.double quad r = frac(m v, \|q\|B) = frac(\(1.673 times 10^(- 27)\)\(1.0 times 10^6\), \(1.602 times 10^(- 19)\)\(1.00\)) = 1.04 times 10^(- 2) med upright("m") . $, alt: "The radius calculation: q v B equals m v squared over r, so r equals m v over q B, which with the proton numbers is one point zero four times ten to the minus two metres.", supplement: none)
 
 The orbit radius is about a centimetre. The period is independent of $v$:
 
-#figure($ T = frac(2 pi m, \|q\|B) = frac(2 pi\(1.673 times 10^(- 27)\), \(1.602 times 10^(- 19)\)\(1.00\)) = 6.56 times 10^(- 8) med upright("s")\, $, alt: "The period equals two pi m divided by q B, which is six point five six times ten to the minus eight seconds.", supplement: none)
+#figure($ T = frac(2 pi m, \|q\|B) = frac(2 pi\(1.673 times 10^(- 27)\), \(1.602 times 10^(- 19)\)\(1.00\)) = 6.56 times 10^(- 8) med upright("s")\, $, alt: "The period calculation: T equals two pi m over q B, which with the proton numbers is six point five six times ten to the minus eight seconds.", supplement: none)
 
 a frequency of $15.2$ MHz. That frequency is the cyclotron frequency, and it is the reason a fixed-frequency accelerating cavity can keep pushing the same bunch of protons turn after turn, provided relativistic mass increase is small enough to be neglected.
 
@@ -14315,15 +14315,15 @@ Integrating that equation is the whole proof. The pressure gradient does work on
 <the-demonstration-206>
 For steady, inviscid, incompressible flow along a streamline, Euler's equation in the direction of motion is
 
-#figure($ rho v frac(d v, d s) = - frac(d p, d s) - rho g frac(d h, d s)\, $, alt: "Density times speed times the rate of change of speed along the streamline equals minus the rate of change of pressure minus density times gravity times the rate of change of height.", supplement: none)
+#figure($ rho v frac(d v, d s) = - frac(d p, d s) - rho g frac(d h, d s)\, $, alt: "The differential form along a streamline: rho v times d v over d s equals minus d p over d s minus rho g times d h over d s.", supplement: none)
 
 where $h$ is height above the reference level. Every term is an exact derivative with respect to $s$, so integrating from point 1 to point 2 gives
 
-#figure($ p_1 + 1 / 2 rho v_1^2 + rho g h_1 = p_2 + 1 / 2 rho v_2^2 + rho g h_2 . $, alt: "The pressure at one point plus one half rho v-one squared plus rho g h-one equals the same three terms at a second point.", supplement: none)
+#figure($ p_1 + 1 / 2 rho v_1^2 + rho g h_1 = p_2 + 1 / 2 rho v_2^2 + rho g h_2 . $, alt: "Bernoulli's equality between two points: p one plus one half rho v one squared plus rho g h one equals p two plus one half rho v two squared plus rho g h two.", supplement: none)
 
 Now send water through a horizontal pipe that narrows from $12$ cm² to $4.0$ cm², entering at $v_1 = 1.2$ m/s. Continuity of volume flow gives $A_1 v_1 = A_2 v_2$, so
 
-#figure($ v_2 = A_1 / A_2 v_1 = 3.6 med upright("m s")^(- 1)\,#h(2em) p_1 - p_2 = 1 / 2 rho\(v_2^2 - v_1^2\)= 5.7 med upright("kPa")\, $, alt: "The speed at the narrow section is the area ratio twelve over four times one point two, which is three point six metres per second, and the pressure drop is one half times nine hundred and ninety-eight times the difference of the squared speeds, which is five point seven kilopascals.", supplement: none)
+#figure($ v_2 = A_1 / A_2 v_1 = 3.6 med upright("m s")^(- 1)\,#h(2em) p_1 - p_2 = 1 / 2 rho\(v_2^2 - v_1^2\)= 5.7 med upright("kPa")\, $, alt: "The worked flow: v two equals the area ratio A one over A two times v one, which is three point six metres per second, and the pressure drop is five point seven kilopascals.", supplement: none)
 
 using $rho = 998$ kg/m³ for water. The narrow section runs at three times the speed and about $5.7$ kPa below the wide section, a head of $0.59$ m of water on a manometer. No pump is present; the pressure energy has been converted into kinetic energy.
 
@@ -14385,7 +14385,7 @@ Write the momentum equation for a fluid and estimate its terms. The convective a
 
 Their ratio is
 
-#figure($ frac(rho U^2\/L, mu U\/L^2) = frac(rho U L, mu)\, $, alt: "The ratio of density times speed squared divided by length to viscosity times speed divided by length squared equals density times speed times length divided by viscosity.", supplement: none)
+#figure($ frac(rho U^2\/L, mu U\/L^2) = frac(rho U L, mu)\, $, alt: "The ratio defining the Reynolds number: inertia rho U squared over L, divided by viscosity mu U over L squared, equals rho U L over mu.", supplement: none)
 
 which is the Reynolds number. The mechanism is therefore bookkeeping on the Navier--Stokes equation: divide the equation by the viscous scale and one dimensionless coefficient remains in front of the inertial term. Every flow with the same coefficient and the same geometry satisfies the same dimensionless equation, so it has the same dimensionless solution. That is dynamic similarity, and it is a theorem about the equation rather than a rule of thumb.
 
@@ -14393,11 +14393,11 @@ which is the Reynolds number. The mechanism is therefore bookkeeping on the Navi
 <the-demonstration-207>
 A bacterium is a body of length $L = 2.0 med mu$m moving at $v = 3.0 times 10^(- 5)$ m/s through water:
 
-#figure($ R e = frac(\(1000\)\(3.0 times 10^(- 5)\)\(2.0 times 10^(- 6)\), 1.0 times 10^(- 3)) = 6.0 times 10^(- 5) . $, alt: "The Reynolds number for a bacterium two micrometres long moving at thirty micrometres per second in water is six point zero times ten to the minus five.", supplement: none)
+#figure($ R e = frac(\(1000\)\(3.0 times 10^(- 5)\)\(2.0 times 10^(- 6)\), 1.0 times 10^(- 3)) = 6.0 times 10^(- 5) . $, alt: "The microorganism check: Re equals one thousand times three point zero times ten to the minus five times two point zero times ten to the minus six, all over one point zero times ten to the minus three, which is six point zero times ten to the minus five.", supplement: none)
 
 Now take water at $0.50$ m/s in a pipe of diameter $20$ mm:
 
-#figure($ R e = frac(\(998\)\(0.50\)\(0.020\), 1.0 times 10^(- 3)) = 1.0 times 10^4 . $, alt: "The Reynolds number for water at half a metre per second in a pipe of twenty millimetres diameter is one point zero times ten to the fourth.", supplement: none)
+#figure($ R e = frac(\(998\)\(0.50\)\(0.020\), 1.0 times 10^(- 3)) = 1.0 times 10^4 . $, alt: "The water-pipe check: Re equals nine hundred and ninety-eight times zero point five zero times zero point zero two zero, over one point zero times ten to the minus three, which is one point zero times ten to the fourth.", supplement: none)
 
 In both cases the units cancel: (kg/m³)(m/s)(m)/(Pa·s) is a pure number, since a pascal is a kilogram per metre per second squared. That cancellation is what makes the two flows comparable at all.
 
@@ -17459,7 +17459,7 @@ Weakness of that kind usually kills a definition. Here it is the source of the i
 <the-expression-252>
 The source string names a property rather than a quantity. Fix a game, a player $i$, and a profile $s$ assigning one choice to each player. The profile is an equilibrium when, for every $i$ and every alternative $s'_i$ available to that player,
 
-#figure($ u_i\(s\)thick gt.eq thick u_i\(s_(- i)\,thin s'_i\)\, $, alt: "For every player i and every alternative strategy s i prime, the payoff to i from the profile s is at least the payoff from the profile in which i alone switches to s i prime, with everyone else unchanged.", supplement: none)
+#figure($ u_i\(s\)thick gt.eq thick u_i\(s_(- i)\,thin s'_i\)\, $, alt: "The equilibrium condition: u i of s is at least u i of s-minus-i with s i prime substituted, for every deviation s i prime.", supplement: none)
 
 with $s_(- i)$ the choices of everyone except $i$. The comparison is made one player at a time, and inside each comparison everyone else is held fixed; a coalition that would gain by moving together is not covered.
 
@@ -17491,7 +17491,7 @@ Two properties must hold, and both are easy once randomisation is in place. Best
 <the-demonstration-252>
 Two players choose Stag or Hare at once. Stag succeeds only if both choose it; Hare is worth something either way. The row player's payoffs are
 
-#figure($ mat(delim: "(", 4, 0; 3, 3)\, $, alt: "A two by two payoff matrix with rows Stag and Hare and columns for the opponent’s Stag and Hare; the entries are four, zero, three, three.", supplement: none)
+#figure($ mat(delim: "(", 4, 0; 3, 3)\, $, alt: "The payoff matrix: top-left four, top-right zero, bottom-left three, bottom-right three.", supplement: none)
 
 rows for Stag and Hare, columns for the opponent's choice; symmetry lets one matrix serve both.
 
@@ -17557,13 +17557,13 @@ The argument prices any replicable claim, and here every claim is one: the marke
 <the-demonstration-253>
 In the usual model the stock satisfies $d S = mu S thin d t + sigma S thin d W$ for a Brownian motion $W$. Itô's formula gives its change over an instant as a drift part plus a term proportional to $d S$. Hold the option and sell the delta:
 
-#figure($ Pi = V - V_S S\,#h(2em) d Pi = (V_t + 1 / 2 sigma^2 S^2 V_(S S)) d t . $, alt: "The hedged portfolio equals the option value minus delta times the stock price, and its change over an instant equals the time derivative of value plus half sigma squared times price squared times the second price derivative, multiplied by the time step.", supplement: none)
+#figure($ Pi = V - V_S S\,#h(2em) d Pi = (V_t + 1 / 2 sigma^2 S^2 V_(S S)) d t . $, alt: "The hedged portfolio: Pi equals V minus V S times S, and its change is the time derivative of V plus one half sigma squared S squared times the second derivative of V, all times d t.", supplement: none)
 
 The terms in $d W$ have cancelled, which is the point. A riskless position must earn the risk-free rate, so $d Pi = r\(V - S V_S\)thin d t$\; equating the two and collecting terms gives the equation.
 
 The solution for a European call is
 
-#figure($ V = S thin Phi\(d_1\)- K e^(- r\(T - t\)) thin Phi\(d_2\)\,#h(2em) d_1 = frac(log\(S\/K\)+\(r + 1 / 2 sigma^2\)\(T - t\), sigma sqrt(T - t))\, $, alt: "The call value equals the stock price times the normal distribution function of d one, minus the strike discounted at the risk-free rate times the same function of d two, where d one is the log of price over strike plus the rate plus half the variance, all divided by sigma times the root of the time remaining.", supplement: none)
+#figure($ V = S thin Phi\(d_1\)- K e^(- r\(T - t\)) thin Phi\(d_2\)\,#h(2em) d_1 = frac(log\(S\/K\)+\(r + 1 / 2 sigma^2\)\(T - t\), sigma sqrt(T - t))\, $, alt: "The Black-Scholes price: V equals S times Phi of d one minus K e to the minus r times T minus t, times Phi of d two, where d one is the log of S over K plus r plus one half sigma squared, times T minus t, all over sigma times the square root of T minus t.", supplement: none)
 
 with $d_2 = d_1 - sigma sqrt(T - t)$ and $Phi$ the standard normal distribution function. Differentiating gives $V_S = Phi\(d_1\)$, $V_(S S) = phi\(d_1\)\/\(S sigma sqrt(T - t)\)$ and $V_t = - S phi\(d_1\)sigma\/\(2 sqrt(T - t)\)- r K e^(- r\(T - t\)) Phi\(d_2\)$. Substituting, the convexity term equals $S phi\(d_1\)sigma\/\(2 sqrt(T - t)\)$ and cancels the first part of $V_t$ exactly; the financing terms cancel because $r S Phi\(d_1\)$ is subtracted again inside $- r V$. The sum is zero identically.
 
@@ -17595,7 +17595,7 @@ Fill a room with matter and ask how much information it can hold. Volume suggest
 <the-expression-254>
 The source is a proposition with a modal verb in it: information #emph[may] scale with boundary area. That “may” carries real weight, and it should not be dropped quietly. It quantifies over regions of space and over the states inside them: for any region and any state, the entropy is bounded by a multiple of the boundary's area, not by the volume.
 
-#figure($ S thick lt.eq thick frac(k_B A, 4 ell_P^2) $, alt: "Entropy is at most Boltzmann’s constant times the boundary area divided by four times the Planck length squared.", supplement: none)
+#figure($ S thick lt.eq thick frac(k_B A, 4 ell_P^2) $, alt: "The holographic bound: the entropy S is at most k B times the area A, over four times the Planck length squared.", supplement: none)
 
 Here $S$ is entropy, $A$ the boundary area, and the constant is fixed by the black-hole case, where equality holds. “Information” means entropy: the logarithm of the number of distinct states compatible with what is known about the region. The proposition says nothing about how the information is stored, only how much of it there can be. It is a conjecture, not a theorem. No general proof exists; it has been established in particular settings and argued for by consistency.
 
@@ -17629,7 +17629,7 @@ For a cubic metre, $A = 6$ m² and $S\/k_B = 6\/\(4 times 2.612 times 10^(- 70)\
 
 For a black hole the count is exact in the same units. Take one solar mass, $M = 1.989 times 10^30$ kg. The Schwarzschild radius is $r_s = 2 G M\/c^2 = 2954$ m, so $A = 4 pi r_s^2 = 1.097 times 10^8$ m² and $S\/k_B = A\/\(4 ell_P^2\)= 1.05 times 10^77$, or $1.51 times 10^77$ bits. Algebraic substitution shows why the answer grows with the square of the mass:
 
-#figure($ S / k_B = frac(A, 4 ell_P^2) = frac(4 pi r_s^2 c^3, 4 ℏ G) = frac(4 pi G M^2, ℏ c) . $, alt: "Entropy over Boltzmann’s constant equals the area over four Planck areas, which also equals four pi times Newton’s constant times the mass squared, divided by h bar times the speed of light.", supplement: none)
+#figure($ S / k_B = frac(A, 4 ell_P^2) = frac(4 pi r_s^2 c^3, 4 ℏ G) = frac(4 pi G M^2, ℏ c) . $, alt: "The saturation equality: S over k B equals A over four Planck lengths squared, which equals four pi r s squared c cubed over four h-bar G, equal to four pi G M squared over h-bar c.", supplement: none)
 
 The same mass of ordinary matter holds far less. It contains about $1.19 times 10^57$ nucleons, and even at ten times $k_B$ per nucleon the entropy would be near $10^58 k_B$: nineteen orders of magnitude below the black hole.
 

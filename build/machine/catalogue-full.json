@@ -282,7 +282,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 958,
+        "word_count": 989,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -402,7 +402,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 968,
+        "word_count": 1000,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -519,7 +519,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1164,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -634,7 +634,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1135,
+        "word_count": 1150,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -738,7 +738,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1213,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -843,7 +843,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1155,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -949,7 +949,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1133,
+        "word_count": 1153,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1054,7 +1054,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 999,
+        "word_count": 1006,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1160,7 +1160,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1035,
+        "word_count": 1059,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1264,7 +1264,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1140,
+        "word_count": 1161,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1369,7 +1369,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1094,
+        "word_count": 1158,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1475,7 +1475,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1269,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1687,7 +1687,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1073,
+        "word_count": 1241,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1790,7 +1790,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1070,
+        "word_count": 1185,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1892,7 +1892,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1103,
+        "word_count": 1156,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2005,7 +2005,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1143,
+        "word_count": 1293,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2111,7 +2111,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1298,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2230,7 +2230,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1292,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2341,7 +2341,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1154,
+        "word_count": 1259,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2451,7 +2451,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1315,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2557,7 +2557,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1303,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2648,19 +2648,17 @@
         "spoken": "The size of the union of two sets equals the size of the first plus the size of the second, minus the size of their overlap.",
         "equations": [
           {
-            "alt": "The sum from j equals one to k of minus one raised to the power j plus one, times the binomial coefficient k choose j.",
-            "note": "the alternating sum contributed by one element"
+            "alt": "The inclusion-exclusion coefficient sum: for j from one to k, add minus one to the j plus one times C of k choose j."
           },
           {
-            "alt": "The size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which equals seventy-four.",
-            "note": "the worked three-set count"
+            "alt": "The worked union: the size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which is seventy-four."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1116,
+        "word_count": 1177,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2747,19 +2745,17 @@
         "spoken": "The nth Catalan number equals the number of ways to choose n objects from two n objects, divided by n plus one.",
         "equations": [
           {
-            "alt": "C sub n equals the sum from i equals zero to n minus one of C sub i times C sub n minus one minus i.",
-            "note": "the first-return recurrence"
+            "alt": "The Catalan recurrence: C sub n equals the sum from i equals zero to n minus one of C sub i times C sub n minus one minus i."
           },
           {
-            "alt": "C of six choose three minus C of six choose two equals twenty minus fifteen, which equals five, and also equals one quarter of C of six choose three.",
-            "note": "the reflection count at n equals three"
+            "alt": "The worked check: C of six choose three minus C of six choose two equals twenty minus fifteen, which is five, equal to one quarter of C of six choose three."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1128,
+        "word_count": 1249,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2848,12 +2844,6 @@
       "status": "editorial-review",
       "accessibility": {
         "spoken": "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from the source to the sink, respecting every pipe capacity and conserving flow at every junction, equals the smallest total capacity of any cut that separates source from sink.",
-        "equations": [
-          {
-            "alt": "The maximum flow equals the minimum cut, written in words.",
-            "note": "the theorem restated"
-          }
-        ],
         "status": "auto"
       },
       "editorial": {
@@ -2952,15 +2942,14 @@
         "spoken": "Summing a function over the divisors of a number can be undone: the original value is recovered by a signed sum over the same divisors, weighted by the Möbius function.",
         "equations": [
           {
-            "alt": "Twelve minus six minus four plus zero plus two plus zero equals four.",
-            "note": "the inversion applied to the totient of twelve"
+            "alt": "The worked Möbius sum: twelve minus six minus four plus zero plus two plus zero equals four."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1144,
+        "word_count": 1259,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3059,15 +3048,14 @@
         "spoken": "The number of distinct arrangements equals the average, taken over all symmetries, of the number of arrangements that each symmetry leaves unchanged.",
         "equations": [
           {
-            "alt": "Seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all divided by twenty-four, equals one thousand three hundred and sixty-eight divided by twenty-four, which equals fifty-seven.",
-            "note": "the cube colouring average over the 24 rotations"
+            "alt": "The worked Burnside count: seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all over twenty-four, equals thirteen sixty-eight over twenty-four, which is fifty-seven."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1128,
+        "word_count": 1178,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3170,19 +3158,17 @@
         "spoken": "The cycle structure of each symmetry, combined with a generating function that records the palette, yields the number of patterns of each kind.",
         "equations": [
           {
-            "alt": "Z of D six equals one twelfth of the sum of a one to the sixth, plus three a one squared a two squared, plus four a two cubed, plus two a three squared, plus two a six.",
-            "note": "the cycle index of the dihedral group of the hexagon"
+            "alt": "The cycle-index polynomial of the dihedral group D six: one twelfth of a one to the sixth plus three a one squared a two squared plus four a two cubed plus two a three squared plus two a six."
           },
           {
-            "alt": "Z of D six with each a sub k replaced by one plus t to the k equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth.",
-            "note": "the substituted cycle index whose coefficients count patterns by chlorine number"
+            "alt": "The substituted generating function: the cycle index evaluated at one plus t equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1120,
+        "word_count": 1209,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3291,7 +3277,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1222,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3398,7 +3384,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1135,
+        "word_count": 1246,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3509,7 +3495,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1070,
+        "word_count": 1183,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3634,7 +3620,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1057,
+        "word_count": 1064,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3729,7 +3715,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1215,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3825,7 +3811,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1179,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -3918,7 +3904,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1140,
+        "word_count": 1216,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4013,7 +3999,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1114,
+        "word_count": 1228,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4107,7 +4093,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1245,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4205,7 +4191,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1130,
+        "word_count": 1199,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4317,7 +4303,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1129,
+        "word_count": 1194,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4420,7 +4406,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1270,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4524,7 +4510,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1108,
+        "word_count": 1229,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4623,7 +4609,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1207,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4730,7 +4716,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1130,
+        "word_count": 1212,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4832,7 +4818,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1214,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -4930,7 +4916,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 977,
+        "word_count": 973,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5034,7 +5020,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1285,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5144,7 +5130,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1204,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5249,7 +5235,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1240,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5349,19 +5335,17 @@
         "spoken": "The limit of f of x as x tends to a equals L when every positive tolerance on the output can be met by keeping x within some positive distance of a, without ever requiring x to equal a.",
         "equations": [
           {
-            "alt": "For every positive epsilon there is a positive delta such that every x whose distance from a is positive and less than delta satisfies the condition that the distance from f of x to L is less than epsilon.",
-            "note": "the epsilon-delta definition unpacked"
+            "alt": "For every epsilon greater than zero there exists delta greater than zero such that whenever zero is less than the absolute value of x minus a, and that is less than delta, the absolute value of f of x minus L is less than epsilon."
           },
           {
-            "alt": "The distance from three x plus one to seven equals the distance from three x to six, which is three times the distance from x to two, and that is less than three delta, which equals epsilon.",
-            "note": "the algebra of the worked example"
+            "alt": "The worked estimate: the absolute value of three x plus one minus seven equals three times the absolute value of x minus two, which is less than three delta, set equal to epsilon."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1218,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5459,15 +5443,14 @@
         "spoken": "The derivative of f at x equals the limit, as the step h tends to zero, of the change in f over that step divided by the step.",
         "equations": [
           {
-            "alt": "The quantity two plus h cubed minus eight, all divided by h, equals twelve plus six h plus h squared.",
-            "note": "the difference quotient of the worked example, simplified"
+            "alt": "The worked difference quotient: the quantity two plus h cubed minus eight, all over h, equals twelve h plus six h squared plus h cubed, all over h, which simplifies to twelve plus six h plus h squared."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1070,
+        "word_count": 1135,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5570,15 +5553,14 @@
         "spoken": "The derivative with respect to x of f of g of x equals f prime evaluated at g of x, multiplied by g prime of x.",
         "equations": [
           {
-            "alt": "The derivative of three x squared plus one, all raised to the fifth power, equals five times three x squared plus one to the fourth power, times six x, which is thirty x times three x squared plus one to the fourth power.",
-            "note": "the worked example, with the inner derivative exposed"
+            "alt": "The worked chain rule: the derivative of three x squared plus one, all to the fifth, is five times three x squared plus one to the fourth, times six x, which is thirty x times three x squared plus one to the fourth."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1132,
+        "word_count": 1252,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5681,19 +5663,17 @@
         "spoken": "The integral from a to b of f prime of x with respect to x equals f of b minus f of a.",
         "equations": [
           {
-            "alt": "The sum from i equals one to n of three times two i over n, squared, times two over n, equals twenty-four over n cubed times the sum of the first n squares, which equals four times n plus one times two n plus one, divided by n squared.",
-            "note": "the Riemann sum for the worked example, summed in closed form"
+            "alt": "The Riemann-sum approximation: the sum from i equals one to n of three times two i over n, all squared, times two over n, equals twenty-four over n cubed times the sum of i squared, which equals four times n plus one times two n plus one, over n squared."
           },
           {
-            "alt": "The integral from zero to two of three x squared with respect to x equals x cubed evaluated between zero and two, which is eight minus zero, which is eight.",
-            "note": "the same integral evaluated with an antiderivative"
+            "alt": "The exact integral: the integral from zero to two of three x squared equals x cubed evaluated between zero and two, which is eight."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1073,
+        "word_count": 1172,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5785,15 +5765,14 @@
         "spoken": "There is a point c strictly between a and b at which the derivative of f equals the change in f from a to b divided by the length of the interval.",
         "equations": [
           {
-            "alt": "g of x equals f of x minus the chord, that is, minus f of a plus the fraction f of b minus f of a over b minus a, times x minus a.",
-            "note": "the auxiliary function that reduces the theorem to Rolle’s theorem"
+            "alt": "The auxiliary function g of x equals f of x minus the secant line f of a plus the quotient f of b minus f of a over b minus a, times x minus a."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1048,
+        "word_count": 1117,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -5906,15 +5885,14 @@
         "spoken": "f of x equals the sum over n of the n-th derivative of f at a times x minus a to the n, divided by n factorial, plus a remainder.",
         "equations": [
           {
-            "alt": "e equals one plus one plus one half plus one sixth plus the remainder after the cubic polynomial, and the size of that remainder is at most e divided by twenty-four.",
-            "note": "the cubic expansion of the exponential at one, with its Lagrange error bound"
+            "alt": "The worked Taylor estimate: e equals one plus one plus one half plus one sixth plus the remainder R three, and the absolute value of R three is at most e over twenty-four, about zero point one one three three."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1143,
+        "word_count": 1247,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6028,7 +6006,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1286,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6147,7 +6125,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1144,
+        "word_count": 1277,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6266,7 +6244,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1144,
+        "word_count": 1274,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6378,7 +6356,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1137,
+        "word_count": 1275,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6500,7 +6478,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1255,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6609,7 +6587,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1206,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6722,7 +6700,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1266,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6834,7 +6812,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1045,
+        "word_count": 1260,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -6942,7 +6920,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1111,
+        "word_count": 1277,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7058,7 +7036,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1048,
+        "word_count": 1244,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7163,7 +7141,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1229,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7806,7 +7784,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1231,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -7910,7 +7888,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1270,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8023,7 +8001,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1146,
+        "word_count": 1242,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8145,7 +8123,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1087,
+        "word_count": 1198,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8265,7 +8243,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1128,
+        "word_count": 1231,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8388,7 +8366,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1093,
+        "word_count": 1240,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8503,7 +8481,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1099,
+        "word_count": 1177,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8620,7 +8598,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1286,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8736,7 +8714,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1151,
+        "word_count": 1283,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8852,7 +8830,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1253,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -8962,7 +8940,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1206,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9071,7 +9049,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1015,
+        "word_count": 1073,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9183,7 +9161,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1035,
+        "word_count": 1169,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9297,7 +9275,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1059,
+        "word_count": 1211,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9397,7 +9375,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1021,
+        "word_count": 1108,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9503,7 +9481,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1138,
+        "word_count": 1258,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9619,7 +9597,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1132,
+        "word_count": 1307,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9734,7 +9712,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1040,
+        "word_count": 1219,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9864,7 +9842,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1139,
+        "word_count": 1242,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -9972,7 +9950,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1016,
+        "word_count": 1099,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10101,7 +10079,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 932,
+        "word_count": 1078,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10233,7 +10211,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 905,
+        "word_count": 1010,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10363,7 +10341,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 967,
+        "word_count": 1008,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10473,7 +10451,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1277,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10598,7 +10576,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1146,
+        "word_count": 1252,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10712,7 +10690,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1297,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10828,7 +10806,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1226,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -10943,7 +10921,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1136,
+        "word_count": 1249,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11064,7 +11042,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1060,
+        "word_count": 1145,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11203,7 +11181,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1331,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11298,12 +11276,6 @@
       "status": "editorial-review",
       "accessibility": {
         "spoken": "Maximise the profit c dot x by choosing nonnegative quantities x subject to the resource constraints A x at most b. The dual problem minimises the total resource price b dot y with nonnegative prices y, subject to each activity being priced at or above its profit; when both problems are feasible and bounded, the two optimal values are equal.",
-        "equations": [
-          {
-            "alt": "The dual problem: minimise b transpose y subject to A transpose y greater than or equal to c, with y nonnegative.",
-            "note": "the dual of the displayed problem"
-          }
-        ],
         "status": "auto"
       },
       "editorial": {
@@ -11424,7 +11396,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1126,
+        "word_count": 1255,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11552,7 +11524,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1050,
+        "word_count": 1210,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11676,7 +11648,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1008,
+        "word_count": 1233,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12050,7 +12022,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1306,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12415,7 +12387,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1027,
+        "word_count": 1210,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12525,7 +12497,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1016,
+        "word_count": 1227,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12650,7 +12622,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1298,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12742,15 +12714,14 @@
         "spoken": "A group is a set with a rule for combining two elements that always stays inside the set, is unaffected by regrouping, possesses a do-nothing element, and gives every element an undo.",
         "equations": [
           {
-            "alt": "The product a b is rewritten as the product c b times a b, regrouped twice using associativity, reduced to c b using the one-sided inverse of b, and so equals e. A second line shows a e equals a, so e is also a right identity.",
-            "note": "the derivation that one-sided axioms give the two-sided versions"
+            "alt": "The uniqueness chain: a b equals e times a b, which equals c b times a b, then c times b a b, then c times b a times b, and finally c e b, which is c b, which is e."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1240,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12845,15 +12816,14 @@
         "spoken": "The order of a subgroup always divides the order of the finite group that contains it, so a group with fifteen elements can have subgroups of one, three, five or fifteen elements and no others.",
         "equations": [
           {
-            "alt": "The six permutations of three letters split into three disjoint pairs, the subgroup fixing one letter, the pair consisting of the transposition swapping one and three together with the three-cycle, and the pair consisting of the other transposition together with the other three-cycle.",
-            "note": "the left coset decomposition of the symmetric group on three letters"
+            "alt": "The left-coset partition of S three: the set e and the transposition one two, together with the coset one three and one two three, together with the coset two three and one three two."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1137,
+        "word_count": 1187,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -12954,15 +12924,14 @@
         "spoken": "Every group is isomorphic to a group of permutations of some set, because each element can be read as the rearrangement that multiplies every element of the group on the left.",
         "equations": [
           {
-            "alt": "The four left translations of the integers modulo four are the identity, the four-cycle, the double transposition and the reversed four-cycle.",
-            "note": "the left regular representation of the cyclic group of order four"
+            "alt": "The four left multiplications in the cyclic group of order four: L zero is the identity, L one is the cycle zero one two three, L two swaps zero with two and one with three, L three is the cycle zero three two one."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1023,
+        "word_count": 1129,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13060,15 +13029,14 @@
         "spoken": "For a finite group acting on a set, the order of the group equals the number of places a chosen point can be moved to, multiplied by the number of group elements that leave that point where it is.",
         "equations": [
           {
-            "alt": "Twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight, the five ways the twenty-four rotations of a cube split into an orbit size and a stabiliser size.",
-            "note": "five actions of the cube's rotation group"
+            "alt": "The worked orbit-stabiliser count: twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1063,
+        "word_count": 1116,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13169,15 +13137,14 @@
         "spoken": "The order of a finite group equals the size of its centre plus a sum of indices, one index for each conjugacy class containing more than one element.",
         "equations": [
           {
-            "alt": "The size of the centre is congruent to the order of the group modulo p, so for a group whose order is a power of p the centre has size divisible by p.",
-            "note": "the congruence that drives the p-group argument"
+            "alt": "The congruence from the class equation: the size of the centre of G is congruent to the size of G, which is congruent to zero modulo p."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1057,
+        "word_count": 1161,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13275,15 +13242,14 @@
         "spoken": "If a prime power divides the order of a finite group exactly, the group contains a subgroup of that order, all such subgroups are conjugate, and their number is congruent to one modulo the prime and divides the remaining factor.",
         "equations": [
           {
-            "alt": "The number of Sylow p-subgroups is congruent to one modulo p and divides m, the part of the group order coprime to p.",
-            "note": "the two arithmetic constraints of the third Sylow theorem"
+            "alt": "The Sylow count conditions: n sub p is congruent to one modulo p, and n sub p divides m."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1054,
+        "word_count": 1138,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13396,27 +13362,23 @@
         "spoken": "The quotient of a group by the kernel of a homomorphism is isomorphic to the image of that homomorphism, so the group modulo everything the map forgets is exactly what the map sees.",
         "equations": [
           {
-            "alt": "The kernel of phi is the set of elements g of G whose image under phi is the identity of H.",
-            "note": "defines the kernel"
+            "alt": "The kernel of phi: the set of group elements g with phi of g equal to the identity of H."
           },
           {
-            "alt": "Phi of g prime equals phi of g times phi of k, which equals phi of g, when g prime is g times an element k of the kernel.",
-            "note": "shows the map is constant on each coset of the kernel"
+            "alt": "The coset independence check: phi of g prime equals phi of g times phi of k, which equals phi of g."
           },
           {
-            "alt": "Phi of t equals e to the power two pi i t, a map from the real line onto the unit circle.",
-            "note": "the exponential map used in the demonstration"
+            "alt": "The example homomorphism from the real line to the circle: phi of t equals e to the two pi i t."
           },
           {
-            "alt": "e to the power two pi i times two point seven equals e to the power two pi i times zero point seven, because the two inputs differ by the integer two.",
-            "note": "numerical check that two numbers in the same coset have the same image"
+            "alt": "The worked wrap-around: e to the two pi i times two point seven equals e to the two pi i times zero point seven plus two, which equals e to the two pi i times zero point seven."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1247,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13522,23 +13484,20 @@
         "spoken": "G modulo N is the group whose elements are the cosets of the normal subgroup N, added or multiplied by operating on representatives.",
         "equations": [
           {
-            "alt": "The product of the coset g N with the coset k N is the coset of the product g k.",
-            "note": "defines the operation on cosets"
+            "alt": "The product rule for cosets: g N times k N equals g k N."
           },
           {
-            "alt": "g times n one times k times n two equals g k times k inverse times n one times k, times n two.",
-            "note": "the calculation that shows where normality is needed"
+            "alt": "The well-definedness check: g n one times k n two equals g k times k inverse n one k times n two, which lies in the coset g k N."
           },
           {
-            "alt": "The left cosets of the two-element subgroup are the subgroup itself, the pair containing the transposition swapping one and three together with the three-cycle, and the pair containing the other transposition together with the other three-cycle.",
-            "note": "the left coset decomposition of the symmetric group on three letters by a non-normal subgroup"
+            "alt": "The worked example with H equal to e and the transposition one two: the coset one three H is one three and one two three; the coset two three H is two three and one three two."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1141,
+        "word_count": 1244,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13644,27 +13603,23 @@
         "spoken": "A ring is a set with an addition making it an abelian group and an associative multiplication distributing over that addition, and an ideal is a subset closed under addition and under multiplication by any element of the ring.",
         "equations": [
           {
-            "alt": "For every r in R and every i in I, the products r i and i r both lie in I.",
-            "note": "the two absorption conditions defining a two-sided ideal"
+            "alt": "The absorption property: r times I is contained in I, and I times r is contained in I."
           },
           {
-            "alt": "The product of the cosets a plus I and b plus I expands to a b plus a I plus I b plus I.",
-            "note": "the expansion that shows both absorption conditions are needed"
+            "alt": "The quotient-ring product: a plus I times b plus I equals a b plus a I plus I b plus I."
           },
           {
-            "alt": "A is the matrix with rows one zero and zero zero; B is the matrix with rows one one and zero one.",
-            "note": "the two matrices used to show that a left ideal need not be two-sided"
+            "alt": "The two example matrices: A with first row one, zero and second row zero, zero; B with first row one, one and second row zero, one."
           },
           {
-            "alt": "Six equals two times three, and also equals one plus the square root of minus five times one minus the square root of minus five.",
-            "note": "the two factorisations of six in the ring of integers adjoined the square root of minus five"
+            "alt": "The non-unique factorisation: six equals two times three, and also equals one plus square root of minus five times one minus square root of minus five."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1325,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13771,23 +13726,20 @@
         "spoken": "The Galois field with p to the n elements is the unique field of that size, built by adjoining a root of an irreducible polynomial of degree n to the integers modulo p.",
         "equations": [
           {
-            "alt": "In characteristic p, the p-th power of a sum equals the sum of the p-th powers.",
-            "note": "the Frobenius identity"
+            "alt": "The freshman's dream: a plus b, all to the p, equals a to the p plus b to the p."
           },
           {
-            "alt": "Omega squared equals omega plus one, the relation that defines multiplication in the field with four elements.",
-            "note": "the defining relation of the field with four elements"
+            "alt": "The relation in the four-element field: omega squared equals omega plus one."
           },
           {
-            "alt": "x to the fourth minus x equals x times x plus one times x squared plus x plus one, over the field with two elements.",
-            "note": "the factorisation whose roots are exactly the four elements of the field with four elements"
+            "alt": "The factorisation over the two-element field: x to the fourth minus x equals x times x plus one times x squared plus x plus one."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1288,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -13897,19 +13849,17 @@
         "spoken": "Every finite abelian group is a direct product of cyclic groups whose orders are powers of primes, and the collection of those prime powers is determined uniquely by the group.",
         "equations": [
           {
-            "alt": "G is isomorphic to the direct product of cyclic groups of orders n one up to n k, where each n i is a power of a prime.",
-            "note": "the decomposition asserted by the theorem"
+            "alt": "The decomposition: G is isomorphic to the direct product of cyclic groups of orders n one, n two, and so on up to n k."
           },
           {
-            "alt": "Three hundred and sixty equals two cubed times three squared times five.",
-            "note": "the factorisation used to count the abelian groups of that order"
+            "alt": "The worked prime factorisation: three hundred and sixty equals two cubed times three squared times five."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1119,
+        "word_count": 1294,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14023,19 +13973,17 @@
         "spoken": "Galois theory assigns to a field extension the group of automorphisms fixing the base field, and for a finite Galois extension the intermediate fields correspond one to one with the subgroups of that group.",
         "equations": [
           {
-            "alt": "The order of the Galois group of a finite Galois extension equals the degree of the extension.",
-            "note": "the counting identity that makes the correspondence possible"
+            "alt": "The degree equality: the size of the Galois group of L over K equals the degree of the extension L over K."
           },
           {
-            "alt": "x cubed minus two equals x minus the cube root of two, times x minus omega times the cube root of two, times x minus omega squared times the cube root of two.",
-            "note": "the factorisation of the cubic used in the demonstration"
+            "alt": "The three conjugate roots: cube root of two, omega times cube root of two, and omega squared times cube root of two."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1282,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14161,7 +14109,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1237,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14295,7 +14243,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1146,
+        "word_count": 1260,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14419,7 +14367,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1291,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14522,7 +14470,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1013,
+        "word_count": 1030,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14625,15 +14573,14 @@
         "spoken": "The Euler characteristic equals the number of vertices minus the number of edges plus the number of faces of a decomposition.",
         "equations": [
           {
-            "alt": "Chi of the connected sum of M and N equals chi of M plus chi of N minus two.",
-            "note": "the connected sum rule used in the worked example"
+            "alt": "The connect-sum formula: the Euler characteristic of M connected sum N equals chi of M plus chi of N minus two."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1189,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14741,23 +14688,20 @@
         "spoken": "The Gaussian curvature of a surface can be determined entirely from measurements of distance and angle made within the surface itself.",
         "equations": [
           {
-            "alt": "The area of a small geodesic disc equals pi times the square of its radius, multiplied by one minus the curvature times the square of the radius divided by twelve.",
-            "note": "the area test for curvature, to leading order"
+            "alt": "The small-disc area: A equals pi r squared times one minus K r squared over twelve."
           },
           {
-            "alt": "The metric of a surface of revolution equals the square of the arc length element plus the square of the radius of the circle of latitude times the square of the angle element.",
-            "note": "the metric used in the worked example"
+            "alt": "The line element of the surface of revolution: d s squared plus r of s squared times d theta squared."
           },
           {
-            "alt": "The Gaussian curvature equals minus one over the radius of latitude, multiplied by the second derivative of that radius with respect to arc length.",
-            "note": "the curvature formula for a surface of revolution"
+            "alt": "The curvature formula: K equals minus one over r times the second derivative of r with respect to s."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1144,
+        "word_count": 1221,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14872,19 +14816,17 @@
         "spoken": "The total of Gaussian curvature over a surface, plus the turning of its boundary measured within the surface, equals two pi times the Euler characteristic.",
         "equations": [
           {
-            "alt": "The integral of Gaussian curvature over the surface equals two pi times the Euler characteristic minus the sum of the angle defects at the vertices.",
-            "note": "the defect identity derived from a triangulation"
+            "alt": "The Gauss-Bonnet equality: the integral of the Gaussian curvature over the surface equals two pi times the Euler characteristic, minus the sum of the angle defects."
           },
           {
-            "alt": "The area of a geodesic triangle equals the square of the sphere’s radius multiplied by the amount by which its three angles exceed pi.",
-            "note": "the spherical triangle formula used in the worked example"
+            "alt": "The triangle-area form: the area A equals R squared times alpha plus beta plus gamma minus pi."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1157,
+        "word_count": 1244,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -14989,15 +14931,14 @@
         "spoken": "Every simple closed curve in the plane divides the plane into exactly two regions, one bounded and one unbounded, with the curve as their shared boundary.",
         "equations": [
           {
-            "alt": "The winding number of the curve about the point p equals one over two pi times the integral along the curve of the change in the argument of z minus p.",
-            "note": "the winding number integral used in the worked example"
+            "alt": "The winding number: n of gamma at p equals one over two pi times the contour integral around gamma of the differential of the argument of z minus p."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1151,
+        "word_count": 1193,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15100,15 +15041,14 @@
         "spoken": "Every continuous map of a closed ball into itself has at least one point that the map leaves exactly where it was.",
         "equations": [
           {
-            "alt": "The retraction point equals x plus t times the displacement from f of x to x, where t is the positive number that puts the result on the boundary sphere.",
-            "note": "the retraction formula used in the worked example"
+            "alt": "The retraction construction: r of x equals x plus t times d, with t greater than zero chosen so that the absolute value of r of x equals one."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1132,
+        "word_count": 1228,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15218,15 +15158,14 @@
         "spoken": "Every continuous map from a sphere to a space of one lower dimension takes the same value at some pair of opposite points.",
         "equations": [
           {
-            "alt": "The auxiliary function g at an angle equals the value of f there minus the value of f half a turn away, and it changes sign when the angle is shifted by half a turn.",
-            "note": "the odd function used to prove the one-dimensional case"
+            "alt": "The antipodal helper: g of theta equals f of theta minus f of theta plus pi, so g of theta plus pi equals minus g of theta."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1135,
+        "word_count": 1214,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15341,7 +15280,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1089,
+        "word_count": 1169,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15460,7 +15399,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1212,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15570,7 +15509,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1115,
+        "word_count": 1215,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15684,7 +15623,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1119,
+        "word_count": 1223,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15798,7 +15737,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1123,
+        "word_count": 1279,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -15906,7 +15845,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1097,
+        "word_count": 1236,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16014,7 +15953,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1070,
+        "word_count": 1175,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16131,7 +16070,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1151,
+        "word_count": 1229,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16248,7 +16187,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1191,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16361,7 +16300,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1281,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16474,7 +16413,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1138,
+        "word_count": 1198,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16596,7 +16535,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 912,
+        "word_count": 961,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16710,7 +16649,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1065,
+        "word_count": 1118,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16828,7 +16767,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1124,
+        "word_count": 1227,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -16934,7 +16873,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1051,
+        "word_count": 1161,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17041,7 +16980,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1082,
+        "word_count": 1162,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17154,7 +17093,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1090,
+        "word_count": 1179,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17268,7 +17207,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1124,
+        "word_count": 1190,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17382,7 +17321,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1230,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17489,7 +17428,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1293,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17597,7 +17536,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1127,
+        "word_count": 1214,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17711,7 +17650,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1109,
+        "word_count": 1263,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17802,12 +17741,6 @@
       "status": "editorial-review",
       "accessibility": {
         "spoken": "Beta hat equals A transpose A, inverse, times A transpose y: the coefficients for which the fitted values form the closest point of the model's column space to the observed vector y.",
-        "equations": [
-          {
-            "alt": "The normal equations: A transpose A beta equals A transpose y, which state that the residual is perpendicular to every column of A.",
-            "note": "the same requirement as a linear system"
-          }
-        ],
         "status": "auto"
       },
       "editorial": {
@@ -17915,7 +17848,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1290,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18038,7 +17971,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1308,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18167,7 +18100,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1114,
+        "word_count": 1231,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18282,7 +18215,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1261,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18389,7 +18322,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1261,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18507,7 +18440,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1291,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18626,7 +18559,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1252,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18745,7 +18678,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1146,
+        "word_count": 1242,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18856,7 +18789,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1098,
+        "word_count": 1197,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18970,7 +18903,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1274,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19063,12 +18996,6 @@
       "status": "editorial-review",
       "accessibility": {
         "spoken": "The minimum Hamming distance d of a code satisfies d at least two t plus one exactly when the code corrects t errors: the balls of radius t around distinct codewords are then disjoint, so a word damaged in at most t places sits nearer its own codeword than any other.",
-        "equations": [
-          {
-            "alt": "The codeword zero one one zero zero one one, followed by the three parity sums and their interpretation as the address of the damaged position.",
-            "note": "the worked encode–damage–recover sequence"
-          }
-        ],
         "status": "auto"
       },
       "editorial": {
@@ -19183,7 +19110,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1310,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19296,7 +19223,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1144,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19391,7 +19318,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 953,
+        "word_count": 950,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19495,7 +19422,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1147,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19605,7 +19532,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1135,
+        "word_count": 1162,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19724,7 +19651,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1228,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19840,7 +19767,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1131,
+        "word_count": 1178,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -19957,7 +19884,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1199,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20073,7 +20000,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1290,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20205,7 +20132,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1303,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20344,7 +20271,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1146,
+        "word_count": 1275,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20469,7 +20396,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1316,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20587,7 +20514,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1253,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20719,7 +20646,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1154,
+        "word_count": 1311,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20835,7 +20762,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1207,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -20949,7 +20876,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1245,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21075,7 +21002,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1143,
+        "word_count": 1237,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21198,7 +21125,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1136,
+        "word_count": 1251,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21311,7 +21238,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1132,
+        "word_count": 1252,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21431,7 +21358,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1200,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21549,7 +21476,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1279,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21657,7 +21584,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1245,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21769,7 +21696,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1075,
+        "word_count": 1166,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -21889,7 +21816,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1258,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22005,7 +21932,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1209,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22134,7 +22061,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1252,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22245,27 +22172,23 @@
         "spoken": "T squared is proportional to a cubed, so the square of an orbit’s period grows in proportion to the cube of its semi-major axis.",
         "equations": [
           {
-            "alt": "The gravitational force on a planet of mass m at distance r, G M m over r squared, equals the centripetal force m v squared over r.",
-            "note": "force balance for a circular orbit"
+            "alt": "The circular-orbit balance: G M m over r squared equals m v squared over r."
           },
           {
-            "alt": "The period equals two pi r divided by v, which equals two pi times the square root of r cubed divided by G M.",
-            "note": "period of a circular orbit"
+            "alt": "The period formula: T equals two pi r over v, which equals two pi times the square root of r cubed over G M."
           },
           {
-            "alt": "T squared over a cubed for the Earth equals three point one five six times ten to the seventh, squared, divided by one point four nine six times ten to the eleventh, cubed, which equals two point nine seven times ten to the minus nineteenth seconds squared per cubic metre.",
-            "note": "numerical check in SI units"
+            "alt": "The Earth check: T squared over a cubed equals three point one five six times ten to the seventh, squared, over one point four nine six times ten to the eleventh, cubed, which is two point nine seven times ten to the minus nineteen seconds squared per metre cubed."
           },
           {
-            "alt": "T squared equals four pi squared a cubed divided by G times the sum of M and m.",
-            "note": "the two-body form with the mass sum"
+            "alt": "The two-body refinement: T squared equals four pi squared a cubed over G times M plus m."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1139,
+        "word_count": 1191,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -22405,12 +22328,10 @@
         "spoken": "In an isolated system the total energy stays constant, though it may pass between motion, heat, chemical binding and field energy.",
         "equations": [
           {
-            "alt": "The mass times the velocity times the acceleration equals the force at that position times the velocity.",
-            "note": "Newton’s second law multiplied by velocity"
+            "alt": "The one-line derivation: m x-dot x-double-dot equals F of x times x-dot."
           },
           {
-            "alt": "One half m x-dot squared minus one half m x-dot-nought squared equals the integral of the force from x-nought to x.",
-            "note": "the work-energy integral along the path"
+            "alt": "The integrated form: one half m x-dot squared minus one half m x-dot-zero squared equals the integral from x-zero to x of F of s d s."
           }
         ],
         "status": "auto"
@@ -22546,12 +22467,10 @@
         "spoken": "The vector sum of the momenta of all the parts of an isolated system stays constant.",
         "equations": [
           {
-            "alt": "The rate of change of the first momentum equals the force of body two on body one, and the rate of change of the second momentum equals the force of body one on body two, which is its negative.",
-            "note": "the third law applied to two bodies"
+            "alt": "The pair of third laws: the derivative of p one is the force F two one, and the derivative of p two is F one two, equal to minus F two one."
           },
           {
-            "alt": "The total momentum equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which equals one point two zero minus zero point six zero, or plus zero point six zero kilogram metres per second.",
-            "note": "the puck collision in SI units"
+            "alt": "The worked momentum: P equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which is one point two zero minus zero point six zero, giving plus zero point six zero kilogram metres per second."
           }
         ],
         "status": "auto"
@@ -23332,39 +23251,20 @@
         "spoken": "Four local laws couple the electric and magnetic fields to charge and current; together they imply that light is an electromagnetic wave travelling at a speed fixed by two laboratory constants.",
         "equations": [
           {
-            "alt": "The divergence of the electric field equals the charge density divided by the vacuum permittivity, so electric field lines begin and end on charge.",
-            "note": "Gauss's law, the first of the four displayed equations"
+            "alt": "The two dynamical Maxwell equations: the time derivative of E equals one over mu-zero epsilon-zero times the curl of B minus J over epsilon-zero, and the time derivative of B equals minus the curl of E."
           },
           {
-            "alt": "The divergence of the magnetic field is zero, so magnetic field lines have no ends and no magnetic charge exists.",
-            "note": "the no-magnetic-monopoles law, the second of the four displayed equations"
+            "alt": "The double-curl identity: curl of curl of E equals minus the time derivative of the curl of B, which is minus mu-zero epsilon-zero times the second time derivative of E."
           },
           {
-            "alt": "The curl of the electric field equals minus the rate of change of the magnetic field, so a changing magnetic field circulates the electric field.",
-            "note": "Faraday's law, the third of the four displayed equations"
-          },
-          {
-            "alt": "The curl of the magnetic field equals the vacuum permeability times the current density plus the vacuum permeability times the vacuum permittivity times the rate of change of the electric field.",
-            "note": "the Ampère–Maxwell law, the fourth of the four displayed equations"
-          },
-          {
-            "alt": "The rate of change of the electric field equals c squared times the curl of the magnetic field minus the current density divided by epsilon-zero, and the rate of change of the magnetic field equals minus the curl of the electric field.",
-            "note": "the two curl equations written as a first-order system"
-          },
-          {
-            "alt": "The curl of the curl of the electric field equals minus the time derivative of the curl of the magnetic field, which equals minus mu-zero epsilon-zero times the second time derivative of the electric field.",
-            "note": "first step of the wave-equation derivation"
-          },
-          {
-            "alt": "Del squared of the electric field equals mu-zero epsilon-zero times the second time derivative of the electric field.",
-            "note": "the resulting vacuum wave equation"
+            "alt": "The wave equation: the Laplacian of E equals mu-zero epsilon-zero times the second time derivative of E."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1299,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23474,12 +23374,10 @@
         "spoken": "The flux of the electric field through any closed surface equals the net charge enclosed by that surface divided by the vacuum permittivity.",
         "equations": [
           {
-            "alt": "The flux through a sphere of radius r equals Q divided by four pi epsilon-zero r squared, multiplied by four pi r squared, which equals Q divided by epsilon-zero.",
-            "note": "flux through a sphere centred on a point charge"
+            "alt": "The worked field: E equals Q over four pi epsilon-zero r squared, which is eight point nine nine times ten to the fifth newtons per coulomb."
           },
           {
-            "alt": "The flux through one of the three far faces of a cube with a charge at a corner is Q divided by twenty-four epsilon-zero, which is four point seven times ten to the third newton metre squared per coulomb.",
-            "note": "corner-of-a-cube worked example"
+            "alt": "The cube-symmetry flux: the flux through one face equals Q over twenty-four epsilon-zero, about four point seven times ten cubed newton metres squared per coulomb."
           }
         ],
         "status": "auto"
@@ -23599,16 +23497,13 @@
         "spoken": "The circulation of the electric field around a closed loop equals minus the rate at which the magnetic flux through the loop changes.",
         "equations": [
           {
-            "alt": "The electromotive force equals minus the rate of change of magnetic flux, which equals minus B times ell times v, which is minus zero point three zero volts.",
-            "note": "flux rule applied to a rod sliding on rails"
+            "alt": "The worked emf: the induced emf equals minus d Phi B over d t, equal to minus B times length times v, which is minus zero point five zero times zero point two zero times three point zero, giving minus zero point three zero volts."
           },
           {
-            "alt": "The current equals the magnitude of the electromotive force divided by the resistance, which is two point zero amperes, and the magnetic force on the rod is B times that current times ell, which is zero point two zero newtons.",
-            "note": "current and force in the sliding-rod example"
+            "alt": "The induced current and force: the current is zero point three zero over zero point one five, which is two point zero amperes, and the magnetic force is B times I times length, zero point five zero times two point zero times zero point two zero, giving zero point two zero newtons."
           },
           {
-            "alt": "The mechanical power supplied, force times speed, equals zero point six zero watts, which equals the current squared times the resistance.",
-            "note": "energy balance in the sliding-rod example"
+            "alt": "The energy balance: the mechanical power F v equals zero point two zero times three point zero, which is zero point six zero watts, and the heating I squared R equals two point zero squared times zero point one five, also zero point six zero watts."
           }
         ],
         "status": "auto"
@@ -23728,19 +23623,17 @@
         "spoken": "The force on a charge equals the charge multiplied by the electric field plus the cross product of its velocity with the magnetic field.",
         "equations": [
           {
-            "alt": "The magnitude of the magnetic force, q v B, equals m v squared divided by r, so the radius r equals m v divided by q B; for a proton at one million metres per second in one tesla this is one point zero four times ten to the minus two metres.",
-            "note": "circular motion in a uniform magnetic field, with the worked value"
+            "alt": "The radius calculation: q v B equals m v squared over r, so r equals m v over q B, which with the proton numbers is one point zero four times ten to the minus two metres."
           },
           {
-            "alt": "The period equals two pi m divided by q B, which is six point five six times ten to the minus eight seconds.",
-            "note": "cyclotron period for the same proton"
+            "alt": "The period calculation: T equals two pi m over q B, which with the proton numbers is six point five six times ten to the minus eight seconds."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1094,
+        "word_count": 1195,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23845,23 +23738,20 @@
         "spoken": "The pressure plus one half the density times the speed squared plus the density times the gravitational acceleration times the height equals a constant along a streamline.",
         "equations": [
           {
-            "alt": "Density times speed times the rate of change of speed along the streamline equals minus the rate of change of pressure minus density times gravity times the rate of change of height.",
-            "note": "Euler’s equation along a streamline, before integration"
+            "alt": "The differential form along a streamline: rho v times d v over d s equals minus d p over d s minus rho g times d h over d s."
           },
           {
-            "alt": "The pressure at one point plus one half rho v-one squared plus rho g h-one equals the same three terms at a second point.",
-            "note": "Bernoulli equation between two points on a streamline"
+            "alt": "Bernoulli's equality between two points: p one plus one half rho v one squared plus rho g h one equals p two plus one half rho v two squared plus rho g h two."
           },
           {
-            "alt": "The speed at the narrow section is the area ratio twelve over four times one point two, which is three point six metres per second, and the pressure drop is one half times nine hundred and ninety-eight times the difference of the squared speeds, which is five point seven kilopascals.",
-            "note": "Venturi example"
+            "alt": "The worked flow: v two equals the area ratio A one over A two times v one, which is three point six metres per second, and the pressure drop is five point seven kilopascals."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1136,
+        "word_count": 1207,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -23966,23 +23856,20 @@
         "spoken": "The Reynolds number equals the density times the flow speed times the characteristic length, divided by the dynamic viscosity of the fluid.",
         "equations": [
           {
-            "alt": "The ratio of density times speed squared divided by length to viscosity times speed divided by length squared equals density times speed times length divided by viscosity.",
-            "note": "ratio of the inertial and viscous terms in the momentum equation"
+            "alt": "The ratio defining the Reynolds number: inertia rho U squared over L, divided by viscosity mu U over L squared, equals rho U L over mu."
           },
           {
-            "alt": "The Reynolds number for a bacterium two micrometres long moving at thirty micrometres per second in water is six point zero times ten to the minus five.",
-            "note": "low-Reynolds-number example"
+            "alt": "The microorganism check: Re equals one thousand times three point zero times ten to the minus five times two point zero times ten to the minus six, all over one point zero times ten to the minus three, which is six point zero times ten to the minus five."
           },
           {
-            "alt": "The Reynolds number for water at half a metre per second in a pipe of twenty millimetres diameter is one point zero times ten to the fourth.",
-            "note": "pipe-flow example"
+            "alt": "The water-pipe check: Re equals nine hundred and ninety-eight times zero point five zero times zero point zero two zero, over one point zero times ten to the minus three, which is one point zero times ten to the fourth."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1087,
+        "word_count": 1189,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24705,7 +24592,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1151,
+        "word_count": 1227,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24821,7 +24708,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1090,
+        "word_count": 1235,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -24949,7 +24836,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1274,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25076,7 +24963,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1132,
+        "word_count": 1272,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25202,7 +25089,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1208,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25333,7 +25220,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1270,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25457,7 +25344,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1105,
+        "word_count": 1251,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25574,7 +25461,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1144,
+        "word_count": 1239,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25711,7 +25598,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1109,
+        "word_count": 1263,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25845,7 +25732,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1058,
+        "word_count": 1241,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -25980,7 +25867,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1137,
+        "word_count": 1326,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26095,7 +25982,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1277,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26208,7 +26095,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1082,
+        "word_count": 1183,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26341,7 +26228,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1099,
+        "word_count": 1278,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26456,7 +26343,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1016,
+        "word_count": 1135,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26570,7 +26457,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 976,
+        "word_count": 1095,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26689,7 +26576,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1055,
+        "word_count": 1159,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26811,7 +26698,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1142,
+        "word_count": 1300,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -26928,7 +26815,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1229,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27049,7 +26936,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1214,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27441,7 +27328,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1281,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27563,7 +27450,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 928,
+        "word_count": 961,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27680,7 +27567,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1148,
+        "word_count": 1298,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27812,7 +27699,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1033,
+        "word_count": 1172,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -27952,7 +27839,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1057,
+        "word_count": 1181,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28079,7 +27966,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1150,
+        "word_count": 1228,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28202,7 +28089,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1026,
+        "word_count": 1090,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28319,7 +28206,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1104,
+        "word_count": 1184,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28440,7 +28327,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1063,
+        "word_count": 1166,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28561,7 +28448,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1018,
+        "word_count": 1181,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28687,7 +28574,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1074,
+        "word_count": 1137,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28830,7 +28717,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1071,
+        "word_count": 1202,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -28970,7 +28857,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1153,
+        "word_count": 1241,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29098,7 +28985,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1221,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29219,7 +29106,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1152,
+        "word_count": 1217,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29339,7 +29226,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1078,
+        "word_count": 1161,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29458,7 +29345,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1108,
+        "word_count": 1229,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29557,19 +29444,17 @@
         "spoken": "A profile of strategies is a Nash equilibrium when, for every player, no alternative strategy available to that player yields a higher payoff once the choices of all the other players are held fixed.",
         "equations": [
           {
-            "alt": "For every player i and every alternative strategy s i prime, the payoff to i from the profile s is at least the payoff from the profile in which i alone switches to s i prime, with everyone else unchanged.",
-            "note": "the equilibrium condition written with explicit quantifiers"
+            "alt": "The equilibrium condition: u i of s is at least u i of s-minus-i with s i prime substituted, for every deviation s i prime."
           },
           {
-            "alt": "A two by two payoff matrix with rows Stag and Hare and columns for the opponent’s Stag and Hare; the entries are four, zero, three, three.",
-            "note": "the row player’s payoffs in the worked example"
+            "alt": "The payoff matrix: top-left four, top-right zero, bottom-left three, bottom-right three."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1147,
+        "word_count": 1171,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29678,19 +29563,17 @@
         "spoken": "The rate at which the option value changes with time, plus half the variance times the square of the stock price times the curvature of value in price, plus the risk-free rate times price times the slope, minus the risk-free rate times the value, equals zero.",
         "equations": [
           {
-            "alt": "The hedged portfolio equals the option value minus delta times the stock price, and its change over an instant equals the time derivative of value plus half sigma squared times price squared times the second price derivative, multiplied by the time step.",
-            "note": "the delta-hedged portfolio and its instantaneous change"
+            "alt": "The hedged portfolio: Pi equals V minus V S times S, and its change is the time derivative of V plus one half sigma squared S squared times the second derivative of V, all times d t."
           },
           {
-            "alt": "The call value equals the stock price times the normal distribution function of d one, minus the strike discounted at the risk-free rate times the same function of d two, where d one is the log of price over strike plus the rate plus half the variance, all divided by sigma times the root of the time remaining.",
-            "note": "the closed-form European call price"
+            "alt": "The Black-Scholes price: V equals S times Phi of d one minus K e to the minus r times T minus t, times Phi of d two, where d one is the log of S over K plus r plus one half sigma squared, times T minus t, all over sigma times the square root of T minus t."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1149,
+        "word_count": 1267,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29798,19 +29681,17 @@
         "spoken": "The entropy of any region of space is at most Boltzmann’s constant times the area of its boundary divided by four times the square of the Planck length, so a region holds at most about one bit for every four Planck areas.",
         "equations": [
           {
-            "alt": "Entropy is at most Boltzmann’s constant times the boundary area divided by four times the Planck length squared.",
-            "note": "the bound as an inequality"
+            "alt": "The holographic bound: the entropy S is at most k B times the area A, over four times the Planck length squared."
           },
           {
-            "alt": "Entropy over Boltzmann’s constant equals the area over four Planck areas, which also equals four pi times Newton’s constant times the mass squared, divided by h bar times the speed of light.",
-            "note": "the black-hole case and its mass dependence"
+            "alt": "The saturation equality: S over k B equals A over four Planck lengths squared, which equals four pi r s squared c cubed over four h-bar G, equal to four pi G M squared over h-bar c."
           }
         ],
         "status": "auto"
       },
       "editorial": {
         "imported": false,
-        "word_count": 1145,
+        "word_count": 1276,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29927,7 +29808,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 1178,
+        "word_count": 1239,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -29964,7 +29845,7 @@
   "stats": {
     "entries": 256,
     "parts": 16,
-    "words": 286350,
+    "words": 309361,
     "by_kind": {
       "mixed": 19,
       "math": 237
