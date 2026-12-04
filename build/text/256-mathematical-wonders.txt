@@ -39297,9 +39297,6 @@ SOURCES
 - Cramer, Gabriel, Introduction à l'analyse des lignes courbes algébriques,
     1750.
 
-- Cramer, Gabriel, Introduction à l'analyse des lignes courbes algébriques,
-    1750.
-
 - Cramér, Harald, Mathematical Methods of Statistics, 1946.
 
 - Cramér, Harald, Sur un nouveau théorème-limite de la théorie des

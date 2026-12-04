@@ -38928,7 +38928,6 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cover, Thomas M.; Thomas, Joy A., *Elements of Information Theory*, 2006.
 - Cowan, Clyde L.; Reines, Frederick; Harrison, Francis B.; Kruse, Herald W.; McGuire, Austin D., *Detection of the free neutrino: a confirmation*, 1956.
 - Cramer, Gabriel, *Introduction à l'analyse des lignes courbes algébriques*, 1750.
-- Cramer, Gabriel, *Introduction à l'analyse des lignes courbes algébriques*, 1750.
 - Cramér, Harald, *Mathematical Methods of Statistics*, 1946.
 - Cramér, Harald, *Sur un nouveau théorème-limite de la théorie des probabilités*, 1938.
 - Crandall, Richard; Pomerance, Carl, *Prime Numbers: A Computational Perspective*, 2005.
