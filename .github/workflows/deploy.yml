@@ -1,8 +1,9 @@
 # Publish the site and the single-file app to Cloudflare Pages (japer.tools).
-# Dormant since 2026-12-04: japer.tools is unregistered, and book.yaml points
-# at the documented home https://ericmourant.xyz/mw (docs/03-publishing.md
-# 12). Re-enable after the author registers the domain and creates the CF
-# project and secrets; the base_url and app_url in book.yaml must move with it.
+# Dormant since 2026-12-04. book.yaml's app_url now points at
+# https://www.japer.tools/mw.html (the apex domain has no usable record; the
+# author hosts the live site outside this workflow). Re-enable after the
+# author creates the CF project and secrets; base_url must move with app_url
+# when the canonical address changes.
 
 name: deploy
 

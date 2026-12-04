@@ -231,6 +231,13 @@ Before submitting anywhere:
   a dedicated domain is wanted later, register it and change `base_url` and
   `app_url` in `book.yaml` — one field each — then rebuild the web site, the
   QR codes and the citation export.
+- **Decision recorded 2026-12-04 (later the same day):** the author
+  registered `japer.tools` and deployed the site at `www.japer.tools` (the
+  apex has no usable record and does not resolve; the single-file edition
+  serves at `https://www.japer.tools/mw.html`). `app_url` therefore carries
+  the `www` form, and every printed QR code addresses
+  `https://www.japer.tools/mw.html?w=NNN`. `base_url` stays
+  `https://ericmourant.xyz/mw` until a decision moves the canonical address.
 - **Deployment is pending.** The domain resolves and is owned; the built site
   (`build/html/`, including `mw.html`) is uploaded as a release step on the
   author's own infrastructure, not as part of `make all`.

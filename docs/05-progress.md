@@ -147,6 +147,13 @@ Fixes applied against `docs/critique-deepseek-4-pro.md`, finding by finding:
   December commit was reverted. Web, QR codes and citations regenerated from
   the new address. Uploading the built site (including `mw.html`) remains a
   release step on the author's own infrastructure.
+- **H1 revisited (2026-12-04, afternoon):** the author registered `japer.tools`
+  and deployed the single-file edition at `https://www.japer.tools/mw.html`
+  (the apex does not resolve, so the `www` form is mandatory). `app_url`
+  moved accordingly; all 256 QR codes regenerated and verified — every code
+  decodes to `https://www.japer.tools/mw.html?w=NNN` at 300 dpi (256 of 256,
+  no foreign payloads). Book PDFs, art editions and posters rebuilt from the
+  new codes. `base_url` still names `ericmourant.xyz/mw`.
 - **H2 (Cramer's rule missing):** the rule is named and stated, with its 1750
   attribution and key (cramer1750), in 100's connections section;
   `selection-swaps.md` now says what exists.

@@ -2,7 +2,7 @@
 
 The printed mark carries the single-file edition's address and one parameter::
 
-    https://ericmourant.xyz/mw/mw.html?w=067
+    https://www.japer.tools/mw.html?w=067
 
 Nothing else.  The generator takes values — an id, a base address, a folder —
 and derives what it writes; no caller passes a path it could have computed.
@@ -16,7 +16,7 @@ proof sheet.
 The size is a consequence of the address, not of taste; the real figures for
 the current address live in the generated manifest (build/qr/manifest.json)::
 
-    https://ericmourant.xyz/mw/mw.html?w=067
+    https://www.japer.tools/mw.html?w=067
     minimum box at 0.40 mm per module
     printed box in the book             20 mm
 """
@@ -28,7 +28,7 @@ from pathlib import Path
 
 import segno
 
-DEFAULT_BASE = "https://ericmourant.xyz/mw/mw.html"
+DEFAULT_BASE = "https://www.japer.tools/mw.html"
 LEVEL = "q"           # 25% recovery; pinned, never boosted
 BORDER = 4            # the ISO quiet zone, in modules
 PRINT_MM = 20.0       # the printed width, including the quiet zone
