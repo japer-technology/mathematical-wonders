@@ -4,7 +4,7 @@
   "name": "Max-flow/min-cut theorem",
   "identifier": "025",
   "description": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?",
-  "url": "https://japer.tools/wonders/025-max-flow-min-cut-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/025-max-flow-min-cut-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

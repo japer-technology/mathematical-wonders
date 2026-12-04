@@ -6,7 +6,7 @@
 <title>051 · Chain rule — 256 Mathematical Wonders</title>
 <meta name="description" content="A bicycle transmission is a chain of two multiplications. One turn of the pedals turns the rear wheel three times; one turn of the wheel carries the machine about 2.1 metres; so one turn of the pedals carries it 6.3 metres.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/051-chain-rule/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/051-chain-rule/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -81,7 +81,7 @@
 <p>Implicit differentiation and related rates apply the same rule to a relation rather than a formula. If <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><msup><mi>y</mi><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">x^{2}+y^{2}=25</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> moves at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math> centimetres a second, differentiating in time gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>x</mi><mover><mi>x</mi><mo accent="true">̇</mo></mover><mo>+</mo><mn>2</mn><mi>y</mi><mover><mi>y</mi><mo accent="true">̇</mo></mover><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">2x\dot x+2y\dot y=0</annotation></semantics></math>, so at <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">x=3</annotation></semantics></math> with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">y=4</annotation></semantics></math> the vertical rate is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>1.5</mn></mrow><annotation encoding="application/x-tex">-1.5</annotation></semantics></math> centimetres a second.</p>
 <p>The largest modern instance is automatic differentiation. Training a neural network computes the derivative of one scalar loss with respect to millions of parameters, and reverse-mode differentiation does it by applying the chain rule along the computation graph, one multiplication per edge. The cost stays a small multiple of the cost of evaluating the function, whatever the number of parameters. That economy belongs to the rule, not to the hardware.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/050/">050</a></strong> supplies the object the rule manipulates: the derivative as a limit of a difference quotient, which is what makes a product of two such limits meaningful. <strong><a href="/w/057/">057</a></strong> is the several-variable form, where the multipliers become matrices and the product becomes matrix multiplication. <strong><a href="/w/054/">054</a></strong> uses the rule to differentiate composite functions whose expansions are then collected, which is how the Taylor series of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sin(x^{2})</annotation></semantics></math> is computed from the series of the pieces.</p>
+<p><strong><a href="../../w/050/index.html">050</a></strong> supplies the object the rule manipulates: the derivative as a limit of a difference quotient, which is what makes a product of two such limits meaningful. <strong><a href="../../w/057/index.html">057</a></strong> is the several-variable form, where the multipliers become matrices and the product becomes matrix multiplication. <strong><a href="../../w/054/index.html">054</a></strong> uses the rule to differentiate composite functions whose expansions are then collected, which is how the Taylor series of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msup><mi>x</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\sin(x^{2})</annotation></semantics></math> is computed from the series of the pieces.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The chain rule is remembered as a formula in which fractions cancel. It is a theorem about approximations composing, and the difference shows exactly where the shorthand fails: when the inner derivative vanishes, there is no fraction left for the cancellation to act on.</p>
   </div>
@@ -111,22 +111,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/050/">050</a> · The derivative</li>
-      <li><a href="/w/054/">054</a> · Taylor’s theorem</li>
-      <li><a href="/w/057/">057</a> · Change of variables and Jacobians</li>
+      <li><a href="../../w/050/index.html">050</a> · The derivative</li>
+      <li><a href="../../w/054/index.html">054</a> · Taylor’s theorem</li>
+      <li><a href="../../w/057/index.html">057</a> · Change of variables and Jacobians</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/051-chain-rule/">https://japer.tools/wonders/051-chain-rule/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/051-chain-rule/">https://ericmourant.xyz/mw/wonders/051-chain-rule/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/050/">← 050 The derivative</a><a rel="next" href="/w/052/">052 Fundamental theorem of calculus →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../../w/050/index.html">← 050 The derivative</a><a rel="next" href="../../w/052/index.html">052 Fundamental theorem of calculus →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

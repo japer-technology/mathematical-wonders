@@ -4,7 +4,7 @@
   "name": "Poisson equation",
   "identifier": "182",
   "description": "Laplace’s equation forbids interior peaks. Its solutions are averages of their surroundings, so a maximum in the middle of a region is impossible unless the function is constant.",
-  "url": "https://japer.tools/wonders/182-poisson-equation/",
+  "url": "https://ericmourant.xyz/mw/wonders/182-poisson-equation/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

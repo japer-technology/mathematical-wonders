@@ -6,7 +6,7 @@
 <title>082 · Fermat’s little theorem — 256 Mathematical Wonders</title>
 <meta name="description" content="Modulo 7 the powers of 3 run 3,2,6,4,5,1 and then repeat. Six multiplications and the sequence is home, without anyone having asked it to return. The stopping point is not a property of 3; it is a property of 7.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/082-fermat-little-theorem/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/082-fermat-little-theorem/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -81,7 +81,7 @@
 <p>Repeated squaring makes <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow></msup><mrow><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">mod</mi><mo>&#8289;</mo></mrow><mspace width="0.222em"></mspace><mi>p</mi></mrow></mrow><annotation encoding="application/x-tex">a^{p-1}\bmod p</annotation></semantics></math> cheap even when <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> has hundreds of digits: about <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mi>p</mi></mrow><annotation encoding="application/x-tex">\log_2 p</annotation></semantics></math> multiplications rather than <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math> of them. That single algorithmic fact puts the theorem inside every implementation of modular exponentiation, and so inside RSA, Diffie–Hellman and the signature schemes built on them.</p>
 <p>It also gives the first primality test built on a congruence, and the first demonstration that such a test can fail in a structured way. Carmichael numbers are composite <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> for which <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>a</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>≡</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a^{n-1}\equiv1</annotation></semantics></math> for every <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math> coprime to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>, defeating the test at all bases at once; the smallest is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>561</mn><mo>=</mo><mn>3</mn><mo>⋅</mo><mn>11</mn><mo>⋅</mo><mn>17</mn></mrow><annotation encoding="application/x-tex">561=3\cdot11\cdot17</annotation></semantics></math>. The repair is to test the stronger condition used in a Miller–Rabin round, which the same group structure supplies.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/081/">081</a></strong> supplies the notation and the arithmetic; without congruence the theorem cannot be stated. <strong><a href="/w/083/">083</a></strong> removes the restriction to prime moduli by replacing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p-1</annotation></semantics></math> with the count of residues coprime to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. <strong><a href="/w/114/">114</a></strong> explains why the exponent is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p-1</annotation></semantics></math>: the nonzero residues form a group of that order, and Lagrange’s theorem says the order of any element divides it.</p>
+<p><strong><a href="../../w/081/index.html">081</a></strong> supplies the notation and the arithmetic; without congruence the theorem cannot be stated. <strong><a href="../../w/083/index.html">083</a></strong> removes the restriction to prime moduli by replacing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p-1</annotation></semantics></math> with the count of residues coprime to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>. <strong><a href="../../w/114/index.html">114</a></strong> explains why the exponent is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">p-1</annotation></semantics></math>: the nonzero residues form a group of that order, and Lagrange’s theorem says the order of any element divides it.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The theorem is not really about primes. It is about what finite size does to repeated multiplication: in a finite group some power of every element is the identity, and the exponent can be bounded by the size of the group. Fermat’s observation is the case where the group is the multiplicative group of a prime field, whose size can be counted by inspection.</p>
   </div>
@@ -108,22 +108,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/081/">081</a> · Modular arithmetic</li>
-      <li><a href="/w/083/">083</a> · Euler’s theorem</li>
-      <li><a href="/w/114/">114</a> · Lagrange’s theorem</li>
+      <li><a href="../../w/081/index.html">081</a> · Modular arithmetic</li>
+      <li><a href="../../w/083/index.html">083</a> · Euler’s theorem</li>
+      <li><a href="../../w/114/index.html">114</a> · Lagrange’s theorem</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/082-fermat-little-theorem/">https://japer.tools/wonders/082-fermat-little-theorem/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/082-fermat-little-theorem/">https://ericmourant.xyz/mw/wonders/082-fermat-little-theorem/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/081/">← 081 Modular arithmetic</a><a rel="next" href="/w/083/">083 Euler’s theorem →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../../w/081/index.html">← 081 Modular arithmetic</a><a rel="next" href="../../w/083/index.html">083 Euler’s theorem →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

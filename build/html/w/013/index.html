@@ -6,7 +6,7 @@
 <title>013 · Cantor’s diagonal argument — 256 Mathematical Wonders</title>
 <meta name="description" content="A list looks complete. Write the natural numbers one after another, and nothing is missing: every number has its place, and the list never runs out. Cantor asked whether a list could contain every real number.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/013-cantor-diagonal-argument/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/013-cantor-diagonal-argument/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -89,7 +89,7 @@
 <h3 id="the-symbols">The symbols</h3>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℕ</mi><annotation encoding="application/x-tex">\mathbb{N}</annotation></semantics></math> is the set of natural numbers. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="double-struck">ℝ</mi><annotation encoding="application/x-tex">\mathbb{R}</annotation></semantics></math> is the set of real numbers. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>X</mi><mo stretchy="false" form="prefix">|</mo></mrow><annotation encoding="application/x-tex">|X|</annotation></semantics></math> denotes the cardinality of a set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>, its size as a completed collection. The strict inequality <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>&lt;</mo><annotation encoding="application/x-tex">&lt;</annotation></semantics></math> between cardinalities means an injection exists in one direction and none exists in the other.</p>
 <h3 id="the-discovery">The discovery</h3>
-<p>Georg Cantor established in 1874 that the real numbers cannot be paired with the natural numbers; that argument used nested intervals. In 1891 he published the shorter diagonal argument given below, which is the form the world remembers. The dates and the content of the two papers are recorded in the bibliography, with the details still marked unchecked there. The reception of Cantor’s ideas, and the resistance they met, are deliberately left out of this entry.</p>
+<p>Georg Cantor established in 1874 that the real numbers cannot be paired with the natural numbers; that argument used nested intervals. In 1891 he published the shorter diagonal argument given below, which is the form the world remembers. The dates and the content of the two papers are recorded in the bibliography, and the record details were checked on 2026-12-04. The reception of Cantor’s ideas, and the resistance they met, are deliberately left out of this entry.</p>
 <h3 id="the-insight">The insight</h3>
 <p>The diagonal move is a way of refuting a claim of the form “this list contains everything”. Write the proposed list as a table, one object per row. Build a new object by walking the diagonal, choosing the new object’s <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th component to differ from the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th component of the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>th row. The new object disagrees with the first row in its first component, the second row in its second, and so on: it disagrees with every row, so the list omitted it. One subtlety needs care. Some real numbers have two decimal expansions, the famous <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0999</mn><mi>…</mi><mo>=</mo><mn>0.1000</mn><mi>…</mi></mrow><annotation encoding="application/x-tex">0.0999\dots = 0.1000\dots</annotation></semantics></math>, so the constructed number must avoid the ambiguous digits. Choosing each digit from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mn>1</mn><mo>,</mo><mn>8</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{1,8\}</annotation></semantics></math>, never <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> or <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>9</mn><annotation encoding="application/x-tex">9</annotation></semantics></math>, keeps the disagreement genuine.</p>
 <h3 id="the-demonstration">The demonstration</h3>
@@ -102,9 +102,9 @@ r_3 = 0.59\underline{2}63\dots, \qquad r_4 = 0.884\underline{1}9\dots</annotatio
 <h3 id="the-significance">The significance</h3>
 <p>The result established that infinity has structure. More important for this book is the method. The diagonal move reappears in the logic entries that close the computation section: the halting problem builds a machine that disagrees with a hypothetical decider’s table of answers, and Gödel builds an arithmetic sentence that disagrees with any proposed enumeration of provable truths. The proof pattern is the same, and having seen it here with decimals makes the later, harder arguments recognisable.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/006/">006</a></strong> proves infinitude by constructing the object a finite list omits; the diagonal is the same gesture against an infinite list. <strong><a href="/w/172/">172</a></strong> turns the diagonal into a machine that refutes any claimed halting decider. <strong><a href="/w/173/">173</a></strong> turns it into an arithmetic sentence that refutes any claimed complete system.</p>
+<p><strong><a href="../006/index.html">006</a></strong> proves infinitude by constructing the object a finite list omits; the diagonal is the same gesture against an infinite list. <strong><a href="../172/index.html">172</a></strong> turns the diagonal into a machine that refutes any claimed halting decider. <strong><a href="../173/index.html">173</a></strong> turns it into an arithmetic sentence that refutes any claimed complete system.</p>
 <h3 id="the-reflection">The reflection</h3>
-<p>There is something vertiginous in the argument’s economy. The diagonal number is defined by nothing except the list it refutes, and it costs one digit per row to show that a completed infinity cannot be squeezed into a sequence. The real numbers owe the result to their completeness — the decimals fill in all the gaps — and the argument converts that fullness into a weapon against any attempt to enumerate them.</p>
+<p>There is something vertiginous in the argument’s economy. The diagonal number is defined by nothing except the list it refutes, and it costs one digit per row to show that a completed infinity cannot be squeezed into a sequence. The decimal argument leans on the completeness of the reals — the decimals fill in all the gaps — and converts that fullness into a weapon against any attempt to enumerate them; the diagonal move itself, however, needs nothing beyond the table it refutes.</p>
   </div>
   <section class="entry-symbols">
     <h2>Symbols at a glance</h2>
@@ -129,22 +129,22 @@ r_3 = 0.59\underline{2}63\dots, \qquad r_4 = 0.884\underline{1}9\dots</annotatio
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/006/">006</a> · Euclid’s proof of infinitely many primes</li>
-      <li><a href="/w/172/">172</a> · Halting problem</li>
-      <li><a href="/w/173/">173</a> · Gödel’s first incompleteness theorem</li>
+      <li><a href="../006/index.html">006</a> · Euclid’s proof of infinitely many primes</li>
+      <li><a href="../172/index.html">172</a> · Halting problem</li>
+      <li><a href="../173/index.html">173</a> · Gödel’s first incompleteness theorem</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/013-cantor-diagonal-argument/">https://japer.tools/wonders/013-cantor-diagonal-argument/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/013-cantor-diagonal-argument/">https://ericmourant.xyz/mw/wonders/013-cantor-diagonal-argument/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/012/">← 012 Binomial theorem</a><a rel="next" href="/w/014/">014 Fibonacci recurrence →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../012/index.html">← 012 Binomial theorem</a><a rel="next" href="../014/index.html">014 Fibonacci recurrence →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

@@ -4,7 +4,7 @@
   "name": "The imaginary unit",
   "identifier": "065",
   "description": "Gerolamo Cardano’s formula for the cubic is a machine for producing real answers, and in one case it refuses to run unless square roots of negative numbers are allowed to appear on the way. Take $x^3 = 15x + 4$.",
-  "url": "https://japer.tools/wonders/065-the-imaginary-unit/",
+  "url": "https://ericmourant.xyz/mw/wonders/065-the-imaginary-unit/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

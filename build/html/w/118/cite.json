@@ -4,7 +4,7 @@
   "name": "Sylow theorems",
   "identifier": "118",
   "description": "The converse of Lagrange’s theorem is false, and the smallest witness has order 12. The alternating group on four letters has no subgroup of order 6, although 6 divides 12. Divisibility is a filter that lets too much through.",
-  "url": "https://japer.tools/wonders/118-sylow-theorems/",
+  "url": "https://ericmourant.xyz/mw/wonders/118-sylow-theorems/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

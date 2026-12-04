@@ -6,7 +6,7 @@
 <title>020 · Lagrange interpolation — 256 Mathematical Wonders</title>
 <meta name="description" content="Five measurements at five different times determine a curve exactly. Not approximately, and not after a least-squares fit: there is one polynomial of degree at most four through the five points, and it can be written down in closed form.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/020-lagrange-interpolation/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/020-lagrange-interpolation/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -73,7 +73,7 @@
 <p>Interpolation is the reason a secret can be split. In Shamir’s scheme a secret is the constant term of a random polynomial of degree <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k-1</annotation></semantics></math>, and each share is a point on its graph. Any <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math> shares determine the polynomial and hence the secret; <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">k-1</annotation></semantics></math> shares leave the constant term free, so they reveal nothing. The security is information-theoretic, and it rests entirely on the uniqueness proved above.</p>
 <p>The same fact powers error-correcting codes. A Reed–Solomon codeword is the evaluation of a polynomial at many points; a corrupted message is a set of values that no low-degree polynomial fits, and decoding is interpolation with a tolerance for bad data. Because the formula works over finite fields, the codes can be built over alphabets a computer can handle. Numerical integration uses the same machinery: Newton–Cotes rules are exact for polynomials up to their degree of construction.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/022/">022</a></strong> is the mirror image: a generating function stores a sequence in the coefficients of a series, while interpolation recovers coefficients from values at chosen points. <strong><a href="/w/054/">054</a></strong> builds a polynomial from derivative data at one point, where this entry builds one from value data at many points. <strong><a href="/w/166/">166</a></strong> applies the same principle to signals: samples at discrete times determine a band-limited function, just as values at nodes determine a polynomial.</p>
+<p><strong><a href="../022/index.html">022</a></strong> is the mirror image: a generating function stores a sequence in the coefficients of a series, while interpolation recovers coefficients from values at chosen points. <strong><a href="../054/index.html">054</a></strong> builds a polynomial from derivative data at one point, where this entry builds one from value data at many points. <strong><a href="../166/index.html">166</a></strong> applies the same principle to signals: samples at discrete times determine a band-limited function, just as values at nodes determine a polynomial.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The formula is exact, and its exactness is a statement about dimension, not about data. It says that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n+1</annotation></semantics></math> numbers can pin down an element of an <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(n+1)</annotation></semantics></math>-dimensional space, and no more. Whether the resulting element describes anything between the nodes is a separate question, decided by where the nodes were placed. Interpolation is a change of coordinates; approximation is a choice of coordinates, and the two should not be confused.</p>
   </div>
@@ -102,22 +102,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/022/">022</a> · Generating functions</li>
-      <li><a href="/w/054/">054</a> · Taylor’s theorem</li>
-      <li><a href="/w/166/">166</a> · Nyquist–Shannon sampling theorem</li>
+      <li><a href="../022/index.html">022</a> · Generating functions</li>
+      <li><a href="../054/index.html">054</a> · Taylor’s theorem</li>
+      <li><a href="../166/index.html">166</a> · Nyquist–Shannon sampling theorem</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/020-lagrange-interpolation/">https://japer.tools/wonders/020-lagrange-interpolation/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/020-lagrange-interpolation/">https://ericmourant.xyz/mw/wonders/020-lagrange-interpolation/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/019/">← 019 Fundamental theorem of algebra</a><a rel="next" href="/w/021/">021 Recurrence relations →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../019/index.html">← 019 Fundamental theorem of algebra</a><a rel="next" href="../021/index.html">021 Recurrence relations →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

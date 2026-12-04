@@ -4,7 +4,7 @@
   "name": "Euler line",
   "identifier": "047",
   "description": "Draw the perpendicular bisectors of a triangle’s sides, join each vertex to the opposite midpoint, and drop the three altitudes. The three constructions give three points, and nothing in their definitions suggests a relation. Add a fourth.",
-  "url": "https://japer.tools/wonders/047-euler-line/",
+  "url": "https://ericmourant.xyz/mw/wonders/047-euler-line/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

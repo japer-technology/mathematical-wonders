@@ -4,7 +4,7 @@
   "name": "Fast Fourier transform",
   "identifier": "169",
   "description": "A million samples transformed by the definition cost a million million multiply-adds. The same job by the fast transform costs about ten million. Both produce identical output, digit for digit, and neither approximates the other.",
-  "url": "https://japer.tools/wonders/169-fast-fourier-transform/",
+  "url": "https://ericmourant.xyz/mw/wonders/169-fast-fourier-transform/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

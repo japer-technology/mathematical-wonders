@@ -4,7 +4,7 @@
   "name": "Orbit–stabiliser theorem",
   "identifier": "116",
   "description": "A cube has a vertex that rotation can carry to any of eight places, and three rotations leave it where it started. Multiply: $8\\times3=24$, the number of rotations of the cube. The same arithmetic works for the faces, $6\\times4$;",
-  "url": "https://japer.tools/wonders/116-orbit-stabiliser-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/116-orbit-stabiliser-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

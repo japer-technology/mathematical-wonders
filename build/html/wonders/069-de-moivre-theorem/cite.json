@@ -4,7 +4,7 @@
   "name": "De Moivre’s theorem",
   "identifier": "069",
   "description": "Expand $(\\sqrt{3}+i)^6$ by the binomial theorem and you face seven terms, four powers of $\\sqrt{3}$ and a good deal of cancellation before the imaginary part disappears.",
-  "url": "https://japer.tools/wonders/069-de-moivre-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/069-de-moivre-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

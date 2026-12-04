@@ -4,7 +4,7 @@
   "name": "Arithmetic progressions",
   "identifier": "008",
   "description": "Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain.",
-  "url": "https://japer.tools/wonders/008-arithmetic-progressions/",
+  "url": "https://ericmourant.xyz/mw/wonders/008-arithmetic-progressions/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

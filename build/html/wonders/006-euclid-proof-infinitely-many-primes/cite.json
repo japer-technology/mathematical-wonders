@@ -4,7 +4,7 @@
   "name": "Euclid’s proof of infinitely many primes",
   "identifier": "006",
   "description": "Take any finite list of primes. Multiply them and add one. The result leaves remainder one on division by every prime on the list, so none of them divides it, and its prime factors must come from outside.",
-  "url": "https://japer.tools/wonders/006-euclid-proof-infinitely-many-primes/",
+  "url": "https://ericmourant.xyz/mw/wonders/006-euclid-proof-infinitely-many-primes/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -1,5 +1,6 @@
 {
  "id": "100",
+ "year": 2026,
  "title": "Determinant",
  "part": "VII",
  "partTitle": "Linear Algebra",
@@ -68,6 +69,16 @@
    "s": "M_ij",
    "m": "M_i j",
    "d": "the minor left after deleting row i and column j of A"
+  },
+  {
+   "s": "b",
+   "m": "b",
+   "d": "the right-hand side vector of a square system A x equals b"
+  },
+  {
+   "s": "A_j",
+   "m": "A_j",
+   "d": "the matrix A with column j replaced by b, in Cramer’s rule"
   },
   {
    "s": "I",

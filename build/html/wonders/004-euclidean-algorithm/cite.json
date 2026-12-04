@@ -4,7 +4,7 @@
   "name": "Euclidean algorithm",
   "identifier": "004",
   "description": "The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible.",
-  "url": "https://japer.tools/wonders/004-euclidean-algorithm/",
+  "url": "https://ericmourant.xyz/mw/wonders/004-euclidean-algorithm/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

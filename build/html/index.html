@@ -3257,9 +3257,9 @@ none exists in the other.</p>
 paired with the natural numbers; that argument used nested intervals. In
 1891 he published the shorter diagonal argument given below, which is
 the form the world remembers. The dates and the content of the two
-papers are recorded in the bibliography, with the details still marked
-unchecked there. The reception of Cantor’s ideas, and the resistance
-they met, are deliberately left out of this entry.</p>
+papers are recorded in the bibliography, and the record details were
+checked on 2026-12-04. The reception of Cantor’s ideas, and the
+resistance they met, are deliberately left out of this entry.</p>
 <h3 id="the-insight-12">The insight</h3>
 <p>The diagonal move is a way of refuting a claim of the form “this list
 contains everything”. Write the proposed list as a table, one object per
@@ -3343,10 +3343,11 @@ refutes any claimed complete system.</p>
 <p>There is something vertiginous in the argument’s economy. The
 diagonal number is defined by nothing except the list it refutes, and it
 costs one digit per row to show that a completed infinity cannot be
-squeezed into a sequence. The real numbers owe the result to their
-completeness — the decimals fill in all the gaps — and the argument
-converts that fullness into a weapon against any attempt to enumerate
-them.</p>
+squeezed into a sequence. The decimal argument leans on the completeness
+of the reals — the decimals fill in all the gaps — and converts that
+fullness into a weapon against any attempt to enumerate them; the
+diagonal move itself, however, needs nothing beyond the table it
+refutes.</p>
 <h2 id="w014">014. Fibonacci recurrence</h2>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>n</mi></msub><mo>=</mo><msub><mi>F</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>F</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">F_{n} = F_{n-1} + F_{n-2}</annotation></semantics></math></p>
 <figure class="entry-plate">
@@ -6211,8 +6212,8 @@ related analysis appeared the same year from Elias, Feinstein and
 Shannon. The combinatorial ancestor is Menger’s theorem of 1927, which
 says the maximum number of edge-disjoint paths between two vertices
 equals the minimum number of edges whose removal separates them. All of
-these attributions are recorded in the bibliography, with the details
-still marked unchecked there.</p>
+these attributions are recorded in the bibliography, and the record
+details were checked on 2026-12-04.</p>
 <h3 id="the-insight-24">The insight</h3>
 <p>An augmenting path is a route from source to sink along which every
 pipe has spare capacity: forward pipes can carry more, and used pipes
@@ -24811,9 +24812,28 @@ says that rank plus nullity equals the number of columns. A nonzero
 determinant is exactly full rank with trivial null space, so
 rank–nullity explains why a zero determinant forces a nonzero vector
 into the kernel.</p>
-<p>An explicit solution formula — each unknown of a square system a
-ratio of two determinants — shows the determinant as an algorithm;
-practical solving uses elimination instead.</p>
+<p>An explicit solution formula, Cramer’s rule, shows the determinant as
+an algorithm. For a square system
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mi>x</mi><mo>=</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">Ax=b</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo>≠</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\det A\neq 0</annotation></semantics></math>,
+the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>th
+unknown is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>A</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>A</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\det(A_j)/\det(A)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mi>j</mi></msub><annotation encoding="application/x-tex">A_j</annotation></semantics></math>
+is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+with column
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+replaced by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+— each unknown is a ratio of two determinants. Gabriel Cramer published
+the rule in 1750 in an appendix to his treatise on algebraic curves;
+practical solving uses elimination instead, because the formula costs
+far more work than it saves once the system grows beyond a handful of
+unknowns.</p>
 <p><strong><a href="#w105">105</a></strong>, LU decomposition, is how
 the determinant is computed. Elimination gives a triangular matrix, and
 the determinant is the product of the pivots with a sign for each row
@@ -24912,7 +24932,7 @@ vertex-walking algorithm that made large instances solvable. John von
 Neumann recognised the connection with game theory and the minimax
 theorem. Strong duality was established by Gale, Kuhn and Tucker in
 1951. The Kantorovich and Gale–Kuhn–Tucker attributions are recorded in
-the bibliography, with the details still marked unchecked there.</p>
+the bibliography, and the record details were checked on 2026-12-04.</p>
 <h3 id="the-insight-100">The insight</h3>
 <p>Weak duality is a chain of two safe steps. Since
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y≥0</annotation></semantics></math>,
@@ -38273,8 +38293,9 @@ model’s plane and an unexplained part perpendicular to it, and squared
 lengths then add: the sum of squared residuals is the squared distance
 from
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>y</mi><annotation encoding="application/x-tex">y</annotation></semantics></math>
-to the plane. No other distance behaves this way. Least squares is the
-Euclidean geometry of estimation.</p>
+to the plane. Among the usual distances on vectors, only the Euclidean
+one behaves this way. Least squares is the Euclidean geometry of
+estimation.</p>
 <h3 id="the-demonstration-156">The demonstration</h3>
 <p>Fit
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>0</mn></msub><mo>+</mo><msub><mi>β</mi><mn>1</mn></msub><mi>x</mi></mrow><annotation encoding="application/x-tex">β_0+β_1x</annotation></semantics></math>
@@ -40736,8 +40757,8 @@ are parity bits in the worked example.</p>
 errors and repairs them. Claude Shannon’s 1948 analysis had already
 proved reliable communication possible in principle; Hamming supplied
 the first practical instance. Marcel Golay had constructed related codes
-in a 1949 letter. The attributions are recorded in the bibliography,
-with the details still marked unchecked there.</p>
+in a 1949 letter. The attributions are recorded in the bibliography, and
+the record details were checked on 2026-12-04.</p>
 <h3 id="the-insight-167">The insight</h3>
 <p>The geometry of the cube does the thinking. The binary words of
 length
@@ -60751,6 +60772,8 @@ Herald W.; McGuire, Austin D., <em>Detection of the free neutrino: a
 confirmation</em>, 1956.</li>
 <li>Cramer, Gabriel, <em>Introduction à l’analyse des lignes courbes
 algébriques</em>, 1750.</li>
+<li>Cramer, Gabriel, <em>Introduction à l’analyse des lignes courbes
+algébriques</em>, 1750.</li>
 <li>Cramér, Harald, <em>Mathematical Methods of Statistics</em>,
 1946.</li>
 <li>Cramér, Harald, <em>Sur un nouveau théorème-limite de la théorie des
@@ -60915,6 +60938,8 @@ Gravitation</em>, 1913.</li>
 <li>einsteinrosen1937, 1937.</li>
 <li>Eisenstein, Gotthold, <em>Geometrischer Beweis des
 Fundamentaltheorems für die quadratischen Reste</em>, 1844.</li>
+<li>Elias, Peter; Feinstein, Amiel; Shannon, Claude E., <em>A note on
+the maximum flow through a network</em>, 1956.</li>
 <li>Enz, Charles P., <em>No Time to Be Brief: A Scientific Biography of
 Wolfgang Pauli</em>, 2002.</li>
 <li>Eoetvoes, Roland von, <em>Ueber die Anziehung der Erde auf

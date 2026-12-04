@@ -4,7 +4,7 @@
   "name": "Euler product for the zeta function",
   "identifier": "090",
   "description": "Two expressions that appear unrelated give the same number. The sum of $1/n^2$ over the positive integers and the product of $(1-p^{-2})^{-1}$ over the primes both equal $\\pi^2/6$.",
-  "url": "https://japer.tools/wonders/090-euler-product-zeta-function/",
+  "url": "https://ericmourant.xyz/mw/wonders/090-euler-product-zeta-function/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

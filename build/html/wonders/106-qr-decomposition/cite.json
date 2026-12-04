@@ -4,7 +4,7 @@
   "name": "QR decomposition",
   "identifier": "106",
   "description": "A matrix acting on a vector mixes the input coordinates, and the output says nothing about which input directions the matrix treats as independent. Factor the matrix into two pieces and that information becomes explicit.",
-  "url": "https://japer.tools/wonders/106-qr-decomposition/",
+  "url": "https://ericmourant.xyz/mw/wonders/106-qr-decomposition/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Church–Turing thesis",
   "identifier": "171",
   "description": "Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?",
-  "url": "https://japer.tools/wonders/171-church-turing-thesis/",
+  "url": "https://ericmourant.xyz/mw/wonders/171-church-turing-thesis/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

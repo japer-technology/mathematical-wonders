@@ -4,7 +4,7 @@
   "name": "Gauss’s law",
   "identifier": "204",
   "description": "Wrap a charge in a closed surface of any shape. Dent the surface, stretch it, move it to the other side of the room. The field at each point changes, often by a large factor, yet the total flux does not change at all.",
-  "url": "https://japer.tools/wonders/204-gauss-law/",
+  "url": "https://ericmourant.xyz/mw/wonders/204-gauss-law/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

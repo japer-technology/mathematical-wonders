@@ -4,7 +4,7 @@
   "name": "Viète’s formulas",
   "identifier": "018",
   "description": "A quadratic carries its roots’ collective behaviour in plain sight. For $x^2-7x+12$ the roots are $3$ and $4$, and the coefficients announce their sum and their product before anyone solves anything: the sum is $7$, the product $12$.",
-  "url": "https://japer.tools/wonders/018-viete-formulas/",
+  "url": "https://ericmourant.xyz/mw/wonders/018-viete-formulas/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

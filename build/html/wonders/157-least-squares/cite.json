@@ -4,7 +4,7 @@
   "name": "Least squares",
   "identifier": "157",
   "description": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.",
-  "url": "https://japer.tools/wonders/157-least-squares/",
+  "url": "https://ericmourant.xyz/mw/wonders/157-least-squares/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

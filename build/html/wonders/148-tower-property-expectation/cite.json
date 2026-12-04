@@ -4,7 +4,7 @@
   "name": "Tower property of expectation",
   "identifier": "148",
   "description": "Split a population by whatever you know about it, average the quantity within each group, then average the group results in proportion to group size. The answer is the average you would have got without splitting.",
-  "url": "https://japer.tools/wonders/148-tower-property-expectation/",
+  "url": "https://ericmourant.xyz/mw/wonders/148-tower-property-expectation/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Infinite geometric series",
   "identifier": "010",
   "description": "Cut a square in half. Keep one piece, cut the other in half, keep one of those, and continue without ever stopping. The pieces never run out, and their areas are $1/2$, $1/4$, $1/8$ and so on.",
-  "url": "https://japer.tools/wonders/010-infinite-geometric-series/",
+  "url": "https://ericmourant.xyz/mw/wonders/010-infinite-geometric-series/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

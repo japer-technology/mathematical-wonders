@@ -6,7 +6,7 @@
 <title>056 · Integration by parts — 256 Mathematical Wonders</title>
 <meta name="description" content="Differentiating a product is mechanical: two terms, no judgement required. Integrating a product is a different matter, and many products of elementary functions have no elementary antiderivative at all.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/056-integration-by-parts/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/056-integration-by-parts/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -76,7 +76,7 @@
 <p>The same identity defines the weak derivative: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> has weak derivative <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math> when the integral of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><msup><mi>φ</mi><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">f\varphi&#39;</annotation></semantics></math> equals minus the integral of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mi>φ</mi></mrow><annotation encoding="application/x-tex">g\varphi</annotation></semantics></math> for every smooth test function <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>φ</mi><annotation encoding="application/x-tex">\varphi</annotation></semantics></math> vanishing at the boundary. Sobolev spaces and the modern theory of partial differential equations rest on that definition, which exists because the boundary term can be discarded.</p>
 <p>In computation, Euler–Maclaurin turns the rule into a quadrature correction; in probability, the same integration by parts against a Gaussian measure gives Stein’s identity.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/052/">052</a></strong> is the engine of the derivation: the fundamental theorem converts the integral of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">(uv)&#39;</annotation></semantics></math> into the boundary difference, and integration by parts is that theorem applied to a product. <strong><a href="/w/141/">141</a></strong> carries the same accounting to manifolds, where the boundary term becomes an integral over the boundary; the one-dimensional case is the formula here. <strong><a href="/w/062/">062</a></strong> uses the rule to derive the recurrence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>z</mi><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Gamma(z+1)=z\Gamma(z)</annotation></semantics></math> from the integral definition, which is how the gamma function earns its relation to the factorial.</p>
+<p><strong><a href="../../w/052/index.html">052</a></strong> is the engine of the derivation: the fundamental theorem converts the integral of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mi>v</mi><msup><mo stretchy="false" form="postfix">)</mo><mo>′</mo></msup></mrow><annotation encoding="application/x-tex">(uv)&#39;</annotation></semantics></math> into the boundary difference, and integration by parts is that theorem applied to a product. <strong><a href="../../w/141/index.html">141</a></strong> carries the same accounting to manifolds, where the boundary term becomes an integral over the boundary; the one-dimensional case is the formula here. <strong><a href="../../w/062/index.html">062</a></strong> uses the rule to derive the recurrence <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>z</mi><mi mathvariant="normal">Γ</mi><mo stretchy="false" form="prefix">(</mo><mi>z</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\Gamma(z+1)=z\Gamma(z)</annotation></semantics></math> from the integral definition, which is how the gamma function earns its relation to the factorial.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The formula earns its keep by being a choice rather than a computation. Every application converts one integral into another and adds a boundary term; whether that is progress depends on which factor becomes simpler under differentiation. The procedure closes exactly when repeated differentiation of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> eventually gives zero or returns <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>u</mi><annotation encoding="application/x-tex">u</annotation></semantics></math> up to a sign, which is why it settles <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><msup><mi>x</mi><mi>n</mi></msup><msup><mi>e</mi><mi>x</mi></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int x^ne^x\,dx</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><msup><mi>e</mi><mi>x</mi></msup><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>x</mi><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int e^x\sin x\,dx</annotation></semantics></math> and makes no headway with <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∫</mo><msup><mi>e</mi><mrow><mi>−</mi><msup><mi>x</mi><mn>2</mn></msup></mrow></msup><mspace width="0.167em"></mspace><mi>d</mi><mi>x</mi></mrow><annotation encoding="application/x-tex">\int e^{-x^2}\,dx</annotation></semantics></math>.</p>
   </div>
@@ -106,22 +106,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/052/">052</a> · Fundamental theorem of calculus</li>
-      <li><a href="/w/141/">141</a> · Generalised Stokes theorem</li>
-      <li><a href="/w/062/">062</a> · Gamma function</li>
+      <li><a href="../../w/052/index.html">052</a> · Fundamental theorem of calculus</li>
+      <li><a href="../../w/141/index.html">141</a> · Generalised Stokes theorem</li>
+      <li><a href="../../w/062/index.html">062</a> · Gamma function</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/056-integration-by-parts/">https://japer.tools/wonders/056-integration-by-parts/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/056-integration-by-parts/">https://ericmourant.xyz/mw/wonders/056-integration-by-parts/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/055/">← 055 Newton’s method</a><a rel="next" href="/w/057/">057 Change of variables and Jacobians →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../../w/055/index.html">← 055 Newton’s method</a><a rel="next" href="../../w/057/index.html">057 Change of variables and Jacobians →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

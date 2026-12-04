@@ -4,7 +4,7 @@
   "name": "Fundamental theorem of calculus",
   "identifier": "052",
   "description": "Sweep a vertical line under the parabola $y=x^{2}$ from $0$ to $x$ and track the area it has passed. The area is $x^{3}/3$. Differentiate that and the height of the curve returns, $x^{2}$.",
-  "url": "https://japer.tools/wonders/052-fundamental-theorem-calculus/",
+  "url": "https://ericmourant.xyz/mw/wonders/052-fundamental-theorem-calculus/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

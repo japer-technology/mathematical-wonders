@@ -4,7 +4,7 @@
   "name": "Eigenvalue equation",
   "identifier": "102",
   "description": "Push a vector through a typical linear map and both its length and its direction change, because every coordinate is mixed with every other. A few directions escape the mixing: the map sends them to multiples of themselves.",
-  "url": "https://japer.tools/wonders/102-eigenvalue-equation/",
+  "url": "https://ericmourant.xyz/mw/wonders/102-eigenvalue-equation/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

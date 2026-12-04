@@ -4,7 +4,7 @@
   "name": "Gram–Schmidt process",
   "identifier": "104",
   "description": "Finding the coordinate of a vector in a basis means solving a linear system. In an orthonormal basis there is nothing to solve: each coefficient is a single inner product.",
-  "url": "https://japer.tools/wonders/104-gram-schmidt-process/",
+  "url": "https://ericmourant.xyz/mw/wonders/104-gram-schmidt-process/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

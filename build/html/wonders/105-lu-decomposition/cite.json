@@ -4,7 +4,7 @@
   "name": "LU decomposition",
   "identifier": "105",
   "description": "Elimination throws information away. Each step computes a multiplier, uses it to clear an entry, then discards it; only the surviving triangular array is kept.",
-  "url": "https://japer.tools/wonders/105-lu-decomposition/",
+  "url": "https://ericmourant.xyz/mw/wonders/105-lu-decomposition/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

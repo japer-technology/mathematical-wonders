@@ -6,7 +6,7 @@
 <title>106 · QR decomposition — 256 Mathematical Wonders</title>
 <meta name="description" content="A matrix acting on a vector mixes the input coordinates, and the output says nothing about which input directions the matrix treats as independent. Factor the matrix into two pieces and that information becomes explicit.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/106-qr-decomposition/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/106-qr-decomposition/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -82,7 +82,7 @@ R=\begin{pmatrix}5&amp;2\\0&amp;1\end{pmatrix}.</annotation></semantics></math><
 <p>The QR algorithm is the larger consequence. From <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>0</mn></msub><mo>=</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">A_0=A</annotation></semantics></math>, factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mi>k</mi></msub><mo>=</mo><msub><mi>Q</mi><mi>k</mi></msub><msub><mi>R</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">A_k=Q_kR_k</annotation></semantics></math> and set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>R</mi><mi>k</mi></msub><msub><mi>Q</mi><mi>k</mi></msub><mo>=</mo><msubsup><mi>Q</mi><mi>k</mi><mi>⊤</mi></msubsup><msub><mi>A</mi><mi>k</mi></msub><msub><mi>Q</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">A_{k+1}=R_kQ_k=Q_k^{\top}A_kQ_k</annotation></semantics></math>. Each step is an orthogonal similarity, so eigenvalues do not move, and the iterates converge to triangular form in the complex case and to two-by-two block triangular form in the real case. Refined with shifts, that is how general eigenvalues have been computed since the 1960s.</p>
 <p>Krylov methods reuse the geometry: Arnoldi’s process orthonormalises <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>,</mo><mi>A</mi><mi>b</mi><mo>,</mo><msup><mi>A</mi><mn>2</mn></msup><mi>b</mi><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">b,Ab,A^2b,\dots</annotation></semantics></math>, which is a QR factorisation of the Krylov matrix in disguise, and the triangular factor supplies the Hessenberg matrix whose eigenvalues approximate those of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/104/">104</a></strong> gives the Gram–Schmidt process, the same orthogonalisation written as arithmetic; its coefficients are the entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> and its residual lengths are the diagonal. <strong><a href="/w/105/">105</a></strong> is the sibling factorisation: LU also triangularises, but by row operations that can grow entries, and it exists only when the leading principal minors are nonzero, whereas QR needs only independent columns. <strong><a href="/w/108/">108</a></strong> follows from orthogonality: since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><mo>=</mo><msup><mi>R</mi><mi>⊤</mi></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">A^{\top}A=R^{\top}R</annotation></semantics></math>, the matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> and the small triangular <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> share their singular values, so a singular value decomposition of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> can be read off one of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>.</p>
+<p><strong><a href="../../w/104/index.html">104</a></strong> gives the Gram–Schmidt process, the same orthogonalisation written as arithmetic; its coefficients are the entries of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> and its residual lengths are the diagonal. <strong><a href="../../w/105/index.html">105</a></strong> is the sibling factorisation: LU also triangularises, but by row operations that can grow entries, and it exists only when the leading principal minors are nonzero, whereas QR needs only independent columns. <strong><a href="../../w/108/index.html">108</a></strong> follows from orthogonality: since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>A</mi><mi>⊤</mi></msup><mi>A</mi><mo>=</mo><msup><mi>R</mi><mi>⊤</mi></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">A^{\top}A=R^{\top}R</annotation></semantics></math>, the matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> and the small triangular <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math> share their singular values, so a singular value decomposition of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> can be read off one of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The factorisation does not say that a matrix is a rotation followed by a stretch in the coordinates it was written in. It says that some length-preserving change of basis makes the remaining action triangular, and that this basis can be built one column at a time. The triangle records order: which direction came first, what was already spanned, how much was genuinely new. That question is the factorisation’s real job; solving systems with the same numbers.</p>
   </div>
@@ -117,22 +117,22 @@ R=\begin{pmatrix}5&amp;2\\0&amp;1\end{pmatrix}.</annotation></semantics></math><
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/104/">104</a> · Gram–Schmidt process</li>
-      <li><a href="/w/105/">105</a> · LU decomposition</li>
-      <li><a href="/w/108/">108</a> · Singular value decomposition</li>
+      <li><a href="../../w/104/index.html">104</a> · Gram–Schmidt process</li>
+      <li><a href="../../w/105/index.html">105</a> · LU decomposition</li>
+      <li><a href="../../w/108/index.html">108</a> · Singular value decomposition</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/106-qr-decomposition/">https://japer.tools/wonders/106-qr-decomposition/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/106-qr-decomposition/">https://ericmourant.xyz/mw/wonders/106-qr-decomposition/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/105/">← 105 LU decomposition</a><a rel="next" href="/w/107/">107 Cholesky decomposition →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../../w/105/index.html">← 105 LU decomposition</a><a rel="next" href="../../w/107/index.html">107 Cholesky decomposition →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

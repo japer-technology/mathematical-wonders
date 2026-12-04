@@ -832,7 +832,7 @@ What the theorem establishes is an exact dictionary, not a resemblance. A power 
 
 == 013. Cantor's diagonal argument
 <w013>
-#figure($ bb(N)\|<\|bb(R)\| $, alt: "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers.", supplement: none)
+#figure($ bb(N)\|<\|bb(R)\| $, alt: "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers: the naturals can be paired one to one with part of the reals, but no pairing in the other direction exists, so the reals form a strictly larger infinity.", supplement: none)
 
 === The wonder
 <the-wonder-12>
@@ -852,7 +852,7 @@ $bb(N)$ is the set of natural numbers. $bb(R)$ is the set of real numbers. $\|X\
 
 === The discovery
 <the-discovery-12>
-Georg Cantor established in 1874 that the real numbers cannot be paired with the natural numbers; that argument used nested intervals. In 1891 he published the shorter diagonal argument given below, which is the form the world remembers. The dates and the content of the two papers are recorded in the bibliography, with the details still marked unchecked there. The reception of Cantor's ideas, and the resistance they met, are deliberately left out of this entry.
+Georg Cantor established in 1874 that the real numbers cannot be paired with the natural numbers; that argument used nested intervals. In 1891 he published the shorter diagonal argument given below, which is the form the world remembers. The dates and the content of the two papers are recorded in the bibliography, and the record details were checked on 2026-12-04. The reception of Cantor's ideas, and the resistance they met, are deliberately left out of this entry.
 
 === The insight
 <the-insight-12>
@@ -862,11 +862,11 @@ The diagonal move is a way of refuting a claim of the form “this list contains
 <the-demonstration-12>
 Suppose the real numbers between $0$ and $1$ could be listed. The list begins somewhere, and it does not matter where:
 
-#figure($ r_1 = 0 . underline(3) 1775 dots.h\,#h(2em) r_2 = 0.2 underline(0) 401 dots.h\,#h(2em) r_3 = 0.59 underline(2) 63 dots.h\,#h(2em) r_4 = 0.884 underline(1) 9 dots.h $, alt: "A decimal number whose nth digit is chosen to differ from the nth digit of the nth row of the table, so that the number differs from every row.", supplement: none)
+#figure($ r_1 = 0 . underline(3) 1775 dots.h\,#h(2em) r_2 = 0.2 underline(0) 401 dots.h\,#h(2em) r_3 = 0.59 underline(2) 63 dots.h\,#h(2em) r_4 = 0.884 underline(1) 9 dots.h $, alt: "A proposed list of four real numbers between zero and one: r one equals zero point three one seven seven five and so on, r two equals zero point two zero four zero one and so on, r three equals zero point five nine two six three and so on, r four equals zero point eight eight four one nine and so on, with the diagonal digits underlined.", supplement: none)
 
 Underline the diagonal digits: $3\,0\,2\,1$. Build $d$ by disagreeing with each in turn, choosing $1$ when the diagonal digit is not $1$ and $8$ when it is:
 
-$ d = 0.1 thin 1 thin 1 thin 8 dots.h $
+#figure($ d = 0.1 thin 1 thin 1 thin 8 dots.h $, alt: "A decimal number whose nth digit is chosen to differ from the nth digit of the nth row of the table, so that the number differs from every row.", supplement: none)
 
 The first digit of $d$ is not the first digit of $r_1$, the second not the second digit of $r_2$, and so on forever, so $d$ differs from every row of the list. Yet $d$ is a real number between $0$ and $1$. The list therefore missed one, and since the list was arbitrary, no list can contain all of them. A pairing with the natural numbers would be exactly such a list, so none exists: $\|bb(N)\|<\|bb(R)\|$.
 
@@ -880,7 +880,7 @@ The result established that infinity has structure. More important for this book
 
 === The reflection
 <the-reflection-12>
-There is something vertiginous in the argument's economy. The diagonal number is defined by nothing except the list it refutes, and it costs one digit per row to show that a completed infinity cannot be squeezed into a sequence. The real numbers owe the result to their completeness --- the decimals fill in all the gaps --- and the argument converts that fullness into a weapon against any attempt to enumerate them.
+There is something vertiginous in the argument's economy. The diagonal number is defined by nothing except the list it refutes, and it costs one digit per row to show that a completed infinity cannot be squeezed into a sequence. The decimal argument leans on the completeness of the reals --- the decimals fill in all the gaps --- and converts that fullness into a weapon against any attempt to enumerate them; the diagonal move itself, however, needs nothing beyond the table it refutes.
 
 == 014. Fibonacci recurrence
 <w014>
@@ -1594,7 +1594,7 @@ The Catalan numbers are not evidence that unrelated problems secretly coincide. 
 
 == 025. Max-flow/min-cut theorem
 <w025>
-#figure($ max upright(f l o w) = min upright(c u t) $, alt: "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from source to sink equals the smallest total capacity of pipes that any cut must cross.", supplement: none)
+#figure($ max upright(f l o w) = min upright(c u t) $, alt: "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from the source to the sink, respecting every pipe capacity and conserving flow at every junction, equals the smallest total capacity of any cut that separates source from sink.", supplement: none)
 
 === The wonder
 <the-wonder-24>
@@ -1614,7 +1614,7 @@ $f$ is the flow value, the amount leaving the source. $s$ and $t$ are the source
 
 === The discovery
 <the-discovery-24>
-The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who also gave the augmenting-path method below; a closely related analysis appeared the same year from Elias, Feinstein and Shannon. The combinatorial ancestor is Menger's theorem of 1927, which says the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal separates them. All of these attributions are recorded in the bibliography, with the details still marked unchecked there.
+The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who also gave the augmenting-path method below; a closely related analysis appeared the same year from Elias, Feinstein and Shannon. The combinatorial ancestor is Menger's theorem of 1927, which says the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal separates them. All of these attributions are recorded in the bibliography, and the record details were checked on 2026-12-04.
 
 === The insight
 <the-insight-24>
@@ -6687,7 +6687,7 @@ One caution: a small determinant does not mean a nearly singular matrix, since s
 <the-connections-99>
 #strong[#link(<w099>)[099]], the rank--nullity theorem, says that rank plus nullity equals the number of columns. A nonzero determinant is exactly full rank with trivial null space, so rank--nullity explains why a zero determinant forces a nonzero vector into the kernel.
 
-An explicit solution formula --- each unknown of a square system a ratio of two determinants --- shows the determinant as an algorithm; practical solving uses elimination instead.
+An explicit solution formula, Cramer's rule, shows the determinant as an algorithm. For a square system $A x = b$ with $det A eq.not 0$, the $j$th unknown is $det\(A_j\)\/det\(A\)$, where $A_j$ is $A$ with column $j$ replaced by $b$ --- each unknown is a ratio of two determinants. Gabriel Cramer published the rule in 1750 in an appendix to his treatise on algebraic curves; practical solving uses elimination instead, because the formula costs far more work than it saves once the system grows beyond a handful of unknowns.
 
 #strong[#link(<w105>)[105]], LU decomposition, is how the determinant is computed. Elimination gives a triangular matrix, and the determinant is the product of the pivots with a sign for each row swap.
 
@@ -6697,7 +6697,7 @@ It is tempting to read the determinant as a measure of matrix size, as a length 
 
 == 101. Linear programming duality
 <w101>
-#figure($ max thin c^top x quad upright("subject to") quad A x lt.eq b\,med x gt.eq 0 $, alt: "Maximise c transpose x subject to A x less than or equal to b and x greater than or equal to zero. The dual minimises b transpose y subject to A transpose y greater than or equal to c and y nonnegative, and the two optima are equal.", supplement: none)
+#figure($ max thin c^top x quad upright("subject to") quad A x lt.eq b\,med x gt.eq 0 $, alt: "Maximise the profit c dot x by choosing nonnegative quantities x subject to the resource constraints A x at most b. The dual problem minimises the total resource price b dot y with nonnegative prices y, subject to each activity being priced at or above its profit; when both problems are feasible and bounded, the two optimal values are equal.", supplement: none)
 
 === The wonder
 <the-wonder-100>
@@ -6717,7 +6717,7 @@ $c$ is the profit vector, one entry per activity. $x$ is the decision vector, th
 
 === The discovery
 <the-discovery-100>
-The subject assembled from several directions. Leonid Kantorovich formulated production-planning problems of this form in 1939 in the Soviet Union. George Dantzig devised the simplex method in 1947, a vertex-walking algorithm that made large instances solvable. John von Neumann recognised the connection with game theory and the minimax theorem. Strong duality was established by Gale, Kuhn and Tucker in 1951. The Kantorovich and Gale--Kuhn--Tucker attributions are recorded in the bibliography, with the details still marked unchecked there.
+The subject assembled from several directions. Leonid Kantorovich formulated production-planning problems of this form in 1939 in the Soviet Union. George Dantzig devised the simplex method in 1947, a vertex-walking algorithm that made large instances solvable. John von Neumann recognised the connection with game theory and the minimax theorem. Strong duality was established by Gale, Kuhn and Tucker in 1951. The Kantorovich and Gale--Kuhn--Tucker attributions are recorded in the bibliography, and the record details were checked on 2026-12-04.
 
 === The insight
 <the-insight-100>
@@ -10631,7 +10631,7 @@ Jensen fixes the direction of the error made when an average of a nonlinear func
 
 == 157. Least squares
 <w157>
-#figure($ hat(beta) =\(A^top A\)^(- 1) A^top y $, alt: "Beta hat equals A transpose A inverse times A transpose y: the coefficient vector making the fitted values the closest point of the model's plane to the observations.", supplement: none)
+#figure($ hat(beta) =\(A^top A\)^(- 1) A^top y $, alt: "Beta hat equals A transpose A, inverse, times A transpose y: the coefficients for which the fitted values form the closest point of the model's column space to the observed vector y.", supplement: none)
 
 === The wonder
 <the-wonder-156>
@@ -10655,7 +10655,7 @@ The method has two fathers and a dispute. Adrien-Marie Legendre published it in 
 
 === The insight
 <the-insight-156>
-Why squares? Squaring is differentiable, which turns “minimise” into “solve linear equations”, but the deeper reason is Pythagorean. The residual vector decomposes the observation into a fitted part in the model's plane and an unexplained part perpendicular to it, and squared lengths then add: the sum of squared residuals is the squared distance from $y$ to the plane. No other distance behaves this way. Least squares is the Euclidean geometry of estimation.
+Why squares? Squaring is differentiable, which turns “minimise” into “solve linear equations”, but the deeper reason is Pythagorean. The residual vector decomposes the observation into a fitted part in the model's plane and an unexplained part perpendicular to it, and squared lengths then add: the sum of squared residuals is the squared distance from $y$ to the plane. Among the usual distances on vectors, only the Euclidean one behaves this way. Least squares is the Euclidean geometry of estimation.
 
 === The demonstration
 <the-demonstration-156>
@@ -11423,7 +11423,7 @@ The transform adds no information and removes none. What it changes is locality.
 
 == 168. Error-correcting codes
 <w168>
-#figure($ d gt.eq 2 t + 1 $, alt: "The minimum Hamming distance of a code is at least two t plus one if and only if the code can correct t errors: balls of radius t around the codewords are disjoint.", supplement: none)
+#figure($ d gt.eq 2 t + 1 $, alt: "The minimum Hamming distance d of a code satisfies d at least two t plus one exactly when the code corrects t errors: the balls of radius t around distinct codewords are then disjoint, so a word damaged in at most t places sits nearer its own codeword than any other.", supplement: none)
 
 === The wonder
 <the-wonder-167>
@@ -11443,7 +11443,7 @@ $n$ is the block length and $k$ the number of message symbols, so the code uses 
 
 === The discovery
 <the-discovery-167>
-Richard Hamming devised the code below at Bell Labs, published in 1950, with the explicit goal of building a machine that detects its own errors and repairs them. Claude Shannon's 1948 analysis had already proved reliable communication possible in principle; Hamming supplied the first practical instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, with the details still marked unchecked there.
+Richard Hamming devised the code below at Bell Labs, published in 1950, with the explicit goal of building a machine that detects its own errors and repairs them. Claude Shannon's 1948 analysis had already proved reliable communication possible in principle; Hamming supplied the first practical instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, and the record details were checked on 2026-12-04.
 
 === The insight
 <the-insight-167>
@@ -17951,6 +17951,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cover, Thomas M.; Thomas, Joy A., #emph[Elements of Information Theory], 2006.
 - Cowan, Clyde L.; Reines, Frederick; Harrison, Francis B.; Kruse, Herald W.; McGuire, Austin D., #emph[Detection of the free neutrino: a confirmation], 1956.
 - Cramer, Gabriel, #emph[Introduction à l'analyse des lignes courbes algébriques], 1750.
+- Cramer, Gabriel, #emph[Introduction à l'analyse des lignes courbes algébriques], 1750.
 - Cramér, Harald, #emph[Mathematical Methods of Statistics], 1946.
 - Cramér, Harald, #emph[Sur un nouveau théorème-limite de la théorie des probabilités], 1938.
 - Crandall, Richard; Pomerance, Carl, #emph[Prime Numbers: A Computational Perspective], 2005.
@@ -18026,6 +18027,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - einstein1925, 1925.
 - einsteinrosen1937, 1937.
 - Eisenstein, Gotthold, #emph[Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste], 1844.
+- Elias, Peter; Feinstein, Amiel; Shannon, Claude E., #emph[A note on the maximum flow through a network], 1956.
 - Enz, Charles P., #emph[No Time to Be Brief: A Scientific Biography of Wolfgang Pauli], 2002.
 - Eoetvoes, Roland von, #emph[Ueber die Anziehung der Erde auf verschiedene Substanzen], 1890.
 - Eoetvoes, Roland von; Pekar, Dezso; Fekete, Jeno, #emph[Beitraege zum Gesetze der Proportionalitaet von Traegheit und Gravitaet], 1922.

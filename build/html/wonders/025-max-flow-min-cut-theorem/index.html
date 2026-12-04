@@ -6,7 +6,7 @@
 <title>025 · Max-flow/min-cut theorem — 256 Mathematical Wonders</title>
 <meta name="description" content="Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/025-max-flow-min-cut-theorem/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/025-max-flow-min-cut-theorem/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -58,7 +58,7 @@
 <h3 id="the-symbols">The symbols</h3>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math> is the flow value, the amount leaving the source. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> are the source and the sink. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(e)</annotation></semantics></math> is the capacity of pipe <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>: the flow through a pipe is always between zero and its capacity. A cut is written <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mo>,</mo><mi>T</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(S,T)</annotation></semantics></math> with the source in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> and the sink in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>; its capacity is the sum of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo stretchy="false" form="prefix">(</mo><mi>e</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">c(e)</annotation></semantics></math> over pipes crossing from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>.</p>
 <h3 id="the-discovery">The discovery</h3>
-<p>The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who also gave the augmenting-path method below; a closely related analysis appeared the same year from Elias, Feinstein and Shannon. The combinatorial ancestor is Menger’s theorem of 1927, which says the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal separates them. All of these attributions are recorded in the bibliography, with the details still marked unchecked there.</p>
+<p>The theorem was published in 1956 by Lester Ford and Delbert Fulkerson, who also gave the augmenting-path method below; a closely related analysis appeared the same year from Elias, Feinstein and Shannon. The combinatorial ancestor is Menger’s theorem of 1927, which says the maximum number of edge-disjoint paths between two vertices equals the minimum number of edges whose removal separates them. All of these attributions are recorded in the bibliography, and the record details were checked on 2026-12-04.</p>
 <h3 id="the-insight">The insight</h3>
 <p>An augmenting path is a route from source to sink along which every pipe has spare capacity: forward pipes can carry more, and used pipes can be partly cancelled. Pushing as much as the path allows increases the flow. When no augmenting path exists, consider the set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> of junctions reachable from the source along pipes with spare capacity. The sink is not in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>. Every pipe crossing from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math> to its complement is saturated, and every pipe the other way carries nothing, otherwise a path would exist. The flow through the cut equals the cut’s capacity, and since no flow can exceed any cut, this flow is maximal and this cut minimal. Termination and proof arrive together.</p>
 <h3 id="the-demonstration">The demonstration</h3>
@@ -68,7 +68,7 @@
 <h3 id="the-significance">The significance</h3>
 <p>The theorem turned connectivity into an optimisation problem with a built-in certificate, and the pattern travelled far. Bipartite matching problems — jobs to workers, courses to rooms — become flow problems, and Hall’s theorem on matchings is the cut argument specialised. The result also comes with a bonus: if all capacities are integers, the augmenting method maintains integer flows, so a maximum integer flow exists, a fact with consequences throughout combinatorics. In computing, flows route traffic, segment images and schedule airlines.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/029/">029</a></strong> is the matching version: Hall’s theorem is this certificate argument on a bipartite graph. <strong><a href="/w/101/">101</a></strong> is the same pattern — a construction meeting a bound — in the arithmetic of linear programmes. The duality the two entries share is one of the book’s recurring structures.</p>
+<p><strong><a href="../../w/029/index.html">029</a></strong> is the matching version: Hall’s theorem is this certificate argument on a bipartite graph. <strong><a href="../../w/101/index.html">101</a></strong> is the same pattern — a construction meeting a bound — in the arithmetic of linear programmes. The duality the two entries share is one of the book’s recurring structures.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The theorem’s charm is that the algorithm and the proof are the same object. The augmenting procedure stops precisely when a saturated cut appears, and the cut is the certificate that the procedure did not stop early. Most of mathematics separates construction from justification; here they are two descriptions of one event.</p>
   </div>
@@ -94,21 +94,21 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/029/">029</a> · Hall’s marriage theorem</li>
-      <li><a href="/w/101/">101</a> · Linear programming duality</li>
+      <li><a href="../../w/029/index.html">029</a> · Hall’s marriage theorem</li>
+      <li><a href="../../w/101/index.html">101</a> · Linear programming duality</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/025-max-flow-min-cut-theorem/">https://japer.tools/wonders/025-max-flow-min-cut-theorem/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/025-max-flow-min-cut-theorem/">https://ericmourant.xyz/mw/wonders/025-max-flow-min-cut-theorem/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/024/">← 024 Catalan numbers</a><a rel="next" href="/w/026/">026 Möbius inversion →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../../w/024/index.html">← 024 Catalan numbers</a><a rel="next" href="../../w/026/index.html">026 Möbius inversion →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

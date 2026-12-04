@@ -6,7 +6,7 @@
 <title>158 · Chebyshev’s inequality — 256 Mathematical Wonders</title>
 <meta name="description" content="A bound that knows nothing about a distribution ought to be weak, and this one usually is. At two standard deviations it permits a quarter of the probability to sit in the tails, where a normal distribution leaves less than a twentieth.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/158-chebyshev-inequality/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -73,7 +73,7 @@
 <p>The historical consequence is still the standard proof of the weak law of large numbers. For independent observations with a common mean and variance, the sample mean has variance <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma^2/n</annotation></semantics></math>, so <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><msub><mover><mi>X</mi><mo accent="true">‾</mo></mover><mi>n</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="false" form="prefix">|</mo><mo>≥</mo><mi>ε</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><msup><mi>ε</mi><mn>2</mn></msup><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(|\bar X_n-\mu|\ge\varepsilon)\le\sigma^2/(n\varepsilon^2)</annotation></semantics></math>. With <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\sigma=2</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">n=100</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\varepsilon=1</annotation></semantics></math> the bound is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.04</mn><annotation encoding="application/x-tex">0.04</annotation></semantics></math>: a hundred observations hold the average within one unit of its mean with probability at least <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.96</mn><annotation encoding="application/x-tex">0.96</annotation></semantics></math>, with no assumption about the shape of the distribution.</p>
 <p>The practical consequence is sample-size planning that survives a surprise, at a price visible in that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.04</mn><annotation encoding="application/x-tex">0.04</annotation></semantics></math>. The structural consequence is a ladder. Markov uses the first moment, Chebyshev the second, and the exponential bounds use the whole moment generating function. Each rung adds a hypothesis and buys a stronger conclusion; the mechanism does not change.</p>
 <h3 id="the-connections">The connections</h3>
-<p>The derivation above is Markov’s inequality — the one-line tail bound a mean alone supports — applied to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(X-\mu)^2</annotation></semantics></math>; the two bounds differ by one substitution. <strong><a href="/w/152/">152</a></strong> takes this inequality as its standard proof, since the variance of a sample mean shrinks like <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math> and the bound then tends to zero. <strong><a href="/w/151/">151</a></strong> supplies the contrast that measures the price of universality: at two, three and four standard deviations the normal tails are smaller than this bound by factors of five, forty and a thousand.</p>
+<p>The derivation above is Markov’s inequality — the one-line tail bound a mean alone supports — applied to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo>−</mo><mi>μ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">(X-\mu)^2</annotation></semantics></math>; the two bounds differ by one substitution. <strong><a href="../152/index.html">152</a></strong> takes this inequality as its standard proof, since the variance of a sample mean shrinks like <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math> and the bound then tends to zero. <strong><a href="../151/index.html">151</a></strong> supplies the contrast that measures the price of universality: at two, three and four standard deviations the normal tails are smaller than this bound by factors of five, forty and a thousand.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>Calling the inequality weak misses what it is for. It states the constraint that a finite variance imposes and nothing else, so the gap between it and the truth measures how much structure the variance fails to capture. Where that gap closes, the distribution has been pushed into its worst possible shape, and no further argument will improve the guarantee.</p>
   </div>
@@ -103,21 +103,21 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/152/">152</a> · Law of large numbers</li>
-      <li><a href="/w/151/">151</a> · Normal distribution</li>
+      <li><a href="../152/index.html">152</a> · Law of large numbers</li>
+      <li><a href="../151/index.html">151</a> · Normal distribution</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/158-chebyshev-inequality/">https://japer.tools/wonders/158-chebyshev-inequality/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/">https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/157/">← 157 Least squares</a><a rel="next" href="/w/159/">159 Chernoff bounds →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../157/index.html">← 157 Least squares</a><a rel="next" href="../159/index.html">159 Chernoff bounds →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

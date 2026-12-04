@@ -4,7 +4,7 @@
   "name": "Binomial theorem",
   "identifier": "012",
   "description": "Multiply five copies of $(x+y)$ together and collect the terms. The coefficient of $x^{3}y^{2}$ comes out as $10$, and the multiplication itself gives no hint of where that number came from.",
-  "url": "https://japer.tools/wonders/012-binomial-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/012-binomial-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

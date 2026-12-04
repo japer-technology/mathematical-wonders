@@ -4,7 +4,7 @@
   "name": "Angle-addition formulas",
   "identifier": "041",
   "description": "Set $a=0.4$ and $b=1.1$ radians. The cosine of $a$ is $0.921061$ and the cosine of $b$ is $0.453596$, so adding the two cosines gives $1.374657$; the cosine of $a+b=1.5$ is $0.070737$.",
-  "url": "https://japer.tools/wonders/041-angle-addition-formulas/",
+  "url": "https://ericmourant.xyz/mw/wonders/041-angle-addition-formulas/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Euler’s formula",
   "identifier": "066",
   "description": "Every real power of $e$ runs away. $e^{10}$ is about twenty-two thousand, and $e^{100}$ is about $2.7\\times10^{43}$, a number with no physical counterpart.",
-  "url": "https://japer.tools/wonders/066-euler-formula/",
+  "url": "https://ericmourant.xyz/mw/wonders/066-euler-formula/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Ramanujan partition congruences",
   "identifier": "096",
   "description": "The partitions of four are 4, 3 + 1, 2 + 2, 2 + 1 + 1 and 1 + 1 + 1 + 1, so $p(4)=5$. At nine the count is 30, at fourteen 135, at nineteen 490, at twenty-four 1575: every count at those indices is divisible by 5.",
-  "url": "https://japer.tools/wonders/096-ramanujan-partition-congruences/",
+  "url": "https://ericmourant.xyz/mw/wonders/096-ramanujan-partition-congruences/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

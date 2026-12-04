@@ -4,7 +4,7 @@
   "name": "Chernoff bounds",
   "identifier": "159",
   "description": "A thousand fair coins land heads six hundred times with probability about one part in seven billion. Told only the variance, Chebyshev’s inequality can say no more than one part in forty.",
-  "url": "https://japer.tools/wonders/159-chernoff-bounds/",
+  "url": "https://ericmourant.xyz/mw/wonders/159-chernoff-bounds/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

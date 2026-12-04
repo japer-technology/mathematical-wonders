@@ -4,7 +4,7 @@
   "name": "Roots of unity",
   "identifier": "070",
   "description": "An equation of degree $n$ is allowed $n$ solutions, and usually has fewer. The equation $z^n=1$ has all $n$ of them, distinct, and they are not scattered. They sit at equal angles on the unit circle, at the vertices of a regular $n$-gon.",
-  "url": "https://japer.tools/wonders/070-roots-of-unity/",
+  "url": "https://ericmourant.xyz/mw/wonders/070-roots-of-unity/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

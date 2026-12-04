@@ -6,7 +6,7 @@
 <title>022 · Generating functions — 256 Mathematical Wonders</title>
 <meta name="description" content="Counting problems often produce sequences with no obvious formula. The number of ways to write 100 as a sum of positive integers is 190,569,292, and the number for 101 is not obtained from it by any elementary step.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/022-generating-functions/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/022-generating-functions/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -76,7 +76,7 @@
 <p>The second is algorithmic. Multiplying two polynomials is convolution, so fast polynomial multiplication is the same problem as fast series arithmetic; the fast Fourier transform makes both run in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false" form="prefix">(</mo><mi>n</mi><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mi>n</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">O(n\log n)</annotation></semantics></math> and underlies fast algorithms for division, composition and coefficient extraction.</p>
 <p>The third is structural. Probability generating functions turn sums of independent variables into products, which is why the distribution of a sum is the convolution of distributions. In statistical mechanics the partition function is a generating function in disguise, with energy in the role of the exponent; the same algebra computes averages and fluctuations.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/012/">012</a></strong> is the binomial theorem, the simplest generating-function identity: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mo>=</mo><mo>∑</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>x</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">(1+x)^n=\sum\binom{n}{k}x^k</annotation></semantics></math> records the counts of subsets by size. <strong><a href="/w/021/">021</a></strong> supplies recurrences, which generating functions convert into algebraic equations; the Fibonacci series above is the standard example. <strong><a href="/w/024/">024</a></strong> is the Catalan equation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi><msup><mi>C</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">C=1+xC^2</annotation></semantics></math>, where a generating function is solved rather than merely written down.</p>
+<p><strong><a href="../012/index.html">012</a></strong> is the binomial theorem, the simplest generating-function identity: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>x</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>n</mi></msup><mo>=</mo><mo>∑</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mi>n</mi><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>x</mi><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">(1+x)^n=\sum\binom{n}{k}x^k</annotation></semantics></math> records the counts of subsets by size. <strong><a href="../021/index.html">021</a></strong> supplies recurrences, which generating functions convert into algebraic equations; the Fibonacci series above is the standard example. <strong><a href="../024/index.html">024</a></strong> is the Catalan equation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>x</mi><msup><mi>C</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">C=1+xC^2</annotation></semantics></math>, where a generating function is solved rather than merely written down.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>A generating function does not make a hard count easy automatically; it changes the question. Instead of asking how many objects of size <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> exist, it asks for one algebraic object that contains all the answers, and then uses algebra to extract them. The method’s power and its limit are the same fact: it sees only what the size-additive structure records. Counting problems whose structure is not additive in that way need a different device.</p>
   </div>
@@ -104,22 +104,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/012/">012</a> · Binomial theorem</li>
-      <li><a href="/w/021/">021</a> · Recurrence relations</li>
-      <li><a href="/w/024/">024</a> · Catalan numbers</li>
+      <li><a href="../012/index.html">012</a> · Binomial theorem</li>
+      <li><a href="../021/index.html">021</a> · Recurrence relations</li>
+      <li><a href="../024/index.html">024</a> · Catalan numbers</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/022-generating-functions/">https://japer.tools/wonders/022-generating-functions/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/022-generating-functions/">https://ericmourant.xyz/mw/wonders/022-generating-functions/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/021/">← 021 Recurrence relations</a><a rel="next" href="/w/023/">023 Inclusion–exclusion principle →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../021/index.html">← 021 Recurrence relations</a><a rel="next" href="../023/index.html">023 Inclusion–exclusion principle →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

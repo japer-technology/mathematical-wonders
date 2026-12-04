@@ -4,7 +4,7 @@
   "name": "Higgs mechanism",
   "identifier": "239",
   "description": "A gauge symmetry forbids mass. The photon is massless because a term $m^2A_\\mu A^\\mu$ is not invariant under $A_\\mu\\mapsto A_\\mu+\\partial_\\mu\\alpha$, and the same prohibition covers the $W$ and $Z$ bosons of the weak interaction.",
-  "url": "https://japer.tools/wonders/239-higgs-mechanism/",
+  "url": "https://ericmourant.xyz/mw/wonders/239-higgs-mechanism/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

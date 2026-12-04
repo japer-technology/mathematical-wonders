@@ -4,7 +4,7 @@
   "name": "Pell’s equation",
   "identifier": "087",
   "description": "Take $x^2-2y^2=1$ and look for whole-number solutions. The pair $(3,2)$ works, since $9-8=1$. So do $(17,12)$ and $(99,70)$. The list does not stop, and each pair is roughly six times larger than the one before.",
-  "url": "https://japer.tools/wonders/087-pell-equation/",
+  "url": "https://ericmourant.xyz/mw/wonders/087-pell-equation/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

@@ -4,7 +4,7 @@
   "name": "Matrix exponential",
   "identifier": "110",
   "description": "A number can be exponentiated one term at a time because its powers make sense. A square matrix has powers too, so the same series can be written for it, and it converges for every matrix and every value of the parameter.",
-  "url": "https://japer.tools/wonders/110-matrix-exponential/",
+  "url": "https://ericmourant.xyz/mw/wonders/110-matrix-exponential/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

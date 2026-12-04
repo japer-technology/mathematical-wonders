@@ -4,7 +4,7 @@
   "name": "Cauchy integral theorem",
   "identifier": "073",
   "description": "Choose a polynomial and integrate it once around a closed loop in the plane. The answer is zero, exactly, whatever the polynomial and whatever the loop. This is not the cancellation of a lucky symmetry;",
-  "url": "https://japer.tools/wonders/073-cauchy-integral-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/073-cauchy-integral-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

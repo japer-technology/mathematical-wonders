@@ -4,7 +4,7 @@
   "name": "Chebyshev’s inequality",
   "identifier": "158",
   "description": "A bound that knows nothing about a distribution ought to be weak, and this one usually is. At two standard deviations it permits a quarter of the probability to sit in the tails, where a normal distribution leaves less than a twentieth.",
-  "url": "https://japer.tools/wonders/158-chebyshev-inequality/",
+  "url": "https://ericmourant.xyz/mw/wonders/158-chebyshev-inequality/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

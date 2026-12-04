@@ -4,7 +4,7 @@
   "name": "Argument principle",
   "identifier": "077",
   "description": "Follow a closed curve in the plane and watch its image under $f$. The image is another closed curve, and it may loop around the origin several times, or not at all. The number of loops is an integer, so it cannot change gradually;",
-  "url": "https://japer.tools/wonders/077-argument-principle/",
+  "url": "https://ericmourant.xyz/mw/wonders/077-argument-principle/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

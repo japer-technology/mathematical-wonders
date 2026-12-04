@@ -6,7 +6,7 @@
 <title>018 · Viète’s formulas — 256 Mathematical Wonders</title>
 <meta name="description" content="A quadratic carries its roots’ collective behaviour in plain sight. For x^2-7x+12 the roots are 3 and 4, and the coefficients announce their sum and their product before anyone solves anything: the sum is 7, the product 12.">
 <meta name="author" content="Eric Mourant +AI">
-<link rel="canonical" href="https://japer.tools/wonders/018-viete-formulas/">
+<link rel="canonical" href="https://ericmourant.xyz/mw/wonders/018-viete-formulas/">
 <link rel="stylesheet" href="../../assets/book.css">
 </head>
 <body>
@@ -69,7 +69,7 @@
 <p>Viète’s formulas are the reason a polynomial can be specified by its roots, which is how filter designs, control laws and error-correcting codes are written down: an engineer chooses where the roots should sit and reads the coefficients off the identities. They also explain a fact about matrices that otherwise looks coincidental. For a <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">2\times2</annotation></semantics></math> matrix the characteristic polynomial is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>λ</mi><mn>2</mn></msup><mo>−</mo><mo stretchy="false" form="prefix">(</mo><mrow><mi mathvariant="normal">tr</mi><mo>&#8289;</mo></mrow><mi>A</mi><mo stretchy="false" form="postfix">)</mo><mi>λ</mi><mo>+</mo><mrow><mi mathvariant="normal">det</mi><mo>&#8289;</mo></mrow><mi>A</mi></mrow><annotation encoding="application/x-tex">\lambda^2-(\operatorname{tr}A)\lambda+\det A</annotation></semantics></math>, so the eigenvalues sum to the trace and multiply to the determinant. For the matrix <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math> with rows <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>4</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(4,1)</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(2,3)</annotation></semantics></math> the trace is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>7</mn><annotation encoding="application/x-tex">7</annotation></semantics></math> and the determinant <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>10</mn><annotation encoding="application/x-tex">10</annotation></semantics></math>; the eigenvalues are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>5</mn><annotation encoding="application/x-tex">5</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>.</p>
 <p>The deeper consequence is structural. The coefficients are the roots modulo permutation, so the study of polynomial equations is the study of a symmetric situation. Galois theory begins here, by asking which permutations of the roots can be produced by rearranging them inside expressions the coefficients cannot distinguish.</p>
 <h3 id="the-connections">The connections</h3>
-<p><strong><a href="/w/017/">017</a></strong> supplies the roots these identities describe, and the discriminant that measures their separation. <strong><a href="/w/019/">019</a></strong> proves that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>1</mn></msub><annotation encoding="application/x-tex">r_1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>2</mn></msub><annotation encoding="application/x-tex">r_2</annotation></semantics></math> always exist, so the identities are never vacuous. <strong><a href="/w/102/">102</a></strong> applies the same identities to a characteristic polynomial, where the sum and product of the eigenvalues become the trace and the determinant.</p>
+<p><strong><a href="../017/index.html">017</a></strong> supplies the roots these identities describe, and the discriminant that measures their separation. <strong><a href="../019/index.html">019</a></strong> proves that <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>1</mn></msub><annotation encoding="application/x-tex">r_1</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>2</mn></msub><annotation encoding="application/x-tex">r_2</annotation></semantics></math> always exist, so the identities are never vacuous. <strong><a href="../102/index.html">102</a></strong> applies the same identities to a characteristic polynomial, where the sum and product of the eigenvalues become the trace and the determinant.</p>
 <h3 id="the-reflection">The reflection</h3>
 <p>The formulas are often taught as a shortcut for checking a solution. Their real content is a statement about what a coefficient can know. A coefficient is a symmetric function of the roots, and the symmetric functions are exactly the information that survives when the roots are shuffled. Everything a polynomial can say about its own solutions is said in that language; everything else requires leaving the coefficients behind.</p>
   </div>
@@ -98,22 +98,22 @@
   <section class="entry-next">
     <h2>Connected wonders</h2>
     <ul>
-      <li><a href="/w/017/">017</a> · Quadratic formula</li>
-      <li><a href="/w/019/">019</a> · Fundamental theorem of algebra</li>
-      <li><a href="/w/102/">102</a> · Eigenvalue equation</li>
+      <li><a href="../017/index.html">017</a> · Quadratic formula</li>
+      <li><a href="../019/index.html">019</a> · Fundamental theorem of algebra</li>
+      <li><a href="../102/index.html">102</a> · Eigenvalue equation</li>
     </ul>
   </section>
   <section class="entry-cite">
     <h2>Cite this entry</h2>
-    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://japer.tools/wonders/018-viete-formulas/">https://japer.tools/wonders/018-viete-formulas/</a></p>
+    <p><a href="cite.bib">BibTeX</a> · <a href="cite.json">JSON-LD</a> · canonical URL <a href="https://ericmourant.xyz/mw/wonders/018-viete-formulas/">https://ericmourant.xyz/mw/wonders/018-viete-formulas/</a></p>
   </section>
-  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="/w/017/">← 017 Quadratic formula</a><a rel="next" href="/w/019/">019 Fundamental theorem of algebra →</a></nav>
+  <nav class="entry-nav" aria-label="Neighbouring wonders"><a rel="prev" href="../017/index.html">← 017 Quadratic formula</a><a rel="next" href="../019/index.html">019 Fundamental theorem of algebra →</a></nav>
 </article>
 </main>
 <footer class="colophon">
   <p>256 Mathematical Wonders · First edition, 2026 · © 2026 Eric Mourant +AI</p>
-  <p>Generated from the manuscript at <a href="https://japer.tools/">https://japer.tools</a>. Mathematics is MathML: no scripts are required to read it.
-  Also available as <a href="https://japer.tools/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
+  <p>Generated from the manuscript at <a href="https://ericmourant.xyz/mw/">https://ericmourant.xyz/mw</a>. Mathematics is MathML: no scripts are required to read it.
+  Also available as <a href="https://ericmourant.xyz/mw/offline/256-mathematical-wonders.html">a single offline file</a> — the whole book, nothing to fetch.</p>
 </footer>
 </body>
 </html>

@@ -4,7 +4,7 @@
   "name": "Logistic map",
   "identifier": "187",
   "description": "A population grows until it runs out of room, and the rule for next year’s numbers is two multiplications and a subtraction. Set the growth parameter low and the population settles to a steady value.",
-  "url": "https://japer.tools/wonders/187-logistic-map/",
+  "url": "https://ericmourant.xyz/mw/wonders/187-logistic-map/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

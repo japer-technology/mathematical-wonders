@@ -1522,27 +1522,27 @@
         {
           "symbol": "ℕ",
           "meaning": "the set of natural numbers",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "ℝ",
           "meaning": "the set of real numbers",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "|X|",
           "meaning": "the cardinality of a set X, its size as a completed collection",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "<",
           "meaning": "strictly smaller cardinality: an injection exists one way and none the other",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "d",
           "meaning": "the constructed diagonal number",
-          "status": "unverified"
+          "status": "verified"
         }
       ],
       "connections": [
@@ -1556,8 +1556,12 @@
       ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers.",
+        "spoken": "The cardinality of the natural numbers is strictly smaller than the cardinality of the real numbers: the naturals can be paired one to one with part of the reals, but no pairing in the other direction exists, so the reals form a strictly larger infinity.",
         "equations": [
+          {
+            "alt": "A proposed list of four real numbers between zero and one: r one equals zero point three one seven seven five and so on, r two equals zero point two zero four zero one and so on, r three equals zero point five nine two six three and so on, r four equals zero point eight eight four one nine and so on, with the diagonal digits underlined.",
+            "note": "a proposed list of the reals between zero and one"
+          },
           {
             "alt": "A decimal number whose nth digit is chosen to differ from the nth digit of the nth row of the table, so that the number differs from every row.",
             "note": "the diagonal construction"
@@ -1567,7 +1571,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 978,
+        "word_count": 990,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -1583,8 +1587,8 @@
         "gaps": [
           "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
           "mathematical review by the author not yet recorded",
-          "the historical account is recorded in the bibliography (cantor1874, cantor1891) with details unchecked; a claim-by-claim check against the printed texts is still required",
-          "spoken descriptions are machine-authored and need review by a screen-reader user"
+          "the historical account is recorded in the bibliography (cantor1874, cantor1891); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author",
+          "spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required"
         ],
         "review_proposed": [
           "math",
@@ -2790,22 +2794,22 @@
         {
           "symbol": "f",
           "meaning": "the flow value, the amount leaving the source",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "s, t",
           "meaning": "the source and the sink of the network",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "c(e)",
           "meaning": "the capacity of pipe e; flow through a pipe lies between zero and its capacity",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "(S, T)",
           "meaning": "a cut: the source lies in S, the sink in T; capacity is the sum of capacities crossing from S to T",
-          "status": "unverified"
+          "status": "verified"
         }
       ],
       "connections": [
@@ -2814,11 +2818,12 @@
       ],
       "sources": [
         "ford1956",
-        "menger1927"
+        "menger1927",
+        "elias1956"
       ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from source to sink equals the smallest total capacity of pipes that any cut must cross.",
+        "spoken": "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from the source to the sink, respecting every pipe capacity and conserving flow at every junction, equals the smallest total capacity of any cut that separates source from sink.",
         "equations": [
           {
             "alt": "The maximum flow equals the minimum cut, written in words.",
@@ -2829,7 +2834,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 918,
+        "word_count": 912,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -2845,8 +2850,8 @@
         "gaps": [
           "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
           "mathematical review by the author not yet recorded",
-          "the historical account is recorded in the bibliography (ford1956, menger1927) with details unchecked; a claim-by-claim check against the printed texts is still required",
-          "spoken descriptions are machine-authored and need review by a screen-reader user"
+          "the historical account is recorded in the bibliography (ford1956, menger1927, elias1956); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author",
+          "spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required"
         ],
         "review_proposed": [
           "math",
@@ -11051,6 +11056,16 @@
           "status": "unverified"
         },
         {
+          "symbol": "b",
+          "meaning": "the right-hand side vector of a square system A x equals b",
+          "status": "verified"
+        },
+        {
+          "symbol": "A_j",
+          "meaning": "the matrix A with column j replaced by b, in Cramer’s rule",
+          "status": "verified"
+        },
+        {
           "symbol": "I",
           "meaning": "the identity matrix, whose determinant is one",
           "status": "unverified"
@@ -11061,7 +11076,9 @@
         "101",
         "105"
       ],
-      "sources": [],
+      "sources": [
+        "cramer1750"
+      ],
       "status": "editorial-review",
       "accessibility": {
         "spoken": "The determinant of the square matrix A, the signed factor by which A scales volume.",
@@ -11101,6 +11118,7 @@
           "the-reflection"
         ],
         "gaps": [
+          "Cramer’s rule, the determinantal formula displaced from the former 101, is named and stated here with its 1750 attribution (cramer1750, record details checked 2026-12-04); no worked example is given, matching the displaced entry's practical caution",
           "Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked",
           "the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch",
           "the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst",
@@ -11145,27 +11163,27 @@
         {
           "symbol": "c",
           "meaning": "the profit vector, one entry per activity",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "x",
           "meaning": "the decision vector, the amounts chosen",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "A",
           "meaning": "the constraint matrix; b the resource limits, so that Ax ≤ b says the plan respects every resource",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "y",
           "meaning": "the dual vector of resource prices",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "c·x",
           "meaning": "the objective to maximise; b·y the dual objective to minimise",
-          "status": "unverified"
+          "status": "verified"
         }
       ],
       "connections": [
@@ -11179,7 +11197,7 @@
       ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "Maximise c transpose x subject to A x less than or equal to b and x greater than or equal to zero. The dual minimises b transpose y subject to A transpose y greater than or equal to c and y nonnegative, and the two optima are equal.",
+        "spoken": "Maximise the profit c dot x by choosing nonnegative quantities x subject to the resource constraints A x at most b. The dual problem minimises the total resource price b dot y with nonnegative prices y, subject to each activity being priced at or above its profit; when both problems are feasible and bounded, the two optimal values are equal.",
         "equations": [
           {
             "alt": "The dual problem: minimise b transpose y subject to A transpose y greater than or equal to c, with y nonnegative.",
@@ -11190,7 +11208,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 869,
+        "word_count": 866,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -11206,8 +11224,8 @@
         "gaps": [
           "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
           "mathematical review by the author not yet recorded",
-          "the historical account is partly recorded in the bibliography (kantorovich1939, gale1951) with details unchecked; the Dantzig 1947 and von Neumann attributions still need keys",
-          "spoken descriptions are machine-authored and need review by a screen-reader user"
+          "the historical account is partly recorded in the bibliography (kantorovich1939, gale1951), whose record details were checked against published records on 2026-12-04; the Dantzig 1947 and von Neumann attributions still need keys",
+          "spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required"
         ],
         "review_proposed": [
           "math",
@@ -17593,27 +17611,27 @@
         {
           "symbol": "A",
           "meaning": "the design matrix, one row per observation and one column per candidate direction",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "y",
           "meaning": "the vector of observations",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "β",
           "meaning": "the vector of coefficients to be chosen",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "β̂",
           "meaning": "the fitted coefficients, the least squares solution",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "r",
           "meaning": "the residual vector y minus A beta-hat, what the model leaves unexplained",
-          "status": "unverified"
+          "status": "verified"
         }
       ],
       "connections": [
@@ -17627,7 +17645,7 @@
       ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "Beta hat equals A transpose A inverse times A transpose y: the coefficient vector making the fitted values the closest point of the model's plane to the observations.",
+        "spoken": "Beta hat equals A transpose A, inverse, times A transpose y: the coefficients for which the fitted values form the closest point of the model's column space to the observed vector y.",
         "equations": [
           {
             "alt": "The normal equations: A transpose A beta equals A transpose y, which state that the residual is perpendicular to every column of A.",
@@ -17638,7 +17656,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 883,
+        "word_count": 890,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -17654,8 +17672,8 @@
         "gaps": [
           "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
           "mathematical review by the author not yet recorded",
-          "legendre1805 and gauss1809 are recorded with details unchecked; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source",
-          "spoken descriptions are machine-authored and need review by a screen-reader user"
+          "the legendre1805 and gauss1809 record details were checked against published records on 2026-12-04; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source",
+          "spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required"
         ],
         "review_proposed": [
           "math",
@@ -18843,27 +18861,27 @@
         {
           "symbol": "n",
           "meaning": "the block length; k the number of message symbols, so the code uses n minus k parity symbols",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "d",
           "meaning": "the minimum Hamming distance between distinct codewords",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "t",
           "meaning": "the number of errors the decoder is guaranteed to correct",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "⊕",
           "meaning": "addition modulo two, the arithmetic of parity",
-          "status": "unverified"
+          "status": "verified"
         },
         {
           "symbol": "p₁, p₂, p₃",
           "meaning": "parity bits in the worked example",
-          "status": "unverified"
+          "status": "verified"
         }
       ],
       "connections": [
@@ -18877,7 +18895,7 @@
       ],
       "status": "editorial-review",
       "accessibility": {
-        "spoken": "The minimum Hamming distance of a code is at least two t plus one if and only if the code can correct t errors: balls of radius t around the codewords are disjoint.",
+        "spoken": "The minimum Hamming distance d of a code satisfies d at least two t plus one exactly when the code corrects t errors: the balls of radius t around distinct codewords are then disjoint, so a word damaged in at most t places sits nearer its own codeword than any other.",
         "equations": [
           {
             "alt": "The codeword zero one one zero zero one one, followed by the three parity sums and their interpretation as the address of the damaged position.",
@@ -18888,7 +18906,7 @@
       },
       "editorial": {
         "imported": false,
-        "word_count": 938,
+        "word_count": 931,
         "sections": [
           "the-wonder",
           "the-expression",
@@ -18904,8 +18922,8 @@
         "gaps": [
           "new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history",
           "mathematical review by the author not yet recorded",
-          "the historical account is partly recorded in the bibliography (hamming1950, shannon1948) with details unchecked; the Golay 1949 attribution still needs a key",
-          "spoken descriptions are machine-authored and need review by a screen-reader user"
+          "the historical account is partly recorded in the bibliography (hamming1950, shannon1948); the hamming1950 record details were checked against published records on 2026-12-04; the Golay 1949 attribution still needs a key",
+          "spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required"
         ],
         "review_proposed": [
           "math",
@@ -29690,7 +29708,7 @@
   "stats": {
     "entries": 256,
     "parts": 16,
-    "words": 286347,
+    "words": 286350,
     "by_kind": {
       "mixed": 19,
       "math": 237
@@ -29698,6 +29716,6 @@
     "by_status": {
       "editorial-review": 256
     },
-    "gaps": 993
+    "gaps": 994
   }
 }

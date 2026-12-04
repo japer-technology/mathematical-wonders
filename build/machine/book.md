@@ -1780,7 +1780,7 @@ Georg Cantor established in 1874 that the real numbers cannot be paired with the
 natural numbers; that argument used nested intervals. In 1891 he published the
 shorter diagonal argument given below, which is the form the world remembers.
 The dates and the content of the two papers are recorded in the bibliography,
-with the details still marked unchecked there. The reception of Cantor’s ideas, and the resistance they
+and the record details were checked on 2026-12-04. The reception of Cantor’s ideas, and the resistance they
 met, are deliberately left out of this entry.
 
 ### The insight
@@ -1842,9 +1842,10 @@ refutes any claimed complete system.
 There is something vertiginous in the argument’s economy. The diagonal number
 is defined by nothing except the list it refutes, and it costs one digit per
 row to show that a completed infinity cannot be squeezed into a sequence. The
-real numbers owe the result to their completeness — the decimals fill in all
-the gaps — and the argument converts that fullness into a weapon against any
-attempt to enumerate them.
+decimal argument leans on the completeness of the reals — the decimals fill
+in all the gaps — and converts that fullness into a weapon against any
+attempt to enumerate them; the diagonal move itself, however, needs nothing
+beyond the table it refutes.
 
 ## 014. Fibonacci recurrence {#w014}
 
@@ -3485,8 +3486,8 @@ also gave the augmenting-path method below; a closely related analysis
 appeared the same year from Elias, Feinstein and Shannon. The combinatorial
 ancestor is Menger’s theorem of 1927, which says the maximum number of
 edge-disjoint paths between two vertices equals the minimum number of edges
-whose removal separates them. All of these attributions are recorded in the bibliography, with the details
-still marked unchecked there.
+whose removal separates them. All of these attributions are recorded in the bibliography, and the record
+details were checked on 2026-12-04.
 
 ### The insight
 
@@ -14696,9 +14697,13 @@ the number of columns. A nonzero determinant is exactly full rank with trivial
 null space, so rank–nullity explains why a zero determinant forces a nonzero
 vector into the kernel.
 
-An explicit solution formula — each unknown of a square system a ratio of two
-determinants — shows the determinant as an algorithm; practical solving uses
-elimination instead.
+An explicit solution formula, Cramer’s rule, shows the determinant as an
+algorithm. For a square system $Ax=b$ with $\det A\neq 0$, the $j$th unknown
+is $\det(A_j)/\det(A)$, where $A_j$ is $A$ with column $j$ replaced by $b$ —
+each unknown is a ratio of two determinants. Gabriel Cramer published the
+rule in 1750 in an appendix to his treatise on algebraic curves; practical
+solving uses elimination instead, because the formula costs far more work
+than it saves once the system grows beyond a handful of unknowns.
 
 **[105](#w105)**, LU decomposition, is how the determinant is computed.
 Elimination gives a triangular matrix, and the determinant is the product of
@@ -14766,7 +14771,7 @@ Dantzig devised the simplex method in 1947, a vertex-walking algorithm that
 made large instances solvable. John von Neumann recognised the connection with
 game theory and the minimax theorem. Strong duality was established by Gale,
 Kuhn and Tucker in 1951. The Kantorovich and Gale–Kuhn–Tucker attributions are recorded in the
-bibliography, with the details still marked unchecked there.
+bibliography, and the record details were checked on 2026-12-04.
 
 ### The insight
 
@@ -23331,9 +23336,9 @@ Why squares? Squaring is differentiable, which turns “minimise” into “solv
 linear equations”, but the deeper reason is Pythagorean. The residual vector
 decomposes the observation into a fitted part in the model’s plane and an
 unexplained part perpendicular to it, and squared lengths then add: the sum of
-squared residuals is the squared distance from $y$ to the plane. No other
-distance behaves this way. Least squares is the Euclidean geometry of
-estimation.
+squared residuals is the squared distance from $y$ to the plane. Among the usual
+distances on vectors, only the Euclidean one behaves this way. Least squares
+is the Euclidean geometry of estimation.
 
 ### The demonstration
 
@@ -25022,8 +25027,8 @@ Richard Hamming devised the code below at Bell Labs, published in 1950, with
 the explicit goal of building a machine that detects its own errors and
 repairs them. Claude Shannon’s 1948 analysis had already proved reliable
 communication possible in principle; Hamming supplied the first practical
-instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, with the details still
-marked unchecked there.
+instance. Marcel Golay had constructed related codes in a 1949 letter. The attributions are recorded in the bibliography, and the record details were
+checked on 2026-12-04.
 
 ### The insight
 
@@ -38923,6 +38928,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - Cover, Thomas M.; Thomas, Joy A., *Elements of Information Theory*, 2006.
 - Cowan, Clyde L.; Reines, Frederick; Harrison, Francis B.; Kruse, Herald W.; McGuire, Austin D., *Detection of the free neutrino: a confirmation*, 1956.
 - Cramer, Gabriel, *Introduction à l'analyse des lignes courbes algébriques*, 1750.
+- Cramer, Gabriel, *Introduction à l'analyse des lignes courbes algébriques*, 1750.
 - Cramér, Harald, *Mathematical Methods of Statistics*, 1946.
 - Cramér, Harald, *Sur un nouveau théorème-limite de la théorie des probabilités*, 1938.
 - Crandall, Richard; Pomerance, Carl, *Prime Numbers: A Computational Perspective*, 2005.
@@ -38998,6 +39004,7 @@ The notation below is collected from the manuscript itself: each symbol, how it 
 - einstein1925, 1925.
 - einsteinrosen1937, 1937.
 - Eisenstein, Gotthold, *Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste*, 1844.
+- Elias, Peter; Feinstein, Amiel; Shannon, Claude E., *A note on the maximum flow through a network*, 1956.
 - Enz, Charles P., *No Time to Be Brief: A Scientific Biography of Wolfgang Pauli*, 2002.
 - Eoetvoes, Roland von, *Ueber die Anziehung der Erde auf verschiedene Substanzen*, 1890.
 - Eoetvoes, Roland von; Pekar, Dezso; Fekete, Jeno, *Beitraege zum Gesetze der Proportionalitaet von Traegheit und Gravitaet*, 1922.

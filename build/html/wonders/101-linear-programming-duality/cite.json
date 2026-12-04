@@ -4,7 +4,7 @@
   "name": "Linear programming duality",
   "identifier": "101",
   "description": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand.",
-  "url": "https://japer.tools/wonders/101-linear-programming-duality/",
+  "url": "https://ericmourant.xyz/mw/wonders/101-linear-programming-duality/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {

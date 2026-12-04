@@ -4,7 +4,7 @@
   "name": "Wilson’s theorem",
   "identifier": "085",
   "description": "Seven is prime, and $6!=720$ leaves remainder $6$ modulo $7$ — that is, $-1$. Six is composite, and $5!=120$ leaves remainder $0$ modulo $6$.",
-  "url": "https://japer.tools/wonders/085-wilson-theorem/",
+  "url": "https://ericmourant.xyz/mw/wonders/085-wilson-theorem/",
   "inLanguage": "en-AU",
   "learningResourceType": "entry",
   "isPartOf": {
