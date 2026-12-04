@@ -19,7 +19,7 @@ classifiers = [
 dependencies = [
   "PyYAML==6.0.3",
   "jsonschema==4.26.0",
-  "pypdf==6.21.4",
+  "pypdf==7.2.0",
   "python-docx==1.2.0",
   # Drawings into the Word edition: a small Rust SVG rasteriser with wheels.
   "resvg-py==0.5.0",
