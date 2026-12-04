@@ -60,10 +60,14 @@ accessibility:
     note: the defining relation of the field with four elements
   - alt: x to the fourth minus x equals x times x plus one times x squared plus x plus one, over the field with two elements.
     note: the factorisation whose roots are exactly the four elements of the field with four elements
+  equations:
+    - alt: "The freshman's dream: a plus b, all to the p, equals a to the p plus b to the p."
+    - alt: "The relation in the four-element field: omega squared equals omega plus one."
+    - alt: "The factorisation over the two-element field: x to the fourth minus x equals x times x plus one times x squared plus x plus one."
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1288
   sections:
   - the-wonder
   - the-expression

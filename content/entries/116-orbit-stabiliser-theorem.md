@@ -50,10 +50,12 @@ accessibility:
   equations:
   - alt: Twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight, the five ways the twenty-four rotations of a cube split into an orbit size and a stabiliser size.
     note: five actions of the cube's rotation group
+  equations:
+    - alt: "The worked orbit-stabiliser count: twenty-four equals eight times three, equals six times four, equals twelve times two, equals four times six, equals three times eight."
   status: auto
 editorial:
   imported: false
-  word_count: 1063
+  word_count: 1116
   sections:
   - the-wonder
   - the-expression

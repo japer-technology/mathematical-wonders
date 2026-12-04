@@ -55,10 +55,13 @@ accessibility:
     note: the cycle index of the dihedral group of the hexagon
   - alt: Z of D six with each a sub k replaced by one plus t to the k equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth.
     note: the substituted cycle index whose coefficients count patterns by chlorine number
+  equations:
+    - alt: "The cycle-index polynomial of the dihedral group D six: one twelfth of a one to the sixth plus three a one squared a two squared plus four a two cubed plus two a three squared plus two a six."
+    - alt: "The substituted generating function: the cycle index evaluated at one plus t equals one plus t plus three t squared plus three t cubed plus three t to the fourth plus t to the fifth plus t to the sixth."
   status: auto
 editorial:
   imported: false
-  word_count: 1120
+  word_count: 1209
   sections:
   - the-wonder
   - the-expression

@@ -50,10 +50,12 @@ accessibility:
   equations:
   - alt: The number of Sylow p-subgroups is congruent to one modulo p and divides m, the part of the group order coprime to p.
     note: the two arithmetic constraints of the third Sylow theorem
+  equations:
+    - alt: "The Sylow count conditions: n sub p is congruent to one modulo p, and n sub p divides m."
   status: auto
 editorial:
   imported: false
-  word_count: 1054
+  word_count: 1138
   sections:
   - the-wonder
   - the-expression

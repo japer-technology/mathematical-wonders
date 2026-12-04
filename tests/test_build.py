@@ -170,6 +170,21 @@ class TestValidation(unittest.TestCase):
         with self.assertRaises(jsonschema.ValidationError):
             jsonschema.validate(broken, schema)
 
+    def test_plain_body_strips_math_and_markup(self):
+        from wonders.loader import plain_body
+        body = ("### The wonder\n\nA value $x + 1$ and a display\n\n"
+                "$$\n\\frac{1}{2}\n$$\n\n**bold** and [a link](https://example.com).\n")
+        out = plain_body(body)
+        self.assertNotIn("frac", out)
+        self.assertNotIn("$", out)
+        self.assertNotIn("**", out)
+        self.assertNotIn("(https://example.com)", out)
+        self.assertIn("A value and a display", out)
+        self.assertIn("bold and a link", out)
+        # wrapped inline math also strips
+        self.assertNotIn("x", plain_body("word $x +\n1$ tail"))
+        self.assertIn("word tail", plain_body("word $x +\n1$ tail"))
+
 
 if __name__ == "__main__":
     unittest.main()

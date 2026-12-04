@@ -31,7 +31,7 @@ make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~3 s
 make status     # what exists, and how big it is
 make validate   # 1,294 checks: structure, notation, references, records, artefacts, layout
-make test       # 115 unit tests for the build and view layers
+make test       # 117 unit tests for the build and view layers
 make all        # every publication format
 ```
 
@@ -47,6 +47,14 @@ an exact equivalent if you would rather not install it:
 | `make all` | `python wonders.py build all` |
 | `make book` | `python wonders.py build pdf` |
 | `make web` | `python wonders.py build web` |
+| `make epub` | `python wonders.py build epub` |
+| `make word` | `python wonders.py build word` |
+| `make text` | `python wonders.py build text` |
+| `make qr` | `python wonders.py qr` |
+| `make catalogue` | `python wonders.py catalogue` |
+| `make records` | `python wonders.py records`; `make record-check` audits the records |
+| `make views` | `python wonders.py views`; `make views-check` proves coverage and determinism |
+| `make clean` | removes generated artefacts (`build/`) |
 | `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,square --formats pdf,svg,png` |
 | `make editions` | `python wonders.py edition` — every trim in `book.yaml` (add `EDITIONS=a6,a4` for a subset) |
 | `make editions-sheet` | `python tools/make_edition_sheet.py` — `build/reports/editions-ladder.png`, one page from every trim |
@@ -82,7 +90,7 @@ build/fit/       the per-trim measurements              (fit.py)
 2. **`archive/original-import/` is the author's manuscripts, byte-identical.**
    A validator check proves the migrated text still matches it paragraph by
    paragraph, and fails the build if it stops.
-3. **Every wonder is now at the intended standard** — 256 entries, 284,286 words,
+3. **Every wonder is now at the intended standard** — 256 entries, 309,361 words,
    ten sections each, all at `editorial-review` pending independent review. What
    comes next is the record layer described in `brainstorm/plan.md`, which turns
    those facts into pages, timelines, plates and a dataset without re-authoring

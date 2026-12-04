@@ -59,10 +59,12 @@ accessibility:
   equations:
   - alt: e equals one plus one plus one half plus one sixth plus the remainder after the cubic polynomial, and the size of that remainder is at most e divided by twenty-four.
     note: the cubic expansion of the exponential at one, with its Lagrange error bound
+  equations:
+    - alt: "The worked Taylor estimate: e equals one plus one plus one half plus one sixth plus the remainder R three, and the absolute value of R three is at most e over twenty-four, about zero point one one three three."
   status: auto
 editorial:
   imported: false
-  word_count: 1143
+  word_count: 1247
   sections:
   - the-wonder
   - the-expression

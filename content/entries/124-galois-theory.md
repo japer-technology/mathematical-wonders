@@ -61,10 +61,13 @@ accessibility:
     note: the counting identity that makes the correspondence possible
   - alt: x cubed minus two equals x minus the cube root of two, times x minus omega times the cube root of two, times x minus omega squared times the cube root of two.
     note: the factorisation of the cubic used in the demonstration
+  equations:
+    - alt: "The degree equality: the size of the Galois group of L over K equals the degree of the extension L over K."
+    - alt: "The three conjugate roots: cube root of two, omega times cube root of two, and omega squared times cube root of two."
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1282
   sections:
   - the-wonder
   - the-expression

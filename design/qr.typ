@@ -10,5 +10,5 @@
 #let qr-code(id, size: 20mm) = image(
   "/build/qr/" + id + ".svg",
   width: size,
-  alt: "QR code: wonder " + id + " at japer.tools/mw.html?w=" + id,
+  alt: "QR code linking to the online page for wonder " + id,
 )

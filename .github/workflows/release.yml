@@ -1,6 +1,7 @@
 # Rebuild the gallery outputs and attach them to the tag's GitHub Release.
-# The repository tracks only the reading formats; posters and the art editions
-# are regenerated here so a release always matches the tagged manuscript.
+# Posters are committed in the repository; this workflow rebuilds the matrix
+# from the tagged manuscript (a determinism gate) and builds the art editions,
+# which are not committed, so a release always matches the tag.
 
 name: release
 

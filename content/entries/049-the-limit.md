@@ -54,10 +54,13 @@ accessibility:
     note: the epsilon-delta definition unpacked
   - alt: The distance from three x plus one to seven equals the distance from three x to six, which is three times the distance from x to two, and that is less than three delta, which equals epsilon.
     note: the algebra of the worked example
+  equations:
+    - alt: "For every epsilon greater than zero there exists delta greater than zero such that whenever zero is less than the absolute value of x minus a, and that is less than delta, the absolute value of f of x minus L is less than epsilon."
+    - alt: "The worked estimate: the absolute value of three x plus one minus seven equals three times the absolute value of x minus two, which is less than three delta, set equal to epsilon."
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1218
   sections:
   - the-wonder
   - the-expression

@@ -9,10 +9,20 @@
 #   make watch      rebuild that wonder whenever you save it
 #   make validate   run every automated check
 #   make book       print-ready PDF + digital PDF + print cover
+#   make epub       the EPUB 3 package
+#   make word       the Word edition (with every mark drawn in)
+#   make text       the plain-text edition
+#   make web        the HTML book, catalogue and every view
+#   make qr         the 256 printed QR codes
+#   make catalogue  the catalogue export (catalogue/export/catalogue.json)
+#   make records    rebuild the record layer; make record-check audits it
+#   make views      rebuild the view layer; make views-check verifies it
 #   make all        every format
 #   make posters    posters for one wonder (ID=067)
 #   make posters-all  posters for all 256 wonders (slow)
 #   make editions   the art editions: one PDF per trim in book.yaml (build/editions/)
+#   make status     what exists, and its size
+#   make clean      remove generated artefacts (content and catalogue untouched)
 
 PY := $(shell command -v python3 2>/dev/null || command -v python)
 VENV_PY := $(shell if [ -x .venv/Scripts/python.exe ]; then echo .venv/Scripts/python.exe; else echo .venv/bin/python; fi)

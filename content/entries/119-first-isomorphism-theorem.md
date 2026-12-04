@@ -64,10 +64,15 @@ accessibility:
     note: the exponential map used in the demonstration
   - alt: e to the power two pi i times two point seven equals e to the power two pi i times zero point seven, because the two inputs differ by the integer two.
     note: numerical check that two numbers in the same coset have the same image
+  equations:
+    - alt: "The kernel of phi: the set of group elements g with phi of g equal to the identity of H."
+    - alt: "The coset independence check: phi of g prime equals phi of g times phi of k, which equals phi of g."
+    - alt: "The example homomorphism from the real line to the circle: phi of t equals e to the two pi i t."
+    - alt: "The worked wrap-around: e to the two pi i times two point seven equals e to the two pi i times zero point seven plus two, which equals e to the two pi i times zero point seven."
   status: auto
 editorial:
   imported: false
-  word_count: 1148
+  word_count: 1247
   sections:
   - the-wonder
   - the-expression

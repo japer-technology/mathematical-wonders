@@ -53,10 +53,12 @@ accessibility:
   equations:
   - alt: The retraction point equals x plus t times the displacement from f of x to x, where t is the positive number that puts the result on the boundary sphere.
     note: the retraction formula used in the worked example
+  equations:
+    - alt: "The retraction construction: r of x equals x plus t times d, with t greater than zero chosen so that the absolute value of r of x equals one."
   status: auto
 editorial:
   imported: false
-  word_count: 1132
+  word_count: 1228
   sections:
   - the-wonder
   - the-expression

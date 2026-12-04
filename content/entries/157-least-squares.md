@@ -44,9 +44,6 @@ sources:
 status: editorial-review
 accessibility:
   spoken: "Beta hat equals A transpose A, inverse, times A transpose y: the coefficients for which the fitted values form the closest point of the model's column space to the observed vector y."
-  equations:
-    - alt: "The normal equations: A transpose A beta equals A transpose y, which state that the residual is perpendicular to every column of A."
-      note: the same requirement as a linear system
   status: auto
 editorial:
   imported: false

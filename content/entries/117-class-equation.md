@@ -52,10 +52,12 @@ accessibility:
   equations:
   - alt: The size of the centre is congruent to the order of the group modulo p, so for a group whose order is a power of p the centre has size divisible by p.
     note: the congruence that drives the p-group argument
+  equations:
+    - alt: "The congruence from the class equation: the size of the centre of G is congruent to the size of G, which is congruent to zero modulo p."
   status: auto
 editorial:
   imported: false
-  word_count: 1057
+  word_count: 1161
   sections:
   - the-wonder
   - the-expression

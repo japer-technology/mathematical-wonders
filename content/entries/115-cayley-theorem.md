@@ -51,10 +51,12 @@ accessibility:
   equations:
   - alt: The four left translations of the integers modulo four are the identity, the four-cycle, the double transposition and the reversed four-cycle.
     note: the left regular representation of the cyclic group of order four
+  equations:
+    - alt: "The four left multiplications in the cyclic group of order four: L zero is the identity, L one is the cycle zero one two three, L two swaps zero with two and one with three, L three is the cycle zero three two one."
   status: auto
 editorial:
   imported: false
-  word_count: 1023
+  word_count: 1129
   sections:
   - the-wonder
   - the-expression

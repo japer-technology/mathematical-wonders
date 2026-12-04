@@ -64,10 +64,13 @@ accessibility:
   - alt: The area of a geodesic triangle equals the square of the sphere’s radius multiplied
       by the amount by which its three angles exceed pi.
     note: the spherical triangle formula used in the worked example
+  equations:
+    - alt: "The Gauss-Bonnet equality: the integral of the Gaussian curvature over the surface equals two pi times the Euler characteristic, minus the sum of the angle defects."
+    - alt: "The triangle-area form: the area A equals R squared times alpha plus beta plus gamma minus pi."
   status: auto
 editorial:
   imported: false
-  word_count: 1157
+  word_count: 1244
   sections:
   - the-wonder
   - the-expression

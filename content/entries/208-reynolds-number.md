@@ -57,10 +57,14 @@ accessibility:
     note: low-Reynolds-number example
   - alt: The Reynolds number for water at half a metre per second in a pipe of twenty millimetres diameter is one point zero times ten to the fourth.
     note: pipe-flow example
+  equations:
+    - alt: "The ratio defining the Reynolds number: inertia rho U squared over L, divided by viscosity mu U over L squared, equals rho U L over mu."
+    - alt: "The microorganism check: Re equals one thousand times three point zero times ten to the minus five times two point zero times ten to the minus six, all over one point zero times ten to the minus three, which is six point zero times ten to the minus five."
+    - alt: "The water-pipe check: Re equals nine hundred and ninety-eight times zero point five zero times zero point zero two zero, over one point zero times ten to the minus three, which is one point zero times ten to the fourth."
   status: auto
 editorial:
   imported: false
-  word_count: 1087
+  word_count: 1189
   sections:
   - the-wonder
   - the-expression

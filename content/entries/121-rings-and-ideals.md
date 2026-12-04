@@ -61,10 +61,15 @@ accessibility:
     note: the two matrices used to show that a left ideal need not be two-sided
   - alt: Six equals two times three, and also equals one plus the square root of minus five times one minus the square root of minus five.
     note: the two factorisations of six in the ring of integers adjoined the square root of minus five
+  equations:
+    - alt: "The absorption property: r times I is contained in I, and I times r is contained in I."
+    - alt: "The quotient-ring product: a plus I times b plus I equals a b plus a I plus I b plus I."
+    - alt: "The two example matrices: A with first row one, zero and second row zero, zero; B with first row one, one and second row zero, one."
+    - alt: "The non-unique factorisation: six equals two times three, and also equals one plus square root of minus five times one minus square root of minus five."
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1325
   sections:
   - the-wonder
   - the-expression

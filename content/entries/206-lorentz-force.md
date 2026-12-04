@@ -60,10 +60,13 @@ accessibility:
     note: circular motion in a uniform magnetic field, with the worked value
   - alt: The period equals two pi m divided by q B, which is six point five six times ten to the minus eight seconds.
     note: cyclotron period for the same proton
+  equations:
+    - alt: "The radius calculation: q v B equals m v squared over r, so r equals m v over q B, which with the proton numbers is one point zero four times ten to the minus two metres."
+    - alt: "The period calculation: T equals two pi m over q B, which with the proton numbers is six point five six times ten to the minus eight seconds."
   status: auto
 editorial:
   imported: false
-  word_count: 1094
+  word_count: 1195
   sections:
   - the-wonder
   - the-expression

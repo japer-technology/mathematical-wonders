@@ -59,10 +59,14 @@ accessibility:
     note: the calculation that shows where normality is needed
   - alt: The left cosets of the two-element subgroup are the subgroup itself, the pair containing the transposition swapping one and three together with the three-cycle, and the pair containing the other transposition together with the other three-cycle.
     note: the left coset decomposition of the symmetric group on three letters by a non-normal subgroup
+  equations:
+    - alt: "The product rule for cosets: g N times k N equals g k N."
+    - alt: "The well-definedness check: g n one times k n two equals g k times k inverse n one k times n two, which lies in the coset g k N."
+    - alt: "The worked example with H equal to e and the transposition one two: the coset one three H is one three and one two three; the coset two three H is two three and one three two."
   status: auto
 editorial:
   imported: false
-  word_count: 1141
+  word_count: 1244
   sections:
   - the-wonder
   - the-expression

@@ -46,10 +46,12 @@ accessibility:
   equations:
   - alt: g of x equals f of x minus the chord, that is, minus f of a plus the fraction f of b minus f of a over b minus a, times x minus a.
     note: the auxiliary function that reduces the theorem to Rolle’s theorem
+  equations:
+    - alt: "The auxiliary function g of x equals f of x minus the secant line f of a plus the quotient f of b minus f of a over b minus a, times x minus a."
   status: auto
 editorial:
   imported: false
-  word_count: 1048
+  word_count: 1117
   sections:
   - the-wonder
   - the-expression

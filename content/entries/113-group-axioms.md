@@ -47,10 +47,12 @@ accessibility:
   equations:
   - alt: The product a b is rewritten as the product c b times a b, regrouped twice using associativity, reduced to c b using the one-sided inverse of b, and so equals e. A second line shows a e equals a, so e is also a right identity.
     note: the derivation that one-sided axioms give the two-sided versions
+  equations:
+    - alt: "The uniqueness chain: a b equals e times a b, which equals c b times a b, then c times b a b, then c times b a times b, and finally c e b, which is c b, which is e."
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1240
   sections:
   - the-wonder
   - the-expression

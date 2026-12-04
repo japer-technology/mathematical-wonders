@@ -57,10 +57,14 @@ accessibility:
     note: Bernoulli equation between two points on a streamline
   - alt: The speed at the narrow section is the area ratio twelve over four times one point two, which is three point six metres per second, and the pressure drop is one half times nine hundred and ninety-eight times the difference of the squared speeds, which is five point seven kilopascals.
     note: Venturi example
+  equations:
+    - alt: "The differential form along a streamline: rho v times d v over d s equals minus d p over d s minus rho g times d h over d s."
+    - alt: "Bernoulli's equality between two points: p one plus one half rho v one squared plus rho g h one equals p two plus one half rho v two squared plus rho g h two."
+    - alt: "The worked flow: v two equals the area ratio A one over A two times v one, which is three point six metres per second, and the pressure drop is five point seven kilopascals."
   status: auto
 editorial:
   imported: false
-  word_count: 1136
+  word_count: 1207
   sections:
   - the-wonder
   - the-expression

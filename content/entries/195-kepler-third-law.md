@@ -64,10 +64,15 @@ accessibility:
     note: numerical check in SI units
   - alt: T squared equals four pi squared a cubed divided by G times the sum of M and m.
     note: the two-body form with the mass sum
+  equations:
+    - alt: "The circular-orbit balance: G M m over r squared equals m v squared over r."
+    - alt: "The period formula: T equals two pi r over v, which equals two pi times the square root of r cubed over G M."
+    - alt: "The Earth check: T squared over a cubed equals three point one five six times ten to the seventh, squared, over one point four nine six times ten to the eleventh, cubed, which is two point nine seven times ten to the minus nineteen seconds squared per metre cubed."
+    - alt: "The two-body refinement: T squared equals four pi squared a cubed over G times M plus m."
   status: auto
 editorial:
   imported: false
-  word_count: 1139
+  word_count: 1191
   sections:
   - the-wonder
   - the-expression

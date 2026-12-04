@@ -48,10 +48,13 @@ accessibility:
     note: the alternating sum contributed by one element
   - alt: The size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which equals seventy-four.
     note: the worked three-set count
+  equations:
+    - alt: "The inclusion-exclusion coefficient sum: for j from one to k, add minus one to the j plus one times C of k choose j."
+    - alt: "The worked union: the size of A union B union C equals fifty plus thirty-three plus twenty, minus sixteen, minus ten, minus six, plus three, which is seventy-four."
   status: auto
 editorial:
   imported: false
-  word_count: 1116
+  word_count: 1177
   sections:
   - the-wonder
   - the-expression

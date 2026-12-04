@@ -58,10 +58,13 @@ accessibility:
     note: the delta-hedged portfolio and its instantaneous change
   - alt: The call value equals the stock price times the normal distribution function of d one, minus the strike discounted at the risk-free rate times the same function of d two, where d one is the log of price over strike plus the rate plus half the variance, all divided by sigma times the root of the time remaining.
     note: the closed-form European call price
+  equations:
+    - alt: "The hedged portfolio: Pi equals V minus V S times S, and its change is the time derivative of V plus one half sigma squared S squared times the second derivative of V, all times d t."
+    - alt: "The Black-Scholes price: V equals S times Phi of d one minus K e to the minus r times T minus t, times Phi of d two, where d one is the log of S over K plus r plus one half sigma squared, times T minus t, all over sigma times the square root of T minus t."
   status: auto
 editorial:
   imported: false
-  word_count: 1149
+  word_count: 1267
   sections:
   - the-wonder
   - the-expression

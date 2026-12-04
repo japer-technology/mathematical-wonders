@@ -45,9 +45,6 @@ sources:
 status: editorial-review
 accessibility:
   spoken: "The minimum Hamming distance d of a code satisfies d at least two t plus one exactly when the code corrects t errors: the balls of radius t around distinct codewords are then disjoint, so a word damaged in at most t places sits nearer its own codeword than any other."
-  equations:
-    - alt: The codeword zero one one zero zero one one, followed by the three parity sums and their interpretation as the address of the damaged position.
-      note: the worked encode–damage–recover sequence
   status: auto
 editorial:
   imported: false

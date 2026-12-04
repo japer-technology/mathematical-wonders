@@ -48,10 +48,12 @@ accessibility:
   equations:
   - alt: The six permutations of three letters split into three disjoint pairs, the subgroup fixing one letter, the pair consisting of the transposition swapping one and three together with the three-cycle, and the pair consisting of the other transposition together with the other three-cycle.
     note: the left coset decomposition of the symmetric group on three letters
+  equations:
+    - alt: "The left-coset partition of S three: the set e and the transposition one two, together with the coset one three and one two three, together with the coset two three and one three two."
   status: auto
 editorial:
   imported: false
-  word_count: 1137
+  word_count: 1187
   sections:
   - the-wonder
   - the-expression

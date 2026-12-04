@@ -58,10 +58,13 @@ accessibility:
     note: the decomposition asserted by the theorem
   - alt: Three hundred and sixty equals two cubed times three squared times five.
     note: the factorisation used to count the abelian groups of that order
+  equations:
+    - alt: "The decomposition: G is isomorphic to the direct product of cyclic groups of orders n one, n two, and so on up to n k."
+    - alt: "The worked prime factorisation: three hundred and sixty equals two cubed times three squared times five."
   status: auto
 editorial:
   imported: false
-  word_count: 1119
+  word_count: 1294
   sections:
   - the-wonder
   - the-expression

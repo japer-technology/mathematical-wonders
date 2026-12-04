@@ -55,10 +55,13 @@ accessibility:
     note: the Riemann sum for the worked example, summed in closed form
   - alt: The integral from zero to two of three x squared with respect to x equals x cubed evaluated between zero and two, which is eight minus zero, which is eight.
     note: the same integral evaluated with an antiderivative
+  equations:
+    - alt: "The Riemann-sum approximation: the sum from i equals one to n of three times two i over n, all squared, times two over n, equals twenty-four over n cubed times the sum of i squared, which equals four times n plus one times two n plus one, over n squared."
+    - alt: "The exact integral: the integral from zero to two of three x squared equals x cubed evaluated between zero and two, which is eight."
   status: auto
 editorial:
   imported: false
-  word_count: 1073
+  word_count: 1172
   sections:
   - the-wonder
   - the-expression

@@ -66,10 +66,14 @@ accessibility:
   - alt: The Gaussian curvature equals minus one over the radius of latitude, multiplied
       by the second derivative of that radius with respect to arc length.
     note: the curvature formula for a surface of revolution
+  equations:
+    - alt: "The small-disc area: A equals pi r squared times one minus K r squared over twelve."
+    - alt: "The line element of the surface of revolution: d s squared plus r of s squared times d theta squared."
+    - alt: "The curvature formula: K equals minus one over r times the second derivative of r with respect to s."
   status: auto
 editorial:
   imported: false
-  word_count: 1144
+  word_count: 1221
   sections:
   - the-wonder
   - the-expression

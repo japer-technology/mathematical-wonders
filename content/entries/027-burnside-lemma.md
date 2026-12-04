@@ -50,10 +50,12 @@ accessibility:
   equations:
   - alt: Seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all divided by twenty-four, equals one thousand three hundred and sixty-eight divided by twenty-four, which equals fifty-seven.
     note: the cube colouring average over the 24 rotations
+  equations:
+    - alt: "The worked Burnside count: seven hundred and twenty-nine plus six times twenty-seven plus three times eighty-one plus eight times nine plus six times twenty-seven, all over twenty-four, equals thirteen sixty-eight over twenty-four, which is fifty-seven."
   status: auto
 editorial:
   imported: false
-  word_count: 1128
+  word_count: 1178
   sections:
   - the-wonder
   - the-expression

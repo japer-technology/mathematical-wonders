@@ -50,7 +50,7 @@ accessibility:
   status: auto
 editorial:
   imported: false
-  word_count: 1150
+  word_count: 1290
   sections:
     - the-wonder
     - the-expression

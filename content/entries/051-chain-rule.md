@@ -53,10 +53,12 @@ accessibility:
   equations:
   - alt: The derivative of three x squared plus one, all raised to the fifth power, equals five times three x squared plus one to the fourth power, times six x, which is thirty x times three x squared plus one to the fourth power.
     note: the worked example, with the inner derivative exposed
+  equations:
+    - alt: "The worked chain rule: the derivative of three x squared plus one, all to the fifth, is five times three x squared plus one to the fourth, times six x, which is thirty x times three x squared plus one to the fourth."
   status: auto
 editorial:
   imported: false
-  word_count: 1132
+  word_count: 1252
   sections:
   - the-wonder
   - the-expression

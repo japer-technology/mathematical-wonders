@@ -55,10 +55,12 @@ accessibility:
   - alt: The winding number of the curve about the point p equals one over two pi times
       the integral along the curve of the change in the argument of z minus p.
     note: the winding number integral used in the worked example
+  equations:
+    - alt: "The winding number: n of gamma at p equals one over two pi times the contour integral around gamma of the differential of the argument of z minus p."
   status: auto
 editorial:
   imported: false
-  word_count: 1151
+  word_count: 1193
   sections:
   - the-wonder
   - the-expression

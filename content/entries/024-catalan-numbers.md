@@ -45,10 +45,13 @@ accessibility:
     note: the first-return recurrence
   - alt: C of six choose three minus C of six choose two equals twenty minus fifteen, which equals five, and also equals one quarter of C of six choose three.
     note: the reflection count at n equals three
+  equations:
+    - alt: "The Catalan recurrence: C sub n equals the sum from i equals zero to n minus one of C sub i times C sub n minus one minus i."
+    - alt: "The worked check: C of six choose three minus C of six choose two equals twenty minus fifteen, which is five, equal to one quarter of C of six choose three."
   status: auto
 editorial:
   imported: false
-  word_count: 1128
+  word_count: 1249
   sections:
   - the-wonder
   - the-expression

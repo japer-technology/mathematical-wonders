@@ -58,10 +58,13 @@ accessibility:
     note: the bound as an inequality
   - alt: Entropy over Boltzmann’s constant equals the area over four Planck areas, which also equals four pi times Newton’s constant times the mass squared, divided by h bar times the speed of light.
     note: the black-hole case and its mass dependence
+  equations:
+    - alt: "The holographic bound: the entropy S is at most k B times the area A, over four times the Planck length squared."
+    - alt: "The saturation equality: S over k B equals A over four Planck lengths squared, which equals four pi r s squared c cubed over four h-bar G, equal to four pi G M squared over h-bar c."
   status: auto
 editorial:
   imported: false
-  word_count: 1145
+  word_count: 1276
   sections:
   - the-wonder
   - the-expression

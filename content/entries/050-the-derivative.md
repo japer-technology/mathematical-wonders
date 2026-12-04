@@ -49,10 +49,12 @@ accessibility:
   equations:
   - alt: The quantity two plus h cubed minus eight, all divided by h, equals twelve plus six h plus h squared.
     note: the difference quotient of the worked example, simplified
+  equations:
+    - alt: "The worked difference quotient: the quantity two plus h cubed minus eight, all over h, equals twelve h plus six h squared plus h cubed, all over h, which simplifies to twelve plus six h plus h squared."
   status: auto
 editorial:
   imported: false
-  word_count: 1070
+  word_count: 1135
   sections:
   - the-wonder
   - the-expression

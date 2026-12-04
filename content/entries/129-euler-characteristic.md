@@ -54,10 +54,12 @@ accessibility:
   equations:
   - alt: Chi of the connected sum of M and N equals chi of M plus chi of N minus two.
     note: the connected sum rule used in the worked example
+  equations:
+    - alt: "The connect-sum formula: the Euler characteristic of M connected sum N equals chi of M plus chi of N minus two."
   status: auto
 editorial:
   imported: false
-  word_count: 1142
+  word_count: 1189
   sections:
   - the-wonder
   - the-expression

@@ -76,6 +76,9 @@ accessibility:
     note: Newton’s second law multiplied by velocity
   - alt: One half m x-dot squared minus one half m x-dot-nought squared equals the integral of the force from x-nought to x.
     note: the work-energy integral along the path
+  equations:
+    - alt: "The one-line derivation: m x-dot x-double-dot equals F of x times x-dot."
+    - alt: "The integrated form: one half m x-dot squared minus one half m x-dot-zero squared equals the integral from x-zero to x of F of s d s."
   status: auto
 editorial:
   imported: false

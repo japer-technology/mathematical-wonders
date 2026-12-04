@@ -63,6 +63,10 @@ accessibility:
     note: current and force in the sliding-rod example
   - alt: The mechanical power supplied, force times speed, equals zero point six zero watts, which equals the current squared times the resistance.
     note: energy balance in the sliding-rod example
+  equations:
+    - alt: "The worked emf: the induced emf equals minus d Phi B over d t, equal to minus B times length times v, which is minus zero point five zero times zero point two zero times three point zero, giving minus zero point three zero volts."
+    - alt: "The induced current and force: the current is zero point three zero over zero point one five, which is two point zero amperes, and the magnetic force is B times I times length, zero point five zero times two point zero times zero point two zero, giving zero point two zero newtons."
+    - alt: "The energy balance: the mechanical power F v equals zero point two zero times three point zero, which is zero point six zero watts, and the heating I squared R equals two point zero squared times zero point one five, also zero point six zero watts."
   status: auto
 editorial:
   imported: false

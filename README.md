@@ -1,4 +1,4 @@
-# [Mathematical Wonders](https://japer.tools/mw.html) by [Eric Mourant](https://ericmourant.xyz) [+AI](https://plus-artificial-intelligence.org)
+# [Mathematical Wonders](https://ericmourant.xyz/mw/mw.html) by [Eric Mourant](https://ericmourant.xyz) [+AI](https://plus-artificial-intelligence.org)
 
 [![build](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml/badge.svg)](https://github.com/japer-technology/mathematical-wonders/actions/workflows/build.yml)
 
@@ -8,9 +8,9 @@ edition is generated from there, so no format is ever edited by hand.
 
 <img src="build/epub/cover.png" alt="Cover of 256 Mathematical Wonders" width="320">
 
-**Current state:** 256 entries, 284,286 words, 16 parts, all at
-`editorial-review`. The print edition is 871 pages at 156 × 234 mm; the digital
-edition is 1,072 pages at A5. The same manuscript produces the print PDF, the
+**Current state:** 256 entries, 309,361 words, 16 parts, all at
+`editorial-review`. The print edition is 872 pages at 156 × 234 mm; the digital
+edition is 1,069 pages at A5. The same manuscript produces the print PDF, the
 digital and archival PDFs, the Word edition, EPUB 3, the website, a plain-text
 edition, posters, a single-file offline book, and `mw.html` — the book as one
 application.
@@ -31,7 +31,7 @@ application.
 ```bash
 make setup          # once: Python environment, pinned dependencies, Word styles
 make validate       # 1,294 structural checks — run before you commit
-make test           # 115 unit tests
+make test           # 117 unit tests
 make proof ID=067   # one wonder in the real page design, about two seconds
 make all            # every publication format
 ```
@@ -43,8 +43,10 @@ make all            # every publication format
 declared in `book.yaml` — 27 of them, from a 60 × 90 mm miniature to a
 500 × 700 mm giant — one PDF per trim under `build/editions/<trim>/`, with the
 typographic spec it solved and a manifest of page counts and spine widths.
-Posters and art editions are not committed: the release workflow rebuilds them
-and attaches them to each GitHub Release.
+Posters are committed in full under `build/posters/` — sixteen folders of
+256, one file per wonder per size. The art editions are not committed:
+`make editions` builds them, and the release workflow attaches them to each
+GitHub Release.
 
 Typst and Pandoc must be on `PATH` (`winget install Typst.Typst`,
 `winget install JohnMacFarlane.Pandoc`). CI pins Typst 0.15.1 and Pandoc 3.13;

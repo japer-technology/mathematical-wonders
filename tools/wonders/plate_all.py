@@ -280,17 +280,6 @@ def fam_slices(name="decay", n=5):
     return draw
 
 
-def f_inv(f, v):
-    lo, hi = 0.0, 1.0
-    for _ in range(40):
-        mid = (lo + hi) / 2
-        if f(mid) < v:
-            hi = mid
-        else:
-            lo = mid
-    return (lo + hi) / 2
-
-
 def fam_surface(kind="saddle", ring=False, mass=False):
     def draw(detail):
         n = 7 if detail == "full" else 5

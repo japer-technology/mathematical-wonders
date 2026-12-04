@@ -44,9 +44,6 @@ sources:
 status: editorial-review
 accessibility:
   spoken: Maximise the profit c dot x by choosing nonnegative quantities x subject to the resource constraints A x at most b. The dual problem minimises the total resource price b dot y with nonnegative prices y, subject to each activity being priced at or above its profit; when both problems are feasible and bounded, the two optimal values are equal.
-  equations:
-    - alt: "The dual problem: minimise b transpose y subject to A transpose y greater than or equal to c, with y nonnegative."
-      note: the dual of the displayed problem
   status: auto
 editorial:
   imported: false

@@ -74,10 +74,14 @@ accessibility:
     note: first step of the wave-equation derivation
   - alt: Del squared of the electric field equals mu-zero epsilon-zero times the second time derivative of the electric field.
     note: the resulting vacuum wave equation
+  equations:
+    - alt: "The two dynamical Maxwell equations: the time derivative of E equals one over mu-zero epsilon-zero times the curl of B minus J over epsilon-zero, and the time derivative of B equals minus the curl of E."
+    - alt: "The double-curl identity: curl of curl of E equals minus the time derivative of the curl of B, which is minus mu-zero epsilon-zero times the second time derivative of E."
+    - alt: "The wave equation: the Laplacian of E equals mu-zero epsilon-zero times the second time derivative of E."
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1299
   sections:
   - the-wonder
   - the-expression

@@ -52,10 +52,13 @@ accessibility:
     note: the equilibrium condition written with explicit quantifiers
   - alt: A two by two payoff matrix with rows Stag and Hare and columns for the opponent’s Stag and Hare; the entries are four, zero, three, three.
     note: the row player’s payoffs in the worked example
+  equations:
+    - alt: "The equilibrium condition: u i of s is at least u i of s-minus-i with s i prime substituted, for every deviation s i prime."
+    - alt: "The payoff matrix: top-left four, top-right zero, bottom-left three, bottom-right three."
   status: auto
 editorial:
   imported: false
-  word_count: 1147
+  word_count: 1171
   sections:
   - the-wonder
   - the-expression

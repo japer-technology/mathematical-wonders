@@ -70,6 +70,9 @@ accessibility:
     note: the third law applied to two bodies
   - alt: The total momentum equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which equals one point two zero minus zero point six zero, or plus zero point six zero kilogram metres per second.
     note: the puck collision in SI units
+  equations:
+    - alt: "The pair of third laws: the derivative of p one is the force F two one, and the derivative of p two is F one two, equal to minus F two one."
+    - alt: "The worked momentum: P equals zero point three zero times four point zero plus zero point two zero times minus three point zero, which is one point two zero minus zero point six zero, giving plus zero point six zero kilogram metres per second."
   status: auto
 editorial:
   imported: false

@@ -58,6 +58,9 @@ accessibility:
     note: flux through a sphere centred on a point charge
   - alt: The flux through one of the three far faces of a cube with a charge at a corner is Q divided by twenty-four epsilon-zero, which is four point seven times ten to the third newton metre squared per coulomb.
     note: corner-of-a-cube worked example
+  equations:
+    - alt: "The worked field: E equals Q over four pi epsilon-zero r squared, which is eight point nine nine times ten to the fifth newtons per coulomb."
+    - alt: "The cube-symmetry flux: the flux through one face equals Q over twenty-four epsilon-zero, about four point seven times ten cubed newton metres squared per coulomb."
   status: auto
 editorial:
   imported: false

@@ -59,10 +59,12 @@ accessibility:
       of f half a turn away, and it changes sign when the angle is shifted by half a
       turn.
     note: the odd function used to prove the one-dimensional case
+  equations:
+    - alt: "The antipodal helper: g of theta equals f of theta minus f of theta plus pi, so g of theta plus pi equals minus g of theta."
   status: auto
 editorial:
   imported: false
-  word_count: 1135
+  word_count: 1214
   sections:
   - the-wonder
   - the-expression

@@ -42,9 +42,6 @@ sources:
 status: editorial-review
 accessibility:
   spoken: "The maximum flow through a network equals the minimum cut capacity: the largest amount that can be pushed from the source to the sink, respecting every pipe capacity and conserving flow at every junction, equals the smallest total capacity of any cut that separates source from sink."
-  equations:
-    - alt: The maximum flow equals the minimum cut, written in words.
-      note: the theorem restated
   status: auto
 editorial:
   imported: false

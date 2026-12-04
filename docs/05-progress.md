@@ -65,7 +65,7 @@ recorded below.
 
 ## Phase 6 — Quality and automation
 
-- Validator: 1,293 checks over catalogue integrity, schema conformance,
+- Validator: 1,294 checks over catalogue integrity, schema conformance,
   notation, accessibility, references, style, statuses, preservation and the
   built artefacts themselves. Current state: **0 errors, 0 warnings, 653 notes.**
 - Report written to `build/reports/validation.md` and `.json` after every run.
@@ -90,7 +90,7 @@ writing programme; they are kept as a record, not as current fact. Run
 | Entries | 256 (16 parts × 16) |
 | Words | 15,499 |
 | Formats built | 8 |
-| Automated checks | 1,293 (0 errors) |
+| Automated checks | 1,294 (0 errors) |
 | Print PDF | 107 pages, 1.21 MB, 156 × 234 mm |
 | Digital PDF | hyperlinked, bookmarked, searchable |
 | Archival PDF | PDF/A-2b, XMP `pdfaid:part = 2` |
@@ -107,7 +107,7 @@ These figures are a snapshot of the build at the time of writing. `make status` 
    contrast, has been run against the EPUB and passes clean
    (`docs/03-publishing.md` §4).
 2. **The review ladder.** All 256 entries are written to the ten-section
-   standard (286,347 words) and sit at `editorial-review`. What remains is the
+   standard (309,361 words) and sit at `editorial-review`. What remains is the
    author's mathematical and historical review, and the spoken-description
    hearing across all 256 entries recorded in
    `11-closing-the-two-worklists.md`; the five swapped entries (013, 025, 101,
@@ -211,7 +211,7 @@ PDF/A-2b (pdfaid part 2, conformance B).
 ```bash
 make setup     # once: Python environment, pinned dependencies, Word styles
 make all       # every format
-make validate  # 1,293 checks
+make validate  # 1,294 checks
 make status    # what exists, and its size
 ```
 

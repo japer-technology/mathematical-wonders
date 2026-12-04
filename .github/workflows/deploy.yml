@@ -1,7 +1,8 @@
 # Publish the site and the single-file app to Cloudflare Pages (japer.tools).
-# Manual trigger until the account, project and secrets exist. The project
-# serves build/html at the domain root, so base_url in book.yaml is
-# "https://japer.tools" and the app is addressed at /mw.html.
+# Dormant since 2026-12-04: japer.tools is unregistered, and book.yaml points
+# at the documented home https://ericmourant.xyz/mw (docs/03-publishing.md
+# 12). Re-enable after the author registers the domain and creates the CF
+# project and secrets; the base_url and app_url in book.yaml must move with it.
 
 name: deploy
 

@@ -47,10 +47,12 @@ accessibility:
   equations:
   - alt: Twelve minus six minus four plus zero plus two plus zero equals four.
     note: the inversion applied to the totient of twelve
+  equations:
+    - alt: "The worked Möbius sum: twelve minus six minus four plus zero plus two plus zero equals four."
   status: auto
 editorial:
   imported: false
-  word_count: 1144
+  word_count: 1259
   sections:
   - the-wonder
   - the-expression
