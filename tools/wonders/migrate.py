@@ -18,6 +18,7 @@ from pathlib import Path
 import yaml
 
 from . import notation
+from .loader import count_words
 from .paths import (BACK_MATTER, ENTRIES, EXPORT, FRONT_MATTER,
                     MANUSCRIPT_SOURCE, PARTS_FILE, ROOT)
 
@@ -187,7 +188,10 @@ def body_sections(body: str) -> list[str]:
 
 def build_entry(entry: dict, source_sha: str) -> tuple[dict, dict]:
     conv = notation.convert(entry["form"])
-    words = len(re.findall(r"[A-Za-z0-9’'\-]+", entry["body"]))
+    # The canonical prose count (loader.count_words): words are words, maths
+    # is maths. Counting the raw body here would stamp every re-imported entry
+    # with the retired math-inclusive figure and fail the words.count gate.
+    words = count_words(entry["body"])
     gaps = list(BASE_GAPS)
     if conv["kind"] in ("math", "mixed"):
         gaps.insert(1, "derivation or proof not authored")

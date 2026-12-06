@@ -1,6 +1,6 @@
 # Editorial audit
 
-Generated 2026-11-27 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Read-only: no entry, record or bibliography file was changed. The rules below are mechanical sieves; a pass is not editorial approval, and a flag is not a defect until a human reads it (AGENTS.md §4).
+Generated 2026-12-05 by `python wonders.py audit` (tools/wonders/editorial_audit.py). Read-only: no entry, record or bibliography file was changed. The rules below are mechanical sieves; a pass is not editorial approval, and a flag is not a defect until a human reads it (AGENTS.md §4).
 
 ## Summary
 
@@ -14,10 +14,10 @@ Generated 2026-11-27 by `python wonders.py audit` (tools/wonders/editorial_audit
 | secondary dates (`also`) without a source | 33 across 30 entries |
 | spoken descriptions present | 256 of 256 |
 | spoken descriptions with a review status of `reviewed` | 0 of 256 |
-| spoken length flags (band 10–50 words) | 0 |
+| spoken length flags (band 10–50 words) | 2 |
 | spoken formula-speak flags | 0 |
 | spoken descriptions not engaging the display | 0 |
-| recorded gaps | 988 items in 728 distinct phrasings |
+| recorded gaps | 994 items in 726 distinct phrasings |
 
 ## 1 · Date support
 
@@ -70,7 +70,7 @@ None: every dated record keys its basis to `research/references.bib`.
 
 Every display year appears in its entry body. No flags.
 
-Note: 204 of 256 entries list no `sources` of their own; the record layer carries the bibliography keys. The standing gap “the sources behind the dating and attribution … have not yet been checked against them” is therefore record work, not entry work.
+Note: 198 of 256 entries list no `sources` of their own; the record layer carries the bibliography keys. The standing gap “the sources behind the dating and attribution … have not yet been checked against them” is therefore record work, not entry work.
 
 ## 2 · Spoken descriptions
 
@@ -87,7 +87,8 @@ None.
 
 ### 2b · Length flags
 
-None.
+- **101 Linear programming duality** — 60 words (band 10–50)
+- **168 Error-correcting codes** — 51 words (band 10–50)
 
 ### 2c · Formula-speak
 
@@ -101,16 +102,16 @@ Review status: 253 of 256 spoken descriptions are `status: auto` and none is `re
 
 ## 3 · The recorded gaps, ranked
 
-988 gap items recorded across 256 entries, in 728 distinct phrasings — the same obligation rephrased many ways. The standing worklists, ranked by entries affected:
+994 gap items recorded across 256 entries, in 726 distinct phrasings — the same obligation rephrased many ways. The standing worklists, ranked by entries affected:
 
 | Rank | Worklist family | Entries | Items |
 |--:|:--|--:|--:|
 | 1 | spoken descriptions unreviewed | 254 | 254 |
 | 2 | dating / attribution unchecked against sources | 202 | 202 |
-| 3 | mathematical review outstanding | 35 | 35 |
-| 4 | historical review outstanding | 24 | 24 |
+| 3 | mathematical review outstanding | 40 | 40 |
+| 4 | historical review outstanding | 29 | 29 |
 
-The remaining 473 items are one-off, entry-specific gaps; they are named in §3b. The two dominant families are the sources-check (family 1) and the spoken review (family 2); the first is the date audit in §1, the second the mechanical checks in §2 — neither can be closed by automation.
+The remaining 469 items are one-off, entry-specific gaps; they are named in §3b. The two dominant families are the sources-check (family 1) and the spoken review (family 2); the first is the date audit in §1, the second the mechanical checks in §2 — neither can be closed by automation.
 
 ### 3a · Per-entry backlog, ranked
 
@@ -124,237 +125,237 @@ One row per entry, ranked by open work: recorded gaps, plus an undated chronolog
 | 4 | 018 | Viète’s formulas | II | 6 |  |  | auto |
 | 5 | 032 | Four-colour theorem | II | 5 |  | 1 | auto |
 | 6 | 077 | Argument principle | V | 6 |  |  | auto |
-| 7 | 122 | Finite fields | VIII | 5 |  | 1 | auto |
-| 8 | 147 | Law of total probability | X | 5 |  | 1 | auto |
-| 9 | 205 | Faraday’s law | XIII | 5 |  | 1 | auto |
-| 10 | 209 | Lorentz transformation | XIV | 4 |  | 2 | auto |
-| 11 | 211 | Time dilation and length contraction | XIV | 5 |  | 1 | auto |
-| 12 | 234 | Dirac equation | XV | 6 |  |  | auto |
-| 13 | 235 | Antimatter prediction | XV | 5 |  | 1 | auto |
-| 14 | 238 | Yang–Mills theory | XV | 6 |  |  | auto |
-| 15 | 001 | Peano axioms | I | 5 |  |  | auto |
-| 16 | 003 | Positional number systems | I | 5 |  |  | auto |
-| 17 | 006 | Euclid’s proof of infinitely many primes | I | 5 |  |  | auto |
-| 18 | 008 | Arithmetic progressions | I | 5 |  |  | auto |
-| 19 | 011 | Divergence of the harmonic series | I | 5 |  |  | auto |
-| 20 | 015 | Golden ratio | I | 5 |  |  | auto |
-| 21 | 024 | Catalan numbers | II | 4 |  | 1 | auto |
-| 22 | 029 | Hall’s marriage theorem | II | 5 |  |  | auto |
-| 23 | 040 | Pythagorean trigonometric identity | III | 5 |  |  | auto |
-| 24 | 041 | Angle-addition formulas | III | 5 |  |  | auto |
-| 25 | 042 | Spherical law of cosines | III | 5 |  |  | auto |
-| 26 | 043 | Ceva’s theorem | III | 5 |  |  | auto |
-| 27 | 045 | Pick’s theorem | III | 5 |  |  | auto |
-| 28 | 049 | The limit | IV | 5 |  |  | auto |
-| 29 | 061 | Dominated convergence theorem | IV | 5 |  |  | auto |
-| 30 | 062 | Gamma function | IV | 5 |  |  | auto |
-| 31 | 063 | Stirling’s approximation | IV | 5 |  |  | auto |
-| 32 | 064 | Basel problem | IV | 5 |  |  | auto |
-| 33 | 074 | Cauchy integral formula | V | 5 |  |  | auto |
-| 34 | 076 | Residue theorem | V | 5 |  |  | auto |
-| 35 | 078 | Riemann mapping theorem | V | 5 |  |  | auto |
-| 36 | 079 | Analytic continuation | V | 5 |  |  | auto |
-| 37 | 086 | Quadratic reciprocity | VI | 5 |  |  | auto |
-| 38 | 091 | Riemann zeta functional equation | VI | 4 |  | 1 | auto |
-| 39 | 100 | Determinant | VII | 5 |  |  | auto |
-| 40 | 118 | Sylow theorems | VIII | 5 |  |  | auto |
-| 41 | 130 | Gauss’s Theorema Egregium | IX | 5 |  |  | auto |
-| 42 | 131 | Gauss–Bonnet theorem | IX | 5 |  |  | auto |
-| 43 | 132 | Jordan curve theorem | IX | 5 |  |  | auto |
-| 44 | 133 | Brouwer fixed-point theorem | IX | 5 |  |  | auto |
-| 45 | 134 | Borsuk–Ulam theorem | IX | 5 |  |  | auto |
-| 46 | 141 | Generalised Stokes theorem | IX | 5 |  |  | auto |
-| 47 | 142 | Knot invariants | IX | 5 |  |  | auto |
-| 48 | 143 | Classification of surfaces | IX | 5 |  |  | auto |
-| 49 | 155 | Brownian motion | X | 4 |  | 1 | auto |
-| 50 | 160 | Fisher information and Cramér–Rao bound | X | 4 |  | 1 | auto |
-| 51 | 170 | Turing machine | XI | 5 |  |  | auto |
-| 52 | 173 | Gödel’s first incompleteness theorem | XI | 4 |  | 1 | auto |
-| 53 | 175 | Kolmogorov complexity | XI | 4 |  | 1 | auto |
-| 54 | 176 | P versus NP | XI | 4 |  | 1 | auto |
-| 55 | 179 | Sturm–Liouville theory | XII | 5 |  |  | auto |
-| 56 | 194 | Newton’s universal gravitation | XIII | 4 |  | 1 | auto |
-| 57 | 195 | Kepler’s third law | XIII | 5 |  |  | auto |
-| 58 | 196 | Conservation of energy | XIII | 4 |  | 1 | auto |
-| 59 | 202 | Noether’s theorem | XIII | 5 |  |  | auto |
-| 60 | 203 | Maxwell’s equations | XIII | 5 |  |  | auto |
-| 61 | 204 | Gauss’s law | XIII | 3 |  | 2 | auto |
-| 62 | 206 | Lorentz force | XIII | 5 |  |  | auto |
-| 63 | 207 | Bernoulli equation | XIII | 5 |  |  | auto |
-| 64 | 212 | Mass–energy equivalence | XIV | 5 |  |  | auto |
-| 65 | 214 | Equivalence principle | XIV | 5 |  |  | auto |
-| 66 | 216 | Einstein field equations | XIV | 5 |  |  | auto |
-| 67 | 217 | Schwarzschild solution | XIV | 4 |  | 1 | auto |
-| 68 | 218 | Gravitational time dilation | XIV | 5 |  |  | auto |
-| 69 | 222 | Cosmological constant | XIV | 5 |  |  | auto |
-| 70 | 223 | Bekenstein–Hawking entropy | XIV | 5 |  |  | auto |
-| 71 | 224 | Hawking temperature | XIV | 5 |  |  | auto |
-| 72 | 226 | de Broglie wavelength | XV | 5 |  |  | auto |
-| 73 | 229 | Superposition principle | XV | 5 |  |  | auto |
-| 74 | 231 | Canonical commutation relation | XV | 5 |  |  | auto |
-| 75 | 232 | Pauli exclusion principle | XV | 5 |  |  | auto |
-| 76 | 237 | Bell’s theorem | XV | 5 |  |  | auto |
-| 77 | 239 | Higgs mechanism | XV | 4 |  | 1 | auto |
-| 78 | 240 | Standard Model Lagrangian | XV | 5 |  |  | auto |
-| 79 | 241 | Ideal gas law | XVI | 4 |  | 1 | auto |
-| 80 | 242 | First law of thermodynamics | XVI | 5 |  |  | auto |
-| 81 | 245 | Partition function | XVI | 5 |  |  | auto |
-| 82 | 255 | Holographic principle | XVI | 5 |  |  | auto |
-| 83 | 256 | AdS/CFT correspondence | XVI | 5 |  |  | auto |
-| 84 | 004 | Euclidean algorithm | I | 4 |  |  | auto |
-| 85 | 005 | Fundamental theorem of arithmetic | I | 4 |  |  | auto |
-| 86 | 007 | Irrationality of √2 | I | 4 |  |  | auto |
-| 87 | 009 | Geometric progressions | I | 4 |  |  | auto |
-| 88 | 010 | Infinite geometric series | I | 4 |  |  | auto |
-| 89 | 012 | Binomial theorem | I | 4 |  |  | auto |
-| 90 | 020 | Lagrange interpolation | II | 4 |  |  | auto |
-| 91 | 023 | Inclusion–exclusion principle | II | 4 |  |  | auto |
-| 92 | 026 | Möbius inversion | II | 4 |  |  | auto |
-| 93 | 027 | Burnside’s lemma | II | 3 |  | 1 | auto |
-| 94 | 028 | Pólya enumeration theorem | II | 4 |  |  | auto |
-| 95 | 030 | Ramsey’s theorem | II | 4 |  |  | auto |
-| 96 | 033 | Pythagorean theorem | III | 4 |  |  | auto |
-| 97 | 036 | Law of cosines | III | 4 |  |  | auto |
-| 98 | 039 | Circumference of a circle | III | 4 |  |  | auto |
-| 99 | 044 | Menelaus’ theorem | III | 4 |  |  | auto |
-| 100 | 046 | Descartes’ circle theorem | III | 4 |  |  | auto |
-| 101 | 047 | Euler line | III | 4 |  |  | auto |
-| 102 | 052 | Fundamental theorem of calculus | IV | 4 |  |  | auto |
-| 103 | 054 | Taylor’s theorem | IV | 4 |  |  | auto |
-| 104 | 055 | Newton’s method | IV | 3 |  | 1 | auto |
-| 105 | 058 | L’Hôpital’s rule | IV | 4 |  |  | auto |
-| 106 | 059 | Riemann integral | IV | 4 |  |  | auto |
-| 107 | 065 | The imaginary unit | V | 4 |  |  | auto |
-| 108 | 066 | Euler’s formula | V | 4 |  |  | auto |
-| 109 | 067 | Euler’s identity | V | 4 |  |  | auto |
-| 110 | 068 | Polar representation | V | 3 |  | 1 | auto |
-| 111 | 069 | De Moivre’s theorem | V | 4 |  |  | auto |
-| 112 | 070 | Roots of unity | V | 4 |  |  | auto |
-| 113 | 071 | Complex logarithm | V | 4 |  |  | auto |
-| 114 | 073 | Cauchy integral theorem | V | 4 |  |  | auto |
-| 115 | 075 | Liouville’s theorem | V | 4 |  |  | auto |
-| 116 | 080 | Picard’s theorem | V | 4 |  |  | auto |
-| 117 | 082 | Fermat’s little theorem | VI | 4 |  |  | auto |
-| 118 | 083 | Euler’s theorem | VI | 4 |  |  | auto |
-| 119 | 085 | Wilson’s theorem | VI | 4 |  |  | auto |
-| 120 | 090 | Euler product for the zeta function | VI | 4 |  |  | auto |
-| 121 | 093 | Riemann hypothesis | VI | 4 |  |  | auto |
-| 122 | 094 | Fermat’s Last Theorem | VI | 4 |  |  | auto |
-| 123 | 096 | Ramanujan partition congruences | VI | 4 |  |  | auto |
-| 124 | 098 | Vector spaces and bases | VII | 4 |  |  | auto |
-| 125 | 099 | Rank–nullity theorem | VII | 4 |  |  | auto |
-| 126 | 101 | Cramer’s rule | VII | 4 |  |  | auto |
-| 127 | 104 | Gram–Schmidt process | VII | 4 |  |  | auto |
-| 128 | 110 | Matrix exponential | VII | 4 |  |  | auto |
-| 129 | 113 | Group axioms | VIII | 4 |  |  | auto |
-| 130 | 114 | Lagrange’s theorem | VIII | 4 |  |  | auto |
-| 131 | 123 | Fundamental theorem of finite abelian groups | VIII | 4 |  |  | auto |
-| 132 | 124 | Galois theory | VIII | 4 |  |  | auto |
-| 133 | 125 | Abel–Ruffini theorem | VIII | 4 |  |  | auto |
-| 134 | 126 | Representation theory | VIII | 4 |  |  | auto |
-| 135 | 127 | Lie groups and Lie algebras | VIII | 4 |  |  | auto |
-| 136 | 136 | Invariance of domain | IX | 4 |  |  | auto |
-| 137 | 137 | Fundamental group | IX | 4 |  |  | auto |
-| 138 | 138 | Homology | IX | 4 |  |  | auto |
-| 139 | 144 | Poincaré conjecture and Ricci flow | IX | 4 |  |  | auto |
-| 140 | 145 | Kolmogorov probability axioms | X | 4 |  |  | auto |
-| 141 | 154 | Markov chains | X | 4 |  |  | auto |
-| 142 | 158 | Chebyshev’s inequality | X | 4 |  |  | auto |
-| 143 | 163 | Kullback–Leibler divergence | XI | 4 |  |  | auto |
-| 144 | 166 | Nyquist–Shannon sampling theorem | XI | 2 |  | 2 | auto |
-| 145 | 171 | Church–Turing thesis | XI | 4 |  |  | auto |
-| 146 | 172 | Halting problem | XI | 4 |  |  | auto |
-| 147 | 174 | Gödel’s second incompleteness theorem | XI | 4 |  |  | auto |
-| 148 | 178 | Laplace transform | XII | 4 |  |  | auto |
-| 149 | 183 | Heat equation | XII | 4 |  |  | auto |
-| 150 | 184 | Wave equation | XII | 4 |  |  | auto |
-| 151 | 185 | Navier–Stokes equations | XII | 3 |  | 1 | auto |
-| 152 | 188 | Lorenz equations | XII | 4 |  |  | auto |
-| 153 | 192 | KAM theorem | XII | 4 |  |  | auto |
-| 154 | 193 | Newton’s second law | XIII | 4 |  |  | auto |
-| 155 | 197 | Conservation of momentum | XIII | 3 |  | 1 | auto |
-| 156 | 199 | Principle of least action | XIII | 3 |  | 1 | auto |
-| 157 | 201 | Hamilton’s equations | XIII | 4 |  |  | auto |
-| 158 | 208 | Reynolds number | XIII | 4 |  |  | auto |
-| 159 | 213 | Relativistic energy–momentum relation | XIV | 4 |  |  | auto |
-| 160 | 215 | Geodesic equation | XIV | 4 |  |  | auto |
-| 161 | 219 | Gravitational waves | XIV | 4 |  |  | auto |
-| 162 | 221 | Hubble–Lemaître law | XIV | 4 |  |  | auto |
-| 163 | 228 | Born rule | XV | 4 |  |  | auto |
-| 164 | 230 | Heisenberg uncertainty principle | XV | 4 |  |  | auto |
-| 165 | 236 | Feynman path integral | XV | 4 |  |  | auto |
-| 166 | 243 | Second law of thermodynamics | XVI | 4 |  |  | auto |
-| 167 | 244 | Boltzmann entropy | XVI | 4 |  |  | auto |
-| 168 | 246 | Gibbs free energy | XVI | 4 |  |  | auto |
-| 169 | 247 | Stefan–Boltzmann law | XVI | 4 |  |  | auto |
-| 170 | 248 | Fluctuation–dissipation theorem | XVI | 4 |  |  | auto |
-| 171 | 249 | Jarzynski equality | XVI | 4 |  |  | auto |
-| 172 | 251 | Lotka–Volterra equations | XVI | 4 |  |  | auto |
-| 173 | 252 | Price equation | XVI | 4 |  |  | auto |
-| 174 | 253 | Nash equilibrium | XVI | 4 |  |  | auto |
-| 175 | 254 | Black–Scholes equation | XVI | 3 |  | 1 | auto |
-| 176 | 014 | Fibonacci recurrence | I | 3 |  |  | auto |
-| 177 | 016 | Pigeonhole principle | I | 3 |  |  | auto |
-| 178 | 019 | Fundamental theorem of algebra | II | 3 |  |  | auto |
-| 179 | 021 | Recurrence relations | II | 3 |  |  | auto |
-| 180 | 022 | Generating functions | II | 3 |  |  | auto |
-| 181 | 025 | Vandermonde’s identity | II | 3 |  |  | auto |
-| 182 | 031 | Probabilistic method | II | 3 |  |  | auto |
-| 183 | 034 | Euclid’s parallel postulate | III | 3 |  |  | auto |
-| 184 | 035 | Law of sines | III | 3 |  |  | auto |
-| 185 | 037 | Heron’s formula | III | 3 |  |  | auto |
-| 186 | 038 | Area of a circle | III | 3 |  |  | auto |
-| 187 | 050 | The derivative | IV | 3 |  |  | auto |
-| 188 | 051 | Chain rule | IV | 3 |  |  | auto |
-| 189 | 053 | Mean value theorem | IV | 3 |  |  | auto |
-| 190 | 056 | Integration by parts | IV | 3 |  |  | auto |
-| 191 | 057 | Change of variables and Jacobians | IV | 3 |  |  | auto |
-| 192 | 060 | Lebesgue integral | IV | 3 |  |  | auto |
-| 193 | 072 | Cauchy–Riemann equations | V | 3 |  |  | auto |
-| 194 | 081 | Modular arithmetic | VI | 3 |  |  | auto |
-| 195 | 084 | Chinese remainder theorem | VI | 3 |  |  | auto |
-| 196 | 095 | Modularity theorem | VI | 3 |  |  | auto |
-| 197 | 097 | Gaussian elimination | VII | 3 |  |  | auto |
-| 198 | 106 | QR decomposition | VII | 3 |  |  | auto |
-| 199 | 107 | Cholesky decomposition | VII | 3 |  |  | auto |
-| 200 | 108 | Singular value decomposition | VII | 3 |  |  | auto |
-| 201 | 109 | Principal component analysis | VII | 3 |  |  | auto |
-| 202 | 111 | Cayley–Hamilton theorem | VII | 3 |  |  | auto |
-| 203 | 115 | Cayley’s theorem | VIII | 3 |  |  | auto |
-| 204 | 116 | Orbit–stabiliser theorem | VIII | 3 |  |  | auto |
-| 205 | 117 | Class equation | VIII | 3 |  |  | auto |
-| 206 | 119 | First isomorphism theorem | VIII | 3 |  |  | auto |
-| 207 | 120 | Quotient groups | VIII | 3 |  |  | auto |
-| 208 | 128 | Yoneda lemma | VIII | 3 |  |  | auto |
-| 209 | 129 | Euler characteristic | IX | 3 |  |  | auto |
-| 210 | 135 | Hairy-ball theorem | IX | 3 |  |  | auto |
-| 211 | 139 | Cohomology | IX | 3 |  |  | auto |
-| 212 | 140 | Poincaré duality | IX | 3 |  |  | auto |
-| 213 | 146 | Bayes’ theorem | X | 3 |  |  | auto |
-| 214 | 149 | Binomial distribution | X | 3 |  |  | auto |
-| 215 | 150 | Poisson distribution | X | 3 |  |  | auto |
-| 216 | 151 | Normal distribution | X | 3 |  |  | auto |
-| 217 | 152 | Law of large numbers | X | 3 |  |  | auto |
-| 218 | 153 | Central limit theorem | X | 3 |  |  | auto |
-| 219 | 157 | Markov’s inequality | X | 3 |  |  | auto |
-| 220 | 167 | Fourier transform | XI | 3 |  |  | auto |
-| 221 | 168 | Convolution theorem | XI | 3 |  |  | auto |
-| 222 | 177 | Picard–Lindelöf theorem | XII | 3 |  |  | auto |
-| 223 | 180 | Green’s functions | XII | 3 |  |  | auto |
-| 224 | 181 | Laplace equation | XII | 3 |  |  | auto |
-| 225 | 186 | Reaction–diffusion equations | XII | 3 |  |  | auto |
-| 226 | 187 | Logistic map | XII | 3 |  |  | auto |
-| 227 | 189 | Lyapunov exponent | XII | 3 |  |  | auto |
-| 228 | 190 | Feigenbaum universality | XII | 3 |  |  | auto |
-| 229 | 191 | Mandelbrot set | XII | 3 |  |  | auto |
-| 230 | 198 | Conservation of angular momentum | XIII | 3 |  |  | auto |
-| 231 | 200 | Euler–Lagrange equation | XIII | 2 |  | 1 | auto |
-| 232 | 210 | Spacetime interval | XIV | 3 |  |  | auto |
-| 233 | 220 | Friedmann equations | XIV | 3 |  |  | auto |
-| 234 | 225 | Planck relation | XV | 3 |  |  | auto |
-| 235 | 227 | Schrödinger equation | XV | 3 |  |  | auto |
-| 236 | 250 | Landauer’s principle | XVI | 3 |  |  | auto |
-| 237 | 013 | Pascal’s triangle | I | 2 |  |  | auto |
+| 7 | 100 | Determinant | VII | 6 |  |  | auto |
+| 8 | 122 | Finite fields | VIII | 5 |  | 1 | auto |
+| 9 | 147 | Law of total probability | X | 5 |  | 1 | auto |
+| 10 | 205 | Faraday’s law | XIII | 5 |  | 1 | auto |
+| 11 | 209 | Lorentz transformation | XIV | 4 |  | 2 | auto |
+| 12 | 211 | Time dilation and length contraction | XIV | 5 |  | 1 | auto |
+| 13 | 234 | Dirac equation | XV | 6 |  |  | auto |
+| 14 | 235 | Antimatter prediction | XV | 5 |  | 1 | auto |
+| 15 | 238 | Yang–Mills theory | XV | 6 |  |  | auto |
+| 16 | 001 | Peano axioms | I | 5 |  |  | auto |
+| 17 | 003 | Positional number systems | I | 5 |  |  | auto |
+| 18 | 006 | Euclid’s proof of infinitely many primes | I | 5 |  |  | auto |
+| 19 | 008 | Arithmetic progressions | I | 5 |  |  | auto |
+| 20 | 011 | Divergence of the harmonic series | I | 5 |  |  | auto |
+| 21 | 015 | Golden ratio | I | 5 |  |  | auto |
+| 22 | 024 | Catalan numbers | II | 4 |  | 1 | auto |
+| 23 | 029 | Hall’s marriage theorem | II | 5 |  |  | auto |
+| 24 | 040 | Pythagorean trigonometric identity | III | 5 |  |  | auto |
+| 25 | 041 | Angle-addition formulas | III | 5 |  |  | auto |
+| 26 | 042 | Spherical law of cosines | III | 5 |  |  | auto |
+| 27 | 043 | Ceva’s theorem | III | 5 |  |  | auto |
+| 28 | 045 | Pick’s theorem | III | 5 |  |  | auto |
+| 29 | 049 | The limit | IV | 5 |  |  | auto |
+| 30 | 061 | Dominated convergence theorem | IV | 5 |  |  | auto |
+| 31 | 062 | Gamma function | IV | 5 |  |  | auto |
+| 32 | 063 | Stirling’s approximation | IV | 5 |  |  | auto |
+| 33 | 064 | Basel problem | IV | 5 |  |  | auto |
+| 34 | 074 | Cauchy integral formula | V | 5 |  |  | auto |
+| 35 | 076 | Residue theorem | V | 5 |  |  | auto |
+| 36 | 078 | Riemann mapping theorem | V | 5 |  |  | auto |
+| 37 | 079 | Analytic continuation | V | 5 |  |  | auto |
+| 38 | 086 | Quadratic reciprocity | VI | 5 |  |  | auto |
+| 39 | 091 | Riemann zeta functional equation | VI | 4 |  | 1 | auto |
+| 40 | 101 | Linear programming duality | VII | 4 |  |  | auto ⚑ |
+| 41 | 118 | Sylow theorems | VIII | 5 |  |  | auto |
+| 42 | 130 | Gauss’s Theorema Egregium | IX | 5 |  |  | auto |
+| 43 | 131 | Gauss–Bonnet theorem | IX | 5 |  |  | auto |
+| 44 | 132 | Jordan curve theorem | IX | 5 |  |  | auto |
+| 45 | 133 | Brouwer fixed-point theorem | IX | 5 |  |  | auto |
+| 46 | 134 | Borsuk–Ulam theorem | IX | 5 |  |  | auto |
+| 47 | 141 | Generalised Stokes theorem | IX | 5 |  |  | auto |
+| 48 | 142 | Knot invariants | IX | 5 |  |  | auto |
+| 49 | 143 | Classification of surfaces | IX | 5 |  |  | auto |
+| 50 | 155 | Brownian motion | X | 4 |  | 1 | auto |
+| 51 | 160 | Fisher information and Cramér–Rao bound | X | 4 |  | 1 | auto |
+| 52 | 168 | Error-correcting codes | XI | 4 |  |  | auto ⚑ |
+| 53 | 170 | Turing machine | XI | 5 |  |  | auto |
+| 54 | 173 | Gödel’s first incompleteness theorem | XI | 4 |  | 1 | auto |
+| 55 | 175 | Kolmogorov complexity | XI | 4 |  | 1 | auto |
+| 56 | 176 | P versus NP | XI | 4 |  | 1 | auto |
+| 57 | 179 | Sturm–Liouville theory | XII | 5 |  |  | auto |
+| 58 | 194 | Newton’s universal gravitation | XIII | 4 |  | 1 | auto |
+| 59 | 195 | Kepler’s third law | XIII | 5 |  |  | auto |
+| 60 | 196 | Conservation of energy | XIII | 4 |  | 1 | auto |
+| 61 | 202 | Noether’s theorem | XIII | 5 |  |  | auto |
+| 62 | 203 | Maxwell’s equations | XIII | 5 |  |  | auto |
+| 63 | 204 | Gauss’s law | XIII | 3 |  | 2 | auto |
+| 64 | 206 | Lorentz force | XIII | 5 |  |  | auto |
+| 65 | 207 | Bernoulli equation | XIII | 5 |  |  | auto |
+| 66 | 212 | Mass–energy equivalence | XIV | 5 |  |  | auto |
+| 67 | 214 | Equivalence principle | XIV | 5 |  |  | auto |
+| 68 | 216 | Einstein field equations | XIV | 5 |  |  | auto |
+| 69 | 217 | Schwarzschild solution | XIV | 4 |  | 1 | auto |
+| 70 | 218 | Gravitational time dilation | XIV | 5 |  |  | auto |
+| 71 | 222 | Cosmological constant | XIV | 5 |  |  | auto |
+| 72 | 223 | Bekenstein–Hawking entropy | XIV | 5 |  |  | auto |
+| 73 | 224 | Hawking temperature | XIV | 5 |  |  | auto |
+| 74 | 226 | de Broglie wavelength | XV | 5 |  |  | auto |
+| 75 | 229 | Superposition principle | XV | 5 |  |  | auto |
+| 76 | 231 | Canonical commutation relation | XV | 5 |  |  | auto |
+| 77 | 232 | Pauli exclusion principle | XV | 5 |  |  | auto |
+| 78 | 237 | Bell’s theorem | XV | 5 |  |  | auto |
+| 79 | 239 | Higgs mechanism | XV | 4 |  | 1 | auto |
+| 80 | 240 | Standard Model Lagrangian | XV | 5 |  |  | auto |
+| 81 | 241 | Ideal gas law | XVI | 4 |  | 1 | auto |
+| 82 | 242 | First law of thermodynamics | XVI | 5 |  |  | auto |
+| 83 | 245 | Partition function | XVI | 5 |  |  | auto |
+| 84 | 255 | Holographic principle | XVI | 5 |  |  | auto |
+| 85 | 256 | AdS/CFT correspondence | XVI | 5 |  |  | auto |
+| 86 | 004 | Euclidean algorithm | I | 4 |  |  | auto |
+| 87 | 005 | Fundamental theorem of arithmetic | I | 4 |  |  | auto |
+| 88 | 007 | Irrationality of √2 | I | 4 |  |  | auto |
+| 89 | 009 | Geometric progressions | I | 4 |  |  | auto |
+| 90 | 010 | Infinite geometric series | I | 4 |  |  | auto |
+| 91 | 012 | Binomial theorem | I | 4 |  |  | auto |
+| 92 | 013 | Cantor’s diagonal argument | I | 4 |  |  | auto |
+| 93 | 020 | Lagrange interpolation | II | 4 |  |  | auto |
+| 94 | 023 | Inclusion–exclusion principle | II | 4 |  |  | auto |
+| 95 | 025 | Max-flow/min-cut theorem | II | 4 |  |  | auto |
+| 96 | 026 | Möbius inversion | II | 4 |  |  | auto |
+| 97 | 027 | Burnside’s lemma | II | 3 |  | 1 | auto |
+| 98 | 028 | Pólya enumeration theorem | II | 4 |  |  | auto |
+| 99 | 030 | Ramsey’s theorem | II | 4 |  |  | auto |
+| 100 | 033 | Pythagorean theorem | III | 4 |  |  | auto |
+| 101 | 036 | Law of cosines | III | 4 |  |  | auto |
+| 102 | 039 | Circumference of a circle | III | 4 |  |  | auto |
+| 103 | 044 | Menelaus’ theorem | III | 4 |  |  | auto |
+| 104 | 046 | Descartes’ circle theorem | III | 4 |  |  | auto |
+| 105 | 047 | Euler line | III | 4 |  |  | auto |
+| 106 | 052 | Fundamental theorem of calculus | IV | 4 |  |  | auto |
+| 107 | 054 | Taylor’s theorem | IV | 4 |  |  | auto |
+| 108 | 055 | Newton’s method | IV | 3 |  | 1 | auto |
+| 109 | 058 | L’Hôpital’s rule | IV | 4 |  |  | auto |
+| 110 | 059 | Riemann integral | IV | 4 |  |  | auto |
+| 111 | 065 | The imaginary unit | V | 4 |  |  | auto |
+| 112 | 066 | Euler’s formula | V | 4 |  |  | auto |
+| 113 | 067 | Euler’s identity | V | 4 |  |  | auto |
+| 114 | 068 | Polar representation | V | 3 |  | 1 | auto |
+| 115 | 069 | De Moivre’s theorem | V | 4 |  |  | auto |
+| 116 | 070 | Roots of unity | V | 4 |  |  | auto |
+| 117 | 071 | Complex logarithm | V | 4 |  |  | auto |
+| 118 | 073 | Cauchy integral theorem | V | 4 |  |  | auto |
+| 119 | 075 | Liouville’s theorem | V | 4 |  |  | auto |
+| 120 | 080 | Picard’s theorem | V | 4 |  |  | auto |
+| 121 | 082 | Fermat’s little theorem | VI | 4 |  |  | auto |
+| 122 | 083 | Euler’s theorem | VI | 4 |  |  | auto |
+| 123 | 085 | Wilson’s theorem | VI | 4 |  |  | auto |
+| 124 | 090 | Euler product for the zeta function | VI | 4 |  |  | auto |
+| 125 | 093 | Riemann hypothesis | VI | 4 |  |  | auto |
+| 126 | 094 | Fermat’s Last Theorem | VI | 4 |  |  | auto |
+| 127 | 096 | Ramanujan partition congruences | VI | 4 |  |  | auto |
+| 128 | 098 | Vector spaces and bases | VII | 4 |  |  | auto |
+| 129 | 099 | Rank–nullity theorem | VII | 4 |  |  | auto |
+| 130 | 104 | Gram–Schmidt process | VII | 4 |  |  | auto |
+| 131 | 110 | Matrix exponential | VII | 4 |  |  | auto |
+| 132 | 113 | Group axioms | VIII | 4 |  |  | auto |
+| 133 | 114 | Lagrange’s theorem | VIII | 4 |  |  | auto |
+| 134 | 123 | Fundamental theorem of finite abelian groups | VIII | 4 |  |  | auto |
+| 135 | 124 | Galois theory | VIII | 4 |  |  | auto |
+| 136 | 125 | Abel–Ruffini theorem | VIII | 4 |  |  | auto |
+| 137 | 126 | Representation theory | VIII | 4 |  |  | auto |
+| 138 | 127 | Lie groups and Lie algebras | VIII | 4 |  |  | auto |
+| 139 | 136 | Invariance of domain | IX | 4 |  |  | auto |
+| 140 | 137 | Fundamental group | IX | 4 |  |  | auto |
+| 141 | 138 | Homology | IX | 4 |  |  | auto |
+| 142 | 144 | Poincaré conjecture and Ricci flow | IX | 4 |  |  | auto |
+| 143 | 145 | Kolmogorov probability axioms | X | 4 |  |  | auto |
+| 144 | 154 | Markov chains | X | 4 |  |  | auto |
+| 145 | 157 | Least squares | X | 4 |  |  | auto |
+| 146 | 158 | Chebyshev’s inequality | X | 4 |  |  | auto |
+| 147 | 163 | Kullback–Leibler divergence | XI | 4 |  |  | auto |
+| 148 | 166 | Nyquist–Shannon sampling theorem | XI | 2 |  | 2 | auto |
+| 149 | 171 | Church–Turing thesis | XI | 4 |  |  | auto |
+| 150 | 172 | Halting problem | XI | 4 |  |  | auto |
+| 151 | 174 | Gödel’s second incompleteness theorem | XI | 4 |  |  | auto |
+| 152 | 178 | Laplace transform | XII | 4 |  |  | auto |
+| 153 | 183 | Heat equation | XII | 4 |  |  | auto |
+| 154 | 184 | Wave equation | XII | 4 |  |  | auto |
+| 155 | 185 | Navier–Stokes equations | XII | 3 |  | 1 | auto |
+| 156 | 188 | Lorenz equations | XII | 4 |  |  | auto |
+| 157 | 192 | KAM theorem | XII | 4 |  |  | auto |
+| 158 | 193 | Newton’s second law | XIII | 4 |  |  | auto |
+| 159 | 197 | Conservation of momentum | XIII | 3 |  | 1 | auto |
+| 160 | 199 | Principle of least action | XIII | 3 |  | 1 | auto |
+| 161 | 201 | Hamilton’s equations | XIII | 4 |  |  | auto |
+| 162 | 208 | Reynolds number | XIII | 4 |  |  | auto |
+| 163 | 213 | Relativistic energy–momentum relation | XIV | 4 |  |  | auto |
+| 164 | 215 | Geodesic equation | XIV | 4 |  |  | auto |
+| 165 | 219 | Gravitational waves | XIV | 4 |  |  | auto |
+| 166 | 221 | Hubble–Lemaître law | XIV | 4 |  |  | auto |
+| 167 | 228 | Born rule | XV | 4 |  |  | auto |
+| 168 | 230 | Heisenberg uncertainty principle | XV | 4 |  |  | auto |
+| 169 | 236 | Feynman path integral | XV | 4 |  |  | auto |
+| 170 | 243 | Second law of thermodynamics | XVI | 4 |  |  | auto |
+| 171 | 244 | Boltzmann entropy | XVI | 4 |  |  | auto |
+| 172 | 246 | Gibbs free energy | XVI | 4 |  |  | auto |
+| 173 | 247 | Stefan–Boltzmann law | XVI | 4 |  |  | auto |
+| 174 | 248 | Fluctuation–dissipation theorem | XVI | 4 |  |  | auto |
+| 175 | 249 | Jarzynski equality | XVI | 4 |  |  | auto |
+| 176 | 251 | Lotka–Volterra equations | XVI | 4 |  |  | auto |
+| 177 | 252 | Price equation | XVI | 4 |  |  | auto |
+| 178 | 253 | Nash equilibrium | XVI | 4 |  |  | auto |
+| 179 | 254 | Black–Scholes equation | XVI | 3 |  | 1 | auto |
+| 180 | 014 | Fibonacci recurrence | I | 3 |  |  | auto |
+| 181 | 016 | Pigeonhole principle | I | 3 |  |  | auto |
+| 182 | 019 | Fundamental theorem of algebra | II | 3 |  |  | auto |
+| 183 | 021 | Recurrence relations | II | 3 |  |  | auto |
+| 184 | 022 | Generating functions | II | 3 |  |  | auto |
+| 185 | 031 | Probabilistic method | II | 3 |  |  | auto |
+| 186 | 034 | Euclid’s parallel postulate | III | 3 |  |  | auto |
+| 187 | 035 | Law of sines | III | 3 |  |  | auto |
+| 188 | 037 | Heron’s formula | III | 3 |  |  | auto |
+| 189 | 038 | Area of a circle | III | 3 |  |  | auto |
+| 190 | 050 | The derivative | IV | 3 |  |  | auto |
+| 191 | 051 | Chain rule | IV | 3 |  |  | auto |
+| 192 | 053 | Mean value theorem | IV | 3 |  |  | auto |
+| 193 | 056 | Integration by parts | IV | 3 |  |  | auto |
+| 194 | 057 | Change of variables and Jacobians | IV | 3 |  |  | auto |
+| 195 | 060 | Lebesgue integral | IV | 3 |  |  | auto |
+| 196 | 072 | Cauchy–Riemann equations | V | 3 |  |  | auto |
+| 197 | 081 | Modular arithmetic | VI | 3 |  |  | auto |
+| 198 | 084 | Chinese remainder theorem | VI | 3 |  |  | auto |
+| 199 | 095 | Modularity theorem | VI | 3 |  |  | auto |
+| 200 | 097 | Gaussian elimination | VII | 3 |  |  | auto |
+| 201 | 106 | QR decomposition | VII | 3 |  |  | auto |
+| 202 | 107 | Cholesky decomposition | VII | 3 |  |  | auto |
+| 203 | 108 | Singular value decomposition | VII | 3 |  |  | auto |
+| 204 | 109 | Principal component analysis | VII | 3 |  |  | auto |
+| 205 | 111 | Cayley–Hamilton theorem | VII | 3 |  |  | auto |
+| 206 | 115 | Cayley’s theorem | VIII | 3 |  |  | auto |
+| 207 | 116 | Orbit–stabiliser theorem | VIII | 3 |  |  | auto |
+| 208 | 117 | Class equation | VIII | 3 |  |  | auto |
+| 209 | 119 | First isomorphism theorem | VIII | 3 |  |  | auto |
+| 210 | 120 | Quotient groups | VIII | 3 |  |  | auto |
+| 211 | 128 | Yoneda lemma | VIII | 3 |  |  | auto |
+| 212 | 129 | Euler characteristic | IX | 3 |  |  | auto |
+| 213 | 135 | Hairy-ball theorem | IX | 3 |  |  | auto |
+| 214 | 139 | Cohomology | IX | 3 |  |  | auto |
+| 215 | 140 | Poincaré duality | IX | 3 |  |  | auto |
+| 216 | 146 | Bayes’ theorem | X | 3 |  |  | auto |
+| 217 | 149 | Binomial distribution | X | 3 |  |  | auto |
+| 218 | 150 | Poisson distribution | X | 3 |  |  | auto |
+| 219 | 151 | Normal distribution | X | 3 |  |  | auto |
+| 220 | 152 | Law of large numbers | X | 3 |  |  | auto |
+| 221 | 153 | Central limit theorem | X | 3 |  |  | auto |
+| 222 | 167 | Fourier transform | XI | 3 |  |  | auto |
+| 223 | 177 | Picard–Lindelöf theorem | XII | 3 |  |  | auto |
+| 224 | 180 | Green’s functions | XII | 3 |  |  | auto |
+| 225 | 181 | Laplace equation | XII | 3 |  |  | auto |
+| 226 | 186 | Reaction–diffusion equations | XII | 3 |  |  | auto |
+| 227 | 187 | Logistic map | XII | 3 |  |  | auto |
+| 228 | 189 | Lyapunov exponent | XII | 3 |  |  | auto |
+| 229 | 190 | Feigenbaum universality | XII | 3 |  |  | auto |
+| 230 | 191 | Mandelbrot set | XII | 3 |  |  | auto |
+| 231 | 198 | Conservation of angular momentum | XIII | 3 |  |  | auto |
+| 232 | 200 | Euler–Lagrange equation | XIII | 2 |  | 1 | auto |
+| 233 | 210 | Spacetime interval | XIV | 3 |  |  | auto |
+| 234 | 220 | Friedmann equations | XIV | 3 |  |  | auto |
+| 235 | 225 | Planck relation | XV | 3 |  |  | auto |
+| 236 | 227 | Schrödinger equation | XV | 3 |  |  | auto |
+| 237 | 250 | Landauer’s principle | XVI | 3 |  |  | auto |
 | 238 | 048 | Constructible numbers | III | 2 |  |  | auto |
 | 239 | 087 | Pell’s equation | VI | 2 |  |  | auto |
 | 240 | 088 | Continued fractions | VI | 2 |  |  | auto |
@@ -409,7 +410,6 @@ Every one-off gap, grouped by entry. These are the specific, checkable items beh
 - **011 Divergence of the harmonic series** — the partial sums were recomputed; H four is 2.083333, H eight is 2.717857, H thirty is 3.994987, H thirty-one is 4.027245, H one thousand is 7.485471 and H one thousand and twenty-four is 7.509176; the crossing of twenty lies near 2.7 times ten to the eighth terms
 - **012 Binomial theorem** — claims c1–c4 now carry basis pascal1665 and c5 carries bernoulli1713; the Chinese triangle of the same era remains unsourced
 - **012 Binomial theorem** — the priority relations among the medieval Chinese, Persian and Arabic accounts of the coefficients await a check against the recorded works
-- **013 Pascal’s triangle** — the Jia Xian and Yang Hui attributions now rest on martzloff1997, and the Khayyam attribution rests on secondary accounts; the bib needs a khayyam1070 key
 - **015 Golden ratio** — Euclid's extreme and mean ratio (Book VI, definition 3, with the construction in II.11) and Book XIII, Proposition 8, which cuts a pentagon diagonal in extreme and mean ratio with the greater segment equal to the side, were checked against Heath's translation (euclid1908)
 - **015 Golden ratio** — Pacioli's De divina proportione was checked; printed in Venice in 1509 by Paganino Paganini, and the modern label golden section is a nineteenth-century term (Wolff 1833, Ohm 1835), both as the entry says
 - **015 Golden ratio** — the worked numbers were recomputed; phi squared equals phi plus one, one over phi equals phi minus one (about 0.618), the geometric series sums to phi, the fixed-point derivative has magnitude about 0.382, and the pentagon diagonal over the side equals two times the cosine of 36 degrees, which is phi
@@ -428,7 +428,6 @@ Every one-off gap, grouped by entry. These are the specific, checkable items beh
 - **023 Inclusion–exclusion principle** — verified 2026-11-27; the de Moivre 1718 attribution and Legendre's 1798 Essai sieve are supported by secondary accounts, and Poincaré's name on the probability form is standard French usage (formule de Poincaré, formule du crible)
 - **024 Catalan numbers** — the generating-function solution of the Catalan recurrence is quoted without its full derivation
 - **024 Catalan numbers** — verified 2026-11-27; Euler's 1751 letter to Goldbach, Segner 1758 (Novi Comment. 7, 203-210) and Catalan 1838 (J. Math. Pures Appl. 3, 508-516); all demonstration arithmetic recomputed and correct
-- **025 Vandermonde’s identity** — the extension to complex parameters is asserted and not proved
 - **026 Möbius inversion** — the equivalence between the prime number theorem and the growth of the partial sums of the Möbius function is stated without proof and remains basis unverified
 - **026 Möbius inversion** — the historical priority of the totient divisor-sum relation is not checked against a primary text
 - **026 Möbius inversion** — verified 2026-11-27; the Möbius 1832 paper (Crelle 9, 105-123), the totient divisor sum, the inversion examples at n equal twelve and the Dirichlet-series identity were recomputed and match
@@ -561,10 +560,9 @@ Every one-off gap, grouped by entry. These are the specific, checkable items beh
 - **097 Gaussian elimination** — the primary text of the fang cheng chapter remains unconsulted; the check rests on Shen, Crossley and Lun 1999 and Hart 2011
 - **098 Vector spaces and bases** — the axiomatic-definition attribution is confirmed by secondary sources, but the primary texts of Grassmann 1844 and Peano 1888 remain unconsulted
 - **100 Determinant** — Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is recorded (sylvester1850, added 2026-11-27)
+- **100 Determinant** — Cramer’s rule, the determinantal formula displaced from the former 101, is named and stated here with its 1750 attribution (cramer1750, record details checked 2026-12-04); no worked example is given, matching the displaced entry's practical caution
 - **100 Determinant** — Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
 - **100 Determinant** — the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
-- **101 Cramer’s rule** — the finite-field remark in the significance section needs a review by an algebraist
-- **101 Cramer’s rule** — the sentence claiming the general statement waited for nineteenth-century determinants conflicts with Kosinski 2001 and needs the author’s decision
 - **102 Eigenvalue equation** — the stability and decoupling remarks in the significance section need review by a differential equations specialist
 - **104 Gram–Schmidt process** — Laplace's earlier orthogonalisation is located in the Théorie analytique des probabilités (1812; the elimination appears in the first supplement of 1816, p. 497ff); Cauchy's earlier use is asserted but no specific memoir has been identified, and it needs checking against Hald (1998) or Cheney–Kincaid
 - **104 Gram–Schmidt process** — the Gram 1883 and Schmidt 1907 papers are recorded in research/references.bib (page ranges confirmed as Crelle 94, 41–73 and Math. Ann. 63, 433–476); the primary texts have not been consulted directly
@@ -656,8 +654,7 @@ Every one-off gap, grouped by entry. These are the specific, checkable items beh
 - **155 Brownian motion** — Bachelier 1900, Wiener 1923 and Itô 1944 are verified against the literature (added 2026-11-27) (bachelier1900, wiener1923, ito1944) (added 2026-11-27); Brown and Einstein already rest on brown1828 and einstein1905
 - **155 Brownian motion** — the claim that Brownian paths have infinite variation is asserted from the divergence of the expected variation, not proved path by path
 - **155 Brownian motion** — the simulation numbers in the demonstration were reproduced during the 2026-11-27 review and agree with the claimed values to the stated precision
-- **157 Markov’s inequality** — Markov's own paper is now recorded in research/references.bib as markov1884
-- **157 Markov’s inequality** — the sharpness and tail-decay claims (c3 and c5) lack a recorded source
+- **157 Least squares** — the legendre1805 and gauss1809 record details were checked against published records on 2026-12-04; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source
 - **158 Chebyshev’s inequality** — the purpose of Des valeurs moyennes is confirmed by Chebyshev's own 1874 statement, quoted second-hand from Seneta 2013
 - **159 Chernoff bounds** — the earlier appearance of the exponential-moment argument in Lundberg's risk theory and Cramér's 1938 theorem awaits a source in research/references.bib (key cramer1938 proposed)
 - **160 Fisher information and Cramér–Rao bound** — Cramér's 1946 book is verified as the independent statement of the bound but has no entry in research/references.bib yet (key cramer1946 proposed)

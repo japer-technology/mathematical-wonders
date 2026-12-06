@@ -90,7 +90,7 @@ def svg_text(url: str) -> tuple[str, int, int]:
 def write_codes(book, folder: Path, ids: list[str] | None = None) -> dict[str, Path]:
     """Write one SVG per wonder, plus a manifest of what was generated.
 
-    Derived output: the codes are never committed, never authored, and never the
+    Derived output: the codes are committed, never authored, and never the
     only place a fact lives.  The manifest records the address each file carries
     and its hash, so a print run can be reconciled with the source that made it.
     """

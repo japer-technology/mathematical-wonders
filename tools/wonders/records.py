@@ -20,6 +20,7 @@ compiled from it.
 """
 from __future__ import annotations
 
+import functools
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -104,9 +105,9 @@ class Record:
 
 # -- vocabularies ------------------------------------------------------------
 
+@functools.lru_cache(maxsize=1)
 def load_vocab() -> dict:
     return yaml.safe_load(VOCAB_FILE.read_text(encoding="utf-8"))
-
 
 def era_of(year: int | None) -> str:
     if year is None:
@@ -143,14 +144,17 @@ def bib_keys() -> set[str]:
     return set(re.findall(r"@\w+\{([^,]+),", text))
 
 
-def bib_year(key: str) -> int | None:
+def bib_year(key: str, text: str | None = None) -> int | None:
     """The year a bibliography entry records, or None when absent.
 
     Handles approximate years (``c. 1350``) and three-digit years (``628``).
+    Callers auditing many records pass the pre-read file text; the reference
+    file is read once per audit, not once per record.
     """
     if not REFERENCES.exists():
         return None
-    text = REFERENCES.read_text(encoding="utf-8")
+    if text is None:
+        text = REFERENCES.read_text(encoding="utf-8")
     match = re.search(r"@\w+\s*\{" + re.escape(key) + r"\s*,", text)
     if not match:
         return None
@@ -203,6 +207,7 @@ def audit(book: Book, only: set[str] | None = None) -> list[Finding]:
     vocab = load_vocab()
     known_themes = set(vocab["themes"])
     keys = bib_keys()
+    bib_text = REFERENCES.read_text(encoding="utf-8") if REFERENCES.exists() else ""
 
     def add(level: str, rule: str, message: str, where: str) -> None:
         findings.append(Finding(level, rule, message, where))
@@ -265,7 +270,7 @@ def audit(book: Book, only: set[str] | None = None) -> list[Finding]:
         if years and years[0] not in entry.body:
             add("warning", "chronology.traceable",
                 f"display year {years[0]} does not appear in the entry", where)
-        basis_year = bib_year(basis) if basis and basis != "unverified" else None
+        basis_year = bib_year(basis, bib_text) if basis and basis != "unverified" else None
         if (chron.get("precision") == "year" and len(years) == 1 and basis_year
                 and years[0] != str(basis_year) and not chron.get("note")):
             add("error", "chronology.year",

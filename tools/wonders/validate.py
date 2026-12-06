@@ -185,6 +185,8 @@ def check_accessibility(book: Book, report: Report) -> None:
 
 def check_references(book: Book, report: Report) -> None:
     known = set(book.by_id)
+    bib = ROOT / "research" / "references.bib"
+    bib_text = bib.read_text(encoding="utf-8") if bib.exists() else ""
     for entry in book.entries:
         report.checks += 1
         for target in entry.meta.get("connections") or []:
@@ -194,9 +196,7 @@ def check_references(book: Book, report: Report) -> None:
             if target == entry.id:
                 report.error("ref.self", "entry connects to itself", entry.id)
         for key in entry.meta.get("sources") or []:
-            bib = ROOT / "research" / "references.bib"
-            text = bib.read_text(encoding="utf-8") if bib.exists() else ""
-            if key not in text:
+            if key not in bib_text:
                 report.error("ref.source", f"citation key {key} not in references.bib", entry.id)
 
 

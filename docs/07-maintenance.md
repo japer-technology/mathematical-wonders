@@ -28,7 +28,7 @@ wonder changed, each file carries its own metadata, and an assistant can be told
 ```bash
 make proof ID=067     # ~3 s: just that wonder, in the real page design
 make watch ID=067     # the same, rebuilt on every save until Ctrl+C
-make validate         # 1,294 structural checks, a few seconds
+make validate         # 1,550 structural checks, a few seconds
 make all              # ~1 min: every book format (posters are separate)
 ```
 

@@ -19,3 +19,13 @@ desktop.ini
 # Local overrides
 *.local.yaml
 .env
+
+# Generated on demand; not part of the committed tree (see docs/README.md).
+# The art editions and per-trim measurements ship via the release workflow.
+build/editions/
+build/fit/
+build/probe/
+build/proof/
+
+# Release attachments are transient; never commit zip archives of build output.
+build/*.zip

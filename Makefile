@@ -43,7 +43,7 @@ POSTER_FORMATS ?= pdf
         records record-check views views-check app-check qr editions editions-sheet audit
 
 help:
-	@sed -n 's/^#   //p' Makefile | head -20
+	@sed -n 's/^#   //p' Makefile
 
 setup:
 	@echo "python: $(PY)"
@@ -146,5 +146,6 @@ all:
 
 clean:
 	@rm -rf build/pdf build/docx build/epub build/html build/text build/posters \
-	        build/typst build/reports build/probe
+	        build/typst build/reports build/probe build/proof \
+	        build/editions build/fit
 	@echo "removed generated artefacts (content and catalogue untouched)"

@@ -817,7 +817,8 @@ def build_pdf(book: Book, source: Path, profile: str = "print",
     target = OUT["pdf"] / f"{stem}.pdf"
     target.parent.mkdir(parents=True, exist_ok=True)
 
-    # The codes are derived, regenerated every build, and never committed.
+    # The codes are derived from book.yaml and committed: every build rewrites
+    # them, so the tracked SVGs always match the address in book.yaml.
     write_codes(book, OUT["qr"])
 
     variables = [

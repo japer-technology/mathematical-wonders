@@ -1,6 +1,6 @@
 # Claim-check register
 
-Generated 2026-11-27 by `python wonders.py audit` (tools/wonders/editorial_audit.py). The Q2 worksheet: every claim, person, date and gap the author's check must see, sorted by open work. Regenerating wipes nothing but this file's ticks — record a decision in the record or the entry, not here.
+Generated 2026-12-05 by `python wonders.py audit` (tools/wonders/editorial_audit.py). The Q2 worksheet: every claim, person, date and gap the author's check must see, sorted by open work. Regenerating wipes nothing but this file's ticks — record a decision in the record or the entry, not here.
 
 Score = 2 × undated + unverified claims + unverified people + unverified secondary dates + recorded gaps.
 
@@ -371,6 +371,26 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: the axiomatic-definition attribution is confirmed by secondary sources, but the primary texts of Grassmann 1844 and Peano 1888 remain unconsulted
 - Gap: claims c1 to c4 await recorded sources; axler2015 is now recorded in the bibliography
 - Gap: claim c5 and the Hamel entry now have hamel1905 recorded in the bibliography
+- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
+
+## 100 Determinant  (score 10)
+
+- [ ] Date: late 17th century — status attributed, basis leibniz1693
+- [ ] Person: Gottfried Leibniz — author, basis leibniz1693
+- [ ] Person: Seki Takakazu — independent, basis seki1683
+- [ ] Person: Augustin-Louis Cauchy — author, basis cauchy1812
+- [ ] Person: Arthur Cayley — author, basis cayley1858
+- [ ] Person: James Joseph Sylvester — author, basis sylvester1850
+- [ ] Claim c1 [definition]: the determinant is a sum over all permutations of the sign of the permutation times a product of entries, one from each row and column — basis leibniz1693
+- [⚠] Claim c2 [definition]: the determinant is the signed volume of the parallelepiped spanned by the columns — basis unverified
+- [⚠] Claim c3 [theorem]: exactly one function is linear in each column, alternating and one on the identity, and the permutation sum is that function — basis unverified
+- [⚠] Claim c4 [theorem]: the determinant of a product is the product of the determinants — basis unverified
+- [⚠] Claim c5 [theorem]: a zero determinant means dependent columns, no inverse, and a collapse of volume — basis unverified
+- Gap: Cramer’s rule, the determinantal formula displaced from the former 101, is named and stated here with its 1750 attribution (cramer1750, record details checked 2026-12-04); no worked example is given, matching the displaced entry's practical caution
+- Gap: Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
+- Gap: the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch
+- Gap: the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
+- Gap: Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is recorded (sylvester1850, added 2026-11-27)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
 ## 127 Lie groups and Lie algebras  (score 10)
@@ -840,25 +860,6 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: checked in verification wave - the nineteenth-century dating is consistent with Sylvester’s law of nullity of 1884, which introduced the rank and nullity vocabulary; the matrix arithmetic in the demonstration (rank two, a kernel spanned by two vectors, a particular solution) was recomputed independently; claims c1-c5 were verified by recomputation only, with no recorded source in the bibliography yet
 - Gap: a precise first attribution of the theorem as a named statement still needs checking against nineteenth- and twentieth-century sources; a Sylvester 1884 bibliography entry is proposed
 - Gap: the proof sketch needs independent mathematical review before the entry advances
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
-
-## 100 Determinant  (score 9)
-
-- [ ] Date: late 17th century — status attributed, basis leibniz1693
-- [ ] Person: Gottfried Leibniz — author, basis leibniz1693
-- [ ] Person: Seki Takakazu — independent, basis seki1683
-- [ ] Person: Augustin-Louis Cauchy — author, basis cauchy1812
-- [ ] Person: Arthur Cayley — author, basis cayley1858
-- [ ] Person: James Joseph Sylvester — author, basis sylvester1850
-- [ ] Claim c1 [definition]: the determinant is a sum over all permutations of the sign of the permutation times a product of entries, one from each row and column — basis leibniz1693
-- [⚠] Claim c2 [definition]: the determinant is the signed volume of the parallelepiped spanned by the columns — basis unverified
-- [⚠] Claim c3 [theorem]: exactly one function is linear in each column, alternating and one on the identity, and the permutation sum is that function — basis unverified
-- [⚠] Claim c4 [theorem]: the determinant of a product is the product of the determinants — basis unverified
-- [⚠] Claim c5 [theorem]: a zero determinant means dependent columns, no inverse, and a collapse of volume — basis unverified
-- Gap: Seki's 1683 Kai Fukudai no Hō is confirmed by the secondary literature (Osada 2018) and recorded (seki1683, added 2026-11-27); the Leibniz correspondence entry (leibniz1693) remains marked details-unchecked
-- Gap: the uniqueness theorem is stated with a proof sketch; the argument was checked during this review and is sound, but the printed treatment remains a sketch
-- Gap: the numerical remark about small determinants and conditioning is mathematically correct (the determinant of c times A is c to the n times the determinant of A) but has not been signed off by a numerical analyst
-- Gap: Cayley's 1858 memoir now carries the basis cayley1858; Sylvester's 1850 coining of the word matrix is recorded (sylvester1850, added 2026-11-27)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
 ## 106 QR decomposition  (score 9)
@@ -1519,21 +1520,20 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: Huygens’s gear train and the Lagrange periodicity memoir have been verified against published sources, but the bibliography keys (huygens1703, lagrange1770cf, lambert1761) (added to the bibliography 2026-11-27)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
-## 101 Cramer’s rule  (score 8)
+## 101 Linear programming duality  (score 8)
 
-- [ ] Date: 1750 — status attributed, basis cramer1750
-- [  ] Secondary date: Colin Maclaurin (1748) — basis maclaurin1748
-- [ ] Person: Gabriel Cramer — author, basis cramer1750
-- [ ] Person: Colin Maclaurin — independent, basis maclaurin1748
-- [ ] Claim c1 [theorem]: each unknown of a square system is the ratio of two determinants, with the i-th column of the coefficient matrix replaced by the right-hand side — basis cramer1750
-- [⚠] Claim c2 [theorem]: when the determinant is zero the quotient is undefined, and the system has either no solution or infinitely many — basis unverified
-- [⚠] Claim c3 [proof-sketch]: the rule follows from linearity of the determinant in the replaced column, since every other term has two equal columns — basis unverified
-- [⚠] Claim c4 [theorem]: each quotient is a ratio of volumes, comparing a parallelepiped with one edge replaced by the right-hand side — basis unverified
-- [⚠] Claim c5 [model]: for twenty unknowns the rule needs twenty-one determinants of order twenty, a factorial cost against a cubic cost for elimination — basis unverified
-- Gap: the sentence claiming the general statement waited for nineteenth-century determinants conflicts with Kosinski 2001 and needs the author’s decision
-- Gap: the finite-field remark in the significance section needs a review by an algebraist
-- Gap: claims c2 to c5 await recorded sources; hornjohnson2013 and trefethen1997 are now recorded in the bibliography
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
+- [ ] Date: 1951 — status attributed, basis gale1951
+- [ ] Person: Leonid Kantorovich — author, basis kantorovich1939
+- [ ] Person: George Dantzig — author, basis gale1951
+- [⚠] Person: John von Neumann — independent, basis unverified
+- [⚠] Claim c1 [theorem]: every feasible primal value is bounded by every feasible dual value, and the two optima are equal when both problems are feasible and bounded — basis unverified
+- [⚠] Claim c2 [proof-sketch]: the primal optimum of the worked example is 9 at (1,3), certified by the dual solution (1,1) of value 9 — basis unverified
+- [ ] Claim c3 [empirical]: Kantorovich formulated such problems in 1939, Dantzig devised the simplex method in 1947, and strong duality was established by Gale, Kuhn and Tucker in 1951 — basis gale1951
+- [⚠] Claim c4 [analogy]: the integer version of the problem has no such certificate, and that absence is one face of the P-versus-NP question — basis unverified
+- Gap: new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
+- Gap: mathematical review by the author not yet recorded
+- Gap: the historical account is partly recorded in the bibliography (kantorovich1939, gale1951), whose record details were checked against published records on 2026-12-04; the Dantzig 1947 and von Neumann attributions still need keys
+- Gap: spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
 
 ## 102 Eigenvalue equation  (score 8)
 
@@ -1945,6 +1945,19 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: the grouping bound in the demonstration was written with a strict inequality that holds only for m at least two; the body now reads H of 2 to the m at least 1 plus m over 2 with equality only at m equal to one (fixed on 2026-11-27)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
+## 013 Cantor’s diagonal argument  (score 7)
+
+- [ ] Date: 1891 — status attributed, basis cantor1891
+- [ ] Person: Georg Cantor — author, basis cantor1891
+- [⚠] Claim c1 [theorem]: the real numbers cannot be paired one to one with the natural numbers — basis unverified
+- [⚠] Claim c2 [proof-sketch]: the diagonal construction produces a real number that differs from every row of any proposed list — basis unverified
+- [ ] Claim c3 [empirical]: Cantor established uncountability in 1874 by nested intervals and gave the diagonal argument in 1891 — basis cantor1874
+- [⚠] Claim c4 [analogy]: the diagonal move reappears in the halting problem and in Gödel's incompleteness theorems — basis unverified
+- Gap: new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
+- Gap: mathematical review by the author not yet recorded
+- Gap: the historical account is recorded in the bibliography (cantor1874, cantor1891); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author
+- Gap: spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
+
 ## 016 Pigeonhole principle  (score 7)
 
 - [ ] Date: 1830s — status attributed, basis rittaud2014
@@ -1975,21 +1988,19 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: p of 100 equal to 190569292 was verified by direct computation and the asymptotic estimate is within five per cent; a citable table source remains outside the bibliography (now recorded in the bibliography as hardyaramanujan1918)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
-## 025 Vandermonde’s identity  (score 7)
+## 025 Max-flow/min-cut theorem  (score 7)
 
-- [ ] Date: 1772 — status attributed, basis boyer2011
-  - Note: the basis is a secondary history; the primary source for the 1772 memoir is not yet in the bibliography
-- [  ] Secondary date: Zhu Shijie (1303) — basis zhu1303
-- [⚠] Person: Alexandre-Théophile Vandermonde — author, basis unverified
-- [ ] Person: Zhu Shijie — independent, basis zhu1303
-- [⚠] Claim c1 [theorem]: choosing r objects from two pools equals the sum over k of choosing k from one pool and r minus k from the other — basis unverified
-- [⚠] Claim c2 [theorem]: the binomial coefficients of a sum are the convolution of the binomial coefficients of the parts — basis unverified
-- [ ] Claim c3 [theorem]: the identity survives for exponents that are not whole numbers — basis newton1669
-- [ ] Claim c4 [theorem]: setting one pool to a single item reduces the identity to Pascal's rule for building the triangle — basis pascal1665
-- [⚠] Claim c5 [model]: the identity makes the hypergeometric distribution a distribution, because its probabilities sum to one — basis unverified
-- Gap: the 1772 memoir and the Zhu Shijie attribution are checked against the secondary literature; the memoir itself remains outside the bibliography (now recorded in the bibliography as vandermonde1772)
-- Gap: the extension to complex parameters is asserted and not proved
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
+- [ ] Date: 1956 — status attributed, basis ford1956
+- [ ] Person: L. R. Ford, Jr and D. R. Fulkerson — author, basis ford1956
+- [ ] Person: Karl Menger — independent, basis menger1927
+- [⚠] Claim c1 [theorem]: the maximum flow value equals the minimum cut capacity in a network with a source and a sink — basis unverified
+- [⚠] Claim c2 [proof-sketch]: when no augmenting path exists, the reachable set forms a cut whose capacity equals the current flow — basis unverified
+- [ ] Claim c3 [empirical]: the theorem was published by Ford and Fulkerson in 1956, with a related analysis the same year by Elias, Feinstein and Shannon — basis ford1956
+- [⚠] Claim c4 [theorem]: Hall's marriage theorem is the bipartite specialisation of the cut argument — basis unverified
+- Gap: new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
+- Gap: mathematical review by the author not yet recorded
+- Gap: the historical account is recorded in the bibliography (ford1956, menger1927, elias1956); the record details were checked against published records on 2026-12-04; a claim-by-claim check against the printed texts remains for the author
+- Gap: spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
 
 ## 031 Probabilistic method  (score 7)
 
@@ -2443,6 +2454,20 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: the Lindeberg, Pólya and Berry–Esseen attributions rest on secondary accounts and still need sources in research/references.bib (keys lindeberg1922 and polya1920 proposed)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
+## 157 Least squares  (score 7)
+
+- [ ] Date: 1805 — status disputed, basis legendre1805
+- [ ] Person: Adrien-Marie Legendre — author, basis legendre1805
+- [ ] Person: Carl Friedrich Gauss — independent, basis gauss1809
+- [⚠] Claim c1 [theorem]: the coefficient vector minimising the squared residual is beta hat equals A transpose A inverse times A transpose y when the columns of A are independent — basis unverified
+- [⚠] Claim c2 [proof-sketch]: the fitted line for the three points is y equals five sixths plus three halves x, with residuals one sixth, minus one third, one sixth — basis unverified
+- [ ] Claim c3 [empirical]: Legendre published the method in 1805 and Gauss developed the theory in the 1809 treatise; the priority dispute is a matter of record — basis legendre1805
+- [⚠] Claim c4 [theorem]: with independent Gaussian errors, least squares is the maximum likelihood estimator — basis unverified
+- Gap: new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
+- Gap: mathematical review by the author not yet recorded
+- Gap: the legendre1805 and gauss1809 record details were checked against published records on 2026-12-04; the priority dispute remains for the author's adjudication; the Gauss–Markov optimality claims are recorded as standard results without a source
+- Gap: spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
+
 ## 160 Fisher information and Cramér–Rao bound  (score 7)
 
 - [ ] Date: 1922 — status attested, basis fisher1922
@@ -2460,6 +2485,21 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: the regularity conditions are stated informally and need a precise formulation, including the version of the differentiation condition assumed, before mathematical review
 - Gap: the uniform-distribution counterexample computes correctly, but a citation for the standard treatment of non-regular models is still missing (key cramer1946 proposed)
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
+
+## 168 Error-correcting codes  (score 7)
+
+- [ ] Date: 1950 — status attributed, basis hamming1950
+- [ ] Person: Richard Hamming — author, basis hamming1950
+- [ ] Person: Claude Shannon — independent, basis shannon1948
+- [⚠] Person: Marcel Golay — independent, basis unverified
+- [⚠] Claim c1 [theorem]: a code of minimum Hamming distance d corrects t errors exactly when d is at least 2t+1 — basis unverified
+- [⚠] Claim c2 [proof-sketch]: the Hamming (7,4) code encodes four message bits as seven and corrects any single error, as worked in the demonstration — basis unverified
+- [ ] Claim c3 [empirical]: Hamming devised the code at Bell Labs and published it in 1950; Golay constructed related codes in 1949 — basis hamming1950
+- [ ] Claim c4 [analogy]: codes approach Shannon's capacity from below: reliable communication at any rate below capacity is possible in principle — basis shannon1948
+- Gap: new entry authored by the editor under the author-approved selection swap of 2026-12-02 (docs/selection-swaps.md); the history of the displaced wonder remains in the archive and in git history
+- Gap: mathematical review by the author not yet recorded
+- Gap: the historical account is partly recorded in the bibliography (hamming1950, shannon1948); the hamming1950 record details were checked against published records on 2026-12-04; the Golay 1949 attribution still needs a key
+- Gap: spoken descriptions were hand-authored on 2026-12-04; review by a screen-reader user is still required
 
 ## 173 Gödel’s first incompleteness theorem  (score 7)
 
@@ -3018,21 +3058,6 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - [⚠] Claim c5 [empirical]: at a thousand trials and three in a thousand, the binomial and the Poisson agree to three decimal places where the mass is concentrated — basis unverified
 - Gap: the horse-kick dataset is cited as a standard illustration without its original table
 - Gap: the mean, variance and additivity properties (c3 and c4) and the numeric comparison (c5) are now supported by feller1968 (Feller volume one) in the bibliography
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
-
-## 157 Markov’s inequality  (score 6)
-
-- [ ] Date: 1880s–1890s — status attributed, basis boyer2011
-- [⚠] Person: Andrey Markov — author, basis unverified
-- [ ] Person: Pafnuty Chebyshev — independent, basis chebyshev1867
-- [ ] Person: Irénée-Jules Bienaymé — independent, basis bienayme1853
-- [ ] Claim c1 [theorem]: the probability that a nonnegative variable is at least a is at most its expectation divided by a — basis billingsley1995
-- [ ] Claim c2 [theorem]: the proof is a pointwise comparison, since a times the indicator of the event is at most the variable itself — basis billingsley1995
-- [⚠] Claim c3 [theorem]: the bound is sharp for a two-point law and cannot be improved by any argument that uses only the mean — basis unverified
-- [ ] Claim c4 [theorem]: the mean is the integral of the tail probability, so the bound is the sharpest pointwise statement that uses only that integral — basis billingsley1995
-- [⚠] Claim c5 [theorem]: the bound decays like one over the threshold while an exponential tail decays exponentially, so the ratio is unbounded — basis unverified
-- Gap: Markov's own paper is now recorded in research/references.bib as markov1884
-- Gap: the sharpness and tail-decay claims (c3 and c5) lack a recorded source
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
 ## 163 Kullback–Leibler divergence  (score 6)
@@ -3697,23 +3722,6 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - Gap: claims c1–c4 now carry basis pascal1665 and c5 carries bernoulli1713; the Chinese triangle of the same era remains unsourced
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
-## 013 Pascal’s triangle  (score 4)
-
-- [ ] Date: 11th century — status attributed, basis martzloff1997
-- [ ] Person: Jia Xian — author, basis martzloff1997
-- [ ] Person: Yang Hui — author, basis martzloff1997
-- [⚠] Person: Omar Khayyam — author, basis unverified
-- [ ] Person: Al-Karaji — author, basis alkaraji1010
-- [ ] Person: Pascal — author, basis pascal1665
-- [ ] Claim c1 [definition]: each entry of the triangle is the sum of the two entries above it, with ones along the edges — basis pascal1665
-- [ ] Claim c2 [theorem]: the recurrence with the boundary values generates the whole array, and the array is unique — basis pascal1665
-- [ ] Claim c3 [theorem]: a k-element subset either contains n or does not, so the two classes are disjoint and their sizes add — basis pascal1665
-- [ ] Claim c4 [theorem]: the factorial formula for the coefficients follows from the recurrence by induction — basis pascal1665
-- [ ] Claim c5 [theorem]: the row sums double at every step, from one at row zero to two to the n at row n — basis pascal1665
-- [⚠] Claim c6 [theorem]: colouring an entry black when it is odd and white when it is even shows a jagged approximation to a fractal — basis unverified
-- Gap: the Jia Xian and Yang Hui attributions now rest on martzloff1997, and the Khayyam attribution rests on secondary accounts; the bib needs a khayyam1070 key
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
-
 ## 014 Fibonacci recurrence  (score 4)
 
 - [ ] Date: 1202 — status attested, basis fibonacci1202
@@ -4067,19 +4075,6 @@ Score = 2 × undated + unverified claims + unverified people + unverified second
 - [ ] Claim c5 [definition]: a system has perfect secrecy exactly when the mutual information between message and ciphertext is zero — basis shannon1949a
 - [⚠] Claim c6 [empirical]: the plug-in estimate of mutual information from a finite sample is biased upward, so a positive value from a small table is weak evidence of dependence — basis unverified
 - Gap: the upward-bias source (Treves and Panzeri 1995) is now recorded in research/references.bib
-- Gap: spoken descriptions are machine-authored and need review by a screen-reader user
-
-## 168 Convolution theorem  (score 3)
-
-- [ ] Date: 19th century — status disputed, basis boyer2011
-- [ ] Claim c1 [definition]: the convolution of two functions at a point is the integral over the whole line of one function at an offset times the other at the point minus that offset — basis stein2003
-- [ ] Claim c2 [theorem]: the Fourier transform of the convolution of two functions equals the product of their separate Fourier transforms — basis stein2003
-- [ ] Claim c3 [proof-sketch]: a complex exponential is an eigenfunction of translation, so a convolution acts on each exponential by multiplying it by a constant, and the sum of those constants is the transform of the second function — basis stein2003
-- [ ] Claim c4 [theorem]: an operator that commutes with translation is a convolution, and every such operator is diagonal in the Fourier basis — basis stein2003
-- [ ] Claim c5 [theorem]: densities of independent sums convolve, so their characteristic functions multiply and the central limit theorem follows by expanding the logarithm of that product — basis feller1971
-- [ ] Claim c6 [theorem]: convolving two sequences of length n directly costs n squared steps, while transforming, multiplying and inverting costs of order n log n — basis cooley1965
-- Gap: the attribution of the theorem is left deliberately unnamed, and a first-publication source is now recorded in the bibliography (dominguez2015, IEEE Pulse 6(1), 38–49)
-- Gap: the chronology basis boyer2011 is a general history and does not pin the theorem's date; dominguez2015 is now recorded in the bibliography as the better basis
 - Gap: spoken descriptions are machine-authored and need review by a screen-reader user
 
 ## 210 Spacetime interval  (score 3)

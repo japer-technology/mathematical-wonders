@@ -30,7 +30,7 @@ map; the original brief is [`brief.md`](brief.md).
 make setup      # once: Python environment, pinned dependencies, Word styles
 make proof ID=067   # one wonder, real page design, ~3 s
 make status     # what exists, and how big it is
-make validate   # 1,294 checks: structure, notation, references, records, artefacts, layout
+make validate   # 1,550 checks: structure, notation, references, records, artefacts, layout
 make test       # 117 unit tests for the build and view layers
 make all        # every publication format
 ```
@@ -54,8 +54,8 @@ an exact equivalent if you would rather not install it:
 | `make catalogue` | `python wonders.py catalogue` |
 | `make records` | `python wonders.py records`; `make record-check` audits the records |
 | `make views` | `python wonders.py views`; `make views-check` proves coverage and determinism |
-| `make clean` | removes generated artefacts (`build/`) |
-| `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,square --formats pdf,svg,png` |
+| `make clean` | removes generated artefacts (sources and catalogue untouched) |
+| `make posters ID=067` | `python wonders.py posters --ids 067 --sizes A4,A3,A2,square --formats pdf,svg,png` |
 | `make editions` | `python wonders.py edition` — every trim in `book.yaml` (add `EDITIONS=a6,a4` for a subset) |
 | `make editions-sheet` | `python tools/make_edition_sheet.py` — `build/reports/editions-ladder.png`, one page from every trim |
 | `make status` | `python wonders.py status` |
@@ -72,15 +72,19 @@ build/docx/      Word edition with native equations and drawings
 build/epub/      EPUB 3 and its cover artwork
 build/html/      the site and its searchable catalogue
 build/text/      portable plain-text edition
-build/reports/   validation report
-
-# Not committed — generated on demand. Posters and editions are rebuilt and
-# attached to each GitHub Release; the working intermediates regenerate as
-# their commands run.
+build/reports/   validation and editorial-audit reports
 build/posters/   posters by file type and size, plus their data   (make posters-all)
+build/machine/   the assembled manuscript and exports             (make all)
+build/typst/     the generated Typst sources                     (make all)
+build/qr/        the printed QR codes and their manifest         (make all)
+
+# Not committed — generated on demand. The art editions are rebuilt and
+# attached to each GitHub Release; the other folders regenerate as their
+# commands run.
 build/editions/  the art editions, one PDF per trim     (make editions)
-build/machine/   the assembled manuscript and exports   (make all)
 build/fit/       the per-trim measurements              (fit.py)
+build/proof/     one-wonder proofs                      (make proof ID=067)
+build/probe/     temporary render probes
 ```
 
 ## The three things worth knowing first

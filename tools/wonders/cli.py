@@ -337,7 +337,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p_build = sub.add_parser("build", help="build publication formats")
     p_build.add_argument("targets", nargs="*",
-                         help="all, pdf, book, digital, word, epub, web, text, posters")
+                         help="all, pdf, book, word, epub, web, text, posters")
     p_build.add_argument("--ids", help="comma-separated wonder ids for posters")
     p_build.add_argument("--sizes", help="comma-separated A4,A3,A2,square")
     p_build.add_argument("--formats", help="comma-separated pdf,svg,png")
