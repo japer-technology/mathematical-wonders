@@ -26,6 +26,7 @@ build/editions/
 build/fit/
 build/probe/
 build/proof/
+build/posters/probe-ids.json
 
 # Release attachments are transient; never commit zip archives of build output.
 build/*.zip

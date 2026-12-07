@@ -1048,6 +1048,9 @@ def build_posters(book: Book, ids: list[str], sizes: list[str],
     math_map = typst_math_map(book)
     data_dir = OUT["posters"] / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
+    # The measurement probe (design/poster_probe.typ) reads this id list.
+    (OUT["posters"] / "probe-ids.json").write_text(
+        json.dumps([e.id for e in book.entries]), encoding="utf-8")
 
     # The nocturne register needs each plate in light ink. The drawing is the
     # same file with its colour flipped, derived here rather than drawn twice.

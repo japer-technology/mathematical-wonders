@@ -13,6 +13,7 @@ covers without touching a sentence of mathematics.
 | 1.2.0 | Cover system; figure-wrapped equations with alt text; smarter heading text extraction |
 | 1.3.0 | Wonder codes: a 20 mm mark in the heading block, 24 mm at the poster foot; the address is derived, never authored |
 | 1.4.0 | T-shirt registers: black-on-transparent and white-on-transparent chest prints, 280 mm square, plate-first composition |
+| 1.5.0 | Posters 1.5: equations measured and fitted to the sheet (one line spanning the width whenever it stays above 55 % of base size); shirt parts measured at natural width with a wrap-at-measure fallback and a height budget |
 
 ## 1. Type
 
@@ -150,6 +151,15 @@ numeral at the top right, below the part label, at 36 mm × √k — the number 
 as the field the mark is drawn on. There is no footer: the mark is the last
 element on the page, and the hidden connection keeps clear of it.
 
+The expression is **measured and fitted to the sheet** (1.5.0): when a formula's
+natural one-line width exceeds the content width it is scaled down to a single
+line spanning the full width — but never below 55 % of its base size, below
+which a multi-line display at full size reads better than a line of small type.
+A formula that cannot fit one line above that floor keeps its base size and
+wraps, as before. The measurements come from `design/poster_probe.typ`
+(`typst query` on the same data the posters render), and the base-size ladder
+above stays as the floor for the fitted size.
+
 The symbol gloss is set in two columns at 6.4 pt, dropping to 5.8 pt above seven
 symbols and 5.3 pt above ten, so a fourteen-symbol entry still fits its page.
 Notation written linearly (`d_{k}`, `S^{n-1}`) is converted to real mathematics
@@ -175,6 +185,14 @@ for light fabric; `tshirt-white` draws the identical composition in white
 transparent — the shirt is the paper. Build with
 `make posters ID=NNN SIZES=tshirt,tshirt-white FORMATS=png,svg` (PNG at 300 ppi
 for DTG, SVG for screen separations).
+
+Shirt parts are **measured at their natural one-line width** (1.5.0), not at
+the measure: a part that fits one line at or above 40 % of its base size is
+scaled to it (up to the part's cap), and one that would be smaller wraps at
+the measure instead. The maths carries a 76 mm height budget — what the plate,
+title and connection leave of the canvas — so a nested fraction can never push
+the connection off the print, and the bottom inset carries 3 mm of reserve
+because the last part's ink overhangs its measured box by about a millimetre.
 
 ## 8. Covers
 

@@ -10,7 +10,8 @@
 // composition is the same; only the ink (and the plate's ink) changes, so a
 // screen printer needs one colour, plus the code's white underplate.
 //
-// Version: 1.4.0 — see design/DESIGN.md.
+// Version: 1.5.0 — measured equation fit (paper) and wrap-at-measure shirt parts
+// with a height budget; see design/DESIGN.md.
 
 #import "qr.typ": qr-code
 
@@ -58,11 +59,17 @@
 )
 
 // The expression is the subject of the poster, so it takes the largest type on
-// the page and the middle of the composition.  `scale` lets a smaller ground
-// (the t-shirt) take the same voice at a size that fits it; `pad` tightens its
-// breathing space; `ruled: false` drops the hairlines where they would be
-// decoration (fabric art), leaving the mathematics bare.
-#let display-block(data, t, k, scale: 1, pad: 9mm, ruled: true) = {
+// the page and the middle of the composition.  `pad` tightens its breathing
+// space; `ruled: false` drops the hairlines where they would be decoration
+// (fabric art), leaving the mathematics bare.
+//
+// The maths is fitted to the sheet, not shrunk by a global guess: when the
+// formula's natural one-line width exceeds the content width, it is scaled
+// down to one line spanning the full width — but never below 55 % of the base
+// size, below which a multi-line display at full size reads better than a
+// single line of small type.  A formula that cannot fit one line above that
+// floor keeps the base size and wraps, as before.
+#let display-block(data, t, k, pad: 9mm, ruled: true, cw: none) = {
   if (data.kind == "math" or data.kind == "mixed") and data.math != "" {
     block(
       width: 100%,
@@ -76,8 +83,26 @@
       below: 0pt,
     )[
       #set align(center)
-      #set text(size: 46pt * k * scale * data.at("eq_scale", default: 1), fill: t.ink)
-      #eval("$" + data.math + "$", mode: "markup")
+      #set text(size: 46pt * k * data.at("eq_scale", default: 1), fill: t.ink)
+      #context {
+        let m = eval("$" + data.math + "$", mode: "markup")
+        if cw != none {
+          let nat = measure(width: 10000pt, m).width
+          // Lay the maths out AT the fitted size: a scale() transform would
+          // wrap it at the full size inside the box first, and only then
+          // shrink the wrapped block — two lines at 87 % instead of one.
+          // The 3 % reserve keeps the fitted line decisively under the
+          // measure: at exactly the measure, sub-point rounding wraps again.
+          let sf = cw / nat * 0.97
+          if nat > cw and sf >= 0.55 {
+            text(46pt * k * data.at("eq_scale", default: 1) * sf, align(center, m))
+          } else {
+            align(center, m)
+          }
+        } else {
+          align(center, m)
+        }
+      }
     ]
   } else {
     block(
@@ -91,7 +116,7 @@
       above: 0pt,
       below: 0pt,
     )[
-      #set text(size: 19pt * k * scale, style: "italic", fill: t.ink)
+      #set text(size: 19pt * k, style: "italic", fill: t.ink)
       #data.display
     ]
   }
@@ -105,22 +130,34 @@
 // taking up whatever the contents leave.  The white variant draws the
 // identical composition in light ink (with the plate's drawing inverted), for
 // dark fabric.
-// A part of the shirt, set to the measure: laid out at its natural size, then
-// scaled so its ink spans the plate's width — a short name set larger, a long
-// formula smaller — so every part reads as the same width and nothing can run
-// off the image.
-#let tee-part(w, cap, body) = context {
+// A part of the shirt, set to the measure: measured at its natural one-line
+// width at `size`, then re-laid-out at the fitted size so its ink spans the
+// plate's width — a short name set larger, a long formula smaller — and
+// nothing can run off the image.  (A scale() transform would wrap the part
+// at its full size inside the box first and only then shrink it — two lines
+// where one was measured.  Laying out at the fitted size is the real thing.)
+// A part whose one-line size would fall below 40 % of `size` wraps at the
+// measure instead, re-laid-out so the wrapped block fits `h-budget`.  The
+// canvas is fixed, so the cap is a hard budget, not a preference.
+#let tee-part(w, cap, size: 46pt, h-budget: none, body) = context {
   let m = align(center, body)
-  let mw = measure(m).width
-  let mh = measure(m).height
-  let sf = calc.min(calc.max(w / mw, 0.4), cap)
-  // The box reserves the scaled size in the flow; scale alone is a visual
-  // transform and would let the last part's ink hang past the layout.
-  box(
-    width: mw * sf,
-    height: mh * sf,
-    scale(x: 100% * sf, y: 100% * sf, origin: center + horizon, m),
-  )
+  let natural = text(size, m)
+  let mw = measure(width: 10000pt, natural).width
+  let mh = measure(width: 10000pt, natural).height
+  let w-fit = w / mw * 0.97
+  if w-fit >= 0.4 {
+    let sf = calc.min(w-fit, cap)
+    if h-budget != none {
+      sf = calc.min(sf, h-budget / mh)
+    }
+    text(size * sf, m)
+  } else {
+    // One line would be unreadably small: wrap at the measure, at a size that
+    // fits the height budget.
+    let wrap-h = measure(width: w, natural).height
+    let sf = if h-budget != none { calc.min(1.0, h-budget / wrap-h) } else { 1.0 }
+    text(size * sf, box(width: w, m))
+  }
 }
 
 #let tee(data, dims, variant, t) = {
@@ -141,7 +178,11 @@
   set text(font: "Libertinus Serif", size: 10.5pt * k, fill: t.ink, lang: "en")
   set par(justify: false, leading: 0.6em)
 
-  block(width: 100%, height: 100%, inset: pad)[
+  // The bottom inset carries an extra 3 mm of reserve: the last part sits
+  // flush against the content edge when the spacers absorb slack, and its
+  // ink overhangs its measured box by about a millimetre — without the
+  // reserve that overhang lands inside the shirt's outer pad.
+  block(width: 100%, height: 100%, inset: (left: pad, right: pad, top: pad, bottom: pad + 3mm))[
     #align(center)[
       // Every plate fits the same 210 x 130 mm field, whichever its drawn
       // aspect: a landscape plate fills the width, a square one the height,
@@ -153,8 +194,8 @@
       #v(1fr)
 
       #block(width: plate-w)[
-        #tee-part(plate-w, 2.6)[
-          #text(size: 34pt, weight: "regular", tracking: -0.015em)[#data.title]
+        #tee-part(plate-w, 2.2, size: 34pt, h-budget: 34mm)[
+          #text(weight: "regular", tracking: -0.015em)[#data.title]
         ]
       ]
 
@@ -163,16 +204,18 @@
 
       // The mathematics is set to the same measure: a short formula is set
       // larger to fill the width, a long one smaller to stay inside it, so
-      // nothing can ever run off the image.
+      // nothing can ever run off the image.  The height budget (84 mm: what
+      // the plate, title and connection leave of the canvas) caps nested
+      // fractions before they crowd the shirt off its own print.
       #block(width: plate-w)[
         #if (data.kind == "math" or data.kind == "mixed") and data.math != "" [
-          #tee-part(plate-w, 2.2)[
-            #set text(size: 46pt * k * data.at("eq_scale", default: 1), fill: t.ink)
+          #tee-part(plate-w, 2.2, size: 46pt * k * data.at("eq_scale", default: 1), h-budget: 64mm)[
+            #set text(fill: t.ink)
             #eval("$" + data.math + "$", mode: "markup")
           ]
         ] else [
-          #tee-part(plate-w, 1.6)[
-            #text(size: 26pt, style: "italic")[#data.display]
+          #tee-part(plate-w, 1.6, size: 26pt, h-budget: 30mm)[
+            #text(style: "italic")[#data.display]
           ]
         ]
       ]
@@ -182,14 +225,13 @@
 
       #if data.connection != "" [
         #block(width: plate-w)[
-          #tee-part(plate-w, 2.6)[
-            #text(size: 13pt * k, style: "italic")[
-              #for part in data.connectionParts [
-                #if part.at("m", default: "") != "" [
-                  #eval("$" + part.m + "$", mode: "markup")
-                ] else [
-                  #part.t
-                ]
+          #tee-part(plate-w, 2.0, size: 13pt * k, h-budget: 24mm)[
+            #set text(style: "italic")
+            #for part in data.connectionParts [
+              #if part.at("m", default: "") != "" [
+                #eval("$" + part.m + "$", mode: "markup")
+              ] else [
+                #part.t
               ]
             ]
           ]
@@ -238,6 +280,8 @@
   set text(font: "Libertinus Serif", size: 10.5pt * k, fill: t.ink, lang: "en")
   set par(justify: false, leading: 0.58em)
 
+  let content-w = dims.width - 2 * pad
+
   block(width: 100%, height: 100%, inset: pad)[
     // Ghost numeral: identity without shouting, and clear of the title.
     #place(
@@ -284,7 +328,7 @@
 
     #v(1fr)
 
-    #display-block(data, t, k)
+    #display-block(data, t, k, cw: content-w)
 
     #v(9mm * k)
 
