@@ -86,11 +86,6 @@
     )[
       #set align(center)
       #set text(size: 46pt * k * data.at("eq_scale", default: 1), fill: t.ink)
-      // The leading must resolve against the formula size, not the page body:
-      // an em binds at the set, and the ambient body here is 10.5 pt x k, so
-      // the gap is spelled as an explicit length derived from the formula
-      // size — otherwise the wrapped lines of a 92 pt monster touch.
-      #set par(leading: 0.4 * 46pt * k * data.at("eq_scale", default: 1))
       #context {
         let m = eval("$" + data.math + "$", mode: "markup")
         if cw != none {
@@ -219,7 +214,6 @@
         #if (data.kind == "math" or data.kind == "mixed") and data.math != "" [
           #tee-part(plate-w, 2.2, size: 46pt * k * data.at("eq_scale", default: 1), h-budget: 64mm)[
             #set text(fill: t.ink)
-            #set par(leading: 0.4 * 46pt * k * data.at("eq_scale", default: 1))
             #eval("$" + data.math + "$", mode: "markup")
           ]
         ] else [
