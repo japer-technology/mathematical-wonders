@@ -155,10 +155,13 @@ The expression is **measured and fitted to the sheet** (1.5.0): when a formula's
 natural one-line width exceeds the content width it is scaled down to a single
 line spanning the full width — but never below 55 % of its base size, below
 which a multi-line display at full size reads better than a line of small type.
-A formula that cannot fit one line above that floor keeps its base size and
-wraps, as before. The measurements come from `design/poster_probe.typ`
-(`typst query` on the same data the posters render), and the base-size ladder
-above stays as the floor for the fitted size.
+A formula that already fits at full size is scaled up to fill the width,
+capped at 1.8 × the base. A formula that cannot fit one line above that floor
+keeps its base size and wraps, as before — with a leading derived from the
+formula's own size (0.62 em at the set), so the wrapped lines of a 92 pt
+monster stay apart instead of touching. The measurements come from
+`design/poster_probe.typ` (`typst query` on the same data the posters render),
+and the base-size ladder above stays as the floor for the fitted size.
 
 The symbol gloss is set in two columns at 6.4 pt, dropping to 5.8 pt above seven
 symbols and 5.3 pt above ten, so a fourteen-symbol entry still fits its page.

@@ -67,8 +67,10 @@
 // formula's natural one-line width exceeds the content width, it is scaled
 // down to one line spanning the full width — but never below 55 % of the base
 // size, below which a multi-line display at full size reads better than a
-// single line of small type.  A formula that cannot fit one line above that
-// floor keeps the base size and wraps, as before.
+// single line of small type.  A formula that already fits at full size is
+// scaled UP to fill the width, capped at 1.8 x the base.  A formula that
+// cannot fit one line above the floor keeps the base size and wraps, as
+// before.
 #let display-block(data, t, k, pad: 9mm, ruled: true, cw: none) = {
   if (data.kind == "math" or data.kind == "mixed") and data.math != "" {
     block(
@@ -84,6 +86,11 @@
     )[
       #set align(center)
       #set text(size: 46pt * k * data.at("eq_scale", default: 1), fill: t.ink)
+      // The leading must resolve against the formula size, not the page body:
+      // an em binds at the set, and the ambient body here is 10.5 pt x k, so
+      // the gap is spelled as an explicit length derived from the formula
+      // size — otherwise the wrapped lines of a 92 pt monster touch.
+      #set par(leading: 0.4 * 46pt * k * data.at("eq_scale", default: 1))
       #context {
         let m = eval("$" + data.math + "$", mode: "markup")
         if cw != none {
@@ -93,8 +100,9 @@
           // shrink the wrapped block — two lines at 87 % instead of one.
           // The 3 % reserve keeps the fitted line decisively under the
           // measure: at exactly the measure, sub-point rounding wraps again.
-          let sf = cw / nat * 0.97
-          if nat > cw and sf >= 0.55 {
+          let fit = cw / nat * 0.97
+          if fit >= 0.55 {
+            let sf = calc.min(fit, 1.8)
             text(46pt * k * data.at("eq_scale", default: 1) * sf, align(center, m))
           } else {
             align(center, m)
@@ -211,6 +219,7 @@
         #if (data.kind == "math" or data.kind == "mixed") and data.math != "" [
           #tee-part(plate-w, 2.2, size: 46pt * k * data.at("eq_scale", default: 1), h-budget: 64mm)[
             #set text(fill: t.ink)
+            #set par(leading: 0.4 * 46pt * k * data.at("eq_scale", default: 1))
             #eval("$" + data.math + "$", mode: "markup")
           ]
         ] else [
