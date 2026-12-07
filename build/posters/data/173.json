@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "sufficiently strong consistent formal system ⇒ true statements unprovable within it",
  "math": "T med upright(\"consistent, recursive\") med arrow.r.double med exists phi : med T tack.r.not phi\\,med T tack.r.not not phi",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "“This sentence is not provable.” The liar paradox is old and never troubled mathematics, because a sentence about words is not a sentence about numbers.",
  "summaryParts": [

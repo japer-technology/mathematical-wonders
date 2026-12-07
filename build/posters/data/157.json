@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "",
  "math": "hat(beta) =\\(A^top A\\)^(- 1) A^top y",
+ "math_chunks": [
+  "hat(beta) =",
+  "\\(A^top A\\)^(- 1) A^top y"
+ ],
  "eq_scale": 0.78,
  "summary": "Three points almost never lie on a line, yet the line is what we want: data arrive scattered, and the model must cut through the scatter. The moment a rule is demanded, geometry answers.",
  "summaryParts": [

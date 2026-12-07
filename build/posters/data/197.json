@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "Σp = constant",
  "math": "sum p = upright(\"constant\")",
+ "math_chunks": [
+  "sum p =",
+  "upright(\"constant\")"
+ ],
  "eq_scale": 1.0,
  "summary": "Two ice pucks meet. One travels at 4.0 m/s, the other at 3.0 m/s the opposite way; they stick together and slide off at 1.2 m/s. Most of the kinetic energy is gone — 3.3 joules to 0.36 — as heat and sound.",
  "summaryParts": [

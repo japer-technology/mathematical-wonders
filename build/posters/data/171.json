@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "effectively calculable ≈ Turing-computable",
  "math": "upright(\"effectively calculable\") med approx med upright(\"Turing computable\")",
+ "math_chunks": [],
  "eq_scale": 0.78,
  "summary": "Before an algorithm can fail, someone must say what counts as an algorithm. “A method that can be carried out by following rules” sounds clear until it is asked to bear mathematical weight. Does a finite recipe count? Must it halt?",
  "summaryParts": [

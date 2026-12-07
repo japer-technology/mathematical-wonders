@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∫ₐᵇ f(x)dx = lim Σ f(xᵢ*)Δxᵢ",
  "math": "integral_a^b f\\(x\\)d x = lim sum f\\(x_i *\\)Delta x_i",
+ "math_chunks": [
+  "integral_a^b f\\(x\\)d x =",
+  "lim sum f\\(x_i *\\)Delta x_i"
+ ],
  "eq_scale": 0.78,
  "summary": "A rectangle needs no theory; a region under a curve does. The Riemann integral answers with exhaustion: cover the region by thin rectangles, refine until the slivers disappear, and define the area as the limit.",
  "summaryParts": [

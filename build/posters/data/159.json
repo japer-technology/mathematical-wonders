@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "tail probabilities ≤ exponentially small bounds",
  "math": "P\\(S_n gt.eq a\\)lt.eq exp\\(- sup_(t > 0)\\(t a - log bb(E) e^(t S_n)\\)\\)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "A thousand fair coins land heads six hundred times with probability about one part in seven billion. Told only the variance, Chebyshev’s inequality can say no more than one part in forty.",
  "summaryParts": [

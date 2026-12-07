@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∮ E·dl = -dΦ_B/dt",
  "math": "integral.cont E dot.op d l = - d Phi_B\\/d t",
+ "math_chunks": [
+  "integral.cont E dot.op d l =",
+  "- d Phi_B\\/d t"
+ ],
  "eq_scale": 1.0,
  "summary": "Push a magnet towards a coil and the galvanometer needle jumps. Hold the magnet still, with the same field threading the same coil, and the needle falls back to zero.",
  "summaryParts": [

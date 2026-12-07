@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "integrate by values and measurable sets",
  "math": "integral f d mu = sup { integral s d mu : med 0 lt.eq s lt.eq f\\,med s med upright(\"simple\") }",
+ "math_chunks": [
+  "integral f d mu =",
+  "sup { integral s d mu : med 0 lt.eq s lt.eq f\\,med s med upright(\"simple\") }"
+ ],
  "eq_scale": 0.78,
  "summary": "A loaf sliced vertically gives slices of equal thickness and unequal crust; sliced horizontally, slices of equal crust and unequal thickness.",
  "summaryParts": [

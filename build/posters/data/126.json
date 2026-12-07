@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "group elements ↦ matrices",
  "math": "rho : G arrow.r G L\\(V\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Turn an equilateral triangle by a third of a turn. The triangle returns to itself, and so does the plane, but no point of the plane returns to where it was.",
  "summaryParts": [

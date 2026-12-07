@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "P(B)=Σ P(B|Aᵢ)P(Aᵢ)",
  "math": "P\\(B\\)= sum P\\(B\\|A_i\\)P\\(A_i\\)",
+ "math_chunks": [
+  "P\\(B\\)=",
+  "sum P\\(B\\|A_i\\)P\\(A_i\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Two treatments can be compared across a hospital and produce an awkward result. Treatment A recovers a higher proportion of its mild patients than treatment B does, and a higher proportion of its severe patients as well, yet B recovers a…",
  "summaryParts": [

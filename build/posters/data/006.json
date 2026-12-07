@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "N = p₁p₂···pₙ + 1",
  "math": "N = p_1 p_2 dot.op dot.op dot.op p_n + 1",
+ "math_chunks": [
+  "N =",
+  "p_1 p_2 dot.op dot.op dot.op p_n",
+  "+ 1"
+ ],
  "eq_scale": 1.0,
  "summary": "Take any finite list of primes. Multiply them and add one. The result leaves remainder one on division by every prime on the list, so none of them divides it, and its prime factors must come from outside.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "uₓ=vᵧ, uᵧ=-vₓ",
  "math": "u_x = v_y\\,u_y = - v_x",
+ "math_chunks": [
+  "u_x =",
+  "v_y\\,u_y =",
+  "- v_x"
+ ],
  "eq_scale": 1.0,
  "summary": "A real function is differentiable when one limit exists. A complex function is differentiable when a limit of the same shape exists, but the increment may arrive from any direction in the plane, and the demand that every approach agree…",
  "summaryParts": [

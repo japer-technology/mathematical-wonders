@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "C=B log₂(1+S/N)",
  "math": "C = max_(p\\(x\\)) I\\(X\\;Y\\)\\,#h(2em) C_(upright(\"Gaussian\")) = B log_2\\(1 + S\\/N\\)",
+ "math_chunks": [
+  "C =",
+  "max_(p\\(x\\)) I\\(X\\;Y\\)\\,#h(2em) C_(upright(\"Gaussian\")) = B log_2\\(1 + S\\/N\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A telephone line hisses, a radio signal fades, a disk surface has defects. Every channel corrupts what passes through it, so a natural guess is that reliable communication must either slow down until each bit can be repeated, or accept a…",
  "summaryParts": [

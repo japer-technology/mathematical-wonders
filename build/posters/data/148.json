@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "E[E[X|Y]]=E[X]",
  "math": "E\\[E\\[X\\|Y\\]\\]= E\\[X\\]",
+ "math_chunks": [
+  "E\\[E\\[X\\|Y\\]\\]=",
+  "E\\[X\\]"
+ ],
  "eq_scale": 1.0,
  "summary": "Split a population by whatever you know about it, average the quantity within each group, then average the group results in proportion to group size. The answer is the average you would have got without splitting.",
  "summaryParts": [

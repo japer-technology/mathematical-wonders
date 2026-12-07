@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "G/ker φ ≅ im φ",
  "math": "G\\/ker phi tilde.equiv i m phi",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "A homomorphism can destroy information, and it does so in a disciplined way. Everything the map cannot see is gathered into one subgroup; everything it can see is its image.",
  "summaryParts": [

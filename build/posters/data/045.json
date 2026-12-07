@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "A = I + B/2 - 1",
  "math": "A = I + B / 2 - 1",
+ "math_chunks": [
+  "A =",
+  "I",
+  "+ B / 2",
+  "- 1"
+ ],
  "eq_scale": 1.0,
  "summary": "A square grid may seem a crude measuring device. Here one counts points rather than measuring side lengths or angles. Yet for a polygon whose corners land on grid intersections, the grid determines the exact area.",
  "summaryParts": [

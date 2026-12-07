@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "(iγ^μ∂_μ-m)ψ=0",
  "math": "\\(i gamma^mu partial_mu - m\\)psi = 0",
+ "math_chunks": [
+  "\\(i gamma^mu partial_mu - m\\)psi =",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "Schrödinger’s equation is first order in time and second order in space. Relativity treats time and space as coordinates of one object, and an equation that distinguishes them cannot be Lorentz invariant in any transparent way.",
  "summaryParts": [

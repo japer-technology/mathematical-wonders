@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "x mod coprime moduli ↔ unique x mod their product",
  "math": "x equiv a_i med\\(upright(m o d) med m_i\\)\\,med\\(m_i\\,m_j\\)= 1 med arrow.r.double med exists ! x med\\(upright(m o d) med product_i m_i\\)",
+ "math_chunks": [
+  "x equiv a_i med\\(upright(m o d) med m_i\\)\\,med\\(m_i\\,m_j\\)=",
+  "1 med arrow.r.double med exists ! x med\\(upright(m o d) med product_i m_i\\)"
+ ],
  "eq_scale": 0.6,
  "summary": "A single integer modulo $105$ has $105$ possible values. Three remainders — modulo $3$, $5$ and $7$ — have $3\\cdot5\\cdot7=105$ possible combinations.",
  "summaryParts": [

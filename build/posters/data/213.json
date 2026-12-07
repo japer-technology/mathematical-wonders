@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "E²=p²c²+m²c⁴",
  "math": "E^2 = p^2 c^2 + m^2 c^4",
+ "math_chunks": [
+  "E^2 =",
+  "p^2 c^2",
+  "+ m^2 c^4"
+ ],
  "eq_scale": 1.0,
  "summary": "A photon has no mass. It still carries energy and momentum, and in empty space their magnitudes satisfy $E=pc$. A proton at rest has mass and no momentum, and it still has energy, $E=mc^2$.",
  "summaryParts": [

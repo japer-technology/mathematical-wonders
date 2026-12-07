@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "n+1 objects in n boxes ⇒ some box contains at least 2",
  "math": "\\|A\\|>\\|B\\|med arrow.r.double med exists b in B : med\\|f^(- 1)\\(b\\)\\|gt.eq 2",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Among any five points placed in a unit square, two are at most $0.7071$ apart. Nothing is assumed about where the points lie, and the argument does not locate the pair; the guarantee comes from counting alone.",
  "summaryParts": [

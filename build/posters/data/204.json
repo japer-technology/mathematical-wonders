@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∮ E·dA = Q_enc/ε₀",
  "math": "integral.cont E dot.op d A = Q_(e n c)\\/epsilon_0",
+ "math_chunks": [
+  "integral.cont E dot.op d A =",
+  "Q_(e n c)\\/epsilon_0"
+ ],
  "eq_scale": 1.0,
  "summary": "Wrap a charge in a closed surface of any shape. Dent the surface, stretch it, move it to the other side of the room. The field at each point changes, often by a large factor, yet the total flux does not change at all.",
  "summaryParts": [

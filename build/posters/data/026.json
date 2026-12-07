@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "g(n)=Σ_{d|n} f(d) ⇔ f(n)=Σ_{d|n} μ(d)g(n/d)",
  "math": "g\\(n\\)= sum_(d\\|n) f\\(d\\)arrow.l.r.double f\\(n\\)= sum_(d\\|n) mu\\(d\\)g\\(n\\/d\\)",
+ "math_chunks": [
+  "g\\(n\\)=",
+  "sum_(d\\|n) f\\(d\\)arrow.l.r.double f\\(n\\)= sum_(d\\|n) mu\\(d\\)g\\(n\\/d\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "The divisors of 12 are 1, 2, 3, 4, 6 and 12. Add the totients of those divisors, the counts of numbers coprime to each, and the total is 1 + 1 + 2 + 2 + 2 + 4 = 12: the number you started from.",
  "summaryParts": [

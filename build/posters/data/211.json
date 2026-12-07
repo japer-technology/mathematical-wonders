@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Δt=γΔτ, L=L₀/γ",
  "math": "Delta t = gamma Delta tau\\,L = L_0\\/gamma",
+ "math_chunks": [
+  "Delta t =",
+  "gamma Delta tau\\,L = L_0\\/gamma"
+ ],
  "eq_scale": 1.0,
  "summary": "Two identical clocks pass one another at constant speed. Each measures the other as running slow, and both readings are correct.",
  "summaryParts": [

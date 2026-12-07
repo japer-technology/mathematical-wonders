@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∇²φ=f",
  "math": "nabla^2 phi = f",
+ "math_chunks": [
+  "nabla^2 phi =",
+  "f"
+ ],
  "eq_scale": 1.0,
  "summary": "Laplace’s equation forbids interior peaks. Its solutions are averages of their surroundings, so a maximum in the middle of a region is impossible unless the function is constant.",
  "summaryParts": [

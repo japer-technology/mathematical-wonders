@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "gcd(a,b) = gcd(b, a mod b)",
  "math": "gcd\\(a\\,b\\)= gcd\\(b\\,a med mod med b\\)",
+ "math_chunks": [
+  "gcd\\(a\\,b\\)=",
+  "gcd\\(b\\,a med mod med b\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "The greatest common divisor of two integers is a fact about how they factor, and it can be found without factoring either of them. For small numbers the saving is invisible.",
  "summaryParts": [

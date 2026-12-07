@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "d²x^μ/dτ² + Γ^μ_{αβ}(dx^α/dτ)(dx^β/dτ)=0",
  "math": "d^2 x^mu\\/d tau^2 + Gamma_(alpha beta)^mu\\(d x^alpha\\/d tau\\)\\(d x^beta\\/d tau\\)= 0",
+ "math_chunks": [
+  "d^2 x^mu\\/d tau^2",
+  "+ Gamma_(alpha beta)^mu\\(d x^alpha\\/d tau\\)\\(d x^beta\\/d tau\\)=",
+  "0"
+ ],
  "eq_scale": 0.78,
  "summary": "The geodesic equation has the shape of Newton’s second law with a term bolted on. That term is built from the Christoffel symbols, and it is not a force.",
  "summaryParts": [

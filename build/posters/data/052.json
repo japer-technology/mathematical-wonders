@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "∫ₐᵇ f′(x)dx = f(b)-f(a)",
  "math": "integral_a^b f'\\(x\\)d x = f\\(b\\)- f\\(a\\)",
+ "math_chunks": [
+  "integral_a^b f'\\(x\\)d x =",
+  "f\\(b\\)",
+  "- f\\(a\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Sweep a vertical line under the parabola $y=x^{2}$ from $0$ to $x$ and track the area it has passed. The area is $x^{3}/3$. Differentiate that and the height of the curve returns, $x^{2}$.",
  "summaryParts": [

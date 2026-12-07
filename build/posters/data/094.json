@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "xⁿ+yⁿ=zⁿ has no positive integer solutions for n>2",
  "math": "x^n + y^n = z^n\\,med x y z eq.not 0 med arrow.r.double med n lt.eq 2",
+ "math_chunks": [
+  "x^n",
+  "+ y^n =",
+  "z^n\\,med x y z eq.not 0 med arrow.r.double med n lt.eq 2"
+ ],
  "eq_scale": 0.6,
  "summary": "Nine plus sixteen is twenty-five: two squares can make a third, and multiplying by any square gives infinitely many such triples. Cubes give nothing. One plus eight is nine, not a cube, and checking small cases turns up nothing.",
  "summaryParts": [

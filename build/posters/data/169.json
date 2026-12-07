@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "DFT in O(n log n) rather than O(n²)",
  "math": "X_k = sum_(j = 0)^(n - 1) x_j omega^(j k)\\,quad omega = e^(- 2 pi i\\/n)",
+ "math_chunks": [
+  "X_k =",
+  "sum_(j = 0)^(n - 1) x_j omega^(j k)\\,quad omega = e^(- 2 pi i\\/n)"
+ ],
  "eq_scale": 0.78,
  "summary": "A million samples transformed by the definition cost a million million multiply-adds. The same job by the fast transform costs about ten million. Both produce identical output, digit for digit, and neither approximates the other.",
  "summaryParts": [

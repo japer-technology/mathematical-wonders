@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "(p-1)! ≡ -1 (mod p) iff p is prime",
  "math": "\\(p - 1\\)! equiv - 1 med\\(upright(m o d) med p\\)arrow.l.r.double p med upright(\"prime\") med\\(p > 1\\)",
+ "math_chunks": [
+  "\\(p - 1\\)! equiv",
+  "- 1 med\\(upright(m o d) med p\\)arrow.l.r.double p med upright(\"prime\") med\\(p > 1\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "Seven is prime, and $6!=720$ leaves remainder $6$ modulo $7$ — that is, $-1$. Six is composite, and $5!=120$ leaves remainder $0$ modulo $6$.",
  "summaryParts": [

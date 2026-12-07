@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Λ",
  "math": "Lambda",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "One letter can be added to Einstein’s field equations without contradicting any local experiment, and its value decides whether the expansion of the universe accelerates forever. Einstein added it to hold a static cosmos together.",
  "summaryParts": [

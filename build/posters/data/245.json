@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Z=Σ_i e^{-βE_i}",
  "math": "Z = sum_i e^(- beta E_i)",
+ "math_chunks": [
+  "Z =",
+  "sum_i e^(- beta E_i)"
+ ],
  "eq_scale": 1.0,
  "summary": "Almost every quantity in equilibrium thermodynamics can be obtained from one sum. Energy, heat capacity, pressure, entropy and free energy are each a derivative of it.",
  "summaryParts": [

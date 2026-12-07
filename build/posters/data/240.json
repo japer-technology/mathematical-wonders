@@ -7,6 +7,17 @@
  "kind": "math",
  "display": "ℒ_SM",
  "math": "cal(L)_(S M) = - 1 / 4 G_(mu nu)^a G^(a mu nu) - 1 / 4 W_(mu nu)^i W^(i mu nu) - 1 / 4 B_(mu nu) B^(mu nu) + macron(psi) i gamma^mu D_mu psi +\\|D_mu phi.alt\\|^2 - V\\(phi.alt\\)+ upright(\"(Yukawa)\") + theta upright(\"-term\")",
+ "math_chunks": [
+  "cal(L)_(S M) =",
+  "- 1 / 4 G_(mu nu)^a G^(a mu nu)",
+  "- 1 / 4 W_(mu nu)^i W^(i mu nu)",
+  "- 1 / 4 B_(mu nu) B^(mu nu)",
+  "+ macron(psi) i gamma^mu D_mu psi",
+  "+\\|D_mu phi.alt\\|^2",
+  "- V\\(phi.alt\\)",
+  "+ upright(\"(Yukawa)\")",
+  "+ theta upright(\"-term\")"
+ ],
  "eq_scale": 1.0,
  "summary": "One symbol stands for every nongravitational interaction measured in a laboratory. Written out, $\\mathcal{L}_{SM}$ is a sum of dozens of terms; written as a symbol, it is a claim that a short list of symmetries fixes almost everything.",
  "summaryParts": [

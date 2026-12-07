@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "H_k(M) ↔ H^{n-k}(M)",
  "math": "H_k\\(M\\)arrow.l.r H^(n - k)\\(M\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "On a closed oriented surface, holes come in pairs of complementary dimension. A torus has two independent loops and one cavity; a sphere has no loops and one cavity; a surface of genus two has four loops and one cavity.",
  "summaryParts": [

@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "an object is determined by its maps to or from all other objects",
  "math": "\"Nat\"\\(\"Hom\"\\(A\\,-\\)\\,F\\)tilde.equiv F\\(A\\)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Most mathematics identifies an object by its internal ingredients. A group has an operation; a topological space has open sets; a vector space has addition and scalar multiplication. The Yoneda lemma begins elsewhere.",
  "summaryParts": [

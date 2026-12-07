@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "|G|=|Orb(x)|·|Stab(x)|",
  "math": "\\|G\\|=\\|\"Orb\"\\(x\\)\\|dot.op\\|\"Stab\"\\(x\\)\\|",
+ "math_chunks": [
+  "\\|G\\|=",
+  "\\|\"Orb\"\\(x\\)\\|dot.op\\|\"Stab\"\\(x\\)\\|"
+ ],
  "eq_scale": 1.0,
  "summary": "A cube has a vertex that rotation can carry to any of eight places, and three rotations leave it where it started. Multiply: $8\\times3=24$, the number of rotations of the cube. The same arithmetic works for the faces, $6\\times4$;",
  "summaryParts": [

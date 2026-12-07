@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "continuous symmetry ⇒ conserved quantity",
  "math": "delta S = 0 med upright(\"under a continuous symmetry\") med arrow.r.double med exists J : med frac(d J, d t) = 0",
+ "math_chunks": [
+  "delta S =",
+  "0 med upright(\"under a continuous symmetry\") med arrow.r.double med exists J : med frac(d J, d t) = 0"
+ ],
  "eq_scale": 0.78,
  "summary": "Energy, momentum and angular momentum can look like three separate facts, each announced on its own authority. One belongs to motion through time, one to motion through space, and one to turning.",
  "summaryParts": [

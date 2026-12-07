@@ -7,6 +7,13 @@
  "kind": "math",
  "display": "s²=c²t²-x²-y²-z²",
  "math": "s^2 = c^2 t^2 - x^2 - y^2 - z^2",
+ "math_chunks": [
+  "s^2 =",
+  "c^2 t^2",
+  "- x^2",
+  "- y^2",
+  "- z^2"
+ ],
  "eq_scale": 1.0,
  "summary": "A flash of light expands as a sphere. Every inertial observer sees a sphere, centred on the emission point, growing at $c$. That is already odd.",
  "summaryParts": [

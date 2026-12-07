@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "log z = ln|z| + i(arg z + 2πk)",
  "math": "log z = ln\\|z\\|+ i\\(arg z + 2 pi k\\)",
+ "math_chunks": [
+  "log z =",
+  "ln\\|z\\|",
+  "+ i\\(arg z + 2 pi k\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "The most useful property of a logarithm is that it turns multiplication into addition.",
  "summaryParts": [

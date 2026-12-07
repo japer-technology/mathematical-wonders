@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "-(py′)′+qy=λwy",
  "math": "-\\(p y'\\)' + q y = lambda w y",
+ "math_chunks": [
+  "-\\(p y'\\)'",
+  "+ q y =",
+  "lambda w y"
+ ],
  "eq_scale": 1.0,
  "summary": "A guitar string clamped at both ends will not sound at any pitch you ask for. It sounds at a discrete set, decided by the clamps as much as by the string.",
  "summaryParts": [

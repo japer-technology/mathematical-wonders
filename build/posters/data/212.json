@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "E=mc²",
  "math": "E = m c^2",
+ "math_chunks": [
+  "E =",
+  "m c^2"
+ ],
  "eq_scale": 1.0,
  "summary": "One gram of matter, converted entirely, would release about $9.0\\times10^{13}\\ \\mathrm{J}$ — the output of a gigawatt power station running for a day. The equation behind that number is not a recipe for conversion.",
  "summaryParts": [

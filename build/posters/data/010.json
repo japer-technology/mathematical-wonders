@@ -7,6 +7,13 @@
  "kind": "math",
  "display": "1 + r + r² + ··· = 1/(1-r), |r|<1",
  "math": "1 + r + r^2 + dot.op dot.op dot.op = 1\\/\\(1 - r\\)\\,\\|r\\|< 1",
+ "math_chunks": [
+  "1",
+  "+ r",
+  "+ r^2",
+  "+ dot.op dot.op dot.op =",
+  "1\\/\\(1 - r\\)\\,\\|r\\|< 1"
+ ],
  "eq_scale": 0.78,
  "summary": "Cut a square in half. Keep one piece, cut the other in half, keep one of those, and continue without ever stopping. The pieces never run out, and their areas are $1/2$, $1/4$, $1/8$ and so on.",
  "summaryParts": [

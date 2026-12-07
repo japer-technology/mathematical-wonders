@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "P(Ω)=1, P(A)≥0, countable additivity",
  "math": "P\\(Omega\\)= 1\\,P\\(A\\)gt.eq 0\\,upright(\"countable additivity\")",
+ "math_chunks": [
+  "P\\(Omega\\)=",
+  "1\\,P\\(A\\)gt.eq 0\\,upright(\"countable additivity\")"
+ ],
  "eq_scale": 0.78,
  "summary": "Ask for the probability that a random chord of a circle is longer than the side of the inscribed equilateral triangle. Choose the two endpoints uniformly on the circumference and the answer is one third.",
  "summaryParts": [

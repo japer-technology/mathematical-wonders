@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "ρ(∂v/∂t+v·∇v)=-∇p+μ∇²v+f",
  "math": "rho\\(partial v\\/partial t + v dot.op nabla v\\)= - nabla p + mu nabla^2 v + f\\,#h(2em) nabla dot.op v = 0",
+ "math_chunks": [
+  "rho\\(partial v\\/partial t + v dot.op nabla v\\)=",
+  "- nabla p",
+  "+ mu nabla^2 v",
+  "+ f\\,#h(2em) nabla dot.op v = 0"
+ ],
  "eq_scale": 1.0,
  "summary": "A tap opened a little way releases water in a smooth glassy column. Opened further, the column begins to waver, then to break into eddies, then into a churn that never repeats. The fluid has not changed. The speed has.",
  "summaryParts": [

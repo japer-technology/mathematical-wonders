@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "xₙ₊₁ = r xₙ(1-xₙ)",
  "math": "x_(n + 1) = r x_n\\(1 - x_n\\)",
+ "math_chunks": [
+  "x_(n + 1) =",
+  "r x_n\\(1 - x_n\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A population grows until it runs out of room, and the rule for next year’s numbers is two multiplications and a subtraction. Set the growth parameter low and the population settles to a steady value.",
  "summaryParts": [

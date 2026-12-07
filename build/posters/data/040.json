@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "sin²x+cos²x=1",
  "math": "sin^2 x + cos^2 x = 1",
+ "math_chunks": [
+  "sin^2 x",
+  "+ cos^2 x =",
+  "1"
+ ],
  "eq_scale": 1.0,
  "summary": "A right triangle with hypotenuse one has legs equal to the cosine and the sine of an acute angle, and Pythagoras forces the sum of their squares to be one. The identity outlives the triangle. Its proof needs an acute angle;",
  "summaryParts": [

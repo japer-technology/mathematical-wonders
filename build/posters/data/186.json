@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "∂u/∂t = D∇²u + R(u)",
  "math": "partial u\\/partial t = D nabla^2 u + R\\(u\\)",
+ "math_chunks": [
+  "partial u\\/partial t =",
+  "D nabla^2 u",
+  "+ R\\(u\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Two chemicals in a shallow dish can settle into stripes. Either one alone would spread until the dish was uniform;",
  "summaryParts": [

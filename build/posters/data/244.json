@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "S=k_B ln Ω",
  "math": "S = k_B ln Omega",
+ "math_chunks": [
+  "S =",
+  "k_B ln Omega"
+ ],
  "eq_scale": 1.0,
  "summary": "Clausius gave thermodynamics a quantity that only ever increases. Boltzmann gave it a count.",
  "summaryParts": [

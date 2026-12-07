@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "x²-Dy²=1",
  "math": "x^2 - D y^2 = 1",
+ "math_chunks": [
+  "x^2",
+  "- D y^2 =",
+  "1"
+ ],
  "eq_scale": 1.0,
  "summary": "Take $x^2-2y^2=1$ and look for whole-number solutions. The pair $(3,2)$ works, since $9-8=1$. So do $(17,12)$ and $(99,70)$. The list does not stop, and each pair is roughly six times larger than the one before.",
  "summaryParts": [

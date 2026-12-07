@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "∇·E=ρ/ε₀, ∇·B=0, ∇×E=-∂B/∂t, ∇×B=μ₀J+μ₀ε₀∂E/∂t",
  "math": "nabla dot.op E = rho\\/epsilon_0\\,nabla dot.op B = 0\\,nabla times E = - partial B\\/partial t\\,nabla times B = mu_0 J + mu_0 epsilon_0 partial E\\/partial t",
+ "math_chunks": [
+  "nabla dot.op E =",
+  "rho\\/epsilon_0\\,nabla dot.op B = 0\\,nabla times E =",
+  "- partial B\\/partial t\\,nabla times B = mu_0 J",
+  "+ mu_0 epsilon_0 partial E\\/partial t"
+ ],
  "eq_scale": 0.6,
  "summary": "Four equations, and between them every classical electric and magnetic field. Two state where field lines begin and end; two state how those lines curl. The curl equations refer to each other.",
  "summaryParts": [

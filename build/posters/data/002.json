@@ -7,6 +7,7 @@
  "kind": "mixed",
  "display": "P(0), P(n) ⇒ P(n+1) ⟹ P(n) for all n",
  "math": "\\(P\\(0\\)and forall n\\(P\\(n\\)arrow.r.double P\\(n + 1\\)\\)\\)arrow.r.double forall n P\\(n\\)",
+ "math_chunks": [],
  "eq_scale": 0.78,
  "summary": "A proof about every natural number cannot inspect every natural number. There are too many of them. Induction escapes that impasse by asking a narrower question: can the claim begin, and can it survive one more step?",
  "summaryParts": [

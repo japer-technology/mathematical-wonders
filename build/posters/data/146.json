@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "P(A|B)=P(B|A)P(A)/P(B)",
  "math": "P\\(A divides B\\)= frac(P\\(B divides A\\)P\\(A\\), P\\(B\\))",
+ "math_chunks": [
+  "P\\(A divides B\\)=",
+  "frac(P\\(B divides A\\)P\\(A\\), P\\(B\\))"
+ ],
  "eq_scale": 1.0,
  "summary": "A positive test result, an email that resembles fraud, or an observation in an experiment can feel like a direct answer to a hidden question. Bayes’ theorem says otherwise.",
  "summaryParts": [

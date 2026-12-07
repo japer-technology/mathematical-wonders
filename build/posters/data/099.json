@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "dim V = rank T + nullity T",
  "math": "dim V = \"rank\" T + \"nullity\" T",
+ "math_chunks": [
+  "dim V =",
+  "\"rank\" T",
+  "+ \"nullity\" T"
+ ],
  "eq_scale": 1.0,
  "summary": "A linear map can flatten a three-dimensional space onto a plane, and something is destroyed when it does: an entire direction is crushed to a point. The rank–nullity theorem says that nothing else is lost.",
  "summaryParts": [

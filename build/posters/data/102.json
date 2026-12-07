@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Av=λv",
  "math": "A v = lambda v",
+ "math_chunks": [
+  "A v =",
+  "lambda v"
+ ],
  "eq_scale": 1.0,
  "summary": "Push a vector through a typical linear map and both its length and its direction change, because every coordinate is mixed with every other. A few directions escape the mixing: the map sends them to multiples of themselves.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "e^{iπ}+1=0",
  "math": "e^(i pi) + 1 = 0",
+ "math_chunks": [
+  "e^(i pi)",
+  "+ 1 =",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "Five symbols that were discovered separately, centuries apart, in different branches of inquiry, meet in one line and cancel each other out. The number $e$ grew out of compound interest and the calculus of growth.",
  "summaryParts": [

@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "ẋ=σ(y-x), ẏ=x(ρ-z)-y, ż=xy-βz",
  "math": "dot(x) = sigma\\(y - x\\)\\,dot(y) = x\\(rho - z\\)- y\\,dot(z) = x y - beta z",
+ "math_chunks": [
+  "dot(x) =",
+  "sigma\\(y - x\\)\\,dot(y) = x\\(rho - z\\)",
+  "- y\\,dot(z) = x y",
+  "- beta z"
+ ],
  "eq_scale": 0.78,
  "summary": "In 1963 a meteorologist at MIT reran a forecast from a printed list of numbers rather than from the values stored inside the machine. The printout carried three decimal places where the machine held six.",
  "summaryParts": [

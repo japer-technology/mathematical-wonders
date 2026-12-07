@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "xₙ₊₁=xₙ-f(xₙ)/f′(xₙ)",
  "math": "x_(n + 1) = x_n - f\\(x_n\\)\\/f'\\(x_n\\)",
+ "math_chunks": [
+  "x_(n + 1) =",
+  "x_n",
+  "- f\\(x_n\\)\\/f'\\(x_n\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Solving an equation exactly is a rare luxury: most functions do not invert in closed form. Newton’s method turns the difficulty into arithmetic.",
  "summaryParts": [

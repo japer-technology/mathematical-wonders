@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "q̇=∂H/∂p, ṗ=-∂H/∂q",
  "math": "dot(q) = partial H\\/partial p\\,dot(p) = - partial H\\/partial q",
+ "math_chunks": [
+  "dot(q) =",
+  "partial H\\/partial p\\,dot(p) =",
+  "- partial H\\/partial q"
+ ],
  "eq_scale": 1.0,
  "summary": "Mechanics usually describes a system by where it is and how fast it is going. Hamilton’s equations describe it by where it is and what momentum it carries, and then treat those two as independent coordinates of one space.",
  "summaryParts": [

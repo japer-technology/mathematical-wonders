@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "equilibrium fluctuations ↔ linear response",
  "math": "S_x\\(omega\\)= frac(2 k_B T, omega) \"Im\" chi\\(omega\\)",
+ "math_chunks": [
+  "S_x\\(omega\\)=",
+  "frac(2 k_B T, omega) \"Im\" chi\\(omega\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "A glass bead held in a laser trap, sitting in water left alone for an hour, wanders by about two nanometres. Nothing is driving it.",
  "summaryParts": [

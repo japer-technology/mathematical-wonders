@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Hₙ(X)",
  "math": "H_n\\(X\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Take the surface of a tetrahedron: four triangles, six edges, four corners. Ask how many holes it has, and the question sounds as though it needs a picture and a judgement. It does not.",
  "summaryParts": [

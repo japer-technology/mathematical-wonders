@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "√2 ∉ ℚ",
  "math": "sqrt(2) in.not bb(Q)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "A square with sides of length one has a diagonal, and the Pythagorean theorem gives the square of that diagonal as two. Its length is the positive number whose square is two. The diagonal can be drawn in one stroke.",
  "summaryParts": [

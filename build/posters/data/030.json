@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Large enough structure ⇒ unavoidable ordered substructure",
  "math": "R\\(s\\,t\\)lt.eq binom(s + t - 2, s - 1)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Six people meet. Colour each pair red if the two already know each other and blue if they do not. However the colouring falls, three of the six are mutual acquaintances or three are mutual strangers — not probably, but necessarily.",
  "summaryParts": [

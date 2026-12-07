@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "many invariant tori survive small perturbations",
  "math": "H = H_0 + epsilon.alt H_1 med arrow.r.double med upright(\"most invariant tori survive\")",
+ "math_chunks": [
+  "H =",
+  "H_0",
+  "+ epsilon.alt H_1 med arrow.r.double med upright(\"most invariant tori survive\")"
+ ],
  "eq_scale": 0.6,
  "summary": "Perturbation theory in celestial mechanics ran into a wall in the nineteenth century.",
  "summaryParts": [

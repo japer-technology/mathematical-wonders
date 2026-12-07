@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "L G(x,x′)=δ(x-x′)",
  "math": "L G\\(x\\,x'\\)= delta\\(x - x'\\)",
+ "math_chunks": [
+  "L G\\(x\\,x'\\)=",
+  "delta\\(x - x'\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A point source is an impossibility taken seriously. Put a finite charge into a space of no width and the density is infinite; no function has that graph.",
  "summaryParts": [

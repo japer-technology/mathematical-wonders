@@ -7,6 +7,12 @@
  "kind": "mixed",
  "display": "p + ½ρv² + ρgh = constant",
  "math": "p + 1 / 2 rho v^2 + rho g h = upright(\"constant\")",
+ "math_chunks": [
+  "p",
+  "+ 1 / 2 rho v^2",
+  "+ rho g h =",
+  "upright(\"constant\")"
+ ],
  "eq_scale": 1.0,
  "summary": "Where a pipe narrows, the water speeds up. The gauge at the narrow section reads a lower pressure, not a higher one.",
  "summaryParts": [

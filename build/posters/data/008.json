@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "aₙ = a₁ + (n-1)d",
  "math": "a_n = a_1 +\\(n - 1\\)d",
+ "math_chunks": [
+  "a_n =",
+  "a_1",
+  "+\\(n - 1\\)d"
+ ],
  "eq_scale": 1.0,
  "summary": "Two numbers fix an endless sequence. Choose a first term and a fixed amount to add at every step, and each later term is determined; no further choices remain.",
  "summaryParts": [

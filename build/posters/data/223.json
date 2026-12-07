@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "S = k_B A/(4ℓ_P²)",
  "math": "S = k_B A\\/\\(4 ell_P^2\\)",
+ "math_chunks": [
+  "S =",
+  "k_B A\\/\\(4 ell_P^2\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Entropy counts arrangements. A black hole, as far as classical general relativity is concerned, has none: its mass, charge and spin fix it completely, and two holes with the same three numbers are the same hole.",
  "summaryParts": [

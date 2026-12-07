@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "normalised sums ⇒ Gaussian distribution",
  "math": "frac(S_n - n mu, sigma sqrt(n)) arrow.r.double N\\(0\\,1\\)",
+ "math_chunks": [],
  "eq_scale": 0.78,
  "summary": "Roll one die and the histogram of its faces is flat. Roll ten dice and the histogram of the total has a hump.",
  "summaryParts": [

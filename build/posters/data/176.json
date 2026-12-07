@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "P ?= NP",
  "math": "P ? = N P",
+ "math_chunks": [
+  "P ? =",
+  "N P"
+ ],
  "eq_scale": 1.0,
  "summary": "A completed Sudoku grid can be checked in a minute; filling one can take an hour. A number is certified composite by displaying a factor; the multiplication takes microseconds.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "mixed",
  "display": "gcd(a,d)=1 ⇒ infinitely many primes a+nd",
  "math": "gcd\\(a\\,d\\)= 1 arrow.r.double upright(\"infinitely many primes\") a + n d",
+ "math_chunks": [
+  "gcd\\(a\\,d\\)=",
+  "1 arrow.r.double upright(\"infinitely many primes\") a",
+  "+ n d"
+ ],
  "eq_scale": 0.78,
  "summary": "List the primes in two columns according to their remainder on division by four. The first column begins 5, 13, 17, 29, 37, 41; the second begins 3, 7, 11, 19, 23, 31. Neither column empties, and neither thins away to nothing.",
  "summaryParts": [

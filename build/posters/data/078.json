@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "simply connected proper planar domains ≅ unit disk conformally",
  "math": "Omega subset bb(C)\\,med Omega eq.not bb(C) med upright(\"simply connected\") arrow.r.double Omega tilde.equiv bb(D)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "A region with a jagged boundary and a region bounded by a perfect circle are, from the inside, the same object. That is the claim, and at first sight it cannot be right.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "Δz̄ = Cov(w,z)/w̄ + E[wΔz]/w̄",
  "math": "Delta macron(z) = \"Cov\"\\(w\\,z\\)\\/macron(w) + E\\[w Delta z\\]\\/macron(w)",
+ "math_chunks": [
+  "Delta macron(z) =",
+  "\"Cov\"\\(w\\,z\\)\\/macron(w)",
+  "+ E\\[w Delta z\\]\\/macron(w)"
+ ],
  "eq_scale": 0.78,
  "summary": "Populations change, and the change can be described without knowing what the population is made of. Take any trait, any measure of reproductive success, any rule by which parents resemble their offspring.",
  "summaryParts": [

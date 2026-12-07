@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "r₁+r₂ = -b/a, r₁r₂ = c/a",
  "math": "r_1 + r_2 = - b\\/a\\,r_1 r_2 = c\\/a",
+ "math_chunks": [
+  "r_1",
+  "+ r_2 =",
+  "- b\\/a\\,r_1 r_2 = c\\/a"
+ ],
  "eq_scale": 1.0,
  "summary": "A quadratic carries its roots’ collective behaviour in plain sight. For $x^2-7x+12$ the roots are $3$ and $4$, and the coefficients announce their sum and their product before anyone solves anything: the sum is $7$, the product $12$.",
  "summaryParts": [

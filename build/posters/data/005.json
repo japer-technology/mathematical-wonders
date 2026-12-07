@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "n = p₁^{a₁} p₂^{a₂} ··· pₖ^{aₖ}",
  "math": "n = p_1^(a_1) p_2^(a_2) dot.op dot.op dot.op p_k^(a_k)",
+ "math_chunks": [
+  "n =",
+  "p_1^(a_1) p_2^(a_2) dot.op dot.op dot.op p_k^(a_k)"
+ ],
  "eq_scale": 0.78,
  "summary": "Six factors as 2·3, and in the ordinary integers that is the end of the matter. In a slightly larger system it is not: 6 also equals $(1+\\sqrt{-5})(1-\\sqrt{-5})$, and none of those four factors can be broken further.",
  "summaryParts": [

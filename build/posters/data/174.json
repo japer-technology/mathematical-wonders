@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "such a system cannot generally prove its own consistency",
  "math": "T med upright(\"consistent\") med arrow.r.double med T tack.r.not \"Con\"\\(T\\)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Hilbert’s programme asked for a proof that mathematics will never contradict itself, using only methods no one could doubt: finite strings, finite checks, no completed infinity. Gödel’s second theorem closes the most natural route.",
  "summaryParts": [

@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "simple closed curve ⇒ inside + outside",
  "math": "gamma : S^1 arrow.r.hook bb(R)^2 med arrow.r.double med bb(R)^2\\\\gamma\\(S^1\\)med upright(\"has two components\")",
+ "math_chunks": [],
  "eq_scale": 0.78,
  "summary": "Lay a loop of string on a table, close it, and do not let it cross itself. The loop has an inside and an outside, and no one who has looked at one doubts it. The theorem is that this holds for every such loop, without exception.",
  "summaryParts": [

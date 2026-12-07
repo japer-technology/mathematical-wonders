@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Γ(z)=∫₀∞ t^{z-1}e^{-t}dt",
  "math": "Gamma\\(z\\)= integral_0 oo t^(z - 1) e^(- t) d t",
+ "math_chunks": [
+  "Gamma\\(z\\)=",
+  "integral_0 oo t^(z - 1) e^(- t) d t"
+ ],
  "eq_scale": 1.0,
  "summary": "Ask what $3.5!$ should mean and the question looks like a category error. A factorial counts arrangements of a whole number of objects, and there is no half of an arrangement.",
  "summaryParts": [

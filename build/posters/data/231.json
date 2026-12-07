@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "[x,p]=iħ",
  "math": "\\[x\\,p\\]= i ℏ",
+ "math_chunks": [
+  "\\[x\\,p\\]=",
+  "i ℏ"
+ ],
  "eq_scale": 1.0,
  "summary": "A classical state is a point in phase space. Give a particle’s position and momentum and, in principle, you have said everything about it.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "ψ = aψ₁+bψ₂",
  "math": "psi = a psi_1 + b psi_2",
+ "math_chunks": [
+  "psi =",
+  "a psi_1",
+  "+ b psi_2"
+ ],
  "eq_scale": 1.0,
  "summary": "Open two slits and a particle can arrive where closing one of them would have let it through. At a point that was a minimum, blocking a path raises the count.",
  "summaryParts": [

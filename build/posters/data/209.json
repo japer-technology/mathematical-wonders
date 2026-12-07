@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "x′=γ(x-vt), t′=γ(t-vx/c²)",
  "math": "x' = gamma\\(x - v t\\)\\,t' = gamma\\(t - v x\\/c^2\\)",
+ "math_chunks": [
+  "x' =",
+  "gamma\\(x - v t\\)\\,t' = gamma\\(t - v x\\/c^2\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Keep the speed of light fixed for every observer and something else has to give. Newtonian mechanics surrenders absolute time.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "A=√[s(s-a)(s-b)(s-c)]",
  "math": "A = sqrt(s\\(s - a\\)\\(s - b\\)\\(s - c\\))",
+ "math_chunks": [
+  "A =",
+  "sqrt(s\\(s - a\\)\\(s - b\\)\\(s - c\\))"
+ ],
  "eq_scale": 1.0,
  "summary": "A triangle built from three rigid rods cannot change its shape. Push a corner and the whole figure turns; nothing else moves, because the three lengths leave no freedom.",
  "summaryParts": [

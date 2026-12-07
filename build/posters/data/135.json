@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "no nowhere-zero continuous tangent vector field on even-dimensional spheres",
  "math": "exists.not v : S^2 arrow.r T S^2 med upright(\"continuous, nowhere zero\")",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Weather maps draw wind as a field of arrows lying flat against the Earth. Wherever you look, the arrow points along the ground and never into the sky.",
  "summaryParts": [

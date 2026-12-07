@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "information in a volume may scale with boundary area",
  "math": "S lt.eq frac(k_B A, 4 ell_P^2)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Fill a room with matter and ask how much information it can hold. Volume suggests the answer grows with the room: twice the space, twice the bits. The holographic principle says the answer grows with the wallpaper.",
  "summaryParts": [

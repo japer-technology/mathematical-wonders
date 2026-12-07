@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "I(X;Y)=H(X)+H(Y)-H(X,Y)",
  "math": "I\\(X\\;Y\\)= H\\(X\\)+ H\\(Y\\)- H\\(X\\,Y\\)",
+ "math_chunks": [
+  "I\\(X\\;Y\\)=",
+  "H\\(X\\)",
+  "+ H\\(Y\\)",
+  "- H\\(X\\,Y\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Two instruments watch the same event through different noise. Neither reading determines the other, but a reading of one shifts the odds you should attach to the other.",
  "summaryParts": [

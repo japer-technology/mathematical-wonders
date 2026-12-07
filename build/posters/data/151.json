@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "f(x)=1/(σ√(2π)) e^{-(x-μ)²/(2σ²)}",
  "math": "f\\(x\\)= 1\\/\\(sigma sqrt(2 pi)\\)e^(-\\(x - mu\\)^2\\/\\(2 sigma^2\\))",
+ "math_chunks": [
+  "f\\(x\\)=",
+  "1\\/\\(sigma sqrt(2 pi)\\)e^(-\\(x - mu\\)^2\\/\\(2 sigma^2\\))"
+ ],
  "eq_scale": 0.78,
  "summary": "The function $e^{-x^{2}}$ has no elementary antiderivative. Every integral of it between finite limits has to be computed numerically.",
  "summaryParts": [

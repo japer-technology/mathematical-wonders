@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Δarg f = 2π(Z-P)",
  "math": "Delta arg f = 2 pi\\(Z - P\\)",
+ "math_chunks": [
+  "Delta arg f =",
+  "2 pi\\(Z - P\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Follow a closed curve in the plane and watch its image under $f$. The image is another closed curve, and it may loop around the origin several times, or not at all. The number of loops is an integer, so it cannot change gradually;",
  "summaryParts": [

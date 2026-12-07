@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Var(θ̂) ≥ 1/I(θ)",
  "math": "\"Var\"\\(hat(theta)\\)gt.eq 1\\/I\\(theta\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Halving the uncertainty of an average costs four times the observations. Every measurement programme meets this arithmetic, and it is not a property of instruments.",
  "summaryParts": [

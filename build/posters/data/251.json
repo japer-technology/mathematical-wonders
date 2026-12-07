@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "ẋ=αx-βxy, ẏ=δxy-γy",
  "math": "dot(x) = alpha x - beta x y\\,dot(y) = delta x y - gamma y",
+ "math_chunks": [
+  "dot(x) =",
+  "alpha x",
+  "- beta x y\\,dot(y) = delta x y",
+  "- gamma y"
+ ],
  "eq_scale": 1.0,
  "summary": "Two species share a pond. The prey breed, the predators eat them, and the predators starve when the prey run out. Write the simplest two equations that express this and something unexpected appears: the populations do not settle.",
  "summaryParts": [

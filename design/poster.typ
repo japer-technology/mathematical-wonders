@@ -100,7 +100,52 @@
             let sf = calc.min(fit, 1.8)
             text(46pt * k * data.at("eq_scale", default: 1) * sf, align(center, m))
           } else {
-            align(center, m)
+            // The formula cannot fit one line above the floor, so it wraps.
+            // When the build pre-split it at top-level operators, pack the
+            // pieces into measured lines and stack them with a real gap: the
+            // engine's own wrap inside one equation spaces its rows by the
+            // maths' internal row gap, which at 92 pt lets them touch.
+            // A formula with no top-level operators keeps the engine's wrap.
+            if data.math_chunks.len() > 1 {
+              let base = 46pt * k * data.at("eq_scale", default: 1)
+              let gap = 0.12 * base
+              let space = 0.15 * base
+              let strs = data.math_chunks.map(c => c.trim())
+              let widths = strs.map(s => measure(width: 10000pt, eval("$" + s + "$", mode: "markup")).width)
+              let lines = ((),)
+              let cur = 0pt
+              for pair in strs.zip(widths) {
+                let (s, pw) = pair
+                let add = if lines.last().len() > 0 { pw + space } else { pw }
+                if lines.last().len() > 0 and cur + add > cw {
+                  lines.push((s,))
+                  cur = pw
+                } else {
+                  lines.last().push(s)
+                  cur += add
+                }
+              }
+              // Each packed line is evaluated as ONE maths expression — a
+              // sequence of separately evaluated pieces joins into block
+              // equations that the engine stacks of its own accord, which
+              // is exactly the uncontrolled wrapping this branch exists to
+              // replace.
+              let stack = (f) => lines.map(l => {
+                let joined = eval("$" + l.join(" ") + "$", mode: "markup")
+                let jw = measure(width: 10000pt, joined).width
+                let sf = calc.min(1.0, cw / jw * 0.97) * f
+                text(base * sf, align(center, joined))
+              }).join(v(gap * f))
+              // The stack must not push the column taller than the engine's
+              // own wrap would have: cap it at the wrapped equation's
+              // height, so the summary and footer below keep their places.
+              let stack-h = measure(width: cw, stack(1.0)).height
+              let wrapped-h = measure(width: cw, m).height
+              let f = calc.min(1.0, wrapped-h / stack-h)
+              stack(f)
+            } else {
+              align(center, m)
+            }
           }
         } else {
           align(center, m)
@@ -142,7 +187,7 @@
 // A part whose one-line size would fall below 40 % of `size` wraps at the
 // measure instead, re-laid-out so the wrapped block fits `h-budget`.  The
 // canvas is fixed, so the cap is a hard budget, not a preference.
-#let tee-part(w, cap, size: 46pt, h-budget: none, body) = context {
+#let tee-part(w, cap, size: 46pt, h-budget: none, chunks: (), body) = context {
   let m = align(center, body)
   let natural = text(size, m)
   let mw = measure(width: 10000pt, natural).width
@@ -154,6 +199,47 @@
       sf = calc.min(sf, h-budget / mh)
     }
     text(size * sf, m)
+  } else if chunks.len() > 1 {
+    // Pre-split maths: pack the chunks into measured lines at the plate's
+    // width, each line laid out at its own fitted size, and stack the lines
+    // with a real gap.  The height budget is met by one common factor over
+    // every line's size — text() cannot re-scale content that already has an
+    // absolute size, so the factor multiplies the sizes and the gap before
+    // the lines are laid out.
+    let gap = 0.6 * size
+    let space = 0.15 * size
+    let strs = chunks.map(c => c.trim())
+    let widths = strs.map(s => measure(width: 10000pt, eval("$" + s + "$", mode: "markup")).width)
+    let lines = ((),)
+    let cur = 0pt
+    for pair in strs.zip(widths) {
+      let (s, pw) = pair
+      let add = if lines.last().len() > 0 { pw + space } else { pw }
+      if lines.last().len() > 0 and cur + add > w {
+        lines.push((s,))
+        cur = pw
+      } else {
+        lines.last().push(s)
+        cur += add
+      }
+    }
+    // The gaps stay at their full size while the budget factor scales the
+    // lines: a shrunken gap is exactly what let the rows interleave before.
+    let gaps-h = (lines.len() - 1) * gap
+    let stack = (f) => lines.map(l => {
+      let joined = eval("$" + l.join(" ") + "$", mode: "markup")
+      let jw = measure(width: 10000pt, joined).width
+      let sf = calc.min(1.0, w / jw * 0.97) * f
+      text(size * sf, align(center, joined))
+    }).join(v(gap))
+    let stack-h = measure(width: w, stack(1.0)).height
+    let lines-h = stack-h - gaps-h
+    let f = if h-budget != none {
+      calc.min(1.0, (h-budget - gaps-h) / lines-h)
+    } else {
+      1.0
+    }
+    stack(f)
   } else {
     // One line would be unreadably small: wrap at the measure, at a size that
     // fits the height budget.
@@ -212,7 +298,7 @@
       // fractions before they crowd the shirt off its own print.
       #block(width: plate-w)[
         #if (data.kind == "math" or data.kind == "mixed") and data.math != "" [
-          #tee-part(plate-w, 2.2, size: 46pt * k * data.at("eq_scale", default: 1), h-budget: 64mm)[
+          #tee-part(plate-w, 2.2, size: 46pt * k * data.at("eq_scale", default: 1), h-budget: 64mm, chunks: data.math_chunks)[
             #set text(fill: t.ink)
             #eval("$" + data.math + "$", mode: "markup")
           ]

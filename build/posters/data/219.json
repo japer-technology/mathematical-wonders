@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "ripples in spacetime curvature propagate at c",
  "math": "square.stroked macron(h)_(mu nu) = - frac(16 pi G, c^4) T_(mu nu)",
+ "math_chunks": [
+  "square.stroked macron(h)_(mu nu) =",
+  "- frac(16 pi G, c^4) T_(mu nu)"
+ ],
  "eq_scale": 0.6,
  "summary": "On 14 September 2015 two detectors three thousand kilometres apart recorded the same waveform seven milliseconds apart.",
  "summaryParts": [

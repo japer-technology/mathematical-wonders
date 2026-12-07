@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "F=ma",
  "math": "F = m a",
+ "math_chunks": [
+  "F =",
+  "m a"
+ ],
  "eq_scale": 1.0,
  "summary": "One line connects the push of a hand to the fall of a planet. Put the force on the left, the product of mass and acceleration on the right, and the same arithmetic covers a braking car, a football and a satellite.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "A=LU",
  "math": "A = L U",
+ "math_chunks": [
+  "A =",
+  "L U"
+ ],
  "eq_scale": 1.0,
  "summary": "Elimination throws information away. Each step computes a multiplier, uses it to clear an entry, then discards it; only the surviving triangular array is kept.",
  "summaryParts": [

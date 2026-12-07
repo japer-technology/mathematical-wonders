@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "product of directed side ratios = -1",
  "math": "frac(A F, F B) dot.op frac(B D, D C) dot.op frac(C E, E A) = - 1",
+ "math_chunks": [
+  "frac(A F, F B) dot.op frac(B D, D C) dot.op frac(C E, E A) =",
+  "- 1"
+ ],
  "eq_scale": 0.78,
  "summary": "Draw a line across a triangle. It can meet two sides from the inside, but it cannot meet all three. To reach the third side it has to pass beyond a vertex, and the meeting point falls on the extension.",
  "summaryParts": [

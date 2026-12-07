@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "",
  "math": "max upright(f l o w) = min upright(c u t)",
+ "math_chunks": [
+  "max upright(f l o w) =",
+  "min upright(c u t)"
+ ],
  "eq_scale": 0.78,
  "summary": "Water enters a network of pipes at one point and leaves at another, and every pipe can carry only so much. Two questions present themselves. The practical one: how much water can be pushed through?",
  "summaryParts": [

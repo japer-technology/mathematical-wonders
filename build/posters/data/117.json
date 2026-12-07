@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "|G|=|Z(G)|+Σ [G:C_G(xᵢ)]",
  "math": "\\|G\\|=\\|Z\\(G\\)\\|+ sum\\[G : C_G\\(x_i\\)\\]",
+ "math_chunks": [
+  "\\|G\\|=",
+  "\\|Z\\(G\\)\\|",
+  "+ sum\\[G : C_G\\(x_i\\)\\]"
+ ],
  "eq_scale": 1.0,
  "summary": "A group with 343 elements has a centre of size at least 7. That is a claim about multiplication in a group nobody has written out, and it follows from counting.",
  "summaryParts": [

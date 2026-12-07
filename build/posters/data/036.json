@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "c²=a²+b²-2ab cos C",
  "math": "c^2 = a^2 + b^2 - 2 a b cos C",
+ "math_chunks": [
+  "c^2 =",
+  "a^2",
+  "+ b^2",
+  "- 2 a b cos C"
+ ],
  "eq_scale": 1.0,
  "summary": "Two sides of a triangle and the angle between them determine the third side completely, but not by adding. With sides 5 and 7 the third side can be anything between 2 and 12, and the angle selects one value from that range.",
  "summaryParts": [

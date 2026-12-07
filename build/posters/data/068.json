@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "z = re^{iθ}",
  "math": "z = r e^(i theta)",
+ "math_chunks": [
+  "z =",
+  "r e^(i theta)"
+ ],
  "eq_scale": 1.0,
  "summary": "Two complex numbers can be added by adding their coordinates, which is the easiest operation in the subject.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "C=2πr",
  "math": "C = 2 pi r",
+ "math_chunks": [
+  "C =",
+  "2 pi r"
+ ],
  "eq_scale": 1.0,
  "summary": "Wrap a string once around a coin, then once around a barrel hoop, and compare each length with the width it crossed. The ratios agree, to whatever precision the string allows. Nothing in the definition of a circle promises that.",
  "summaryParts": [

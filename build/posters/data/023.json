@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "|A∪B|=|A|+|B|-|A∩B|",
  "math": "\\|A union B\\|=\\|A\\|+\\|B\\|-\\|A inter B\\|",
+ "math_chunks": [
+  "\\|A union B\\|=",
+  "\\|A\\|",
+  "+\\|B\\|",
+  "-\\|A inter B\\|"
+ ],
  "eq_scale": 1.0,
  "summary": "Fifty of the numbers from one to a hundred are even, and thirty-three are multiples of three. The counts add to eighty-three, which is too large, because the sixteen multiples of six have each been counted twice.",
  "summaryParts": [

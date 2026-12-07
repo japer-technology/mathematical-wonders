@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "H(X)=-Σ p(x)log₂p(x)",
  "math": "H\\(X\\)= - sum p\\(x\\)log_2 p\\(x\\)",
+ "math_chunks": [
+  "H\\(X\\)=",
+  "- sum p\\(x\\)log_2 p\\(x\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A message that arrives exactly as expected tells its receiver nothing they did not already have. A message that could have been any of a thousand things tells them a great deal.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "continuous f:Bⁿ→Bⁿ ⇒ ∃x, f(x)=x",
  "math": "upright(\"continuous\") f : B^n arrow.r B^n arrow.r.double exists x\\,f\\(x\\)= x",
+ "math_chunks": [
+  "upright(\"continuous\") f : B^n arrow.r B^n arrow.r.double exists x\\,f\\(x\\)=",
+  "x"
+ ],
  "eq_scale": 0.78,
  "summary": "Stir a cup of coffee and let it settle. When the surface comes to rest, at least one point of it is exactly where it was before the stirring began.",
  "summaryParts": [

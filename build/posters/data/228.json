@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "P = |ψ|²",
  "math": "P\\(x\\)=\\|psi\\(x\\)\\|^2\\,#h(2em) P\\(a\\)=\\|chevron.l a\\|psi chevron.r\\|^2",
+ "math_chunks": [
+  "P\\(x\\)=",
+  "\\|psi\\(x\\)\\|^2\\,#h(2em) P\\(a\\)=\\|chevron.l a\\|psi chevron.r\\|^2"
+ ],
  "eq_scale": 1.0,
  "summary": "A wave function can be negative where it is real and imaginary everywhere else; a probability can be neither. The Born rule says that the quantity compared with an observed frequency is the squared modulus, a non-negative real number.",
  "summaryParts": [

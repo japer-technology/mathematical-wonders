@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "bounded entire ⇒ constant",
  "math": "f med upright(\"entire and bounded\") med arrow.r.double med f med upright(\"constant\")",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "The complex plane is crowded with entire functions: every polynomial, the exponential, the sine, the cosine. Every one of them grows without bound.",
  "summaryParts": [

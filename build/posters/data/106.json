@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "A=QR",
  "math": "A = Q R",
+ "math_chunks": [
+  "A =",
+  "Q R"
+ ],
  "eq_scale": 1.0,
  "summary": "A matrix acting on a vector mixes the input coordinates, and the output says nothing about which input directions the matrix treats as independent. Factor the matrix into two pieces and that information becomes explicit.",
  "summaryParts": [

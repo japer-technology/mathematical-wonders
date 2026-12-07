@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∂u/∂t=α∇²u",
  "math": "partial u\\/partial t = alpha nabla^2 u",
+ "math_chunks": [
+  "partial u\\/partial t =",
+  "alpha nabla^2 u"
+ ],
  "eq_scale": 1.0,
  "summary": "Heat a spot at the centre of an iron bar and wait. The bright patch dulls, widens, and in time the whole bar holds one temperature. Nothing has been arranged to produce that outcome.",
  "summaryParts": [

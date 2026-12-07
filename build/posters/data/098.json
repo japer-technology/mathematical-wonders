@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "v = Σ cᵢeᵢ",
  "math": "v = sum c_i e_i",
+ "math_chunks": [
+  "v =",
+  "sum c_i e_i"
+ ],
  "eq_scale": 1.0,
  "summary": "A polynomial of degree at most five and an arrow in the plane have nothing in common except the way they add and scale. Add two polynomials and the result is a polynomial; multiply one by a number and it stays one.",
  "summaryParts": [

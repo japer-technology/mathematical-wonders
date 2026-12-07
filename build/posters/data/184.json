@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∂²u/∂t²=c²∇²u",
  "math": "partial^2 u\\/partial t^2 = c^2 nabla^2 u",
+ "math_chunks": [
+  "partial^2 u\\/partial t^2 =",
+  "c^2 nabla^2 u"
+ ],
  "eq_scale": 1.0,
  "summary": "Pluck a guitar string and the disturbance reaches the bridge without changing shape. A shout crosses a valley and arrives as a shout, not as a smear of sound.",
  "summaryParts": [

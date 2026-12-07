@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Σ_{n≥1} 1/n² = π²/6",
  "math": "sum_(n gt.eq 1) 1\\/n^2 = pi^2\\/6",
+ "math_chunks": [
+  "sum_(n gt.eq 1) 1\\/n^2 =",
+  "pi^2\\/6"
+ ],
  "eq_scale": 1.0,
  "summary": "Add the reciprocals of the squares and something odd happens. The sum creeps upward: $1$ after one term, $1.4636$ after five, $1.5498$ after ten, $1.6350$ after a hundred, and it never passes $1.65$.",
  "summaryParts": [

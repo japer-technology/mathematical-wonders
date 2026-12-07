@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "Cₙ = (1/(n+1)) C(2n,n)",
  "math": "C_n =\\(1\\/\\(n + 1\\)\\)C\\(2 n\\,n\\)",
+ "math_chunks": [
+  "C_n =",
+  "\\(1\\/\\(n + 1\\)\\)C\\(2 n\\,n\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A convex hexagon can be cut into four triangles by three diagonals that do not cross, and there are fourteen ways to do it.",
  "summaryParts": [

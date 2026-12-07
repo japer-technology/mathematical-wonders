@@ -7,6 +7,7 @@
  "kind": "mixed",
  "display": "|H| divides |G|",
  "math": "\\|H\\|upright(\"divides\")\\|G\\|",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Divisibility is a duller constraint than it looks. A group with fifteen elements can have subgroups of one, three, five or fifteen elements, and of no other size: not two, not four, not six.",
  "summaryParts": [

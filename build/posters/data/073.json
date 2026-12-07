@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "∮ f(z)dz = 0",
  "math": "integral.cont f\\(z\\)d z = 0",
+ "math_chunks": [
+  "integral.cont f\\(z\\)d z =",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "Choose a polynomial and integrate it once around a closed loop in the plane. The answer is zero, exactly, whatever the polynomial and whatever the loop. This is not the cancellation of a lucky symmetry;",
  "summaryParts": [

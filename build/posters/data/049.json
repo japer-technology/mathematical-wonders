@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "lim_{x→a} f(x)=L",
  "math": "lim_(x arrow.r a) f\\(x\\)= L",
+ "math_chunks": [
+  "lim_(x arrow.r a) f\\(x\\)=",
+  "L"
+ ],
  "eq_scale": 1.0,
  "summary": "Set $x=1$ in $(x^{2}-1)/(x-1)$ and the expression jams: the numerator and the denominator vanish together. Approach 1 without arriving and the difficulty dissolves. At $x=1.001$ the quotient is $2.001$; at $x=0.999$ it is $1.999$.",
  "summaryParts": [

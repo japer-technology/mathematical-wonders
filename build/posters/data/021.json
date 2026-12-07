@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "aₙ = F(aₙ₋₁,aₙ₋₂,…)",
  "math": "a_n = F\\(a_(n - 1)\\,a_(n - 2)\\,dots.h\\)",
+ "math_chunks": [
+  "a_n =",
+  "F\\(a_(n - 1)\\,a_(n - 2)\\,dots.h\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "One term of memory suffices for a sequence nobody can list to the end. Fibonacci’s rabbits are the oldest European example: each month’s pair count is the sum of the two previous months, and the numbers run $0,1,1,2,3,5,8,13,\\ldots$…",
  "summaryParts": [

@@ -157,7 +157,15 @@ line spanning the full width — but never below 55 % of its base size, below
 which a multi-line display at full size reads better than a line of small type.
 A formula that already fits at full size is scaled up to fill the width,
 capped at 1.8 × the base. A formula that cannot fit one line above that floor
-keeps its base size and wraps, as before. The measurements come from
+keeps its base size and wraps, as before — unless the build pre-split it at
+its top-level $=$/$+$/$-$ operators, in which case the pieces are packed into
+measured lines (greedy fill of the content width) and the lines are stacked
+with a real gap of $0.12 \\times$ the base size: the engine's own wrap inside
+one equation spaces its rows by the maths' internal row gap, which at 92 pt
+lets them touch, so the split is what gives the five long formulae separated
+lines. The split is depth-aware (delimiters, quoted strings and escaped
+characters are respected) and each piece is laid out at its own fitted size,
+never below its legible minimum. The measurements come from
 `design/poster_probe.typ` (`typst query` on the same data the posters render),
 and the base-size ladder above stays as the floor for the fitted size.
 

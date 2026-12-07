@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "P(X_{n+1}|past)=P(X_{n+1}|X_n)",
  "math": "P\\(X_(n + 1)\\|upright(\"past\")\\)= P\\(X_(n + 1)\\|X_n\\)",
+ "math_chunks": [
+  "P\\(X_(n + 1)\\|upright(\"past\")\\)=",
+  "P\\(X_(n + 1)\\|X_n\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "A game of snakes and ladders has no memory. Where the next throw takes you depends on the square you occupy and on the die, not on the route that brought you there.",
  "summaryParts": [

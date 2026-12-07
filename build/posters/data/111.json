@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "p_A(A)=0",
  "math": "p_A\\(A\\)= 0",
+ "math_chunks": [
+  "p_A\\(A\\)=",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "Form the characteristic polynomial of a matrix, then put the matrix itself where the variable was.",
  "summaryParts": [

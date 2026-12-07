@@ -7,6 +7,13 @@
  "kind": "math",
  "display": "1 + 1/2 + 1/3 + ··· = ∞",
  "math": "1 + 1\\/2 + 1\\/3 + dot.op dot.op dot.op = oo",
+ "math_chunks": [
+  "1",
+  "+ 1\\/2",
+  "+ 1\\/3",
+  "+ dot.op dot.op dot.op =",
+  "oo"
+ ],
  "eq_scale": 1.0,
  "summary": "Four terms take the sum past 2. Twenty-seven more take it past 4. Passing 20 takes roughly two hundred and seventy million terms.",
  "summaryParts": [

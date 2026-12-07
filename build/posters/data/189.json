@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "|δx(t)|≈e^{λt}|δx(0)|",
  "math": "\\|delta x\\(t\\)\\|approx e^(lambda t)\\|delta x\\(0\\)\\|",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Two solutions of the same equation, starting $10^{-10}$ apart, can end up doing entirely different things.",
  "summaryParts": [

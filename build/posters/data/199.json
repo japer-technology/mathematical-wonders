@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "δS=0",
  "math": "delta S = 0",
+ "math_chunks": [
+  "delta S =",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "A ray of light crossing from air into water bends. Nothing in the ray measures angles; the bend is what you get if the light takes the quickest route between two points, which is not the straightest.",
  "summaryParts": [

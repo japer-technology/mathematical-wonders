@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "independent vectors ⇒ orthonormal basis",
  "math": "{ v_i } med upright(\"independent\") med arrow.r.double med { q_i } med upright(\"orthonormal\")\\,med \"span\" { q_i } = \"span\" { v_i }",
+ "math_chunks": [
+  "{ v_i } med upright(\"independent\") med arrow.r.double med { q_i } med upright(\"orthonormal\")\\,med \"span\" { q_i } =",
+  "\"span\" { v_i }"
+ ],
  "eq_scale": 0.78,
  "summary": "Finding the coordinate of a vector in a basis means solving a linear system. In an orthonormal basis there is nothing to solve: each coefficient is a single inner product.",
  "summaryParts": [

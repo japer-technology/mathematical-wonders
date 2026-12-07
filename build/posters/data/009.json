@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "aₙ = a₁r^{n-1}",
  "math": "a_n = a_1 r^(n - 1)",
+ "math_chunks": [
+  "a_n =",
+  "a_1 r^(n - 1)"
+ ],
  "eq_scale": 1.0,
  "summary": "At 5 per cent a year, an investment doubles in about fourteen years. At 10 per cent, in about seven.",
  "summaryParts": [

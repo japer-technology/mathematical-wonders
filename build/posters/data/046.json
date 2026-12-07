@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "(k₁+k₂+k₃+k₄)² = 2(k₁²+k₂²+k₃²+k₄²)",
  "math": "\\(k_1 + k_2 + k_3 + k_4\\)^2 = 2\\(k_1^2 + k_2^2 + k_3^2 + k_4^2\\)",
+ "math_chunks": [
+  "\\(k_1 + k_2 + k_3 + k_4\\)^2 =",
+  "2\\(k_1^2 + k_2^2 + k_3^2 + k_4^2\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "Three coins pushed together so that each touches the other two leave a curved triangular gap, and the coin that fills it has a radius a little under a sixth of theirs.",
  "summaryParts": [

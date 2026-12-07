@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "⟨e^{-βW}⟩ = e^{-βΔF}",
  "math": "chevron.l e^(- beta W) chevron.r = e^(- beta Delta F)",
+ "math_chunks": [
+  "chevron.l e^(- beta W) chevron.r =",
+  "e^(- beta Delta F)"
+ ],
  "eq_scale": 1.0,
  "summary": "Pull a molecule apart with an atomic force microscope, time after time, at the same speed. The work recorded differs on every attempt, by amounts comparable with the total.",
  "summaryParts": [

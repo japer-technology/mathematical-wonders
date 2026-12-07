@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "a^{p-1} ≡ 1 (mod p)",
  "math": "a^(p - 1) equiv 1\\(med mod med p\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Modulo $7$ the powers of $3$ run $3,2,6,4,5,1$ and then repeat. Six multiplications and the sequence is home, without anyone having asked it to return. The stopping point is not a property of $3$; it is a property of $7$.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "A=LLᵀ",
  "math": "A = L L^top",
+ "math_chunks": [
+  "A =",
+  "L L^top"
+ ],
  "eq_scale": 1.0,
  "summary": "Elimination on a symmetric matrix spends roughly half its arithmetic recomputing numbers that the symmetry already fixes. Cholesky’s method keeps only that half.",
  "summaryParts": [

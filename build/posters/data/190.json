@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "δ≈4.6692016…",
  "math": "delta approx 4.6692016 dots.h",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Two different equations, one a population model and one a trigonometric map, run through their own period-doubling cascades at entirely different parameter values.",
  "summaryParts": [

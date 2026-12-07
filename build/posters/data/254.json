@@ -7,6 +7,13 @@
  "kind": "math",
  "display": "∂V/∂t + ½σ²S²V_{SS}+rSV_S-rV=0",
  "math": "partial V\\/partial t + 1 / 2 sigma^2 S^2 V_(S S) + r S V_S - r V = 0",
+ "math_chunks": [
+  "partial V\\/partial t",
+  "+ 1 / 2 sigma^2 S^2 V_(S S)",
+  "+ r S V_S",
+  "- r V =",
+  "0"
+ ],
  "eq_scale": 0.78,
  "summary": "An option is a bet on the future, so its price ought to depend on what the buyer expects the shares to do. The Black–Scholes equation says it does not.",
  "summaryParts": [

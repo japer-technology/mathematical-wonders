@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "continuous f:Sⁿ→ℝⁿ ⇒ some antipodal pair shares a value",
  "math": "f : S^n arrow.r bb(R)^n med upright(\"continuous\") med arrow.r.double med exists x : med f\\(x\\)= f\\(- x\\)",
+ "math_chunks": [
+  "f : S^n arrow.r bb(R)^n med upright(\"continuous\") med arrow.r.double med exists x : med f\\(x\\)=",
+  "f\\(- x\\)"
+ ],
  "eq_scale": 0.6,
  "summary": "At every point of the earth’s surface record two numbers, temperature and pressure.",
  "summaryParts": [

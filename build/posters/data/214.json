@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "locally, uniform acceleration ≈ uniform gravity",
  "math": "m_i = m_g",
+ "math_chunks": [
+  "m_i =",
+  "m_g"
+ ],
  "eq_scale": 0.6,
  "summary": "Inside a freely falling lift, a released pen hangs where it was released. Gravity has not been switched off; the floor is falling at the same rate as the pen.",
  "summaryParts": [

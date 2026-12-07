@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Through a point off a line, exactly one parallel line passes",
  "math": "P in.not ell med arrow.r.double med exists ! ell' : med P in ell'\\,med ell' parallel ell",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "For two thousand years, geometers treated one of Euclid’s five postulates as a debt. The other four are short and evident; the fifth is long, awkward, and looks like something that ought to follow from them.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "i² = -1",
  "math": "i^2 = - 1",
+ "math_chunks": [
+  "i^2 =",
+  "- 1"
+ ],
  "eq_scale": 1.0,
  "summary": "Gerolamo Cardano’s formula for the cubic is a machine for producing real answers, and in one case it refuses to run unless square roots of negative numbers are allowed to appear on the way. Take $x^3 = 15x + 4$.",
  "summaryParts": [

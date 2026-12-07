@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "(R,+,×)",
  "math": "\\(R\\,+\\,times\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "In the integers, $6$ factors as $2\\cdot3$, and no other factorisation into irreducibles exists. Adjoin $\\sqrt{-5}$ to the integers and the same number acquires a second: $6=(1+\\sqrt{-5})(1-\\sqrt{-5})$, with all four factors irreducible.",
  "summaryParts": [

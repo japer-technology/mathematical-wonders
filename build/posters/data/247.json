@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "P/A=σT⁴",
  "math": "P\\/A = sigma T^4",
+ "math_chunks": [
+  "P\\/A =",
+  "sigma T^4"
+ ],
  "eq_scale": 1.0,
  "summary": "Iron pulled from a forge glows dull red at 900 K and white at 2800 K. The light shifts colour, and the total power leaving each square metre rises by two orders of magnitude as the temperature triples.",
  "summaryParts": [

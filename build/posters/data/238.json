@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "F=dA+A∧A",
  "math": "F = d A + A and A",
+ "math_chunks": [
+  "F =",
+  "d A",
+  "+ A and A"
+ ],
  "eq_scale": 1.0,
  "summary": "Maxwell’s theory needs one symbol for the field, $F=dA$, and the resulting equations are linear: light passes through light without bending it. Yang–Mills theory adds a single term, and the field becomes its own source.",
  "summaryParts": [

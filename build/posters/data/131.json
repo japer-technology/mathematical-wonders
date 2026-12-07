@@ -7,6 +7,11 @@
  "kind": "mixed",
  "display": "∫ K dA + boundary terms = 2πχ",
  "math": "integral K d A + upright(\"boundary terms\") = 2 pi chi",
+ "math_chunks": [
+  "integral K d A",
+  "+ upright(\"boundary terms\") =",
+  "2 pi chi"
+ ],
  "eq_scale": 0.78,
  "summary": "Take a sphere and deform it: dent one side, pull out a bulge, flatten a patch. The Gaussian curvature at a point swings wildly, and no two points need agree.",
  "summaryParts": [

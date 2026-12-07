@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "E=hν",
  "math": "E = h nu",
+ "math_chunks": [
+  "E =",
+  "h nu"
+ ],
  "eq_scale": 1.0,
  "summary": "A dim red lamp and a faint violet lamp can deliver the same power, yet the light from each arrives in portions of different size.",
  "summaryParts": [

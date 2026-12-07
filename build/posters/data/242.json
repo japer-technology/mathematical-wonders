@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "ΔU=Q-W",
  "math": "Delta U = Q - W",
+ "math_chunks": [
+  "Delta U =",
+  "Q",
+  "- W"
+ ],
  "eq_scale": 1.0,
  "summary": "A steam engine does work and a kettle does not, yet both receive heat. Something must distinguish them, and the first law says what: work is energy leaving in an ordered way, heat is energy leaving in a disorganised one, and both are…",
  "summaryParts": [

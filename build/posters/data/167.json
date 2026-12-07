@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "f(t) ↔ F(ω)",
  "math": "f\\(t\\)arrow.l.r F\\(omega\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "A clarinet and a violin playing the same note at the same loudness produce recordings that look nothing alike. Plotted against time, the two pressure traces are different squiggles.",
  "summaryParts": [

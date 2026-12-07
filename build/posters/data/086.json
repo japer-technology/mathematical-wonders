@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "(p/q)(q/p)= (-1)^{((p-1)(q-1))/4}",
  "math": "\\(p\\/q\\)\\(q\\/p\\)=\\(- 1\\)^(\\(\\(p - 1\\)\\(q - 1\\)\\)\\/4)",
+ "math_chunks": [
+  "\\(p\\/q\\)\\(q\\/p\\)=",
+  "\\(- 1\\)^(\\(\\(p - 1\\)\\(q - 1\\)\\)\\/4)"
+ ],
  "eq_scale": 0.78,
  "summary": "Is $5$ a square modulo $13$? The squares modulo $13$ are $1,3,4,9,10,12$, and $5$ is not among them. The question looks like a property of $5$ tested against $13$.",
  "summaryParts": [

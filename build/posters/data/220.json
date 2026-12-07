@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "H²=(8πG/3)ρ - k/a² + Λ/3",
  "math": "H^2 =\\(8 pi G\\/3\\)rho - k\\/a^2 + Lambda\\/3",
+ "math_chunks": [
+  "H^2 =",
+  "\\(8 pi G\\/3\\)rho",
+  "- k\\/a^2",
+  "+ Lambda\\/3"
+ ],
  "eq_scale": 1.0,
  "summary": "Two measured numbers, the expansion rate today and the fraction of the universe that is matter, are enough to compute the age of the universe. Put in the current values and the answer comes out at 13.8 billion years.",
  "summaryParts": [

@@ -889,6 +889,70 @@ def _balanced(text: str) -> bool:
     return True
 
 
+def split_math_chunks(math: str) -> list[str] | None:
+    """Split flat Typst maths at top-level ``=``/``+``/``-`` boundaries.
+
+    The head chunk keeps the first top-level ``=``; every following chunk
+    starts with its own sign, so each piece still parses as valid maths and
+    the poster can pack the pieces into separate display lines with a real
+    gap between them.  The scan tracks the three delimiter families and
+    skips quoted strings and backslash-escaped characters, so constructs
+    like ``upright("(Yukawa)")`` or ``\\(phi.alt\\)`` cannot fool it.
+    Returns None when there is nothing to split (no top-level operators, or
+    the delimiters do not balance).
+    """
+    if not math:
+        return None
+    chunks: list[str] = []
+    start = 0
+    depth = 0
+    in_string = False
+    escaped = False
+    eq_done = False
+    i = 0
+    n = len(math)
+    while i < n:
+        ch = math[i]
+        if in_string:
+            if escaped:
+                escaped = False
+            elif ch == "\\":
+                escaped = True
+            elif ch == '"':
+                in_string = False
+            i += 1
+            continue
+        if ch == '"':
+            in_string = True
+        elif ch == "\\":
+            # An escaped delimiter (\( or \) from the LaTeX gloss) is the
+            # delimiter itself; anything else is a unit to skip, e.g. \|.
+            nxt = math[i + 1] if i + 1 < n else ""
+            if nxt in "([{":
+                depth += 1
+            elif nxt in ")]}":
+                depth -= 1
+            i += 2
+            continue
+        elif ch in "([{":
+            depth += 1
+        elif ch in ")]}":
+            depth -= 1
+        elif depth == 0 and ch in "+-":
+            chunks.append(math[start:i])
+            start = i
+        elif depth == 0 and ch == "=" and not eq_done:
+            chunks.append(math[start : i + 1])
+            start = i + 1
+            eq_done = True
+        i += 1
+    chunks.append(math[start:])
+    chunks = [c.strip() for c in chunks if c.strip()]
+    if len(chunks) < 2 or depth != 0:
+        return None
+    return chunks
+
+
 def typst_math_map(book: Book) -> dict[str, str]:
     """Convert every LaTeX formula to Typst math, cached on disk.
 
@@ -964,6 +1028,7 @@ def poster_data(book: Book, entry, math: str) -> dict:
         "kind": entry.kind,
         "display": entry.source_form or "",
         "math": math,
+        "math_chunks": split_math_chunks(math) or [],
         "eq_scale": eq_scale,
         "summary": entry.summary,
         "summaryParts": text_parts(entry.summary or ""),

@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "χ = V-E+F",
  "math": "chi = V - E + F",
+ "math_chunks": [
+  "chi =",
+  "V",
+  "- E",
+  "+ F"
+ ],
  "eq_scale": 1.0,
  "summary": "A box has eight corners, twelve edges and six faces. Add the corners to the faces, subtract the edges, and the answer is two.",
  "summaryParts": [

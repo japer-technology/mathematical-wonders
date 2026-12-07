@@ -7,6 +7,7 @@
  "kind": "mixed",
  "display": "|N(S)| ≥ |S| for every S",
  "math": "\\|N\\(S\\)\\|gt.eq\\|S\\|upright(\"for every\") S",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Three applicants, three posts, and each applicant is qualified for two of them. Nothing in those numbers rules out a complete assignment, and nothing guarantees one: the outcome turns on which pairs of qualifications overlap.",
  "summaryParts": [

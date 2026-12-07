@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "amplitude = Σ_paths e^{iS[path]/ħ}",
  "math": "upright(\"amplitude\") = sum_(p a t h s) e^(i S\\[p a t h\\]\\/ℏ)",
+ "math_chunks": [
+  "upright(\"amplitude\") =",
+  "sum_(p a t h s) e^(i S\\[p a t h\\]\\/ℏ)"
+ ],
  "eq_scale": 0.78,
  "summary": "Two slits produce fringes, and the standard explanation adds two amplitudes, one for each route. The electron does not go through one slit or the other, and the pattern is not the sum of the two single-slit patterns.",
  "summaryParts": [

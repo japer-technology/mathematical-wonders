@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "D_KL(P||Q)=Σ P log(P/Q)",
  "math": "D_(K L)\\(P\\|\\|Q\\)= sum P log\\(P\\/Q\\)",
+ "math_chunks": [
+  "D_(K L)\\(P\\|\\|Q\\)=",
+  "sum P log\\(P\\/Q\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "A weather service says rain with probability $0.9$ and it rains; nobody complains.",
  "summaryParts": [

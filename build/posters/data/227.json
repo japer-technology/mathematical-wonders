@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "iħ ∂ψ/∂t = Ĥψ",
  "math": "i ℏ partial psi\\/partial t = hat(H) psi",
+ "math_chunks": [
+  "i ℏ partial psi\\/partial t =",
+  "hat(H) psi"
+ ],
  "eq_scale": 1.0,
  "summary": "Newton’s second law answers where a particle will be. The Schrödinger equation answers a different question: how a complex number attached to every point of space changes with time.",
  "summaryParts": [

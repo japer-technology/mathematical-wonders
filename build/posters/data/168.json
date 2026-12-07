@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "",
  "math": "d gt.eq 2 t + 1",
+ "math_chunks": [
+  "d gt.eq 2 t",
+  "+ 1"
+ ],
  "eq_scale": 1.0,
  "summary": "A compact disc survives a scratch, a memory chip survives a flipped bit, a spacecraft replies across the solar system through a channel full of noise.",
  "summaryParts": [

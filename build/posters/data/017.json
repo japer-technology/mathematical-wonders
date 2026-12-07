@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "x = (-b ± √(b²-4ac))/(2a)",
  "math": "x =\\(- b plus.minus sqrt(b^2 - 4 a c)\\)\\/\\(2 a\\)",
+ "math_chunks": [
+  "x =",
+  "\\(- b plus.minus sqrt(b^2 - 4 a c)\\)\\/\\(2 a\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Write down any quadratic — $3x^2-5x+2$, say — and the formula returns both solutions without a search.",
  "summaryParts": [

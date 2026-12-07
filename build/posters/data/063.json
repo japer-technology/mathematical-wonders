@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "n! ~ √(2πn)(n/e)ⁿ",
  "math": "n ! tilde.op sqrt(2 pi n)\\(n\\/e\\)^n",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Sixty factorial is an 82-digit number: $8.3209871\\times10^{81}$. Multiplying it out takes sixty steps and produces mostly noise, since only the leading digits are wanted, and those can be had without multiplying anything at all.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "(cos θ+i sin θ)ⁿ = cos nθ+i sin nθ",
  "math": "\\(cos theta + i sin theta\\)^n = cos n theta + i sin n theta",
+ "math_chunks": [
+  "\\(cos theta + i sin theta\\)^n =",
+  "cos n theta",
+  "+ i sin n theta"
+ ],
  "eq_scale": 0.78,
  "summary": "Expand $(\\sqrt{3}+i)^6$ by the binomial theorem and you face seven terms, four powers of $\\sqrt{3}$ and a good deal of cancellation before the imaginary part disappears.",
  "summaryParts": [

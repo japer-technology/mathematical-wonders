@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "best average code length ≈ entropy",
  "math": "H\\(X\\)lt.eq bb(E) ell\\(X\\)< H\\(X\\)+ 1",
+ "math_chunks": [
+  "H\\(X\\)lt.eq bb(E) ell\\(X\\)< H\\(X\\)",
+  "+ 1"
+ ],
  "eq_scale": 0.78,
  "summary": "Run a compressor over a text file and the size falls. Push harder, with a larger window and a better model, and it falls further, until at some point the gains stop. The floor is not a property of the program.",
  "summaryParts": [

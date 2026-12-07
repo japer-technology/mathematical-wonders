@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "a²+b²=c²",
  "math": "a^2 + b^2 = c^2",
+ "math_chunks": [
+  "a^2",
+  "+ b^2 =",
+  "c^2"
+ ],
  "eq_scale": 1.0,
  "summary": "Three rods of length 3, 4 and 5 close into a triangle with a square corner. Draw the square on each edge and the two smaller ones together hold exactly as much area as the largest. The right angle was the only input;",
  "summaryParts": [

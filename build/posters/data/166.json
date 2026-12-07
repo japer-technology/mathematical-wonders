@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "f_s > 2f_max",
  "math": "f_s > 2 f_(m a x)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "A compact disc stores 44,100 numbers per second for each channel and is expected to reproduce a symphony.",
  "summaryParts": [

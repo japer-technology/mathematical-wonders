@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "G=H-TS",
  "math": "G = H - T S",
+ "math_chunks": [
+  "G =",
+  "H",
+  "- T S"
+ ],
  "eq_scale": 1.0,
  "summary": "A reaction flask sits open on a bench in a room. Its temperature is fixed by the room and its pressure is fixed by the atmosphere; nothing else is.",
  "summaryParts": [

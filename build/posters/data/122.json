@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "GF(pⁿ)",
  "math": "G F\\(p^n\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "There is no field with six elements, and the reason is a counting argument rather than an exhaustive search. A finite field must contain a copy of the integers modulo some prime, and must then be a vector space over that copy.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "Fₙ = Fₙ₋₁ + Fₙ₋₂",
  "math": "F_n = F_(n - 1) + F_(n - 2)",
+ "math_chunks": [
+  "F_n =",
+  "F_(n - 1)",
+  "+ F_(n - 2)"
+ ],
  "eq_scale": 1.0,
  "summary": "A rule that looks at only the last two terms can still produce exponential growth. Start with $1$ and $1$, add, and the sequence runs $1,1,2,3,5,8,13$.",
  "summaryParts": [

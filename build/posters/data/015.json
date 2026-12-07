@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "φ = (1+√5)/2, φ²=φ+1",
  "math": "phi =\\(1 + sqrt(5)\\)\\/2\\,phi^2 = phi + 1",
+ "math_chunks": [
+  "phi =",
+  "\\(1 + sqrt(5)\\)\\/2\\,phi^2 = phi",
+  "+ 1"
+ ],
  "eq_scale": 1.0,
  "summary": "A number that equals its own reciprocal plus one is forced to be irrational, and forced to be approximately $1.618$.",
  "summaryParts": [

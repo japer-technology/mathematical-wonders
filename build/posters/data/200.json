@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "d/dt(∂L/∂q̇)-∂L/∂q=0",
  "math": "d\\/d t\\(partial L\\/partial dot(q)\\)- partial L\\/partial q = 0",
+ "math_chunks": [
+  "d\\/d t\\(partial L\\/partial dot(q)\\)",
+  "- partial L\\/partial q =",
+  "0"
+ ],
  "eq_scale": 1.0,
  "summary": "Write down the kinetic energy, subtract the potential energy, and differentiate. That recipe produces the orbit of a planet, the shape of a hanging chain, the path of a light ray and the equations of a field, and it never mentions a force.",
  "summaryParts": [

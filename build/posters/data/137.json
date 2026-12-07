@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "π₁(X)",
  "math": "pi_1\\(X\\)",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Put two loops on a figure-eight, one around each lobe, and traverse them in turn. Going round the left lobe and then the right is not the same as going round the right and then the left: no continuous sliding of the string turns one into…",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "f(a)=1/(2πi) ∮ f(z)/(z-a) dz",
  "math": "f\\(a\\)= 1\\/\\(2 pi i\\)integral.cont f\\(z\\)\\/\\(z - a\\)d z",
+ "math_chunks": [
+  "f\\(a\\)=",
+  "1\\/\\(2 pi i\\)integral.cont f\\(z\\)\\/\\(z - a\\)d z"
+ ],
  "eq_scale": 0.78,
  "summary": "A circle drawn around a point carries enough information to fix the value at that point.",
  "summaryParts": [

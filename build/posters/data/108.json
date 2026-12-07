@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "A=UΣV*",
  "math": "A = U Sigma V^(*)",
+ "math_chunks": [
+  "A =",
+  "U Sigma V^(*)"
+ ],
  "eq_scale": 1.0,
  "summary": "A matrix can shear a square into a slanted parallelogram, flatten a three-dimensional shape onto a plane, or mix thousands of measurements so thoroughly that no input direction looks special.",
  "summaryParts": [

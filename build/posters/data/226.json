@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "λ=h/p",
  "math": "lambda = h\\/p",
+ "math_chunks": [
+  "lambda =",
+  "h\\/p"
+ ],
  "eq_scale": 1.0,
  "summary": "Fire electrons at a crystal and they come away in rings, at angles a wave would produce. The electrons have mass and charge and a momentum set by the accelerating voltage; nothing in Newtonian mechanics gives them a wavelength.",
  "summaryParts": [

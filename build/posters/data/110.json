@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "e^{At}=Σ (At)ⁿ/n!",
  "math": "e^(A t) = sum\\(A t\\)^n\\/n !",
+ "math_chunks": [
+  "e^(A t) =",
+  "sum\\(A t\\)^n\\/n !"
+ ],
  "eq_scale": 1.0,
  "summary": "A number can be exponentiated one term at a time because its powers make sense. A square matrix has powers too, so the same series can be written for it, and it converges for every matrix and every value of the parameter.",
  "summaryParts": [

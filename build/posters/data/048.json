@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "straightedge-and-compass ⇔ field operations + square roots",
  "math": "x med upright(\"constructible\") arrow.l.r.double\\[bb(Q)\\(x\\): bb(Q)\\]= 2^k",
+ "math_chunks": [
+  "x med upright(\"constructible\") arrow.l.r.double\\[bb(Q)\\(x\\): bb(Q)\\]=",
+  "2^k"
+ ],
  "eq_scale": 0.6,
  "summary": "Three construction problems were posed in Greek antiquity and stayed open for more than two thousand years: trisecting a general angle, doubling a cube, and building a square equal in area to a given circle.",
  "summaryParts": [

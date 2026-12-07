@@ -7,6 +7,12 @@
  "kind": "math",
  "display": "quantum correlations can violate Bell inequalities",
  "math": "\\|E\\(a\\,b\\)+ E\\(a\\,b'\\)+ E\\(a'\\,b\\)- E\\(a'\\,b'\\)\\|lt.eq 2",
+ "math_chunks": [
+  "\\|E\\(a\\,b\\)",
+  "+ E\\(a\\,b'\\)",
+  "+ E\\(a'\\,b\\)",
+  "- E\\(a'\\,b'\\)\\|lt.eq 2"
+ ],
  "eq_scale": 0.6,
  "summary": "Two particles can be prepared together and then sent far apart. Measure one along a chosen direction; measure the other along another.",
  "summaryParts": [

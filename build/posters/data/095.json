@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "elliptic curves over ℚ ↔ modular forms",
  "math": "L\\(E\\,s\\)= L\\(f\\,s\\)quad\\(E med upright(\"modular\")\\,med f med upright(\"a modular form\")\\)",
+ "math_chunks": [
+  "L\\(E\\,s\\)=",
+  "L\\(f\\,s\\)quad\\(E med upright(\"modular\")\\,med f med upright(\"a modular form\")\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "Count the points of $y^{2}+y=x^{3}-x^{2}-10x-20$ over the fields with 2, 3, 5, 7 and 13 elements. Including the point at infinity the counts are 5, 5, 5, 10 and 10.",
  "summaryParts": [

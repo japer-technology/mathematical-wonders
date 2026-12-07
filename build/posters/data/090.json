@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "ζ(s)=∏ₚ(1-p^{-s})^{-1}",
  "math": "zeta\\(s\\)= product_p\\(1 - p^(- s)\\)^(- 1)",
+ "math_chunks": [
+  "zeta\\(s\\)=",
+  "product_p\\(1 - p^(- s)\\)^(- 1)"
+ ],
  "eq_scale": 1.0,
  "summary": "Two expressions that appear unrelated give the same number. The sum of $1/n^2$ over the positive integers and the product of $(1-p^{-2})^{-1}$ over the primes both equal $\\pi^2/6$.",
  "summaryParts": [

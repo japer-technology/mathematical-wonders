@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "v=H₀d",
  "math": "v = H_0 d",
+ "math_chunks": [
+  "v =",
+  "H_0 d"
+ ],
  "eq_scale": 1.0,
  "summary": "Every galaxy beyond the Local Group is receding, and the farther one lies, the faster it recedes. Read as a report about motion, that sentence puts the Milky Way at the centre of an explosion.",
  "summaryParts": [

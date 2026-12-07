@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "(AF/FB)(BD/DC)(CE/EA)=1",
  "math": "\\(A F\\/F B\\)\\(B D\\/D C\\)\\(C E\\/E A\\)= 1",
+ "math_chunks": [
+  "\\(A F\\/F B\\)\\(B D\\/D C\\)\\(C E\\/E A\\)=",
+  "1"
+ ],
  "eq_scale": 1.0,
  "summary": "Choose a point on each side of a triangle and join each to the opposite vertex. The three lines usually miss one another and enclose a small triangle in the middle; concurrency looks like a coincidence that ought to be rare.",
  "summaryParts": [

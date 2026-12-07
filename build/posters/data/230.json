@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Δx Δp ≥ ħ/2",
  "math": "Delta x Delta p gt.eq ℏ\\/2",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "An electron confined to a region the size of an atom cannot be at rest. Narrow the region and its momentum must spread more widely; there is a floor on the product of the two spreads, fixed at half the reduced Planck constant.",
  "summaryParts": [

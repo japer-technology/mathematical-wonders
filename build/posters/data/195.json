@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "T²∝a³",
  "math": "T^2 prop a^3",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Mercury orbits the Sun in eighty-eight days at 0.39 astronomical units; Neptune takes 165 years at 30. The distances differ by a factor of 77 and the periods by 684, and 77 cubed is about 457,000 while 684 squared is about 468,000.",
  "summaryParts": [

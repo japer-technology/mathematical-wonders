@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "integer spin ⇒ bosons; half-integer spin ⇒ fermions",
  "math": "upright(\"exchange phase\") =\\(- 1\\)^(2 s)",
+ "math_chunks": [
+  "upright(\"exchange phase\") =",
+  "\\(- 1\\)^(2 s)"
+ ],
  "eq_scale": 0.6,
  "summary": "Spin is angular momentum, measured in units of $\\hbar$ and taking integer or half-integer values. Statistics is a counting rule: whether two identical particles may occupy the same state.",
  "summaryParts": [

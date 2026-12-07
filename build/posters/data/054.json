@@ -7,6 +7,11 @@
  "kind": "mixed",
  "display": "f(x)=Σ f⁽ⁿ⁾(a)(x-a)ⁿ/n! + remainder",
  "math": "f\\(x\\)= sum f^(\\(n\\))\\(a\\)\\(x - a\\)^n\\/n ! + upright(\"remainder\")",
+ "math_chunks": [
+  "f\\(x\\)=",
+  "sum f^(\\(n\\))\\(a\\)\\(x - a\\)^n\\/n !",
+  "+ upright(\"remainder\")"
+ ],
  "eq_scale": 0.78,
  "summary": "Four decimal places of the sine come almost free. Take $0.3$, subtract $0.3^{3}/6$, and the result is $0.29550$, against a true value of $0.2955202$. The polynomial was not fitted to a table;",
  "summaryParts": [

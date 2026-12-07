@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "",
  "math": "max c^top x quad upright(\"subject to\") quad A x lt.eq b\\,med x gt.eq 0",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Finding a good answer and knowing no better answer exists are different jobs. The first is search: try candidates, keep the best. The second needs a certificate: a bound that every possible answer must respect, met by the answer in hand.",
  "summaryParts": [

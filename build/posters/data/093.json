@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "nontrivial zeros of ζ(s) have Re(s)=1/2",
  "math": "upright(\"Every nontrivial zero of \") zeta\\(s\\)upright(\" has \") \"Re\"\\(s\\)= 1 / 2",
+ "math_chunks": [
+  "upright(\"Every nontrivial zero of \") zeta\\(s\\)upright(\" has \") \"Re\"\\(s\\)=",
+  "1 / 2"
+ ],
  "eq_scale": 0.78,
  "summary": "Prime numbers look like interruptions. The gaps between them stretch and contract without a simple repeating pattern, even though every whole number is assembled from primes.",
  "summaryParts": [

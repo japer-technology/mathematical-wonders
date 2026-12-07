@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "zₙ₊₁=zₙ²+c",
  "math": "z_(n + 1) = z_n^2 + c",
+ "math_chunks": [
+  "z_(n + 1) =",
+  "z_n^2",
+  "+ c"
+ ],
  "eq_scale": 1.0,
  "summary": "Probably the most reproduced image in mathematics is not a picture of one solution. It is a picture of every solution at once.",
  "summaryParts": [

@@ -7,6 +7,11 @@
  "kind": "math",
  "display": "x=a₀+1/(a₁+1/(a₂+…))",
  "math": "x = a_0 + 1\\/\\(a_1 + 1\\/\\(a_2 + dots.h\\)\\)",
+ "math_chunks": [
+  "x =",
+  "a_0",
+  "+ 1\\/\\(a_1 + 1\\/\\(a_2 + dots.h\\)\\)"
+ ],
  "eq_scale": 1.0,
  "summary": "Divide 355 by 113 and the result is 3.14159292, which differs from $\\pi$ by less than three parts in ten million. No fraction with a smaller denominator comes close.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "positive matrix ⇒ dominant positive eigenvalue/eigenvector",
  "math": "A > 0 med arrow.r.double med exists ! lambda > 0\\,med v > 0 : med A v = lambda v",
+ "math_chunks": [
+  "A > 0 med arrow.r.double med exists ! lambda > 0\\,med v > 0 : med A v =",
+  "lambda v"
+ ],
  "eq_scale": 0.6,
  "summary": "A positive matrix moves mass between components and scales it, but it never cancels a term or reverses a sign. That single restriction settles the long-run behaviour completely.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "mixed",
  "display": "lim f/g = lim f′/g′ under suitable conditions",
  "math": "lim f\\/g = lim f'\\/g' upright(\"under suitable conditions\")",
+ "math_chunks": [
+  "lim f\\/g =",
+  "lim f'\\/g' upright(\"under suitable conditions\")"
+ ],
  "eq_scale": 0.6,
  "summary": "Put $x=0$ into $\\sin x/x$ and the expression becomes $0/0$, which is not a number but a stand-off. The ratio of two vanishing quantities can settle anywhere: $x/x$ tends to $1$, $x^2/x$ to $0$, $x/x^2$ blows up.",
  "summaryParts": [

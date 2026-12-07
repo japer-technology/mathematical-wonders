@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "Every planar map is 4-colourable",
  "math": "chi\\(G\\)lt.eq 4 quad\\(G med upright(\"planar\")\\)",
+ "math_chunks": [],
  "eq_scale": 0.78,
  "summary": "A map may have a coastline that turns into a filigree, a hundred islands and borders that meet in alarming patterns. It still needs no fifth colour.",
  "summaryParts": [

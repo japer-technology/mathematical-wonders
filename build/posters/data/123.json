@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "finite abelian groups decompose into cyclic prime-power pieces",
  "math": "G tilde.equiv C_(n_1) times dots.h.c times C_(n_k)\\,quad n_i = p_i^(a_i)",
+ "math_chunks": [
+  "G tilde.equiv C_(n_1) times dots.h.c times C_(n_k)\\,quad n_i =",
+  "p_i^(a_i)"
+ ],
  "eq_scale": 0.6,
  "summary": "There are exactly six abelian groups of order $360$, up to isomorphism, and each is a product of cyclic groups.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "dV = |det J| du",
  "math": "d V =\\|det J\\|d u",
+ "math_chunks": [
+  "d V =",
+  "\\|det J\\|d u"
+ ],
  "eq_scale": 1.0,
  "summary": "Describe the unit disc in polar coordinates and integrate the constant 1 over it in the obvious way. The angle runs from $0$ to $2\\pi$, the radius from $0$ to $1$, and the answer comes out as $2\\pi$. The area of the disc is $\\pi$.",
  "summaryParts": [

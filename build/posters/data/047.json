@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "O, G, N, H are collinear",
  "math": "O\\,med G\\,med H med upright(\"collinear\")",
+ "math_chunks": [],
  "eq_scale": 1.0,
  "summary": "Draw the perpendicular bisectors of a triangle’s sides, join each vertex to the opposite midpoint, and drop the three altitudes. The three constructions give three points, and nothing in their definitions suggests a relation. Add a fourth.",
  "summaryParts": [

@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "d/dx f(g(x)) = f′(g(x))g′(x)",
  "math": "d\\/d x f\\(g\\(x\\)\\)= f'\\(g\\(x\\)\\)g'\\(x\\)",
+ "math_chunks": [
+  "d\\/d x f\\(g\\(x\\)\\)=",
+  "f'\\(g\\(x\\)\\)g'\\(x\\)"
+ ],
  "eq_scale": 0.78,
  "summary": "A bicycle transmission is a chain of two multiplications. One turn of the pedals turns the rear wheel three times; one turn of the wheel carries the machine about $2.1$ metres; so one turn of the pedals carries it $6.3$ metres.",
  "summaryParts": [

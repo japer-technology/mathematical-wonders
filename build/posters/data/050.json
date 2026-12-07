@@ -7,6 +7,10 @@
  "kind": "math",
  "display": "f′(x)=lim_{h→0}[f(x+h)-f(x)]/h",
  "math": "f'\\(x\\)= lim_(h arrow.r 0)\\[f\\(x + h\\)- f\\(x\\)\\]\\/h",
+ "math_chunks": [
+  "f'\\(x\\)=",
+  "lim_(h arrow.r 0)\\[f\\(x + h\\)- f\\(x\\)\\]\\/h"
+ ],
  "eq_scale": 0.78,
  "summary": "Draw a curve and the eye supplies a tangent at almost every point. The eye is wrong at a corner.",
  "summaryParts": [

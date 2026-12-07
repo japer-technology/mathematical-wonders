@@ -7,6 +7,7 @@
  "kind": "math",
  "display": "P(random object has desired property) > 0 ⇒ such an object exists",
  "math": "P\\(X\\)> 0 med arrow.r.double med exists omega in Omega : med X\\(omega\\)",
+ "math_chunks": [],
  "eq_scale": 0.6,
  "summary": "Ask for a graph with no short cycles and a chromatic number of a thousand. Every picture you try fails: few short cycles means a sparse graph, sparse graphs are locally tree-like, and a tree is two-colourable.",
  "summaryParts": [
