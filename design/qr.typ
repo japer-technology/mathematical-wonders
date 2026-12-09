@@ -12,3 +12,10 @@
   width: size,
   alt: "QR code linking to the online page for wonder " + id,
 )
+
+// The whole-book code, carried by the small art editions on the title page.
+#let qr-book(size: 15mm) = image(
+  "/build/qr/book.svg",
+  width: size,
+  alt: "QR code linking to the digital edition of the book",
+)

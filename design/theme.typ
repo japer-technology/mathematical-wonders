@@ -147,6 +147,7 @@
     pagebreak(weak: true)
     v(30mm, weak: true)
     block(breakable: false, above: 0em, below: 1.4em)[
+      #set text(hyphenate: false)
       #if label != "" {
         block(smallcaps-label[Part #label])
         block(above: 0.7em)[

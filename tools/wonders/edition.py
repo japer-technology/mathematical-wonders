@@ -13,9 +13,10 @@ so the line lands near 66 characters at every trim. The clamp is what makes the
 extremes: at the miniature it bottoms out and the page settles at about 36
 characters; at the giant it tops out and the page becomes a plate.
 
-Information follows the area, and the mark follows the information: a card or a
-plate small enough carries no code at all; a gallery page carries a 20 mm one; a
-folio plate a 28–35 mm one.
+Information follows the area, and the mark follows the information: a plate
+small enough carries no per-wonder code, and instead one code for the whole
+book on its title page; a gallery page carries a 20 mm wonder code; a folio
+plate a 28–35 mm one.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ from pathlib import Path
 from pypdf import PdfReader
 
 from . import build as B
+from .qr import base_address
 from .records import load_records
 
 OUT = B.OUT["machine"].parent  # build/
@@ -98,6 +100,15 @@ def solve(item: dict) -> dict:
     elif tier == "folio":
         code_mm = max(28.0, 0.07 * w)
 
+    # A trim that carries no per-wonder codes carries one code for the whole
+    # book instead: a route to the digital edition that never depends on the
+    # page's size. The address makes a 29-module version-3 code, so 16 mm
+    # gives 0.43 mm per module — above the 0.40 mm print floor — and larger
+    # trims get a larger mark up to the book's standard 20 mm.
+    book_code_mm = 0.0
+    if code_mm == 0.0:
+        book_code_mm = min(20.0, max(16.0, round(0.16 * short, 1)))
+
     return {
         "name": item["name"],
         "label": item.get("label", item["name"]),
@@ -111,6 +122,7 @@ def solve(item: dict) -> dict:
         "ghost": round(min(short * 0.28, text_w * 0.55), 1),
         "rule": round(max(8.0, text_w * 0.12), 1),
         "code_mm": round(code_mm, 1),
+        "book_code_mm": round(book_code_mm, 1),
         "image_mm": round(min(image_mm, round(text_w, 1)), 1),
         "show_date": tier in ("plate", "gallery", "folio"),
         "show_summary": tier in ("gallery", "folio"),
@@ -210,7 +222,9 @@ def _project(book) -> dict:
 
     return {
         "book": {"title": book.title, "author": book.config.get("author", ""),
-                 "year": int(book.config.get("year", 2026))},
+                 "year": int(book.config.get("year", 2026)),
+                 "address": base_address(book),
+                 "address_display": base_address(book).replace("https://", "").replace("http://", "")},
         "plans": _plans(),
         "parts": [
             {"numeral": part["numeral"], "title": part["title"],

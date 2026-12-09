@@ -1,11 +1,14 @@
 """One deterministic QR code per wonder, addressed by parameter.
 
-The printed mark carries the single-file edition's address and one parameter::
+The printed wonder marks carry the single-file edition's address and one
+parameter::
 
     https://www.japer.tools/mw.html?w=067
 
-Nothing else.  The generator takes values — an id, a base address, a folder —
-and derives what it writes; no caller passes a path it could have computed.
+The small art editions carry one code for the whole book, which is the base
+address with no parameter.  Nothing else.  The generator takes values — an id,
+a base address, a folder — and derives what it writes; no caller passes a path
+it could have computed.
 
 Modules are emitted as filled path runs, not strokes.  A printed page is
 rasterised at press resolution, and a one-module stroke landing on a half pixel
@@ -29,6 +32,7 @@ from pathlib import Path
 import segno
 
 DEFAULT_BASE = "https://www.japer.tools/mw.html"
+BOOK = "book"          # the whole-book code's stem in build/qr/
 LEVEL = "q"           # 25% recovery; pinned, never boosted
 BORDER = 4            # the ISO quiet zone, in modules
 PRINT_MM = 20.0       # the printed width, including the quiet zone
@@ -87,6 +91,27 @@ def svg_text(url: str) -> tuple[str, int, int]:
     return svg, version, modules
 
 
+def write_book_code(book, folder: Path) -> dict:
+    """Write the whole-book code: the base address, no entry parameter.
+
+    The small art editions carry one of these on the title page, because a
+    trim that cannot hold the full text still needs a route to the digital
+    edition.  It is the same address the wonder codes point at, minus ``?w``.
+    """
+    folder.mkdir(parents=True, exist_ok=True)
+    url = base_address(book)
+    svg, version, modules = svg_text(url)
+    target = folder / f"{BOOK}.svg"
+    _write(target, svg)
+    return {
+        "url": url,
+        "bytes": len(url.encode("utf-8")),
+        "version": version,
+        "modules": modules,
+        "sha256": hashlib.sha256(svg.encode("utf-8")).hexdigest(),
+    }
+
+
 def write_codes(book, folder: Path, ids: list[str] | None = None) -> dict[str, Path]:
     """Write one SVG per wonder, plus a manifest of what was generated.
 
@@ -118,9 +143,12 @@ def write_codes(book, folder: Path, ids: list[str] | None = None) -> dict[str, P
             "sha256": hashlib.sha256(svg.encode("utf-8")).hexdigest(),
         })
     if wanted is None:
+        book_row = write_book_code(book, folder)
+        written[BOOK] = folder / f"{BOOK}.svg"
         manifest = folder / "manifest.json"
         _write(manifest,
                json.dumps({"base": base, "level": LEVEL, "border": BORDER,
-                           "print_mm": PRINT_MM, "codes": rows},
+                           "print_mm": PRINT_MM, "codes": rows,
+                           "book": book_row},
                           indent=1, sort_keys=True) + "\n")
     return written

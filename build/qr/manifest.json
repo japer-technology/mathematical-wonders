@@ -1,5 +1,12 @@
 {
  "base": "https://www.japer.tools/mw.html",
+ "book": {
+  "bytes": 31,
+  "modules": 37,
+  "sha256": "87296faac3a90ab6ea22c6c6d4d8e4f86366bbf4852ffa938156461d93dbe139",
+  "url": "https://www.japer.tools/mw.html",
+  "version": 3
+ },
  "border": 4,
  "codes": [
   {

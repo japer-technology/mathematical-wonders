@@ -278,8 +278,9 @@ def cmd_qr(args: argparse.Namespace) -> int:
     ids = [i.strip() for i in (args.ids or "").split(",") if i.strip()]
     written = build.write_codes(book, OUT["qr"], ids or None)
     total = sum(path.stat().st_size for path in written.values())
-    print(f"{len(written)} code(s) for {qr.base_address(book)}?w=NNN "
-          f"in build/qr/ ({total:,} bytes)")
+    print(f"{len(written)} code(s) in build/qr/ ({total:,} bytes): "
+          f"{qr.base_address(book)}?w=NNN for the wonders, "
+          f"{qr.base_address(book)} for the book")
     return 0
 
 

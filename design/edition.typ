@@ -10,7 +10,7 @@
 // everything below re-solves.
 
 #import "theme.typ": palette
-#import "qr.typ": qr-code
+#import "qr.typ": qr-code, qr-book
 
 #let ink = palette.ink
 #let muted = palette.muted
@@ -226,14 +226,32 @@
   // page's default size, which leaves large type with almost no air.
   set par(justify: false, leading: 0.62 * s.body * 1pt)
 
-  // Title page. One page, so the entries begin on page 2.
+  // Title page. One page, so the entries begin on page 2. A trim too small
+  // for per-wonder codes carries one code for the whole book: the address of
+  // the digital edition, set with its readable form at the foot.
   page(numbering: none)[
     #v(1fr)
     #text(size: s.title * 1.35 * 1pt)[#data.book.title]
     #v(3mm)
     #text(size: s.body * 1pt, fill: muted)[#s.label edition]
     #v(1fr)
-    #text(size: s.body * 1pt)[#data.book.author]
+    #if s.book_code_mm > 0 {
+      grid(
+        columns: (1fr, auto),
+        align: (left + bottom, right + bottom),
+        column-gutter: s.body * 1.2 * 1pt,
+        [#text(size: s.body * 1pt)[#data.book.author]],
+        [
+          #align(right)[
+            #text(size: s.kicker * 0.9 * 1pt, fill: muted)[#data.book.address_display]
+            #v(1.4mm)
+            #qr-book(size: s.book_code_mm * 1mm)
+          ]
+        ],
+      )
+    } else {
+      text(size: s.body * 1pt)[#data.book.author]
+    }
   ]
 
   // Chapter by chapter: every part opens with its own page, then its wonders.

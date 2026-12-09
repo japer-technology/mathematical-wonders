@@ -315,6 +315,9 @@ def _plain(text: str) -> str:
     text = re.sub(r"`(.+?)`", r"\1", text)
     text = re.sub(r"\[(.+?)\]\((.+?)\)", r"\1 (\2)", text)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
+    # Blockquotes are typography, not words: the plain-text edition keeps the
+    # quoted sentences and drops the Markdown marker and its space.
+    text = re.sub(r"^>\s?", "", text, flags=re.M)
     return text
 
 
@@ -371,7 +374,10 @@ def build_text(book: Book) -> Path:
     epilogue = load_fragment(EPILOGUE)
     if epilogue:
         heading("Epilogue: The recurring pattern")
-        out.append(textwrap.fill(_plain(epilogue["body"]), width))
+        for para in epilogue["body"].strip().split("\n\n"):
+            if para.strip():
+                out.append(textwrap.fill(_plain(para.strip()), width))
+                out.append("")
 
     heading("Glossary of mathematical symbols")
     out.append(textwrap.fill(

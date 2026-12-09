@@ -15,6 +15,7 @@ covers without touching a sentence of mathematics.
 | 1.4.0 | T-shirt registers: black-on-transparent and white-on-transparent chest prints, 280 mm square, plate-first composition |
 | 1.5.0 | Posters 1.5: equations measured and fitted to the sheet (one line spanning the width whenever it stays above 55 % of base size); shirt parts measured at natural width with a wrap-at-measure fallback and a height budget |
 | 1.6.0 | Web from phone to 4K: fluid type, measure and canvas; a marginalia layout on wide screens; phone navigation and contents; a randomised highlight seeded at #AC43D9 and solved for AA contrast |
+| 1.7.0 | Art editions below the gallery tier carry one whole-book code on the title page (16–20 mm) to the digital edition; level-1 headings no longer hyphenate |
 
 ## 1. Type
 

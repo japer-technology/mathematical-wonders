@@ -3891,19 +3891,19 @@
     {
       "level": "note",
       "rule": "artefact.docx",
-      "message": "17316 native equations, 256 level-2 headings",
+      "message": "17317 native equations, 256 level-2 headings",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.epub",
-      "message": "31 files, 15778 MathML expressions",
+      "message": "31 files, 15779 MathML expressions",
       "where": ""
     },
     {
       "level": "note",
       "rule": "artefact.html",
-      "message": "256 anchors, 15778 MathML expressions",
+      "message": "256 anchors, 15779 MathML expressions",
       "where": ""
     },
     {
