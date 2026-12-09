@@ -2,7 +2,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>256 Mathematical Wonders</title>
 <meta name="author" content="Eric Mourant +AI">
 <meta name="description" content="A curated journey through 256
@@ -12,8 +12,11 @@ another.">
 <meta name="keywords" content="mathematics, history of
 mathematics, popular science, equations, philosophy of mathematics">
 <meta name="generator" content="pandoc">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14161a">
 <link rel="stylesheet" href="assets/book.css">
 
+<script src="assets/site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,8 +31,11 @@ mathematics, popular science, equations, philosophy of mathematics">
       <a href="graph/index.html">Graph</a>
       <a href="paths/index.html">Paths</a>
       <a href="mw.html">App</a>
-      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
     </nav>
+    <div class="site-tools">
+      <button id="accent-toggle" type="button" aria-label="Shuffle highlight colour" title="Shuffle highlight colour">◉</button>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◑</button>
+    </div>
   </div>
 </header>
 
@@ -477,6 +483,488 @@ mathematics, popular science, equations, philosophy of mathematics">
   </aside>
 
   <main id="main" class="book">
+    <details class="toc-phone">
+      <summary>Contents</summary>
+      <ul>
+      <li><a href="#preface">Preface</a></li>
+      <li><a href="#how-to-read-this-book"
+     >How to read this book</a></li>
+      <li><a href="#part-i">I. Numbers &amp;
+      Foundations</a>
+      <ul>
+      <li><a href="#w001">001. Peano axioms</a></li>
+      <li><a href="#w002">002. Mathematical
+      induction</a></li>
+      <li><a href="#w003">003. Positional number
+      systems</a></li>
+      <li><a href="#w004">004. Euclidean
+      algorithm</a></li>
+      <li><a href="#w005">005. Fundamental theorem of
+      arithmetic</a></li>
+      <li><a href="#w006">006. Euclid’s proof of
+      infinitely many primes</a></li>
+      <li><a href="#w007">007. Irrationality of
+      √2</a></li>
+      <li><a href="#w008">008. Arithmetic
+      progressions</a></li>
+      <li><a href="#w009">009. Geometric
+      progressions</a></li>
+      <li><a href="#w010">010. Infinite geometric
+      series</a></li>
+      <li><a href="#w011">011. Divergence of the harmonic
+      series</a></li>
+      <li><a href="#w012">012. Binomial theorem</a></li>
+      <li><a href="#w013">013. Cantor’s diagonal
+      argument</a></li>
+      <li><a href="#w014">014. Fibonacci
+      recurrence</a></li>
+      <li><a href="#w015">015. Golden ratio</a></li>
+      <li><a href="#w016">016. Pigeonhole
+      principle</a></li>
+      </ul></li>
+      <li><a href="#part-ii">II. Algebra, Combinatorics
+      &amp; Discrete Structure</a>
+      <ul>
+      <li><a href="#w017">017. Quadratic formula</a></li>
+      <li><a href="#w018">018. Viète’s formulas</a></li>
+      <li><a href="#w019">019. Fundamental theorem of
+      algebra</a></li>
+      <li><a href="#w020">020. Lagrange
+      interpolation</a></li>
+      <li><a href="#w021">021. Recurrence
+      relations</a></li>
+      <li><a href="#w022">022. Generating
+      functions</a></li>
+      <li><a href="#w023">023. Inclusion–exclusion
+      principle</a></li>
+      <li><a href="#w024">024. Catalan numbers</a></li>
+      <li><a href="#w025">025. Max-flow/min-cut
+      theorem</a></li>
+      <li><a href="#w026">026. Möbius inversion</a></li>
+      <li><a href="#w027">027. Burnside’s lemma</a></li>
+      <li><a href="#w028">028. Pólya enumeration
+      theorem</a></li>
+      <li><a href="#w029">029. Hall’s marriage
+      theorem</a></li>
+      <li><a href="#w030">030. Ramsey’s theorem</a></li>
+      <li><a href="#w031">031. Probabilistic
+      method</a></li>
+      <li><a href="#w032">032. Four-colour
+      theorem</a></li>
+      </ul></li>
+      <li><a href="#part-iii">III. Geometry &amp;
+      Trigonometry</a>
+      <ul>
+      <li><a href="#w033">033. Pythagorean
+      theorem</a></li>
+      <li><a href="#w034">034. Euclid’s parallel
+      postulate</a></li>
+      <li><a href="#w035">035. Law of sines</a></li>
+      <li><a href="#w036">036. Law of cosines</a></li>
+      <li><a href="#w037">037. Heron’s formula</a></li>
+      <li><a href="#w038">038. Area of a circle</a></li>
+      <li><a href="#w039">039. Circumference of a
+      circle</a></li>
+      <li><a href="#w040">040. Pythagorean trigonometric
+      identity</a></li>
+      <li><a href="#w041">041. Angle-addition
+      formulas</a></li>
+      <li><a href="#w042">042. Spherical law of
+      cosines</a></li>
+      <li><a href="#w043">043. Ceva’s theorem</a></li>
+      <li><a href="#w044">044. Menelaus’ theorem</a></li>
+      <li><a href="#w045">045. Pick’s theorem</a></li>
+      <li><a href="#w046">046. Descartes’ circle
+      theorem</a></li>
+      <li><a href="#w047">047. Euler line</a></li>
+      <li><a href="#w048">048. Constructible
+      numbers</a></li>
+      </ul></li>
+      <li><a href="#part-iv">IV. Calculus &amp; Real
+      Analysis</a>
+      <ul>
+      <li><a href="#w049">049. The limit</a></li>
+      <li><a href="#w050">050. The derivative</a></li>
+      <li><a href="#w051">051. Chain rule</a></li>
+      <li><a href="#w052">052. Fundamental theorem of
+      calculus</a></li>
+      <li><a href="#w053">053. Mean value theorem</a></li>
+      <li><a href="#w054">054. Taylor’s theorem</a></li>
+      <li><a href="#w055">055. Newton’s method</a></li>
+      <li><a href="#w056">056. Integration by
+      parts</a></li>
+      <li><a href="#w057">057. Change of variables and
+      Jacobians</a></li>
+      <li><a href="#w058">058. L’Hôpital’s rule</a></li>
+      <li><a href="#w059">059. Riemann integral</a></li>
+      <li><a href="#w060">060. Lebesgue integral</a></li>
+      <li><a href="#w061">061. Dominated convergence
+      theorem</a></li>
+      <li><a href="#w062">062. Gamma function</a></li>
+      <li><a href="#w063">063. Stirling’s
+      approximation</a></li>
+      <li><a href="#w064">064. Basel problem</a></li>
+      </ul></li>
+      <li><a href="#part-v">V. Complex Numbers &amp;
+      Complex Analysis</a>
+      <ul>
+      <li><a href="#w065">065. The imaginary unit</a></li>
+      <li><a href="#w066">066. Euler’s formula</a></li>
+      <li><a href="#w067">067. Euler’s identity</a></li>
+      <li><a href="#w068">068. Polar
+      representation</a></li>
+      <li><a href="#w069">069. De Moivre’s
+      theorem</a></li>
+      <li><a href="#w070">070. Roots of unity</a></li>
+      <li><a href="#w071">071. Complex logarithm</a></li>
+      <li><a href="#w072">072. Cauchy–Riemann
+      equations</a></li>
+      <li><a href="#w073">073. Cauchy integral
+      theorem</a></li>
+      <li><a href="#w074">074. Cauchy integral
+      formula</a></li>
+      <li><a href="#w075">075. Liouville’s
+      theorem</a></li>
+      <li><a href="#w076">076. Residue theorem</a></li>
+      <li><a href="#w077">077. Argument principle</a></li>
+      <li><a href="#w078">078. Riemann mapping
+      theorem</a></li>
+      <li><a href="#w079">079. Analytic
+      continuation</a></li>
+      <li><a href="#w080">080. Picard’s theorem</a></li>
+      </ul></li>
+      <li><a href="#part-vi">VI. Number Theory</a>
+      <ul>
+      <li><a href="#w081">081. Modular arithmetic</a></li>
+      <li><a href="#w082">082. Fermat’s little
+      theorem</a></li>
+      <li><a href="#w083">083. Euler’s theorem</a></li>
+      <li><a href="#w084">084. Chinese remainder
+      theorem</a></li>
+      <li><a href="#w085">085. Wilson’s theorem</a></li>
+      <li><a href="#w086">086. Quadratic
+      reciprocity</a></li>
+      <li><a href="#w087">087. Pell’s equation</a></li>
+      <li><a href="#w088">088. Continued
+      fractions</a></li>
+      <li><a href="#w089">089. Dirichlet’s
+      theorem</a></li>
+      <li><a href="#w090">090. Euler product for the zeta
+      function</a></li>
+      <li><a href="#w091">091. Riemann zeta functional
+      equation</a></li>
+      <li><a href="#w092">092. Prime number
+      theorem</a></li>
+      <li><a href="#w093">093. Riemann hypothesis</a></li>
+      <li><a href="#w094">094. Fermat’s Last
+      Theorem</a></li>
+      <li><a href="#w095">095. Modularity theorem</a></li>
+      <li><a href="#w096">096. Ramanujan partition
+      congruences</a></li>
+      </ul></li>
+      <li><a href="#part-vii">VII. Linear Algebra</a>
+      <ul>
+      <li><a href="#w097">097. Gaussian
+      elimination</a></li>
+      <li><a href="#w098">098. Vector spaces and
+      bases</a></li>
+      <li><a href="#w099">099. Rank–nullity
+      theorem</a></li>
+      <li><a href="#w100">100. Determinant</a></li>
+      <li><a href="#w101">101. Linear programming
+      duality</a></li>
+      <li><a href="#w102">102. Eigenvalue
+      equation</a></li>
+      <li><a href="#w103">103. Spectral theorem</a></li>
+      <li><a href="#w104">104. Gram–Schmidt
+      process</a></li>
+      <li><a href="#w105">105. LU decomposition</a></li>
+      <li><a href="#w106">106. QR decomposition</a></li>
+      <li><a href="#w107">107. Cholesky
+      decomposition</a></li>
+      <li><a href="#w108">108. Singular value
+      decomposition</a></li>
+      <li><a href="#w109">109. Principal component
+      analysis</a></li>
+      <li><a href="#w110">110. Matrix exponential</a></li>
+      <li><a href="#w111">111. Cayley–Hamilton
+      theorem</a></li>
+      <li><a href="#w112">112. Perron–Frobenius
+      theorem</a></li>
+      </ul></li>
+      <li><a href="#part-viii">VIII. Algebra,
+      Symmetry &amp; Structure</a>
+      <ul>
+      <li><a href="#w113">113. Group axioms</a></li>
+      <li><a href="#w114">114. Lagrange’s theorem</a></li>
+      <li><a href="#w115">115. Cayley’s theorem</a></li>
+      <li><a href="#w116">116. Orbit–stabiliser
+      theorem</a></li>
+      <li><a href="#w117">117. Class equation</a></li>
+      <li><a href="#w118">118. Sylow theorems</a></li>
+      <li><a href="#w119">119. First isomorphism
+      theorem</a></li>
+      <li><a href="#w120">120. Quotient groups</a></li>
+      <li><a href="#w121">121. Rings and ideals</a></li>
+      <li><a href="#w122">122. Finite fields</a></li>
+      <li><a href="#w123">123. Fundamental theorem of
+      finite abelian groups</a></li>
+      <li><a href="#w124">124. Galois theory</a></li>
+      <li><a href="#w125">125. Abel–Ruffini
+      theorem</a></li>
+      <li><a href="#w126">126. Representation
+      theory</a></li>
+      <li><a href="#w127">127. Lie groups and Lie
+      algebras</a></li>
+      <li><a href="#w128">128. Yoneda lemma</a></li>
+      </ul></li>
+      <li><a href="#part-ix">IX. Topology &amp; Deep
+      Geometry</a>
+      <ul>
+      <li><a href="#w129">129. Euler
+      characteristic</a></li>
+      <li><a href="#w130">130. Gauss’s Theorema
+      Egregium</a></li>
+      <li><a href="#w131">131. Gauss–Bonnet
+      theorem</a></li>
+      <li><a href="#w132">132. Jordan curve
+      theorem</a></li>
+      <li><a href="#w133">133. Brouwer fixed-point
+      theorem</a></li>
+      <li><a href="#w134">134. Borsuk–Ulam
+      theorem</a></li>
+      <li><a href="#w135">135. Hairy-ball theorem</a></li>
+      <li><a href="#w136">136. Invariance of
+      domain</a></li>
+      <li><a href="#w137">137. Fundamental group</a></li>
+      <li><a href="#w138">138. Homology</a></li>
+      <li><a href="#w139">139. Cohomology</a></li>
+      <li><a href="#w140">140. Poincaré duality</a></li>
+      <li><a href="#w141">141. Generalised Stokes
+      theorem</a></li>
+      <li><a href="#w142">142. Knot invariants</a></li>
+      <li><a href="#w143">143. Classification of
+      surfaces</a></li>
+      <li><a href="#w144">144. Poincaré conjecture and
+      Ricci flow</a></li>
+      </ul></li>
+      <li><a href="#part-x">X. Probability &amp;
+      Statistics</a>
+      <ul>
+      <li><a href="#w145">145. Kolmogorov probability
+      axioms</a></li>
+      <li><a href="#w146">146. Bayes’ theorem</a></li>
+      <li><a href="#w147">147. Law of total
+      probability</a></li>
+      <li><a href="#w148">148. Tower property of
+      expectation</a></li>
+      <li><a href="#w149">149. Binomial
+      distribution</a></li>
+      <li><a href="#w150">150. Poisson
+      distribution</a></li>
+      <li><a href="#w151">151. Normal
+      distribution</a></li>
+      <li><a href="#w152">152. Law of large
+      numbers</a></li>
+      <li><a href="#w153">153. Central limit
+      theorem</a></li>
+      <li><a href="#w154">154. Markov chains</a></li>
+      <li><a href="#w155">155. Brownian motion</a></li>
+      <li><a href="#w156">156. Jensen’s
+      inequality</a></li>
+      <li><a href="#w157">157. Least squares</a></li>
+      <li><a href="#w158">158. Chebyshev’s
+      inequality</a></li>
+      <li><a href="#w159">159. Chernoff bounds</a></li>
+      <li><a href="#w160">160. Fisher information and
+      Cramér–Rao bound</a></li>
+      </ul></li>
+      <li><a href="#part-xi">XI. Information &amp;
+      Computation</a>
+      <ul>
+      <li><a href="#w161">161. Shannon entropy</a></li>
+      <li><a href="#w162">162. Mutual information</a></li>
+      <li><a href="#w163">163. Kullback–Leibler
+      divergence</a></li>
+      <li><a href="#w164">164. Shannon source-coding
+      theorem</a></li>
+      <li><a href="#w165">165. Shannon channel-capacity
+      theorem</a></li>
+      <li><a href="#w166">166. Nyquist–Shannon sampling
+      theorem</a></li>
+      <li><a href="#w167">167. Fourier transform</a></li>
+      <li><a href="#w168">168. Error-correcting
+      codes</a></li>
+      <li><a href="#w169">169. Fast Fourier
+      transform</a></li>
+      <li><a href="#w170">170. Turing machine</a></li>
+      <li><a href="#w171">171. Church–Turing
+      thesis</a></li>
+      <li><a href="#w172">172. Halting problem</a></li>
+      <li><a href="#w173">173. Gödel’s first
+      incompleteness theorem</a></li>
+      <li><a href="#w174">174. Gödel’s second
+      incompleteness theorem</a></li>
+      <li><a href="#w175">175. Kolmogorov
+      complexity</a></li>
+      <li><a href="#w176">176. P versus NP</a></li>
+      </ul></li>
+      <li><a href="#part-xii">XII. Differential
+      Equations, Nonlinearity &amp; Chaos</a>
+      <ul>
+      <li><a href="#w177">177. Picard–Lindelöf
+      theorem</a></li>
+      <li><a href="#w178">178. Laplace transform</a></li>
+      <li><a href="#w179">179. Sturm–Liouville
+      theory</a></li>
+      <li><a href="#w180">180. Green’s functions</a></li>
+      <li><a href="#w181">181. Laplace equation</a></li>
+      <li><a href="#w182">182. Poisson equation</a></li>
+      <li><a href="#w183">183. Heat equation</a></li>
+      <li><a href="#w184">184. Wave equation</a></li>
+      <li><a href="#w185">185. Navier–Stokes
+      equations</a></li>
+      <li><a href="#w186">186. Reaction–diffusion
+      equations</a></li>
+      <li><a href="#w187">187. Logistic map</a></li>
+      <li><a href="#w188">188. Lorenz equations</a></li>
+      <li><a href="#w189">189. Lyapunov exponent</a></li>
+      <li><a href="#w190">190. Feigenbaum
+      universality</a></li>
+      <li><a href="#w191">191. Mandelbrot set</a></li>
+      <li><a href="#w192">192. KAM theorem</a></li>
+      </ul></li>
+      <li><a href="#part-xiii">XIII. Mechanics,
+      Fields &amp; Classical Physics</a>
+      <ul>
+      <li><a href="#w193">193. Newton’s second
+      law</a></li>
+      <li><a href="#w194">194. Newton’s universal
+      gravitation</a></li>
+      <li><a href="#w195">195. Kepler’s third law</a></li>
+      <li><a href="#w196">196. Conservation of
+      energy</a></li>
+      <li><a href="#w197">197. Conservation of
+      momentum</a></li>
+      <li><a href="#w198">198. Conservation of angular
+      momentum</a></li>
+      <li><a href="#w199">199. Principle of least
+      action</a></li>
+      <li><a href="#w200">200. Euler–Lagrange
+      equation</a></li>
+      <li><a href="#w201">201. Hamilton’s
+      equations</a></li>
+      <li><a href="#w202">202. Noether’s theorem</a></li>
+      <li><a href="#w203">203. Maxwell’s
+      equations</a></li>
+      <li><a href="#w204">204. Gauss’s law</a></li>
+      <li><a href="#w205">205. Faraday’s law</a></li>
+      <li><a href="#w206">206. Lorentz force</a></li>
+      <li><a href="#w207">207. Bernoulli equation</a></li>
+      <li><a href="#w208">208. Reynolds number</a></li>
+      </ul></li>
+      <li><a href="#part-xiv">XIV. Relativity, Gravity
+      &amp; Cosmology</a>
+      <ul>
+      <li><a href="#w209">209. Lorentz
+      transformation</a></li>
+      <li><a href="#w210">210. Spacetime interval</a></li>
+      <li><a href="#w211">211. Time dilation and length
+      contraction</a></li>
+      <li><a href="#w212">212. Mass–energy
+      equivalence</a></li>
+      <li><a href="#w213">213. Relativistic
+      energy–momentum relation</a></li>
+      <li><a href="#w214">214. Equivalence
+      principle</a></li>
+      <li><a href="#w215">215. Geodesic equation</a></li>
+      <li><a href="#w216">216. Einstein field
+      equations</a></li>
+      <li><a href="#w217">217. Schwarzschild
+      solution</a></li>
+      <li><a href="#w218">218. Gravitational time
+      dilation</a></li>
+      <li><a href="#w219">219. Gravitational
+      waves</a></li>
+      <li><a href="#w220">220. Friedmann
+      equations</a></li>
+      <li><a href="#w221">221. Hubble–Lemaître
+      law</a></li>
+      <li><a href="#w222">222. Cosmological
+      constant</a></li>
+      <li><a href="#w223">223. Bekenstein–Hawking
+      entropy</a></li>
+      <li><a href="#w224">224. Hawking
+      temperature</a></li>
+      </ul></li>
+      <li><a href="#part-xv">XV. Quantum Mechanics
+      &amp; Particle Physics</a>
+      <ul>
+      <li><a href="#w225">225. Planck relation</a></li>
+      <li><a href="#w226">226. de Broglie
+      wavelength</a></li>
+      <li><a href="#w227">227. Schrödinger
+      equation</a></li>
+      <li><a href="#w228">228. Born rule</a></li>
+      <li><a href="#w229">229. Superposition
+      principle</a></li>
+      <li><a href="#w230">230. Heisenberg uncertainty
+      principle</a></li>
+      <li><a href="#w231">231. Canonical commutation
+      relation</a></li>
+      <li><a href="#w232">232. Pauli exclusion
+      principle</a></li>
+      <li><a href="#w233">233. Spin–statistics
+      theorem</a></li>
+      <li><a href="#w234">234. Dirac equation</a></li>
+      <li><a href="#w235">235. Antimatter
+      prediction</a></li>
+      <li><a href="#w236">236. Feynman path
+      integral</a></li>
+      <li><a href="#w237">237. Bell’s theorem</a></li>
+      <li><a href="#w238">238. Yang–Mills theory</a></li>
+      <li><a href="#w239">239. Higgs mechanism</a></li>
+      <li><a href="#w240">240. Standard Model
+      Lagrangian</a></li>
+      </ul></li>
+      <li><a href="#part-xvi">XVI. Entropy, Emergence,
+      Life &amp; Frontiers</a>
+      <ul>
+      <li><a href="#w241">241. Ideal gas law</a></li>
+      <li><a href="#w242">242. First law of
+      thermodynamics</a></li>
+      <li><a href="#w243">243. Second law of
+      thermodynamics</a></li>
+      <li><a href="#w244">244. Boltzmann entropy</a></li>
+      <li><a href="#w245">245. Partition function</a></li>
+      <li><a href="#w246">246. Gibbs free energy</a></li>
+      <li><a href="#w247">247. Stefan–Boltzmann
+      law</a></li>
+      <li><a href="#w248">248. Fluctuation–dissipation
+      theorem</a></li>
+      <li><a href="#w249">249. Jarzynski equality</a></li>
+      <li><a href="#w250">250. Landauer’s
+      principle</a></li>
+      <li><a href="#w251">251. Lotka–Volterra
+      equations</a></li>
+      <li><a href="#w252">252. Price equation</a></li>
+      <li><a href="#w253">253. Nash equilibrium</a></li>
+      <li><a href="#w254">254. Black–Scholes
+      equation</a></li>
+      <li><a href="#w255">255. Holographic
+      principle</a></li>
+      <li><a href="#w256">256. AdS/CFT
+      correspondence</a></li>
+      </ul></li>
+      <li><a href="#epilogue-the-recurring-pattern"
+     >Epilogue: The recurring
+      pattern</a></li>
+      <li><a href="#glossary-of-mathematical-symbols"
+     >Glossary of mathematical
+      symbols</a></li>
+      <li><a href="#sources">Sources</a></li>
+      </ul>
+    </details>
 <h1 id="preface">Preface</h1>
 <p>Mathematics is often taught as a ladder of techniques: learn
 arithmetic, then algebra, then calculus, and continue climbing. That is
@@ -62067,21 +62555,5 @@ Mourant +AI</p>
   Also available as <a href="offline/256-mathematical-wonders.html">a single offline file</a>.</p>
 </footer>
 
-<script>
-(function () {
-  var root = document.documentElement;
-  var saved = localStorage.getItem("mw-theme");
-  if (saved) root.dataset.theme = saved;
-  var button = document.getElementById("theme-toggle");
-  if (!button) return;
-  button.addEventListener("click", function () {
-    var current = root.dataset.theme ||
-      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    var next = current === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    localStorage.setItem("mw-theme", next);
-  });
-})();
-</script>
 </body>
 </html>

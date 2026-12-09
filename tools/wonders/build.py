@@ -561,12 +561,30 @@ def _declare_svg_property(opf: str, svg_files: set[str]) -> str:
 
 
 
+def strip_phone_toc_ids(html: str) -> str:
+    """Drop the TOC anchor ids from the phone copy of the contents list.
+
+    Pandoc gives every table-of-contents link an ``id="toc-…"``; the phone
+    block is a second rendering of the same list, so repeating those ids would
+    make the document invalid.
+    """
+    start = html.find('<details class="toc-phone">')
+    if start == -1:
+        return html
+    end = html.find('</details>', start)
+    if end == -1:
+        return html
+    block = re.sub(r' id="toc-[^"]*"', '', html[start:end])
+    return html[:start] + block + html[end:]
+
+
 def build_html(book: Book, source: Path) -> Path:
     pandoc = find_tool("pandoc")
     site = OUT["html"]
     site.mkdir(parents=True, exist_ok=True)
     (site / "assets").mkdir(exist_ok=True)
-    for asset in (TEMPLATES / "book.css", TEMPLATES / "catalogue.js"):
+    for asset in (TEMPLATES / "book.css", TEMPLATES / "catalogue.js",
+                  TEMPLATES / "site.js"):
         if asset.exists():
             shutil.copy2(asset, site / "assets" / asset.name)
     target = site / "index.html"
@@ -578,6 +596,7 @@ def build_html(book: Book, source: Path) -> Path:
          "--metadata=cover-page:false"])
     # Stable per-wonder anchors: #w067, usable from the catalogue and posters.
     html = target.read_text(encoding="utf-8")
+    html = strip_phone_toc_ids(html)
     html = re.sub(r'<h2 id="[^"]*">(\d{3})\.',
                   lambda m: f'<h2 id="w{m.group(1)}">{m.group(1)}.', html)
     # Every wonder's mark and every part's emblem, inline: this page is the book.
@@ -782,7 +801,7 @@ def build_proof(book: Book, entry_id: str,
     if "html" in formats:
         target = folder / f"{stem}.html"
         (folder / "assets").mkdir(exist_ok=True)
-        for asset in (TEMPLATES / "book.css",):
+        for asset in (TEMPLATES / "book.css", TEMPLATES / "site.js"):
             if asset.exists():
                 shutil.copy2(asset, folder / "assets" / asset.name)
         run([pandoc, str(source), "-o", str(target), "--standalone",

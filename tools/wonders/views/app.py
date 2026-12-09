@@ -101,6 +101,22 @@ body.app { background: var(--paper); }
 .app-coverpage { text-align: center; }
 .app-coverpage img { width: min(80%, 22rem); height: auto; border: 1px solid var(--hairline); }
 .app-note { border-left: 2px solid var(--accent); padding-left: 1rem; color: var(--muted); }
+@media (max-width: 48rem) {
+  .app-top {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: .5rem .75rem;
+  }
+  .app-brand { grid-column: 1; }
+  .app-top .site-tools { grid-column: 2; }
+  .app-top .app-search { grid-column: 1 / -1; grid-row: 2; margin: 0; flex: none; }
+}
+@media (max-width: 26rem) {
+  .app-top { gap: .35rem .5rem; }
+  .app-brand { font-size: .72rem; letter-spacing: .1em; }
+  .app-top .site-tools { gap: .3rem; }
+}
 @media print {
   .app-top { position: static; }
   .app-search, .app-pager { display: none; }
@@ -441,13 +457,18 @@ SHELL = """<!DOCTYPE html>
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>256 Mathematical Wonders</title>
 <meta name="author" content="Eric Mourant +AI">
 <meta name="description" content="The book as one file: every wonder, its mathematics, its date and its people, answering to the addresses a QR code carries.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14161a">
 <style>
 {styles}
 </style>
+<script>
+{site_script}
+</script>
 </head>
 <body class="app">
 <header class="app-top">
@@ -455,6 +476,10 @@ SHELL = """<!DOCTYPE html>
   <form class="app-search" role="search">
     <input type="search" name="q" placeholder="Search the 256" aria-label="Search the wonders">
   </form>
+  <div class="site-tools">
+    <button id="accent-toggle" type="button" aria-label="Shuffle highlight colour" title="Shuffle highlight colour">◉</button>
+    <button id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◑</button>
+  </div>
 </header>
 <main id="main" class="app-main">
   <div id="view" aria-live="polite">
@@ -482,11 +507,13 @@ def render(ctx) -> list[Path]:
     island = _island(ctx, bodies, order, back, backorder)
 
     styles = (offline.TEMPLATES / "book.css").read_text(encoding="utf-8") + APP_CSS
+    site_script = (offline.TEMPLATES / "site.js").read_text(encoding="utf-8")
     data = json.dumps(island, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
     target = ctx.site / "mw.html"
     target.parent.mkdir(parents=True, exist_ok=True)
     shell = (SHELL.replace("{styles}", styles)
+                  .replace("{site_script}", site_script)
                   .replace("{data}", data)
                   .replace("{script}", APP_JS)
                   .replace("{base}", ctx.base_url.rstrip("/")))

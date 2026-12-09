@@ -83,12 +83,15 @@ def page(ctx, *, title: str, description: str, canonical: str, depth: int,
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(plain(description))}">
 <meta name="author" content="{escape(ctx.book.config.get('author', ''))}">
 <link rel="canonical" href="{escape(canonical)}">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14161a">
 <link rel="stylesheet" href="{up}assets/book.css">
+<script src="{up}assets/site.js"></script>
 {extra_head}</head>
 <body{body_attr}>
 <a class="skip" href="#main">Skip to content</a>
@@ -104,11 +107,17 @@ def page(ctx, *, title: str, description: str, canonical: str, depth: int,
       <a href="{paths}">Paths</a>
       <a href="{app}">App</a>
     </nav>
+    <div class="site-tools">
+      <button id="accent-toggle" type="button" aria-label="Shuffle highlight colour" title="Shuffle highlight colour">◉</button>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◑</button>
+    </div>
   </div>
 </header>
+<div class="view">
 <main id="main" class="book">
 {body}
 </main>
+</div>
 <footer class="colophon">
   <p>{escape(ctx.book.title)} · {escape(str(ctx.book.config.get('edition', '')))}, {escape(str(ctx.book.config.get('year', '')))} · © {escape(str(ctx.book.config.get('year', '')))} {escape(str(ctx.book.config.get('author', '')))}</p>
   <p>Generated from the manuscript at <a href="{escape(ctx.base_url)}/">{escape(ctx.base_url)}</a>. Mathematics is MathML: no scripts are required to read it.

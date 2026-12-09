@@ -14,6 +14,7 @@ covers without touching a sentence of mathematics.
 | 1.3.0 | Wonder codes: a 20 mm mark in the heading block, 24 mm at the poster foot; the address is derived, never authored |
 | 1.4.0 | T-shirt registers: black-on-transparent and white-on-transparent chest prints, 280 mm square, plate-first composition |
 | 1.5.0 | Posters 1.5: equations measured and fitted to the sheet (one line spanning the width whenever it stays above 55 % of base size); shirt parts measured at natural width with a wrap-at-measure fallback and a height budget |
+| 1.6.0 | Web from phone to 4K: fluid type, measure and canvas; a marginalia layout on wide screens; phone navigation and contents; a randomised highlight seeded at #AC43D9 and solved for AA contrast |
 
 ## 1. Type
 
@@ -44,8 +45,10 @@ Only one weight of serif is used. Hierarchy comes from size, spacing and one
 accent colour, never from bold display type. Body bold (600) is used only for the
 author's run-in labels — *What it says.* — and for emphasis he wrote himself.
 
-**Measure**: 34 rem on the web (~68 characters); in print the text block follows
-from the margins, giving 62–68 characters at 10 pt.
+**Measure**: one measure of 34 rem on the web. The root scales fluidly, 16 px on
+a phone to 19.5 px at 4K (body 18 → 22 px), and the measure scales with it, so
+the character count stays constant. In print the text block follows from the
+margins, giving 62–68 characters at 10 pt.
 
 ## 2. Colour
 
@@ -53,7 +56,8 @@ from the margins, giving 62–68 characters at 10 pt.
 |:--|:--|:--|:--|
 | ink | `#171512` | `#eae6dc` | body text |
 | paper | `#ffffff` (print), `#fbf8f2` (screen) | `#14161a` | ground |
-| accent | `#7c1f24` oxblood | `#d4a24c` brass | rules, numerals, labels, links |
+| accent (print) | `#7c1f24` oxblood | — | print rules, numerals, labels, links |
+| highlight (web) | `#a636d6` (seed `#AC43D9`) | `#b75bde` | screen rules, numerals, labels, links; re-rolls on request |
 | muted | `#6d665d` | `#98a0a8` | running heads, folios, colophon |
 | hairline | `#cfc8bd` | `#2c333a` | rules, table borders |
 
@@ -69,15 +73,18 @@ ink, `#7c1f24` accent) for printing, and **nocturne** (`#101317` ground,
 | accent on paper | 10.10:1 |
 | muted on paper | 5.66:1 |
 | ink on cream | 16.45:1 |
-| accent on cream | 9.12:1 |
+| accent on cream (print) | 9.12:1 |
+| highlight on cream (web light) | 4.81:1 |
 | dark-theme ink on ground | 14.53:1 |
-| dark-theme accent on ground | 7.82:1 |
+| highlight on dark ground | 4.80:1 |
 | nocturne ink on ground | 15.79:1 |
 | nocturne accent on ground | 8.76:1 |
 
-Every pair clears AA, and all but muted clear AAA. Colour is never the sole
-carrier of meaning: a link is also underlined on hover and focus, and a
-proposition is marked by a rule as well as by colour.
+Every pair clears AA; the ink pairs clear AAA. The web highlight solver keeps
+every randomised hue at or above 4.6:1 in both themes (measured minimum 4.71:1
+across all 360 hues). Colour is never the sole carrier of meaning: a link is also
+underlined on hover and focus, and a proposition is marked by a rule as well as by
+colour.
 
 ## 3. Page and grid
 
@@ -127,13 +134,28 @@ uses a spacing value outside this scale.
 
 ## 6. Web
 
-- One column of 34 rem, sidebar contents on screens wider than 62 rem, collapsing
-  to the text alone below that.
-- Sticky masthead with three items: read, catalogue, theme.
-- Theme follows the operating system until the reader chooses otherwise; the
-  choice persists in `localStorage`.
-- Mathematics is MathML. No JavaScript is required to read the book; the only
-  script is the theme toggle and the catalogue's search filter.
+- Fluid from 320 px to 4K: the root scales 16 → 19.5 px, the body 18 → 22 px,
+  and the measure, gutters and furniture scale with it. The canvas is 96 rem.
+- Above 94 rem the reading column sits on the page's centre line and the contents
+  hang in the left margin; from 62 to 94 rem they form a left rail; below 62 rem
+  the rail becomes a collapsible Contents block above the book.
+- Phone masthead: wordmark and the two toggles on the first row, the section links
+  in one horizontally scrolling row beneath. Very narrow phones shrink the
+  wordmark so nothing wraps or overflows.
+- Theme follows the operating system until the reader chooses otherwise; the theme
+  and the highlight hue persist in `localStorage`. Both are applied in `<head>`,
+  before first paint, so a dark-theme reader never sees a flash of cream.
+- The highlight starts at `#AC43D9` and re-rolls when the reader presses ◉.
+  `templates/site.js` solves the shade for the chosen hue against each ground, so
+  every result clears AA. The stylesheet ships the seed's no-JS pair
+  (`#a636d6` light, `#b75bde` dark).
+- Long inline MathML becomes a horizontally scrollable chip; display equations
+  centre with `fit-content` and scroll if wider than the measure. Diagrams keep
+  their native scale on phones and scroll, rather than shrink into illegibility.
+- Sticky masthead: read, catalogue, timeline, people, graph, paths, app, and the
+  ◉ / ◑ toggles.
+- Mathematics is MathML. No JavaScript is required to read the book; the scripts
+  only add the theme, the highlight and the catalogue's search filter.
 - Anchor convention: every wonder is `#wNNN` in every format.
 
 ## 7. Posters
@@ -218,7 +240,7 @@ because the last part's ink overhangs its measured box by about a millimetre.
 | Poster look | `design/poster.typ` | `make posters` |
 | Covers | `design/cover.typ` | `make all` |
 | Word styles | `templates/reference.docx` (via `tools/make_reference_docx.py`) | `make word` |
-| Website look | `templates/book.css`, `templates/html.html` | `make web` |
+| Website look and behaviour | `templates/book.css`, `templates/html.html`, `templates/site.js` | `make web` |
 | Ebook look | `templates/epub.css` | `make epub` |
 
 No design change requires editing a file under `content/`. That is the invariant

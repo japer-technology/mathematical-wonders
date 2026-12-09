@@ -2,14 +2,17 @@
 <html lang="$lang$">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>$title$</title>
 <meta name="author" content="$author$">
 <meta name="description" content="$description$">
 <meta name="keywords" content="$for(keywords)$$keywords$$sep$, $endfor$">
 <meta name="generator" content="pandoc">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14161a">
 $for(css)$<link rel="stylesheet" href="$css$">
 $endfor$
+<script src="assets/site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,8 +27,11 @@ $endfor$
       <a href="graph/index.html">Graph</a>
       <a href="paths/index.html">Paths</a>
       <a href="mw.html">App</a>
-      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
     </nav>
+    <div class="site-tools">
+      <button id="accent-toggle" type="button" aria-label="Shuffle highlight colour" title="Shuffle highlight colour">◉</button>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◑</button>
+    </div>
   </div>
 </header>
 
@@ -36,6 +42,10 @@ $endfor$
   </aside>
 
   <main id="main" class="book">
+    <details class="toc-phone">
+      <summary>Contents</summary>
+      $toc$
+    </details>
 $body$
   </main>
 </div>
@@ -46,21 +56,5 @@ $body$
   Also available as <a href="offline/256-mathematical-wonders.html">a single offline file</a>.</p>
 </footer>
 
-<script>
-(function () {
-  var root = document.documentElement;
-  var saved = localStorage.getItem("mw-theme");
-  if (saved) root.dataset.theme = saved;
-  var button = document.getElementById("theme-toggle");
-  if (!button) return;
-  button.addEventListener("click", function () {
-    var current = root.dataset.theme ||
-      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    var next = current === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    localStorage.setItem("mw-theme", next);
-  });
-})();
-</script>
 </body>
 </html>

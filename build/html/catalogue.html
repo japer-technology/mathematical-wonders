@@ -2,10 +2,13 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Catalogue · 256 Mathematical Wonders</title>
 <meta name="description" content="All 256 mathematical wonders, searchable: title, discipline, part, and the hidden connection each one reveals.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14161a">
 <link rel="stylesheet" href="assets/book.css">
+<script src="assets/site.js"></script>
 <style>
   .catalogue { max-width: 62rem; margin: 0 auto; padding: 2.4rem 1.25rem 6rem; }
   .controls { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin: 1.6rem 0 1.2rem; }
@@ -47,8 +50,11 @@
       <a href="graph/index.html">Graph</a>
       <a href="paths/index.html">Paths</a>
       <a href="mw.html">App</a>
-      <button id="theme-toggle" type="button" aria-label="Switch colour theme">◑</button>
     </nav>
+    <div class="site-tools">
+      <button id="accent-toggle" type="button" aria-label="Shuffle highlight colour" title="Shuffle highlight colour">◉</button>
+      <button id="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">◑</button>
+    </div>
   </div>
 </header>
 
@@ -116,17 +122,6 @@
   input.addEventListener("input", function () { search(input.value); });
   search(new URLSearchParams(location.search).get("q") || "");
   input.value = new URLSearchParams(location.search).get("q") || "";
-
-  var root = document.documentElement;
-  var saved = localStorage.getItem("mw-theme");
-  if (saved) root.dataset.theme = saved;
-  document.getElementById("theme-toggle").addEventListener("click", function () {
-    var current = root.dataset.theme ||
-      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    var next = current === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    localStorage.setItem("mw-theme", next);
-  });
 })();
 </script>
 </body>

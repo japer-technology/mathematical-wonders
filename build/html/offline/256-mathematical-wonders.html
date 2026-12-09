@@ -14,14 +14,20 @@ mathematics, popular science, equations, philosophy of mathematics">
 <meta name="generator" content="pandoc">
 <style>
 /* Web design system for 256 Mathematical Wonders.
-   Mirrors design/theme.typ: warm paper, oxblood accent, one serif family.
-   Version 1.0.0 — see design/DESIGN.md. */
+   Mirrors design/theme.typ: warm paper, one serif family, a highlight that
+   starts at the author's #AC43D9 and re-rolls on request.
+   Version 1.6.0 — see design/DESIGN.md. */
 
 :root {
+  color-scheme: light;
   --ink: #171512;
   --paper: #fbf8f2;
   --panel: #f3eee4;
-  --accent: #7c1f24;
+  /* The highlight starts at the author's #AC43D9 and re-rolls on request
+     (templates/site.js solves a legible shade for any hue). These two values
+     are the no-JS pair: the seed darkened / lightened to clear WCAG AA on
+     each ground. */
+  --accent: #a636d6;
   --muted: #6d665d;
   --hairline: #d6cec1;
   --measure: 34rem;
@@ -30,20 +36,22 @@ mathematics, popular science, equations, philosophy of mathematics">
 }
 
 html[data-theme="dark"] {
+  color-scheme: dark;
   --ink: #eae6dc;
   --paper: #14161a;
   --panel: #1b1f24;
-  --accent: #d4a24c;
+  --accent: #b75bde;
   --muted: #98a0a8;
   --hairline: #2c333a;
 }
 
 @media (prefers-color-scheme: dark) {
   html:not([data-theme="light"]) {
+    color-scheme: dark;
     --ink: #eae6dc;
     --paper: #14161a;
     --panel: #1b1f24;
-    --accent: #d4a24c;
+    --accent: #b75bde;
     --muted: #98a0a8;
     --hairline: #2c333a;
   }
@@ -51,15 +59,22 @@ html[data-theme="dark"] {
 
 * { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; }
+/* Fluid root: 16px on a phone, 19.5px on a wide desktop. Every rem below —
+   measure, gutters, sidebar, furniture — scales with it, so the book keeps
+   its proportions from 320px to 4K instead of shrinking into the corner. */
+html {
+  font-size: clamp(16px, 0.18vw + 15px, 19.5px);
+  -webkit-text-size-adjust: 100%;
+}
 
 body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font-serif);
-  font-size: 18px;
+  font-size: 1.125rem;
   line-height: 1.62;
+  overflow-wrap: break-word;
   font-kerning: normal;
   font-variant-ligatures: common-ligatures;
   text-rendering: optimizeLegibility;
@@ -85,16 +100,18 @@ body {
   z-index: 5;
 }
 .masthead-inner {
-  max-width: 78rem;
+  max-width: 96rem;
   margin: 0 auto;
-  padding: .7rem 1.25rem;
-  display: flex;
+  padding: .7rem clamp(1rem, 2.2vw, 1.75rem);
+  padding-left: max(clamp(1rem, 2.2vw, 1.75rem), env(safe-area-inset-left));
+  padding-right: max(clamp(1rem, 2.2vw, 1.75rem), env(safe-area-inset-right));
+  display: grid;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: .45rem 1rem;
+  gap: .45rem 1.2rem;
 }
 .wordmark {
+  grid-column: 1;
   font-size: .82rem;
   letter-spacing: .18em;
   text-transform: uppercase;
@@ -102,7 +119,13 @@ body {
   text-decoration: none;
   white-space: nowrap;
 }
-.site-nav { display: flex; align-items: center; gap: .5rem 1.1rem; flex-wrap: wrap; }
+.site-nav {
+  grid-column: 2;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: .5rem 1.1rem;
+}
 .site-nav a {
   font-size: .78rem;
   letter-spacing: .12em;
@@ -111,33 +134,51 @@ body {
   text-decoration: none;
 }
 .site-nav a:hover, .site-nav a:focus { color: var(--accent); }
-#theme-toggle {
+.site-tools { grid-column: 3; display: flex; align-items: center; gap: .45rem; }
+#theme-toggle, #accent-toggle {
   background: none;
   border: 1px solid var(--hairline);
   border-radius: 50%;
   width: 2rem; height: 2rem;
+  padding: 0;
   color: var(--muted);
   cursor: pointer;
   font-size: .9rem;
   line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
-#theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+#accent-toggle { color: var(--accent); border-color: var(--accent); }
+#theme-toggle:hover, #accent-toggle:hover { color: var(--accent); border-color: var(--accent); }
 
 /* ---------- layout ---------- */
+/* Wide screens put the reading column on the page's centre line and hang the
+   contents in the left margin; narrower screens fall back to a left rail. */
 .shell {
-  max-width: 78rem;
+  max-width: 96rem;
   margin: 0 auto;
-  padding: 0 1.25rem;
+  padding: 0 clamp(1rem, 2.2vw, 1.75rem);
+  padding-left: max(clamp(1rem, 2.2vw, 1.75rem), env(safe-area-inset-left));
+  padding-right: max(clamp(1rem, 2.2vw, 1.75rem), env(safe-area-inset-right));
   display: grid;
-  grid-template-columns: 17rem minmax(0, 1fr);
-  gap: 3rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, var(--measure)) minmax(0, 1fr);
+  column-gap: 3rem;
+}
+@media (max-width: 94rem) {
+  .shell { grid-template-columns: 17rem minmax(0, 1fr); }
+  .shell .sidebar { justify-self: stretch; width: auto; }
 }
 @media (max-width: 62rem) {
-  .shell { grid-template-columns: 1fr; gap: 0; }
-  .sidebar { display: none; }
+  .shell { grid-template-columns: minmax(0, 1fr); column-gap: 0; }
+  .shell .sidebar { display: none; }
+  .shell .book { grid-column: 1; padding-top: 1.6rem; }
 }
 
 .sidebar {
+  grid-column: 1;
+  justify-self: end;
+  width: min(17rem, 100%);
   position: sticky;
   top: 4.2rem;
   align-self: start;
@@ -146,7 +187,12 @@ body {
   padding: 2rem 0 4rem;
   font-size: .84rem;
   line-height: 1.45;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline) transparent;
 }
+.sidebar::-webkit-scrollbar { width: 6px; }
+.sidebar::-webkit-scrollbar-track { background: transparent; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--hairline); border-radius: 3px; }
 .sidebar-label {
   font-size: .7rem;
   letter-spacing: .2em;
@@ -163,10 +209,20 @@ body {
 
 /* ---------- book body ---------- */
 .book {
+  grid-column: 2;
+  width: 100%;
   max-width: var(--measure);
   padding: 2.6rem 0 6rem;
   margin: 0 auto;
 }
+
+/* Standalone view pages (an entry, a part, an ordering view) have no shell or
+   sidebar; this wrapper supplies the page gutter and centres the column. */
+.view { padding: 0 clamp(1rem, 2.2vw, 1.75rem); }
+
+/* Inside the shell the reading column follows the contents rail rather than
+   floating to the middle of the remaining track. */
+.shell .book { margin-left: 0; margin-right: 0; }
 
 h1, h2, h3 { font-weight: 400; line-height: 1.2; margin: 0; }
 
@@ -207,10 +263,22 @@ blockquote {
 }
 
 /* ---------- mathematics ---------- */
-math { font-size: 1.04em; }
+math { font-size: 1.04em; max-width: 100%; }
+/* Inline MathML cannot break between its terms. On a narrow screen a long
+   expression becomes its own horizontally scrollable chip rather than
+   pushing the whole page sideways. */
+math:not([display="block"]) {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: baseline;
+}
 math[display="block"] {
   display: block;
-  margin: 1.5rem 0;
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5rem auto;
   text-align: center;
   overflow-x: auto;
   overflow-y: hidden;
@@ -224,7 +292,7 @@ table {
   font-size: .92rem;
   width: 100%;
 }
-th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid var(--hairline); }
+th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid var(--hairline); overflow-wrap: break-word; }
 th { font-weight: 600; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 td:last-child, th:last-child { text-align: right; }
 
@@ -233,7 +301,7 @@ td:last-child, th:last-child { text-align: right; }
   border-top: 1px solid var(--hairline);
   margin-top: 3rem;
   padding: 1.6rem 1.25rem 3rem;
-  max-width: 78rem;
+  max-width: 96rem;
   margin-left: auto;
   margin-right: auto;
   color: var(--muted);
@@ -242,6 +310,11 @@ td:last-child, th:last-child { text-align: right; }
 .colophon p { margin: .2rem 0; }
 
 a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+::selection { background: var(--accent); color: var(--paper); }
+
+img { max-width: 100%; height: auto; }
+code, kbd, samp { overflow-wrap: anywhere; }
 
 /* ---------- entry and part pages (generated views) ---------- */
 
@@ -402,9 +475,106 @@ body.wide article > p { max-width: 42rem; }
 .rp-band { margin-top: 2.8rem; }
 .rp-cycles ul { font-size: .92rem; }
 
+/* ---------- phones and tablets ---------- */
+
+/* The contents rail becomes a collapsible block above the book, and the
+   masthead folds to two rows with the section links in a single scrolling
+   line. Both are in the markup already; the media queries decide. */
+.toc-phone { display: none; }
+
+@media (max-width: 62rem) {
+  .toc-phone { display: block; margin: 0 0 2rem; }
+  .toc-phone summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    cursor: pointer;
+    list-style: none;
+    padding: .55rem 0;
+    border-bottom: 1px solid var(--hairline);
+    font-size: .72rem;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .toc-phone summary::-webkit-details-marker { display: none; }
+  .toc-phone summary::after {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    margin-right: .25rem;
+    border-right: 1.5px solid var(--muted);
+    border-bottom: 1.5px solid var(--muted);
+    transform: rotate(45deg);
+    transition: transform .15s ease;
+  }
+  .toc-phone[open] summary::after { transform: rotate(225deg); }
+  .toc-phone > ul {
+    list-style: none;
+    margin: .5rem 0 0;
+    padding: 0;
+    max-height: 60vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    font-size: .92rem;
+    line-height: 1.4;
+  }
+  .toc-phone ul ul {
+    list-style: none;
+    margin: .2rem 0 .7rem;
+    padding-left: .9rem;
+    border-left: 1px solid var(--hairline);
+  }
+  .toc-phone li { margin: .28rem 0; }
+  .toc-phone a { color: var(--muted); text-decoration: none; }
+  .toc-phone > ul > li > a { color: var(--ink); }
+
+  /* Diagrams keep their native scale and scroll sideways rather than shrink
+     into illegibility on a phone. */
+  .tl-figure, .cg-figure { overflow-x: auto; }
+  .tl-figure svg, .cg-figure svg { min-width: 60rem; }
+  .tl-figure figcaption, .cg-figure figcaption { position: sticky; left: 0; }
+}
+
+@media (max-width: 48rem) {
+  .masthead-inner { grid-template-columns: 1fr auto; }
+  .wordmark { grid-column: 1; }
+  .site-tools { grid-column: 2; }
+  .site-nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: stretch;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding: .1rem 0 .15rem;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px,
+                        #000 calc(100% - 14px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 14px,
+                #000 calc(100% - 14px), transparent 100%);
+  }
+  .site-nav::-webkit-scrollbar { display: none; }
+  .site-nav a { white-space: nowrap; }
+  h1, h2 { scroll-margin-top: 7.5rem; }
+  .shell .book { padding-bottom: 4rem; }
+}
+
+/* Very narrow phones: shrink the furniture so the wordmark and both toggles
+   stay on one row. */
+@media (max-width: 26rem) {
+  .masthead-inner { gap: .35rem .5rem; }
+  .wordmark { font-size: .72rem; letter-spacing: .1em; }
+  .site-tools { gap: .3rem; }
+  #theme-toggle, #accent-toggle { width: 1.8rem; height: 1.8rem; font-size: .8rem; }
+}
+
 /* ---------- print ---------- */
 @media print {
-  .masthead, .sidebar, .colophon, #theme-toggle, .skip { display: none; }
+  .masthead, .sidebar, .colophon, #theme-toggle, #accent-toggle, .toc-phone, .skip { display: none; }
   .shell { display: block; padding: 0; }
   .book { max-width: none; padding: 0; }
   body { font-size: 11pt; background: #fff; color: #000; }
